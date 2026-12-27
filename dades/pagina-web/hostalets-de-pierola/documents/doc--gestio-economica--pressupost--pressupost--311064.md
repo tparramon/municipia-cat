@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08162"
 titol: "ADJUNT_CALENDARI I PRESSUPOST TRESORERIA AJUNTAMENT 3T’22_31102022"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/ADJUNT_CALENDARI-I-PRESSUPOST-TRESORERIA-AJUNTAMENT-3T22_31102022.pdf"
-data: "2023"
+data: "2022-10-31"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/ADJUNT_CALENDARI-I-PRESSUPOST-TRESORERIA-AJUNTAMENT-3T22_31102022.pdf"
 pagines: 3
 paraules: 1252

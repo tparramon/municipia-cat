@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2020/d846a596-a8d0-4c2a-aca8-ab8ba4291b62/1032%200001%202020%20ACTA%20PLE%20EXTRAORDINARI%2001_28052020.pdf"
-data: "2020"
+data: "2020-05-28"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2020/d846a596-a8d0-4c2a-aca8-ab8ba4291b62/1032%200001%202020%20ACTA%20PLE%20EXTRAORDINARI%2001_28052020.pdf"
 pagines: 17
 paraules: 6904

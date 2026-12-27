@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702930008/2013/ae5525ec-1d4b-4155-ae0f-38507c581dce/Acta%20Sessi%f3%20Ple%2006-2013%20Extraordin%e0ria%2025-09-2013.pdf"
-data: "2013"
+data: "2013-09-25"
 pdf: "https://media.seu-e.cat/acteca/1702930008/2013/ae5525ec-1d4b-4155-ae0f-38507c581dce/Acta%20Sessi%f3%20Ple%2006-2013%20Extraordin%e0ria%2025-09-2013.pdf"
 pagines: 3
 paraules: 1130

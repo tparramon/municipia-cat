@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2015/69a36447-2e0e-43aa-bf4a-f59ca1d74015/10%20ACTA_SESSI%d3%20ORD_27102015.doc"
-data: "2015"
+data: "2015-10-27"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2015/69a36447-2e0e-43aa-bf4a-f59ca1d74015/10%20ACTA_SESSI%d3%20ORD_27102015.doc"
 pagines: 1
 paraules: 2384

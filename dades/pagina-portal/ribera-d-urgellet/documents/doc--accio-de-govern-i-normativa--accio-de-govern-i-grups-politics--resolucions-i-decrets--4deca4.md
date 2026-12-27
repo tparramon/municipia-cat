@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 18/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+18+CANVI+NOM+05032025.pdf/fb859026-d05f-4fee-a57d-fb2fe7961bed"
-data: "2025"
+data: "2025-03-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+18+CANVI+NOM+05032025.pdf/fb859026-d05f-4fee-a57d-fb2fe7961bed"
 pagines: 2
 paraules: 405

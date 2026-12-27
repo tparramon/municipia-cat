@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25172"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2517280001/2011/1244c76c-0ab2-422f-aa6a-8c8326638ea0/PleUrgent26012011.pdf"
-data: "2011"
+data: "2011-01-26"
 pdf: "https://media.seu-e.cat/acteca/2517280001/2011/1244c76c-0ab2-422f-aa6a-8c8326638ea0/PleUrgent26012011.pdf"
 pagines: 2
 paraules: 385

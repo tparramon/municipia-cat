@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301730008/2015/8b43e019-c118-4d56-9e4e-a650e6bbcd5c/Acta%20Ple%2010-06-2015%20-%20ultim%20Ple.pdf"
-data: "2015"
+data: "2015-06-10"
 pdf: "https://media.seu-e.cat/acteca/4301730008/2015/8b43e019-c118-4d56-9e4e-a650e6bbcd5c/Acta%20Ple%2010-06-2015%20-%20ultim%20Ple.pdf"
 pagines: 2
 paraules: 393

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2022/438a08bd-c251-4644-bdee-b54c02d1b97e/Acta%20PLE%20GENER%202022%20post%20JP%2010022022_signada.pdf.pdf"
-data: "2022"
+data: "2022-02-10"
 pdf: "https://media.seu-e.cat/acteca/802530008/2022/438a08bd-c251-4644-bdee-b54c02d1b97e/Acta%20PLE%20GENER%202022%20post%20JP%2010022022_signada.pdf.pdf"
 pagines: 48
 paraules: 18232

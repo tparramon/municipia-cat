@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2021/38e91f85-1fae-40f2-a958-004846ee4105/Acta%20ple%203%20extraordinari%20urgent%20de%20data%2002062021.pdf"
-data: "2021"
+data: "2021-06-02"
 pdf: "https://media.seu-e.cat/acteca/817990004/2021/38e91f85-1fae-40f2-a958-004846ee4105/Acta%20ple%203%20extraordinari%20urgent%20de%20data%2002062021.pdf"
 pagines: 5
 paraules: 1653

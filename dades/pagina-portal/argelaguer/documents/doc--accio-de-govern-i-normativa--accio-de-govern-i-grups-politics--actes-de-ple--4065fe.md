@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2011/e3a3a2a7-7aba-473f-9e79-a463bd90c701/Ple%2020-09-2011.doc"
-data: "2011"
+data: "2011-09-20"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2011/e3a3a2a7-7aba-473f-9e79-a463bd90c701/Ple%2020-09-2011.doc"
 pagines: 1
 paraules: 3384

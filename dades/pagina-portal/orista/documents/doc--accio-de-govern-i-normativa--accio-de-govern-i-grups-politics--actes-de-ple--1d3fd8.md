@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08151"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/815160009/2019/0d407eb9-a2b9-4243-89bc-2301ae1bb525/acta%20ple%20ordinari%2003042019.pdf"
-data: "2019"
+data: "2019-04-03"
 pdf: "https://media.seu-e.cat/acteca/815160009/2019/0d407eb9-a2b9-4243-89bc-2301ae1bb525/acta%20ple%20ordinari%2003042019.pdf"
 pagines: 6
 paraules: 2034

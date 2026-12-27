@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2017/209cf822-326a-481f-899c-245746f24615/3.ACTA%2023-05-2017%20ordinaria.pdf"
-data: "2017"
+data: "2017-05-23"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2017/209cf822-326a-481f-899c-245746f24615/3.ACTA%2023-05-2017%20ordinaria.pdf"
 pagines: 7
 paraules: 2822

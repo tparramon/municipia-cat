@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304020002/2016/8c24e9e4-4fdb-4dd9-a963-a18bcdcc472b/02acta_30052016_extra.pdf"
-data: "2016"
+data: "2016-05-30"
 pdf: "https://media.seu-e.cat/acteca/4304020002/2016/8c24e9e4-4fdb-4dd9-a963-a18bcdcc472b/02acta_30052016_extra.pdf"
 pagines: 2
 paraules: 399

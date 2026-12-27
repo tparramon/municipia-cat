@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2021/f3e8e9aa-2b0b-4cad-bf79-4f49258d356f/7.-%20ACTA%20PLE%20ORDINARI%2028072021.pdf"
-data: "2021"
+data: "2021-07-28"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2021/f3e8e9aa-2b0b-4cad-bf79-4f49258d356f/7.-%20ACTA%20PLE%20ORDINARI%2028072021.pdf"
 pagines: 24
 paraules: 11061

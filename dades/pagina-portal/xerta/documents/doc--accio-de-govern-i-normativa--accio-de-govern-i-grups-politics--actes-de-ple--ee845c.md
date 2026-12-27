@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2011/b6c133eb-1c07-4bb3-a0a0-4d760302a42d/07.-%20%20ACTA%20Ple%20Extraordinari%2008-06-11.pdf"
-data: "2008-06-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2011/b6c133eb-1c07-4bb3-a0a0-4d760302a42d/07.-%20%20ACTA%20Ple%20Extraordinari%2008-06-11.pdf"
 pagines: 1
 paraules: 312

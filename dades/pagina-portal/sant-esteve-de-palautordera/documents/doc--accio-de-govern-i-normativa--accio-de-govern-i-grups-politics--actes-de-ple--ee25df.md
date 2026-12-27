@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2021/b909f60c-f6fa-4e51-829a-323b7c597cbf/Acta%20sessi%f3%20de%20Ple%20Ordinari%2028-4-2021.pdf"
-data: "2021"
+data: "2021-04-28"
 pdf: "https://media.seu-e.cat/acteca/820740003/2021/b909f60c-f6fa-4e51-829a-323b7c597cbf/Acta%20sessi%f3%20de%20Ple%20Ordinari%2028-4-2021.pdf"
 pagines: 33
 paraules: 16044

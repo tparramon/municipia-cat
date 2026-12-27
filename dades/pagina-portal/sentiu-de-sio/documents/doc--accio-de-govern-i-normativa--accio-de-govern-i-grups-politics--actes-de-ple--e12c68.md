@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2019/6bd8ac64-e8b0-405e-90d9-94e09dec6327/5.-%20ACTA%20PLE%20extraORDINARI%2029042019.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2019/6bd8ac64-e8b0-405e-90d9-94e09dec6327/5.-%20ACTA%20PLE%20extraORDINARI%2029042019.pdf"
 pagines: 2
 paraules: 582

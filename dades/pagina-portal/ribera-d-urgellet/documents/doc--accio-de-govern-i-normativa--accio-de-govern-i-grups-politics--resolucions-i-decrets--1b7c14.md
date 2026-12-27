@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 19/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+19+ASSABENTAT+BAIXA+CAL+MARGARIT+05032025.pdf/4484ca5e-3e3a-4db7-80c9-a96382b710d9"
-data: "2025"
+data: "2025-03-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+19+ASSABENTAT+BAIXA+CAL+MARGARIT+05032025.pdf/4484ca5e-3e3a-4db7-80c9-a96382b710d9"
 pagines: 1
 paraules: 174

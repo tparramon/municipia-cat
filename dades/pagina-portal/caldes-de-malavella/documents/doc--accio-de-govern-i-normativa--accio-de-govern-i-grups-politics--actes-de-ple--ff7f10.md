@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17033"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703350006/2021/7ddbaedb-0290-43e3-b694-85284aba8b6b/ACTA%20DEL%20PLE%202021-0007%20[ACTA%20de%20la%20sessi%f3%2027092021].pdf"
-data: "2021"
+data: "2021-09-27"
 pdf: "https://media.seu-e.cat/acteca/1703350006/2021/7ddbaedb-0290-43e3-b694-85284aba8b6b/ACTA%20DEL%20PLE%202021-0007%20[ACTA%20de%20la%20sessi%f3%2027092021].pdf"
 pagines: 50
 paraules: 19162

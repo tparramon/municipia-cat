@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2021/637cb5a2-a8d0-4769-af06-9c9d71bcb136/2021-10-21_Acta%20de%20la%20sessi%f3%20del%20Ple_11-2021.pdf"
-data: "2021"
+data: "2021-10-21"
 pdf: "https://media.seu-e.cat/acteca/828300000/2021/637cb5a2-a8d0-4769-af06-9c9d71bcb136/2021-10-21_Acta%20de%20la%20sessi%f3%20del%20Ple_11-2021.pdf"
 pagines: 16
 paraules: 6043

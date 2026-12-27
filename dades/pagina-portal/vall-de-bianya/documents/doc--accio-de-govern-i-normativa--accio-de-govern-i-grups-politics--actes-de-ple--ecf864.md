@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2017/a24faf9d-1d90-46e7-9a17-d7d1e419778f/PLE%20EXTRA%20URG%20OCTUBRE%2024102017.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2017/a24faf9d-1d90-46e7-9a17-d7d1e419778f/PLE%20EXTRA%20URG%20OCTUBRE%2024102017.pdf"
 pagines: 3
 paraules: 996

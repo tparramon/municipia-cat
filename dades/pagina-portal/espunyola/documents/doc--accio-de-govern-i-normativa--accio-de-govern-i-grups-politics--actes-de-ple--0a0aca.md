@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2022/87fe2e8c-cf66-4cd4-b673-0038ecfdc4a6/ACTA_PLE_2022_5_PLE%20ORDINARI%20DE%2013%20DE%20SETEMBRE%20_01122022.PDF"
-data: "2022"
+data: "2022-12-01"
 pdf: "https://media.seu-e.cat/acteca/807870005/2022/87fe2e8c-cf66-4cd4-b673-0038ecfdc4a6/ACTA_PLE_2022_5_PLE%20ORDINARI%20DE%2013%20DE%20SETEMBRE%20_01122022.PDF"
 pagines: 21
 paraules: 8232

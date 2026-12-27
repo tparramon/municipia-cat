@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2016/481e176c-38cf-42cf-95c2-ececd8a84682/ACTA%20PLE%20NOVE%20EXTRAORDINARI%2013012017.pdf"
-data: "2016"
+data: "2017-01-13"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2016/481e176c-38cf-42cf-95c2-ececd8a84682/ACTA%20PLE%20NOVE%20EXTRAORDINARI%2013012017.pdf"
 pagines: 5
 paraules: 1515

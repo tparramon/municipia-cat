@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2012/497d401a-f6d6-4344-b4b2-2664354ebdba/PLE%20EXTRAORDINARI%2025-09-2012.doc"
-data: "2012"
+data: "2012-09-25"
 pdf: "https://media.seu-e.cat/acteca/820160009/2012/497d401a-f6d6-4344-b4b2-2664354ebdba/PLE%20EXTRAORDINARI%2025-09-2012.doc"
 pagines: 1
 paraules: 4848

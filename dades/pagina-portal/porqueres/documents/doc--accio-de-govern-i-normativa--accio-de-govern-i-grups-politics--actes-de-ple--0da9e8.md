@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2024/f878460a-236a-49eb-8340-07e91acaa6cd/ACTA%20PLE%20EXTRAORDIN%c0RI%2015042024.pdf"
-data: "2024"
+data: "2024-04-15"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2024/f878460a-236a-49eb-8340-07e91acaa6cd/ACTA%20PLE%20EXTRAORDIN%c0RI%2015042024.pdf"
 pagines: 7
 paraules: 1996

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2520810007/2014/c1dd8b1e-72e6-42bf-93ff-846cc3a270bd/Acta%2002-14,%2026-03-14.pdf"
-data: "2026-03-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/2520810007/2014/c1dd8b1e-72e6-42bf-93ff-846cc3a270bd/Acta%2002-14,%2026-03-14.pdf"
 pagines: 15
 paraules: 5657

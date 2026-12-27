@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2025/e29a22cd-a00f-4897-8f68-835e904c9392/ACTA%20DE%20PLE%2012-11-25.pdf"
-data: "2012-11-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2025/e29a22cd-a00f-4897-8f68-835e904c9392/ACTA%20DE%20PLE%2012-11-25.pdf"
 pagines: 30
 paraules: 9513

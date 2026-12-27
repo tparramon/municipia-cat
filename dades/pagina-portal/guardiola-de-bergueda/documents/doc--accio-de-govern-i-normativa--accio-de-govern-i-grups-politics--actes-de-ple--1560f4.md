@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2026/c4147a16-8e3b-4a8e-80f8-0ee243552cfd/ACTA%20DEL%20PLE%202026-0003%20[ACTA%20PLE%20EXTRAORDINARI%2028-08-2026].pdf"
-data: "2026"
+data: "2026-08-28"
 pdf: "https://media.seu-e.cat/acteca/809960009/2026/c4147a16-8e3b-4a8e-80f8-0ee243552cfd/ACTA%20DEL%20PLE%202026-0003%20[ACTA%20PLE%20EXTRAORDINARI%2028-08-2026].pdf"
 pagines: 4
 paraules: 1662

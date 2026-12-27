@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2012/31d7b7b8-8dcc-410f-abe5-a2206434d840/Acta%20Ple%20extraordinari%20urgent%2019-03-2012.doc"
-data: "2012"
+data: "2012-03-19"
 pdf: "https://media.seu-e.cat/acteca/822860009/2012/31d7b7b8-8dcc-410f-abe5-a2206434d840/Acta%20Ple%20extraordinari%20urgent%2019-03-2012.doc"
 pagines: 1
 paraules: 961

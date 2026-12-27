@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2019/5eb9be0c-aa79-4a2b-8669-adfa984a2527/130%20-%20Acta%20ple%20extraordinari%20%20130-02%2028-03-2019.pdf"
-data: "2019"
+data: "2019-03-28"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2019/5eb9be0c-aa79-4a2b-8669-adfa984a2527/130%20-%20Acta%20ple%20extraordinari%20%20130-02%2028-03-2019.pdf"
 pagines: 9
 paraules: 2987

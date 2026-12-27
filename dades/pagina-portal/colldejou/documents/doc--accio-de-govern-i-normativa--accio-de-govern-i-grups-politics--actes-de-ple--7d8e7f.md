@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2021/dafdec2e-288d-4e80-be66-b311e65dad40/7.%20Acta%20Ple%2024-09-2021.pdf"
-data: "2021"
+data: "2021-09-24"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2021/dafdec2e-288d-4e80-be66-b311e65dad40/7.%20Acta%20Ple%2024-09-2021.pdf"
 pagines: 15
 paraules: 5864

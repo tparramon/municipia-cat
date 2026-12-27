@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 125/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+125+LLIC+OBRES+DAVID+BUCHACA+27082024.pdf/4629fbbd-14a3-4f0a-86f5-c1db76ec883a"
-data: "2024"
+data: "2024-08-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+125+LLIC+OBRES+DAVID+BUCHACA+27082024.pdf/4629fbbd-14a3-4f0a-86f5-c1db76ec883a"
 pagines: 6
 paraules: 1269

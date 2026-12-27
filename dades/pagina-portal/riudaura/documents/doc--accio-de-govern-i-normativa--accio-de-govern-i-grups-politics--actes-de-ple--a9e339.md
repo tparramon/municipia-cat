@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714980001/2010/4aa5a910-5c8a-4b20-a4e6-cc320abc1498/acta_20122010.pdf"
-data: "2010"
+data: "2010-12-20"
 pdf: "https://media.seu-e.cat/acteca/1714980001/2010/4aa5a910-5c8a-4b20-a4e6-cc320abc1498/acta_20122010.pdf"
 pagines: 8
 paraules: 3083

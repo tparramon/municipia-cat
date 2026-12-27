@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Pressupost d'ingressos anualitat 2025"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2025/pressupost-ingressos-per-economica-aprovat-ple-19112024.pdf/view"
-data: "2025"
+data: "2024-11-19"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2025/pressupost-ingressos-per-economica-aprovat-ple-19112024.pdf/view"
 pagines: 5
 paraules: 649

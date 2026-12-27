@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17050"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705020002/2021/9bb94536-f3eb-45b5-ad85-6ea2e4bdc6ab/3-Acta%20ple%20extraordinari%2012-05-2021.pdf"
-data: "2021"
+data: "2021-05-12"
 pdf: "https://media.seu-e.cat/acteca/1705020002/2021/9bb94536-f3eb-45b5-ad85-6ea2e4bdc6ab/3-Acta%20ple%20extraordinari%2012-05-2021.pdf"
 pagines: 7
 paraules: 4301

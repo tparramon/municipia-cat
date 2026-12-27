@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790320002/2024/1320dbe7-bfea-4a29-a58b-312256fa265c/acta%20ple%2030102024.pdf"
-data: "2024"
+data: "2024-10-30"
 pdf: "https://media.seu-e.cat/acteca/1790320002/2024/1320dbe7-bfea-4a29-a58b-312256fa265c/acta%20ple%2030102024.pdf"
 pagines: 11
 paraules: 4558

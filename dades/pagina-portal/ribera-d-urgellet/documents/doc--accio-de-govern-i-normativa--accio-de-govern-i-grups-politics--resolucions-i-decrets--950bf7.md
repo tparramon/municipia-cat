@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 72/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+72+LLIC+OBRES+MONICA+RIVERO+22072025.pdf/b6dd97eb-bba4-4aa2-a155-a75944a3536c"
-data: "2025"
+data: "2025-07-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+72+LLIC+OBRES+MONICA+RIVERO+22072025.pdf/b6dd97eb-bba4-4aa2-a155-a75944a3536c"
 pagines: 6
 paraules: 1472

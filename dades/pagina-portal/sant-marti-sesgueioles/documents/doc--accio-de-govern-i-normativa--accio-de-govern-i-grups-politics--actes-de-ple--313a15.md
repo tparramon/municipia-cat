@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2019/d1f24864-280b-41d2-a3ba-426d37b7a901/01%2008%20002%20047%202019%20CONV%20PLE%2027052019%20signat.pdf"
-data: "2019"
+data: "2019-05-27"
 pdf: "https://media.seu-e.cat/acteca/822860009/2019/d1f24864-280b-41d2-a3ba-426d37b7a901/01%2008%20002%20047%202019%20CONV%20PLE%2027052019%20signat.pdf"
 pagines: 1
 paraules: 183

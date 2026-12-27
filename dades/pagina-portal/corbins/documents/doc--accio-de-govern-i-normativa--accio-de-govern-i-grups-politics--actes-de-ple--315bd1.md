@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507880001/2023/3dc3ed9b-a238-429e-9678-5adae28acafb/20240215_Acta_Acta%20ple_ACTA%20DEL%20PLE%202023-0007%20[ACTA%2029-12-2023]_APROV%2025012024.pdf"
-data: "2023"
+data: "2023-12-29"
 pdf: "https://media.seu-e.cat/acteca/2507880001/2023/3dc3ed9b-a238-429e-9678-5adae28acafb/20240215_Acta_Acta%20ple_ACTA%20DEL%20PLE%202023-0007%20[ACTA%2029-12-2023]_APROV%2025012024.pdf"
 pagines: 10
 paraules: 2845

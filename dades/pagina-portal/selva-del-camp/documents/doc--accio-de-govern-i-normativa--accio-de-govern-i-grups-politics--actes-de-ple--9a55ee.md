@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2018/c7705fce-3ab0-4a12-a108-2e25bd0ecd39/Acta%20PLE%203-07-2018%20sessi%f3%20extraordin%e0ria.pdf"
-data: "2018"
+data: "2018-07-03"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2018/c7705fce-3ab0-4a12-a108-2e25bd0ecd39/Acta%20PLE%203-07-2018%20sessi%f3%20extraordin%e0ria.pdf"
 pagines: 6
 paraules: 2139

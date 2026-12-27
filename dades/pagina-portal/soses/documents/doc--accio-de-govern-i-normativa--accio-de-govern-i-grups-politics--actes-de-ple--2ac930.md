@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2020/dea955b1-1389-4ffa-985a-6ea771070dc6/3-2020-%20ORDINARI%209%20DE%20JULIOL.pdf"
-data: "2020"
+data: "2020-03-06"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2020/dea955b1-1389-4ffa-985a-6ea771070dc6/3-2020-%20ORDINARI%209%20DE%20JULIOL.pdf"
 pagines: 24
 paraules: 10656

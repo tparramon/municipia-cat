@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2016/ad762d34-b0f5-478c-8224-be0d59ca84c9/ACTA%2008_16%20PLE%20ORDINARI%2027102016.pdf"
-data: "2016"
+data: "2016-10-27"
 pdf: "https://media.seu-e.cat/acteca/825890004/2016/ad762d34-b0f5-478c-8224-be0d59ca84c9/ACTA%2008_16%20PLE%20ORDINARI%2027102016.pdf"
 pagines: 5
 paraules: 2357

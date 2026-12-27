@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08268"
 titol: "Fitxer PDF BAN"
 url: "https://www.cercs.cat/media/repository/documents_generics/EDI_BAN_AJUTS_FN_I_FM_2026_EXPDT.2026-1194_23092026%C2%A0-%C2%A0EDICTE__BAN__TD08-012_.pdf"
-data: "2026"
+data: "2026-09-23"
 pdf: "https://www.cercs.cat/media/repository/documents_generics/EDI_BAN_AJUTS_FN_I_FM_2026_EXPDT.2026-1194_23092026%C2%A0-%C2%A0EDICTE__BAN__TD08-012_.pdf"
 pagines: 1
 paraules: 408

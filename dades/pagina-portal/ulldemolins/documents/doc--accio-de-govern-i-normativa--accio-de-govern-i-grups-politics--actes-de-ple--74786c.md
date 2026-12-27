@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2021/24a32c9a-eea4-4a8f-a2b2-a6f8d145e68f/4-Ple%20ordinari%2006-05-2021.pdf"
-data: "2021"
+data: "2021-05-06"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2021/24a32c9a-eea4-4a8f-a2b2-a6f8d145e68f/4-Ple%20ordinari%2006-05-2021.pdf"
 pagines: 30
 paraules: 9847

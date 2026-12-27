@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08004"
 titol: "Conveni per l'execució de l'estratègia de mobilitat de la comarca d'Osona durant el període 2026-2032"
 url: "https://www.alpens.cat/media/repository/documents_oficials/convenis/CONV_CCO_ALPENS_MOBILITAT_12022026.pdf"
-data: "2026"
+data: "2026-02-12"
 pdf: "https://www.alpens.cat/media/repository/documents_oficials/convenis/CONV_CCO_ALPENS_MOBILITAT_12022026.pdf"
 pagines: 6
 paraules: 2472

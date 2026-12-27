@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2019/810ce8e6-09f3-4079-a728-5fd9dec308f5/4.%20APOR26032019_signada.pdf"
-data: "2019"
+data: "2019-03-26"
 pdf: "https://media.seu-e.cat/acteca/826130008/2019/810ce8e6-09f3-4079-a728-5fd9dec308f5/4.%20APOR26032019_signada.pdf"
 pagines: 32
 paraules: 1912

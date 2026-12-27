@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2017/eb5f4a12-77e8-4e8a-8c53-6724ee56c89d/Acta_2_Ple%20ordinari%2030-1-2017.pdf"
-data: "2017"
+data: "2017-01-30"
 pdf: "https://media.seu-e.cat/acteca/810690004/2017/eb5f4a12-77e8-4e8a-8c53-6724ee56c89d/Acta_2_Ple%20ordinari%2030-1-2017.pdf"
 pagines: 25
 paraules: 10707

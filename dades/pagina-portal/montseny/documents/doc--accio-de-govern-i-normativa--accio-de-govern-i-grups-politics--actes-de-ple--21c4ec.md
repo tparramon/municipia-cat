@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2012/c0558d3f-fdb8-4df1-8eea-190e8bd4a708/Acta%20Ple%2022-11-2012.doc"
-data: "2012"
+data: "2012-11-22"
 pdf: "https://media.seu-e.cat/acteca/813790004/2012/c0558d3f-fdb8-4df1-8eea-190e8bd4a708/Acta%20Ple%2022-11-2012.doc"
 pagines: 1
 paraules: 1872

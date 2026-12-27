@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08225"
 titol: "Document Word 02. Impost sobre activitats econòmiques"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/normativa_fiscal/2026/OF_02_IAE_23072025.doc"
-data: "2026"
+data: "2025-07-23"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/normativa_fiscal/2026/OF_02_IAE_23072025.doc"
 pagines: 1
 paraules: 4261

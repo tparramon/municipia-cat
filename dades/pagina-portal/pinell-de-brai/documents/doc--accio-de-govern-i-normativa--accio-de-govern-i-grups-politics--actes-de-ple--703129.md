@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2018/a49fe85c-56c7-427d-8b2d-3812c6dea09e/acta%20ple%2026-04-2018.doc"
-data: "2018"
+data: "2018-04-26"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2018/a49fe85c-56c7-427d-8b2d-3812c6dea09e/acta%20ple%2026-04-2018.doc"
 pagines: 1
 paraules: 7430

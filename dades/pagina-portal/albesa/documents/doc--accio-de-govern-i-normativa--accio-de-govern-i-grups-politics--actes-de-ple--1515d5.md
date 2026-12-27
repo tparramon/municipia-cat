@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2017/d8e01299-18dc-417a-9095-4b06ceacfa9d/06%20ACTA%20ORDINARIA%2023-10-17.pdf"
-data: "2023-10-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2017/d8e01299-18dc-417a-9095-4b06ceacfa9d/06%20ACTA%20ORDINARIA%2023-10-17.pdf"
 pagines: 27
 paraules: 14327

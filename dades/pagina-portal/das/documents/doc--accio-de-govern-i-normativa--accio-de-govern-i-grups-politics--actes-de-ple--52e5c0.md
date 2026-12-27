@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2011/61a7729d-2354-4d9a-92b0-c91ed07de826/ACTA%20PLE%20EXTRAORDINARI%20%2002112011.pdf"
-data: "2011"
+data: "2011-11-02"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2011/61a7729d-2354-4d9a-92b0-c91ed07de826/ACTA%20PLE%20EXTRAORDINARI%20%2002112011.pdf"
 pagines: 2
 paraules: 832

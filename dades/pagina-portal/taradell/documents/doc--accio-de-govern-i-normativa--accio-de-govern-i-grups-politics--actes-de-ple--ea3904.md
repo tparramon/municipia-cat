@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2021/0607914f-2924-4177-840e-75420bd849b4/Acta%2002%20Ple%2019-01-2021%20extraordinari.pdf"
-data: "2021"
+data: "2021-01-19"
 pdf: "https://media.seu-e.cat/acteca/827850006/2021/0607914f-2924-4177-840e-75420bd849b4/Acta%2002%20Ple%2019-01-2021%20extraordinari.pdf"
 pagines: 3
 paraules: 951

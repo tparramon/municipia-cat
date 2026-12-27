@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2010/ac925903-3d5e-426d-8845-4ce923421ec8/ACTA5-%2003-12-10.doc"
-data: "2003-12-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2010/ac925903-3d5e-426d-8845-4ce923421ec8/ACTA5-%2003-12-10.doc"
 pagines: 1
 paraules: 1172

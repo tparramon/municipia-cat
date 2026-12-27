@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Convocatòria ple extraordinari del 3 de novembre de 2026"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2026/convoc_ple_03112026.pdf"
-data: "2026"
+data: "2026-11-03"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2026/convoc_ple_03112026.pdf"
 pagines: 2
 paraules: 410

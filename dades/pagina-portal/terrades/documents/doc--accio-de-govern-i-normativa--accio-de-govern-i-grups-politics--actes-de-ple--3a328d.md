@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17196"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719620002/2023/1dc99049-374b-4e98-bbd3-5dd1f7aca63e/tmp5417202813199531854ESBORRANY_ACTA_PLE2023000011_17122023.docx.pdf"
-data: "2023"
+data: "2023-12-17"
 pdf: "https://media.seu-e.cat/acteca/1719620002/2023/1dc99049-374b-4e98-bbd3-5dd1f7aca63e/tmp5417202813199531854ESBORRANY_ACTA_PLE2023000011_17122023.docx.pdf"
 pagines: 20
 paraules: 10510

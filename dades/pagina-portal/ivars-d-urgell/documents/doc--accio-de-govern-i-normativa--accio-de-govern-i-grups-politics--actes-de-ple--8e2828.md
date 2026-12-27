@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25113"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511370005/2016/c6cf38e5-0f06-492c-8d95-ddfdf30fb9c5/ACTA%20signada%20%2031-3-2016.pdf"
-data: "2016"
+data: "2016-03-31"
 pdf: "https://media.seu-e.cat/acteca/2511370005/2016/c6cf38e5-0f06-492c-8d95-ddfdf30fb9c5/ACTA%20signada%20%2031-3-2016.pdf"
 pagines: 15
 paraules: 7721

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2020/8c696d64-5a2e-4ef1-8d40-2f97b7d64433/20201027_Acta_ACTA%20PLE%202020-0004%20[Acta%20Ple%20ordinari%20de%2024-9-2020].pdf"
-data: "2020"
+data: "2020-09-24"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2020/8c696d64-5a2e-4ef1-8d40-2f97b7d64433/20201027_Acta_ACTA%20PLE%202020-0004%20[Acta%20Ple%20ordinari%20de%2024-9-2020].pdf"
 pagines: 24
 paraules: 10794

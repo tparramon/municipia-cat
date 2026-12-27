@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301200000/2022/bcb118dd-b707-44fa-9236-88d990b29938/Acta%20Ple%202022-11-28.pdf"
-data: "2022"
+data: "2022-11-28"
 pdf: "https://media.seu-e.cat/acteca/4301200000/2022/bcb118dd-b707-44fa-9236-88d990b29938/Acta%20Ple%202022-11-28.pdf"
 pagines: 11
 paraules: 4353

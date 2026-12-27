@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2018/967d153d-47b6-41e6-a82b-42b90eed1c9c/ACTA_PLE%2002_18%20EXTRAORDI%2002052018.pdf"
-data: "2018"
+data: "2018-05-02"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2018/967d153d-47b6-41e6-a82b-42b90eed1c9c/ACTA_PLE%2002_18%20EXTRAORDI%2002052018.pdf"
 pagines: 20
 paraules: 1172

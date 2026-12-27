@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2020/002ddf98-3510-4edc-9929-e13c780c152a/ACTAPLE_13032020_Sig.pdf"
-data: "2020"
+data: "2020-03-13"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2020/002ddf98-3510-4edc-9929-e13c780c152a/ACTAPLE_13032020_Sig.pdf"
 pagines: 3
 paraules: 1112

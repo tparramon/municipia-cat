@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2019/31838d6f-5a3b-4d0b-a919-61f4ec078da5/Acta%20PLE%20Constituci%f3%20Nou%20Consistori%20data%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/817990004/2019/31838d6f-5a3b-4d0b-a919-61f4ec078da5/Acta%20PLE%20Constituci%f3%20Nou%20Consistori%20data%2015062019.pdf"
 pagines: 4
 paraules: 267

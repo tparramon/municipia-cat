@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25911"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591180001/2014/ca8d960f-f84d-451a-b2a1-3f2f5443f94b/ACTA%2025-6-2014.doc"
-data: "2014"
+data: "2014-06-25"
 pdf: "https://media.seu-e.cat/acteca/2591180001/2014/ca8d960f-f84d-451a-b2a1-3f2f5443f94b/ACTA%2025-6-2014.doc"
 pagines: 1
 paraules: 2413

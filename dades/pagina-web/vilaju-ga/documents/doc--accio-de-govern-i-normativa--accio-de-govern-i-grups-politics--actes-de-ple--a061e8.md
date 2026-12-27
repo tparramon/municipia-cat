@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Acta de la Sessió Ordinària (14 de març de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/1-acta-po-14-03-2019-1153837.pdf"
-data: "2019"
+data: "2019-03-14"
 pdf: "https://docs.hoobaweb.com/2063/1-acta-po-14-03-2019-1153837.pdf"
 pagines: 31
 paraules: 12184

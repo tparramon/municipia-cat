@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Acta de la Sessió Ordinària (5 d'octubre de 2020) (PDF)"
 url: "https://docs.hoobaweb.com/2063/acta-ple-ordinari-5-10-2020-1457629.pdf"
-data: "2020"
+data: "2020-10-05"
 pdf: "https://docs.hoobaweb.com/2063/acta-ple-ordinari-5-10-2020-1457629.pdf"
 pagines: 10
 paraules: 3953

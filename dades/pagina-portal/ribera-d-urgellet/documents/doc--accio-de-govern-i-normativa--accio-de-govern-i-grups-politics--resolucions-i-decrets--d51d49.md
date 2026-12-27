@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 109/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+109+LLIC+OBRES+ANTONI+GRIFELL+26092023.pdf/53e43ba4-80b8-4286-bbce-8e682a6dc8e4"
-data: "2023"
+data: "2023-09-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+109+LLIC+OBRES+ANTONI+GRIFELL+26092023.pdf/53e43ba4-80b8-4286-bbce-8e682a6dc8e4"
 pagines: 2
 paraules: 571

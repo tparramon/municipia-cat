@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25190"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2519020002/2021/a9544295-f432-42d7-a412-d0b6b316a916/ACTA%20PLE%2004%2021-10-2021%20extraordinaria.pdf"
-data: "2021"
+data: "2021-10-21"
 pdf: "https://media.seu-e.cat/acteca/2519020002/2021/a9544295-f432-42d7-a412-d0b6b316a916/ACTA%20PLE%2004%2021-10-2021%20extraordinaria.pdf"
 pagines: 2
 paraules: 710

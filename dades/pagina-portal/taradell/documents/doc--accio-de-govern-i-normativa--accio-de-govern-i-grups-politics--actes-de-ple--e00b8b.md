@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2010/65de5b16-fe9a-4f23-8302-8b9f04fc7f6c/Ple%2013%202010-12-02,%20desembre%20eacat.doc"
-data: "2010"
+data: "2010-12-02"
 pdf: "https://media.seu-e.cat/acteca/827850006/2010/65de5b16-fe9a-4f23-8302-8b9f04fc7f6c/Ple%2013%202010-12-02,%20desembre%20eacat.doc"
 pagines: 1
 paraules: 6057

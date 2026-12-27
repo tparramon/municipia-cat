@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814450006/2016/39d0ec43-6d32-4e56-b088-7b6ca01074ab/ACTA%20%20PLE%20EXTRAORDINARI%2028-11-2016%20anonimitzada.doc"
-data: "2016"
+data: "2016-11-28"
 pdf: "https://media.seu-e.cat/acteca/814450006/2016/39d0ec43-6d32-4e56-b088-7b6ca01074ab/ACTA%20%20PLE%20EXTRAORDINARI%2028-11-2016%20anonimitzada.doc"
 pagines: 1
 paraules: 3060

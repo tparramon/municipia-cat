@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2022/fbbd35db-b4a6-4dff-a8c7-d96f4bd7c6e4/8.ACTA%20PLE%2019-10-22%20extraordinari.pdf"
-data: "2019-10-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2022/fbbd35db-b4a6-4dff-a8c7-d96f4bd7c6e4/8.ACTA%20PLE%2019-10-22%20extraordinari.pdf"
 pagines: 16
 paraules: 5690

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08195"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819570005/2021/b16de7d2-63cd-4f07-8dee-78b67a279c66/Acta%20Ple%2001-2021_20-01-2021_firmada.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/819570005/2021/b16de7d2-63cd-4f07-8dee-78b67a279c66/Acta%20Ple%2001-2021_20-01-2021_firmada.pdf"
 pagines: 3
 paraules: 1235

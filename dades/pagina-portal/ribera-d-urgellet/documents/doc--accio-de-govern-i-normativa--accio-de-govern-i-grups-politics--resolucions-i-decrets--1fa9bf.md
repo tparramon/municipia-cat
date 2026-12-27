@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 124/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+124+INICI+EXPEDIENT+08082024.pdf/949306fc-78f4-4fa0-9726-5ef2a7e73eaa"
-data: "2024"
+data: "2024-08-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+124+INICI+EXPEDIENT+08082024.pdf/949306fc-78f4-4fa0-9726-5ef2a7e73eaa"
 pagines: 2
 paraules: 316

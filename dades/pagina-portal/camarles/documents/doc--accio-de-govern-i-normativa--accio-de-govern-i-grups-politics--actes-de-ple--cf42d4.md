@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390390004/2021/2a3079d4-7cc6-493b-b127-e450b6da75c7/10-Ple%2005-10-2021.pdf"
-data: "2021"
+data: "2021-10-05"
 pdf: "https://media.seu-e.cat/acteca/4390390004/2021/2a3079d4-7cc6-493b-b127-e450b6da75c7/10-Ple%2005-10-2021.pdf"
 pagines: 14
 paraules: 6276

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 5/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+5+BAIXES+PADRO+18012022.pdf/d9780052-0fdc-4d26-ae1c-cf9882c25e77"
-data: "2022"
+data: "2022-01-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+5+BAIXES+PADRO+18012022.pdf/d9780052-0fdc-4d26-ae1c-cf9882c25e77"
 pagines: 1
 paraules: 189

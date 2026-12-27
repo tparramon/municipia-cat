@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2021/7e04f26e-7c24-4184-9f75-445177a86f1f/ACTA%20PLE%2029112022.pdf"
-data: "2021"
+data: "2022-11-29"
 pdf: "https://media.seu-e.cat/acteca/823310007/2021/7e04f26e-7c24-4184-9f75-445177a86f1f/ACTA%20PLE%2029112022.pdf"
 pagines: 10
 paraules: 3797

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507720002/2026/4e1c073b-d08b-4a23-9af2-008fdbfbf9d8/ACTA16112026.pdf"
-data: "2026"
+data: "2026-11-16"
 pdf: "https://media.seu-e.cat/acteca/2507720002/2026/4e1c073b-d08b-4a23-9af2-008fdbfbf9d8/ACTA16112026.pdf"
 pagines: 6
 paraules: 1916

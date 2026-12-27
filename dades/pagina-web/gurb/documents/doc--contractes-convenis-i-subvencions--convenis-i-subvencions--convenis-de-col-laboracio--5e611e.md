@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08100"
 titol: "Conveni signat"
 url: "https://www.gurb.cat/media/repository/documents_oficials/CONVENIS/2025/29_CONVENI_GESCEM_2024_12072024.pdf"
-data: "2025"
+data: "2024-07-12"
 pdf: "https://www.gurb.cat/media/repository/documents_oficials/CONVENIS/2025/29_CONVENI_GESCEM_2024_12072024.pdf"
 pagines: 9
 paraules: 3977

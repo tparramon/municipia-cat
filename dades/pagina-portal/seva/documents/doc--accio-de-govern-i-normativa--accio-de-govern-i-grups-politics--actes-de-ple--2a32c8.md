@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08269"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826900000/2020/700731bb-442d-4c26-aea0-83d69e6752a1/01%2022012020%20SIGNADA.pdf"
-data: "2020"
+data: "2020-01-22"
 pdf: "https://media.seu-e.cat/acteca/826900000/2020/700731bb-442d-4c26-aea0-83d69e6752a1/01%2022012020%20SIGNADA.pdf"
 pagines: 57
 paraules: 4104

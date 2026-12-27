@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 66/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+66+CONNEXIONS+ECOGES+LLOC+14A%2C3R1A+11042024.pdf/9190acf2-c3ae-44be-8232-bb8b6ca0d130"
-data: "2024"
+data: "2024-04-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+66+CONNEXIONS+ECOGES+LLOC+14A%2C3R1A+11042024.pdf/9190acf2-c3ae-44be-8232-bb8b6ca0d130"
 pagines: 2
 paraules: 370

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2023/0fd5323c-e04b-4218-a993-fae35e7fb3e7/2023-06-14_Acta%20de%20la%20sessi%f3%20del%20Ple_8-2023.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/828300000/2023/0fd5323c-e04b-4218-a993-fae35e7fb3e7/2023-06-14_Acta%20de%20la%20sessi%f3%20del%20Ple_8-2023.pdf"
 pagines: 2
 paraules: 576

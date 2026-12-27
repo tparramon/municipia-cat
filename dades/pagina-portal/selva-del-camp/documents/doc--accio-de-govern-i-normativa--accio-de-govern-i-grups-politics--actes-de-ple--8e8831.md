@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2020/e0271b1c-e322-46cd-a39c-8fa28e515bb6/Acta%20sessi%f3%202020-07-04_%20ok.pdf"
-data: "2020"
+data: "2020-07-04"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2020/e0271b1c-e322-46cd-a39c-8fa28e515bb6/Acta%20sessi%f3%202020-07-04_%20ok.pdf"
 pagines: 15
 paraules: 6200

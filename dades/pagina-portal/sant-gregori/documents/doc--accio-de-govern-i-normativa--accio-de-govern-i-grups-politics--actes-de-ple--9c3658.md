@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2022/c5979436-8c9e-43c2-a794-d7f7c9a5c648/07-PLE%2020-10-2022%20ACTA_signada.pdf"
-data: "2022"
+data: "2022-10-20"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2022/c5979436-8c9e-43c2-a794-d7f7c9a5c648/07-PLE%2020-10-2022%20ACTA_signada.pdf"
 pagines: 5
 paraules: 245

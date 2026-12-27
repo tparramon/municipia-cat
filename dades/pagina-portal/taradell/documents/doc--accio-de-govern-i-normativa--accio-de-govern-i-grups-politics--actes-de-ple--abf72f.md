@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2017/cddaf91c-8a93-41e8-9cc2-b032e2d73ecf/Ple%2003%202017-03-02.pdf"
-data: "2017"
+data: "2017-03-02"
 pdf: "https://media.seu-e.cat/acteca/827850006/2017/cddaf91c-8a93-41e8-9cc2-b032e2d73ecf/Ple%2003%202017-03-02.pdf"
 pagines: 7
 paraules: 3331

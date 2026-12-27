@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17234"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723480001/2023/74a8ccaa-ad33-410d-99ee-e4edc95ad5e1/ACTA%20PLE%20EXTRAORDINARI%20BIURE%2026062023.pdf"
-data: "2023"
+data: "2023-06-26"
 pdf: "https://media.seu-e.cat/acteca/1723480001/2023/74a8ccaa-ad33-410d-99ee-e4edc95ad5e1/ACTA%20PLE%20EXTRAORDINARI%20BIURE%2026062023.pdf"
 pagines: 16
 paraules: 1802

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25172"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2517280001/2010/3b4ceb4d-a722-4f86-ab04-5f93b444a868/PleExtraordinari23122010.pdf"
-data: "2010"
+data: "2010-12-23"
 pdf: "https://media.seu-e.cat/acteca/2517280001/2010/3b4ceb4d-a722-4f86-ab04-5f93b444a868/PleExtraordinari23122010.pdf"
 pagines: 8
 paraules: 3229

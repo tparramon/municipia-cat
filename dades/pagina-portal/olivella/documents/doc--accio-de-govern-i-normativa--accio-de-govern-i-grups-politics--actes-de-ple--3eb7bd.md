@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2014/77e5d470-2549-4663-a16f-3feda64954e6/ACTA%20PLE%20EXT%2018-12-2014%20signada.pdf"
-data: "2014"
+data: "2014-12-18"
 pdf: "https://media.seu-e.cat/acteca/814830008/2014/77e5d470-2549-4663-a16f-3feda64954e6/ACTA%20PLE%20EXT%2018-12-2014%20signada.pdf"
 pagines: 28
 paraules: 15943

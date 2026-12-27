@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2021/44ec57b2-4209-49f1-8a12-e9da8ee1debf/ACTA%20PLE%2005%2019-05-2021_maig_extraordinariaOK.pdf"
-data: "2021"
+data: "2021-05-19"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2021/44ec57b2-4209-49f1-8a12-e9da8ee1debf/ACTA%20PLE%2005%2019-05-2021_maig_extraordinariaOK.pdf"
 pagines: 7
 paraules: 3177

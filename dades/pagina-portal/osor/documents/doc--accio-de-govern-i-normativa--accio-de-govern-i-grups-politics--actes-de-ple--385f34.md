@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2023/63954d3b-1941-40f9-97a7-08fed90da4cc/Acta%2006-2023%2017-06-2023%20constitucio%20ajuntament.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2023/63954d3b-1941-40f9-97a7-08fed90da4cc/Acta%2006-2023%2017-06-2023%20constitucio%20ajuntament.pdf"
 pagines: 7
 paraules: 2345

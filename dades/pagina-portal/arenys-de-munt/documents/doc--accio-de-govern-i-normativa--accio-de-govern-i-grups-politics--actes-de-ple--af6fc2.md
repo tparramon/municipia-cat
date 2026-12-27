@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2022/b0e490ca-b00c-44f9-b47a-d46e1ca07cc7/10%20Ple%2020-10-2022.pdf"
-data: "2022"
+data: "2022-10-20"
 pdf: "https://media.seu-e.cat/acteca/800760009/2022/b0e490ca-b00c-44f9-b47a-d46e1ca07cc7/10%20Ple%2020-10-2022.pdf"
 pagines: 111
 paraules: 42778

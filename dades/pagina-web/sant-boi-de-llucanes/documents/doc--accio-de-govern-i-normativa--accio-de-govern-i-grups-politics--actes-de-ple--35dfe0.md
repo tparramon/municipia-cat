@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Decret d'alcaldia d'endarreriment del Ple del mes de setembre"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_07/DEC_ALC_2023105_ENDARRERIMENT_PLE_SETEMBRE_2023_16082023.pdf"
-data: "2023"
+data: "2023-08-16"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_07/DEC_ALC_2023105_ENDARRERIMENT_PLE_SETEMBRE_2023_16082023.pdf"
 pagines: 1
 paraules: 272

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 1/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+1+LLIC+OBRES+CARMEN+GRAU+09012023.pdf/6df1b392-7ba9-43d3-9027-0071f2f45bbf"
-data: "2023"
+data: "2023-01-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+1+LLIC+OBRES+CARMEN+GRAU+09012023.pdf/6df1b392-7ba9-43d3-9027-0071f2f45bbf"
 pagines: 2
 paraules: 556

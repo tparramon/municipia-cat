@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702800000/2019/f40d6b40-8a5c-4b20-83de-356c6b1783d7/ACTA12062019.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/1702800000/2019/f40d6b40-8a5c-4b20-83de-356c6b1783d7/ACTA12062019.pdf"
 pagines: 2
 paraules: 225

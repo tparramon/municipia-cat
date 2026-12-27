@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2023/8f01abb7-89b2-4d66-9e77-0b1fa3b02fbe/ACTA_PLE_2023_9_Extraordinari%20i%20urgent%2028-06-2023_19h_sig.pdf"
-data: "2023"
+data: "2023-06-28"
 pdf: "https://media.seu-e.cat/acteca/817860009/2023/8f01abb7-89b2-4d66-9e77-0b1fa3b02fbe/ACTA_PLE_2023_9_Extraordinari%20i%20urgent%2028-06-2023_19h_sig.pdf"
 pagines: 2
 paraules: 315

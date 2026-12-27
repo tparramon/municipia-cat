@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703720002/2015/d3159b4d-a457-42a4-b265-3ed6bdaa6843/Acta%201%20Ple%2023-1-2015%20esborrany.docx"
-data: "2015"
+data: "2015-01-23"
 pdf: "https://media.seu-e.cat/acteca/1703720002/2015/d3159b4d-a457-42a4-b265-3ed6bdaa6843/Acta%201%20Ple%2023-1-2015%20esborrany.docx"
 pagines: 1
 paraules: 862

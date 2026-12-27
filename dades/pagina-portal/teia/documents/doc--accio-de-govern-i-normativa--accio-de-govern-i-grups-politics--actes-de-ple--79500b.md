@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08281"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828190004/2013/7b9d802f-504b-4a60-a1df-ebc3d10bcd47/1-PLE%202013-01-24%20Ordinari.pdf"
-data: "2013"
+data: "2013-01-24"
 pdf: "https://media.seu-e.cat/acteca/828190004/2013/7b9d802f-504b-4a60-a1df-ebc3d10bcd47/1-PLE%202013-01-24%20Ordinari.pdf"
 pagines: 39
 paraules: 19959

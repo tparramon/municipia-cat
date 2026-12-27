@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08201"
 titol: "Document Word O41_PRESTACIO_PATRIMONIAL_NO_TRIBUTARIA_SERVEI_AIGUA"
 url: "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_41_PRESTACIO_PATRIMONIAL_NO_TRIBUTARIA_AIGUA_21032024.doc"
-data: "2024"
+data: "2024-03-21"
 pdf: "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_41_PRESTACIO_PATRIMONIAL_NO_TRIBUTARIA_AIGUA_21032024.doc"
 pagines: 1
 paraules: 868

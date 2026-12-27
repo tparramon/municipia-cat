@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308590004/2010/837c394e-3f4b-4926-a60a-d0cb3a55c263/extraordinaria%2010-11-2010.doc"
-data: "2010"
+data: "2010-11-10"
 pdf: "https://media.seu-e.cat/acteca/4308590004/2010/837c394e-3f4b-4926-a60a-d0cb3a55c263/extraordinaria%2010-11-2010.doc"
 pagines: 1
 paraules: 14339

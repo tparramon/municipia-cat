@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08267"
 titol: "Reglament"
 url: "https://www.sentmenat.cat/media/repository/Repositori_hemeroteca/2015-ordenances-i-reglaments/0004-reglaments/2704151237_2015-03-24reglamentdeparticipaciasciutadana.pdf"
-data: "2015"
+data: "2015-03-24"
 pdf: "https://www.sentmenat.cat/media/repository/Repositori_hemeroteca/2015-ordenances-i-reglaments/0004-reglaments/2704151237_2015-03-24reglamentdeparticipaciasciutadana.pdf"
 pagines: 11
 paraules: 6430

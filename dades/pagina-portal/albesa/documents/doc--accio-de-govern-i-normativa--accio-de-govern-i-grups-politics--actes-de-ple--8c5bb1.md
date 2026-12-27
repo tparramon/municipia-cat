@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2020/26b01ad3-122b-46c2-b857-dc00e7ed4a72/01%20ACTA%20PLE%2027-01-2020%20ORDINARIA.pdf"
-data: "2020"
+data: "2020-01-27"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2020/26b01ad3-122b-46c2-b857-dc00e7ed4a72/01%20ACTA%20PLE%2027-01-2020%20ORDINARIA.pdf"
 pagines: 12
 paraules: 6139

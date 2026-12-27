@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2021/60ffa5a5-899b-4855-a0ed-4a0e30ab8b87/ACTA%20PLE%20SE%20ABRIL%2026042021.pdf"
-data: "2021"
+data: "2021-04-26"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2021/60ffa5a5-899b-4855-a0ed-4a0e30ab8b87/ACTA%20PLE%20SE%20ABRIL%2026042021.pdf"
 pagines: 7
 paraules: 2736

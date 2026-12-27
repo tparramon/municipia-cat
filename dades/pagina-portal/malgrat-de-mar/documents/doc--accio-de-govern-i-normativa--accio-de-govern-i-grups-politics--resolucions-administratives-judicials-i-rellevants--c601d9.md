@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08110"
 titol: "Document"
 url: "https://seu-e.cat/documents/804755/20288420/10_Interlocut%C3%B2ria+1278-2025+de+18-11-2025_PERA+FINTAX.pdf/cfd92006-26ba-4dea-a7c5-5fc3a5f0ca21"
-data: "2025"
+data: "2025-11-18"
 pdf: "https://seu-e.cat/documents/804755/20288420/10_Interlocut%C3%B2ria+1278-2025+de+18-11-2025_PERA+FINTAX.pdf/cfd92006-26ba-4dea-a7c5-5fc3a5f0ca21"
 pagines: 5
 paraules: 1796

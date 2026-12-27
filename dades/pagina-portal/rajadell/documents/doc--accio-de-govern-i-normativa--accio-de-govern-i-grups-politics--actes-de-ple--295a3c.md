@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2021/1b552528-e05b-4a11-a6de-8d4e18e57e79/ACTA_PLE_2021_9_Extraordinari%20Urgent%2027-10-2021.pdf"
-data: "2021"
+data: "2021-10-27"
 pdf: "https://media.seu-e.cat/acteca/817860009/2021/1b552528-e05b-4a11-a6de-8d4e18e57e79/ACTA_PLE_2021_9_Extraordinari%20Urgent%2027-10-2021.pdf"
 pagines: 3
 paraules: 866

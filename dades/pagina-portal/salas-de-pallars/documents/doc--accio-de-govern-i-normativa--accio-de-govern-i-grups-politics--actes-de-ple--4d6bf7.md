@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25190"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2519020002/2021/6e34747d-7b88-4249-a034-c4ac017d7e5d/ACTA%20PLE%2003%2030-07-2021%20extraordinaria.pdf"
-data: "2021"
+data: "2021-07-30"
 pdf: "https://media.seu-e.cat/acteca/2519020002/2021/6e34747d-7b88-4249-a034-c4ac017d7e5d/ACTA%20PLE%2003%2030-07-2021%20extraordinaria.pdf"
 pagines: 19
 paraules: 8579

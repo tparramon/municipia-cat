@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523980001/2019/eda4dd9c-6f64-49a7-aea3-32cfcae3ccb0/3-ACTA%20PLE%20%2001-04-2019.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/2523980001/2019/eda4dd9c-6f64-49a7-aea3-32cfcae3ccb0/3-ACTA%20PLE%20%2001-04-2019.pdf"
 pagines: 3
 paraules: 1004

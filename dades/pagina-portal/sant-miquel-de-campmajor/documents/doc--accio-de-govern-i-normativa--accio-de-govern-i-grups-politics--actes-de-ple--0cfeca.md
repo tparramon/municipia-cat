@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2019/958d1019-0184-4d76-9a55-e743e05f6ebb/ACTA%20SESSI%d3%20CONSTITUCI%d3%20AJUNTAMENT%2015-06-2019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2019/958d1019-0184-4d76-9a55-e743e05f6ebb/ACTA%20SESSI%d3%20CONSTITUCI%d3%20AJUNTAMENT%2015-06-2019.pdf"
 pagines: 9
 paraules: 595

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43102"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310210007/2024/2eac9cb5-5462-4261-840f-c86685dec869/21.%20PLE%20EXTRAORDINARI%20I%20URGENT%2004-12-24.pdf"
-data: "2004-12-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/4310210007/2024/2eac9cb5-5462-4261-840f-c86685dec869/21.%20PLE%20EXTRAORDINARI%20I%20URGENT%2004-12-24.pdf"
 pagines: 11
 paraules: 4346

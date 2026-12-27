@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17200"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720010007/2022/79c508aa-189d-4051-8df2-320969303bb0/ACTA%20PLE%2023032022%20SENSE%20SIGNAT.pdf"
-data: "2022"
+data: "2022-03-23"
 pdf: "https://media.seu-e.cat/acteca/1720010007/2022/79c508aa-189d-4051-8df2-320969303bb0/ACTA%20PLE%2023032022%20SENSE%20SIGNAT.pdf"
 pagines: 43
 paraules: 10298

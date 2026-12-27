@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2019/6f738ec2-28b9-40e4-b701-7d962e264fd0/12-Acta%20n%BA%2012%20-%20Ple%2024-10-2019.pdf"
-data: "2019"
+data: "2019-10-24"
 pdf: "https://media.seu-e.cat/acteca/804620002/2019/6f738ec2-28b9-40e4-b701-7d962e264fd0/12-Acta%20n%BA%2012%20-%20Ple%2024-10-2019.pdf"
 pagines: 118
 paraules: 48835

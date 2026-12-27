@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2019/13562a4a-23c7-4933-a5e4-1556558b07ca/ACTA%207%20PLE%2025-06-2019.pdf"
-data: "2019"
+data: "2019-06-25"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2019/13562a4a-23c7-4933-a5e4-1556558b07ca/ACTA%207%20PLE%2025-06-2019.pdf"
 pagines: 9
 paraules: 354

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710300000/2022/57da230a-2d89-4d96-be8a-f7e6b197d99f/ACTA_PLE_EXTRAORDINARI_PLE2022000013_09112022.pdf"
-data: "2022"
+data: "2022-11-09"
 pdf: "https://media.seu-e.cat/acteca/1710300000/2022/57da230a-2d89-4d96-be8a-f7e6b197d99f/ACTA_PLE_EXTRAORDINARI_PLE2022000013_09112022.pdf"
 pagines: 17
 paraules: 5848

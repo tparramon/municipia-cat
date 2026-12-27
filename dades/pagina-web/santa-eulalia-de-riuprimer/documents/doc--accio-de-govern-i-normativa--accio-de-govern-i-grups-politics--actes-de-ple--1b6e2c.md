@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple extraordinari 12 de juny de 2019"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2019/acta_ple_extraordinari_12-06-2019.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2019/acta_ple_extraordinari_12-06-2019.pdf"
 pagines: 2
 paraules: 530

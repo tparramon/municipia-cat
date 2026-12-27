@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "Ple 21 de setembre de 2021 - Extraordinari"
 url: "https://www.perafita.cat/media/repository/Scan_2021-09-17-081832903.pdf"
-data: "2021"
+data: "2021-09-17"
 pdf: "https://www.perafita.cat/media/repository/Scan_2021-09-17-081832903.pdf"
 pagines: 1
 paraules: 282

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2018/6518cf6a-469c-46d8-8f4f-116c1ea4b526/ACTA%2025-06-18.pdf"
-data: "2025-06-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/825360009/2018/6518cf6a-469c-46d8-8f4f-116c1ea4b526/ACTA%2025-06-18.pdf"
 pagines: 6
 paraules: 1965

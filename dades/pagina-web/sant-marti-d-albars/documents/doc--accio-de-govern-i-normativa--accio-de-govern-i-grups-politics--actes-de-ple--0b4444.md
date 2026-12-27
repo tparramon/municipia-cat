@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 27 de setembre de 2023"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2023/8_2023_29112023/DEC_CONVOCATORIA_PLE_27092023_22092023.pdf"
-data: "2023"
+data: "2023-11-29"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2023/8_2023_29112023/DEC_CONVOCATORIA_PLE_27092023_22092023.pdf"
 pagines: 1
 paraules: 356

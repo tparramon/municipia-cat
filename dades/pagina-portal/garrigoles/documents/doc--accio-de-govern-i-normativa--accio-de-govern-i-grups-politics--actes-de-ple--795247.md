@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707670005/2019/615ffee6-1ab5-4570-b9f4-95bbbddbd6b4/Acta%20Ple%2001-08-2019.pdf"
-data: "2019"
+data: "2019-08-01"
 pdf: "https://media.seu-e.cat/acteca/1707670005/2019/615ffee6-1ab5-4570-b9f4-95bbbddbd6b4/Acta%20Ple%2001-08-2019.pdf"
 pagines: 11
 paraules: 4142

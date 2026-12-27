@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2023/b90681a3-7b00-4bc7-a2e7-708727d5c2ff/ACTA_PLE_2023_7_DEL%20DIA%2015%20DE%20JUNY%20A%20LES%2021%2015%20H._15062023.pdf"
-data: "2023"
+data: "2023-06-15"
 pdf: "https://media.seu-e.cat/acteca/800230008/2023/b90681a3-7b00-4bc7-a2e7-708727d5c2ff/ACTA_PLE_2023_7_DEL%20DIA%2015%20DE%20JUNY%20A%20LES%2021%2015%20H._15062023.pdf"
 pagines: 1
 paraules: 166

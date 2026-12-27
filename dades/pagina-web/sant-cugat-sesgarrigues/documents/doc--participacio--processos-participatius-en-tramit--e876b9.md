@@ -6,7 +6,7 @@ seccio: "participacio/processos-participatius-en-tramit"
 municipi: "08206"
 titol: "Acta sessió octubre 2022"
 url: "https://www.santcugatsesgarrigues.cat/media/repository/Consell_infants/Curs_2022_-_2023/ACTA_RESUM_SESSIO_OCTUBRE_04112022.pdf"
-data: "2022"
+data: "2022-11-04"
 pdf: "https://www.santcugatsesgarrigues.cat/media/repository/Consell_infants/Curs_2022_-_2023/ACTA_RESUM_SESSIO_OCTUBRE_04112022.pdf"
 pagines: 7
 paraules: 1500

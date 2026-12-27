@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "08166"
 titol: "Acta tribunal qualificador resultats finals"
 url: "https://www.poblalillet.cat/media/repository/documents/ajuntament/oferta_publica_d_ocupacio/secretat_intervencio_gener_2024/Acta_tribunal_qualificador_03-04-2024.pdf"
-data: "2024"
+data: "2024-04-03"
 pdf: "https://www.poblalillet.cat/media/repository/documents/ajuntament/oferta_publica_d_ocupacio/secretat_intervencio_gener_2024/Acta_tribunal_qualificador_03-04-2024.pdf"
 pagines: 3
 paraules: 495

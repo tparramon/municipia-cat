@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 130/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+130+LLIC+SEGREGA+I+AGRUPA+YOLANDA+RUBIO+09092024.pdf/9eb1ca17-643e-42da-a8ec-8aabd6cea829"
-data: "2024"
+data: "2024-09-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+130+LLIC+SEGREGA+I+AGRUPA+YOLANDA+RUBIO+09092024.pdf/9eb1ca17-643e-42da-a8ec-8aabd6cea829"
 pagines: 6
 paraules: 1049

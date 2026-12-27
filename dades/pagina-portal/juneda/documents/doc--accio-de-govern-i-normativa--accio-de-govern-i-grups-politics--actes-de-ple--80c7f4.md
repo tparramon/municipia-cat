@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2020/27b42542-2356-47e8-8f57-1ccb17eac4c4/20201113_Acta_ACTA%20PLE%202020-0005%20[Acta%20extraordin%e0ria%20de%20Ple%20de%206-11-2020].pdf"
-data: "2020"
+data: "2020-11-06"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2020/27b42542-2356-47e8-8f57-1ccb17eac4c4/20201113_Acta_ACTA%20PLE%202020-0005%20[Acta%20extraordin%e0ria%20de%20Ple%20de%206-11-2020].pdf"
 pagines: 17
 paraules: 6757

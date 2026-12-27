@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 126/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+126+LLIC+OBRES+THAIS+PALLARES+05102026.pdf/5bb8c351-a9e7-4499-ba7c-2bccaa20fb39"
-data: "2026"
+data: "2026-10-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+126+LLIC+OBRES+THAIS+PALLARES+05102026.pdf/5bb8c351-a9e7-4499-ba7c-2bccaa20fb39"
 pagines: 6
 paraules: 1511

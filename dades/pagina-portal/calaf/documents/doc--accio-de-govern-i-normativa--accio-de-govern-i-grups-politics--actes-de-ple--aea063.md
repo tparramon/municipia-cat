@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2011/eecd5e21-f5eb-4e68-a08a-a65068e668cc/Acta%20Ple%20Extraord.Sintetizad.%2026-04-11%20.doc"
-data: "2026-04-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/803120002/2011/eecd5e21-f5eb-4e68-a08a-a65068e668cc/Acta%20Ple%20Extraord.Sintetizad.%2026-04-11%20.doc"
 pagines: 1
 paraules: 6380

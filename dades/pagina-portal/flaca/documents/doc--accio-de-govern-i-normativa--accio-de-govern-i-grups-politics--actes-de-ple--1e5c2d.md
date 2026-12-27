@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2018/423eda39-1fee-4490-8cc5-d797a78e2849/09%20PLE%20EXTRAORDINARI%2018-12-2018.pdf"
-data: "2018"
+data: "2018-12-18"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2018/423eda39-1fee-4490-8cc5-d797a78e2849/09%20PLE%20EXTRAORDINARI%2018-12-2018.pdf"
 pagines: 4
 paraules: 1231

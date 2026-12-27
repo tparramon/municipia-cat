@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17024"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702420002/2017/c2baa52f-c1dd-4264-a988-e6a9ecdb38da/6-2017%20ACTA%20PLE%20ORDINARI%20DE%2025092017.pdf"
-data: "2017"
+data: "2017-09-25"
 pdf: "https://media.seu-e.cat/acteca/1702420002/2017/c2baa52f-c1dd-4264-a988-e6a9ecdb38da/6-2017%20ACTA%20PLE%20ORDINARI%20DE%2025092017.pdf"
 pagines: 29
 paraules: 957

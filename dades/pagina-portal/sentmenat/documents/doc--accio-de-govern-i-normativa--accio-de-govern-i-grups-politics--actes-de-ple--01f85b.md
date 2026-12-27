@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2014/0e3ad896-0c79-47ca-9e35-4af9abd01912/ACTA%20PLE%2024-04-14.pdf"
-data: "2024-04-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/826710007/2014/0e3ad896-0c79-47ca-9e35-4af9abd01912/ACTA%20PLE%2024-04-14.pdf"
 pagines: 27
 paraules: 14141

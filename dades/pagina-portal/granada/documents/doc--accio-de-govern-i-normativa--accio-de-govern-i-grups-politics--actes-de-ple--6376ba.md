@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2023/6e1bd47d-f607-4816-bfcd-13eedf04e74c/ACTA%20PLE%20EXTRAORDINARI%20NUM%207%204-7-2023%20CARTIPAS.pdf"
-data: "2023"
+data: "2023-07-04"
 pdf: "https://media.seu-e.cat/acteca/809450006/2023/6e1bd47d-f607-4816-bfcd-13eedf04e74c/ACTA%20PLE%20EXTRAORDINARI%20NUM%207%204-7-2023%20CARTIPAS.pdf"
 pagines: 14
 paraules: 5571

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 45/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+45+APROVA+PROJECTE+DIPOSIT+TORA+20052025.pdf/489db3a1-a357-4c40-ba5e-82c34893012f"
-data: "2025"
+data: "2025-05-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+45+APROVA+PROJECTE+DIPOSIT+TORA+20052025.pdf/489db3a1-a357-4c40-ba5e-82c34893012f"
 pagines: 2
 paraules: 279

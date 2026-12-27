@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08285"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828580001/2025/69881b3a-8aa7-4b66-aca5-468a56e7e665/X2025002160%20PLE%20DEL%20DIA%2031032025%20ANONI.pdf"
-data: "2025"
+data: "2025-03-31"
 pdf: "https://media.seu-e.cat/acteca/828580001/2025/69881b3a-8aa7-4b66-aca5-468a56e7e665/X2025002160%20PLE%20DEL%20DIA%2031032025%20ANONI.pdf"
 pagines: 64
 paraules: 22638

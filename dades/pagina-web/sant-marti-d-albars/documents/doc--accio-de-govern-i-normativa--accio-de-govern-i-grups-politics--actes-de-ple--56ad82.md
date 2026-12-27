@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 17 de juny de 2023"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2023/6_2023_17062023/DEC_CONVOC_PLE_CONSTITUCIO_17062023_14062023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2023/6_2023_17062023/DEC_CONVOC_PLE_CONSTITUCIO_17062023_14062023.pdf"
 pagines: 1
 paraules: 244

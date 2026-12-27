@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 32/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+32+CANVI+ORIENTACI%C3%93+10032026.pdf/519cffe4-8a11-4b01-b00d-5d7cd31451fe"
-data: "2026"
+data: "2026-03-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+32+CANVI+ORIENTACI%C3%93+10032026.pdf/519cffe4-8a11-4b01-b00d-5d7cd31451fe"
 pagines: 3
 paraules: 675

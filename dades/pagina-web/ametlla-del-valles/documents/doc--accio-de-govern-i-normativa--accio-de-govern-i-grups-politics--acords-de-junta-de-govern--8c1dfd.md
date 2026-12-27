@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 18 de gener de 2021"
 url: "https://www.ametlla.cat/media/repository/jgl/2021/GENER/JGL_18012021.pdf"
-data: "2021"
+data: "2021-01-18"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2021/GENER/JGL_18012021.pdf"
 pagines: 1
 paraules: 375

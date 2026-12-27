@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2018/3a048038-97d6-4949-9ff5-ba04a9f1591c/ACTA%20PLE%20EXTRAORDINARI%2016112018%20SIGNADA.pdf"
-data: "2018"
+data: "2018-11-16"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2018/3a048038-97d6-4949-9ff5-ba04a9f1591c/ACTA%20PLE%20EXTRAORDINARI%2016112018%20SIGNADA.pdf"
 pagines: 28
 paraules: 12563

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711940003/2018/a4222638-0959-4303-aade-77cf94d0a5a4/ACTA_PLE_25012018.pdf"
-data: "2018"
+data: "2018-01-25"
 pdf: "https://media.seu-e.cat/acteca/1711940003/2018/a4222638-0959-4303-aade-77cf94d0a5a4/ACTA_PLE_25012018.pdf"
 pagines: 47
 paraules: 16876

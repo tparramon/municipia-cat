@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08275"
 titol: "Declaració de béns i patrimoni dels regidors (Novembre 2026) Ajuntament de Tavèrnoles"
 url: "https://www.tavernoles.cat/media/repository/informacio-oficial/DECLARA_BENS_26112026.pdf"
-data: "2026"
+data: "2026-11-26"
 pdf: "https://www.tavernoles.cat/media/repository/informacio-oficial/DECLARA_BENS_26112026.pdf"
 pagines: 1
 paraules: 357

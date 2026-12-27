@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2021/a615bf2c-42ed-4b10-bc8e-c17bc648fe9d/ACTA%20PLE%2010%20DEL%2027072021.pdf"
-data: "2021"
+data: "2021-07-27"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2021/a615bf2c-42ed-4b10-bc8e-c17bc648fe9d/ACTA%20PLE%2010%20DEL%2027072021.pdf"
 pagines: 10
 paraules: 3762

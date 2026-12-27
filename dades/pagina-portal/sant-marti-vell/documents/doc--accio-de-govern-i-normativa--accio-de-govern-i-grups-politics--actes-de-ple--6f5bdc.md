@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2015/2b2db904-1f30-4f48-aa63-f2f468982232/2.-ACTA%20ple%20extraordinari%2027-04-15.pdf"
-data: "2027-04-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2015/2b2db904-1f30-4f48-aa63-f2f468982232/2.-ACTA%20ple%20extraordinari%2027-04-15.pdf"
 pagines: 4
 paraules: 832

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple Extraordinari dia 23 d'octubre de 2017"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/PE-23102017.pdf"
-data: "2017"
+data: "2017-10-23"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/PE-23102017.pdf"
 pagines: 5
 paraules: 1325

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "Ple de data 31 de gener de 2023 - Ple Ordinari (1)"
 url: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2023/BAN_PLE_ORDINARI_31012023.pdf"
-data: "2023"
+data: "2023-01-31"
 pdf: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2023/BAN_PLE_ORDINARI_31012023.pdf"
 pagines: 1
 paraules: 384

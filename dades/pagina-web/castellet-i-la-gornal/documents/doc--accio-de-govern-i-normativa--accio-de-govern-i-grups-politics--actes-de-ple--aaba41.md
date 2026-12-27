@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "Ple de data 24 de juliol de 2025 - Ple Extraordinari (4)"
 url: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2025/ANUNCI_PLE_24-07-2025.pdf"
-data: "2025"
+data: "2025-07-24"
 pdf: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2025/ANUNCI_PLE_24-07-2025.pdf"
 pagines: 1
 paraules: 348

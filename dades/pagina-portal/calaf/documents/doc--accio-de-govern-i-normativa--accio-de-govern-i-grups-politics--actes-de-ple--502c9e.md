@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2010/e148739c-a2cb-428a-b5cf-4f616c1e5d88/Acta%20Ple%2002-09-10%20sintetitzada%20eacat.pdf"
-data: "2002-09-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/803120002/2010/e148739c-a2cb-428a-b5cf-4f616c1e5d88/Acta%20Ple%2002-09-10%20sintetitzada%20eacat.pdf"
 pagines: 10
 paraules: 3897

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 15 d'octubre de 2024"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2024/20_ACTA_JGL_15-10-2024.pdf"
-data: "2024"
+data: "2024-10-15"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2024/20_ACTA_JGL_15-10-2024.pdf"
 pagines: 8
 paraules: 3815

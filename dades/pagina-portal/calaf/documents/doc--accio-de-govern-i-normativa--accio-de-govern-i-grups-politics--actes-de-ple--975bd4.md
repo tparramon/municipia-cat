@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2022/09b45fdc-9d85-4d91-9869-f660159dd4d1/3.%20ACTA%20DEL%20PLE%202022-0003%20[Acta%20sessi%f3%20ordin%e0ria%2028-03-2022].pdf"
-data: "2022"
+data: "2022-03-28"
 pdf: "https://media.seu-e.cat/acteca/803120002/2022/09b45fdc-9d85-4d91-9869-f660159dd4d1/3.%20ACTA%20DEL%20PLE%202022-0003%20[Acta%20sessi%f3%20ordin%e0ria%2028-03-2022].pdf"
 pagines: 33
 paraules: 13228

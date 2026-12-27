@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2024/7a6f17ae-65be-4970-be9a-4d6e4f968ecf/ACTA%20Ple%2031-07-2024.pdf"
-data: "2024"
+data: "2024-07-31"
 pdf: "https://media.seu-e.cat/acteca/825360009/2024/7a6f17ae-65be-4970-be9a-4d6e4f968ecf/ACTA%20Ple%2031-07-2024.pdf"
 pagines: 10
 paraules: 3284

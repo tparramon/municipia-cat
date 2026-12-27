@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 143/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+143+ADJUDICACI%C3%93+19112021.pdf/a48c22ca-5f1a-46ec-8580-b05c85ae118b"
-data: "2021"
+data: "2021-11-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+143+ADJUDICACI%C3%93+19112021.pdf/a48c22ca-5f1a-46ec-8580-b05c85ae118b"
 pagines: 2
 paraules: 302

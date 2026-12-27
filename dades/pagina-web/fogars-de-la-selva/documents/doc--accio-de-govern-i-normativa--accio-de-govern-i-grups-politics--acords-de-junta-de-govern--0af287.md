@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08082"
 titol: "Acta Junta de Govern 09 de desembre de 2025"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_de__junta/JG_2025/JG_09122025.pdf"
-data: "2025"
+data: "2025-12-09"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_de__junta/JG_2025/JG_09122025.pdf"
 pagines: 71
 paraules: 25820

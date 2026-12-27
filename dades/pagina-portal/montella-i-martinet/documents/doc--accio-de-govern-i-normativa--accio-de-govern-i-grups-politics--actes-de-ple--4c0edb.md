@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2013/7283e0bd-cbaa-49a2-98c4-54cc43a9c729/Esborrany%20acta%20Ple%20dia%2029-07-2013,%20n%fam.%204-2013.pdf"
-data: "2013"
+data: "2013-07-29"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2013/7283e0bd-cbaa-49a2-98c4-54cc43a9c729/Esborrany%20acta%20Ple%20dia%2029-07-2013,%20n%fam.%204-2013.pdf"
 pagines: 9
 paraules: 2843

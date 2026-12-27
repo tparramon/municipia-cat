@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308590004/2015/77bfe39b-ed23-49cb-9c1c-8252a1f6eac1/Acta%20Ple%207-08-2015.pdf"
-data: "2015"
+data: "2015-08-07"
 pdf: "https://media.seu-e.cat/acteca/4308590004/2015/77bfe39b-ed23-49cb-9c1c-8252a1f6eac1/Acta%20Ple%207-08-2015.pdf"
 pagines: 3
 paraules: 587

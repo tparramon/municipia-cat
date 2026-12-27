@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2026/06b07b7d-148d-4426-a68b-ac39e17d1049/ACTA%202-26%20DEL%20PLE%20ordinari%20del%2013-03-2026.pdf"
-data: "2026"
+data: "2026-03-13"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2026/06b07b7d-148d-4426-a68b-ac39e17d1049/ACTA%202-26%20DEL%20PLE%20ordinari%20del%2013-03-2026.pdf"
 pagines: 7
 paraules: 2448

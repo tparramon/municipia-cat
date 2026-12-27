@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2019/d4557a6e-ca7d-4094-bf29-c0bfb3649a09/ACTA%20PLE%2031-07-2019.pdf"
-data: "2019"
+data: "2019-07-31"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2019/d4557a6e-ca7d-4094-bf29-c0bfb3649a09/ACTA%20PLE%2031-07-2019.pdf"
 pagines: 10
 paraules: 643

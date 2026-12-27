@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2021/d2113f5f-914c-46d1-b657-bde196041f1f/ACTA%20SO%2027012021_PostJP_110220211613048964919_SIGNADA.pdf"
-data: "2021"
+data: "2021-01-27"
 pdf: "https://media.seu-e.cat/acteca/802530008/2021/d2113f5f-914c-46d1-b657-bde196041f1f/ACTA%20SO%2027012021_PostJP_110220211613048964919_SIGNADA.pdf"
 pagines: 7
 paraules: 2346

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08280"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828020002/2024/798aa699-3cad-45df-9ca0-e553fe077685/2024_9_PLE%20EXTRAORDINARI_31102024.pdf"
-data: "2024"
+data: "2024-10-31"
 pdf: "https://media.seu-e.cat/acteca/828020002/2024/798aa699-3cad-45df-9ca0-e553fe077685/2024_9_PLE%20EXTRAORDINARI_31102024.pdf"
 pagines: 10
 paraules: 3473

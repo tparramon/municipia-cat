@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "43903"
 titol: "Descarregar Acta"
 url: "https://camarles.cat/wp-content/uploads/2019/09/01-JGL08012019_dpo.pdf"
-data: "2019"
+data: "2019-01-08"
 pdf: "https://camarles.cat/wp-content/uploads/2019/09/01-JGL08012019_dpo.pdf"
 pagines: 4
 paraules: 1070

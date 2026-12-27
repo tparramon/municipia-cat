@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706940003/2021/5e247933-e9b1-40ce-afd5-1442f6cb5352/ACTA%20PLE%2003%2020042021.pdf"
-data: "2021"
+data: "2021-04-20"
 pdf: "https://media.seu-e.cat/acteca/1706940003/2021/5e247933-e9b1-40ce-afd5-1442f6cb5352/ACTA%20PLE%2003%2020042021.pdf"
 pagines: 13
 paraules: 4690

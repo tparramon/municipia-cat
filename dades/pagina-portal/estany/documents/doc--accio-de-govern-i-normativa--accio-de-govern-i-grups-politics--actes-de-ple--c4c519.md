@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08079"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807900000/2011/5638d419-5390-467f-b705-c008447b63f3/11-06-2011constitutiva.doc"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/807900000/2011/5638d419-5390-467f-b705-c008447b63f3/11-06-2011constitutiva.doc"
 pagines: 1
 paraules: 1381

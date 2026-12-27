@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2026/2e244111-0956-4c29-8573-3c521389995c/2-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2031-03-2026.pdf"
-data: "2026"
+data: "2026-03-31"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2026/2e244111-0956-4c29-8573-3c521389995c/2-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2031-03-2026.pdf"
 pagines: 27
 paraules: 11230

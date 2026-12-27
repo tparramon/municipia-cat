@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2015/b84d1139-44a4-4b4a-9848-7f945f6d72f9/Ple%20n%BA11%2025-11-2015%20Ext.%20Sorteig%20Mesas%20E.%20Generals.docx"
-data: "2015"
+data: "2015-11-25"
 pdf: "https://media.seu-e.cat/acteca/804250006/2015/b84d1139-44a4-4b4a-9848-7f945f6d72f9/Ple%20n%BA11%2025-11-2015%20Ext.%20Sorteig%20Mesas%20E.%20Generals.docx"
 pagines: 1
 paraules: 658

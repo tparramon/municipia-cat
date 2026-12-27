@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08086"
 titol: "Enllaç"
 url: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/02._Sentencia_273_2016_-_19-12-2016.pdf"
-data: "2016"
+data: "2016-12-19"
 pdf: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/02._Sentencia_273_2016_-_19-12-2016.pdf"
 pagines: 5
 paraules: 1741

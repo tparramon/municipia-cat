@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2018/141c62ca-07d2-4340-9920-002863dad71d/Acta%20Ple%2020-12-2018%20n%BA9%20EXT.docx"
-data: "2018"
+data: "2018-12-20"
 pdf: "https://media.seu-e.cat/acteca/804250006/2018/141c62ca-07d2-4340-9920-002863dad71d/Acta%20Ple%2020-12-2018%20n%BA9%20EXT.docx"
 pagines: 1
 paraules: 5544

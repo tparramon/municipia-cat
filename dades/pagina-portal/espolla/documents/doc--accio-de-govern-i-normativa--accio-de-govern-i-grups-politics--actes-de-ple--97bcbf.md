@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2019/c6ec84c2-7eb5-4342-9bf6-7569302149a0/ACTA%20PLE%20EXTRA%208_19%2017102019.pdf"
-data: "2019"
+data: "2019-10-17"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2019/c6ec84c2-7eb5-4342-9bf6-7569302149a0/ACTA%20PLE%20EXTRA%208_19%2017102019.pdf"
 pagines: 3
 paraules: 195

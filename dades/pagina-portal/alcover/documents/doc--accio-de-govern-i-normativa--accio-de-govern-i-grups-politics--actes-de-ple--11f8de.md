@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43005"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300560009/2011/8a225ea0-56a1-46d1-8854-00c29e60dc65/ple%2024-10-11%20eleccions.doc"
-data: "2024-10-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4300560009/2011/8a225ea0-56a1-46d1-8854-00c29e60dc65/ple%2024-10-11%20eleccions.doc"
 pagines: 1
 paraules: 900

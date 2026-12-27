@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2022/4974dc20-5e1d-43cc-b0b6-cf7532d6ea18/Acta%20Ple%20ordinari%2025012022.pdf"
-data: "2022"
+data: "2022-01-25"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2022/4974dc20-5e1d-43cc-b0b6-cf7532d6ea18/Acta%20Ple%20ordinari%2025012022.pdf"
 pagines: 22
 paraules: 11062

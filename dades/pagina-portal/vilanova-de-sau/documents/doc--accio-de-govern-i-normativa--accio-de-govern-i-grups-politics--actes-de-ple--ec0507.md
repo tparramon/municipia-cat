@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2019/7af91f56-9dd3-43cb-a65b-81eab8494163/ACTA_PLE%20001%202019%20ORD_%20FEBRER%2004022019.pdf"
-data: "2019"
+data: "2019-02-04"
 pdf: "https://media.seu-e.cat/acteca/830360009/2019/7af91f56-9dd3-43cb-a65b-81eab8494163/ACTA_PLE%20001%202019%20ORD_%20FEBRER%2004022019.pdf"
 pagines: 6
 paraules: 2967

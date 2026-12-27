@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2019/a0ae6a46-d94f-41ca-b259-06c755325f17/ACTA%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2019/a0ae6a46-d94f-41ca-b259-06c755325f17/ACTA%2015062019.pdf"
 pagines: 6
 paraules: 1959

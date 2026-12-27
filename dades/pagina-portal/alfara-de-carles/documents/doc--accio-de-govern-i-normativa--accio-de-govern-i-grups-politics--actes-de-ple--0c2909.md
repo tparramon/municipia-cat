@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2018/5201604e-7cd5-49ba-ae6b-9e8fea077870/acta%20ordinaria%2028-6-2018.pdf"
-data: "2018"
+data: "2018-06-28"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2018/5201604e-7cd5-49ba-ae6b-9e8fea077870/acta%20ordinaria%2028-6-2018.pdf"
 pagines: 15
 paraules: 7351

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2022/9c75a24f-b9c8-4f80-a0e7-a0ea60eb3f7a/20220509_Acta_Acta%20ple_ACTA%20PLE%202022-0002%20[Acta%20sessi%f3%20ordin%e0ria%20Ple%2028-4-2022].docx"
-data: "2022"
+data: "2022-04-28"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2022/9c75a24f-b9c8-4f80-a0e7-a0ea60eb3f7a/20220509_Acta_Acta%20ple_ACTA%20PLE%202022-0002%20[Acta%20sessi%f3%20ordin%e0ria%20Ple%2028-4-2022].docx"
 pagines: 1
 paraules: 19868

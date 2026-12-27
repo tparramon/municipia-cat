@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1700100000/2010/4f8b052e-cfa9-42e9-81b7-928a64455702/ACTA%20PLE%2010-12-2010.pdf"
-data: "2010"
+data: "2010-12-10"
 pdf: "https://media.seu-e.cat/acteca/1700100000/2010/4f8b052e-cfa9-42e9-81b7-928a64455702/ACTA%20PLE%2010-12-2010.pdf"
 pagines: 8
 paraules: 1683

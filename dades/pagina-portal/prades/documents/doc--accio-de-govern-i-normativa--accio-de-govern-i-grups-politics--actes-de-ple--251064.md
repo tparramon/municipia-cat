@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311660009/2015/7fb17d75-84d4-49db-bbb4-56358d215316/ACTA%2005PO%2008-04-2015.pdf"
-data: "2015"
+data: "2015-04-08"
 pdf: "https://media.seu-e.cat/acteca/4311660009/2015/7fb17d75-84d4-49db-bbb4-56358d215316/ACTA%2005PO%2008-04-2015.pdf"
 pagines: 7
 paraules: 3308

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 156/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+156+LLIC+OBRES+LLU%C3%8FSA+ARENY+18102024.pdf/a018f4ec-af2f-44ca-9179-1b33a523f7bb"
-data: "2024"
+data: "2024-10-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+156+LLIC+OBRES+LLU%C3%8FSA+ARENY+18102024.pdf/a018f4ec-af2f-44ca-9179-1b33a523f7bb"
 pagines: 5
 paraules: 1500

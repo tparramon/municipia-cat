@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2011/84232c33-4075-4497-93bf-d8dd0bd65c8d/APOR29-12-2011%20baixa%20resolucio.pdf"
-data: "2011"
+data: "2011-12-29"
 pdf: "https://media.seu-e.cat/acteca/826130008/2011/84232c33-4075-4497-93bf-d8dd0bd65c8d/APOR29-12-2011%20baixa%20resolucio.pdf"
 pagines: 86
 paraules: 44895

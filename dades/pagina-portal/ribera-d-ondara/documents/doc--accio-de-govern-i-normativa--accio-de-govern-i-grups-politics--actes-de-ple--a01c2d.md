@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2026/f2f7bcce-477d-4739-99e6-2470a7f49e26/ACTA%20PO%20N%daM.%207-2026%20DE%2003-11-2026.docx"
-data: "2026"
+data: "2026-11-03"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2026/f2f7bcce-477d-4739-99e6-2470a7f49e26/ACTA%20PO%20N%daM.%207-2026%20DE%2003-11-2026.docx"
 pagines: 1
 paraules: 3105

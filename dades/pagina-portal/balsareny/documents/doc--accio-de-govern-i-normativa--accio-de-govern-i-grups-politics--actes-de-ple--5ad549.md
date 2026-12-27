@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2018/82f0ee97-0969-4066-816c-515363d5b829/12.%20Acta%2011-10-2018%20anonimitzada.pdf"
-data: "2018"
+data: "2018-10-11"
 pdf: "https://media.seu-e.cat/acteca/801800000/2018/82f0ee97-0969-4066-816c-515363d5b829/12.%20Acta%2011-10-2018%20anonimitzada.pdf"
 pagines: 90
 paraules: 39356

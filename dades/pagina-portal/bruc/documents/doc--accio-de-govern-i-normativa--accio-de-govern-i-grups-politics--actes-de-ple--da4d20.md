@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2019/dc983aa6-ae26-4154-83c4-da329d868140/Acta%20Ple%20SO%2015052019.pdf"
-data: "2019"
+data: "2019-05-15"
 pdf: "https://media.seu-e.cat/acteca/802530008/2019/dc983aa6-ae26-4154-83c4-da329d868140/Acta%20Ple%20SO%2015052019.pdf"
 pagines: 25
 paraules: 8818

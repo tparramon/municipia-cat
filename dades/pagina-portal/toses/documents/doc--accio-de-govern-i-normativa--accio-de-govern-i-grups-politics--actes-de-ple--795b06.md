@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2017/c6ef9e91-13b3-4cc8-8f15-f1aa06e7f5e1/9.%20ACTA%2028-11-2017%20ordinaria.pdf"
-data: "2017"
+data: "2017-11-28"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2017/c6ef9e91-13b3-4cc8-8f15-f1aa06e7f5e1/9.%20ACTA%2028-11-2017%20ordinaria.pdf"
 pagines: 12
 paraules: 4483

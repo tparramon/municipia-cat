@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17126"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712670005/2013/1b4a611f-d60e-4fdb-beaf-b4ef5272fd1f/9%20de%201-10-2013.pdf"
-data: "2013"
+data: "2013-10-01"
 pdf: "https://media.seu-e.cat/acteca/1712670005/2013/1b4a611f-d60e-4fdb-beaf-b4ef5272fd1f/9%20de%201-10-2013.pdf"
 pagines: 8
 paraules: 3604

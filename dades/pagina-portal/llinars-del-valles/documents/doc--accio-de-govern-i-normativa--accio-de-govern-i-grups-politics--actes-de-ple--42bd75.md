@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2018/f7fdfa14-0772-47b9-9317-6d162bc1643f/Acta%20Ple%20extraordinari%2012-11-2018.pdf"
-data: "2018"
+data: "2018-11-12"
 pdf: "https://media.seu-e.cat/acteca/810690004/2018/f7fdfa14-0772-47b9-9317-6d162bc1643f/Acta%20Ple%20extraordinari%2012-11-2018.pdf"
 pagines: 5
 paraules: 1897

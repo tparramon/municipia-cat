@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 30/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+30+ADJUDICACIO+A+CASSA+DIP%C3%92SIT+ADRALL+26022024.pdf/f3b4d074-b536-4c9b-b175-d20ebbae76ec"
-data: "2024"
+data: "2024-02-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+30+ADJUDICACIO+A+CASSA+DIP%C3%92SIT+ADRALL+26022024.pdf/f3b4d074-b536-4c9b-b175-d20ebbae76ec"
 pagines: 1
 paraules: 210

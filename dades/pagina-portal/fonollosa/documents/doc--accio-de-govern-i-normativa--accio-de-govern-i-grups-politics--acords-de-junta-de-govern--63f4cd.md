@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08084"
 titol: "ACTA_JGL_30.07.2025"
 url: "https://seu-e.cat/documents/2891741/19045005/ACTA_JGL_2025_16_30-07-2025_30072025.PDF/2516d64b-8db8-43dd-ae47-0140b4456cec"
-data: "2025"
+data: "2025-07-30"
 pdf: "https://seu-e.cat/documents/2891741/19045005/ACTA_JGL_2025_16_30-07-2025_30072025.PDF/2516d64b-8db8-43dd-ae47-0140b4456cec"
 pagines: 2
 paraules: 471

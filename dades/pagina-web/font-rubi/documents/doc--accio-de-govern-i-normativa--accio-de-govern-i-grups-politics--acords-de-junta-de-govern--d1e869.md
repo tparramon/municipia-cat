@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 6 de setembre de 2022"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2022/16_ACTA_JGL_06-09-2022.pdf"
-data: "2022"
+data: "2022-09-06"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2022/16_ACTA_JGL_06-09-2022.pdf"
 pagines: 11
 paraules: 5509

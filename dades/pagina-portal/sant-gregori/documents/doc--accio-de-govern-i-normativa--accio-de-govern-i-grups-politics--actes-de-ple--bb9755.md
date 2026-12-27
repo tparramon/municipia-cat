@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2013/077f4a7a-fbd3-47d3-a6bc-f8ff1f004aa5/11%20novembre%2011-11-2013.pdf"
-data: "2013"
+data: "2013-11-11"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2013/077f4a7a-fbd3-47d3-a6bc-f8ff1f004aa5/11%20novembre%2011-11-2013.pdf"
 pagines: 9
 paraules: 3477

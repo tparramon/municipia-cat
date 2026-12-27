@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08204"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820420002/2021/384f516f-a29c-4c54-a552-0cc9e519ae91/ACTA%20DEL%20PLE%202021-0005%20[Acta%20del%20Ple%20n%fam.%204%20de%20data%20%2025-3-2021].pdf"
-data: "2021"
+data: "2021-03-25"
 pdf: "https://media.seu-e.cat/acteca/820420002/2021/384f516f-a29c-4c54-a552-0cc9e519ae91/ACTA%20DEL%20PLE%202021-0005%20[Acta%20del%20Ple%20n%fam.%204%20de%20data%20%2025-3-2021].pdf"
 pagines: 58
 paraules: 19362

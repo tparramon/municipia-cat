@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "Acta del ple del 19 de setembre de 2017"
 url: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2017/2017-09-19_acta.pdf"
-data: "2017"
+data: "2017-09-19"
 pdf: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2017/2017-09-19_acta.pdf"
 pagines: 27
 paraules: 9404

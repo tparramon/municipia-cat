@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2013/1b1fdf57-8871-453a-9e0f-aa299b4c8c63/15.%20Acta%20Ple%20Extraordinari%2018-12-13.pdf"
-data: "2018-12-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2013/1b1fdf57-8871-453a-9e0f-aa299b4c8c63/15.%20Acta%20Ple%20Extraordinari%2018-12-13.pdf"
 pagines: 17
 paraules: 8420

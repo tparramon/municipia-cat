@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2013/ce47e9f1-37ef-42f2-9214-183a2eec7c5b/Ple%2024-07-2013.pdf"
-data: "2013"
+data: "2013-07-24"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2013/ce47e9f1-37ef-42f2-9214-183a2eec7c5b/Ple%2024-07-2013.pdf"
 pagines: 19
 paraules: 6449

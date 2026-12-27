@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2022/78ff7fb4-4416-44ea-8815-a06168a96682/05-PLE%2011-07-2022%20ACTA_signada.pdf"
-data: "2022"
+data: "2022-07-11"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2022/78ff7fb4-4416-44ea-8815-a06168a96682/05-PLE%2011-07-2022%20ACTA_signada.pdf"
 pagines: 19
 paraules: 2020

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2017/eee5ad64-2bb4-4ac8-b277-6d63eff99d07/PLE%20MAIG%2017052017.pdf"
-data: "2017"
+data: "2017-05-17"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2017/eee5ad64-2bb4-4ac8-b277-6d63eff99d07/PLE%20MAIG%2017052017.pdf"
 pagines: 6
 paraules: 2080

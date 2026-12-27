@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08158"
 titol: "Modificació de crèdit 18"
 url: "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/infoeconomicapressu/2023/ACORD_JGL_3222J23_22112023_MC18.pdf"
-data: "2023"
+data: "2023-11-22"
 pdf: "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/infoeconomicapressu/2023/ACORD_JGL_3222J23_22112023_MC18.pdf"
 pagines: 5
 paraules: 1902

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2023/4c117099-3381-4232-bb78-948c31e88465/ACTA%20PLE%20%20ORD30032023.pdf"
-data: "2023"
+data: "2023-03-30"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2023/4c117099-3381-4232-bb78-948c31e88465/ACTA%20PLE%20%20ORD30032023.pdf"
 pagines: 10
 paraules: 4117

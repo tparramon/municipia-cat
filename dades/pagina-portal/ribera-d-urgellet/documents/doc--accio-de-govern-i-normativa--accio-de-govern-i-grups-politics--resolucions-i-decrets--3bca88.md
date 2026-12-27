@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 126/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+126+CONNEXIONS+ECOGES+SOSTENIBLE+01102021.pdf/cec88df5-dab5-4b08-a377-27e4aa235dfd"
-data: "2021"
+data: "2021-10-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+126+CONNEXIONS+ECOGES+SOSTENIBLE+01102021.pdf/cec88df5-dab5-4b08-a377-27e4aa235dfd"
 pagines: 1
 paraules: 289

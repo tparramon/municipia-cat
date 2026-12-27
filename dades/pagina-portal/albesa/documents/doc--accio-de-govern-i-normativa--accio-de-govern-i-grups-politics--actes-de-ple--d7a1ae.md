@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2013/cd5e71f7-4b03-415c-ad98-e51b63567e66/5ACTA%20DEL%20PLE%20DE%2025-06-2013.doc"
-data: "2013"
+data: "2013-06-25"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2013/cd5e71f7-4b03-415c-ad98-e51b63567e66/5ACTA%20DEL%20PLE%20DE%2025-06-2013.doc"
 pagines: 1
 paraules: 673

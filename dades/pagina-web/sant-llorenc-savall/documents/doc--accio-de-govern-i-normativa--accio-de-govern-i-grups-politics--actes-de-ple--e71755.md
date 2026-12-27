@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "Acta Ple ordinari del 29 de maig de 2025"
 url: "https://www.savall.cat/media/repository/documents_oficials/JGL_I_PLENS_2022-2026/PLE_29-5-2025.pdf"
-data: "2025"
+data: "2025-05-29"
 pdf: "https://www.savall.cat/media/repository/documents_oficials/JGL_I_PLENS_2022-2026/PLE_29-5-2025.pdf"
 pagines: 15
 paraules: 6411

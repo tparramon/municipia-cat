@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 31 de gener de 2023 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2023/ACTA/01._AC.31-01-2023.SO.pdf"
-data: "2023"
+data: "2023-01-31"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2023/ACTA/01._AC.31-01-2023.SO.pdf"
 pagines: 40
 paraules: 17751

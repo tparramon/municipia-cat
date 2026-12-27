@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2020/7e64074f-84a7-4dcd-9e16-c4e442b06822/ACTA_PLE_6_2020%20ORDINARI%2029092020.doc"
-data: "2020"
+data: "2020-09-29"
 pdf: "https://media.seu-e.cat/acteca/820160009/2020/7e64074f-84a7-4dcd-9e16-c4e442b06822/ACTA_PLE_6_2020%20ORDINARI%2029092020.doc"
 pagines: 1
 paraules: 2442

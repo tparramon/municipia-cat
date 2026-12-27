@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "Decret convocatòria ple extraordinari 21 novembre 2023"
 url: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_extraordinari_21112023/decret_convocatoria_ple_extraordinari_novembre21112023.pdf"
-data: "2023"
+data: "2023-11-21"
 pdf: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_extraordinari_21112023/decret_convocatoria_ple_extraordinari_novembre21112023.pdf"
 pagines: 2
 paraules: 784

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 74/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+74+RAMON+LLAS+14062021.pdf/5462c892-4691-4d5e-a4df-8310399fef7f"
-data: "2021"
+data: "2021-06-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+74+RAMON+LLAS+14062021.pdf/5462c892-4691-4d5e-a4df-8310399fef7f"
 pagines: 1
 paraules: 279

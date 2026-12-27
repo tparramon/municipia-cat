@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2017/5b8ae05b-1413-45db-a39a-6e651896aa34/ACTA%20PLE%20OR%2030-03-2017.pdf"
-data: "2017"
+data: "2017-03-30"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2017/5b8ae05b-1413-45db-a39a-6e651896aa34/ACTA%20PLE%20OR%2030-03-2017.pdf"
 pagines: 32
 paraules: 16997

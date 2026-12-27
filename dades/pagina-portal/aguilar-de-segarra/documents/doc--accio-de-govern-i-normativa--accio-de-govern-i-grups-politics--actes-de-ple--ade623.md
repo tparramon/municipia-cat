@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2023/382f6d90-c266-4cfe-8345-8275669cfa45/ACTA_PLE_2023_13_Extraordinari%20i%20urgent%20del%20dia%2030%20octubre%202023_31102023.PDF"
-data: "2023"
+data: "2023-10-31"
 pdf: "https://media.seu-e.cat/acteca/800230008/2023/382f6d90-c266-4cfe-8345-8275669cfa45/ACTA_PLE_2023_13_Extraordinari%20i%20urgent%20del%20dia%2030%20octubre%202023_31102023.PDF"
 pagines: 5
 paraules: 1319

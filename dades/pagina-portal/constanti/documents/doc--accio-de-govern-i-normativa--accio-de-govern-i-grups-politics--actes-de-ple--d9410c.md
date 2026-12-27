@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2021/b57c9853-c3b2-4774-8f32-25d3e91ca331/ACTA%20AP%2006-21%20-%2027-05-21.pdf"
-data: "2027-05-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2021/b57c9853-c3b2-4774-8f32-25d3e91ca331/ACTA%20AP%2006-21%20-%2027-05-21.pdf"
 pagines: 14
 paraules: 5302

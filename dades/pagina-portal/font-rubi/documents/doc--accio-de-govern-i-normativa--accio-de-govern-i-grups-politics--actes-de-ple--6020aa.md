@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808500000/2013/e7ff4b40-055c-401d-aa64-308aff17aab6/ACTA%2021-05-2013.pdf"
-data: "2013"
+data: "2013-05-21"
 pdf: "https://media.seu-e.cat/acteca/808500000/2013/e7ff4b40-055c-401d-aa64-308aff17aab6/ACTA%2021-05-2013.pdf"
 pagines: 19
 paraules: 7546

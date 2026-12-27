@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2022/cbdb4cc7-1479-43f0-a069-0caac5d132cb/Ple_25052022.pdf"
-data: "2022"
+data: "2022-05-25"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2022/cbdb4cc7-1479-43f0-a069-0caac5d132cb/Ple_25052022.pdf"
 pagines: 16
 paraules: 8002

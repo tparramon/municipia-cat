@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2014/f8d66ff1-e953-42be-8a51-6cae2d297b86/PLE%20EXT.%2030-10-2014.pdf"
-data: "2014"
+data: "2014-10-30"
 pdf: "https://media.seu-e.cat/acteca/816400000/2014/f8d66ff1-e953-42be-8a51-6cae2d297b86/PLE%20EXT.%2030-10-2014.pdf"
 pagines: 10
 paraules: 3582

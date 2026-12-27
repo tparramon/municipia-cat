@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08043"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804310007/2016/bef19965-544a-4ab9-ad89-84dcae57b84a/Ple%20Ordinari%2019-04-2016.Acta%20de%20Ple.pdf"
-data: "2016"
+data: "2016-04-19"
 pdf: "https://media.seu-e.cat/acteca/804310007/2016/bef19965-544a-4ab9-ad89-84dcae57b84a/Ple%20Ordinari%2019-04-2016.Acta%20de%20Ple.pdf"
 pagines: 15
 paraules: 8652

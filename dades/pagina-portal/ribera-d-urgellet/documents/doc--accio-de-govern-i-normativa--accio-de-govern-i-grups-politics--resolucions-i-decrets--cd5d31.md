@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 51/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+51+LLIC+OBRES+JOSEP+ROIG+14042026.pdf/0430af23-11c0-460f-b73c-32f7c191a195"
-data: "2026"
+data: "2026-04-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+51+LLIC+OBRES+JOSEP+ROIG+14042026.pdf/0430af23-11c0-460f-b73c-32f7c191a195"
 pagines: 5
 paraules: 1410

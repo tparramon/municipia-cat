@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Acta del Ple del dia 20 de juliol de 2022"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2022/04_2022/ACTA_PLE_4_2022_ORDINARI_20072022.pdf"
-data: "2022"
+data: "2022-07-20"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2022/04_2022/ACTA_PLE_4_2022_ORDINARI_20072022.pdf"
 pagines: 6
 paraules: 2554

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810380001/2025/8bbc24ba-28d9-437c-bf0b-6ecad931f24c/ACTA_PLE_2026_2_Acta%20PLE-29_10_2025-8_20012026.PDF"
-data: "2025"
+data: "2026-01-20"
 pdf: "https://media.seu-e.cat/acteca/810380001/2025/8bbc24ba-28d9-437c-bf0b-6ecad931f24c/ACTA_PLE_2026_2_Acta%20PLE-29_10_2025-8_20012026.PDF"
 pagines: 112
 paraules: 50822

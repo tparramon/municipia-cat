@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2023/50aa8c15-d3e6-4f1d-9b94-0daae7bc834e/ACTA%20PLE%20EXTRAORDINARI%2003_14062023.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2023/50aa8c15-d3e6-4f1d-9b94-0daae7bc834e/ACTA%20PLE%20EXTRAORDINARI%2003_14062023.pdf"
 pagines: 2
 paraules: 511

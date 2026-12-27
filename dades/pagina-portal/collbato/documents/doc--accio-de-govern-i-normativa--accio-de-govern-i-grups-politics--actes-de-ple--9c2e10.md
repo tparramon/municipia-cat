@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2021/bffaf734-ede0-4c88-90cb-16355857cabf/ACTA%20SESSIO%20NUMERO%207%20DEL%20PLE%20EXT%2025-10-2021.pdf"
-data: "2021"
+data: "2021-10-25"
 pdf: "https://media.seu-e.cat/acteca/806920002/2021/bffaf734-ede0-4c88-90cb-16355857cabf/ACTA%20SESSIO%20NUMERO%207%20DEL%20PLE%20EXT%2025-10-2021.pdf"
 pagines: 22
 paraules: 12030

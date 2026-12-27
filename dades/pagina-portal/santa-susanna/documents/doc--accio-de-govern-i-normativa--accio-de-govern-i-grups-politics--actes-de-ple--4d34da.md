@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2020/1ea487d9-3e42-4e49-bf5c-c31c883d9b1e/5.%20APEX31072020_signat.pdf"
-data: "2020"
+data: "2020-07-31"
 pdf: "https://media.seu-e.cat/acteca/826130008/2020/1ea487d9-3e42-4e49-bf5c-c31c883d9b1e/5.%20APEX31072020_signat.pdf"
 pagines: 11
 paraules: 707

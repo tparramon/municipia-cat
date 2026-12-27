@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 32/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+32+EDAR+03032021.pdf/33c52ba5-0347-48fe-8095-74293ec34f29"
-data: "2021"
+data: "2021-03-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+32+EDAR+03032021.pdf/33c52ba5-0347-48fe-8095-74293ec34f29"
 pagines: 2
 paraules: 390

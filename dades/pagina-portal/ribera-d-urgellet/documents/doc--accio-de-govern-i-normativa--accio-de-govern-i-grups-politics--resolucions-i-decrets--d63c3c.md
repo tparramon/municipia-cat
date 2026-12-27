@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 15/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+15+LLIC+OBRES+JUAN+JOSE+MEJIAS+21022022.pdf/083ea72f-b2e7-459a-8a9f-d91bb1b035d3"
-data: "2022"
+data: "2022-02-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+15+LLIC+OBRES+JUAN+JOSE+MEJIAS+21022022.pdf/083ea72f-b2e7-459a-8a9f-d91bb1b035d3"
 pagines: 2
 paraules: 569

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316490004/2026/fe96c742-cb17-43ea-bbdf-26556b35b4be/Acta%20ple%20ord%2028-01-2026.pdf"
-data: "2026"
+data: "2026-01-28"
 pdf: "https://media.seu-e.cat/acteca/4316490004/2026/fe96c742-cb17-43ea-bbdf-26556b35b4be/Acta%20ple%20ord%2028-01-2026.pdf"
 pagines: 16
 paraules: 7397

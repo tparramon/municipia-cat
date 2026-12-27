@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08110"
 titol: "Document"
 url: "https://seu-e.cat/documents/804755/20288420/09_Sent%C3%A8ncia+284-2025+de+8-12-2025_+JAUME+FERNANDEZ+CAMPS_Censurado.pdf/809f72f9-0a1b-422d-b839-e6ed2df53ae9"
-data: "2025"
+data: "2025-12-08"
 pdf: "https://seu-e.cat/documents/804755/20288420/09_Sent%C3%A8ncia+284-2025+de+8-12-2025_+JAUME+FERNANDEZ+CAMPS_Censurado.pdf/809f72f9-0a1b-422d-b839-e6ed2df53ae9"
 pagines: 6
 paraules: 2735

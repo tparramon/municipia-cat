@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2024/4e7a1b45-365d-440e-bfc7-7d13f890d05d/Acta%20Ple%20ord.%2024-09%20de%202-12-2024%20aprovada.pdf"
-data: "2024"
+data: "2024-12-02"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2024/4e7a1b45-365d-440e-bfc7-7d13f890d05d/Acta%20Ple%20ord.%2024-09%20de%202-12-2024%20aprovada.pdf"
 pagines: 26
 paraules: 9462

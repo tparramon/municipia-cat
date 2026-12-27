@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43005"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300560009/2014/f385c14c-88e7-4030-9479-ca22051541d3/Acta%20Ple%20extraordinari%20%2023-01-14.pdf"
-data: "2023-01-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/4300560009/2014/f385c14c-88e7-4030-9479-ca22051541d3/Acta%20Ple%20extraordinari%20%2023-01-14.pdf"
 pagines: 13
 paraules: 6318

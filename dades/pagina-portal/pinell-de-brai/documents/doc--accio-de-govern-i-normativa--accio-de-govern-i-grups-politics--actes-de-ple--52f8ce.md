@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2022/055a8fd4-92fd-4500-9f5d-57bef13bac6f/Acta%205%20Ple%2029-09-2022.pdf"
-data: "2022"
+data: "2022-09-29"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2022/055a8fd4-92fd-4500-9f5d-57bef13bac6f/Acta%205%20Ple%2029-09-2022.pdf"
 pagines: 16
 paraules: 6691

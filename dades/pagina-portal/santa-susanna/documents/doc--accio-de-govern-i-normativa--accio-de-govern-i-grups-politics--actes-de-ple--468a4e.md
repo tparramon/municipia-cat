@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2019/ca569d9d-37c4-4bda-96d5-a206203e7b28/Acta%20Ple%20Extraordinari%2014-5-2019_signat.pdf"
-data: "2019"
+data: "2019-05-14"
 pdf: "https://media.seu-e.cat/acteca/826130008/2019/ca569d9d-37c4-4bda-96d5-a206203e7b28/Acta%20Ple%20Extraordinari%2014-5-2019_signat.pdf"
 pagines: 7
 paraules: 423

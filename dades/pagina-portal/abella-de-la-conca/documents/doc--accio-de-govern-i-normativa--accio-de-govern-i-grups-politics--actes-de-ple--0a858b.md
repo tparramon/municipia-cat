@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500190004/2016/bb95f093-3d72-437c-8237-fc528ef81c51/acta%2010-6-2016.pdf"
-data: "2016"
+data: "2016-06-10"
 pdf: "https://media.seu-e.cat/acteca/2500190004/2016/bb95f093-3d72-437c-8237-fc528ef81c51/acta%2010-6-2016.pdf"
 pagines: 11
 paraules: 4572

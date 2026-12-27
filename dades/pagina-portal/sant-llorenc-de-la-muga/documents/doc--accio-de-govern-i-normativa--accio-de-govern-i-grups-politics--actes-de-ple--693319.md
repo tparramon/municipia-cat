@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17171"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717140003/2025/b963ff6b-e22d-4871-93d4-b040d0986c7f/ACTA%20PLE%20ORDINARI%2020-11-2025.pdf"
-data: "2025"
+data: "2025-11-20"
 pdf: "https://media.seu-e.cat/acteca/1717140003/2025/b963ff6b-e22d-4871-93d4-b040d0986c7f/ACTA%20PLE%20ORDINARI%2020-11-2025.pdf"
 pagines: 9
 paraules: 3047

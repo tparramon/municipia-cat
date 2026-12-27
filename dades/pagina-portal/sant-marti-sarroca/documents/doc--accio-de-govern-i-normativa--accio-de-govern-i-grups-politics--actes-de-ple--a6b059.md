@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822700000/2017/5b4630f9-458f-4a40-b58f-b1dc0970cd00/ACTA%20PLE%207%20-%2024-10-2017.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/822700000/2017/5b4630f9-458f-4a40-b58f-b1dc0970cd00/ACTA%20PLE%207%20-%2024-10-2017.pdf"
 pagines: 13
 paraules: 4733

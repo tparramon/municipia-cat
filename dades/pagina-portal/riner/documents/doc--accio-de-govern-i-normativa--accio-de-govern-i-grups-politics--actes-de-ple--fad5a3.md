@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2518630008/2011/5cfcca3f-d2de-439d-8c11-b6ac7bd1b415/Acta2%20EXTRAORDINARIA%2018-01-2011.doc"
-data: "2011"
+data: "2011-01-18"
 pdf: "https://media.seu-e.cat/acteca/2518630008/2011/5cfcca3f-d2de-439d-8c11-b6ac7bd1b415/Acta2%20EXTRAORDINARIA%2018-01-2011.doc"
 pagines: 1
 paraules: 347

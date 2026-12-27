@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2019/d2700b04-e110-440e-808c-0dad1e450f16/ACTA%20PLE%20ORDINARI%2030-8-2019%20amb%20esmenes.pdf"
-data: "2019"
+data: "2019-08-30"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2019/d2700b04-e110-440e-808c-0dad1e450f16/ACTA%20PLE%20ORDINARI%2030-8-2019%20amb%20esmenes.pdf"
 pagines: 35
 paraules: 17948

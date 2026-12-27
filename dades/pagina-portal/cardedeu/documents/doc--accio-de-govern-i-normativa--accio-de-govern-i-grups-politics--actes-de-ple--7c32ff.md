@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2013/c6be6026-5ca4-4748-89ee-51a75a8f6069/01-Acta%20Ple%20n%BA%2001%20-%20ordinari%2031-01-2013.doc"
-data: "2013"
+data: "2013-01-31"
 pdf: "https://media.seu-e.cat/acteca/804620002/2013/c6be6026-5ca4-4748-89ee-51a75a8f6069/01-Acta%20Ple%20n%BA%2001%20-%20ordinari%2031-01-2013.doc"
 pagines: 1
 paraules: 52505

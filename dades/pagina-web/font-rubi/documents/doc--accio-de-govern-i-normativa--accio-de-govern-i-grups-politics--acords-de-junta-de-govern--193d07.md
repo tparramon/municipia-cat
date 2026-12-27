@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 19 d'abril de 2016"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2016/2016-04-19_0.pdf"
-data: "2016"
+data: "2016-04-19"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2016/2016-04-19_0.pdf"
 pagines: 24
 paraules: 8784

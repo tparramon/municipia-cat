@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 23/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+23+JORDI+CADENA+11022021.pdf/1119b6b1-b81d-42e6-976b-aa8c978a1161"
-data: "2021"
+data: "2021-02-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+23+JORDI+CADENA+11022021.pdf/1119b6b1-b81d-42e6-976b-aa8c978a1161"
 pagines: 2
 paraules: 566

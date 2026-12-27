@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2012/1dcac556-d372-422c-9df4-515f217566d3/Ac.PLE%202012-01-25%20N%2001.pdf"
-data: "2012"
+data: "2012-01-25"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2012/1dcac556-d372-422c-9df4-515f217566d3/Ac.PLE%202012-01-25%20N%2001.pdf"
 pagines: 7
 paraules: 3189

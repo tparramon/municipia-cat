@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2019/eabad60d-8511-41d7-a8ba-8590f31bb7d8/ACTA_PLE%20FEBRER%201_2019%2028022019.pdf"
-data: "2019"
+data: "2019-02-28"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2019/eabad60d-8511-41d7-a8ba-8590f31bb7d8/ACTA_PLE%20FEBRER%201_2019%2028022019.pdf"
 pagines: 21
 paraules: 1302

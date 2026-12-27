@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314440003/2015/c390bc9f-dd1f-4a13-bb87-27166cc862ae/02%20ple%2031-08-2015.pdf"
-data: "2015"
+data: "2015-08-31"
 pdf: "https://media.seu-e.cat/acteca/4314440003/2015/c390bc9f-dd1f-4a13-bb87-27166cc862ae/02%20ple%2031-08-2015.pdf"
 pagines: 3
 paraules: 1554

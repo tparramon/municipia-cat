@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2010/74a22e96-6a33-426d-8db3-15ca1c411507/Ple%20ordinari%2003-11-10.pdf"
-data: "2003-11-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/810690004/2010/74a22e96-6a33-426d-8db3-15ca1c411507/Ple%20ordinari%2003-11-10.pdf"
 pagines: 14
 paraules: 8540

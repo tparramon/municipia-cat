@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2021/9127a535-c944-455c-aa11-31c615a7c91b/8-ACTA%20Ple%20Ordinari%202021-12-22.pdf"
-data: "2021"
+data: "2021-12-22"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2021/9127a535-c944-455c-aa11-31c615a7c91b/8-ACTA%20Ple%20Ordinari%202021-12-22.pdf"
 pagines: 48
 paraules: 20433

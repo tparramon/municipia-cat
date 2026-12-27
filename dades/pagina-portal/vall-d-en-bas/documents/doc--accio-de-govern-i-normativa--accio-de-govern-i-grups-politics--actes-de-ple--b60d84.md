@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2025/28a075e5-caa3-4085-883d-cda49887c911/Acta%20ORDINARI%2027052025.pdf"
-data: "2025"
+data: "2025-05-27"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2025/28a075e5-caa3-4085-883d-cda49887c911/Acta%20ORDINARI%2027052025.pdf"
 pagines: 36
 paraules: 11364

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710190004/2025/e695b0a3-3c85-4cec-9728-16cc0ec3c088/ACTA%20PLE%2030012025.pdf"
-data: "2025"
+data: "2025-01-30"
 pdf: "https://media.seu-e.cat/acteca/1710190004/2025/e695b0a3-3c85-4cec-9728-16cc0ec3c088/ACTA%20PLE%2030012025.pdf"
 pagines: 73
 paraules: 30058

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2019/9f2515b9-6e0d-470a-8a07-0c7b3505a177/PLE%20extraord.%2001-04-19.pdf"
-data: "2001-04-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2019/9f2515b9-6e0d-470a-8a07-0c7b3505a177/PLE%20extraord.%2001-04-19.pdf"
 pagines: 1
 paraules: 306

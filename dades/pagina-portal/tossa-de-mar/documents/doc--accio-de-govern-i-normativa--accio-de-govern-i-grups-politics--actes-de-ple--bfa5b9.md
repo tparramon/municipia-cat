@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17202"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720230008/2013/eb97e1ed-5f0c-4885-83d6-442db11b8a8d/2-%20Extraord%2020-03-2013.pdf"
-data: "2013"
+data: "2013-03-20"
 pdf: "https://media.seu-e.cat/acteca/1720230008/2013/eb97e1ed-5f0c-4885-83d6-442db11b8a8d/2-%20Extraord%2020-03-2013.pdf"
 pagines: 6
 paraules: 2364

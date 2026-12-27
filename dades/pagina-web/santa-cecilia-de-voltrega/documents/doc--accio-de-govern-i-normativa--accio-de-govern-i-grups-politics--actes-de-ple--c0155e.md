@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Document Word Acta Ple municipal 26 d'abril de 2022"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2022/ACTA_PLE_2-2022_ORDINARI_26042022_.doc"
-data: "2022"
+data: "2022-04-26"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2022/ACTA_PLE_2-2022_ORDINARI_26042022_.doc"
 pagines: 1
 paraules: 5918

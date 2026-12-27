@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 34/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+34+LLIC+OBRES+HUGO+VALERIO+09032023.pdf/bf2a3e6e-dae3-45e0-93b1-9dea293c9ab7"
-data: "2023"
+data: "2023-03-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+34+LLIC+OBRES+HUGO+VALERIO+09032023.pdf/bf2a3e6e-dae3-45e0-93b1-9dea293c9ab7"
 pagines: 2
 paraules: 600

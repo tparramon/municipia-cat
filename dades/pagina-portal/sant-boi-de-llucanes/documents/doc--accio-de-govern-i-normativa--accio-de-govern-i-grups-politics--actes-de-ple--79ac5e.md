@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2014/86ee9ad5-5684-4abe-ae1f-e35f1b87d2aa/ACTA%20PLE%20EXTRAORDINARI%204-03-2014.doc"
-data: "2014"
+data: "2014-03-04"
 pdf: "https://media.seu-e.cat/acteca/820160009/2014/86ee9ad5-5684-4abe-ae1f-e35f1b87d2aa/ACTA%20PLE%20EXTRAORDINARI%204-03-2014.doc"
 pagines: 1
 paraules: 3400

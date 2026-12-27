@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802880001/2024/602b6b79-b712-4a14-b318-521adc35d15d/09-%2012_19%20Acta%20ple%20extraordinari%2019-12-2024.pdf"
-data: "2024"
+data: "2024-12-19"
 pdf: "https://media.seu-e.cat/acteca/802880001/2024/602b6b79-b712-4a14-b318-521adc35d15d/09-%2012_19%20Acta%20ple%20extraordinari%2019-12-2024.pdf"
 pagines: 6
 paraules: 2101

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43114"
 titol: "Decrets_14-03-2017"
 url: "https://seu-e.cat/documents/1475051/7294976/Decrets_14-03-2017/42dd8087-4d2d-48d6-889a-51c098f12d5a"
-data: "2017"
+data: "2017-03-14"
 pdf: "https://seu-e.cat/documents/1475051/7294976/Decrets_14-03-2017/42dd8087-4d2d-48d6-889a-51c098f12d5a"
 pagines: 3
 paraules: 1095

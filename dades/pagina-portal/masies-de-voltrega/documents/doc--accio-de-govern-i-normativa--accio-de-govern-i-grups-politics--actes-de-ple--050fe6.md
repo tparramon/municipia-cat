@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08117"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811730008/2026/3803b1c5-8d40-4b6b-8373-2a93e7897676/ACTA%20PLE%2002072026_%20RENUNCIA.pdf"
-data: "2026"
+data: "2026-07-02"
 pdf: "https://media.seu-e.cat/acteca/811730008/2026/3803b1c5-8d40-4b6b-8373-2a93e7897676/ACTA%20PLE%2002072026_%20RENUNCIA.pdf"
 pagines: 2
 paraules: 657

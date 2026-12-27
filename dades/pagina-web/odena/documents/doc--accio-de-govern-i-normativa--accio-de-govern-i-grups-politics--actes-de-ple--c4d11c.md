@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "Certificat acords de ple 03-12-20"
 url: "https://www.odena.cat/media/repository/actes_del_ple/plens_2020/Certificats_acords_ple_03-12-2020.pdf"
-data: "2020"
+data: "2020-12-03"
 pdf: "https://www.odena.cat/media/repository/actes_del_ple/plens_2020/Certificats_acords_ple_03-12-2020.pdf"
 pagines: 10
 paraules: 4286

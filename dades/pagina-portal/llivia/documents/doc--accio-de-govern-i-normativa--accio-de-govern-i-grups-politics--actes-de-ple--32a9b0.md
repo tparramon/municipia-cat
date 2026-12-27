@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2014/822a3048-461b-4bc7-a270-0096caee50a8/Esborrany%20acta%20Ple%205-2014,%20de%2023-09-2014.pdf"
-data: "2014"
+data: "2014-09-23"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2014/822a3048-461b-4bc7-a270-0096caee50a8/Esborrany%20acta%20Ple%205-2014,%20de%2023-09-2014.pdf"
 pagines: 12
 paraules: 4651

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08014"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801420002/2018/0e5966bd-6801-41a4-a384-f53f0cdf0709/20180831_ACTA%20DEL%20PLE%202018-0001%20[Acta%20Ple%20%20Extraordinari%2023-01-2018]-2.pdf"
-data: "2018"
+data: "2018-01-23"
 pdf: "https://media.seu-e.cat/acteca/801420002/2018/0e5966bd-6801-41a4-a384-f53f0cdf0709/20180831_ACTA%20DEL%20PLE%202018-0001%20[Acta%20Ple%20%20Extraordinari%2023-01-2018]-2.pdf"
 pagines: 10
 paraules: 4894

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703720002/2014/c388336f-74eb-4447-ac7d-6867c9fda0c0/Ple%20%20extraordinari%2024-09-2014.pdf"
-data: "2014"
+data: "2014-09-24"
 pdf: "https://media.seu-e.cat/acteca/1703720002/2014/c388336f-74eb-4447-ac7d-6867c9fda0c0/Ple%20%20extraordinari%2024-09-2014.pdf"
 pagines: 3
 paraules: 1724

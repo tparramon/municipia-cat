@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "08004"
 titol: "INFORME 13_2026 Informe compte general 2024"
 url: "https://www.alpens.cat/media/repository/documents_oficials/Informes_Sindicatura_Comptes_Catalunya/INF_13_2026_CG_2024_10092026.pdf"
-data: "2024"
+data: "2026-09-10"
 pdf: "https://www.alpens.cat/media/repository/documents_oficials/Informes_Sindicatura_Comptes_Catalunya/INF_13_2026_CG_2024_10092026.pdf"
 pagines: 142
 paraules: 46820

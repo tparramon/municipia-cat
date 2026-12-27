@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2022/74c67ff0-c9bd-47d8-bbf5-52c31c813033/ACTA%2020-12-2022.pdf"
-data: "2022"
+data: "2022-12-20"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2022/74c67ff0-c9bd-47d8-bbf5-52c31c813033/ACTA%2020-12-2022.pdf"
 pagines: 27
 paraules: 12936

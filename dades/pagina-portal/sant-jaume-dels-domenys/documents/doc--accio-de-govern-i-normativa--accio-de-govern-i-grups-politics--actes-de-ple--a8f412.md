@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2023/a9338b7b-fdfb-4af7-a2ae-0140bd4dcc06/ACTA%20PLE%20EXTRAORDINARI%2022-05-2023.pdf"
-data: "2023"
+data: "2023-05-22"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2023/a9338b7b-fdfb-4af7-a2ae-0140bd4dcc06/ACTA%20PLE%20EXTRAORDINARI%2022-05-2023.pdf"
 pagines: 2
 paraules: 473

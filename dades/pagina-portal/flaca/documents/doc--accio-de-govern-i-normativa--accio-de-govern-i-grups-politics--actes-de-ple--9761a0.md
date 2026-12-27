@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2018/8fe60217-2cd2-436e-a19a-6f28486ea98f/01%20PLE%20ORDINARI%20%2023-01-2018%20_B%c9_.pdf"
-data: "2018"
+data: "2018-01-23"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2018/8fe60217-2cd2-436e-a19a-6f28486ea98f/01%20PLE%20ORDINARI%20%2023-01-2018%20_B%c9_.pdf"
 pagines: 3
 paraules: 1090

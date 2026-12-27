@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43138"
 titol: "[28.05.2026] Acta Ple Extraordinària - Ajuntament de Santa Bàrbara"
 url: "https://media.seu-e.cat/acteca/4313840003/2026/617f2b74-c3f7-47d8-94e8-46da7e0f1d26/2026-05-28_Ple_extraordinari.pdf"
-data: "2026"
+data: "2026-05-28"
 pdf: "https://media.seu-e.cat/acteca/4313840003/2026/617f2b74-c3f7-47d8-94e8-46da7e0f1d26/2026-05-28_Ple_extraordinari.pdf"
 pagines: 13
 paraules: 4335

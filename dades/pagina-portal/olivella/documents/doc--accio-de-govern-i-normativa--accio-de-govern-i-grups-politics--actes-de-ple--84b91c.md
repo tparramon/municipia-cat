@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2019/a9584c79-9bc7-44c7-9e23-44305e2099d6/Diligencia11062019.pdf"
-data: "2019"
+data: "2019-06-11"
 pdf: "https://media.seu-e.cat/acteca/814830008/2019/a9584c79-9bc7-44c7-9e23-44305e2099d6/Diligencia11062019.pdf"
 pagines: 1
 paraules: 345

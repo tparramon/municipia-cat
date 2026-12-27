@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311660009/2010/e7c03e63-8155-4685-b4d5-53ab930ce023/ACTA%2011PE%2016-12-2010.pdf"
-data: "2010"
+data: "2010-12-16"
 pdf: "https://media.seu-e.cat/acteca/4311660009/2010/e7c03e63-8155-4685-b4d5-53ab930ce023/ACTA%2011PE%2016-12-2010.pdf"
 pagines: 3
 paraules: 1440

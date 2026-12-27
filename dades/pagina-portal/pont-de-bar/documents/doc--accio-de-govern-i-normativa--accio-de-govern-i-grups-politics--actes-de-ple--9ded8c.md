@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25030"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503060009/2019/51db8ae1-ec5a-4f03-9ce4-8ca273093024/03%2012-06-2019%20Acta%20Ple%20-sense%20dades%20personals-.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/2503060009/2019/51db8ae1-ec5a-4f03-9ce4-8ca273093024/03%2012-06-2019%20Acta%20Ple%20-sense%20dades%20personals-.pdf"
 pagines: 2
 paraules: 609

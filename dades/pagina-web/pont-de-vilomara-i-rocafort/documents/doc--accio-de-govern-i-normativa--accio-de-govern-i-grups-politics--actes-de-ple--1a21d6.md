@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple 17 de novembre de 2026 - Ordinari"
 url: "https://www.elpont.cat/media/repository/plens/2026/11._NOVEMBRE/08-26_Convocatoria_ple_17-11-2026.pdf"
-data: "2026"
+data: "2026-11-17"
 pdf: "https://www.elpont.cat/media/repository/plens/2026/11._NOVEMBRE/08-26_Convocatoria_ple_17-11-2026.pdf"
 pagines: 1
 paraules: 185

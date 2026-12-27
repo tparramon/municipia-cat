@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703720002/2020/cb91b712-88fa-43f2-9adf-4d05acdbd2bb/Acta%201-2020%20Ple%20Campelles%2028022020.pdf"
-data: "2020"
+data: "2020-02-28"
 pdf: "https://media.seu-e.cat/acteca/1703720002/2020/cb91b712-88fa-43f2-9adf-4d05acdbd2bb/Acta%201-2020%20Ple%20Campelles%2028022020.pdf"
 pagines: 27
 paraules: 12652

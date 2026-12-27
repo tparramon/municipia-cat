@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08025"
 titol: "Anunci de notificació de 21 d'agost de 2026 en procediment de notificació infructuosa en Gestió Urbanística."
 url: "https://www.bruc.cat/media/repository/ajuntament/urbanisme/reparcelacio_Bruc_Residencial/PUBLICACIO_ANUNCI_BOPB_28082026.pdf"
-data: "2026"
+data: "2026-08-28"
 pdf: "https://www.bruc.cat/media/repository/ajuntament/urbanisme/reparcelacio_Bruc_Residencial/PUBLICACIO_ANUNCI_BOPB_28082026.pdf"
 pagines: 3
 paraules: 725

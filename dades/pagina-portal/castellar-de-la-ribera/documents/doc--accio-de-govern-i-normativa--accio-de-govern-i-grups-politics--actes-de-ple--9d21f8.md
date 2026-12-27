@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2506420002/2010/036507aa-f035-4575-bfcf-93b2bb7659af/Acta11%20ORDINARIA%209-12-2010.doc"
-data: "2010"
+data: "2010-12-09"
 pdf: "https://media.seu-e.cat/acteca/2506420002/2010/036507aa-f035-4575-bfcf-93b2bb7659af/Acta11%20ORDINARIA%209-12-2010.doc"
 pagines: 1
 paraules: 2364

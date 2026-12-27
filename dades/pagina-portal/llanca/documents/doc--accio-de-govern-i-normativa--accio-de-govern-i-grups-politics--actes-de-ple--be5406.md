@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2016/0ee66111-0452-41c4-939a-69d4a2581b02/ACTA%20PLE%20EXTR%2015-12-16%20%20ratificada.pdf"
-data: "2015-12-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2016/0ee66111-0452-41c4-939a-69d4a2581b02/ACTA%20PLE%20EXTR%2015-12-16%20%20ratificada.pdf"
 pagines: 11
 paraules: 7276

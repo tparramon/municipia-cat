@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17120"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712080001/2021/168ad091-40c6-4c0f-85a8-99bb328a76ba/ACTA%20PLE%2023-09-2021.pdf"
-data: "2021"
+data: "2021-09-23"
 pdf: "https://media.seu-e.cat/acteca/1712080001/2021/168ad091-40c6-4c0f-85a8-99bb328a76ba/ACTA%20PLE%2023-09-2021.pdf"
 pagines: 38
 paraules: 17832

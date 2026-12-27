@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809610007/2023/b529e13d-2c75-413d-8b68-97a34207ed06/Acta%20Ple%2026-06-23%20sorteig.pdf"
-data: "2026-06-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/809610007/2023/b529e13d-2c75-413d-8b68-97a34207ed06/Acta%20Ple%2026-06-23%20sorteig.pdf"
 pagines: 3
 paraules: 905

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 11/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+11+SISCO+RIBO+AUTORITZA+LLENYA+23012024.pdf/1676fc79-9c9f-40ec-8914-4906fd81b8a1"
-data: "2024"
+data: "2024-01-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+11+SISCO+RIBO+AUTORITZA+LLENYA+23012024.pdf/1676fc79-9c9f-40ec-8914-4906fd81b8a1"
 pagines: 1
 paraules: 147

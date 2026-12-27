@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507880001/2023/a35e8487-4a4d-44ac-9dcc-923ed7663824/ACTA%20SS%20PLE%20ORDINARI%2020%20JULIOL%2003112023.pdf"
-data: "2023"
+data: "2023-11-03"
 pdf: "https://media.seu-e.cat/acteca/2507880001/2023/a35e8487-4a4d-44ac-9dcc-923ed7663824/ACTA%20SS%20PLE%20ORDINARI%2020%20JULIOL%2003112023.pdf"
 pagines: 29
 paraules: 10727

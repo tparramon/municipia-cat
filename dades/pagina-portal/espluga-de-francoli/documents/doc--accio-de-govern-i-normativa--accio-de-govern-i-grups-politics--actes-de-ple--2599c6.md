@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2018/dc23493f-28cb-4e4c-a068-fcf2bc787832/Esborrany%20Acta%20del%20Ple%2007-2018%20de%2009-08-2018.pdf"
-data: "2018"
+data: "2018-08-09"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2018/dc23493f-28cb-4e4c-a068-fcf2bc787832/Esborrany%20Acta%20del%20Ple%2007-2018%20de%2009-08-2018.pdf"
 pagines: 24
 paraules: 10931

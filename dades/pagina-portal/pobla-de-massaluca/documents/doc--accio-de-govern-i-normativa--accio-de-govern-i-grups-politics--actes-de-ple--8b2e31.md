@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43110"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311070005/2011/e78d8a89-0a2f-43e4-912c-7f1f971f2d42/Acta%20sessi%f3%20urgent%2016-06-2011.pdf"
-data: "2011"
+data: "2011-06-16"
 pdf: "https://media.seu-e.cat/acteca/4311070005/2011/e78d8a89-0a2f-43e4-912c-7f1f971f2d42/Acta%20sessi%f3%20urgent%2016-06-2011.pdf"
 pagines: 4
 paraules: 1218

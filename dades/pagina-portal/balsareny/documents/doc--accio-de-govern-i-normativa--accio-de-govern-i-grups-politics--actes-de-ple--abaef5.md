@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2025/d731226e-10c4-4f06-a2a1-08353806513b/Acta%202-10-2025%20anonimitzada.pdf"
-data: "2025"
+data: "2025-10-02"
 pdf: "https://media.seu-e.cat/acteca/801800000/2025/d731226e-10c4-4f06-a2a1-08353806513b/Acta%202-10-2025%20anonimitzada.pdf"
 pagines: 123
 paraules: 63943

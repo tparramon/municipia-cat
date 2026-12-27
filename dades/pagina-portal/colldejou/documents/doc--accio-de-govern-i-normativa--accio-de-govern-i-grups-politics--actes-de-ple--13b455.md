@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2020/74d0b236-aa7d-486d-a030-21da0817c935/Acta%20Ple%2028-02-2020.pdf"
-data: "2020"
+data: "2020-02-28"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2020/74d0b236-aa7d-486d-a030-21da0817c935/Acta%20Ple%2028-02-2020.pdf"
 pagines: 9
 paraules: 3377

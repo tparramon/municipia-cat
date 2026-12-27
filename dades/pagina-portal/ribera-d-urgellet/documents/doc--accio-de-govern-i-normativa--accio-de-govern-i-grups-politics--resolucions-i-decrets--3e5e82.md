@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 24/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+24+LLIC+OBRES+XAVIER+REQUENA+14032022.pdf/6cca61e9-83d0-47a3-81c1-9a6cb495f824"
-data: "2022"
+data: "2022-03-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+24+LLIC+OBRES+XAVIER+REQUENA+14032022.pdf/6cca61e9-83d0-47a3-81c1-9a6cb495f824"
 pagines: 2
 paraules: 553

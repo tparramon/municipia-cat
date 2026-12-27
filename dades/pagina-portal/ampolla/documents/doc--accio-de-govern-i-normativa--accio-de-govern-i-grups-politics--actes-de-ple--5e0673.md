@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43906"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390600000/2025/f75f79f4-1ac3-4ca7-960e-f28cef3f2ae2/11-PLE_21-08-2025.pdf"
-data: "2025"
+data: "2025-08-21"
 pdf: "https://media.seu-e.cat/acteca/4390600000/2025/f75f79f4-1ac3-4ca7-960e-f28cef3f2ae2/11-PLE_21-08-2025.pdf"
 pagines: 65
 paraules: 31910

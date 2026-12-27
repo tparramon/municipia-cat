@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple extraordinari del 24 de juliol de 2025"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2025/ACTA_PLE_SESSIO_24-07-2025.pdf"
-data: "2025"
+data: "2025-07-24"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2025/ACTA_PLE_SESSIO_24-07-2025.pdf"
 pagines: 14
 paraules: 7979

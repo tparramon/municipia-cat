@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2017/dd7bd192-e508-448d-b1ca-f1b9958f44db/ACTA_PLE%20JULIOL%20ORDINARIA%2019072017.pdf"
-data: "2017"
+data: "2017-07-19"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2017/dd7bd192-e508-448d-b1ca-f1b9958f44db/ACTA_PLE%20JULIOL%20ORDINARIA%2019072017.pdf"
 pagines: 11
 paraules: 3919

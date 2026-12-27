@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2020/f1f1b567-b008-4dd3-af77-d1ed25bbba5e/Acta%20PLE%204%20ordinari%20de%20data%2029072020.pdf"
-data: "2020"
+data: "2020-07-29"
 pdf: "https://media.seu-e.cat/acteca/817990004/2020/f1f1b567-b008-4dd3-af77-d1ed25bbba5e/Acta%20PLE%204%20ordinari%20de%20data%2029072020.pdf"
 pagines: 12
 paraules: 4267

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 49/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+49+ECOGES+1A+OCUPA+LLOC+14+A+19032024.pdf/9a94b4b1-081e-4119-b737-9405a6aafe7a"
-data: "2024"
+data: "2024-03-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+49+ECOGES+1A+OCUPA+LLOC+14+A+19032024.pdf/9a94b4b1-081e-4119-b737-9405a6aafe7a"
 pagines: 4
 paraules: 707

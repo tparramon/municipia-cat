@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2012/edd2d846-d0a3-41e0-a13a-4b54b70b2639/Acta%20Ple-06%20de%2031-05-2012.pdf"
-data: "2012"
+data: "2012-05-31"
 pdf: "https://media.seu-e.cat/acteca/827850006/2012/edd2d846-d0a3-41e0-a13a-4b54b70b2639/Acta%20Ple-06%20de%2031-05-2012.pdf"
 pagines: 20
 paraules: 10296

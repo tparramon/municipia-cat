@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2021/9a77e5c7-dda1-43ad-9350-d670cfb52a0a/ACTA_PLE%20EXTRAORDINARI%2008_2021%2009072021.pdf"
-data: "2021"
+data: "2021-07-09"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2021/9a77e5c7-dda1-43ad-9350-d670cfb52a0a/ACTA_PLE%20EXTRAORDINARI%2008_2021%2009072021.pdf"
 pagines: 40
 paraules: 22871

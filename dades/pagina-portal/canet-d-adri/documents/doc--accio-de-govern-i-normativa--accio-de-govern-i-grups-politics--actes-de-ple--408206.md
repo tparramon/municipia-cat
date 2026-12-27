@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704050006/2024/55191e4c-26d4-4736-9ac3-dc25a9ce5f36/Acta%20de%20la%20sessi%f3%20ordin%e0ria%2026-09-2024.pdf"
-data: "2024"
+data: "2024-09-26"
 pdf: "https://media.seu-e.cat/acteca/1704050006/2024/55191e4c-26d4-4736-9ac3-dc25a9ce5f36/Acta%20de%20la%20sessi%f3%20ordin%e0ria%2026-09-2024.pdf"
 pagines: 22
 paraules: 8634

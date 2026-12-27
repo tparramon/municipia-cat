@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2023/63e7103e-9574-4adc-b970-9cb1b36f28cb/20230530_ACTA%20DEL%20PLE%202023-0002%20[Acta%20sessi%f3%20de%20Ple%2013-3-2023].pdf"
-data: "2023"
+data: "2023-03-13"
 pdf: "https://media.seu-e.cat/acteca/803990004/2023/63e7103e-9574-4adc-b970-9cb1b36f28cb/20230530_ACTA%20DEL%20PLE%202023-0002%20[Acta%20sessi%f3%20de%20Ple%2013-3-2023].pdf"
 pagines: 20
 paraules: 8115

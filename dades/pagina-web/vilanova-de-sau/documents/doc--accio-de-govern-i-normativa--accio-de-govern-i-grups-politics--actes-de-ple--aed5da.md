@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta Ple 3 d'abril de 2023"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/Ple_2023/ACTA_PLE_2023_3_SESSIO_ORDINARIA_3_D_ABRIL_DE_2023_04042023.PDF"
-data: "2023"
+data: "2023-04-04"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/Ple_2023/ACTA_PLE_2023_3_SESSIO_ORDINARIA_3_D_ABRIL_DE_2023_04042023.PDF"
 pagines: 12
 paraules: 4160

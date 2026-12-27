@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25169"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516920002/2019/3bd3872c-2740-4595-9d3b-7f046923fd1d/ACTA%20PLE%2013122019.pdf"
-data: "2019"
+data: "2019-12-13"
 pdf: "https://media.seu-e.cat/acteca/2516920002/2019/3bd3872c-2740-4595-9d3b-7f046923fd1d/ACTA%20PLE%2013122019.pdf"
 pagines: 17
 paraules: 5706

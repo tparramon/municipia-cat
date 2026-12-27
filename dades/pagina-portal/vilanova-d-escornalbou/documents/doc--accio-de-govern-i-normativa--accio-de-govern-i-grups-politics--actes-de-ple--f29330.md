@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316710007/2013/1e794fd5-cd9c-4951-b34d-6d8ae6199cea/1.%20ACTA%20PLE%20%2004-06-2013.pdf"
-data: "2013"
+data: "2013-06-04"
 pdf: "https://media.seu-e.cat/acteca/4316710007/2013/1e794fd5-cd9c-4951-b34d-6d8ae6199cea/1.%20ACTA%20PLE%20%2004-06-2013.pdf"
 pagines: 2
 paraules: 587

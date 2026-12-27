@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17130"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713060009/2016/0464d511-b037-4c1a-9415-205f7fb6ffcd/acta%201-02-2016%20per%20penjar%20weeb.pdf"
-data: "2016"
+data: "2016-02-01"
 pdf: "https://media.seu-e.cat/acteca/1713060009/2016/0464d511-b037-4c1a-9415-205f7fb6ffcd/acta%201-02-2016%20per%20penjar%20weeb.pdf"
 pagines: 4
 paraules: 815

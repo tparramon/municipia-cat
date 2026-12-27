@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2019/b1f64092-807e-4f47-8909-8d60a15a7566/N%BA8%20Acta%20Ple%20Funcionament%208-7-2019%20Ext.docx"
-data: "2019"
+data: "2019-07-08"
 pdf: "https://media.seu-e.cat/acteca/804250006/2019/b1f64092-807e-4f47-8909-8d60a15a7566/N%BA8%20Acta%20Ple%20Funcionament%208-7-2019%20Ext.docx"
 pagines: 1
 paraules: 3432

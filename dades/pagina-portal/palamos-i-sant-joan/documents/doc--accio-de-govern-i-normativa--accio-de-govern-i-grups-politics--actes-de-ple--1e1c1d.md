@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17118"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711810007/2022/572648ad-ef12-4347-bb0a-f939e9abdb49/Acta_Ple_06_21-06-2022_S.pdf"
-data: "2022"
+data: "2022-06-21"
 pdf: "https://media.seu-e.cat/acteca/1711810007/2022/572648ad-ef12-4347-bb0a-f939e9abdb49/Acta_Ple_06_21-06-2022_S.pdf"
 pagines: 21
 paraules: 7035

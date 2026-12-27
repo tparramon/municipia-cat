@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni AMPA IE Renaixença"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_AMPA-IE-RENAIXENA-2023-SIGNAT-TOTS.pdf_27122023_27122023.pdf"
-data: "2024"
+data: "2023-12-27"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_AMPA-IE-RENAIXENA-2023-SIGNAT-TOTS.pdf_27122023_27122023.pdf"
 pagines: 5
 paraules: 2336

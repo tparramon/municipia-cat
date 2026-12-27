@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302900000/2020/ba2d1281-3ad0-4eb2-8ae4-f677f94f48b8/ACTA%20PLE%202020-5%20Sessi%f3%20ordin%e0ria_16-09-2020.pdf"
-data: "2020"
+data: "2020-09-16"
 pdf: "https://media.seu-e.cat/acteca/4302900000/2020/ba2d1281-3ad0-4eb2-8ae4-f677f94f48b8/ACTA%20PLE%202020-5%20Sessi%f3%20ordin%e0ria_16-09-2020.pdf"
 pagines: 27
 paraules: 9145

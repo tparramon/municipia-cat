@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2022/0576e269-985f-475f-9259-f205710dcd7d/ACTA%20PE%2014122022.pdf"
-data: "2022"
+data: "2022-12-14"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2022/0576e269-985f-475f-9259-f205710dcd7d/ACTA%20PE%2014122022.pdf"
 pagines: 2
 paraules: 570

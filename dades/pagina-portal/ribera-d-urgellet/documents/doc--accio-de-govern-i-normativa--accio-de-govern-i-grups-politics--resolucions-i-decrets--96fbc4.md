@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 87/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+87+ADJUDICACIO+DIPOSIT+PLA+22052024.pdf/b0c55166-e260-4b63-9174-b5721c2df811"
-data: "2024"
+data: "2024-05-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+87+ADJUDICACIO+DIPOSIT+PLA+22052024.pdf/b0c55166-e260-4b63-9174-b5721c2df811"
 pagines: 2
 paraules: 500

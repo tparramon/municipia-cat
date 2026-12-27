@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43176"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317630008/2024/569cef8e-d233-4ced-b3fe-83b5c53301a8/1-2024.pdf"
-data: "2024"
+data: "2024-01-08"
 pdf: "https://media.seu-e.cat/acteca/4317630008/2024/569cef8e-d233-4ced-b3fe-83b5c53301a8/1-2024.pdf"
 pagines: 45
 paraules: 18372

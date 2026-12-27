@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704640003/2022/3add02f4-d62d-43d8-bbdf-e6317faec4d6/ACTA%20PLE%2021-11-2022.pdf"
-data: "2022"
+data: "2022-11-21"
 pdf: "https://media.seu-e.cat/acteca/1704640003/2022/3add02f4-d62d-43d8-bbdf-e6317faec4d6/ACTA%20PLE%2021-11-2022.pdf"
 pagines: 31
 paraules: 10546

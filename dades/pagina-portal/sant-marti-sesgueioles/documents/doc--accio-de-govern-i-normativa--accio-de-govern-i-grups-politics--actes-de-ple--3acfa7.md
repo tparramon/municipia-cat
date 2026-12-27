@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2022/f63604c1-652b-4ba2-858f-599a84089c7c/Acta%20Ple%20oridnaria%2002-11-2022.pdf"
-data: "2022"
+data: "2022-11-02"
 pdf: "https://media.seu-e.cat/acteca/822860009/2022/f63604c1-652b-4ba2-858f-599a84089c7c/Acta%20Ple%20oridnaria%2002-11-2022.pdf"
 pagines: 11
 paraules: 4693

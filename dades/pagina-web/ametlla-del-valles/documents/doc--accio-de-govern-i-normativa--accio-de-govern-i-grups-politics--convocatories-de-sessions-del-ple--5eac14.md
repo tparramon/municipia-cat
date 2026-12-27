@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08005"
 titol: "Convocatòria Ple ordinari de 28 de març de 2022"
 url: "https://www.ametlla.cat/media/repository/plens/ordres_dia_plens/2022/ORDRE_DEL_DIA_PLE_ORDINARI_28-3-2022.pdf"
-data: "2022"
+data: "2022-03-28"
 pdf: "https://www.ametlla.cat/media/repository/plens/ordres_dia_plens/2022/ORDRE_DEL_DIA_PLE_ORDINARI_28-3-2022.pdf"
 pagines: 1
 paraules: 273

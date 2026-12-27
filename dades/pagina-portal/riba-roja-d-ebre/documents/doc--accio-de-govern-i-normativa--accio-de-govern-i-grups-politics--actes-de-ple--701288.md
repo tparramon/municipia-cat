@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312510007/2024/ba3f62a8-03d9-4482-a1eb-f89be9d0d21f/Acta%2010%20Ple%20extraordinari%2031-10-2024.pdf"
-data: "2024"
+data: "2024-10-31"
 pdf: "https://media.seu-e.cat/acteca/4312510007/2024/ba3f62a8-03d9-4482-a1eb-f89be9d0d21f/Acta%2010%20Ple%20extraordinari%2031-10-2024.pdf"
 pagines: 27
 paraules: 10266

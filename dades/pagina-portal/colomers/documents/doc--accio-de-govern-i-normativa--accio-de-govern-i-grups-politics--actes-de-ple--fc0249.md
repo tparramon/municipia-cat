@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17055"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705580001/2025/b794184e-087c-40f5-a81e-ad7454b64f5b/Acta%20Ple%20Ordinari%2024-07-25.pdf"
-data: "2024-07-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/1705580001/2025/b794184e-087c-40f5-a81e-ad7454b64f5b/Acta%20Ple%20Ordinari%2024-07-25.pdf"
 pagines: 53
 paraules: 21692

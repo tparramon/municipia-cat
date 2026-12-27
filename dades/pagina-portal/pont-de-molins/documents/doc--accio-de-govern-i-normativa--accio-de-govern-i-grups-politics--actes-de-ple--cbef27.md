@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2022/206d6410-bf8c-455d-a870-e020763cc932/ACTA%20PO%2007042022.pdf"
-data: "2022"
+data: "2022-04-07"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2022/206d6410-bf8c-455d-a870-e020763cc932/ACTA%20PO%2007042022.pdf"
 pagines: 90
 paraules: 30496

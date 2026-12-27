@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43138"
 titol: "[14.08.2025] Acta Ple Extraordinària - Ajuntament de Santa Bàrbara"
 url: "https://media.seu-e.cat/acteca/4313840003/2025/7849911c-9593-442a-afd6-688d6cea37a0/2025-08-14_extraordinari.pdf"
-data: "2025"
+data: "2025-08-14"
 pdf: "https://media.seu-e.cat/acteca/4313840003/2025/7849911c-9593-442a-afd6-688d6cea37a0/2025-08-14_extraordinari.pdf"
 pagines: 38
 paraules: 16458

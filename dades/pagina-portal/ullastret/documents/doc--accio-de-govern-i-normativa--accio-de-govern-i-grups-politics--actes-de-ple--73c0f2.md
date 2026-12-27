@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17205"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720570005/2024/60540a25-3c01-4b1c-8c19-4ae49b58c08e/1.%2014062023%20acta%20ultima%20sessio%20ple.pdf"
-data: "2024"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/1720570005/2024/60540a25-3c01-4b1c-8c19-4ae49b58c08e/1.%2014062023%20acta%20ultima%20sessio%20ple.pdf"
 pagines: 2
 paraules: 403

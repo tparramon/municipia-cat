@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2019/224480d2-2af2-4e54-9bcd-499db1ea4551/10.-%20Acta%20Ple%2027-09-2019.pdf"
-data: "2019"
+data: "2019-09-27"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2019/224480d2-2af2-4e54-9bcd-499db1ea4551/10.-%20Acta%20Ple%2027-09-2019.pdf"
 pagines: 14
 paraules: 5068

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2014/3bec3fbd-f583-47af-8231-de3d1c86c0f2/Ple%2022-01-2014.doc"
-data: "2014"
+data: "2014-01-22"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2014/3bec3fbd-f583-47af-8231-de3d1c86c0f2/Ple%2022-01-2014.doc"
 pagines: 1
 paraules: 3433

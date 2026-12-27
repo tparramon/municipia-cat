@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Convocatòria Ple Extraordinari 26 de setembre de 2024"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/convocatories_ple/convocatories_2024/DEC_ALC_2024_143_Convocatoria_PLE-26_09_2024-8_23092024.PDF"
-data: "2024"
+data: "2024-09-23"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/convocatories_ple/convocatories_2024/DEC_ALC_2024_143_Convocatoria_PLE-26_09_2024-8_23092024.PDF"
 pagines: 1
 paraules: 202

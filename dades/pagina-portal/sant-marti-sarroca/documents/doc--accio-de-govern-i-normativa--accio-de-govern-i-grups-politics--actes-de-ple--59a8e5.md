@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822700000/2021/41879605-56d0-438e-af59-715651ef320c/04.-%20ACTA%20PLE%2024-04-2021.pdf"
-data: "2021"
+data: "2021-04-24"
 pdf: "https://media.seu-e.cat/acteca/822700000/2021/41879605-56d0-438e-af59-715651ef320c/04.-%20ACTA%20PLE%2024-04-2021.pdf"
 pagines: 18
 paraules: 8694

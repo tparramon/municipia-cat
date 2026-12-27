@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 21/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+21+QUIM+FARGAS%2C+BANCS+I+TAULES+24022026.pdf/3a3847e7-889d-4755-b471-b437f3dc1efa"
-data: "2026"
+data: "2026-02-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+21+QUIM+FARGAS%2C+BANCS+I+TAULES+24022026.pdf/3a3847e7-889d-4755-b471-b437f3dc1efa"
 pagines: 2
 paraules: 379

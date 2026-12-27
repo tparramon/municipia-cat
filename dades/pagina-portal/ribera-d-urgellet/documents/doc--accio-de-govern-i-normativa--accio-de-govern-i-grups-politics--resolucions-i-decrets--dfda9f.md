@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 39/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+39+ADJUDIC+LIGNUS+ENGINYERS+11042022.pdf/515ebb08-9ea1-4082-b686-ac30a2d9d0a6"
-data: "2022"
+data: "2022-04-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+39+ADJUDIC+LIGNUS+ENGINYERS+11042022.pdf/515ebb08-9ea1-4082-b686-ac30a2d9d0a6"
 pagines: 1
 paraules: 207

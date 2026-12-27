@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08129"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812900000/2021/a271508d-2692-4bbb-b91b-3c411e03c9bc/02%20Ple%2002-03-2021%20poliesportiva.doc.pdf"
-data: "2021"
+data: "2021-03-02"
 pdf: "https://media.seu-e.cat/acteca/812900000/2021/a271508d-2692-4bbb-b91b-3c411e03c9bc/02%20Ple%2002-03-2021%20poliesportiva.doc.pdf"
 pagines: 2
 paraules: 1348

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25013"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501380001/2017/a812c872-9b63-4903-ac1f-8005c0206adb/4.-%20Acta%2014-12-2017.pdf"
-data: "2017"
+data: "2017-12-14"
 pdf: "https://media.seu-e.cat/acteca/2501380001/2017/a812c872-9b63-4903-ac1f-8005c0206adb/4.-%20Acta%2014-12-2017.pdf"
 pagines: 4
 paraules: 1200

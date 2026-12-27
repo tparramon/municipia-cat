@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17198"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719840003/2012/f58da083-8056-4d8b-bec6-3e9735b706e6/ACTA%2009-05-2012%20TRAMESA%20ALS%20REGIDORS.pdf"
-data: "2012"
+data: "2012-05-09"
 pdf: "https://media.seu-e.cat/acteca/1719840003/2012/f58da083-8056-4d8b-bec6-3e9735b706e6/ACTA%2009-05-2012%20TRAMESA%20ALS%20REGIDORS.pdf"
 pagines: 10
 paraules: 2978

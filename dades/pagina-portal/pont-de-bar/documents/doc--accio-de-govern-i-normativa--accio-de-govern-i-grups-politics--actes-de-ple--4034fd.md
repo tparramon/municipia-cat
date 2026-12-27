@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25030"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503060009/2023/308182de-9a79-4bc6-af06-bb78a921cb74/06%2018-07-2023%20-Organitzaci%f3%20i%20altres%20-Sense%20dades%20personals-.pdf"
-data: "2023"
+data: "2023-07-18"
 pdf: "https://media.seu-e.cat/acteca/2503060009/2023/308182de-9a79-4bc6-af06-bb78a921cb74/06%2018-07-2023%20-Organitzaci%f3%20i%20altres%20-Sense%20dades%20personals-.pdf"
 pagines: 11
 paraules: 5094

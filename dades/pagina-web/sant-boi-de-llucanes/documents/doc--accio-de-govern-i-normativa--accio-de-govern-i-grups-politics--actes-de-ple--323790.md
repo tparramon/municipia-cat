@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Convocatòria del ple ordinari del dia 15 de novembre de 2023"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_08/CONVOC_PLE_ORDINARI_15112023_09112023.pdf"
-data: "2023"
+data: "2023-11-15"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_08/CONVOC_PLE_ORDINARI_15112023_09112023.pdf"
 pagines: 1
 paraules: 272

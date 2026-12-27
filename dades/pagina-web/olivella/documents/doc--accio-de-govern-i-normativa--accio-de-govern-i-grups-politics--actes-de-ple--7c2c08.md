@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "Relacions de propostes ple 25 juliol 2023"
 url: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_25072023/Relaciopropostes_PLE_25072023.pdf"
-data: "2023"
+data: "2023-07-25"
 pdf: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_25072023/Relaciopropostes_PLE_25072023.pdf"
 pagines: 28
 paraules: 11355

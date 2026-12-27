@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2024/ff9b5560-5013-4d80-9403-ea0941f08f47/ACTA%20ORDINARIA%20PLE%2003122024.pdf"
-data: "2024"
+data: "2024-12-03"
 pdf: "https://media.seu-e.cat/acteca/814580001/2024/ff9b5560-5013-4d80-9403-ea0941f08f47/ACTA%20ORDINARIA%20PLE%2003122024.pdf"
 pagines: 74
 paraules: 32158

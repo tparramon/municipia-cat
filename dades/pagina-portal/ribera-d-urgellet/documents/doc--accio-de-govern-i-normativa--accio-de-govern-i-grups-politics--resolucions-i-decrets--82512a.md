@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 141/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+141+MONTSERRAT+GARCIA+28102026.pdf/8b95ac15-db39-4b04-b43f-40d9472d1ca1"
-data: "2026"
+data: "2026-10-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+141+MONTSERRAT+GARCIA+28102026.pdf/8b95ac15-db39-4b04-b43f-40d9472d1ca1"
 pagines: 2
 paraules: 421

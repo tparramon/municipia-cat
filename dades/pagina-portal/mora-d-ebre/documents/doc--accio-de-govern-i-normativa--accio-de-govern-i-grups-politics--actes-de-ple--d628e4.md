@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43093"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309390004/2024/0547d901-b264-4604-b641-74fcfaf90a80/ACTA%205%20PLE%2025-04-2024.pdf"
-data: "2024"
+data: "2024-04-25"
 pdf: "https://media.seu-e.cat/acteca/4309390004/2024/0547d901-b264-4604-b641-74fcfaf90a80/ACTA%205%20PLE%2025-04-2024.pdf"
 pagines: 44
 paraules: 16250

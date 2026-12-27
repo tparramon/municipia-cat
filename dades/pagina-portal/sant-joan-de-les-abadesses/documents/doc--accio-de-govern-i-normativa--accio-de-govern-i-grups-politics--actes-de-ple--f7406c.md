@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2012/c0e0cf64-1f5c-41a4-a098-2c942bc9d6bc/ACTA%20PLE%20DE%2027-07-12.pdf_signat.pdf_signat.pdf"
-data: "2027-07-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2012/c0e0cf64-1f5c-41a4-a098-2c942bc9d6bc/ACTA%20PLE%20DE%2027-07-12.pdf_signat.pdf_signat.pdf"
 pagines: 21
 paraules: 16392

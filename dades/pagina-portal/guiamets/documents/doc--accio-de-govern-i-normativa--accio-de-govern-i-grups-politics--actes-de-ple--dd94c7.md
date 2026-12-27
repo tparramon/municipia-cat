@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2023/ab3edbf4-a196-4f74-9598-07a1a601ab7c/9-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2004-12-2023.pdf"
-data: "2023"
+data: "2023-12-04"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2023/ab3edbf4-a196-4f74-9598-07a1a601ab7c/9-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2004-12-2023.pdf"
 pagines: 8
 paraules: 3254

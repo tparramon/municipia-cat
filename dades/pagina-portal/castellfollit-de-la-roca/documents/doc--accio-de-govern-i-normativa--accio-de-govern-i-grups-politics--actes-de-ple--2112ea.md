@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704640003/2022/6cd0ee55-6859-419c-85f9-3d31da9c97c1/Acta%20Ple%2013-7-2022.pdf"
-data: "2022"
+data: "2022-07-13"
 pdf: "https://media.seu-e.cat/acteca/1704640003/2022/6cd0ee55-6859-419c-85f9-3d31da9c97c1/Acta%20Ple%2013-7-2022.pdf"
 pagines: 28
 paraules: 9800

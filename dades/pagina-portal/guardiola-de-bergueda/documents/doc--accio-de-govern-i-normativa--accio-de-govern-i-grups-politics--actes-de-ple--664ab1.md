@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2011/ccd429bf-5a56-4dc2-90da-b84727460e73/ESBORRANY%20ACTA%20PLE%20CONSTITUCI%d3%2011-06-2011.doc"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/809960009/2011/ccd429bf-5a56-4dc2-90da-b84727460e73/ESBORRANY%20ACTA%20PLE%20CONSTITUCI%d3%2011-06-2011.doc"
 pagines: 1
 paraules: 1653

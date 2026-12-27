@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2020/39cf8707-e6d9-4441-a3e4-41e1a137fe3a/ACTA_PLE%20ORDINARI%2006_2020%2027082020.pdf"
-data: "2020"
+data: "2020-08-27"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2020/39cf8707-e6d9-4441-a3e4-41e1a137fe3a/ACTA_PLE%20ORDINARI%2006_2020%2027082020.pdf"
 pagines: 11
 paraules: 752

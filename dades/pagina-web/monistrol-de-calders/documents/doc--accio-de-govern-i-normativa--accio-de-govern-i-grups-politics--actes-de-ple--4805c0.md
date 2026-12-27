@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "Acta"
 url: "https://www.monistroldecalders.cat/media/repository/documents_oficials/actes_del_ple/ACTA_DEL_PLE_EXTRAORDINARI_27-06-2019.pdf"
-data: "2019"
+data: "2019-06-27"
 pdf: "https://www.monistroldecalders.cat/media/repository/documents_oficials/actes_del_ple/ACTA_DEL_PLE_EXTRAORDINARI_27-06-2019.pdf"
 pagines: 39
 paraules: 16839

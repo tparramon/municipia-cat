@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "43003"
 titol: "Acta_Junta_Govern_13-03-2026"
 url: "https://seu-e.cat/documents/1238226/5509627/Acta_Junta_Govern_13-03-2026.pdf/70a92571-e936-4f2f-8af8-d2d19f66575b"
-data: "2026"
+data: "2026-03-13"
 pdf: "https://seu-e.cat/documents/1238226/5509627/Acta_Junta_Govern_13-03-2026.pdf/70a92571-e936-4f2f-8af8-d2d19f66575b"
 pagines: 12
 paraules: 5732

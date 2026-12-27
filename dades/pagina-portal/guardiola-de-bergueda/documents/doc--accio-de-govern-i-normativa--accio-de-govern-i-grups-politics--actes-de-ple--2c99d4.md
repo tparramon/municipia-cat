@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2014/54e751f6-9c93-4935-9b3a-6800d9b3d1ff/ESBORRANY%20ACTA%20PLE%20ORDINARI%2016-06-2014.doc"
-data: "2014"
+data: "2014-06-16"
 pdf: "https://media.seu-e.cat/acteca/809960009/2014/54e751f6-9c93-4935-9b3a-6800d9b3d1ff/ESBORRANY%20ACTA%20PLE%20ORDINARI%2016-06-2014.doc"
 pagines: 1
 paraules: 2885

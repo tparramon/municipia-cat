@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701230008/2022/371a3b7d-2f48-4f21-b92e-74a57f16d18c/6.-%20ACTA%2009-11-2022.pdf"
-data: "2022"
+data: "2022-11-09"
 pdf: "https://media.seu-e.cat/acteca/1701230008/2022/371a3b7d-2f48-4f21-b92e-74a57f16d18c/6.-%20ACTA%2009-11-2022.pdf"
 pagines: 38
 paraules: 15910

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08044"
 titol: "ACORDS JUNTA 2022-12-21"
 url: "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-12-21/46f860c4-dbb4-4635-be3e-81a2a336d572"
-data: "2022"
+data: "2022-12-21"
 pdf: "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-12-21/46f860c4-dbb4-4635-be3e-81a2a336d572"
 pagines: 17
 paraules: 4604

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2018/52acf84b-4728-4775-96e7-b0ced668cb9d/ACTA%20JGL%2017122018.pdf"
-data: "2018"
+data: "2018-12-17"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2018/52acf84b-4728-4775-96e7-b0ced668cb9d/ACTA%20JGL%2017122018.pdf"
 pagines: 16
 paraules: 3102

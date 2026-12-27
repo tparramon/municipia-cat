@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2025/6d856075-7bc8-4e16-9121-53ad3a93ddfc/ACTA%20PL-2025-4%20de%2006-03-25%20-%20Extraordinari%20pressupost%20ANON.pdf"
-data: "2006-03-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/802290004/2025/6d856075-7bc8-4e16-9121-53ad3a93ddfc/ACTA%20PL-2025-4%20de%2006-03-25%20-%20Extraordinari%20pressupost%20ANON.pdf"
 pagines: 11
 paraules: 1922

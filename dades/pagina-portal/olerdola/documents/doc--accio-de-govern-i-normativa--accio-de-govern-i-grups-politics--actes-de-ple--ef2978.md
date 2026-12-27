@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2026/c141491f-5200-443e-bda6-00ee237025f7/ACTA%20JGL%20EXTRA%2024112026.pdf"
-data: "2026"
+data: "2026-11-24"
 pdf: "https://media.seu-e.cat/acteca/814580001/2026/c141491f-5200-443e-bda6-00ee237025f7/ACTA%20JGL%20EXTRA%2024112026.pdf"
 pagines: 94
 paraules: 45742

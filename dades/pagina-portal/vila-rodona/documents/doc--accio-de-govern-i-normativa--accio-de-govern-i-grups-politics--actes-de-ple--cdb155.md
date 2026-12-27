@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2020/181aebf5-36d4-4c7d-a8d8-a422a02d6905/20200605_Acta_Acta%20ple_ACTA%20DEL%20PLE%202020-0002%20[ACTA%20PLE%20-%2001-06-20].pdf"
-data: "2001-06-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2020/181aebf5-36d4-4c7d-a8d8-a422a02d6905/20200605_Acta_Acta%20ple_ACTA%20DEL%20PLE%202020-0002%20[ACTA%20PLE%20-%2001-06-20].pdf"
 pagines: 77
 paraules: 32372

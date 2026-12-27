@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 14 de maig de 2024 - Extraordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2024/ACTA/07._AC.14-05-2024.SE.pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2024/ACTA/07._AC.14-05-2024.SE.pdf"
 pagines: 4
 paraules: 1824

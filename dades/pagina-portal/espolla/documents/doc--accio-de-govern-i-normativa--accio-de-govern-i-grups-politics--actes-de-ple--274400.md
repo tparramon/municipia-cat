@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2021/c5e1ee59-2462-45ac-840e-f1f063e3d666/ACTA%20PLE%20ORDINARI%20OCTUBRE%2001102021.pdf"
-data: "2021"
+data: "2021-10-01"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2021/c5e1ee59-2462-45ac-840e-f1f063e3d666/ACTA%20PLE%20ORDINARI%20OCTUBRE%2001102021.pdf"
 pagines: 19
 paraules: 10620

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2026/ac212e81-d6dd-4ef2-8d45-ea32529da9de/ACTA%20DEL%20PLE%202026-0001%20[ACTA%20PLE%2014-01-26%20EXTRAORDINARI].pdf"
-data: "2014-01-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/826710007/2026/ac212e81-d6dd-4ef2-8d45-ea32529da9de/ACTA%20DEL%20PLE%202026-0001%20[ACTA%20PLE%2014-01-26%20EXTRAORDINARI].pdf"
 pagines: 4
 paraules: 1031

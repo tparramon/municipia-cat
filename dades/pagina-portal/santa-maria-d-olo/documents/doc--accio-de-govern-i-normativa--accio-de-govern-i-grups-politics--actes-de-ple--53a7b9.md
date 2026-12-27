@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2017/ea5b2145-3631-4b34-b3f6-259291fdd868/ACTA%20PLE%20EXTRA%2028092017.pdf"
-data: "2017"
+data: "2017-09-28"
 pdf: "https://media.seu-e.cat/acteca/825890004/2017/ea5b2145-3631-4b34-b3f6-259291fdd868/ACTA%20PLE%20EXTRA%2028092017.pdf"
 pagines: 7
 paraules: 422

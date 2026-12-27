@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2020/0c0ecc76-9ae0-4827-9027-a2b48c6861c2/Ple%2011%202020-11-26.pdf"
-data: "2020"
+data: "2020-11-26"
 pdf: "https://media.seu-e.cat/acteca/827850006/2020/0c0ecc76-9ae0-4827-9027-a2b48c6861c2/Ple%2011%202020-11-26.pdf"
 pagines: 49
 paraules: 19301

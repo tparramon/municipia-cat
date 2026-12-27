@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2022/77403eae-2882-4599-b34c-ff65625f2bc5/ACTA%202%20PLE%2005052022%20extraordinari.pdf"
-data: "2022"
+data: "2022-05-05"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2022/77403eae-2882-4599-b34c-ff65625f2bc5/ACTA%202%20PLE%2005052022%20extraordinari.pdf"
 pagines: 39
 paraules: 20500

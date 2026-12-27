@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 20/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+20+PAGAMENTS++FEBRER+web+10022023.pdf/1045ffb6-aed6-434e-bee6-2e1491a100e3"
-data: "2023"
+data: "2023-02-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+20+PAGAMENTS++FEBRER+web+10022023.pdf/1045ffb6-aed6-434e-bee6-2e1491a100e3"
 pagines: 1
 paraules: 135

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2019/5a8c359d-cfe8-4b00-97c8-f0849eced67f/4-ACTA%20%20SESSI%d3%20DEL%20PLE%20DE%2017102019.pdf"
-data: "2019"
+data: "2019-10-17"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2019/5a8c359d-cfe8-4b00-97c8-f0849eced67f/4-ACTA%20%20SESSI%d3%20DEL%20PLE%20DE%2017102019.pdf"
 pagines: 5
 paraules: 1338

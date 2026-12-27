@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17055"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705580001/2026/3c636779-bb68-4fda-9a5e-c88c0218827a/Acta%20Ple%20Ordinari%2003-11-26.pdf"
-data: "2003-11-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/1705580001/2026/3c636779-bb68-4fda-9a5e-c88c0218827a/Acta%20Ple%20Ordinari%2003-11-26.pdf"
 pagines: 72
 paraules: 28842

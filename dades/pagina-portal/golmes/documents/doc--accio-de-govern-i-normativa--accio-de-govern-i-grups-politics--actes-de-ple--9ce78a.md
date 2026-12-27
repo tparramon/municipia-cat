@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2024/1f60f3b8-b3a5-4821-92ca-66b9b493eb26/ACTA%20PLE%20ORDINARI%2008_26092024.pdf"
-data: "2024"
+data: "2024-09-26"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2024/1f60f3b8-b3a5-4821-92ca-66b9b493eb26/ACTA%20PLE%20ORDINARI%2008_26092024.pdf"
 pagines: 23
 paraules: 9425

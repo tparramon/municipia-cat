@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 85/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+85+LLIC+OBRES+MARSELL+CAUP+10072023.pdf/ca2224cb-aa34-427f-a1c1-ff10c991e835"
-data: "2023"
+data: "2023-07-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+85+LLIC+OBRES+MARSELL+CAUP+10072023.pdf/ca2224cb-aa34-427f-a1c1-ff10c991e835"
 pagines: 2
 paraules: 551

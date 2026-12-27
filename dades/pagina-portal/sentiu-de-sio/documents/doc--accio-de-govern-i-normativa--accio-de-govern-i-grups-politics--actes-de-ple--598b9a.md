@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2024/be54f1df-2be5-421a-973e-f7409c4c1574/8.-%20ACTA%20PLE%20ORDINARI%2024092024.pdf"
-data: "2024"
+data: "2024-09-24"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2024/be54f1df-2be5-421a-973e-f7409c4c1574/8.-%20ACTA%20PLE%20ORDINARI%2024092024.pdf"
 pagines: 33
 paraules: 16094

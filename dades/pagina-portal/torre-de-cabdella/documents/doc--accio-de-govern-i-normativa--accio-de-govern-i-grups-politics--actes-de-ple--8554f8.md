@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2017/bc848057-8a50-4123-934a-6e20664123ed/CERTIFICAT%20acta%2024-10-2017.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2017/bc848057-8a50-4123-934a-6e20664123ed/CERTIFICAT%20acta%2024-10-2017.pdf"
 pagines: 3
 paraules: 973

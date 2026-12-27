@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 152/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+152+CANVI+TITULAR+A+JUAN+ARNAU+12112026.pdf/6f6fcd10-c851-4628-a389-ebb4a66f2e68"
-data: "2026"
+data: "2026-11-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+152+CANVI+TITULAR+A+JUAN+ARNAU+12112026.pdf/6f6fcd10-c851-4628-a389-ebb4a66f2e68"
 pagines: 3
 paraules: 763

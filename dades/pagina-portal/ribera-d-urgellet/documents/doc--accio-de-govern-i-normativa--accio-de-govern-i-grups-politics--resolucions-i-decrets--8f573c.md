@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 77/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+77+PAGAMENTS+01082025.pdf/afd036b4-1080-429f-b766-3d65d7ba1b46"
-data: "2025"
+data: "2025-08-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+77+PAGAMENTS+01082025.pdf/afd036b4-1080-429f-b766-3d65d7ba1b46"
 pagines: 2
 paraules: 363

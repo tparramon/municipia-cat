@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2022/325693f8-0e4b-4255-bc15-295e4804be04/PLE%20EXTRAORDINARI%20EMPRESA%20SERVEIS%2021092022.pdf"
-data: "2022"
+data: "2022-09-21"
 pdf: "https://media.seu-e.cat/acteca/808110007/2022/325693f8-0e4b-4255-bc15-295e4804be04/PLE%20EXTRAORDINARI%20EMPRESA%20SERVEIS%2021092022.pdf"
 pagines: 4
 paraules: 891

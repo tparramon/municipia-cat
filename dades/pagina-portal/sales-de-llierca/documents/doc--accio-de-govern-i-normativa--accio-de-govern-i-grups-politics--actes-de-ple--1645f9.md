@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2024/8e50d1bc-e192-4daf-b130-ba559a3b082f/ACTA%20PLE%20APROVADA%2015-04-2024.pdf"
-data: "2024"
+data: "2024-04-15"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2024/8e50d1bc-e192-4daf-b130-ba559a3b082f/ACTA%20PLE%20APROVADA%2015-04-2024.pdf"
 pagines: 2
 paraules: 784

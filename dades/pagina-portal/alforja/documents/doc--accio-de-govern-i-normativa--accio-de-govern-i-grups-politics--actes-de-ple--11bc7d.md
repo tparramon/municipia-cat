@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43009"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300940003/2013/7cc1b81d-d407-46a1-b217-51ac78b69264/4-%20Ple%20Extraordinari%2025-09-2013.doc"
-data: "2013"
+data: "2013-09-25"
 pdf: "https://media.seu-e.cat/acteca/4300940003/2013/7cc1b81d-d407-46a1-b217-51ac78b69264/4-%20Ple%20Extraordinari%2025-09-2013.doc"
 pagines: 1
 paraules: 5078

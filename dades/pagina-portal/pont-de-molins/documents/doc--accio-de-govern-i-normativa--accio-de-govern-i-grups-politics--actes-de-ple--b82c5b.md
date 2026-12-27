@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2024/f50b22d0-5692-4897-b95d-164fc9156393/ACTA%20PO%2011012024.pdf"
-data: "2024"
+data: "2024-01-11"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2024/f50b22d0-5692-4897-b95d-164fc9156393/ACTA%20PO%2011012024.pdf"
 pagines: 45
 paraules: 15130

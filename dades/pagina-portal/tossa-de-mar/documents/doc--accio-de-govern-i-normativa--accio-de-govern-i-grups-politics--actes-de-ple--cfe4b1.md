@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17202"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720230008/2015/eb42cbf7-4793-4de4-9e52-de3867772af1/5-2015%20Acta%20de%20la%20sesi%f3.pdf"
-data: "2015"
+data: "2015-05-01"
 pdf: "https://media.seu-e.cat/acteca/1720230008/2015/eb42cbf7-4793-4de4-9e52-de3867772af1/5-2015%20Acta%20de%20la%20sesi%f3.pdf"
 pagines: 21
 paraules: 6689

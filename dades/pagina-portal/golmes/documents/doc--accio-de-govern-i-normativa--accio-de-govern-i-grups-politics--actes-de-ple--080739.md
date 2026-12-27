@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2022/d904dd35-222a-40a9-a6de-1d6685895ae3/1032%200002%202022%20ACTA%20PLE%20ORDINARI%2002_31032022.pdf"
-data: "2022"
+data: "2022-03-31"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2022/d904dd35-222a-40a9-a6de-1d6685895ae3/1032%200002%202022%20ACTA%20PLE%20ORDINARI%2002_31032022.pdf"
 pagines: 30
 paraules: 12795

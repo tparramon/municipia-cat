@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 116/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+116+LLIC+OBRES+OLDWOOD+18112025.pdf/229ce6e6-423e-4412-8eb7-043863942aa1"
-data: "2025"
+data: "2025-11-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+116+LLIC+OBRES+OLDWOOD+18112025.pdf/229ce6e6-423e-4412-8eb7-043863942aa1"
 pagines: 6
 paraules: 1791

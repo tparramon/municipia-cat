@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814450006/2019/b32e626e-7487-41bf-a536-3a3a66421b9b/ACTA%20PLN-2019-8%20de%20%2022-07-2019%20ANONIMITZADA.pdf"
-data: "2019"
+data: "2019-07-22"
 pdf: "https://media.seu-e.cat/acteca/814450006/2019/b32e626e-7487-41bf-a536-3a3a66421b9b/ACTA%20PLN-2019-8%20de%20%2022-07-2019%20ANONIMITZADA.pdf"
 pagines: 14
 paraules: 4601

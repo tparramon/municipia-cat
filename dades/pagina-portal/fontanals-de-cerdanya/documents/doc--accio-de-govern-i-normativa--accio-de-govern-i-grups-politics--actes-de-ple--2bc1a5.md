@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706940003/2021/ca5a057d-a72d-44f6-b183-9049f8a89844/ACTA%20PLE%2005%2028092021.pdf"
-data: "2021"
+data: "2021-09-28"
 pdf: "https://media.seu-e.cat/acteca/1706940003/2021/ca5a057d-a72d-44f6-b183-9049f8a89844/ACTA%20PLE%2005%2028092021.pdf"
 pagines: 25
 paraules: 8863

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08174"
 titol: "DECRET CONVOCATÒRIA"
 url: "https://www.puigdalber.cat/media/repository/documents_oficials/convocatories_jgl/2026/DECRET_CONVOCAToRIA_02112026.PDF"
-data: "2026"
+data: "2026-11-02"
 pdf: "https://www.puigdalber.cat/media/repository/documents_oficials/convocatories_jgl/2026/DECRET_CONVOCAToRIA_02112026.PDF"
 pagines: 1
 paraules: 330

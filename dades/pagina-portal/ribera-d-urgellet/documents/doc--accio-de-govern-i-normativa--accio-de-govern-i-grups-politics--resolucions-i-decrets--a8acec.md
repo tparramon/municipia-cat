@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 99/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+99+ASSABENTAT+CHLOE+NARGEOLET+28082023.pdf/2ecf8b4c-c139-4ace-82b3-cd7477c1d05d"
-data: "2023"
+data: "2023-08-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+99+ASSABENTAT+CHLOE+NARGEOLET+28082023.pdf/2ecf8b4c-c139-4ace-82b3-cd7477c1d05d"
 pagines: 1
 paraules: 274

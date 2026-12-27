@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 111/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+111+MANUEL+GONZALEZ+03082022.pdf/959bb523-a654-48a5-9d9f-98080b9a5bd5"
-data: "2022"
+data: "2022-08-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+111+MANUEL+GONZALEZ+03082022.pdf/959bb523-a654-48a5-9d9f-98080b9a5bd5"
 pagines: 1
 paraules: 170

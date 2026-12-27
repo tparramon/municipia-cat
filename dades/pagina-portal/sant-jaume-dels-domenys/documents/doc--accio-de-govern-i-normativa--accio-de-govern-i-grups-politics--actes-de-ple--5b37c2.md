@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2020/bb6e7802-b147-4c8e-834a-cc92ae1848d4/ACTA%20JGL%2029-06-2020.pdf"
-data: "2020"
+data: "2020-06-29"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2020/bb6e7802-b147-4c8e-834a-cc92ae1848d4/ACTA%20JGL%2029-06-2020.pdf"
 pagines: 30
 paraules: 14897

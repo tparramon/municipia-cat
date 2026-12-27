@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702930008/2013/9d6145e8-579c-4b81-bf1f-9ab6ed637978/Acta%20Sessi%f3%20Ple%2003-2013%20Ordin%e0ria%2005-03-2013.pdf"
-data: "2013"
+data: "2013-03-05"
 pdf: "https://media.seu-e.cat/acteca/1702930008/2013/9d6145e8-579c-4b81-bf1f-9ab6ed637978/Acta%20Sessi%f3%20Ple%2003-2013%20Ordin%e0ria%2005-03-2013.pdf"
 pagines: 7
 paraules: 2733

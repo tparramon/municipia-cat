@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Convotactòria Ple Ordinari (6 de juny de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/4-decret-convocatoria-06-06-2019-1153824.pdf"
-data: "2019"
+data: "2019-06-06"
 pdf: "https://docs.hoobaweb.com/2063/4-decret-convocatoria-06-06-2019-1153824.pdf"
 pagines: 1
 paraules: 297

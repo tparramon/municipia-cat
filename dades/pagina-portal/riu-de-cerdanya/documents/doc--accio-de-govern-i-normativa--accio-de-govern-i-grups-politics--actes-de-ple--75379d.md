@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2024/36cf5667-2825-49d6-b3f2-dd0fc00bda64/ACTA%20SESSI%d3%20%20PLE%2015042024.pdf"
-data: "2024"
+data: "2024-04-15"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2024/36cf5667-2825-49d6-b3f2-dd0fc00bda64/ACTA%20SESSI%d3%20%20PLE%2015042024.pdf"
 pagines: 7
 paraules: 2267

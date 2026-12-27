@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501000000/2024/2b5b8cdb-c6b6-418d-91b7-243a3acd9e00/5.%2016-04-2024_ACTA%20DEL%20PLE%202024_extra..pdf"
-data: "2024"
+data: "2024-04-16"
 pdf: "https://media.seu-e.cat/acteca/2501000000/2024/2b5b8cdb-c6b6-418d-91b7-243a3acd9e00/5.%2016-04-2024_ACTA%20DEL%20PLE%202024_extra..pdf"
 pagines: 3
 paraules: 321

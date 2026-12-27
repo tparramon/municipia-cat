@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2011/843c4128-2d47-452b-a36c-72efd7353ab6/ESBORRANY%20ACTA%20PLE%20EXTRAORDINARI%2006-05-11.doc"
-data: "2006-05-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/809960009/2011/843c4128-2d47-452b-a36c-72efd7353ab6/ESBORRANY%20ACTA%20PLE%20EXTRAORDINARI%2006-05-11.doc"
 pagines: 1
 paraules: 3754

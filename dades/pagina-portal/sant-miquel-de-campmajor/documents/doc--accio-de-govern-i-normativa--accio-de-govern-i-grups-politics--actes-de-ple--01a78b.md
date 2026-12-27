@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2026/6beef12b-50ba-40a5-b9ea-9f78788f74c3/ACTA%20PLE%20ORDINARI%2019032026.pdf"
-data: "2026"
+data: "2026-03-19"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2026/6beef12b-50ba-40a5-b9ea-9f78788f74c3/ACTA%20PLE%20ORDINARI%2019032026.pdf"
 pagines: 29
 paraules: 8611

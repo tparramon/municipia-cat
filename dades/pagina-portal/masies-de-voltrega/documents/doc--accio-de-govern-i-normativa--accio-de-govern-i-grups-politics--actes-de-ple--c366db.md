@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08117"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811730008/2011/c5302580-7573-4e0f-a610-6b2bdcc916c1/ACTA%20DE%20LA%20SESSI%d3%20DEL%20PLE%20DEL%2022092011.pdf"
-data: "2011"
+data: "2011-09-22"
 pdf: "https://media.seu-e.cat/acteca/811730008/2011/c5302580-7573-4e0f-a610-6b2bdcc916c1/ACTA%20DE%20LA%20SESSI%d3%20DEL%20PLE%20DEL%2022092011.pdf"
 pagines: 7
 paraules: 3567

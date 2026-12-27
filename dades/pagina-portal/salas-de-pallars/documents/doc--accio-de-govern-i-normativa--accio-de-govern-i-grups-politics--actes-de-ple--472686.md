@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25190"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2519020002/2024/f844f015-39a3-45d7-914b-3ad4ad970faa/ACTA%20PLE%2003%2002-05-2024%20ordinaria.pdf"
-data: "2024"
+data: "2024-05-02"
 pdf: "https://media.seu-e.cat/acteca/2519020002/2024/f844f015-39a3-45d7-914b-3ad4ad970faa/ACTA%20PLE%2003%2002-05-2024%20ordinaria.pdf"
 pagines: 15
 paraules: 6252

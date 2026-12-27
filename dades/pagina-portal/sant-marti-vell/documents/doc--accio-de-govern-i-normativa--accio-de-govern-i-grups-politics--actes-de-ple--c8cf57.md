@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2013/d81282b4-620c-4d50-919b-04fa2b30728e/5.-%20ACTA%20PLE%20EXTRAORDINARI%2021-10-2013%20DEFINITIVA.pdf"
-data: "2013"
+data: "2013-10-21"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2013/d81282b4-620c-4d50-919b-04fa2b30728e/5.-%20ACTA%20PLE%20EXTRAORDINARI%2021-10-2013%20DEFINITIVA.pdf"
 pagines: 5
 paraules: 2155

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890580001/2022/e3480430-cbba-44d8-9a75-75146b78f94f/ACTA%20PLE%20SESSI%d3%20EXTRAORDINARIA%20PLE%20N%daM.%207.%2015-12-2022.pdf"
-data: "2022"
+data: "2022-12-15"
 pdf: "https://media.seu-e.cat/acteca/890580001/2022/e3480430-cbba-44d8-9a75-75146b78f94f/ACTA%20PLE%20SESSI%d3%20EXTRAORDINARIA%20PLE%20N%daM.%207.%2015-12-2022.pdf"
 pagines: 32
 paraules: 2381

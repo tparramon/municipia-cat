@@ -6,7 +6,7 @@ seccio: "participacio/processos-participatius-en-tramit"
 municipi: "08002"
 titol: "Anunci aprovació inicial del Document Únic de Protecció Civil Municipal (DUPROCIM)"
 url: "https://www.aguilardesegarra.cat/media/repository/Anunci_DOGC_Duprocim_13-01-2025.pdf"
-data: "2025"
+data: "2025-01-13"
 pdf: "https://www.aguilardesegarra.cat/media/repository/Anunci_DOGC_Duprocim_13-01-2025.pdf"
 pagines: 1
 paraules: 219

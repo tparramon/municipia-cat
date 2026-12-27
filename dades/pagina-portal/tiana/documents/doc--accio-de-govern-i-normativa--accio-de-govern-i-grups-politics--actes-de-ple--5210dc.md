@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08282"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828240003/2025/f8331561-2313-4d44-8dd2-f06cea53fc34/ACTA%20PLE%20MUNICIPAL%2004-11-25.pdf"
-data: "2004-11-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/828240003/2025/f8331561-2313-4d44-8dd2-f06cea53fc34/ACTA%20PLE%20MUNICIPAL%2004-11-25.pdf"
 pagines: 15
 paraules: 4694

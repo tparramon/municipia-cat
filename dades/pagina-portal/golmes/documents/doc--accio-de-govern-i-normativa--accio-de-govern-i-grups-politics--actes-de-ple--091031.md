@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2020/d0861b8e-4b1c-4f2c-95cc-842e61664c60/1032%200003%202020%20ACTA%20PLE%20ORDINARI%2003_24092020.pdf"
-data: "2020"
+data: "2020-09-24"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2020/d0861b8e-4b1c-4f2c-95cc-842e61664c60/1032%200003%202020%20ACTA%20PLE%20ORDINARI%2003_24092020.pdf"
 pagines: 18
 paraules: 8129

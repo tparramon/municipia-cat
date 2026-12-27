@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2012/1433ed1e-5aeb-4bdf-8d8d-d0b1eab8e7ae/ExtractePle30042012.pdf"
-data: "2012"
+data: "2012-04-30"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2012/1433ed1e-5aeb-4bdf-8d8d-d0b1eab8e7ae/ExtractePle30042012.pdf"
 pagines: 1
 paraules: 148

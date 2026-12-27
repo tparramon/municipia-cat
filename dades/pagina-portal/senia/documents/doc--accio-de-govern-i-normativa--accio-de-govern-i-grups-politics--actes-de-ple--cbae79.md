@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43044"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304450006/2024/1b517206-2d57-4fce-92ff-ce88e29f2c5b/07_ACTA%20DEL%20PLE%202024-0007%20[07_Acta_Ple_17062024].pdf"
-data: "2024"
+data: "2024-06-17"
 pdf: "https://media.seu-e.cat/acteca/4304450006/2024/1b517206-2d57-4fce-92ff-ce88e29f2c5b/07_ACTA%20DEL%20PLE%202024-0007%20[07_Acta_Ple_17062024].pdf"
 pagines: 45
 paraules: 26315

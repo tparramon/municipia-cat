@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2021/06706154-cd56-4238-93b1-a56c3a34c517/20211226_Acta%20sessio%20de%20Ple%203-11-2021.pdf"
-data: "2021"
+data: "2021-11-03"
 pdf: "https://media.seu-e.cat/acteca/820740003/2021/06706154-cd56-4238-93b1-a56c3a34c517/20211226_Acta%20sessio%20de%20Ple%203-11-2021.pdf"
 pagines: 33
 paraules: 16489

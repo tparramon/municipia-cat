@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 102/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC102+APROV+LINIES+PRESSUPOST+24+28082023.pdf/77d78c41-9165-4977-be16-b962df07ff4e"
-data: "2023"
+data: "2023-08-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC102+APROV+LINIES+PRESSUPOST+24+28082023.pdf/77d78c41-9165-4977-be16-b962df07ff4e"
 pagines: 5
 paraules: 1521

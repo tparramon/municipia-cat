@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2017/c5d4ad68-e644-4936-ab30-7ed2494e247e/6%20-ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2024-10-2017.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2017/c5d4ad68-e644-4936-ab30-7ed2494e247e/6%20-ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2024-10-2017.pdf"
 pagines: 3
 paraules: 771

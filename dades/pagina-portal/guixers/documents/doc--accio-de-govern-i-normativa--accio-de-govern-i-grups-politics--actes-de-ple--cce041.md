@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511160009/2011/d717f9b0-92c6-416e-82eb-285b6158513a/Acta%208%2014-06-11%20Cartip%e0s.doc"
-data: "2014-06-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/2511160009/2011/d717f9b0-92c6-416e-82eb-285b6158513a/Acta%208%2014-06-11%20Cartip%e0s.doc"
 pagines: 1
 paraules: 651

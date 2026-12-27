@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2010/e8347fd2-3d52-45b1-993b-25ba6a5e7532/Esborrany%20acta%20Ple%20dia%2002-12-2010,%20n%fam.%209-2010.pdf"
-data: "2010"
+data: "2010-12-02"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2010/e8347fd2-3d52-45b1-993b-25ba6a5e7532/Esborrany%20acta%20Ple%20dia%2002-12-2010,%20n%fam.%209-2010.pdf"
 pagines: 6
 paraules: 2517

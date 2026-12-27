@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Edicte Ple ordinari del 17 de març de 2021"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2021/EDICTE_Ple_ordinari_17-03-2021.pdf"
-data: "2021"
+data: "2021-03-17"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2021/EDICTE_Ple_ordinari_17-03-2021.pdf"
 pagines: 1
 paraules: 458

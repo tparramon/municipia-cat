@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17142"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714260009/2014/13a6b9a9-9bf6-470e-b3cf-118a9ddf0e25/01%20Acta%20Ple%20Ordinari%2015052014.docx"
-data: "2014"
+data: "2014-05-15"
 pdf: "https://media.seu-e.cat/acteca/1714260009/2014/13a6b9a9-9bf6-470e-b3cf-118a9ddf0e25/01%20Acta%20Ple%20Ordinari%2015052014.docx"
 pagines: 1
 paraules: 11603

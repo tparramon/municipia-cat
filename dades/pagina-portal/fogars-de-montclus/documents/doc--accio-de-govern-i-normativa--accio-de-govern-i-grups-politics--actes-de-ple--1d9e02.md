@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2020/b2bf5bdd-b71f-4fc2-95af-2a927925ba70/ACTA%20PLE%20EMPRESA%20SERVEIS%2027102020.pdf"
-data: "2020"
+data: "2020-10-27"
 pdf: "https://media.seu-e.cat/acteca/808110007/2020/b2bf5bdd-b71f-4fc2-95af-2a927925ba70/ACTA%20PLE%20EMPRESA%20SERVEIS%2027102020.pdf"
 pagines: 4
 paraules: 248

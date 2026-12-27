@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2021/91416c91-2f55-4703-99dc-27fa7ef28e9b/ACTA%20PLE%20MUNICIPAL%2028-10-2021.pdf"
-data: "2021"
+data: "2021-10-28"
 pdf: "https://media.seu-e.cat/acteca/822330008/2021/91416c91-2f55-4703-99dc-27fa7ef28e9b/ACTA%20PLE%20MUNICIPAL%2028-10-2021.pdf"
 pagines: 18
 paraules: 7215

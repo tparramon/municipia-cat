@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17109"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710960009/2026/c7821d1a-614d-4d1e-a1fb-7caf6a9f4046/ACTA%20PLENARI%20MUNICIPAL%20DE%2026102026.pdf"
-data: "2026"
+data: "2026-10-26"
 pdf: "https://media.seu-e.cat/acteca/1710960009/2026/c7821d1a-614d-4d1e-a1fb-7caf6a9f4046/ACTA%20PLENARI%20MUNICIPAL%20DE%2026102026.pdf"
 pagines: 12
 paraules: 4013

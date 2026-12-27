@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2022/0cb9d6b9-03a4-4bf4-a655-5689785e4a9a/ACTA%20DEL%20PLE%202022-0006%20[Acta%20sessio%20Ple%20Ordinari%2011-7-2022].pdf"
-data: "2022"
+data: "2022-07-11"
 pdf: "https://media.seu-e.cat/acteca/803990004/2022/0cb9d6b9-03a4-4bf4-a655-5689785e4a9a/ACTA%20DEL%20PLE%202022-0006%20[Acta%20sessio%20Ple%20Ordinari%2011-7-2022].pdf"
 pagines: 23
 paraules: 10468

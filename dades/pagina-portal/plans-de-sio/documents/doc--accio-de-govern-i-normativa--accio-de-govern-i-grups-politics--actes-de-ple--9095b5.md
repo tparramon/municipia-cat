@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25911"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591180001/2015/3d6a8eec-3e3c-4088-8fe8-917074406a83/ACTA%2025-11-2015%20ELECCIONS.doc"
-data: "2015"
+data: "2015-11-25"
 pdf: "https://media.seu-e.cat/acteca/2591180001/2015/3d6a8eec-3e3c-4088-8fe8-917074406a83/ACTA%2025-11-2015%20ELECCIONS.doc"
 pagines: 1
 paraules: 202

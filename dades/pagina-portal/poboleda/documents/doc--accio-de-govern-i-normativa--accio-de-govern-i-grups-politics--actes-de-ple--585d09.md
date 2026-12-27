@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2022/bf3e56ca-ad2a-4d4a-8547-3682afe302e1/Sessio%2010_Ple%20ordinari%2004102022.pdf"
-data: "2022"
+data: "2022-10-04"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2022/bf3e56ca-ad2a-4d4a-8547-3682afe302e1/Sessio%2010_Ple%20ordinari%2004102022.pdf"
 pagines: 49
 paraules: 15813

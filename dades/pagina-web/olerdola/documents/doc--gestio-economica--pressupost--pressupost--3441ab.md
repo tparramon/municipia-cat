@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Modificació de pressupost 01/2024"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2024/decret-2024decr000029-modificacio-de-pressupost-01_2024-per-transferencies-de-credit-15012024.pdf/view"
-data: "2024"
+data: "2024-01-15"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2024/decret-2024decr000029-modificacio-de-pressupost-01_2024-per-transferencies-de-credit-15012024.pdf/view"
 pagines: 5
 paraules: 663

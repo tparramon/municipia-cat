@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315890004/2017/694b080e-f687-4934-a61d-6f6983efb30b/1.4.-%20Acta%20Ple%20Ordinari%2001-12-2017.pdf"
-data: "2017"
+data: "2017-12-01"
 pdf: "https://media.seu-e.cat/acteca/4315890004/2017/694b080e-f687-4934-a61d-6f6983efb30b/1.4.-%20Acta%20Ple%20Ordinari%2001-12-2017.pdf"
 pagines: 19
 paraules: 5268

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824390004/2023/fc5d8c5a-3213-4d05-860e-c13eb1b90264/Acta%20ple%2024-10-2023.pdf"
-data: "2023"
+data: "2023-10-24"
 pdf: "https://media.seu-e.cat/acteca/824390004/2023/fc5d8c5a-3213-4d05-860e-c13eb1b90264/Acta%20ple%2024-10-2023.pdf"
 pagines: 15
 paraules: 7369

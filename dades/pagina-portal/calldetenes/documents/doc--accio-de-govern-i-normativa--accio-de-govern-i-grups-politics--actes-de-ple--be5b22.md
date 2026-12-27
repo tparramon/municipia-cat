@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2013/87a92b22-875f-4320-843f-1acf05d68d8a/14.-ACTA%20DE%20SESSIO%20EXTRAORDINARIA%20DEL%20PLE%2023-12-2013-amb%20intervencions.docx"
-data: "2013"
+data: "2013-12-23"
 pdf: "https://media.seu-e.cat/acteca/803700000/2013/87a92b22-875f-4320-843f-1acf05d68d8a/14.-ACTA%20DE%20SESSIO%20EXTRAORDINARIA%20DEL%20PLE%2023-12-2013-amb%20intervencions.docx"
 pagines: 1
 paraules: 2086

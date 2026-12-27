@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809020002/2014/91eb843a-d10a-4a29-abca-88fa7b38896f/plex10102014.pdf"
-data: "2014"
+data: "2014-10-10"
 pdf: "https://media.seu-e.cat/acteca/809020002/2014/91eb843a-d10a-4a29-abca-88fa7b38896f/plex10102014.pdf"
 pagines: 9
 paraules: 3302

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Modificació de pressupost 07/2020"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2020/acord-ple-modif-pressup-07_2020-27042020.pdf/view"
-data: "2020"
+data: "2020-04-27"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2020/acord-ple-modif-pressup-07_2020-27042020.pdf/view"
 pagines: 5
 paraules: 647

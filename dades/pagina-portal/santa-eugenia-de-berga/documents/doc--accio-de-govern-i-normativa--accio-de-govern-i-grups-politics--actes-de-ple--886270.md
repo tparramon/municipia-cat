@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2025/d68eee06-800c-4342-bf93-c959b3802d1b/ACTA_PLE_2025_4_ORDINARI%20JUNY_04092025.PDF"
-data: "2025"
+data: "2025-09-04"
 pdf: "https://media.seu-e.cat/acteca/824600000/2025/d68eee06-800c-4342-bf93-c959b3802d1b/ACTA_PLE_2025_4_ORDINARI%20JUNY_04092025.PDF"
 pagines: 103
 paraules: 35080

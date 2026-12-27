@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08216"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821660009/2016/c365b30d-72cf-4f8a-b6b3-7223a86c4edc/04-2016-ACTA%20PLE%20ORDINARI%2008-06-2016.pdf"
-data: "2016"
+data: "2016-06-08"
 pdf: "https://media.seu-e.cat/acteca/821660009/2016/c365b30d-72cf-4f8a-b6b3-7223a86c4edc/04-2016-ACTA%20PLE%20ORDINARI%2008-06-2016.pdf"
 pagines: 15
 paraules: 7288

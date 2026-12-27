@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2021/8632d007-b180-4413-b2c7-bbf85c80a21a/09%20%20PLE%20EXTRAORDINARI%2026-10-2021.pdf"
-data: "2021"
+data: "2021-10-26"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2021/8632d007-b180-4413-b2c7-bbf85c80a21a/09%20%20PLE%20EXTRAORDINARI%2026-10-2021.pdf"
 pagines: 8
 paraules: 3432

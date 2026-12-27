@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 70/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+70+LLIC+OBRES+MARTA+JOVAL+06062023.pdf/a386386a-7862-4534-bd5d-fc3fb4c19d51"
-data: "2023"
+data: "2023-06-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+70+LLIC+OBRES+MARTA+JOVAL+06062023.pdf/a386386a-7862-4534-bd5d-fc3fb4c19d51"
 pagines: 2
 paraules: 556

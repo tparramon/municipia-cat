@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08267"
 titol: "Ordenança"
 url: "https://www.sentmenat.cat/media/repository/Repositori_hemeroteca/2015-ordenances-i-reglaments/0003-ordenances/2704151253_2013-11-19ordenanasamunicipaldeconvivaunciaciutadana.pdf"
-data: "2015"
+data: "2013-11-19"
 pdf: "https://www.sentmenat.cat/media/repository/Repositori_hemeroteca/2015-ordenances-i-reglaments/0003-ordenances/2704151253_2013-11-19ordenanasamunicipaldeconvivaunciaciutadana.pdf"
 pagines: 30
 paraules: 16266

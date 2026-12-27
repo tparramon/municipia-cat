@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2017/e67058db-0c2a-49cf-9765-c77b9ebabfe5/05%20ACTA%20EXTRAORDINARIA%2025-09-17.pdf"
-data: "2025-09-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2017/e67058db-0c2a-49cf-9765-c77b9ebabfe5/05%20ACTA%20EXTRAORDINARIA%2025-09-17.pdf"
 pagines: 2
 paraules: 494

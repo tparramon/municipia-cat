@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple de 24 de novembre de 2021"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2021/PLE_07_2021/DEC_CONVOCATORIA_PLE_24112021_19112021.pdf"
-data: "2021"
+data: "2021-11-24"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2021/PLE_07_2021/DEC_CONVOCATORIA_PLE_24112021_19112021.pdf"
 pagines: 1
 paraules: 405

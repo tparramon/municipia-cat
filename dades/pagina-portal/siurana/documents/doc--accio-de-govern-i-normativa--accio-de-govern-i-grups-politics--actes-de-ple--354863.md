@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705240003/2021/5e13fef4-3ce2-4691-9558-bab5d20572c8/ple%2009082021.pdf"
-data: "2021"
+data: "2021-08-09"
 pdf: "https://media.seu-e.cat/acteca/1705240003/2021/5e13fef4-3ce2-4691-9558-bab5d20572c8/ple%2009082021.pdf"
 pagines: 59
 paraules: 24354

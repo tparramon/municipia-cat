@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2022/c28ac197-6b29-4545-b56b-1e1ca18a3251/Sessio%208_Ple%20etraordinari%20i%20urgent%2027072022.pdf"
-data: "2022"
+data: "2022-07-27"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2022/c28ac197-6b29-4545-b56b-1e1ca18a3251/Sessio%208_Ple%20etraordinari%20i%20urgent%2027072022.pdf"
 pagines: 4
 paraules: 1558

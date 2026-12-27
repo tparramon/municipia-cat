@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2021/d961f8cc-d9be-45eb-a22c-3b4756d37318/Acta%20Ple%20ordinari%2025-01-2021.pdf"
-data: "2021"
+data: "2021-01-25"
 pdf: "https://media.seu-e.cat/acteca/810690004/2021/d961f8cc-d9be-45eb-a22c-3b4756d37318/Acta%20Ple%20ordinari%2025-01-2021.pdf"
 pagines: 14
 paraules: 4214

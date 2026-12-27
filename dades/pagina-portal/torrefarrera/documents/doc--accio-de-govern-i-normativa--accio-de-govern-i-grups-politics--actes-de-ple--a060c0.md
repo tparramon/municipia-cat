@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2019/a0850f9b-538d-40c5-ac90-2dae1b711f49/20190613_ACTA%20DE%20JUNTA%20DE%20GOVERN%202019-0024%20[ACTA%20JGL%2030-04-2019].pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2019/a0850f9b-538d-40c5-ac90-2dae1b711f49/20190613_ACTA%20DE%20JUNTA%20DE%20GOVERN%202019-0024%20[ACTA%20JGL%2030-04-2019].pdf"
 pagines: 5
 paraules: 1881

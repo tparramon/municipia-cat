@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43066"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306660009/2019/da6482ea-d16a-4c21-b2b8-4dec362fac5d/ACTA%20DE%20LA%20SESSI%d3%20ORDIN%c0RIA%2004-07-2019.pdf"
-data: "2019"
+data: "2019-07-04"
 pdf: "https://media.seu-e.cat/acteca/4306660009/2019/da6482ea-d16a-4c21-b2b8-4dec362fac5d/ACTA%20DE%20LA%20SESSI%d3%20ORDIN%c0RIA%2004-07-2019.pdf"
 pagines: 21
 paraules: 7887

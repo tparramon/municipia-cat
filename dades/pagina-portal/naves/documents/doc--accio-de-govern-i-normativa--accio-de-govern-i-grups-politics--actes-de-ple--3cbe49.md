@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2021/06280746-64f1-4b85-b167-adf9f7e3ffbc/Acta%203%20ordinaria%20de%2029-09-2021.pdf"
-data: "2021"
+data: "2021-09-29"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2021/06280746-64f1-4b85-b167-adf9f7e3ffbc/Acta%203%20ordinaria%20de%2029-09-2021.pdf"
 pagines: 7
 paraules: 1897

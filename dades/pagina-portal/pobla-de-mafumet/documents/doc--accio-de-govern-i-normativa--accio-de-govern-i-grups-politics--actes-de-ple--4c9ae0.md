@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43109"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310930008/2024/8f19e094-5f45-4db0-8264-8dc434341b25/7%20Ple%20extraordinari%2013-06-24.pdf"
-data: "2013-06-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/4310930008/2024/8f19e094-5f45-4db0-8264-8dc434341b25/7%20Ple%20extraordinari%2013-06-24.pdf"
 pagines: 9
 paraules: 2513

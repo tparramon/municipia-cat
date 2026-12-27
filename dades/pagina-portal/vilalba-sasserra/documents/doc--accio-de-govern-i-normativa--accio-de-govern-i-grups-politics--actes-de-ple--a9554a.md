@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2020/07db094a-058e-43ed-a459-47f0e2bf5a9f/registro_acta1316425%20Pleno%2001-10-20.pdf"
-data: "2001-10-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/830670005/2020/07db094a-058e-43ed-a459-47f0e2bf5a9f/registro_acta1316425%20Pleno%2001-10-20.pdf"
 pagines: 2
 paraules: 509

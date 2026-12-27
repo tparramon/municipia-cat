@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2024/f0fbbbda-da78-42a5-b302-41927d0ce844/ACTA_PLE_8_04122024.pdf"
-data: "2024"
+data: "2024-12-04"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2024/f0fbbbda-da78-42a5-b302-41927d0ce844/ACTA_PLE_8_04122024.pdf"
 pagines: 68
 paraules: 22551

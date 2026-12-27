@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2020/57c02fde-284b-40b8-95b1-ff24e100c6c2/09-%20Acta%20n%BA%209%20-%20Ple%2026-11-2020.pdf"
-data: "2020"
+data: "2020-11-26"
 pdf: "https://media.seu-e.cat/acteca/804620002/2020/57c02fde-284b-40b8-95b1-ff24e100c6c2/09-%20Acta%20n%BA%209%20-%20Ple%2026-11-2020.pdf"
 pagines: 83
 paraules: 36682

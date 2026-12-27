@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2019/53b77f2a-91e8-4a7b-963f-1e8abf9814dc/ACTA%20NUM.%208-2019%20DE%2026-09-2019%20EXTRACTE.pdf"
-data: "2019"
+data: "2019-09-26"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2019/53b77f2a-91e8-4a7b-963f-1e8abf9814dc/ACTA%20NUM.%208-2019%20DE%2026-09-2019%20EXTRACTE.pdf"
 pagines: 5
 paraules: 1054

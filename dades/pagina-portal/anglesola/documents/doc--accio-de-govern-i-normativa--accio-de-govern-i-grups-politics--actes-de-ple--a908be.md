@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2021/f4206252-d380-497e-9dfb-84eb2924933f/07.%20ACTA_PLE_23092021.pdf"
-data: "2021"
+data: "2021-09-23"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2021/f4206252-d380-497e-9dfb-84eb2924933f/07.%20ACTA_PLE_23092021.pdf"
 pagines: 14
 paraules: 5722

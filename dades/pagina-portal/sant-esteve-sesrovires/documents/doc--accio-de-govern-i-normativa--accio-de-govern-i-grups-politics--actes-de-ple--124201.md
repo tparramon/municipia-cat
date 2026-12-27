@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820800000/2023/71017833-1d12-4c2c-a8b7-29bca923a464/ACTA%20JUNTA%20REGIDORS%202023-0005%20[ACTA%2024-10-2023].pdf"
-data: "2023"
+data: "2023-10-24"
 pdf: "https://media.seu-e.cat/acteca/820800000/2023/71017833-1d12-4c2c-a8b7-29bca923a464/ACTA%20JUNTA%20REGIDORS%202023-0005%20[ACTA%2024-10-2023].pdf"
 pagines: 3
 paraules: 560

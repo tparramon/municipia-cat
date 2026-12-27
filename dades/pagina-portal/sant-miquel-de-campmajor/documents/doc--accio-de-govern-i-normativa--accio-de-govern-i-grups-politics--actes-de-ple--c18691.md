@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2011/87346f40-bd13-4ccb-bc05-3dfaf149e22e/Acta%20del%20Ple%2006-07-2011.doc"
-data: "2011"
+data: "2011-07-06"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2011/87346f40-bd13-4ccb-bc05-3dfaf149e22e/Acta%20del%20Ple%2006-07-2011.doc"
 pagines: 1
 paraules: 1795

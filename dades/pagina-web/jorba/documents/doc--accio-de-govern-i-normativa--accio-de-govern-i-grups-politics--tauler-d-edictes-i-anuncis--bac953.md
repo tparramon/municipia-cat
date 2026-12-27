@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Anunci de l'aprovació inicial"
 url: "https://www.jorba.cat/media/repository/anuncis/2024/ANUNCI_APROV_INIC_PEU_1_PLANTA_COMPOSTATGE_15032024.pdf"
-data: "2024"
+data: "2024-03-15"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2024/ANUNCI_APROV_INIC_PEU_1_PLANTA_COMPOSTATGE_15032024.pdf"
 pagines: 1
 paraules: 317

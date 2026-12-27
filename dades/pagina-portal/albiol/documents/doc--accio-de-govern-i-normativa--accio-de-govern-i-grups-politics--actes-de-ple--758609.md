@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2021/39d66dfa-9e41-488b-8510-29aac2858d36/3-ACTA%20DE%20L%27ACTIO%20DEL%20PLE%20DE%2023-7-2021.pdf"
-data: "2021"
+data: "2021-07-23"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2021/39d66dfa-9e41-488b-8510-29aac2858d36/3-ACTA%20DE%20L%27ACTIO%20DEL%20PLE%20DE%2023-7-2021.pdf"
 pagines: 13
 paraules: 5724

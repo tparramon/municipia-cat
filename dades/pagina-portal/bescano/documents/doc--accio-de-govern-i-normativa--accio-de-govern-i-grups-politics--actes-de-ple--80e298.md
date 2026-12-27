@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2015/04632fed-2118-4ac1-a9d4-b87ab6231b43/ACTA%20PLE%2001-09-15.pdf"
-data: "2001-09-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2015/04632fed-2118-4ac1-a9d4-b87ab6231b43/ACTA%20PLE%2001-09-15.pdf"
 pagines: 4
 paraules: 1137

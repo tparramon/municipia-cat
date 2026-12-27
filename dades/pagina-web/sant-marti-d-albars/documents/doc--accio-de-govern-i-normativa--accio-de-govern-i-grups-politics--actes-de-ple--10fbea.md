@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 25 de maig de 2022"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2022/03_2022/DEC_CONVOC_PLE_ORDINARI_25052022_20052022.pdf"
-data: "2022"
+data: "2022-05-25"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2022/03_2022/DEC_CONVOC_PLE_ORDINARI_25052022_20052022.pdf"
 pagines: 1
 paraules: 336

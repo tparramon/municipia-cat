@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2011/4c4a9ccd-bd03-4ff8-a8bf-149229d043f2/Acta%20extraord.%2011-02-2011.docx"
-data: "2011"
+data: "2011-02-11"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2011/4c4a9ccd-bd03-4ff8-a8bf-149229d043f2/Acta%20extraord.%2011-02-2011.docx"
 pagines: 1
 paraules: 1612

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2024/5a4fd058-16c0-4573-91c6-8f5b005080d1/ACTA%20SESSIO%20ORDINARIA%2002%2026022024.pdf"
-data: "2024"
+data: "2024-02-26"
 pdf: "https://media.seu-e.cat/acteca/822860009/2024/5a4fd058-16c0-4573-91c6-8f5b005080d1/ACTA%20SESSIO%20ORDINARIA%2002%2026022024.pdf"
 pagines: 14
 paraules: 6150

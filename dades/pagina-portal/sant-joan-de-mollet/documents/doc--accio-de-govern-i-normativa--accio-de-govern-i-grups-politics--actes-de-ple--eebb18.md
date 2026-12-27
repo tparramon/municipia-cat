@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17168"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716800000/2019/de8589ac-ba7d-45b5-ae53-c8d146255834/Acta_Ple_ordinari_16%2031072019.pdf"
-data: "2019"
+data: "2019-07-31"
 pdf: "https://media.seu-e.cat/acteca/1716800000/2019/de8589ac-ba7d-45b5-ae53-c8d146255834/Acta_Ple_ordinari_16%2031072019.pdf"
 pagines: 10
 paraules: 3088

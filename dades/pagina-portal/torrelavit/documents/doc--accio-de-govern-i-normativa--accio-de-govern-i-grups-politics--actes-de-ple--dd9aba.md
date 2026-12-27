@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08287"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828770005/2022/a7176612-f8fc-45b1-b960-50631cec25e3/03-%20Acta%20PLE%2028-03-2022.pdf"
-data: "2022"
+data: "2022-03-28"
 pdf: "https://media.seu-e.cat/acteca/828770005/2022/a7176612-f8fc-45b1-b960-50631cec25e3/03-%20Acta%20PLE%2028-03-2022.pdf"
 pagines: 61
 paraules: 13203

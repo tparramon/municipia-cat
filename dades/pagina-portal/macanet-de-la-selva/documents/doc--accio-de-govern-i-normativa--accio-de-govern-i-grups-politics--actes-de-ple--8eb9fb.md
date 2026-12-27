@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710300000/2019/f31fab3c-9a43-4979-acc7-4df64fb08283/7%20acta%20ple%2020052019%202.pdf"
-data: "2019"
+data: "2019-05-20"
 pdf: "https://media.seu-e.cat/acteca/1710300000/2019/f31fab3c-9a43-4979-acc7-4df64fb08283/7%20acta%20ple%2020052019%202.pdf"
 pagines: 1
 paraules: 46

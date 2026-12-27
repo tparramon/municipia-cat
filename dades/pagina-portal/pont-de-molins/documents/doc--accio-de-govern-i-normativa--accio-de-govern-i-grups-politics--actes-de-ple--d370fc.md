@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2024/48b8d2c8-e218-4e24-ab4a-dd6c8d693975/ACTA%20PE%2022022024.pdf"
-data: "2024"
+data: "2024-02-22"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2024/48b8d2c8-e218-4e24-ab4a-dd6c8d693975/ACTA%20PE%2022022024.pdf"
 pagines: 11
 paraules: 4198

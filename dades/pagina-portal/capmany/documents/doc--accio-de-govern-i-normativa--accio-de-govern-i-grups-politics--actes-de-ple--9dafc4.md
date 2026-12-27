@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2018/0fdfd832-3058-469f-8be5-bafb86aa3467/ACTA%20PLE%20MAIG%2005_18%2017052018.pdf"
-data: "2018"
+data: "2018-05-17"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2018/0fdfd832-3058-469f-8be5-bafb86aa3467/ACTA%20PLE%20MAIG%2005_18%2017052018.pdf"
 pagines: 15
 paraules: 990

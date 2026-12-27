@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2022/ec716b9c-d708-48e7-91c3-78049831948c/ACTA%20PLE%2024-10-2022%20EXTRAORDINARI.pdf"
-data: "2022"
+data: "2022-10-24"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2022/ec716b9c-d708-48e7-91c3-78049831948c/ACTA%20PLE%2024-10-2022%20EXTRAORDINARI.pdf"
 pagines: 32
 paraules: 16708

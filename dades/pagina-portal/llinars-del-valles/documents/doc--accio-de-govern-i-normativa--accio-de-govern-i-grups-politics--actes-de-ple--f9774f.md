@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2019/68ea08c7-deea-4c1d-b7ad-e502fdc6a9e4/Acta%20Ple%20Constituci%f3%20Ajuntament%2015-6-2019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/810690004/2019/68ea08c7-deea-4c1d-b7ad-e502fdc6a9e4/Acta%20Ple%20Constituci%f3%20Ajuntament%2015-6-2019.pdf"
 pagines: 16
 paraules: 8692

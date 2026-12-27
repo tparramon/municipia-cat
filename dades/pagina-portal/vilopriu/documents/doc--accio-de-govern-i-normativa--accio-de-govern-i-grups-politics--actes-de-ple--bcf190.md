@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2024/8f5df31f-40f3-4e0c-abec-60ea73a0d807/ACTA%20PLE%2007-11-2024%20NO%20SIGNAT.pdf"
-data: "2024"
+data: "2024-11-07"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2024/8f5df31f-40f3-4e0c-abec-60ea73a0d807/ACTA%20PLE%2007-11-2024%20NO%20SIGNAT.pdf"
 pagines: 4
 paraules: 785

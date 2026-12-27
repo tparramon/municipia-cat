@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303980001/2019/590bcc5f-4fdc-4400-a193-ba637d68a00e/Acta%2005122019.pdf"
-data: "2019"
+data: "2019-12-05"
 pdf: "https://media.seu-e.cat/acteca/4303980001/2019/590bcc5f-4fdc-4400-a193-ba637d68a00e/Acta%2005122019.pdf"
 pagines: 3
 paraules: 832

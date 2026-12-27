@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 94/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+94+DELEGACIO+CELEBRACIO+03062024.pdf/095d87ac-73ec-4419-9d41-d4cf2f4d4826"
-data: "2024"
+data: "2024-06-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+94+DELEGACIO+CELEBRACIO+03062024.pdf/095d87ac-73ec-4419-9d41-d4cf2f4d4826"
 pagines: 2
 paraules: 467

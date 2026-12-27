@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713900000/2020/dc67abc2-9551-4a90-b2a6-496f4ec8f6ae/ACTA%20PLE%2001-2020%20DE%2003022020.pdf"
-data: "2020"
+data: "2020-02-03"
 pdf: "https://media.seu-e.cat/acteca/1713900000/2020/dc67abc2-9551-4a90-b2a6-496f4ec8f6ae/ACTA%20PLE%2001-2020%20DE%2003022020.pdf"
 pagines: 22
 paraules: 11414

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2021/ae53181c-70f6-43cc-86b1-539ab0957b51/ACTA%20PLE%208-4-2021.pdf"
-data: "2021"
+data: "2021-04-08"
 pdf: "https://media.seu-e.cat/acteca/809450006/2021/ae53181c-70f6-43cc-86b1-539ab0957b51/ACTA%20PLE%208-4-2021.pdf"
 pagines: 6
 paraules: 2653

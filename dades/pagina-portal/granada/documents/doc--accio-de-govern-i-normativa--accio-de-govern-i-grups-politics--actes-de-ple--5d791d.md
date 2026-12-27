@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2020/eaeea1ff-a8df-4ecf-b3b3-5ad9bfd8f81c/ACTA%20PLE%20EXTRA%20URG%20NUM.4%2017-9-2020.pdf"
-data: "2020"
+data: "2020-09-17"
 pdf: "https://media.seu-e.cat/acteca/809450006/2020/eaeea1ff-a8df-4ecf-b3b3-5ad9bfd8f81c/ACTA%20PLE%20EXTRA%20URG%20NUM.4%2017-9-2020.pdf"
 pagines: 4
 paraules: 1387

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17120"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712080001/2021/79ad21ff-3768-4adc-a91f-062f62be3041/ACTA%20PLE%2020012021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/1712080001/2021/79ad21ff-3768-4adc-a91f-062f62be3041/ACTA%20PLE%2020012021.pdf"
 pagines: 2
 paraules: 704

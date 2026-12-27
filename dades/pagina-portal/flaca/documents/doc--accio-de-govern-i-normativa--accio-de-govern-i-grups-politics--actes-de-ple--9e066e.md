@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2022/fb2228e6-82a8-496b-9156-4ab63009426a/03-PLE%20ORDINARI%2024-05-2022.pdf"
-data: "2022"
+data: "2022-05-24"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2022/fb2228e6-82a8-496b-9156-4ab63009426a/03-PLE%20ORDINARI%2024-05-2022.pdf"
 pagines: 12
 paraules: 5391

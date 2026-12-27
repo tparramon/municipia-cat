@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08129"
 titol: "Acta del ple del 18 de gener de 2021"
 url: "https://www.muntanyola.cat/media/repository/documents_oficials/actes_del_ple/01_Ple_18-01-2021.pdf"
-data: "2021"
+data: "2021-01-18"
 pdf: "https://www.muntanyola.cat/media/repository/documents_oficials/actes_del_ple/01_Ple_18-01-2021.pdf"
 pagines: 5
 paraules: 3078

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08202"
 titol: "Arxiu Acrobat-PDF de 174.06kBConvocatòria"
 url: "https://santceloni.cat/ARXIUS/noticies/2026/Decret_convocatoria_PLE__30112026.pdf"
-data: "2026"
+data: "2026-11-30"
 pdf: "https://santceloni.cat/ARXIUS/noticies/2026/Decret_convocatoria_PLE__30112026.pdf"
 pagines: 2
 paraules: 755

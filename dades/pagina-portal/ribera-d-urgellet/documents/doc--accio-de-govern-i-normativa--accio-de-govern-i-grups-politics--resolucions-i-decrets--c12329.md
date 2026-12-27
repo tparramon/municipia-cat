@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 121/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+121+BAIXA+TURISME+RURAL+24092021.pdf/5c59129d-9817-4664-bbdf-c527167a0061"
-data: "2021"
+data: "2021-09-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+121+BAIXA+TURISME+RURAL+24092021.pdf/5c59129d-9817-4664-bbdf-c527167a0061"
 pagines: 1
 paraules: 181

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2023/b43e4b14-6bcf-475d-8678-a28be5061b89/ACTA_PLE_2023_4_EXTRAORDINARI%2014%20DE%20JUNY_04072023.PDF"
-data: "2023"
+data: "2023-07-04"
 pdf: "https://media.seu-e.cat/acteca/807870005/2023/b43e4b14-6bcf-475d-8678-a28be5061b89/ACTA_PLE_2023_4_EXTRAORDINARI%2014%20DE%20JUNY_04072023.PDF"
 pagines: 1
 paraules: 450

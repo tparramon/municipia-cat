@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2013/3e15de31-a4a5-4a5a-af81-d4ad7bba161f/4%20-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2010-10-2013.pdf"
-data: "2013"
+data: "2013-10-10"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2013/3e15de31-a4a5-4a5a-af81-d4ad7bba161f/4%20-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2010-10-2013.pdf"
 pagines: 5
 paraules: 1796

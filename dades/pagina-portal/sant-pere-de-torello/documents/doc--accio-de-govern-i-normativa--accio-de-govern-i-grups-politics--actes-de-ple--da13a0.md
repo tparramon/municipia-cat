@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2020/3491bf53-aceb-4459-abe7-58bc3a1de51b/06-ACTA%20PLE%20JULIOL%20E%2006072020.pdf"
-data: "2020"
+data: "2020-07-06"
 pdf: "https://media.seu-e.cat/acteca/823310007/2020/3491bf53-aceb-4459-abe7-58bc3a1de51b/06-ACTA%20PLE%20JULIOL%20E%2006072020.pdf"
 pagines: 14
 paraules: 5747

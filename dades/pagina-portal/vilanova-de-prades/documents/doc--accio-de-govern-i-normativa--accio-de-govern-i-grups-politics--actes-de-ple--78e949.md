@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43168"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316870005/2024/c4c58efd-5f09-4260-b486-4a6b9e4d8376/Acta%204-2024%20de%20data%2024-05-2024.pdf"
-data: "2024"
+data: "2024-05-24"
 pdf: "https://media.seu-e.cat/acteca/4316870005/2024/c4c58efd-5f09-4260-b486-4a6b9e4d8376/Acta%204-2024%20de%20data%2024-05-2024.pdf"
 pagines: 4
 paraules: 1272

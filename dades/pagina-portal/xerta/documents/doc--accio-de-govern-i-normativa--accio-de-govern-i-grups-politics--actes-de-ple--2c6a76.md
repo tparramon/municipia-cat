@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2010/bcc761c2-1ec8-4535-9638-50c72c528b4c/10.-Acta%20Ple%20Extra%20%2003-11-2010.pdf"
-data: "2010"
+data: "2010-11-03"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2010/bcc761c2-1ec8-4535-9638-50c72c528b4c/10.-Acta%20Ple%20Extra%20%2003-11-2010.pdf"
 pagines: 2
 paraules: 560

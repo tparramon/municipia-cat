@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2506420002/2011/0c22164d-e4c9-43d5-9e8d-bed002adea63/Acta%2011%20EXTRAORDIN%c0RIA%209-11-2011.doc"
-data: "2011"
+data: "2011-11-09"
 pdf: "https://media.seu-e.cat/acteca/2506420002/2011/0c22164d-e4c9-43d5-9e8d-bed002adea63/Acta%2011%20EXTRAORDIN%c0RIA%209-11-2011.doc"
 pagines: 1
 paraules: 2314

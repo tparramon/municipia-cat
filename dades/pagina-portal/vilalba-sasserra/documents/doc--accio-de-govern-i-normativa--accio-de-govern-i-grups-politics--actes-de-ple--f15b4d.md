@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2010/86f0bc41-6d9b-46f1-af7b-02e3eca6bcd2/Acta%2016-11-2010.pdf"
-data: "2010"
+data: "2010-11-16"
 pdf: "https://media.seu-e.cat/acteca/830670005/2010/86f0bc41-6d9b-46f1-af7b-02e3eca6bcd2/Acta%2016-11-2010.pdf"
 pagines: 16
 paraules: 6619

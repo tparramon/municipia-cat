@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2010/fdd5a635-d455-4e17-97a8-6901ab1ee197/1213.03.013%20Ple%20extraordinari%2024-11-2010.pdf"
-data: "2010"
+data: "2010-11-24"
 pdf: "https://media.seu-e.cat/acteca/821350006/2010/fdd5a635-d455-4e17-97a8-6901ab1ee197/1213.03.013%20Ple%20extraordinari%2024-11-2010.pdf"
 pagines: 4
 paraules: 1109

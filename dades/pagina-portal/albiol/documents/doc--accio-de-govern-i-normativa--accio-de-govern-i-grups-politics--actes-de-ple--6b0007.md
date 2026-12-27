@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2020/b8f13cc0-a88d-4ec9-884e-8bf69b75e638/5-%20acta%20Ple%2030-12-2020.pdf"
-data: "2020"
+data: "2020-12-30"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2020/b8f13cc0-a88d-4ec9-884e-8bf69b75e638/5-%20acta%20Ple%2030-12-2020.pdf"
 pagines: 29
 paraules: 12869

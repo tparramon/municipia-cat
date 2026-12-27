@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08048"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804840003/2025/ba259043-3b6b-4783-8499-e5e9a0738ab1/ACTA_PLE_2025%2010_Acta%20ple%20extraodinari%20urgent%2010%20de%20novembre%20de%202025_10112025.pdf"
-data: "2025"
+data: "2025-11-10"
 pdf: "https://media.seu-e.cat/acteca/804840003/2025/ba259043-3b6b-4783-8499-e5e9a0738ab1/ACTA_PLE_2025%2010_Acta%20ple%20extraodinari%20urgent%2010%20de%20novembre%20de%202025_10112025.pdf"
 pagines: 4
 paraules: 1674

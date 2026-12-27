@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807060009/2025/770a8aea-fc29-4be4-b7b4-d4f76939c164/ACTA%20_2025-0002_02042025.pdf"
-data: "2025"
+data: "2025-04-02"
 pdf: "https://media.seu-e.cat/acteca/807060009/2025/770a8aea-fc29-4be4-b7b4-d4f76939c164/ACTA%20_2025-0002_02042025.pdf"
 pagines: 18
 paraules: 7259

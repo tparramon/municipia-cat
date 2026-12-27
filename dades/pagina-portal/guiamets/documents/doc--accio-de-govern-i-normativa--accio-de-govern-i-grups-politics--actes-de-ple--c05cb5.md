@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2011/9cc64740-bbce-4e12-aafe-ba9204cfebfc/2-%20ACTA%20PLE%20ORDINARI%2008-04-2011.doc"
-data: "2011"
+data: "2011-04-08"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2011/9cc64740-bbce-4e12-aafe-ba9204cfebfc/2-%20ACTA%20PLE%20ORDINARI%2008-04-2011.doc"
 pagines: 1
 paraules: 1446

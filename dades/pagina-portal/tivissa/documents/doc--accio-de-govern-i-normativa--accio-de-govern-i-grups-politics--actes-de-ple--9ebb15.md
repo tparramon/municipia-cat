@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43150"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315080001/2016/9a87a7fe-56f5-48a2-aec2-387b12fd0fe4/14%20Ple%20-%2027-10-2016.pdf"
-data: "2016"
+data: "2016-10-27"
 pdf: "https://media.seu-e.cat/acteca/4315080001/2016/9a87a7fe-56f5-48a2-aec2-387b12fd0fe4/14%20Ple%20-%2027-10-2016.pdf"
 pagines: 10
 paraules: 4661

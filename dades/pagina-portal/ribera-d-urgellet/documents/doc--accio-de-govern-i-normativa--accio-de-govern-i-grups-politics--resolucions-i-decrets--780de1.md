@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 93/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+93+SOL+SUBVENCIO+NEU+22072026.pdf/5262a284-73ef-421b-aa80-60c8d0f71603"
-data: "2026"
+data: "2026-07-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+93+SOL+SUBVENCIO+NEU+22072026.pdf/5262a284-73ef-421b-aa80-60c8d0f71603"
 pagines: 1
 paraules: 217

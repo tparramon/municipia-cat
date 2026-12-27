@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 60/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+60+ADHESIO+PADRO+MUNICIPAL+DIPUTACIO+02042024.pdf/12b344ed-612c-4da0-995e-6f662661a0b6"
-data: "2024"
+data: "2024-04-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+60+ADHESIO+PADRO+MUNICIPAL+DIPUTACIO+02042024.pdf/12b344ed-612c-4da0-995e-6f662661a0b6"
 pagines: 1
 paraules: 198

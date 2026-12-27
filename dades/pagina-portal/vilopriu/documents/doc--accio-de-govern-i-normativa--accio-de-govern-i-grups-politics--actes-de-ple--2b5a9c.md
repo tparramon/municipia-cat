@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2015/87bef1bc-f47b-4484-b9f6-9bd4a56bf06a/4%20Sessio%20NOU%20AJUNTAMENT%2013-06-15.pdf"
-data: "2013-06-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2015/87bef1bc-f47b-4484-b9f6-9bd4a56bf06a/4%20Sessio%20NOU%20AJUNTAMENT%2013-06-15.pdf"
 pagines: 6
 paraules: 2060

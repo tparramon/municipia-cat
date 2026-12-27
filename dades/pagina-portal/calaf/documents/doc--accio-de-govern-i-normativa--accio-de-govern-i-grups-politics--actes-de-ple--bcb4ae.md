@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2018/9f700991-c9a7-4a19-942d-da2c0751f852/2.%20Acta%20PO%2019-02-18.docx"
-data: "2019-02-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/803120002/2018/9f700991-c9a7-4a19-942d-da2c0751f852/2.%20Acta%20PO%2019-02-18.docx"
 pagines: 1
 paraules: 25956

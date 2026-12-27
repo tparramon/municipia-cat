@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2023/f43ba693-e9f8-490a-969a-b5149fd123f3/ACTA_ACTA%20SESSI%d3%20EXTRAORDINARIA%20ULTIMA%20SESSI%d3%20_19062023.PDF"
-data: "2023"
+data: "2023-06-19"
 pdf: "https://media.seu-e.cat/acteca/890190004/2023/f43ba693-e9f8-490a-969a-b5149fd123f3/ACTA_ACTA%20SESSI%d3%20EXTRAORDINARIA%20ULTIMA%20SESSI%d3%20_19062023.PDF"
 pagines: 2
 paraules: 383

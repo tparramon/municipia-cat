@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2013/1c649272-6994-4420-a88b-0b1da4bfe0ca/03-Acta%20Ple%20n%BA%2003%20-%20ordinari%2030-05-2013.doc"
-data: "2013"
+data: "2013-05-30"
 pdf: "https://media.seu-e.cat/acteca/804620002/2013/1c649272-6994-4420-a88b-0b1da4bfe0ca/03-Acta%20Ple%20n%BA%2003%20-%20ordinari%2030-05-2013.doc"
 pagines: 1
 paraules: 65657

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Ordinari - 26 de novembre de 2024"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE__ACTA_PLE_ORD._26-11-2024_21012025.pdf"
-data: "2024"
+data: "2024-11-26"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE__ACTA_PLE_ORD._26-11-2024_21012025.pdf"
 pagines: 18
 paraules: 8571

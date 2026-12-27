@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2018/3ad4fa94-e3ba-4d5a-9ff4-5d3c870c7ce6/8.%20Acta%20Ple%2027-12-2018.pdf"
-data: "2018"
+data: "2018-12-27"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2018/3ad4fa94-e3ba-4d5a-9ff4-5d3c870c7ce6/8.%20Acta%20Ple%2027-12-2018.pdf"
 pagines: 2
 paraules: 530

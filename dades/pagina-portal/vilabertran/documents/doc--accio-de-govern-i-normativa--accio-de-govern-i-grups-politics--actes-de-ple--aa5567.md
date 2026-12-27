@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2020/f117790c-ec0b-40e4-b08d-5d4e3c034885/PLE%2029122020.pdf"
-data: "2020"
+data: "2020-12-29"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2020/f117790c-ec0b-40e4-b08d-5d4e3c034885/PLE%2029122020.pdf"
 pagines: 5
 paraules: 218

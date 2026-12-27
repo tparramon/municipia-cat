@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25247"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524770005/2025/643e71d6-1ebf-42ca-8bb3-3b2dd8a231a8/Sessio_Ple_ordinaria_29102025_6.pdf"
-data: "2025"
+data: "2025-10-29"
 pdf: "https://media.seu-e.cat/acteca/2524770005/2025/643e71d6-1ebf-42ca-8bb3-3b2dd8a231a8/Sessio_Ple_ordinaria_29102025_6.pdf"
 pagines: 7
 paraules: 2840

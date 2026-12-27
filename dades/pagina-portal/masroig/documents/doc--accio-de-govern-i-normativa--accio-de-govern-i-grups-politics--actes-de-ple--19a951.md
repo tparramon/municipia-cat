@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43082"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308250006/2024/a830e813-2ffa-4b08-9de6-32f86caf7c7c/ACTA%2029-04-2024.pdf"
-data: "2024"
+data: "2024-04-29"
 pdf: "https://media.seu-e.cat/acteca/4308250006/2024/a830e813-2ffa-4b08-9de6-32f86caf7c7c/ACTA%2029-04-2024.pdf"
 pagines: 96
 paraules: 28187

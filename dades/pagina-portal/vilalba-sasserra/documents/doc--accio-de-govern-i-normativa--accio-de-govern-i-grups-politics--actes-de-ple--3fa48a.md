@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2012/d7c5f406-0405-466b-9185-d28aa3212b20/Acta%20Ple%20ordinari%2017-04-2012.pdf"
-data: "2012"
+data: "2012-04-17"
 pdf: "https://media.seu-e.cat/acteca/830670005/2012/d7c5f406-0405-466b-9185-d28aa3212b20/Acta%20Ple%20ordinari%2017-04-2012.pdf"
 pagines: 12
 paraules: 4407

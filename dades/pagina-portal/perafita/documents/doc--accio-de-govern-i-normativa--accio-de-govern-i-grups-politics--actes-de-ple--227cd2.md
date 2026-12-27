@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816070005/2015/374a20f6-debd-4a9a-a67f-56a5ace30fd2/Acta%20de%20sessi%f3%20extraordinaria%20%2006-07-2015.pdf"
-data: "2015"
+data: "2015-07-06"
 pdf: "https://media.seu-e.cat/acteca/816070005/2015/374a20f6-debd-4a9a-a67f-56a5ace30fd2/Acta%20de%20sessi%f3%20extraordinaria%20%2006-07-2015.pdf"
 pagines: 6
 paraules: 2080

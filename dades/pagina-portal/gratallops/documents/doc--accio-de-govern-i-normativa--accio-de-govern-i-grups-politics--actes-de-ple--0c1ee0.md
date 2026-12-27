@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306910007/2012/622a2087-fcef-49cd-b970-a151a28a25ca/AJ_30-03-2012.docx"
-data: "2012"
+data: "2012-03-30"
 pdf: "https://media.seu-e.cat/acteca/4306910007/2012/622a2087-fcef-49cd-b970-a151a28a25ca/AJ_30-03-2012.docx"
 pagines: 1
 paraules: 623

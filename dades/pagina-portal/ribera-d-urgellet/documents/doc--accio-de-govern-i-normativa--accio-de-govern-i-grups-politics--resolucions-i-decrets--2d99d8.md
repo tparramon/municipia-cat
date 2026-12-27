@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 23/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+23+ADJUDICACIO+SOCADE+27022026.pdf/0000175d-b2a0-4854-8324-f23bca2880b0"
-data: "2026"
+data: "2026-02-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+23+ADJUDICACIO+SOCADE+27022026.pdf/0000175d-b2a0-4854-8324-f23bca2880b0"
 pagines: 2
 paraules: 380

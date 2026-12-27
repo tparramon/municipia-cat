@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813980001/2022/edab9a93-b07a-4661-a4f8-a6e6f655ad12/ACTA_29122022.pdf"
-data: "2022"
+data: "2022-12-29"
 pdf: "https://media.seu-e.cat/acteca/813980001/2022/edab9a93-b07a-4661-a4f8-a6e6f655ad12/ACTA_29122022.pdf"
 pagines: 53
 paraules: 26796

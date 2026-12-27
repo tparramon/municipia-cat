@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2015/f796026a-e33b-48b6-a9c5-3ed7ef874bad/ACTA%20CONSTITUCI%d3%2013-06-2015.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2015/f796026a-e33b-48b6-a9c5-3ed7ef874bad/ACTA%20CONSTITUCI%d3%2013-06-2015.pdf"
 pagines: 5
 paraules: 2028

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2024/8addb826-e8ac-45ab-81c6-9fbcc545695a/ACTA_PLE_2024_5_Ple%20extraordinari%20i%20urgent_19-04-2024.pdf"
-data: "2024"
+data: "2024-04-19"
 pdf: "https://media.seu-e.cat/acteca/817860009/2024/8addb826-e8ac-45ab-81c6-9fbcc545695a/ACTA_PLE_2024_5_Ple%20extraordinari%20i%20urgent_19-04-2024.pdf"
 pagines: 6
 paraules: 1761

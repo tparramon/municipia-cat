@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2026/9bb270fc-cc52-445a-bbba-460aa1a46eaa/1-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2024-02-2026.pdf"
-data: "2026"
+data: "2026-02-24"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2026/9bb270fc-cc52-445a-bbba-460aa1a46eaa/1-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2024-02-2026.pdf"
 pagines: 29
 paraules: 12587

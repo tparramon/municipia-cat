@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2021/b59bfb3f-efab-4ff1-9c76-5e4f126a4f43/Acta%20PLE%202%20ordinari%20de%20data%2028042021.pdf"
-data: "2021"
+data: "2021-04-28"
 pdf: "https://media.seu-e.cat/acteca/817990004/2021/b59bfb3f-efab-4ff1-9c76-5e4f126a4f43/Acta%20PLE%202%20ordinari%20de%20data%2028042021.pdf"
 pagines: 23
 paraules: 7570

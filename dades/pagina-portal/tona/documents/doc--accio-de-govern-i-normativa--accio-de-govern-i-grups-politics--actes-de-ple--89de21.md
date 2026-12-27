@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2017/a0db817a-73b3-43d2-9f80-5ddd0fdcced7/Acta%20de%20la%20sessi%f3%20ordin%e0ria%20del%20Ple%20del%20dia%2027-12-2017.pdf"
-data: "2017"
+data: "2017-12-27"
 pdf: "https://media.seu-e.cat/acteca/828300000/2017/a0db817a-73b3-43d2-9f80-5ddd0fdcced7/Acta%20de%20la%20sessi%f3%20ordin%e0ria%20del%20Ple%20del%20dia%2027-12-2017.pdf"
 pagines: 20
 paraules: 7875

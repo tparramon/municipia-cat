@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2021/533702fc-95cc-4d0f-bc93-ae8c79e4d30c/ACTA%20PLE%20SESSIO%20EXTRAORDINARIA%2025112021.pdf"
-data: "2021"
+data: "2021-11-25"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2021/533702fc-95cc-4d0f-bc93-ae8c79e4d30c/ACTA%20PLE%20SESSIO%20EXTRAORDINARIA%2025112021.pdf"
 pagines: 4
 paraules: 1047

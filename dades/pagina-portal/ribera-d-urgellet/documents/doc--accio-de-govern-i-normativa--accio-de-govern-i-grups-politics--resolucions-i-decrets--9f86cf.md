@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 48/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+48+PAGAMENTS+MAIG+26052025.pdf/7a3b07f8-1562-4492-a375-c6aae1c82dd5"
-data: "2025"
+data: "2025-05-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+48+PAGAMENTS+MAIG+26052025.pdf/7a3b07f8-1562-4492-a375-c6aae1c82dd5"
 pagines: 3
 paraules: 631

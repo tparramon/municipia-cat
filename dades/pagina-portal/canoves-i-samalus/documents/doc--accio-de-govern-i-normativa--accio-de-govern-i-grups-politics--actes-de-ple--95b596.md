@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2015/0f21d791-967a-4000-9da8-99974687cac2/Acta%20Ple%20Ordinari%2030-7-2015%20n%BA7.docx"
-data: "2015"
+data: "2015-07-30"
 pdf: "https://media.seu-e.cat/acteca/804250006/2015/0f21d791-967a-4000-9da8-99974687cac2/Acta%20Ple%20Ordinari%2030-7-2015%20n%BA7.docx"
 pagines: 1
 paraules: 7696

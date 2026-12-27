@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08259"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825920002/2018/c915dc5a-f4e4-43c1-8b26-f8c4a147f01e/Ple_2018-01-25.pdf"
-data: "2018"
+data: "2018-01-25"
 pdf: "https://media.seu-e.cat/acteca/825920002/2018/c915dc5a-f4e4-43c1-8b26-f8c4a147f01e/Ple_2018-01-25.pdf"
 pagines: 9
 paraules: 315

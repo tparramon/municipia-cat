@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2024/838a7de0-77ef-449e-b132-91c937eb38f1/ACTA%20SESSI%d3%20%20PLE%20EXTRAORDINARI07112024.pdf"
-data: "2024"
+data: "2024-11-07"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2024/838a7de0-77ef-449e-b132-91c937eb38f1/ACTA%20SESSI%d3%20%20PLE%20EXTRAORDINARI07112024.pdf"
 pagines: 6
 paraules: 2104

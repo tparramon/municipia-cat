@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2014/96514ad9-b67b-4985-a421-6a1a42f66256/ACTA%20PLE%202014-10-30.pdf"
-data: "2014"
+data: "2014-10-30"
 pdf: "https://media.seu-e.cat/acteca/826710007/2014/96514ad9-b67b-4985-a421-6a1a42f66256/ACTA%20PLE%202014-10-30.pdf"
 pagines: 119
 paraules: 53447

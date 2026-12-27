@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Anunci d'informació pública."
 url: "https://www.jorba.cat/media/repository/anuncis/2024/ANUNCI_APROV_PROVIS_MODIF_ORDEN_FISC_T_PISCINA_18042024.pdf"
-data: "2024"
+data: "2024-04-18"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2024/ANUNCI_APROV_PROVIS_MODIF_ORDEN_FISC_T_PISCINA_18042024.pdf"
 pagines: 1
 paraules: 356

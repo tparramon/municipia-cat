@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824760009/2025/192bb0fe-6ea1-4941-9994-e392ab295644/ACTA%20PLE%2022-12-2025.pdf"
-data: "2025"
+data: "2025-12-22"
 pdf: "https://media.seu-e.cat/acteca/824760009/2025/192bb0fe-6ea1-4941-9994-e392ab295644/ACTA%20PLE%2022-12-2025.pdf"
 pagines: 37
 paraules: 19703

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2014/fd371326-2dd5-4899-8489-f399eb98518d/Acta%205%20Ple%2028-04-2014%20StPau%20aprovada.pdf"
-data: "2014"
+data: "2014-04-28"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2014/fd371326-2dd5-4899-8489-f399eb98518d/Acta%205%20Ple%2028-04-2014%20StPau%20aprovada.pdf"
 pagines: 2
 paraules: 444

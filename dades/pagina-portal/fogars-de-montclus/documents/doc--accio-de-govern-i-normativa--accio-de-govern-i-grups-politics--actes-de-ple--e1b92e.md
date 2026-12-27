@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2022/4d4d930b-59e1-468a-a9d9-f0c3b638011e/ACTA%20PLE%20EMPRESA%2008022022.pdf"
-data: "2022"
+data: "2022-02-08"
 pdf: "https://media.seu-e.cat/acteca/808110007/2022/4d4d930b-59e1-468a-a9d9-f0c3b638011e/ACTA%20PLE%20EMPRESA%2008022022.pdf"
 pagines: 2
 paraules: 661

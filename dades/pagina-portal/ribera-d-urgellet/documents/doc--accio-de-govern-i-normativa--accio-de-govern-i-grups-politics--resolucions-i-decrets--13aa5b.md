@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 94/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+94+LLIC+OBRES+JOSE+MANUEL+ALASTUEY+26072021.pdf/21793e8c-d8da-4124-bd22-bef9f554ea18"
-data: "2021"
+data: "2021-07-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+94+LLIC+OBRES+JOSE+MANUEL+ALASTUEY+26072021.pdf/21793e8c-d8da-4124-bd22-bef9f554ea18"
 pagines: 2
 paraules: 564

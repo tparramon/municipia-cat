@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2021/ce2e224d-cdbb-4828-b5cc-230b663b8bc3/ACTA%20PLE%2009-03-2021.pdf"
-data: "2021"
+data: "2021-03-09"
 pdf: "https://media.seu-e.cat/acteca/890190004/2021/ce2e224d-cdbb-4828-b5cc-230b663b8bc3/ACTA%20PLE%2009-03-2021.pdf"
 pagines: 5
 paraules: 221

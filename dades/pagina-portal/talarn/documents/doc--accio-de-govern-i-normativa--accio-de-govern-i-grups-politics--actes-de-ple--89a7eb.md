@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2023/eb8ca44c-681e-415c-aa00-64400a5b072b/ACTA%20PLE%2011%2010-10-2023.pdf"
-data: "2023"
+data: "2023-10-10"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2023/eb8ca44c-681e-415c-aa00-64400a5b072b/ACTA%20PLE%2011%2010-10-2023.pdf"
 pagines: 41
 paraules: 21989

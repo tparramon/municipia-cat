@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2020/21ed9b9a-d55b-475a-993b-78a82210e803/09-ACTA%20PLE%20EXTRAORD%20OCTUBRE%2026102020.pdf"
-data: "2020"
+data: "2020-10-26"
 pdf: "https://media.seu-e.cat/acteca/823310007/2020/21ed9b9a-d55b-475a-993b-78a82210e803/09-ACTA%20PLE%20EXTRAORD%20OCTUBRE%2026102020.pdf"
 pagines: 23
 paraules: 9900

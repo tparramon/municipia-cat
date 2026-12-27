@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08181"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818100000/2010/c64c000a-cd08-46be-8caf-9a98fb473e3b/ACTA%20sessi%f3%20ext.%202-11-2010.pdf"
-data: "2010"
+data: "2010-11-02"
 pdf: "https://media.seu-e.cat/acteca/818100000/2010/c64c000a-cd08-46be-8caf-9a98fb473e3b/ACTA%20sessi%f3%20ext.%202-11-2010.pdf"
 pagines: 6
 paraules: 1965

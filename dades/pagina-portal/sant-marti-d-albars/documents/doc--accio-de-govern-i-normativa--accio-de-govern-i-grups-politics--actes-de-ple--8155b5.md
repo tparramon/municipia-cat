@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822510007/2021/2d011a5a-f8a7-4a9b-9092-3c97eb93de32/ACTA_PLE%202-2021%20ORDINARI%2027012021.doc"
-data: "2021"
+data: "2021-01-27"
 pdf: "https://media.seu-e.cat/acteca/822510007/2021/2d011a5a-f8a7-4a9b-9092-3c97eb93de32/ACTA_PLE%202-2021%20ORDINARI%2027012021.doc"
 pagines: 1
 paraules: 3278

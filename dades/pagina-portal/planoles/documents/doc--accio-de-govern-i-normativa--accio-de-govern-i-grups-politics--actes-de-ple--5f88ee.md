@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2022/61efcaef-886f-4f70-a39d-8b4db9b1faf3/4.ACTA%20PLE%2009-05-22%20ordinari.pdf"
-data: "2009-05-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2022/61efcaef-886f-4f70-a39d-8b4db9b1faf3/4.ACTA%20PLE%2009-05-22%20ordinari.pdf"
 pagines: 16
 paraules: 6294

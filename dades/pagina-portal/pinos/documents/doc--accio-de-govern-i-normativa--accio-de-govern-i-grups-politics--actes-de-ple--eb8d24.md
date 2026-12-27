@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516730008/2010/ea90c3b5-e80e-4563-a00e-993e7c05ab92/PLE08092010.pdf"
-data: "2010"
+data: "2010-09-08"
 pdf: "https://media.seu-e.cat/acteca/2516730008/2010/ea90c3b5-e80e-4563-a00e-993e7c05ab92/PLE08092010.pdf"
 pagines: 5
 paraules: 2833

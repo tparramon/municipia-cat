@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17027"
 titol: "Acord de la CTU de 22.07.2014"
 url: "https://seu-e.cat/documents/2739283/15487439/Acord+CTU+22-07-2014/beca5709-68a2-4ae0-aa7a-5cb9056aeaec"
-data: "2014"
+data: "2014-07-22"
 pdf: "https://seu-e.cat/documents/2739283/15487439/Acord+CTU+22-07-2014/beca5709-68a2-4ae0-aa7a-5cb9056aeaec"
 pagines: 10
 paraules: 4015

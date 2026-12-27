@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2023/607236ad-fd6a-421a-a33b-611121ca565d/3-23%20Acta%20de%20la%20sessi%f3%20del%20Ple%20del%2013-04-2023.pdf"
-data: "2023"
+data: "2023-04-13"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2023/607236ad-fd6a-421a-a33b-611121ca565d/3-23%20Acta%20de%20la%20sessi%f3%20del%20Ple%20del%2013-04-2023.pdf"
 pagines: 15
 paraules: 6231

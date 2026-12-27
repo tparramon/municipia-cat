@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Acta del Ple del dia 25 de setembre de 2024"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2024/6_2024_25092024/ACTA_PLE_6_2024_ORDINARIA_25092024.pdf"
-data: "2024"
+data: "2024-09-25"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2024/6_2024_25092024/ACTA_PLE_6_2024_ORDINARIA_25092024.pdf"
 pagines: 3
 paraules: 1451

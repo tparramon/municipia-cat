@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2025/7c7ed937-d70e-4afc-a6ee-23331889f0b0/04-PLE%2025-06-2025%20ACTA%20extraord%20signada.pdf"
-data: "2025"
+data: "2025-06-25"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2025/7c7ed937-d70e-4afc-a6ee-23331889f0b0/04-PLE%2025-06-2025%20ACTA%20extraord%20signada.pdf"
 pagines: 4
 paraules: 1502

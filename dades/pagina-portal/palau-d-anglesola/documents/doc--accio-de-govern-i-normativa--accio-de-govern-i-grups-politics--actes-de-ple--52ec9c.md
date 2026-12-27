@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2020/ab98d11d-a527-4771-ba8d-3b87640d1541/Certificat%20acords%20Ple%2012-03-2020.pdf"
-data: "2020"
+data: "2020-03-12"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2020/ab98d11d-a527-4771-ba8d-3b87640d1541/Certificat%20acords%20Ple%2012-03-2020.pdf"
 pagines: 13
 paraules: 4507

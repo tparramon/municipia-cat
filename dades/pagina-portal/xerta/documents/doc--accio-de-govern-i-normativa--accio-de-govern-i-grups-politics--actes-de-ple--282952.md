@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2011/d5a32834-e61d-43e7-a296-53b3964b9b5d/16.-%20ACTA%20Ple%20ordinari%2002-11-11.pdf"
-data: "2002-11-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2011/d5a32834-e61d-43e7-a296-53b3964b9b5d/16.-%20ACTA%20Ple%20ordinari%2002-11-11.pdf"
 pagines: 4
 paraules: 1509

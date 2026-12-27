@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2016/625a76fb-15e5-484d-bebf-f1da1e0263a7/Esborrany%20Acta%20del%20Ple%207-2016%20de%2030-06-2016.pdf"
-data: "2016"
+data: "2016-06-30"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2016/625a76fb-15e5-484d-bebf-f1da1e0263a7/Esborrany%20Acta%20del%20Ple%207-2016%20de%2030-06-2016.pdf"
 pagines: 21
 paraules: 9239

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2012/7b330bac-9e22-4198-91c5-b43454a4ea92/ACTA%20PLE%20EXTRAORDINARI%205%20DE%2030-07-2012%20-AJUNTAMENT%20DE%20TONA.pdf"
-data: "2012"
+data: "2012-07-30"
 pdf: "https://media.seu-e.cat/acteca/828300000/2012/7b330bac-9e22-4198-91c5-b43454a4ea92/ACTA%20PLE%20EXTRAORDINARI%205%20DE%2030-07-2012%20-AJUNTAMENT%20DE%20TONA.pdf"
 pagines: 5
 paraules: 1491

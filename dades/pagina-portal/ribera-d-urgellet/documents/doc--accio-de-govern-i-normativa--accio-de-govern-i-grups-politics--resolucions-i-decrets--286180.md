@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 102/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+102+LLIC+OBRES+DOLORS+DALMAU+11082021.pdf/6da766f7-34ed-421f-a32a-8865d1c361e9"
-data: "2021"
+data: "2021-08-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+102+LLIC+OBRES+DOLORS+DALMAU+11082021.pdf/6da766f7-34ed-421f-a32a-8865d1c361e9"
 pagines: 2
 paraules: 552

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807060009/2024/381d43fb-ea55-407e-9e8c-de846086e8f0/ACTA_PLE%20SESSIO%20EXTRAORDINARIA%204%20DE%20DESEMBRE%20DE%202024%2004122024.pdf"
-data: "2024"
+data: "2024-12-04"
 pdf: "https://media.seu-e.cat/acteca/807060009/2024/381d43fb-ea55-407e-9e8c-de846086e8f0/ACTA_PLE%20SESSIO%20EXTRAORDINARIA%204%20DE%20DESEMBRE%20DE%202024%2004122024.pdf"
 pagines: 8
 paraules: 2996

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2018/75fe42aa-0d4e-4865-8a66-a124c20638d0/10-Acta%20n%BA%2010%20-%20Ple%2029-11-2018.pdf"
-data: "2018"
+data: "2018-11-29"
 pdf: "https://media.seu-e.cat/acteca/804620002/2018/75fe42aa-0d4e-4865-8a66-a124c20638d0/10-Acta%20n%BA%2010%20-%20Ple%2029-11-2018.pdf"
 pagines: 48
 paraules: 21459

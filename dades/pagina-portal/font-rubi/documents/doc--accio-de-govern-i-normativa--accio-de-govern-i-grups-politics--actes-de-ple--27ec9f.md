@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808500000/2011/a9f27996-134f-4512-b1d4-0652c68f40ef/ACTA%2019-05-2011.pdf"
-data: "2011"
+data: "2011-05-19"
 pdf: "https://media.seu-e.cat/acteca/808500000/2011/a9f27996-134f-4512-b1d4-0652c68f40ef/ACTA%2019-05-2011.pdf"
 pagines: 11
 paraules: 3692

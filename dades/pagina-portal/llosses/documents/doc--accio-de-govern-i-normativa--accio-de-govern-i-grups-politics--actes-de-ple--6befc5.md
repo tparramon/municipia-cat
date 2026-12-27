@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2013/fbbe38b5-ba12-4870-9a4c-44ea44e2c2d0/Acta%20Ple%2002%20-%2028032013%20Les%20Llosses%20ss.pdf_signat.pdf"
-data: "2013"
+data: "2013-03-28"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2013/fbbe38b5-ba12-4870-9a4c-44ea44e2c2d0/Acta%20Ple%2002%20-%2028032013%20Les%20Llosses%20ss.pdf_signat.pdf"
 pagines: 6
 paraules: 2529

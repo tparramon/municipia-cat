@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2023/4e437336-d9cb-4ec4-845b-752c94b671fc/ACTA%20PLE%20EXTRAORDINARIA%2028092023.pdf"
-data: "2023"
+data: "2023-09-28"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2023/4e437336-d9cb-4ec4-845b-752c94b671fc/ACTA%20PLE%20EXTRAORDINARIA%2028092023.pdf"
 pagines: 6
 paraules: 1554

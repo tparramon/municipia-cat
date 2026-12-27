@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 125/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+125+MERCE+CERDA+19092022.pdf/24657727-5957-4b1b-9057-723ca74c234a"
-data: "2022"
+data: "2022-09-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+125+MERCE+CERDA+19092022.pdf/24657727-5957-4b1b-9057-723ca74c234a"
 pagines: 1
 paraules: 230

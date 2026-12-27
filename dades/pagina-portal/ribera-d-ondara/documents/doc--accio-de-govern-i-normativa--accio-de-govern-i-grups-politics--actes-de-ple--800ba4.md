@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2023/5a7f0adf-fa58-4d27-8f29-51ebdbc73139/ACTA%20CONSTITUCI%d3%20N%daM.%205-2023%20DE%2017-06-2023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2023/5a7f0adf-fa58-4d27-8f29-51ebdbc73139/ACTA%20CONSTITUCI%d3%20N%daM.%205-2023%20DE%2017-06-2023.pdf"
 pagines: 11
 paraules: 2913

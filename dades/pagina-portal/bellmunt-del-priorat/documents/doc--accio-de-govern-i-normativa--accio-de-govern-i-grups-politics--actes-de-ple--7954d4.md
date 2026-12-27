@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43023"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302340003/2016/fed47bdd-7c9d-42a8-afa8-b79f957705a3/05-2016-%20ACTA-ORDINARIA-%2027-07-2016.pdf"
-data: "2016"
+data: "2016-05-03"
 pdf: "https://media.seu-e.cat/acteca/4302340003/2016/fed47bdd-7c9d-42a8-afa8-b79f957705a3/05-2016-%20ACTA-ORDINARIA-%2027-07-2016.pdf"
 pagines: 19
 paraules: 10951

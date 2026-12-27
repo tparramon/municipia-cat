@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2019/03bfbf7b-de7e-417e-8850-ad2934ad8398/N%BA12%20Acta%20Ple%2021-10-2019%20Ext..docx"
-data: "2019"
+data: "2019-10-21"
 pdf: "https://media.seu-e.cat/acteca/804250006/2019/03bfbf7b-de7e-417e-8850-ad2934ad8398/N%BA12%20Acta%20Ple%2021-10-2019%20Ext..docx"
 pagines: 1
 paraules: 743

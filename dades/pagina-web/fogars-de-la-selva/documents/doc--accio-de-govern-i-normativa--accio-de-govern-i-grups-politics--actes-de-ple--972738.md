@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta Última Sessió del Ple dia 14 de juny de 2023"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2023/P-14062023.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2023/P-14062023.pdf"
 pagines: 1
 paraules: 383

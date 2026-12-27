@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2021/59d50d4a-310b-412c-9e05-57cb71e096a4/acta%20signada%20ple%20ordinari%2014072021%20cabanelles.pdf"
-data: "2021"
+data: "2021-07-14"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2021/59d50d4a-310b-412c-9e05-57cb71e096a4/acta%20signada%20ple%20ordinari%2014072021%20cabanelles.pdf"
 pagines: 103
 paraules: 33470

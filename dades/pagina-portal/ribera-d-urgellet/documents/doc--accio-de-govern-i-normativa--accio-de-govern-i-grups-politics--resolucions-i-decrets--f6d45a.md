@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 158/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+158+APROVA+1A+CERT+PUOSC+ARFA+27112026.pdf/e3915b8b-d2c1-43a9-bfb6-7b46a01242d9"
-data: "2026"
+data: "2026-11-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+158+APROVA+1A+CERT+PUOSC+ARFA+27112026.pdf/e3915b8b-d2c1-43a9-bfb6-7b46a01242d9"
 pagines: 3
 paraules: 854

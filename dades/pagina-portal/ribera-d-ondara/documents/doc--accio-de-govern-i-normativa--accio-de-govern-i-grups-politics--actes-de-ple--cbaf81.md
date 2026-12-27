@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2020/64613f39-addf-464b-a1ed-5cef4e815b7d/ACTA%20NUM.%203-2020%20DE%2011-11-2020%20EXTRACTE.pdf"
-data: "2020"
+data: "2020-11-11"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2020/64613f39-addf-464b-a1ed-5cef4e815b7d/ACTA%20NUM.%203-2020%20DE%2011-11-2020%20EXTRACTE.pdf"
 pagines: 70
 paraules: 30417

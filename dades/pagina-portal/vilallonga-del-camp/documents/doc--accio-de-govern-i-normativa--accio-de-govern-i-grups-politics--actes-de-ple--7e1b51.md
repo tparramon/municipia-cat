@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2015/03b8a2fe-456c-4c04-a286-c2aa48a1fcf9/ACTA%20SESSI%d3%20ORDIN%c0RIA%2028-7-2015.docx"
-data: "2015"
+data: "2015-07-28"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2015/03b8a2fe-456c-4c04-a286-c2aa48a1fcf9/ACTA%20SESSI%d3%20ORDIN%c0RIA%2028-7-2015.docx"
 pagines: 1
 paraules: 4329

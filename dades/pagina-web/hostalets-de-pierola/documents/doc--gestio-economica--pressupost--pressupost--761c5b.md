@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08162"
 titol: "Decret alcaldia 2024_551"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2025/02/DEC_ALC_2024_551_APROVACIO-LIQUIDACIO-PRESSUPOST-EXERCICI-2023_11092024.pdf"
-data: "2025"
+data: "2024-09-11"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2025/02/DEC_ALC_2024_551_APROVACIO-LIQUIDACIO-PRESSUPOST-EXERCICI-2023_11092024.pdf"
 pagines: 3
 paraules: 1753

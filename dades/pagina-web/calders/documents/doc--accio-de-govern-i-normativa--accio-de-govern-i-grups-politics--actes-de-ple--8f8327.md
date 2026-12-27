@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta del Ple ordinari 10.05.2022"
 url: "https://www.calders.cat/media/repository/Plens/plens_2022/5._Acta_Ple_Ordinari_10-05-2022_Censurado.pdf"
-data: "2022"
+data: "2022-05-10"
 pdf: "https://www.calders.cat/media/repository/Plens/plens_2022/5._Acta_Ple_Ordinari_10-05-2022_Censurado.pdf"
 pagines: 64
 paraules: 29444

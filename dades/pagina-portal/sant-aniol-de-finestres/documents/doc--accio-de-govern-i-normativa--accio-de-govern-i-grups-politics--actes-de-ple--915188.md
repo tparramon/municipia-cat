@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17183"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718330008/2018/c2f6e0a0-fdb5-4ab9-bde0-9ebfc04dce92/ACTA%20PLE%2002%202018%2025042018.pdf"
-data: "2018"
+data: "2018-04-25"
 pdf: "https://media.seu-e.cat/acteca/1718330008/2018/c2f6e0a0-fdb5-4ab9-bde0-9ebfc04dce92/ACTA%20PLE%2002%202018%2025042018.pdf"
 pagines: 11
 paraules: 6878

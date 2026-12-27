@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2019/e862ab69-1c96-4722-a009-922540ea9f46/acta%207_2019%20ple%20constituci%f3%2015-6-2019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2019/e862ab69-1c96-4722-a009-922540ea9f46/acta%207_2019%20ple%20constituci%f3%2015-6-2019.pdf"
 pagines: 20
 paraules: 8187

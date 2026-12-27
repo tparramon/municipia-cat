@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2012/bf89d964-63bb-41b3-aba0-2cf5cab9710a/Ple%20extraordinari%2011-12-2012.doc"
-data: "2012"
+data: "2012-12-11"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2012/bf89d964-63bb-41b3-aba0-2cf5cab9710a/Ple%20extraordinari%2011-12-2012.doc"
 pagines: 1
 paraules: 1355

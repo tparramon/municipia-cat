@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08181"
 titol: "Ordenança reguladora dels procediments d'intervenció municipal en l'edificació, l'ús del sòl i del subsol (ORPIME)"
 url: "http://www.laroca.cat/media/repository/informacio-publica/2026/2026-03-13_Aprovacio_inicial_ORPIME.pdf"
-data: "2026"
+data: "2026-03-13"
 pdf: "http://www.laroca.cat/media/repository/informacio-publica/2026/2026-03-13_Aprovacio_inicial_ORPIME.pdf"
 pagines: 131
 paraules: 60747

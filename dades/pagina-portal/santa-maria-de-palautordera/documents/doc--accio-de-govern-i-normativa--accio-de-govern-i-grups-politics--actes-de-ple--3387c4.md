@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08259"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825920002/2024/69129b45-5117-4d6d-acac-c11818ebf893/Ple_2024-04-17.pdf"
-data: "2024"
+data: "2024-04-17"
 pdf: "https://media.seu-e.cat/acteca/825920002/2024/69129b45-5117-4d6d-acac-c11818ebf893/Ple_2024-04-17.pdf"
 pagines: 7
 paraules: 691

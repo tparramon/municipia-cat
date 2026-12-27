@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701230008/2015/79da9755-e570-4574-9126-910e521b920a/Extra.%2031-08-2015%20eleccions%20auton%f2miques.docx"
-data: "2015"
+data: "2015-08-31"
 pdf: "https://media.seu-e.cat/acteca/1701230008/2015/79da9755-e570-4574-9126-910e521b920a/Extra.%2031-08-2015%20eleccions%20auton%f2miques.docx"
 pagines: 1
 paraules: 1180

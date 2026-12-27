@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25249"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524960009/2020/2af8407e-ac76-41f4-a8dc-6e40de909d2d/03.%20acta%20PO_06072020.pdf"
-data: "2020"
+data: "2020-07-06"
 pdf: "https://media.seu-e.cat/acteca/2524960009/2020/2af8407e-ac76-41f4-a8dc-6e40de909d2d/03.%20acta%20PO_06072020.pdf"
 pagines: 37
 paraules: 15985

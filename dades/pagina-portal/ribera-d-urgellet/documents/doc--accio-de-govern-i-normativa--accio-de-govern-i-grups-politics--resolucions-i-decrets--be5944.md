@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 3/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+3++PAGAMENTS+GENER+WEB+14012022+.pdf/9a049164-e787-4b4c-9ac5-84705eaefa3b"
-data: "2022"
+data: "2022-01-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+3++PAGAMENTS+GENER+WEB+14012022+.pdf/9a049164-e787-4b4c-9ac5-84705eaefa3b"
 pagines: 1
 paraules: 120

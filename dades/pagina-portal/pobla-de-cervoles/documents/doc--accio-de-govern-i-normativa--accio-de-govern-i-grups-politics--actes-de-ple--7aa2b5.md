@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25169"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516920002/2020/40f25b65-ce89-4358-b59d-350024478dd7/ACTA%20DE%20LA%20SESSI%d3%2009102020.pdf"
-data: "2020"
+data: "2020-10-09"
 pdf: "https://media.seu-e.cat/acteca/2516920002/2020/40f25b65-ce89-4358-b59d-350024478dd7/ACTA%20DE%20LA%20SESSI%d3%2009102020.pdf"
 pagines: 6
 paraules: 1927

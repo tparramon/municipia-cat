@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25093"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509310007/2024/9c15394e-fec6-490c-bbc4-522a5745af4f/1.Acta15042024.pdf"
-data: "2024"
+data: "2024-04-15"
 pdf: "https://media.seu-e.cat/acteca/2509310007/2024/9c15394e-fec6-490c-bbc4-522a5745af4f/1.Acta15042024.pdf"
 pagines: 2
 paraules: 356

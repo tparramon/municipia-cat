@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinària del Ple del dia 8 de novembre de 2022"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_06/ACTA_PLE_2022_6_ORDINARI__08112022.pdf"
-data: "2022"
+data: "2022-11-08"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_06/ACTA_PLE_2022_6_ORDINARI__08112022.pdf"
 pagines: 17
 paraules: 9245

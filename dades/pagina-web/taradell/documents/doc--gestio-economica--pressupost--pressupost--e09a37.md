@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08278"
 titol: "Informe d'avaluació del compliment de l'objectiu d'estabilitat del pressupost inicial 2022"
 url: "https://www.taradell.cat/documents/informe-davaluacio-del-compliment-de-lobjectiu-destabilitat-del-pressupost-inicial-2022-08032022-155927.pdf"
-data: "2022"
+data: "2022-03-08"
 pdf: "https://www.taradell.cat/documents/informe-davaluacio-del-compliment-de-lobjectiu-destabilitat-del-pressupost-inicial-2022-08032022-155927.pdf"
 pagines: 4
 paraules: 1164

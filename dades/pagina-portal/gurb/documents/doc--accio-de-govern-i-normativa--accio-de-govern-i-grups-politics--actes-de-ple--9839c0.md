@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2026/f7f4cdde-bd86-4cd3-a8f8-92dae7229cc4/ACTA%20PLE%20ORDINARI%20OCTUBRE%2019102026.pdf"
-data: "2026"
+data: "2026-10-19"
 pdf: "https://media.seu-e.cat/acteca/810000000/2026/f7f4cdde-bd86-4cd3-a8f8-92dae7229cc4/ACTA%20PLE%20ORDINARI%20OCTUBRE%2019102026.pdf"
 pagines: 91
 paraules: 49177

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 61/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+61+PORTA+CAM%C3%8D+MAS+D%27EN+PLANES+05042024.pdf/2c7d5824-079d-4b0c-9362-03cf0553aa4c"
-data: "2024"
+data: "2024-04-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+61+PORTA+CAM%C3%8D+MAS+D%27EN+PLANES+05042024.pdf/2c7d5824-079d-4b0c-9362-03cf0553aa4c"
 pagines: 2
 paraules: 378

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2023/382532b5-7211-45e9-b761-bc00fe4a3eba/Acta%2030-11-2023%20anonimitzada.pdf"
-data: "2023"
+data: "2023-11-30"
 pdf: "https://media.seu-e.cat/acteca/801800000/2023/382532b5-7211-45e9-b761-bc00fe4a3eba/Acta%2030-11-2023%20anonimitzada.pdf"
 pagines: 76
 paraules: 30071

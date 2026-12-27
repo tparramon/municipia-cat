@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 101/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+101+SERVAT+SCP+02082021.pdf/147405eb-5ac9-4a89-8dc7-d00472124495"
-data: "2021"
+data: "2021-08-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+101+SERVAT+SCP+02082021.pdf/147405eb-5ac9-4a89-8dc7-d00472124495"
 pagines: 1
 paraules: 291

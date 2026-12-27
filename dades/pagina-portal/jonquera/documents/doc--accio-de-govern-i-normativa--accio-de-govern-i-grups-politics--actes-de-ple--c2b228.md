@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17086"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708650006/2021/d2bef4b1-41c6-46ac-b8ae-97df217425a9/ACTA_JGL%20ACTA%2006102021.pdf"
-data: "2021"
+data: "2021-10-06"
 pdf: "https://media.seu-e.cat/acteca/1708650006/2021/d2bef4b1-41c6-46ac-b8ae-97df217425a9/ACTA_JGL%20ACTA%2006102021.pdf"
 pagines: 17
 paraules: 8488

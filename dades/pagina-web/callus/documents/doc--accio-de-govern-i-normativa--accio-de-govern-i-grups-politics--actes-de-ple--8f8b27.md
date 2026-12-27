@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08038"
 titol: "Ban Ple Ordinari Ple 26 02 2020"
 url: "https://www.callus.cat/media/repository/varis/Ban_Ple_Ordinari_Ple_26-02-2020.pdf"
-data: "2020"
+data: "2020-02-26"
 pdf: "https://www.callus.cat/media/repository/varis/Ban_Ple_Ordinari_Ple_26-02-2020.pdf"
 pagines: 1
 paraules: 217

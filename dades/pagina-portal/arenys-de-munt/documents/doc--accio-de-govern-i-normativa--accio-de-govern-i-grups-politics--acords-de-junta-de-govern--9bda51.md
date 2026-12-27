@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08007"
 titol: "Junta de Govern de 18 de gener de 2016"
 url: "https://seu-e.cat/documents/2474803/3390323/ACORDS+JUNTA+18012016.pdf/3f60ef96-fd90-46c3-9829-1e08dfd904aa"
-data: "2016"
+data: "2016-01-18"
 pdf: "https://seu-e.cat/documents/2474803/3390323/ACORDS+JUNTA+18012016.pdf/3f60ef96-fd90-46c3-9829-1e08dfd904aa"
 pagines: 25
 paraules: 13718

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Acta de la Sessió Constitució de la nova corporació municipal (15 de juny de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/6-acta-constitucio-15-06-2019-1153844.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://docs.hoobaweb.com/2063/6-acta-constitucio-15-06-2019-1153844.pdf"
 pagines: 10
 paraules: 4439

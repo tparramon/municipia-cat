@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701230008/2016/e03c4dc1-e3cc-4cff-9067-80e727a58fd8/4-Extra.%2030-05-2016%20eleccions%20generals.docx"
-data: "2016"
+data: "2016-05-30"
 pdf: "https://media.seu-e.cat/acteca/1701230008/2016/e03c4dc1-e3cc-4cff-9067-80e727a58fd8/4-Extra.%2030-05-2016%20eleccions%20generals.docx"
 pagines: 1
 paraules: 3617

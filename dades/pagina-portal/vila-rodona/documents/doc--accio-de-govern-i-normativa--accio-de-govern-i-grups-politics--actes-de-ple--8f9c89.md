@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2013/5bab95bd-84d4-49cc-9e60-420e8d68ecc9/ACTA%2030-12-2013.pdf"
-data: "2013"
+data: "2013-12-30"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2013/5bab95bd-84d4-49cc-9e60-420e8d68ecc9/ACTA%2030-12-2013.pdf"
 pagines: 5
 paraules: 1347

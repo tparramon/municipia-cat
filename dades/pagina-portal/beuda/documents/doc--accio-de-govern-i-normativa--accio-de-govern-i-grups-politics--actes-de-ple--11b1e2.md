@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702160009/2023/8a823c31-eec8-4522-8766-f0ca10829c1f/ACTA%20SESSIO%20ORDINARIA%202023%2013%20DEL%2030112023.pdf"
-data: "2023"
+data: "2023-11-30"
 pdf: "https://media.seu-e.cat/acteca/1702160009/2023/8a823c31-eec8-4522-8766-f0ca10829c1f/ACTA%20SESSIO%20ORDINARIA%202023%2013%20DEL%2030112023.pdf"
 pagines: 50
 paraules: 23180

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Acta del Ple Extraordinari del 9 d'abril del 2018"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ple_extraordinari_09-04-2018.pdf"
-data: "2018"
+data: "2018-04-09"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ple_extraordinari_09-04-2018.pdf"
 pagines: 10
 paraules: 3706

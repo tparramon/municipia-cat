@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08256"
 titol: "Decret de convocatòria Ple Ordinari del 12 de setembre de 2024"
 url: "https://www.santamariademartorelles.cat/media/repository/noticies/Plens/2024/Decret_de_Convocatoria_Ple_Ordinari_12-09-2024.pdf"
-data: "2024"
+data: "2024-09-12"
 pdf: "https://www.santamariademartorelles.cat/media/repository/noticies/Plens/2024/Decret_de_Convocatoria_Ple_Ordinari_12-09-2024.pdf"
 pagines: 2
 paraules: 348

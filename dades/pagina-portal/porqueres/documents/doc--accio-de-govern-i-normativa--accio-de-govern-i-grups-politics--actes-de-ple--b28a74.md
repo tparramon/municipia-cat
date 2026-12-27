@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2023/1688d6ad-2c01-48bc-b16d-bd553f0fd94e/PLE%20ORDINARI%2002102023.pdf"
-data: "2023"
+data: "2023-10-02"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2023/1688d6ad-2c01-48bc-b16d-bd553f0fd94e/PLE%20ORDINARI%2002102023.pdf"
 pagines: 17
 paraules: 6360

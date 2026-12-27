@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390390004/2017/5541ed73-5c81-4da1-b1d8-c80ae0163af0/11-PL31-10-2017.docx"
-data: "2017"
+data: "2017-10-31"
 pdf: "https://media.seu-e.cat/acteca/4390390004/2017/5541ed73-5c81-4da1-b1d8-c80ae0163af0/11-PL31-10-2017.docx"
 pagines: 1
 paraules: 1690

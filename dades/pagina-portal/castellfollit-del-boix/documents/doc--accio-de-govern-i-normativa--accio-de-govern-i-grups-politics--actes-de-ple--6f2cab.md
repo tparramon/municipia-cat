@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08059"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/805940003/2016/8fc37da5-9987-434d-a1f7-1880d2bc085f/01%2008%20002%20002%202016%20ACTA%20PLE%20ORDI%2028012016.pdf"
-data: "2016"
+data: "2016-01-28"
 pdf: "https://media.seu-e.cat/acteca/805940003/2016/8fc37da5-9987-434d-a1f7-1880d2bc085f/01%2008%20002%20002%202016%20ACTA%20PLE%20ORDI%2028012016.pdf"
 pagines: 17
 paraules: 6832

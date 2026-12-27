@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2020/84a5e456-3c48-42c0-9849-241e3ffde60b/Acta_Ple_ordinari_28072020.pdf"
-data: "2020"
+data: "2020-07-28"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2020/84a5e456-3c48-42c0-9849-241e3ffde60b/Acta_Ple_ordinari_28072020.pdf"
 pagines: 33
 paraules: 15696

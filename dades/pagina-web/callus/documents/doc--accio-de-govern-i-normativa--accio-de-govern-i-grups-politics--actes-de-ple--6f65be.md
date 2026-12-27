@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08038"
 titol: "Ban ple ordinari 29 01 2020"
 url: "https://www.callus.cat/media/repository/varis/ban_ple_ordinari_29-01-2020.pdf"
-data: "2020"
+data: "2020-01-29"
 pdf: "https://www.callus.cat/media/repository/varis/ban_ple_ordinari_29-01-2020.pdf"
 pagines: 1
 paraules: 271

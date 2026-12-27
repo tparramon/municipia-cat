@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 103/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+103+LLIC+OBRES+PUIG+MONTES+21102025.pdf/71a0ce18-53b9-4a20-b4d2-0a460058440c"
-data: "2025"
+data: "2025-10-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+103+LLIC+OBRES+PUIG+MONTES+21102025.pdf/71a0ce18-53b9-4a20-b4d2-0a460058440c"
 pagines: 5
 paraules: 1163

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 9/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+9+LLIC+OBRES+TELEFONICA+17012023.pdf/45c91b46-5ad2-4b38-8987-9d8b439eb4eb"
-data: "2023"
+data: "2023-01-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+9+LLIC+OBRES+TELEFONICA+17012023.pdf/45c91b46-5ad2-4b38-8987-9d8b439eb4eb"
 pagines: 2
 paraules: 555

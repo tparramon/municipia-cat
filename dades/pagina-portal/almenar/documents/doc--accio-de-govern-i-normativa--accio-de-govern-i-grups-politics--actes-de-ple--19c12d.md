@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502150006/2020/b3ba3b87-a38e-496a-9f14-e0da1f50cce9/PLE%2028-10-2020.pdf"
-data: "2020"
+data: "2020-10-28"
 pdf: "https://media.seu-e.cat/acteca/2502150006/2020/b3ba3b87-a38e-496a-9f14-e0da1f50cce9/PLE%2028-10-2020.pdf"
 pagines: 5
 paraules: 901

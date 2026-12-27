@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2024/1b42e453-a5f5-4749-b316-8887c5bc5c9f/ACTA%20AP%2009-24%20%20-%2030-12-2024%20extr.pdf"
-data: "2024"
+data: "2024-12-30"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2024/1b42e453-a5f5-4749-b316-8887c5bc5c9f/ACTA%20AP%2009-24%20%20-%2030-12-2024%20extr.pdf"
 pagines: 14
 paraules: 5584

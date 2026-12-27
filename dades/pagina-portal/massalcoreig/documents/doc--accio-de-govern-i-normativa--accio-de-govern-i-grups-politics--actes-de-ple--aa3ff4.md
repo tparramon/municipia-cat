@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2026/ec6aa569-b6c1-45f3-a694-714e43ca4eb6/2026-4%20Acta%20del%20Ple%202026-00004,%2030-06-2026.pdf"
-data: "2026"
+data: "2026-06-30"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2026/ec6aa569-b6c1-45f3-a694-714e43ca4eb6/2026-4%20Acta%20del%20Ple%202026-00004,%2030-06-2026.pdf"
 pagines: 17
 paraules: 6183

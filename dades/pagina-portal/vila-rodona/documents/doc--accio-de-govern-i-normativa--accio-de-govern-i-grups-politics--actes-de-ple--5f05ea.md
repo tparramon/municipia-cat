@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2020/64424bab-1595-4918-a9df-3b774f79a53f/20200826_ACTA%20DEL%20PLE%202020-0004%20[ACTA%20PLE%20-%2027-07-20].pdf"
-data: "2027-07-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2020/64424bab-1595-4918-a9df-3b774f79a53f/20200826_ACTA%20DEL%20PLE%202020-0004%20[ACTA%20PLE%20-%2027-07-20].pdf"
 pagines: 30
 paraules: 12247

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2012/0b64c22c-78b5-476b-a811-31909785d3c8/04-%20Ple%2003-04-2012%20Extraordinari.pdf"
-data: "2012"
+data: "2012-04-03"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2012/0b64c22c-78b5-476b-a811-31909785d3c8/04-%20Ple%2003-04-2012%20Extraordinari.pdf"
 pagines: 13
 paraules: 4801

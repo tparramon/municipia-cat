@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-6: 20 de març de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-03-20.pdf/0dfe4529-56ed-48bc-a558-746b83bb6b74"
-data: "2026"
+data: "2026-03-20"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-03-20.pdf/0dfe4529-56ed-48bc-a558-746b83bb6b74"
 pagines: 1
 paraules: 398

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "25067"
 titol: "2025/04/29"
 url: "https://seu-e.cat/documents/29339/18666742/JGL+29-04-2025.pdf/9419abf2-7e36-47a7-b96d-7b1cf1f8f7b7"
-data: "2025"
+data: "2025-04-29"
 pdf: "https://seu-e.cat/documents/29339/18666742/JGL+29-04-2025.pdf/9419abf2-7e36-47a7-b96d-7b1cf1f8f7b7"
 pagines: 5
 paraules: 1843

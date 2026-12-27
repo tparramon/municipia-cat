@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43138"
 titol: "[24.04.2025] Acta Ple Ordinària - Ajuntament de Santa Bàrbara"
 url: "https://media.seu-e.cat/acteca/4313840003/2025/05aa8d5d-1602-4773-b9c3-e1d56797e2cb/2025-04-24%20ple%20ordinari_compressed.pdf"
-data: "2025"
+data: "2025-04-24"
 pdf: "https://media.seu-e.cat/acteca/4313840003/2025/05aa8d5d-1602-4773-b9c3-e1d56797e2cb/2025-04-24%20ple%20ordinari_compressed.pdf"
 pagines: 22
 paraules: 8148

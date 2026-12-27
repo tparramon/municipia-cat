@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309600000/2023/6d072307-cdff-4ef0-b6f0-6f53a8c56ee7/24112023_extraordinari.pdf"
-data: "2023"
+data: "2023-11-24"
 pdf: "https://media.seu-e.cat/acteca/4309600000/2023/6d072307-cdff-4ef0-b6f0-6f53a8c56ee7/24112023_extraordinari.pdf"
 pagines: 5
 paraules: 1933

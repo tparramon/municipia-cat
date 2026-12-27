@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2026/ce042e34-c8d1-40fa-95c0-5a2fcbbab2b8/ACTA%20PO%2028012026.pdf"
-data: "2026"
+data: "2026-01-28"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2026/ce042e34-c8d1-40fa-95c0-5a2fcbbab2b8/ACTA%20PO%2028012026.pdf"
 pagines: 8
 paraules: 3214

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2021/5b8fac29-dc49-441d-a84e-8102ee8c1ebb/ACTA%20PLE%20ORDINARI%2019102021.pdf"
-data: "2021"
+data: "2021-10-19"
 pdf: "https://media.seu-e.cat/acteca/808110007/2021/5b8fac29-dc49-441d-a84e-8102ee8c1ebb/ACTA%20PLE%20ORDINARI%2019102021.pdf"
 pagines: 24
 paraules: 1444

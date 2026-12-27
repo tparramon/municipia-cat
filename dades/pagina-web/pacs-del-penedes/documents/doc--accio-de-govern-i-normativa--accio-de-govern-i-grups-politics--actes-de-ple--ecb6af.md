@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 14 de juliol de 2020 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2020/Acta/04._AC-14-07-2020.SO.pdf"
-data: "2020"
+data: "2020-07-14"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2020/Acta/04._AC-14-07-2020.SO.pdf"
 pagines: 44
 paraules: 20383

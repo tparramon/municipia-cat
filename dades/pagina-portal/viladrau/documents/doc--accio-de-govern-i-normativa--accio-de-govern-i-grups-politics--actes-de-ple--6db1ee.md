@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2017/c4761923-7456-4a0d-bcd6-5b0b60da754c/ACTA%20PEU%2020052017.pdf"
-data: "2017"
+data: "2017-05-20"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2017/c4761923-7456-4a0d-bcd6-5b0b60da754c/ACTA%20PEU%2020052017.pdf"
 pagines: 3
 paraules: 845

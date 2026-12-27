@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2022/98cd7174-25d7-4b73-961a-48dc680eab9f/acta%20Ple%202-3-2022.pdf"
-data: "2022"
+data: "2022-03-02"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2022/98cd7174-25d7-4b73-961a-48dc680eab9f/acta%20Ple%202-3-2022.pdf"
 pagines: 17
 paraules: 7691

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2021/b7c3a18a-d0a9-40d8-a96f-2ec251e7cc8d/Acta%20Ple%20Ordinari%2031-05-2021.pdf"
-data: "2021"
+data: "2021-05-31"
 pdf: "https://media.seu-e.cat/acteca/810690004/2021/b7c3a18a-d0a9-40d8-a96f-2ec251e7cc8d/Acta%20Ple%20Ordinari%2031-05-2021.pdf"
 pagines: 10
 paraules: 3903

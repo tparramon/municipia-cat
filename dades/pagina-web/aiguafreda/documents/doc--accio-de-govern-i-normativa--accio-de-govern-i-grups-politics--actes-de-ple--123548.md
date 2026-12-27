@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08014"
 titol: "Acta"
 url: "https://www.aiguafreda.cat/media/repository/Plens/Acta_Ple_sessio_ordinaria_PLN20242_de_19-03-2024.pdf"
-data: "2024"
+data: "2024-03-19"
 pdf: "https://www.aiguafreda.cat/media/repository/Plens/Acta_Ple_sessio_ordinaria_PLN20242_de_19-03-2024.pdf"
 pagines: 33
 paraules: 19012

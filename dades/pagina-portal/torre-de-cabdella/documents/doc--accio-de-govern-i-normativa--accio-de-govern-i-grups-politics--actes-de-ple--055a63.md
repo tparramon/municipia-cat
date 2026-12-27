@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2024/0d370bb4-3c40-4c0b-a8f6-c29d1edf6390/ACTA_PLE_12112024.pdf"
-data: "2024"
+data: "2024-11-12"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2024/0d370bb4-3c40-4c0b-a8f6-c29d1edf6390/ACTA_PLE_12112024.pdf"
 pagines: 5
 paraules: 1682

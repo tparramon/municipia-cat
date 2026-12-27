@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Projecte"
 url: "https://www.jorba.cat/media/repository/documents_oficials/2026/PROJECT_MILLORA_XARXA_ABASTAMENT_AIGUA_BAIXA_PLA_TORRUELLA_08072026.PDF"
-data: "2026"
+data: "2026-07-08"
 pdf: "https://www.jorba.cat/media/repository/documents_oficials/2026/PROJECT_MILLORA_XARXA_ABASTAMENT_AIGUA_BAIXA_PLA_TORRUELLA_08072026.PDF"
 pagines: 155
 paraules: 46682

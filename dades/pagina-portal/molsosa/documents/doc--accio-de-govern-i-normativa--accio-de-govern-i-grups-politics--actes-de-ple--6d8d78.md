@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2014/541f9dae-6a41-4410-b671-12fd144d6775/acta%205-2014%20de%2019-12-2014.pdf"
-data: "2014"
+data: "2014-12-19"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2014/541f9dae-6a41-4410-b671-12fd144d6775/acta%205-2014%20de%2019-12-2014.pdf"
 pagines: 6
 paraules: 2656

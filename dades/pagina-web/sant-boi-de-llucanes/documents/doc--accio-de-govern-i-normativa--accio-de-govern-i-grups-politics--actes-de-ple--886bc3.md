@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinària del ple del dia 9 de setembre de 2026"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/05/ACTA_PLE_2026_5_ORDINARI_09092026.pdf"
-data: "2026"
+data: "2026-09-09"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/05/ACTA_PLE_2026_5_ORDINARI_09092026.pdf"
 pagines: 5
 paraules: 2661

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808500000/2022/23d482e0-ca86-4158-97de-c5de5a141d93/ACTA%20PLE%2026-07-22.pdf"
-data: "2026-07-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/808500000/2022/23d482e0-ca86-4158-97de-c5de5a141d93/ACTA%20PLE%2026-07-22.pdf"
 pagines: 25
 paraules: 18367

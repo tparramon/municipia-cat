@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 160/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+160+ADJUDICACIO+GONFER+29112026.pdf/d8765e0e-f11c-4fc8-b234-010d72d4ca4d"
-data: "2026"
+data: "2026-11-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+160+ADJUDICACIO+GONFER+29112026.pdf/d8765e0e-f11c-4fc8-b234-010d72d4ca4d"
 pagines: 2
 paraules: 526

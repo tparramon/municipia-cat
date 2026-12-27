@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 15 de juny de 2019 - Extraordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/08._AC-15-06-2019.SE.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/08._AC-15-06-2019.SE.pdf"
 pagines: 6
 paraules: 1669

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2016/02242d9f-a40e-4e48-a565-f7f717d8ae71/Esborrany%20Acta%20del%20Ple%205-2016%20de%2026-05-2016.pdf"
-data: "2016"
+data: "2016-05-26"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2016/02242d9f-a40e-4e48-a565-f7f717d8ae71/Esborrany%20Acta%20del%20Ple%205-2016%20de%2026-05-2016.pdf"
 pagines: 17
 paraules: 7156

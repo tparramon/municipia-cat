@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2020/ee558b13-c56d-4b92-a4cb-eac514c118ba/PLE%20ORDINARI%2022092020.pdf"
-data: "2020"
+data: "2020-09-22"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2020/ee558b13-c56d-4b92-a4cb-eac514c118ba/PLE%20ORDINARI%2022092020.pdf"
 pagines: 48
 paraules: 22596

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2518630008/2011/ae764a40-e014-401d-9c07-194bc94feb16/Acta%208%20Repartiment%20cartip%e0s%2021-06-2011.doc"
-data: "2011"
+data: "2011-06-21"
 pdf: "https://media.seu-e.cat/acteca/2518630008/2011/ae764a40-e014-401d-9c07-194bc94feb16/Acta%208%20Repartiment%20cartip%e0s%2021-06-2011.doc"
 pagines: 1
 paraules: 762

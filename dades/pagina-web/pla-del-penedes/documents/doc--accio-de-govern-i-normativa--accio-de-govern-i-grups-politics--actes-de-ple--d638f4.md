@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Ordinari del 22 d'abril del 2021"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_ORDINARI_22-04-2021.pdf"
-data: "2021"
+data: "2021-04-22"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_ORDINARI_22-04-2021.pdf"
 pagines: 46
 paraules: 22599

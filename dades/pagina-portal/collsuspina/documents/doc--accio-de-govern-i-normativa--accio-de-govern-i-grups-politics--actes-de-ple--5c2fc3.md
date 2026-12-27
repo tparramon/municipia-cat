@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807060009/2021/09c6978e-cf71-49c2-a9bb-af170366fce2/ACTA_PLE_2021_2_DEFINITIVA%20PLE%20EXTRAORDINARI%20URGENT%2010%20FEBRER_26032021.PDF"
-data: "2021"
+data: "2021-03-26"
 pdf: "https://media.seu-e.cat/acteca/807060009/2021/09c6978e-cf71-49c2-a9bb-af170366fce2/ACTA_PLE_2021_2_DEFINITIVA%20PLE%20EXTRAORDINARI%20URGENT%2010%20FEBRER_26032021.PDF"
 pagines: 2
 paraules: 687

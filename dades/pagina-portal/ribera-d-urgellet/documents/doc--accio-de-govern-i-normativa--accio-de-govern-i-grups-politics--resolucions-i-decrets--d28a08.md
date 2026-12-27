@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 174/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+174+LLIC+OBRES+PERE+SALA+25112024.pdf/73f942f3-b9e9-4016-bf90-8c56fde15506"
-data: "2024"
+data: "2024-11-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+174+LLIC+OBRES+PERE+SALA+25112024.pdf/73f942f3-b9e9-4016-bf90-8c56fde15506"
 pagines: 6
 paraules: 1260

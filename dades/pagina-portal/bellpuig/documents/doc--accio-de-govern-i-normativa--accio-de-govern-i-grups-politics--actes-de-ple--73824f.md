@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25050"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2505010007/2025/8e3b8079-d3c0-40d1-874d-598fc37fcea9/PLE_04-08-2025.pdf"
-data: "2025"
+data: "2025-08-04"
 pdf: "https://media.seu-e.cat/acteca/2505010007/2025/8e3b8079-d3c0-40d1-874d-598fc37fcea9/PLE_04-08-2025.pdf"
 pagines: 15
 paraules: 6501

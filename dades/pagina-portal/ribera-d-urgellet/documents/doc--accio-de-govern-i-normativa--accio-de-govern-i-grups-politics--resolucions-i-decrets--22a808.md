@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 114/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+114+LLIC+OBRES+MARIA+DOLORS+CANALS+16072024.pdf/3c6d1730-643d-421a-9b1c-fa43c64f24c6"
-data: "2024"
+data: "2024-07-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+114+LLIC+OBRES+MARIA+DOLORS+CANALS+16072024.pdf/3c6d1730-643d-421a-9b1c-fa43c64f24c6"
 pagines: 5
 paraules: 1317

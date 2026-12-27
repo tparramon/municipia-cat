@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309010007/2025/3e1114e9-c12c-4397-816f-8bad76013df6/06.%20ACTA%2016-12-25%20ORD.pdf"
-data: "2016-12-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/4309010007/2025/3e1114e9-c12c-4397-816f-8bad76013df6/06.%20ACTA%2016-12-25%20ORD.pdf"
 pagines: 101
 paraules: 39876

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2014/ccb75f81-e2d0-42d6-a227-ac0201250a0f/Sessi%f3%2007-07-2014.pdf"
-data: "2014"
+data: "2014-07-07"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2014/ccb75f81-e2d0-42d6-a227-ac0201250a0f/Sessi%f3%2007-07-2014.pdf"
 pagines: 2
 paraules: 566

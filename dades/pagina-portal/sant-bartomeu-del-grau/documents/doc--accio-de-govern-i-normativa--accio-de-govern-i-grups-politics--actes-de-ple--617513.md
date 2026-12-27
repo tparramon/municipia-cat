@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2015/dbcc7b3f-c639-43de-a94b-7014b9a76419/9%20ACTA%2001-09-15%20ELECCIONS.pdf"
-data: "2001-09-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/819950006/2015/dbcc7b3f-c639-43de-a94b-7014b9a76419/9%20ACTA%2001-09-15%20ELECCIONS.pdf"
 pagines: 2
 paraules: 421

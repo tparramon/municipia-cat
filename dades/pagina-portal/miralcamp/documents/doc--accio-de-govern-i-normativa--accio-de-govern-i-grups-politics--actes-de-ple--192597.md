@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513510007/2024/edc0c694-3827-45c9-be71-a2be84dd6927/ACTA%20PLE%20EXTR.%2015-04-2024%20ELECCIONS%20PARLAMENT%20CATALUNYA%202024.docx.pdf"
-data: "2024"
+data: "2024-04-15"
 pdf: "https://media.seu-e.cat/acteca/2513510007/2024/edc0c694-3827-45c9-be71-a2be84dd6927/ACTA%20PLE%20EXTR.%2015-04-2024%20ELECCIONS%20PARLAMENT%20CATALUNYA%202024.docx.pdf"
 pagines: 4
 paraules: 871

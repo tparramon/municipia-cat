@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43006"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300690004/2013/ad3a033b-8095-41c0-9143-1ee634f7f5dd/PLE%202013-03-26.doc"
-data: "2013"
+data: "2013-03-26"
 pdf: "https://media.seu-e.cat/acteca/4300690004/2013/ad3a033b-8095-41c0-9143-1ee634f7f5dd/PLE%202013-03-26.doc"
 pagines: 1
 paraules: 6704

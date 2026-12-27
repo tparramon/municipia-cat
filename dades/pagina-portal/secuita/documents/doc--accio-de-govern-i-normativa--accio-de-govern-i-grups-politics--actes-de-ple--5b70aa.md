@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314440003/2017/7c9af93e-4dc3-477f-ab6e-08e1f602e131/13%20%20Ple%20_CE%204%20pressupost_%2013-3-2017.pdf"
-data: "2017"
+data: "2017-03-13"
 pdf: "https://media.seu-e.cat/acteca/4314440003/2017/7c9af93e-4dc3-477f-ab6e-08e1f602e131/13%20%20Ple%20_CE%204%20pressupost_%2013-3-2017.pdf"
 pagines: 15
 paraules: 10239

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 8 de novembre de 2022"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2022/20_ACTA_JGL_08-11-2022.pdf"
-data: "2022"
+data: "2022-11-08"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2022/20_ACTA_JGL_08-11-2022.pdf"
 pagines: 28
 paraules: 15971

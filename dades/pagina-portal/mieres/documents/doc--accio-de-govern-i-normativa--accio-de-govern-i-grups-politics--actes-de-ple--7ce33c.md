@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17105"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710580001/2021/3f1fd097-f53f-4862-a3ac-3e716b1bbbd7/Acta_Ple_Ordinari_29092021.pdf"
-data: "2021"
+data: "2021-09-29"
 pdf: "https://media.seu-e.cat/acteca/1710580001/2021/3f1fd097-f53f-4862-a3ac-3e716b1bbbd7/Acta_Ple_Ordinari_29092021.pdf"
 pagines: 22
 paraules: 7753

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302520002/2020/b5386581-faaf-4fb9-87e2-bd43a7814c6c/Acta_002_2020_30012020.pdf"
-data: "2020"
+data: "2020-01-30"
 pdf: "https://media.seu-e.cat/acteca/4302520002/2020/b5386581-faaf-4fb9-87e2-bd43a7814c6c/Acta_002_2020_30012020.pdf"
 pagines: 15
 paraules: 7777

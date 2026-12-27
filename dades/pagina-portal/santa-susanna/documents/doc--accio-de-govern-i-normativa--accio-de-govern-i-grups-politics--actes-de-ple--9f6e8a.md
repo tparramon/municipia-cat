@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2013/3e2e775e-7ac6-4f2c-85d0-a63ecd1d808f/3%20-%20APOR11042013.pdf"
-data: "2013"
+data: "2013-04-11"
 pdf: "https://media.seu-e.cat/acteca/826130008/2013/3e2e775e-7ac6-4f2c-85d0-a63ecd1d808f/3%20-%20APOR11042013.pdf"
 pagines: 26
 paraules: 12284

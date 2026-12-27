@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2021/64e84111-8cfc-4b4d-8dfa-6737862659aa/09-novem%2008-11-2021_ACTA%20signada.pdf"
-data: "2021"
+data: "2021-11-08"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2021/64e84111-8cfc-4b4d-8dfa-6737862659aa/09-novem%2008-11-2021_ACTA%20signada.pdf"
 pagines: 27
 paraules: 13039

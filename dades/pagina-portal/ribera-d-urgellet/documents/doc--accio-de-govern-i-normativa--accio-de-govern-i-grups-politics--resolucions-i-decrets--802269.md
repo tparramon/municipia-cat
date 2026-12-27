@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 52/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+52+PRECINTE+COMPTADOR+PTGE+COROMINA+4B+1-1A+DEL+PLA+02062025.pdf/b21e6afa-e09f-4264-9186-83efc563eaec"
-data: "2025"
+data: "2025-06-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+52+PRECINTE+COMPTADOR+PTGE+COROMINA+4B+1-1A+DEL+PLA+02062025.pdf/b21e6afa-e09f-4264-9186-83efc563eaec"
 pagines: 2
 paraules: 334

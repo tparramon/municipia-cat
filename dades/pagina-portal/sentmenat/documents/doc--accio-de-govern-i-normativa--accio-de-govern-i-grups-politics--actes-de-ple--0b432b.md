@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2023/437036d5-ff40-46f0-8c5b-e279915b480d/ACTA%20DEL%20PLE%202023-0001%20[ACTA%20PLE%2026-01-23].pdf"
-data: "2026-01-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/826710007/2023/437036d5-ff40-46f0-8c5b-e279915b480d/ACTA%20DEL%20PLE%202023-0001%20[ACTA%20PLE%2026-01-23].pdf"
 pagines: 28
 paraules: 11944

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "Acta Ple 25 de gener de 2022"
 url: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/ACTA_PLE_2022_2_ACTA_PLE_ORDINARI_25_DE_GENER_07022022.pdf"
-data: "2022"
+data: "2022-02-07"
 pdf: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/ACTA_PLE_2022_2_ACTA_PLE_ORDINARI_25_DE_GENER_07022022.pdf"
 pagines: 29
 paraules: 8823

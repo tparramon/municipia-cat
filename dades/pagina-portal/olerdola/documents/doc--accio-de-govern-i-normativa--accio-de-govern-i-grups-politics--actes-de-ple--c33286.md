@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2021/57a0a064-f4ef-4e4c-9800-3d943c473bdc/ACTA%20PLE%20ORD%2007042021.pdf"
-data: "2021"
+data: "2021-04-07"
 pdf: "https://media.seu-e.cat/acteca/814580001/2021/57a0a064-f4ef-4e4c-9800-3d943c473bdc/ACTA%20PLE%20ORD%2007042021.pdf"
 pagines: 75
 paraules: 33401

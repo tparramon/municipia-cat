@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2026/79923a3c-8d84-4099-b5d1-be8ed7d1436d/ACTA%20DEL%20PLE%202026-0003%20[Acta%20ple%2014-05-26].pdf"
-data: "2014-05-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/816660009/2026/79923a3c-8d84-4099-b5d1-be8ed7d1436d/ACTA%20DEL%20PLE%202026-0003%20[Acta%20ple%2014-05-26].pdf"
 pagines: 58
 paraules: 21867

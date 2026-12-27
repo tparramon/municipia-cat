@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 16 de novembre de 2021"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/21_ACTA_JGL_16-11-2021.pdf"
-data: "2021"
+data: "2021-11-16"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/21_ACTA_JGL_16-11-2021.pdf"
 pagines: 23
 paraules: 11884

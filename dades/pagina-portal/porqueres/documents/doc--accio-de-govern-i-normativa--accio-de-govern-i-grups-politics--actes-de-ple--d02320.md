@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2019/dee95ffd-e9ec-4753-beda-1e136ebe25d6/ACTA%20PLE%20ORDINARI%2031072019.pdf"
-data: "2019"
+data: "2019-07-31"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2019/dee95ffd-e9ec-4753-beda-1e136ebe25d6/ACTA%20PLE%20ORDINARI%2031072019.pdf"
 pagines: 24
 paraules: 1704

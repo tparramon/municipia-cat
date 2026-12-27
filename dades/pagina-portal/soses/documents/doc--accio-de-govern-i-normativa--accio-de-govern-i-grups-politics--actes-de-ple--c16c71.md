@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2011/8032680a-4fa0-4912-aae0-f084fb2f2562/Ple%2028-06-2011.pdf"
-data: "2011"
+data: "2011-06-28"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2011/8032680a-4fa0-4912-aae0-f084fb2f2562/Ple%2028-06-2011.pdf"
 pagines: 24
 paraules: 7587

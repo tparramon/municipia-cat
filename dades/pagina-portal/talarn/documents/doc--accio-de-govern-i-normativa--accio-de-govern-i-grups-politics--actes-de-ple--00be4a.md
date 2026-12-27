@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2021/4767ef3a-2e1b-4c80-93f6-b7b18cedc13b/ACTA%20PLE%2004%2007-04-2021_abril_ordinaria.pdf"
-data: "2021"
+data: "2021-04-07"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2021/4767ef3a-2e1b-4c80-93f6-b7b18cedc13b/ACTA%20PLE%2004%2007-04-2021_abril_ordinaria.pdf"
 pagines: 25
 paraules: 12389

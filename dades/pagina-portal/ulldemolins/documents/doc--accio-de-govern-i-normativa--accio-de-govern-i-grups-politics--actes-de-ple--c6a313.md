@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2019/396e0e5c-7557-4392-aa69-c59e72f72a42/5-Ple%20extraordinari%207-11-2019.pdf"
-data: "2019"
+data: "2019-11-07"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2019/396e0e5c-7557-4392-aa69-c59e72f72a42/5-Ple%20extraordinari%207-11-2019.pdf"
 pagines: 4
 paraules: 1191

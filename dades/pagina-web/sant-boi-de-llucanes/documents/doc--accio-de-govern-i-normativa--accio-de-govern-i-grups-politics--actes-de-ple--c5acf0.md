@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Decret d'avançament del ple del mes de novembre"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/06/DEC_ALC_2026_173_AVANcAMENT_PLE_NOVEMBRE_21102026.pdf"
-data: "2026"
+data: "2026-10-21"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/06/DEC_ALC_2026_173_AVANcAMENT_PLE_NOVEMBRE_21102026.pdf"
 pagines: 1
 paraules: 299

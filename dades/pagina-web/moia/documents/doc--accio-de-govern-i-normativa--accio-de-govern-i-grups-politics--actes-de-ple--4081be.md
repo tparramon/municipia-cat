@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "Número 1"
 url: "http://www.moia.cat/web/wp-content/uploads/2021/01/20200213_2020-01-22.-1-Acta-Ple-sessió-Ordinària-1.pdf"
-data: "2021"
+data: "2020-01-22"
 pdf: "http://www.moia.cat/web/wp-content/uploads/2021/01/20200213_2020-01-22.-1-Acta-Ple-sessió-Ordinària-1.pdf"
 pagines: 11
 paraules: 3863

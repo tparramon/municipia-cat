@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2022/99d75279-4933-47c4-8726-6828f815c2e1/Sessio%207_Ple%20ordinari%2011072022.pdf"
-data: "2022"
+data: "2022-07-11"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2022/99d75279-4933-47c4-8726-6828f815c2e1/Sessio%207_Ple%20ordinari%2011072022.pdf"
 pagines: 118
 paraules: 37084

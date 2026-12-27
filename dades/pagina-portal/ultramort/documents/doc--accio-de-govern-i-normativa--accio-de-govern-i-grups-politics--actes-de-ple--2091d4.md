@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17203"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720390004/2012/05a9dbc4-3097-4712-91f6-1f8c09fa00e6/11-2012%20membres%20meses%20ACTA%20PLE%20EXTRAORDINARI%2029%20D%27OCTUBRE%20DE%202012.doc"
-data: "2012"
+data: "2012-11-06"
 pdf: "https://media.seu-e.cat/acteca/1720390004/2012/05a9dbc4-3097-4712-91f6-1f8c09fa00e6/11-2012%20membres%20meses%20ACTA%20PLE%20EXTRAORDINARI%2029%20D%27OCTUBRE%20DE%202012.doc"
 pagines: 1
 paraules: 392

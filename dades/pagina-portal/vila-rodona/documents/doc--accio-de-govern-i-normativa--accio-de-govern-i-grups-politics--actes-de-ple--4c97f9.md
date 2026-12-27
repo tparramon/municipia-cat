@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2010/6178ecd4-95d7-40f7-88e2-4054239f2c51/ACTA%2022-11-10.pdf"
-data: "2022-11-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2010/6178ecd4-95d7-40f7-88e2-4054239f2c51/ACTA%2022-11-10.pdf"
 pagines: 4
 paraules: 1096

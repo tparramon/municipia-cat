@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25030"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503060009/2018/2ef4fe40-5ed7-4763-a961-9be9d9e0ec44/01%2010-04-2018%20Esborrany%20acta%20Ple%20-Sense%20dades%20personals-.pdf"
-data: "2018"
+data: "2018-04-10"
 pdf: "https://media.seu-e.cat/acteca/2503060009/2018/2ef4fe40-5ed7-4763-a961-9be9d9e0ec44/01%2010-04-2018%20Esborrany%20acta%20Ple%20-Sense%20dades%20personals-.pdf"
 pagines: 10
 paraules: 4365

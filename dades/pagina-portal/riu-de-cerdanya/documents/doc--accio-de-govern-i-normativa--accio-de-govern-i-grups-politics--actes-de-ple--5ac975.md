@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2025/59d8dc46-a18e-4089-aaef-7fe3b0c5a45c/ACTA%20SESSI%d3%2018122025.pdf"
-data: "2025"
+data: "2025-12-18"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2025/59d8dc46-a18e-4089-aaef-7fe3b0c5a45c/ACTA%20SESSI%d3%2018122025.pdf"
 pagines: 9
 paraules: 2438

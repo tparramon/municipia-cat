@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813850006/2011/eb94c7ff-91c2-4b9b-b24f-6c637431f39a/6-ACTA%20DE%20CONSTITUCI%d3%20DE%2011-06-2011.doc"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/813850006/2011/eb94c7ff-91c2-4b9b-b24f-6c637431f39a/6-ACTA%20DE%20CONSTITUCI%d3%20DE%2011-06-2011.doc"
 pagines: 1
 paraules: 2619

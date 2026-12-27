@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2023/b60b9df6-6d09-4805-898e-731cd6d4fa45/10%20PLE%20EXTRAORDINARI%2003-08-2023.pdf"
-data: "2023"
+data: "2023-08-03"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2023/b60b9df6-6d09-4805-898e-731cd6d4fa45/10%20PLE%20EXTRAORDINARI%2003-08-2023.pdf"
 pagines: 3
 paraules: 1004

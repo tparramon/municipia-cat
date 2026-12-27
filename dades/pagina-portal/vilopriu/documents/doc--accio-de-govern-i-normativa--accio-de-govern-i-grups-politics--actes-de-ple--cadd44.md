@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2011/3ca32db8-16fc-4dca-9b14-84bc74d7608d/Sessi%f3%2008-08-2011.pdf"
-data: "2011"
+data: "2011-08-08"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2011/3ca32db8-16fc-4dca-9b14-84bc74d7608d/Sessi%f3%2008-08-2011.pdf"
 pagines: 3
 paraules: 1053

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2018/7b42ff00-2283-421e-9087-9c27797d9871/Acta%204%20Ple%2013092018%20VT.pdf"
-data: "2018"
+data: "2018-09-13"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2018/7b42ff00-2283-421e-9087-9c27797d9871/Acta%204%20Ple%2013092018%20VT.pdf"
 pagines: 9
 paraules: 4971

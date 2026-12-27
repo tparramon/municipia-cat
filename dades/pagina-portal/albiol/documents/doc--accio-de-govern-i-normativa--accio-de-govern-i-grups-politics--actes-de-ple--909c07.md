@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2011/eb2991cd-98b5-4309-93aa-aba318fca567/ACTA%208-%2021-10-11.doc"
-data: "2021-10-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2011/eb2991cd-98b5-4309-93aa-aba318fca567/ACTA%208-%2021-10-11.doc"
 pagines: 1
 paraules: 3644

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306910007/2011/197d5ed8-d6f7-42dd-8215-dca48a1a2440/AJ23062011%20PLE%20EXTRAORDINARI.doc"
-data: "2011"
+data: "2011-06-23"
 pdf: "https://media.seu-e.cat/acteca/4306910007/2011/197d5ed8-d6f7-42dd-8215-dca48a1a2440/AJ23062011%20PLE%20EXTRAORDINARI.doc"
 pagines: 1
 paraules: 468

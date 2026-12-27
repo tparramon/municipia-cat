@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 133/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+133+BASES+I+CONVOCA+2+PLACES+MANTENIMENT+16092024.pdf/76537268-798e-4993-813b-3c68fcdcc483"
-data: "2024"
+data: "2024-09-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+133+BASES+I+CONVOCA+2+PLACES+MANTENIMENT+16092024.pdf/76537268-798e-4993-813b-3c68fcdcc483"
 pagines: 7
 paraules: 1970

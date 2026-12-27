@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2016/66682a2e-a9e2-49c8-9104-05031cde3962/6.%20ACTA%20DEL%20PLE%20%2017-10-2016.docx"
-data: "2016"
+data: "2016-10-17"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2016/66682a2e-a9e2-49c8-9104-05031cde3962/6.%20ACTA%20DEL%20PLE%20%2017-10-2016.docx"
 pagines: 1
 paraules: 6263

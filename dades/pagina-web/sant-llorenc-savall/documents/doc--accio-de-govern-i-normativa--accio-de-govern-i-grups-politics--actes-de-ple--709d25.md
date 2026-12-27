@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "Acta del Ple"
 url: "https://www.savall.cat/media/repository/documents_oficials/JGL_I_PLENS_2022-2026/ACTA_JGL_25-1-2024.pdf"
-data: "2026"
+data: "2024-01-25"
 pdf: "https://www.savall.cat/media/repository/documents_oficials/JGL_I_PLENS_2022-2026/ACTA_JGL_25-1-2024.pdf"
 pagines: 10
 paraules: 4360

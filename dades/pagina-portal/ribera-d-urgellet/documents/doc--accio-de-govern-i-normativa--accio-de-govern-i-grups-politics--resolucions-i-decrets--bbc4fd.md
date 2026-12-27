@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 90/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+90+APROVA+BASES+17072026.pdf/ac820b7d-b510-4cf0-a6fc-3646b7652abd"
-data: "2026"
+data: "2026-07-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+90+APROVA+BASES+17072026.pdf/ac820b7d-b510-4cf0-a6fc-3646b7652abd"
 pagines: 5
 paraules: 1631

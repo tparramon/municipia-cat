@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "08065"
 titol: "Convocatòria i bases per a la concessió d'ajuts socials per al pagament de la taxa de recollida d'escombraries de l'any 2026"
 url: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/subvencions_i_ajuts/2026/BROSSA/ANUNCI_BOPB_BASES_BONIFICACIO_BROSSA_CAUSES_ECONOMIQUES_2026_19122025.pdf"
-data: "2026"
+data: "2025-12-19"
 pdf: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/subvencions_i_ajuts/2026/BROSSA/ANUNCI_BOPB_BASES_BONIFICACIO_BROSSA_CAUSES_ECONOMIQUES_2026_19122025.pdf"
 pagines: 2
 paraules: 656

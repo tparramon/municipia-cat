@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2021/1cb85fff-bc0c-4e98-bf85-9161c2df75ad/Ple%20ord.%2002-03-2021.pdf"
-data: "2021"
+data: "2021-03-02"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2021/1cb85fff-bc0c-4e98-bf85-9161c2df75ad/Ple%20ord.%2002-03-2021.pdf"
 pagines: 8
 paraules: 3587

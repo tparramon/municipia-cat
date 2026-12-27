@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Convocatòria Ple Ordnari (3 de febrer de 2020) (PDF)"
 url: "https://docs.hoobaweb.com/2063/decret-convocatoria-po-03-02-2020-1197538.pdf"
-data: "2020"
+data: "2020-02-03"
 pdf: "https://docs.hoobaweb.com/2063/decret-convocatoria-po-03-02-2020-1197538.pdf"
 pagines: 2
 paraules: 456

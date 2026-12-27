@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "08075"
 titol: "RLT DOGC 25 06 2025"
 url: "https://www.dosrius.cat/media/repository/RRHH/12-_RLT_DOGC_25-06-2025.pdf"
-data: "2025"
+data: "2025-06-25"
 pdf: "https://www.dosrius.cat/media/repository/RRHH/12-_RLT_DOGC_25-06-2025.pdf"
 pagines: 2
 paraules: 1755

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08287"
 titol: "21. TAXA PER LLICÈNCIES O LA COMPROVACIÓ D'ACTIVITATS COMUNICADES EN MATÈRIA D'URBANISME"
 url: "https://www.torrelavit.cat/media/repository/normativa/fiscal/2025/ORDEN_NUMERO_21_REGULADORA_DE_LA_TAXA_PER_LLICENCIES_O_LA_COMPROVACIO_D_ACTIVITATS_COMUNICADES_EN_MATERIA_D_URBANISME_18022025.PDF"
-data: "2025"
+data: "2025-02-18"
 pdf: "https://www.torrelavit.cat/media/repository/normativa/fiscal/2025/ORDEN_NUMERO_21_REGULADORA_DE_LA_TAXA_PER_LLICENCIES_O_LA_COMPROVACIO_D_ACTIVITATS_COMUNICADES_EN_MATERIA_D_URBANISME_18022025.PDF"
 pagines: 10
 paraules: 2567

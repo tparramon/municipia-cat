@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2012/00766608-4459-40ef-909a-529c06d99c2e/registro_acta%2025-05-2012.pdf"
-data: "2012"
+data: "2012-05-25"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2012/00766608-4459-40ef-909a-529c06d99c2e/registro_acta%2025-05-2012.pdf"
 pagines: 1
 paraules: 167

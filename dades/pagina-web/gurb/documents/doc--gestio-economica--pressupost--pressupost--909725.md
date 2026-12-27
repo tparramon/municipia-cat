@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08100"
 titol: "Execució del pressupost 4rt trimestre"
 url: "https://www.gurb.cat/media/repository/documents_oficials/pressupost_municipal/execucio_pressupost/2015/estat_execucio_a_31122022.pdf"
-data: "2015"
+data: "2022-12-31"
 pdf: "https://www.gurb.cat/media/repository/documents_oficials/pressupost_municipal/execucio_pressupost/2015/estat_execucio_a_31122022.pdf"
 pagines: 1
 paraules: 524

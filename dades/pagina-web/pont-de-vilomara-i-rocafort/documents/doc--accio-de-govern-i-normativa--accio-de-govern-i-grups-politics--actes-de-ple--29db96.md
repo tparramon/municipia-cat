@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple 15 de setembre de 2026 - Ordinari"
 url: "https://www.elpont.cat/media/repository/plens/2026/09._SETEMBRE/06-26_Convocatoria_ple_15-09-2026.pdf"
-data: "2026"
+data: "2026-09-15"
 pdf: "https://www.elpont.cat/media/repository/plens/2026/09._SETEMBRE/06-26_Convocatoria_ple_15-09-2026.pdf"
 pagines: 2
 paraules: 440

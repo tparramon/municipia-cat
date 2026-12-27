@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 16 d'octubre de 2019 - Extraordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/12._AC-16-10-2019.SEU.pdf"
-data: "2019"
+data: "2019-10-16"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/12._AC-16-10-2019.SEU.pdf"
 pagines: 5
 paraules: 1690

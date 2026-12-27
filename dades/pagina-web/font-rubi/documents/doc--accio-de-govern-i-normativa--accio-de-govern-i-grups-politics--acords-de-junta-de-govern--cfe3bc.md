@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local extraordinària de 11 de juliol de 2023"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2023/13_ACTA_JGL_EXTRAORDINARIA_11-07-2023.pdf"
-data: "2023"
+data: "2023-07-11"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2023/13_ACTA_JGL_EXTRAORDINARIA_11-07-2023.pdf"
 pagines: 2
 paraules: 728

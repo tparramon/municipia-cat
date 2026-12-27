@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08259"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825920002/2021/fd0fce95-fbfc-4e33-ac48-ceb42428f2bb/Ple_2021-01-20_sorteig.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/825920002/2021/fd0fce95-fbfc-4e33-ac48-ceb42428f2bb/Ple_2021-01-20_sorteig.pdf"
 pagines: 12
 paraules: 770

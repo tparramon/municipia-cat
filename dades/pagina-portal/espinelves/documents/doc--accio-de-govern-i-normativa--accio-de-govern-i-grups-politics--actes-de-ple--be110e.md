@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2021/13e55b5e-e3dc-4d19-ae2f-45b2ab686145/ACTA%20PO%2027102021.pdf"
-data: "2021"
+data: "2021-10-27"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2021/13e55b5e-e3dc-4d19-ae2f-45b2ab686145/ACTA%20PO%2027102021.pdf"
 pagines: 12
 paraules: 4019

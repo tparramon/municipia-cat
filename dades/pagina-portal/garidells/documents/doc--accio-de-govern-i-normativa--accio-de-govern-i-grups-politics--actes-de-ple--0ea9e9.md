@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43066"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306660009/2020/038f2947-27a2-4e08-80b5-9bd4c897639a/Acta%20Ple%20Ordinari%2011-06-2020.pdf"
-data: "2020"
+data: "2020-06-11"
 pdf: "https://media.seu-e.cat/acteca/4306660009/2020/038f2947-27a2-4e08-80b5-9bd4c897639a/Acta%20Ple%20Ordinari%2011-06-2020.pdf"
 pagines: 33
 paraules: 12682

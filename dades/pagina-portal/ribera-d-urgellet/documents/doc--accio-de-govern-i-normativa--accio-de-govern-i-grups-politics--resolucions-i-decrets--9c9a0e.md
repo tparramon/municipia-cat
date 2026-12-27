@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 36/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+36+APROV+INICIAL+PROJECTE+16032023.pdf/41ac5ff3-6199-4e28-945f-4d338dd8de56"
-data: "2023"
+data: "2023-03-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+36+APROV+INICIAL+PROJECTE+16032023.pdf/41ac5ff3-6199-4e28-945f-4d338dd8de56"
 pagines: 1
 paraules: 308

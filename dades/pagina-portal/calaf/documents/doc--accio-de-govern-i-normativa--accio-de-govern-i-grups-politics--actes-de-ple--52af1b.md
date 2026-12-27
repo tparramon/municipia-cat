@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2017/6402f592-9422-4b8a-a4c2-47cab61357f1/1.%20Acta%20PO%2013-02-17.docx"
-data: "2013-02-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/803120002/2017/6402f592-9422-4b8a-a4c2-47cab61357f1/1.%20Acta%20PO%2013-02-17.docx"
 pagines: 1
 paraules: 6559

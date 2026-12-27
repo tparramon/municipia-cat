@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25190"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2519020002/2024/8a126a2c-5e40-433a-b04e-d8236baa613e/ACTA%20PLE%2008%2019-12-2024%20extraordinaria%20ok.pdf"
-data: "2024"
+data: "2024-12-19"
 pdf: "https://media.seu-e.cat/acteca/2519020002/2024/8a126a2c-5e40-433a-b04e-d8236baa613e/ACTA%20PLE%2008%2019-12-2024%20extraordinaria%20ok.pdf"
 pagines: 3
 paraules: 755

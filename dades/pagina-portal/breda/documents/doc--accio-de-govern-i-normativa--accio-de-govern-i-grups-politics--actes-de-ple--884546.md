@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702740003/2023/4415a30a-4080-484f-8236-6cdc7f704899/ACTA_PLE2023000011_27112023.pdf"
-data: "2023"
+data: "2023-11-27"
 pdf: "https://media.seu-e.cat/acteca/1702740003/2023/4415a30a-4080-484f-8236-6cdc7f704899/ACTA_PLE2023000011_27112023.pdf"
 pagines: 37
 paraules: 20991

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43019"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301920002/2019/5c350236-c004-4013-ab2a-ba85967f8b54/PLE%2030-04-2019.pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://media.seu-e.cat/acteca/4301920002/2019/5c350236-c004-4013-ab2a-ba85967f8b54/PLE%2030-04-2019.pdf"
 pagines: 4
 paraules: 1550

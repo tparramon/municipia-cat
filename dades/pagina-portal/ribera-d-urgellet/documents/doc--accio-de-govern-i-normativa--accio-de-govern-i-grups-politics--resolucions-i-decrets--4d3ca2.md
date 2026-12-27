@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 86/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+86+CONTRACTACIO+MONITORS+22062022.pdf/01971cd9-34ea-495f-ab90-f2c49da226f8"
-data: "2022"
+data: "2022-06-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+86+CONTRACTACIO+MONITORS+22062022.pdf/01971cd9-34ea-495f-ab90-f2c49da226f8"
 pagines: 2
 paraules: 450

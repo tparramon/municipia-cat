@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 164/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+164+PAGAMENTS+DESEMBRE+07122026.pdf/ca115a92-99a7-4290-9612-ac97e543942a"
-data: "2026"
+data: "2026-12-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+164+PAGAMENTS+DESEMBRE+07122026.pdf/ca115a92-99a7-4290-9612-ac97e543942a"
 pagines: 2
 paraules: 456

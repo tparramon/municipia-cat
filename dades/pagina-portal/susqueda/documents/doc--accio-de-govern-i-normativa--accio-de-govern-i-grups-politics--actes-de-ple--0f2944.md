@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17194"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719460009/2022/f0ac273a-b4bc-44f6-87ec-8ab23c756ae3/ACTA_6_PLE_ORDINARI_28102022.pdf"
-data: "2022"
+data: "2022-10-28"
 pdf: "https://media.seu-e.cat/acteca/1719460009/2022/f0ac273a-b4bc-44f6-87ec-8ab23c756ae3/ACTA_6_PLE_ORDINARI_28102022.pdf"
 pagines: 29
 paraules: 10603

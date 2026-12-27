@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43107"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310740003/2024/ccb739a2-f1d8-475a-88eb-854f7796a58c/Acta%207%20PO%2029-08-2024.pdf"
-data: "2024"
+data: "2024-08-29"
 pdf: "https://media.seu-e.cat/acteca/4310740003/2024/ccb739a2-f1d8-475a-88eb-854f7796a58c/Acta%207%20PO%2029-08-2024.pdf"
 pagines: 19
 paraules: 7860

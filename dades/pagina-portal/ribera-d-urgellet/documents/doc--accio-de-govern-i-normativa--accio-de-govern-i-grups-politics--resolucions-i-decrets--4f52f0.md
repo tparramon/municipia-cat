@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 110/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+110+LLIC+OBRES+GUILLEM+ENRECH+09072024.pdf/cfac629d-7f24-4e1e-877b-008014d66037"
-data: "2024"
+data: "2024-07-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+110+LLIC+OBRES+GUILLEM+ENRECH+09072024.pdf/cfac629d-7f24-4e1e-877b-008014d66037"
 pagines: 10
 paraules: 1664

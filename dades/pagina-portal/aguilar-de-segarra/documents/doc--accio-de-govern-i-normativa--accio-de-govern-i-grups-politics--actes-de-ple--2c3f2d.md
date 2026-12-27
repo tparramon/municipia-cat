@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2022/63680bd0-f922-4369-b2bf-a8745618ae52/ACTA_PLE_2022_6_PLE%20DEL%20DIA%2012%20DE%20SETE4MBRE%20DE%202022_26092022.pdf"
-data: "2022"
+data: "2022-09-26"
 pdf: "https://media.seu-e.cat/acteca/800230008/2022/63680bd0-f922-4369-b2bf-a8745618ae52/ACTA_PLE_2022_6_PLE%20DEL%20DIA%2012%20DE%20SETE4MBRE%20DE%202022_26092022.pdf"
 pagines: 11
 paraules: 3306

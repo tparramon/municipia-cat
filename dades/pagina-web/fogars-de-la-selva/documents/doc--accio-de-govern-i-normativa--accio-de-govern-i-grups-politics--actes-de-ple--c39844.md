@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta Ple Extraordinari dia 2 de maig de 2023"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2023/PE-02052023.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2023/PE-02052023.pdf"
 pagines: 4
 paraules: 814

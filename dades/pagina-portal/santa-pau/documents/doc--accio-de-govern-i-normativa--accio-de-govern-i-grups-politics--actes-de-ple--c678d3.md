@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2016/7a022feb-6528-43a6-8417-349b5c243a8f/ACTA%2003%20ORD%2010-08-2016.pdf"
-data: "2016"
+data: "2016-08-10"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2016/7a022feb-6528-43a6-8417-349b5c243a8f/ACTA%2003%20ORD%2010-08-2016.pdf"
 pagines: 43
 paraules: 19653

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2024/9dcba9e0-c93b-43ef-b105-14c81b27b380/1.ACTA_PLE_22-01-2024_ordinaria.pdf"
-data: "2024"
+data: "2024-01-22"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2024/9dcba9e0-c93b-43ef-b105-14c81b27b380/1.ACTA_PLE_22-01-2024_ordinaria.pdf"
 pagines: 18
 paraules: 6562

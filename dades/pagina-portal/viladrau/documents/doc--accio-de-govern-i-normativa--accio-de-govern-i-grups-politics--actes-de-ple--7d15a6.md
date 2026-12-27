@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2020/fb2d40e9-f95f-4f1f-ab2b-ef28fc160a3a/ACTA_PLE%20ORDINARI%2013012020.pdf"
-data: "2020"
+data: "2020-01-13"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2020/fb2d40e9-f95f-4f1f-ab2b-ef28fc160a3a/ACTA_PLE%20ORDINARI%2013012020.pdf"
 pagines: 22
 paraules: 1562

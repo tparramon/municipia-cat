@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17091"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709110007/2024/5e5b54af-9089-4592-bfd7-688440495c0a/ACTA%20PLE2024000006%20ORDINARI%2016092024.pdf"
-data: "2024"
+data: "2024-09-16"
 pdf: "https://media.seu-e.cat/acteca/1709110007/2024/5e5b54af-9089-4592-bfd7-688440495c0a/ACTA%20PLE2024000006%20ORDINARI%2016092024.pdf"
 pagines: 35
 paraules: 11736

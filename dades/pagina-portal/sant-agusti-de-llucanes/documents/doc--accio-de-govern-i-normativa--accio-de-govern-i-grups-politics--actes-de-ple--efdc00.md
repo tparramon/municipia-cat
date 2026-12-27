@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08195"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819570005/2020/2d4fb1b6-27fc-4e28-902b-ccc57f207b15/Acta_ple_05-2020_22092020_signada.pdf"
-data: "2020"
+data: "2020-09-22"
 pdf: "https://media.seu-e.cat/acteca/819570005/2020/2d4fb1b6-27fc-4e28-902b-ccc57f207b15/Acta_ple_05-2020_22092020_signada.pdf"
 pagines: 8
 paraules: 3643

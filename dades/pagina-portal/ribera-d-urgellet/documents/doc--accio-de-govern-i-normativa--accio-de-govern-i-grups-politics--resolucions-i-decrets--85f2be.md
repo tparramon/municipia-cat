@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 154/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+154+APROVA+LLISTA+ADMESOS+I+EXCLOSOS+18112026.pdf/d034fc5b-71d1-4c1e-a1a1-97e3dcf31125"
-data: "2026"
+data: "2026-11-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+154+APROVA+LLISTA+ADMESOS+I+EXCLOSOS+18112026.pdf/d034fc5b-71d1-4c1e-a1a1-97e3dcf31125"
 pagines: 3
 paraules: 786

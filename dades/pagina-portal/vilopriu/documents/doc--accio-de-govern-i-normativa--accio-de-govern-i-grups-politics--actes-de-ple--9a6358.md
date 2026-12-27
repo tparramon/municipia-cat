@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2013/ab637854-49de-4571-84c5-042aaa92aed0/Sessi%f3%2004-02-2013.pdf"
-data: "2013"
+data: "2013-02-04"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2013/ab637854-49de-4571-84c5-042aaa92aed0/Sessi%f3%2004-02-2013.pdf"
 pagines: 2
 paraules: 629

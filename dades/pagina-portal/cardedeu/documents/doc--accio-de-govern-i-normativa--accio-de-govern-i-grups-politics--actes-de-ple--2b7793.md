@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2015/f0070155-b0aa-4b66-acff-0e02cabe58f4/11.%20Acta%20Ple%20n%BA11%20-%2030-07-2015.doc"
-data: "2015"
+data: "2015-07-30"
 pdf: "https://media.seu-e.cat/acteca/804620002/2015/f0070155-b0aa-4b66-acff-0e02cabe58f4/11.%20Acta%20Ple%20n%BA11%20-%2030-07-2015.doc"
 pagines: 1
 paraules: 88836

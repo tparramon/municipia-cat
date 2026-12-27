@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2012/cbba9e33-2de8-4baa-9ec6-0aeb1fdb92ae/Acta%20sessi%f3%20ordinaria%20Ple%20data%2018-12-2012.pdf"
-data: "2012"
+data: "2012-12-18"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2012/cbba9e33-2de8-4baa-9ec6-0aeb1fdb92ae/Acta%20sessi%f3%20ordinaria%20Ple%20data%2018-12-2012.pdf"
 pagines: 7
 paraules: 2532

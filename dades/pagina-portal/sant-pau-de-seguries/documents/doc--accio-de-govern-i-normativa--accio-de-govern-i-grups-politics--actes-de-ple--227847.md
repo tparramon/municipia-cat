@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2015/3e6da797-632b-49fa-97b7-6e75f989ef28/Acta%2014%20Ple%2023-11-15%20Mesa%20Eleccions%20Generals%20Aprovada.pdf"
-data: "2023-11-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2015/3e6da797-632b-49fa-97b7-6e75f989ef28/Acta%2014%20Ple%2023-11-15%20Mesa%20Eleccions%20Generals%20Aprovada.pdf"
 pagines: 2
 paraules: 521

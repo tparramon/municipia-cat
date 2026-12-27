@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2025/23580598-83ca-4531-94e3-92fba501acc0/Acta%20Ple%20ordinari%2002-04-2025.pdf"
-data: "2025"
+data: "2025-04-02"
 pdf: "https://media.seu-e.cat/acteca/810690004/2025/23580598-83ca-4531-94e3-92fba501acc0/Acta%20Ple%20ordinari%2002-04-2025.pdf"
 pagines: 51
 paraules: 16619

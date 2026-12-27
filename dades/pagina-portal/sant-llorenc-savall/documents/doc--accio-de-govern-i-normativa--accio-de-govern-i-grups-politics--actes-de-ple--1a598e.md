@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2017/1700c2d6-496d-43e7-9975-8392fe458f0a/ACTA%20ORDIN%c0RIA%2026-04-2017.pdf"
-data: "2017"
+data: "2017-04-26"
 pdf: "https://media.seu-e.cat/acteca/822330008/2017/1700c2d6-496d-43e7-9975-8392fe458f0a/ACTA%20ORDIN%c0RIA%2026-04-2017.pdf"
 pagines: 4
 paraules: 1977

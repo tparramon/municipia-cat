@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17191"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719100000/2012/2c6f96e8-4006-43f8-bd62-1ce0f86bb0b2/ACTA%2020-07-11.pdf"
-data: "2020-07-11"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/1719100000/2012/2c6f96e8-4006-43f8-bd62-1ce0f86bb0b2/ACTA%2020-07-11.pdf"
 pagines: 4
 paraules: 971

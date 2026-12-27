@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2022/efe2f30a-2a5b-46d9-bb5b-f0ee9952a6ad/12.-%20ACTA%20PLE%20EXTRAORDINARI%2012122022%20Modificada.pdf"
-data: "2022"
+data: "2022-12-12"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2022/efe2f30a-2a5b-46d9-bb5b-f0ee9952a6ad/12.-%20ACTA%20PLE%20EXTRAORDINARI%2012122022%20Modificada.pdf"
 pagines: 8
 paraules: 3838

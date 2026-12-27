@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2021/dafee4ad-7c6a-4b64-98ff-fc2b31ad3ab2/ACTA%20DEL%20PLE%20EXTRAORDINARI%2029-06-2021.pdf"
-data: "2021"
+data: "2021-06-29"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2021/dafee4ad-7c6a-4b64-98ff-fc2b31ad3ab2/ACTA%20DEL%20PLE%20EXTRAORDINARI%2029-06-2021.pdf"
 pagines: 2
 paraules: 822

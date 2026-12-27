@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813850006/2013/67ced95e-6106-4681-8219-27da7a53b786/3-ACTA%20PLE%20SESSI%d3%2004-04-2013.doc"
-data: "2013"
+data: "2013-04-04"
 pdf: "https://media.seu-e.cat/acteca/813850006/2013/67ced95e-6106-4681-8219-27da7a53b786/3-ACTA%20PLE%20SESSI%d3%2004-04-2013.doc"
 pagines: 1
 paraules: 17566

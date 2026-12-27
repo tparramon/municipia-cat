@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816530008/2025/ddefd973-87a7-4c14-8cc2-9b51e86ac3ae/2025_73%20Acta%20PLE_2025-1%20Sessi%f3%20Ordin%e0ria%2022-01-2025.pdf"
-data: "2025"
+data: "2025-01-22"
 pdf: "https://media.seu-e.cat/acteca/816530008/2025/ddefd973-87a7-4c14-8cc2-9b51e86ac3ae/2025_73%20Acta%20PLE_2025-1%20Sessi%f3%20Ordin%e0ria%2022-01-2025.pdf"
 pagines: 24
 paraules: 13211

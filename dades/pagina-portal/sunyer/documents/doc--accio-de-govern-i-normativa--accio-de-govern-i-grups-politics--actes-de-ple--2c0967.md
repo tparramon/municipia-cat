@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2023/05aca8e3-b457-4bb7-a7b1-4cad33e525af/Acta%20Ple%2022-06-2023.pdf"
-data: "2023"
+data: "2023-06-22"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2023/05aca8e3-b457-4bb7-a7b1-4cad33e525af/Acta%20Ple%2022-06-2023.pdf"
 pagines: 2
 paraules: 1031

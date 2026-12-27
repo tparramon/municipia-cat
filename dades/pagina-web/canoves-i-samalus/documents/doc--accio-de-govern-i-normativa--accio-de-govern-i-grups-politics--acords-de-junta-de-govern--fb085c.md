@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acta-15"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2013/acta_15___16-12-2013.pdf"
-data: "2013"
+data: "2013-12-16"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2013/acta_15___16-12-2013.pdf"
 pagines: 17
 paraules: 6151

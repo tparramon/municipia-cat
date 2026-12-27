@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 17/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+17+PAGAMENTS+FEBRER+13022026.pdf/dfa0189d-6261-4422-b03a-cd1e627b4a5c"
-data: "2026"
+data: "2026-02-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+17+PAGAMENTS+FEBRER+13022026.pdf/dfa0189d-6261-4422-b03a-cd1e627b4a5c"
 pagines: 2
 paraules: 287

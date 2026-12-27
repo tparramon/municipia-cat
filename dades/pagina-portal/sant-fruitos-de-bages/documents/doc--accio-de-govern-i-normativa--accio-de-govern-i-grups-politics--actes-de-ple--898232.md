@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2012/bd9597ea-5a51-477f-a3f3-591b9fe471ce/1213.03.012%20%20Ple%20extraordinari%2025-10-12%20_%20OF%202013%20_%20X%20ADM.pdf"
-data: "2025-10-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/821350006/2012/bd9597ea-5a51-477f-a3f3-591b9fe471ce/1213.03.012%20%20Ple%20extraordinari%2025-10-12%20_%20OF%202013%20_%20X%20ADM.pdf"
 pagines: 29
 paraules: 13312

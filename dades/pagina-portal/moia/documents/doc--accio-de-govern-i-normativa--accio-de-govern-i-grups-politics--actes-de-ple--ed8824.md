@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813850006/2013/d372b553-a6e9-4de3-8617-941e36dd417c/9-ACTA%20PLE%20SESSI%d3%2013-08-2013%20EXTRAORDIN%c0RIA%20I%20URGENT.doc"
-data: "2013"
+data: "2013-08-13"
 pdf: "https://media.seu-e.cat/acteca/813850006/2013/d372b553-a6e9-4de3-8617-941e36dd417c/9-ACTA%20PLE%20SESSI%d3%2013-08-2013%20EXTRAORDIN%c0RIA%20I%20URGENT.doc"
 pagines: 1
 paraules: 1526

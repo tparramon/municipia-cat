@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "Acta sessió ordinària ple 10 de setembre de 2026"
 url: "https://www.odena.cat/media/repository/actes_del_ple/plens_2026/20261125_Acta_Acta_ple_ACTA_APROVADA_Ple_10-09-2026__1_.pdf"
-data: "2026"
+data: "2026-09-10"
 pdf: "https://www.odena.cat/media/repository/actes_del_ple/plens_2026/20261125_Acta_Acta_ple_ACTA_APROVADA_Ple_10-09-2026__1_.pdf"
 pagines: 133
 paraules: 55287

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2025/b00943b5-8b5b-4fd8-8e68-bd4fc2ff3efe/06-PLE%20ORDINARI%2023-09-2025.pdf"
-data: "2025"
+data: "2025-09-23"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2025/b00943b5-8b5b-4fd8-8e68-bd4fc2ff3efe/06-PLE%20ORDINARI%2023-09-2025.pdf"
 pagines: 9
 paraules: 3522

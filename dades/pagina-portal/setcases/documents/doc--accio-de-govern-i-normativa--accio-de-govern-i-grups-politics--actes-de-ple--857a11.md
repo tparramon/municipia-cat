@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2023/169ddae1-414f-4bbb-acab-0318db1360b5/ACTA%20PLE%20ORDINARI%20DE%20DATA%2007032023_compressed.pdf"
-data: "2023"
+data: "2023-03-07"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2023/169ddae1-414f-4bbb-acab-0318db1360b5/ACTA%20PLE%20ORDINARI%20DE%20DATA%2007032023_compressed.pdf"
 pagines: 52
 paraules: 13668

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08046"
 titol: "Pla Normatiu 2025"
 url: "https://www.cardedeu.cat/media/repository/transparencia/Certificat_Ple_27-02-2025_-_aprovacio_Pla_Normatiu_2025.pdf"
-data: "2025"
+data: "2025-02-27"
 pdf: "https://www.cardedeu.cat/media/repository/transparencia/Certificat_Ple_27-02-2025_-_aprovacio_Pla_Normatiu_2025.pdf"
 pagines: 4
 paraules: 1354

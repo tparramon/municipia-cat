@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25169"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516920002/2021/20bb4907-df6c-4aeb-9727-493047216860/ACTA%20DE%20LA%20SESSI%d3%2023012021.pdf"
-data: "2021"
+data: "2021-01-23"
 pdf: "https://media.seu-e.cat/acteca/2516920002/2021/20bb4907-df6c-4aeb-9727-493047216860/ACTA%20DE%20LA%20SESSI%d3%2023012021.pdf"
 pagines: 8
 paraules: 2527

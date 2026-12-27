@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 24 de gener de 2024 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2024/ACTA/01.AC.24-01-2024.SO.pdf"
-data: "2024"
+data: "2024-01-24"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2024/ACTA/01.AC.24-01-2024.SO.pdf"
 pagines: 41
 paraules: 17763

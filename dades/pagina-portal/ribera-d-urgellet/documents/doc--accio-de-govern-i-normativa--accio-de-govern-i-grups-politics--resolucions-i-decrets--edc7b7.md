@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 50/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+50+PAGAMENTS+ABRIL+09042026.pdf/5cd06157-cb02-4764-8e98-a5fd009b6265"
-data: "2026"
+data: "2026-04-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+50+PAGAMENTS+ABRIL+09042026.pdf/5cd06157-cb02-4764-8e98-a5fd009b6265"
 pagines: 4
 paraules: 742

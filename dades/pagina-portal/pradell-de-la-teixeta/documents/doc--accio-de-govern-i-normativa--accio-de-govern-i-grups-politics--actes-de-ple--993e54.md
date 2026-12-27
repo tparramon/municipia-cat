@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311530008/2019/a3677f7f-0fe0-442e-8d66-ff25ef1d240c/1.-ACTA_DE_LA_SESSI%d3_28-02-2019.pdf"
-data: "2019"
+data: "2019-02-28"
 pdf: "https://media.seu-e.cat/acteca/4311530008/2019/a3677f7f-0fe0-442e-8d66-ff25ef1d240c/1.-ACTA_DE_LA_SESSI%d3_28-02-2019.pdf"
 pagines: 18
 paraules: 7809

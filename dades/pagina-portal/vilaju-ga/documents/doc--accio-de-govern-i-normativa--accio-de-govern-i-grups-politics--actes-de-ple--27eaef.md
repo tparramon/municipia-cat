@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2012/30cc24d9-1abf-4002-a354-32617bd9cd60/Acta%20PO%2024-02-12.pdf"
-data: "2024-02-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2012/30cc24d9-1abf-4002-a354-32617bd9cd60/Acta%20PO%2024-02-12.pdf"
 pagines: 8
 paraules: 2181

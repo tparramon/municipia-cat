@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 18 de gener de 2022 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2022/Acta/01.AC.18-01-2022.SO.pdf"
-data: "2022"
+data: "2022-01-18"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2022/Acta/01.AC.18-01-2022.SO.pdf"
 pagines: 27
 paraules: 13608

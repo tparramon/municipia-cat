@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17161"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716160009/2020/e2f6bbbe-df06-4eaf-a418-8a54467f6d3f/ACTA%2024092020.pdf"
-data: "2020"
+data: "2020-09-24"
 pdf: "https://media.seu-e.cat/acteca/1716160009/2020/e2f6bbbe-df06-4eaf-a418-8a54467f6d3f/ACTA%2024092020.pdf"
 pagines: 49
 paraules: 19747

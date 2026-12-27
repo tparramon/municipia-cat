@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Acta del Ple del dia 5 d'abril de 2023"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2023/2_2023_05042023/ACTA_PLE_2_2023_ORDINARI_05042023.pdf"
-data: "2023"
+data: "2023-04-05"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2023/2_2023_05042023/ACTA_PLE_2_2023_ORDINARI_05042023.pdf"
 pagines: 19
 paraules: 10341

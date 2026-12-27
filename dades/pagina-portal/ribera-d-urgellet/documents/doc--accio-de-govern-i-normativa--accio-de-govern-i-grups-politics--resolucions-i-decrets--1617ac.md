@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 113/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+113+LLIC+OBRES+CAL+ROCAMARTI+15092026.pdf/e0f14976-45cb-4286-990a-a05ca0988f0d"
-data: "2026"
+data: "2026-09-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+113+LLIC+OBRES+CAL+ROCAMARTI+15092026.pdf/e0f14976-45cb-4286-990a-a05ca0988f0d"
 pagines: 8
 paraules: 2315

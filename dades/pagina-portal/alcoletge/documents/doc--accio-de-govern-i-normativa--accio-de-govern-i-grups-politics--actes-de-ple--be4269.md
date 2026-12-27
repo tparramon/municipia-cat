@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501220002/2011/3a2a71cc-6b51-4e5e-9c1e-c44a00f5ae27/acta%20sessi%f3%20ple%2027102011.%20ordbin.pdf"
-data: "2011"
+data: "2011-10-27"
 pdf: "https://media.seu-e.cat/acteca/2501220002/2011/3a2a71cc-6b51-4e5e-9c1e-c44a00f5ae27/acta%20sessi%f3%20ple%2027102011.%20ordbin.pdf"
 pagines: 17
 paraules: 8401

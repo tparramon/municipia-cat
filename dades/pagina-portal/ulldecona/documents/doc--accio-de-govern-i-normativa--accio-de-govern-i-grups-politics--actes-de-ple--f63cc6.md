@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315670005/2011/867ee798-ba74-4f54-b9a8-4647ab8ac6c6/1-2-11-8_25-07-2011_Acta.pdf"
-data: "2011"
+data: "2011-07-25"
 pdf: "https://media.seu-e.cat/acteca/4315670005/2011/867ee798-ba74-4f54-b9a8-4647ab8ac6c6/1-2-11-8_25-07-2011_Acta.pdf"
 pagines: 23
 paraules: 11486

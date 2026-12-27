@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08174"
 titol: "Acta 04-19 de 20 de maig de 2019"
 url: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2019/1-aple-04-19-20052019-.pdf"
-data: "2019"
+data: "2019-05-20"
 pdf: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2019/1-aple-04-19-20052019-.pdf"
 pagines: 3
 paraules: 930

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 34/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+34+DAVID+ARPA+08032021.pdf/0e328e11-3ff8-4f41-844e-401b8eed468a"
-data: "2021"
+data: "2021-03-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+34+DAVID+ARPA+08032021.pdf/0e328e11-3ff8-4f41-844e-401b8eed468a"
 pagines: 1
 paraules: 143

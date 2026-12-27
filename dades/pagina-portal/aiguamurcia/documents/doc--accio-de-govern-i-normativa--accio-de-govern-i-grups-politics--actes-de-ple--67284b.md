@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2020/05eb7dc2-689d-4d45-b9ad-3e124da2a084/ACTA%20PLE%20ORDINARI%2019-10-2020.pdf"
-data: "2020"
+data: "2020-10-19"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2020/05eb7dc2-689d-4d45-b9ad-3e124da2a084/ACTA%20PLE%20ORDINARI%2019-10-2020.pdf"
 pagines: 15
 paraules: 7283

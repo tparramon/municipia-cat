@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2019/d9a4cc04-d1b8-4f9f-bfc2-a182347c81b0/3-Ple%20extraordinari%2016-10-2019.pdf"
-data: "2019"
+data: "2019-10-16"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2019/d9a4cc04-d1b8-4f9f-bfc2-a182347c81b0/3-Ple%20extraordinari%2016-10-2019.pdf"
 pagines: 2
 paraules: 515

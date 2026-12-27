@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 52/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+52+APROV+INICIAL+MEMORIES+16042021.pdf/121fa028-88d9-4c55-9967-9b55d428ab8d"
-data: "2021"
+data: "2021-04-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+52+APROV+INICIAL+MEMORIES+16042021.pdf/121fa028-88d9-4c55-9967-9b55d428ab8d"
 pagines: 2
 paraules: 389

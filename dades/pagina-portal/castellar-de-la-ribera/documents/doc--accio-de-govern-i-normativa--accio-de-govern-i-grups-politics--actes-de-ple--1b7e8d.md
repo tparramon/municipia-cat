@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2506420002/2011/08cff68c-7669-41b5-a961-0eef8d722d1b/Acta4%20EXTRAORDINARIA%208-06-2011.doc"
-data: "2011"
+data: "2011-06-08"
 pdf: "https://media.seu-e.cat/acteca/2506420002/2011/08cff68c-7669-41b5-a961-0eef8d722d1b/Acta4%20EXTRAORDINARIA%208-06-2011.doc"
 pagines: 1
 paraules: 920

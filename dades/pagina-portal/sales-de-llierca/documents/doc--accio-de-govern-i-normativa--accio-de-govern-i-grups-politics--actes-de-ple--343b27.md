@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2011/ee491cf6-d1d3-4fe2-b145-4177fbe5e29f/PLE%2024-11-2011.docx"
-data: "2011"
+data: "2011-11-24"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2011/ee491cf6-d1d3-4fe2-b145-4177fbe5e29f/PLE%2024-11-2011.docx"
 pagines: 1
 paraules: 1783

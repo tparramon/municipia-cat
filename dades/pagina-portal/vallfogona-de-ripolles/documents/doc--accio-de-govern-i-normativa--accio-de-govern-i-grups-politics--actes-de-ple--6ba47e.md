@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717070005/2011/5527fc4c-fff2-4ed2-9fc0-05583b52c423/8-acta%20ple%20ordinari%2019-05-11.pdf"
-data: "2019-05-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/1717070005/2011/5527fc4c-fff2-4ed2-9fc0-05583b52c423/8-acta%20ple%20ordinari%2019-05-11.pdf"
 pagines: 13
 paraules: 4002

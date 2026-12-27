@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 81/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+81+LLIC+OBRES+ANDORRA+AVIATION+07072026.pdf/b6c7381e-5728-4817-8f72-1aec0f217d7c"
-data: "2026"
+data: "2026-07-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+81+LLIC+OBRES+ANDORRA+AVIATION+07072026.pdf/b6c7381e-5728-4817-8f72-1aec0f217d7c"
 pagines: 9
 paraules: 2459

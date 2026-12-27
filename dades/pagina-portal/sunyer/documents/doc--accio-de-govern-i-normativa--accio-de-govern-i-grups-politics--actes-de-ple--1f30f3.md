@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2015/a2f6a03e-ee69-4927-ae60-60b38e665f27/PLE%20extra.%2026-06-15%20Cartip%e0s.pdf"
-data: "2026-06-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2015/a2f6a03e-ee69-4927-ae60-60b38e665f27/PLE%20extra.%2026-06-15%20Cartip%e0s.pdf"
 pagines: 3
 paraules: 1370

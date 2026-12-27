@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790320002/2019/da37599b-8b34-42a9-9764-6a0a7e093c3b/ACTA%202-19%20EXTRAORD%2003042019.pdf"
-data: "2019"
+data: "2019-04-03"
 pdf: "https://media.seu-e.cat/acteca/1790320002/2019/da37599b-8b34-42a9-9764-6a0a7e093c3b/ACTA%202-19%20EXTRAORD%2003042019.pdf"
 pagines: 5
 paraules: 1351

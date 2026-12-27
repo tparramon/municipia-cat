@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2016/aace9c7b-8d8a-46fc-a2fe-81d71e73209e/ACTA%20PO%2022-12-16%20baixa%20res%20signada.pdf"
-data: "2022-12-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/826130008/2016/aace9c7b-8d8a-46fc-a2fe-81d71e73209e/ACTA%20PO%2022-12-16%20baixa%20res%20signada.pdf"
 pagines: 38
 paraules: 15475

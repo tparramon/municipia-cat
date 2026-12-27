@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2020/e09d7352-0cb0-4c4e-83e0-a70cde532de8/Acta%20ple%2023122020.pdf"
-data: "2020"
+data: "2020-12-23"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2020/e09d7352-0cb0-4c4e-83e0-a70cde532de8/Acta%20ple%2023122020.pdf"
 pagines: 44
 paraules: 18689

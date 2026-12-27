@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2013/d398026f-7bd9-4bee-9d33-1b308ce5e493/ACTA%20S.%20ORDIN%c0RIA%2031-7-2013.docx"
-data: "2013"
+data: "2013-07-31"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2013/d398026f-7bd9-4bee-9d33-1b308ce5e493/ACTA%20S.%20ORDIN%c0RIA%2031-7-2013.docx"
 pagines: 1
 paraules: 6255

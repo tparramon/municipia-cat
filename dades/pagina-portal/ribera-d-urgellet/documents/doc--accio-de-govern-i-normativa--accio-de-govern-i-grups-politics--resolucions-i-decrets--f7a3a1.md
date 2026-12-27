@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 51/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+51+LLIC+OBRES+MERCEDES+MARTIN+26052025+%281%29.pdf/b779282f-0e05-496c-973a-e8994d429952"
-data: "2025"
+data: "2025-05-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+51+LLIC+OBRES+MERCEDES+MARTIN+26052025+%281%29.pdf/b779282f-0e05-496c-973a-e8994d429952"
 pagines: 5
 paraules: 1432

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2021/7a93697f-d492-48d2-963e-b8e8b5382476/Acta%20Ple%20ord.%2017-6-2021.pdf"
-data: "2021"
+data: "2021-06-17"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2021/7a93697f-d492-48d2-963e-b8e8b5382476/Acta%20Ple%20ord.%2017-6-2021.pdf"
 pagines: 22
 paraules: 9541

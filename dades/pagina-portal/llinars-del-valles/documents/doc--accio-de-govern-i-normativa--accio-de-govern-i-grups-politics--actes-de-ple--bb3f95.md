@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2024/0575725f-f8d7-485e-8b4c-a87c2907faee/Acta%20Ple%20ordinari%2029-07-2024.pdf"
-data: "2024"
+data: "2024-07-29"
 pdf: "https://media.seu-e.cat/acteca/810690004/2024/0575725f-f8d7-485e-8b4c-a87c2907faee/Acta%20Ple%20ordinari%2029-07-2024.pdf"
 pagines: 28
 paraules: 9926

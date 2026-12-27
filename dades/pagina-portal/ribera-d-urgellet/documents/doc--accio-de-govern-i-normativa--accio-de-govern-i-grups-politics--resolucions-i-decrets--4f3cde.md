@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 144/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+144+TARGETA+APARCAMENT+GEMMA+ROSSELL+30092024.pdf/37078207-93b3-4d03-b52a-570fc9e11e34"
-data: "2024"
+data: "2024-09-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+144+TARGETA+APARCAMENT+GEMMA+ROSSELL+30092024.pdf/37078207-93b3-4d03-b52a-570fc9e11e34"
 pagines: 2
 paraules: 379

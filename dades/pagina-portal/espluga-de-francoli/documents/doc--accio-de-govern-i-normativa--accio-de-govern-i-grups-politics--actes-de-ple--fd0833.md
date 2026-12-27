@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2019/4f474f06-4f22-4f22-b424-8982523cf4e9/Acta%20PLE%2022-07-2019.pdf"
-data: "2019"
+data: "2019-07-22"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2019/4f474f06-4f22-4f22-b424-8982523cf4e9/Acta%20PLE%2022-07-2019.pdf"
 pagines: 6
 paraules: 2217

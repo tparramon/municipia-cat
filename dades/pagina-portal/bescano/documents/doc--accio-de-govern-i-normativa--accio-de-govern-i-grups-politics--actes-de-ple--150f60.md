@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2015/cba58116-d1f3-4786-9a0c-8546c6103fdb/ACTA%20DE%20LA%20SESSI%d3%2025-06-2015.pdf"
-data: "2015"
+data: "2015-06-25"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2015/cba58116-d1f3-4786-9a0c-8546c6103fdb/ACTA%20DE%20LA%20SESSI%d3%2025-06-2015.pdf"
 pagines: 24
 paraules: 8759

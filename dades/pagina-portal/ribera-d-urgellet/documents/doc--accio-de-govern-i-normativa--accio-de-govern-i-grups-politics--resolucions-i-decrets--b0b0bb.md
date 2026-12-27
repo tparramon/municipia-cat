@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 68/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+68+RENUNCIA+SUBVENCIO+01062021.pdf/2eefd1ad-bea5-45d6-8d49-ebdf5886511f"
-data: "2021"
+data: "2021-06-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+68+RENUNCIA+SUBVENCIO+01062021.pdf/2eefd1ad-bea5-45d6-8d49-ebdf5886511f"
 pagines: 1
 paraules: 181

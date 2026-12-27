@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08174"
 titol: "Acta 05-18 de 17 de setmbre de 2018"
 url: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2018/1-aple-05-18-17092018-.pdf"
-data: "2018"
+data: "2018-09-17"
 pdf: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2018/1-aple-05-18-17092018-.pdf"
 pagines: 6
 paraules: 2357

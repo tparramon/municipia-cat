@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2012/5b91aa60-8645-4512-878e-fc69e397d74e/Esborrany%20acta%2005%2027-09-2012.pdf"
-data: "2012"
+data: "2012-09-27"
 pdf: "https://media.seu-e.cat/acteca/824600000/2012/5b91aa60-8645-4512-878e-fc69e397d74e/Esborrany%20acta%2005%2027-09-2012.pdf"
 pagines: 22
 paraules: 8458

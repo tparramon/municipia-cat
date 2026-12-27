@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2018/87a12a91-aa9e-4f1b-9858-6f28f33f4521/3%20-%20Acta%20Ple%205-4-2018.pdf"
-data: "2018"
+data: "2018-04-05"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2018/87a12a91-aa9e-4f1b-9858-6f28f33f4521/3%20-%20Acta%20Ple%205-4-2018.pdf"
 pagines: 18
 paraules: 124

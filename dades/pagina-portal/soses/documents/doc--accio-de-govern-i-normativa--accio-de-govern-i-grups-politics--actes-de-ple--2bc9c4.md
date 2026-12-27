@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2012/69f4b9d9-5607-431a-a572-290f8f9a9534/Ple%2027-02-2012%20Extraordinari.pdf"
-data: "2012"
+data: "2012-02-27"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2012/69f4b9d9-5607-431a-a572-290f8f9a9534/Ple%2027-02-2012%20Extraordinari.pdf"
 pagines: 18
 paraules: 6185

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2010/a74ef9cc-ac61-46ef-8709-8b7e78aaaba9/acta%20ple%20ordinari%2028-12-2010.pdf"
-data: "2010"
+data: "2010-12-28"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2010/a74ef9cc-ac61-46ef-8709-8b7e78aaaba9/acta%20ple%20ordinari%2028-12-2010.pdf"
 pagines: 17
 paraules: 5837

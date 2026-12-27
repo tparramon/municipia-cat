@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 12 de novembre de 2025 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2025/ACTA/10.AC.12-11-2025.SO.pdf"
-data: "2025"
+data: "2025-11-12"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2025/ACTA/10.AC.12-11-2025.SO.pdf"
 pagines: 32
 paraules: 16298

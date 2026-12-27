@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2021/5357ebaf-7a3e-4cf4-a892-1b7384050ea2/Acta%20Ple%20ordinari%2026-07-2021.pdf"
-data: "2021"
+data: "2021-07-26"
 pdf: "https://media.seu-e.cat/acteca/810690004/2021/5357ebaf-7a3e-4cf4-a892-1b7384050ea2/Acta%20Ple%20ordinari%2026-07-2021.pdf"
 pagines: 7
 paraules: 3084

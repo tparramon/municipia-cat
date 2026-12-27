@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2022/07a194d1-9476-4a88-b8d6-738352d067eb/ACTA%20PLE%20EXTRAORDINARI%2009-05-2022.pdf"
-data: "2022"
+data: "2022-05-09"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2022/07a194d1-9476-4a88-b8d6-738352d067eb/ACTA%20PLE%20EXTRAORDINARI%2009-05-2022.pdf"
 pagines: 42
 paraules: 23612

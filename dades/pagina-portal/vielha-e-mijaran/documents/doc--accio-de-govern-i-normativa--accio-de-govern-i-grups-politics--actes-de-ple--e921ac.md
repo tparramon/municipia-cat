@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25243"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524300000/2023/20c46d1a-eaa0-4d63-92f7-d021f218a8f6/ACTA%20DEL%20PLE%202023-0004%20[Acta%20session%20ordinaria%2014-06-2023].pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/2524300000/2023/20c46d1a-eaa0-4d63-92f7-d021f218a8f6/ACTA%20DEL%20PLE%202023-0004%20[Acta%20session%20ordinaria%2014-06-2023].pdf"
 pagines: 2
 paraules: 362

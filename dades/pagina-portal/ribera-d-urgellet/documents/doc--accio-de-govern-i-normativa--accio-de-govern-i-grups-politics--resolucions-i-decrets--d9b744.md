@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 21/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+21+ADJUDICACIO+PARROQUIA+05032025.pdf/d47d3e96-eeda-46ba-8542-18fa71cc3377"
-data: "2025"
+data: "2025-03-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+21+ADJUDICACIO+PARROQUIA+05032025.pdf/d47d3e96-eeda-46ba-8542-18fa71cc3377"
 pagines: 2
 paraules: 356

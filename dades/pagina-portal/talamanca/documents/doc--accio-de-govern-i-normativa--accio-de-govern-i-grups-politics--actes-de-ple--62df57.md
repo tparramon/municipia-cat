@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08277"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827790004/2024/abc6190c-2649-405f-9fc0-ff86112f4a6a/ACTA_PLE_2024_8_Acta%20PLE-12_09_2024-5_20092024.PDF"
-data: "2024"
+data: "2024-09-20"
 pdf: "https://media.seu-e.cat/acteca/827790004/2024/abc6190c-2649-405f-9fc0-ff86112f4a6a/ACTA_PLE_2024_8_Acta%20PLE-12_09_2024-5_20092024.PDF"
 pagines: 9
 paraules: 3548

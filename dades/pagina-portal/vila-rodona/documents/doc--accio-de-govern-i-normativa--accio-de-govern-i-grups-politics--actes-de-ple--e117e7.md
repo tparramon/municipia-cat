@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2011/fefa2cfd-8d4f-49b1-8706-e19e90e9cae3/ACTA%2024-01-11.pdf"
-data: "2024-01-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2011/fefa2cfd-8d4f-49b1-8706-e19e90e9cae3/ACTA%2024-01-11.pdf"
 pagines: 5
 paraules: 1555

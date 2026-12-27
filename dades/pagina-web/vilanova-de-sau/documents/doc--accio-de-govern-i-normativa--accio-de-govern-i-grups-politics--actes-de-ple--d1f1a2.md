@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta sessió 22 de maig de 2023"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/Ple_2023/ACTA_PLE_2023_5_SESSIO_EXTRAORDINARIA_22_DE_MAIG_DE_2023_17052023.PDF"
-data: "2023"
+data: "2023-05-17"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/Ple_2023/ACTA_PLE_2023_5_SESSIO_EXTRAORDINARIA_22_DE_MAIG_DE_2023_17052023.PDF"
 pagines: 6
 paraules: 2453

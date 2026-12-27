@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni Esplai Pífies"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_SUBVENCIO-NOMINATIVA-DIRECTA-2023-ASSOCIACIO-ESPLAI-PIFIES_13122023.pdf"
-data: "2024"
+data: "2023-12-13"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_SUBVENCIO-NOMINATIVA-DIRECTA-2023-ASSOCIACIO-ESPLAI-PIFIES_13122023.pdf"
 pagines: 5
 paraules: 2098

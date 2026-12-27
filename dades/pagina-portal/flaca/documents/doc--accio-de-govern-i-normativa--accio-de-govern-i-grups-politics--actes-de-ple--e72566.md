@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2025/f434450f-7c6c-4039-951b-3cbfa0da3aea/02-PLE%20ORDINARI%2025-03-2025.pdf"
-data: "2025"
+data: "2025-03-25"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2025/f434450f-7c6c-4039-951b-3cbfa0da3aea/02-PLE%20ORDINARI%2025-03-2025.pdf"
 pagines: 27
 paraules: 12294

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 97/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+97+SOL+SUBVENCIO+DEP+EDUCACIO+10082026.pdf/f9843f02-a468-49db-91ef-c653bf43e234"
-data: "2026"
+data: "2026-08-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+97+SOL+SUBVENCIO+DEP+EDUCACIO+10082026.pdf/f9843f02-a468-49db-91ef-c653bf43e234"
 pagines: 2
 paraules: 485

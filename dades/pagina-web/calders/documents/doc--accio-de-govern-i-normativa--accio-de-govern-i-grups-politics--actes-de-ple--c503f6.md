@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta de la Comissió de Govern del dia 11 d'agost de 2020"
 url: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2020/7-acta-cg-11-08-2020-web.pdf"
-data: "2020"
+data: "2020-08-11"
 pdf: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2020/7-acta-cg-11-08-2020-web.pdf"
 pagines: 8
 paraules: 3623

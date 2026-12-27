@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 25 de febrer de 2019 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/02.AC-25-02-2019.SO.pdf"
-data: "2019"
+data: "2019-02-25"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/02.AC-25-02-2019.SO.pdf"
 pagines: 11
 paraules: 3481

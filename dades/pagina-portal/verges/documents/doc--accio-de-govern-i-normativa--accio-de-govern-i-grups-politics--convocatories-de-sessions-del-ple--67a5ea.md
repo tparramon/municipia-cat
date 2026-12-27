@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17211"
 titol: "Convocatòria de Ple de 03 d'agost de 2017"
 url: "http://www.seu-e.cat/documents/2279800/5797008/Convocat%C3%B2ria+Ple+03082017.pdf/c509fe2c-f69e-4e1b-bc47-3e24f136df46"
-data: "2017"
+data: "2017-08-03"
 pdf: "http://www.seu-e.cat/documents/2279800/5797008/Convocat%C3%B2ria+Ple+03082017.pdf/c509fe2c-f69e-4e1b-bc47-3e24f136df46"
 pagines: 1
 paraules: 196

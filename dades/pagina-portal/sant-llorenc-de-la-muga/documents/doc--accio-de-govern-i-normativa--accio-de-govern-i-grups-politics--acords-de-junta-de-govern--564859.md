@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17171"
 titol: "Acta Junta Govern _14-01-2016"
 url: "https://seu-e.cat/documents/1644511/0/Acta+Junta+Govern+_14-01-2016/15f17ea5-af23-43a9-8c3f-0893cf5f7c11"
-data: "2016"
+data: "2016-01-14"
 pdf: "https://seu-e.cat/documents/1644511/0/Acta+Junta+Govern+_14-01-2016/15f17ea5-af23-43a9-8c3f-0893cf5f7c11"
 pagines: 2
 paraules: 611

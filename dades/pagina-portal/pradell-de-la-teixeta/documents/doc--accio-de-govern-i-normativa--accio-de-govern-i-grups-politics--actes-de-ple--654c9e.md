@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311530008/2015/9dab7dd8-996c-4681-a317-12c9f6b87458/7_2015%20ACTA%20EXTRAORDINARI%20CONSTITUCIO%2013062015.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/4311530008/2015/9dab7dd8-996c-4681-a317-12c9f6b87458/7_2015%20ACTA%20EXTRAORDINARI%20CONSTITUCIO%2013062015.pdf"
 pagines: 4
 paraules: 1739

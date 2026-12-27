@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 127/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+127+HERMINIA+CARULLA+1A+OCUPA+MAJOR+2-4+ARFA+05102026.pdf/e26e894c-c919-46dc-9b45-4084229cb919"
-data: "2026"
+data: "2026-10-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+127+HERMINIA+CARULLA+1A+OCUPA+MAJOR+2-4+ARFA+05102026.pdf/e26e894c-c919-46dc-9b45-4084229cb919"
 pagines: 5
 paraules: 1274

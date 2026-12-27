@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 4/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+4+LLIC+OBRES+ADELA+TRAVE+20012025.pdf/682d4421-1101-4f79-bc72-5301a52f0580"
-data: "2025"
+data: "2025-01-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+4+LLIC+OBRES+ADELA+TRAVE+20012025.pdf/682d4421-1101-4f79-bc72-5301a52f0580"
 pagines: 5
 paraules: 1395

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta de ple ordinari del dia 9 de febrer de 2021"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_09022021_SIGNADA.pdf"
-data: "2021"
+data: "2021-02-09"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_09022021_SIGNADA.pdf"
 pagines: 79
 paraules: 37572

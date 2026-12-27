@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08303"
 titol: "Informe estabilitat pressupostaria 2019"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/documents_oficials/endeutament/estabilitat_pressupostaria/101_02_02_02_01_94_2018_8_inf_estabilitat_14112018.pdf"
-data: "2019"
+data: "2018-11-14"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/documents_oficials/endeutament/estabilitat_pressupostaria/101_02_02_02_01_94_2018_8_inf_estabilitat_14112018.pdf"
 pagines: 6
 paraules: 2038

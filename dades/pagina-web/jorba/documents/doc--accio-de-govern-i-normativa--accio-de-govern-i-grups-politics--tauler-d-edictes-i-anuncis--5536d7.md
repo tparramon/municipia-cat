@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Aprovació de la llista definitiva de persones admeses i excloses del procés de selecció mitjançant concurs-oposició lliure d'una plaça d'auxiliar administratiu/iva mitjançant nomenament d'un funcionari/ària interí/na per substitució transitòria del seu titular i constitució d'una borsa de treball per cobrir futures substitucions i vacants; designació dels membres del tribunal de selecció i fixació de la data i hora de realització de les proves"
 url: "https://www.jorba.cat/media/repository/anuncis/2024/ANUNCI_ADM_EXCL_TRIB_PROVES_SELEC_AUX_ADMIN_SUBSTIT_BORSA_21022024.pdf"
-data: "2024"
+data: "2024-02-21"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2024/ANUNCI_ADM_EXCL_TRIB_PROVES_SELEC_AUX_ADMIN_SUBSTIT_BORSA_21022024.pdf"
 pagines: 4
 paraules: 1643

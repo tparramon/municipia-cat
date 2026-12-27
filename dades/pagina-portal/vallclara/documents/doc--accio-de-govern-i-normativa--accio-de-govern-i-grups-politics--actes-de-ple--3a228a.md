@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315890004/2014/d8a0d98e-c7df-477c-9801-5122a2cb169c/1.-%20acta%20ple%20extradin%e0ri%2025-11-14.pdf"
-data: "2025-11-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/4315890004/2014/d8a0d98e-c7df-477c-9801-5122a2cb169c/1.-%20acta%20ple%20extradin%e0ri%2025-11-14.pdf"
 pagines: 13
 paraules: 3833

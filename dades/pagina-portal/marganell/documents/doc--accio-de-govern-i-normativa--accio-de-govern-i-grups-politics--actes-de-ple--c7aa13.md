@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824230008/2020/adb8a0aa-3659-4dd2-b87f-da363f9b21b3/ACTA_PLE_2020_3_SESSIO%20EXTRAORDINARIA%20PLE%20DIA%2023_07_2020_30122020.PDF"
-data: "2020"
+data: "2020-12-30"
 pdf: "https://media.seu-e.cat/acteca/824230008/2020/adb8a0aa-3659-4dd2-b87f-da363f9b21b3/ACTA_PLE_2020_3_SESSIO%20EXTRAORDINARIA%20PLE%20DIA%2023_07_2020_30122020.PDF"
 pagines: 16
 paraules: 6488

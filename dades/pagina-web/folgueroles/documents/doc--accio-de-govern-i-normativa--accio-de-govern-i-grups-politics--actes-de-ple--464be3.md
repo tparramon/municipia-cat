@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Convocatòria Ple ordinari 2 de desembre de 2025"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2025/convoc_ple_02122025.pdf"
-data: "2025"
+data: "2025-12-02"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2025/convoc_ple_02122025.pdf"
 pagines: 2
 paraules: 834

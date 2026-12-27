@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 93/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+93+APROVACIO+PROJECTE+31072023.pdf/0d5f2e8f-031f-4705-a953-51b04918f2f3"
-data: "2023"
+data: "2023-07-31"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+93+APROVACIO+PROJECTE+31072023.pdf/0d5f2e8f-031f-4705-a953-51b04918f2f3"
 pagines: 2
 paraules: 393

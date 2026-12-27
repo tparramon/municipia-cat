@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2022/260f2341-e86e-4dea-ba15-f8d529b13bc4/ACTA%20PLE%20ORDINARI%20%2027-10-2022%20SIGNADA.pdf"
-data: "2022"
+data: "2022-10-27"
 pdf: "https://media.seu-e.cat/acteca/816400000/2022/260f2341-e86e-4dea-ba15-f8d529b13bc4/ACTA%20PLE%20ORDINARI%20%2027-10-2022%20SIGNADA.pdf"
 pagines: 159
 paraules: 85407

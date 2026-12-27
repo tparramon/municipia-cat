@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2016/81eb4512-66af-4d90-8a7f-6e07b69ad1d4/PLE%20EXTRAORDINARI%20MAIG%20SN%2030052016.pdf"
-data: "2016"
+data: "2016-05-30"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2016/81eb4512-66af-4d90-8a7f-6e07b69ad1d4/PLE%20EXTRAORDINARI%20MAIG%20SN%2030052016.pdf"
 pagines: 5
 paraules: 1712

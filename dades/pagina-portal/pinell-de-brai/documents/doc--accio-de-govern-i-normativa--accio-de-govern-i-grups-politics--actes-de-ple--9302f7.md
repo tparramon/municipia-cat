@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2018/3ffe8b2a-c357-4bd8-ac14-ab201b806563/acta%20ple%2027-07-2018.doc"
-data: "2018"
+data: "2018-07-27"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2018/3ffe8b2a-c357-4bd8-ac14-ab201b806563/acta%20ple%2027-07-2018.doc"
 pagines: 1
 paraules: 3715

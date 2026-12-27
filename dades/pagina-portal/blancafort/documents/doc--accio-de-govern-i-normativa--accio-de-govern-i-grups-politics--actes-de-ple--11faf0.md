@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302900000/2023/4d4df884-7b9a-451f-a8ac-86941395b9c8/10-2023%20Acta%20Ple%20ordinari%20de%2028%20de%20setembre%20de%202023.pdf"
-data: "2023"
+data: "2023-10-08"
 pdf: "https://media.seu-e.cat/acteca/4302900000/2023/4d4df884-7b9a-451f-a8ac-86941395b9c8/10-2023%20Acta%20Ple%20ordinari%20de%2028%20de%20setembre%20de%202023.pdf"
 pagines: 35
 paraules: 13795

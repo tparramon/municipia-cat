@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 39/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+39+SEGREGACIO+ALTIMIR+17032023.pdf/259a5694-3d32-4615-83c4-f988e907cb46"
-data: "2023"
+data: "2023-03-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+39+SEGREGACIO+ALTIMIR+17032023.pdf/259a5694-3d32-4615-83c4-f988e907cb46"
 pagines: 2
 paraules: 340

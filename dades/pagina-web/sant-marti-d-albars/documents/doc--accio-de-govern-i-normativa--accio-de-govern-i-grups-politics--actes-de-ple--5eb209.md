@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Acta del Ple del dia 4 de novembre de 2026"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2026/06_2026_04112026/ACTA_PLE_6_2026_ORDINARI_04112026.pdf"
-data: "2026"
+data: "2026-11-04"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2026/06_2026_04112026/ACTA_PLE_6_2026_ORDINARI_04112026.pdf"
 pagines: 8
 paraules: 4220

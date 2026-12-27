@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2013/ee0b9e5a-6f51-44fc-91ed-dad0b013752f/ACTA%2024012013.docx"
-data: "2013"
+data: "2013-01-24"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2013/ee0b9e5a-6f51-44fc-91ed-dad0b013752f/ACTA%2024012013.docx"
 pagines: 1
 paraules: 2196

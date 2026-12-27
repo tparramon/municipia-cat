@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2025/ccd29650-0d13-4c4a-a9a3-91c2f146a867/acta%20novembre%2027-11-2025.pdf"
-data: "2025"
+data: "2025-11-27"
 pdf: "https://media.seu-e.cat/acteca/804250006/2025/ccd29650-0d13-4c4a-a9a3-91c2f146a867/acta%20novembre%2027-11-2025.pdf"
 pagines: 3
 paraules: 660

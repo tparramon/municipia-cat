@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2010/ca330191-fe00-4367-bb1b-d2358567847f/Acta%20definitiva%20ple%20ordinari%2029-9-2010%20acta%20n%fam.doc"
-data: "2010"
+data: "2010-09-29"
 pdf: "https://media.seu-e.cat/acteca/822330008/2010/ca330191-fe00-4367-bb1b-d2358567847f/Acta%20definitiva%20ple%20ordinari%2029-9-2010%20acta%20n%fam.doc"
 pagines: 1
 paraules: 4581

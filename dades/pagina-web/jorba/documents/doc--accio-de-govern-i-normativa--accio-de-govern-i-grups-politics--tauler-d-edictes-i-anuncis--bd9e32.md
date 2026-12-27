@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Projecte d'actuació específica"
 url: "https://www.jorba.cat/media/repository/anuncis/2026/PROJECT_ACTUACIO_ESPECIFICA_OBRES_CENTRE_RECARREGA_VEHICLES_ELECTRICS_03022026.PDF"
-data: "2026"
+data: "2026-02-03"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2026/PROJECT_ACTUACIO_ESPECIFICA_OBRES_CENTRE_RECARREGA_VEHICLES_ELECTRICS_03022026.PDF"
 pagines: 285
 paraules: 84188
@@ -9491,11 +9491,13 @@ $ "
 )*+
 
 
-	
+
+	
 
 ,
 
-	
+
+	
 Òdena
 
 )-
@@ -9554,12 +9556,14 @@ Sant Martí de Tous
 +
 
 
-4
+
+4
 	
 
 
 $
-	
+
+	
 
 "
 )
@@ -9570,7 +9574,8 @@ $
 Igualada
 
 
-	
+
+	
 
 
 )44
@@ -9586,7 +9591,8 @@ Igualada
 
 
 
-	
+
+	
 
 
 el Bruc
@@ -9609,7 +9615,8 @@ el Bruc
 
 
 %
-	
+
+	
 
 
 -
@@ -9630,7 +9637,8 @@ Carme
 
 )
 
-	
+
+	
 
 
 0
@@ -9699,7 +9707,8 @@ Piera
 )
 
 
-%	
+
+%	
 %
 #
 
@@ -9791,11 +9800,13 @@ $
 /
 Sant Maure
 (+.
-!		
+!	
+	
 !
 
 
-
+
+
 
 
 
@@ -10339,7 +10350,8 @@ $
  
 
 
- 
+
+ 
 
 
 !
@@ -10418,7 +10430,8 @@ $
  
 
 
- 
+
+ 
 
 
 # 
@@ -10502,7 +10515,8 @@ $
 
 
 
-'!
+'
+!
 
 -
 
@@ -10559,7 +10573,8 @@ $
 $
 
 
-1
+
+1
  
 
 
@@ -10623,9 +10638,11 @@ $0
 
 /
  %
-4
 
-"
+4
+
+
+"
 Capellades
 '
 
@@ -10675,7 +10692,8 @@ $%
 
 %
 (+
-&
+
+&
 ,
 
 	
@@ -10689,7 +10707,8 @@ $%
 )!
 
 
-(
+
+(
 
 
 	
@@ -10738,7 +10757,8 @@ $
 -*2
 /
 
-	
+
+	
 
 
 "
@@ -10816,7 +10836,8 @@ $
 
 
  
-  
+ 
+ 
 ' 
 
 	
@@ -11037,7 +11058,10 @@ $
 / 
 
 
-	$
+
+	
+
+$
 
 
 .
@@ -11069,7 +11093,8 @@ Espar
 &"	
 
 
--
+
+-
 
 
 .
@@ -11190,7 +11215,8 @@ $
 
 
 
- 
+
+ 
 
 
 
@@ -11210,7 +11236,8 @@ $
 $
 #
 
- 
+
+ 
 
 
 
@@ -11284,7 +11311,8 @@ $
 
 
 
-.
+
+.
 !	
 )
 
@@ -11297,7 +11325,8 @@ $
 
 $
 
-
+
+
 
 !	$
 	
@@ -11400,7 +11429,8 @@ $)
 
 .
 
-(
+
+(
  
 
 
@@ -11510,8 +11540,10 @@ $
 	
 
 
- 
- 
+
+ 
+
+ 
 
 
 	
@@ -11700,7 +11732,8 @@ Canaletes
 	/
 
 
-%
+
+%
 	 
 "
 *
@@ -11755,7 +11788,8 @@ $
 ( 
 
 
-%	
+
+%	
 1
 
 2
@@ -11789,7 +11823,8 @@ Lavit
 (
 
 	
-	
+
+	
 .
 
  
@@ -11805,7 +11840,8 @@ $+
 
 
 #"&
-"	""	
+"	"
+"	
 
 
 (
@@ -11863,7 +11899,8 @@ $
 
 Puigdàlber
 
-	
+
+	
 (
 3"
 	"
@@ -11922,7 +11959,8 @@ $%
 
 "
 
-"
+
+"
 #!
 .
 
@@ -11977,7 +12015,8 @@ Torrelles
 $ 
 ( 
 
- %
+
+ %
 
  ,"
 
@@ -12029,7 +12068,8 @@ de Font-rubí
 
 
 1
-'"
+
+'"
 
 
 /0"
@@ -12042,7 +12082,8 @@ de Font-rubí
 
 ',
 (
-&
+
+&
 
 
 )
@@ -12063,7 +12104,8 @@ de Font-rubí
 
 
 % 0
- %
+
+ %
 "
 
 Sant Joan
@@ -12258,7 +12300,8 @@ de Mediona
  
 
 
-  
+
+  
 
 
 
@@ -12287,7 +12330,8 @@ de Mediona
 /
 
 
- 
+
+ 
 
 
 $
@@ -12300,7 +12344,8 @@ $
 
 
 
- 
+
+ 
 
 
 &
@@ -12309,7 +12354,8 @@ $
  
 
 
- 
+
+ 
 
 
 
@@ -12470,7 +12516,8 @@ $
 
 
 #
-6
+
+6
 
 #
 
@@ -12482,7 +12529,9 @@ $
 
 
 
-		
+
+	
+	
 
 
 !
@@ -12492,7 +12541,8 @@ $
  %
 
 
-$
+
+$
 
 	
 
@@ -12509,7 +12559,8 @@ $
 
 
 
-
+
+
 
 #
 	
@@ -12527,10 +12578,12 @@ $
 
 
 
-(
+
+(
 7
 
-(
+
+(
 
 
 )
@@ -12571,7 +12624,8 @@ $
  
 
 
- 
+
+ 
 
 
 
@@ -12614,7 +12668,8 @@ $ %
 )
 	
 	
-'
+
+'
 "37
 )
 
@@ -12696,7 +12751,8 @@ $
 
 	)
 	
-'"
+
+'"
 ("
 "
 
@@ -12788,7 +12844,8 @@ d'Hortons
 
 	
 
-		
+	
+	
 
 
 	
@@ -12939,7 +12996,9 @@ DE TRANSFORMACIÓ (CT.02) - TESLA SPAIN S.L.U.
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 15 de gener de 2025
-
+
+
+
 N
 Ramon Rosselló González
 Col·legiat núm: 12.882 C.E.T.I.T.
@@ -13038,7 +13097,9 @@ DE TRANSFORMACIÓ (CT.02) - TESLA SPAIN S.L.U.
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 15 de gener de 2025
-
+
+
+
 	
 
 N
@@ -13125,7 +13186,9 @@ DE TRANSFORMACIÓ (CT.02) - TESLA SPAIN S.L.U.
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 15 de gener de 2025
-
+
+
+
 Firmado digitalmente 
 por ROSELLO 
 GONZALEZ RAMON - 
@@ -13215,7 +13278,9 @@ DE TRANSFORMACIÓ (CT.02) - TESLA SPAIN S.L.U.
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 15 de gener de 2025
-
+
+
+
 
 <!-- pàgina 190 -->
 
@@ -13243,7 +13308,9 @@ DE TRANSFORMACIÓ (CT.02) - TESLA SPAIN S.L.U.
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 15 de gener de 2025
-
+
+
+
 
 
 CRTA N-II
@@ -13320,7 +13387,9 @@ DE TRANSFORMACIÓ (CT.02) - TESLA SPAIN S.L.U.
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 15 de gener de 2025
-
+
+
+
 
 1
 8019
@@ -13355,11 +13424,13 @@ ASSERR TECHNICAL SERVICES S.L.
  !"	Nom arxiu: 65_CM_ESQ_TESLA.dwg
 	
 
-	
 
 	
 
-	
+	
+
+
+	
 
 INSTAL·LACIÓ
 CLIENT
@@ -13389,7 +13460,11 @@ TRANSFORMADOR
 %&'(#&(&()*'
 7
 &	'()
-*(	+,*(	+
+*(
+	
++,*(
+	
++
 8
 10
 
@@ -13409,7 +13484,11 @@ TRANSFORMADOR
 TRANSFORMADOR
 %&'(#&(&()*'
 &	'()
-*(	+,*(	+
+*(
+	
++,*(
+	
++
 8
 10
 
@@ -13454,11 +13533,14 @@ CEL.LES DE LÍNIA DE 630A ORMAZABAL SF6 CGM.3-L  (o similar).
 12
 	
 
-	
 
 	
-		
-		
+
+	
+	
+	
+
+		
 
 <!-- pàgina 192 -->
 
@@ -13592,7 +13674,9 @@ DE TRANSFORMACIÓ (CT.02) - TESLA SPAIN S.L.U.
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 15 de gener de 2025
-
+
+
+
 430
 430
 1520
@@ -13732,7 +13816,9 @@ DE TRANSFORMACIÓ (CT.02) - TESLA SPAIN S.L.U.
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 15 de gener de 2025
-
+
+
+
 
 <!-- pàgina 194 -->
 
@@ -13764,7 +13850,8 @@ SUMINISTRADORA
 	
 COMPTADOR
 11
-
+
+
  !"#
 8
 	
@@ -13775,8 +13862,10 @@ CLIENT
 ACCÉS
 TRAFO
 	
-		
-		
+	
+	
+
+		
 PLANTA
 SECCIÓ
 9
@@ -13814,7 +13903,8 @@ DE TRANSFORMACIÓ (CT.02) - TESLA SPAIN S.L.U.
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 15 de gener de 2025
-$.*..0-(
+$.*..0-
+(
 3
 7
 5
@@ -13868,7 +13958,8 @@ SECCIÓ
 	
 
 
- !"
+
+ !"
 4
 5
 7
@@ -13886,8 +13977,10 @@ TRAFO
 ACCÉS
 CLIENT
 	
-		
-		
+	
+	
+
+		
 LLEGENDA CENTRE DE SECCIONAMENT I CENETRE DE MESURA:
 1.
 CEL.LA DE PROTECCIÓ 630A AMB FUSIBLES (6,30A), ORMAZABAL CGM.3-P GAMMA ENEL AMB 
@@ -13923,10 +14016,13 @@ DISPOSICIÓ ELÈCTRICA
 1
 1/40
 Enginyeria i Assessoria Energètica
-%&'
-&()'
+
+%&'
+&()
+'
   '
-*+,""'
+
+*+,""'
 
 
 -, '
@@ -13938,7 +14034,8 @@ DE TRANSFORMACIÓ (CT.02) - TESLA SPAIN S.L.U.
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 15 de gener de 2025
-*)"*. !"'
+
+*)"*. !"'
 5 13
 12
 A CM-01
@@ -13952,13 +14049,16 @@ C.M. NOU
 
 
 CONNEXIÓ A TERRA DE PROTECCIÓ
-
+
+
 	
 
 
 CONNEXIÓ A TERRA DE SERVEI
-
-
+
+
+
+
 DETALL DE LA PICA
 
 	
@@ -13966,13 +14066,16 @@ DETALL DE LA PICA
 
 	
 
-	
-		
+
+	
+	
+	
 
 
 
 		
-			
+
+			
 
 		
 	 
@@ -13999,7 +14102,9 @@ DE TRANSFORMACIÓ (CT.02) - TESLA SPAIN S.L.U.
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 15 de gener de 2025
-
+
+
+
 	!"#	$%	 
 	!"#	$%	 
 $%	 	 
@@ -14037,26 +14142,33 @@ DE TRANSFORMACIÓ (CT.02) - TESLA SPAIN S.L.U.
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 15 de gener de 2025
-
+
+
+
 N
 	
 
 
 CONNEXIÓ A TERRA DE PROTECCIÓ
-
+
+
 	
 
 
 CONNEXIÓ A TERRA DE SERVEI
-
+
+
 	
 
-
 
 
-
+
+
+
+
 	
-
+
+
 DETALL DE LA PICA
 
 
@@ -19234,11 +19346,13 @@ $ "
 )*+
 
 
-	
+
+	
 
 ,
 
-	
+
+	
 Òdena
 
 )-
@@ -19297,12 +19411,14 @@ Sant Martí de Tous
 +
 
 
-4
+
+4
 	
 
 
 $
-	
+
+	
 
 "
 )
@@ -19313,7 +19429,8 @@ $
 Igualada
 
 
-	
+
+	
 
 
 )44
@@ -19329,7 +19446,8 @@ Igualada
 
 
 
-	
+
+	
 
 
 el Bruc
@@ -19352,7 +19470,8 @@ el Bruc
 
 
 %
-	
+
+	
 
 
 -
@@ -19373,7 +19492,8 @@ Carme
 
 )
 
-	
+
+	
 
 
 0
@@ -19442,7 +19562,8 @@ Piera
 )
 
 
-%	
+
+%	
 %
 #
 
@@ -19534,11 +19655,13 @@ $
 /
 Sant Maure
 (+.
-!		
+!	
+	
 !
 
 
-
+
+
 
 
 
@@ -20082,7 +20205,8 @@ $
  
 
 
- 
+
+ 
 
 
 !
@@ -20161,7 +20285,8 @@ $
  
 
 
- 
+
+ 
 
 
 # 
@@ -20245,7 +20370,8 @@ $
 
 
 
-'!
+'
+!
 
 -
 
@@ -20302,7 +20428,8 @@ $
 $
 
 
-1
+
+1
  
 
 
@@ -20366,9 +20493,11 @@ $0
 
 /
  %
-4
 
-"
+4
+
+
+"
 Capellades
 '
 
@@ -20418,7 +20547,8 @@ $%
 
 %
 (+
-&
+
+&
 ,
 
 	
@@ -20432,7 +20562,8 @@ $%
 )!
 
 
-(
+
+(
 
 
 	
@@ -20481,7 +20612,8 @@ $
 -*2
 /
 
-	
+
+	
 
 
 "
@@ -20559,7 +20691,8 @@ $
 
 
  
-  
+ 
+ 
 ' 
 
 	
@@ -20780,7 +20913,10 @@ $
 / 
 
 
-	$
+
+	
+
+$
 
 
 .
@@ -20812,7 +20948,8 @@ Espar
 &"	
 
 
--
+
+-
 
 
 .
@@ -20933,7 +21070,8 @@ $
 
 
 
- 
+
+ 
 
 
 
@@ -20953,7 +21091,8 @@ $
 $
 #
 
- 
+
+ 
 
 
 
@@ -21027,7 +21166,8 @@ $
 
 
 
-.
+
+.
 !	
 )
 
@@ -21040,7 +21180,8 @@ $
 
 $
 
-
+
+
 
 !	$
 	
@@ -21143,7 +21284,8 @@ $)
 
 .
 
-(
+
+(
  
 
 
@@ -21253,8 +21395,10 @@ $
 	
 
 
- 
- 
+
+ 
+
+ 
 
 
 	
@@ -21443,7 +21587,8 @@ Canaletes
 	/
 
 
-%
+
+%
 	 
 "
 *
@@ -21498,7 +21643,8 @@ $
 ( 
 
 
-%	
+
+%	
 1
 
 2
@@ -21532,7 +21678,8 @@ Lavit
 (
 
 	
-	
+
+	
 .
 
  
@@ -21548,7 +21695,8 @@ $+
 
 
 #"&
-"	""	
+"	"
+"	
 
 
 (
@@ -21606,7 +21754,8 @@ $
 
 Puigdàlber
 
-	
+
+	
 (
 3"
 	"
@@ -21665,7 +21814,8 @@ $%
 
 "
 
-"
+
+"
 #!
 .
 
@@ -21720,7 +21870,8 @@ Torrelles
 $ 
 ( 
 
- %
+
+ %
 
  ,"
 
@@ -21772,7 +21923,8 @@ de Font-rubí
 
 
 1
-'"
+
+'"
 
 
 /0"
@@ -21785,7 +21937,8 @@ de Font-rubí
 
 ',
 (
-&
+
+&
 
 
 )
@@ -21806,7 +21959,8 @@ de Font-rubí
 
 
 % 0
- %
+
+ %
 "
 
 Sant Joan
@@ -22001,7 +22155,8 @@ de Mediona
  
 
 
-  
+
+  
 
 
 
@@ -22030,7 +22185,8 @@ de Mediona
 /
 
 
- 
+
+ 
 
 
 $
@@ -22043,7 +22199,8 @@ $
 
 
 
- 
+
+ 
 
 
 &
@@ -22052,7 +22209,8 @@ $
  
 
 
- 
+
+ 
 
 
 
@@ -22212,7 +22370,8 @@ $
 
 
 #
-6
+
+6
 
 #
 
@@ -22224,7 +22383,9 @@ $
 
 
 
-		
+
+	
+	
 
 
 !
@@ -22234,7 +22395,8 @@ $
  %
 
 
-$
+
+$
 
 	
 
@@ -22251,7 +22413,8 @@ $
 
 
 
-
+
+
 
 #
 	
@@ -22269,10 +22432,12 @@ $
 
 
 
-(
+
+(
 7
 
-(
+
+(
 
 
 )
@@ -22313,7 +22478,8 @@ $
  
 
 
- 
+
+ 
 
 
 
@@ -22356,7 +22522,8 @@ $ %
 )
 	
 	
-'
+
+'
 "37
 )
 
@@ -22438,7 +22605,8 @@ $
 
 	)
 	
-'"
+
+'"
 ("
 "
 
@@ -22530,7 +22698,8 @@ d'Hortons
 
 	
 
-		
+	
+	
 
 
 	
@@ -22681,7 +22850,9 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 N
 Ramon Rosselló González
 Col·legiat núm: 12.882 C.E.T.I.T.
@@ -22774,7 +22945,9 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 	
 
 N
@@ -22829,7 +23002,9 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 
 <!-- pàgina 267 -->
 
@@ -22882,7 +23057,9 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 
 <!-- pàgina 268 -->
 
@@ -22894,7 +23071,8 @@ FINS A 36KV, PFU-7
 		
 
 		
-
+
+
 C.T.66473
 	
 
@@ -22923,12 +23101,15 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 	
 
 LLEGENDA
 
-		
+	
+	
 
 
 		
@@ -22998,12 +23179,15 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 	
 
 LLEGENDA
 
-		
+	
+	
 
 08
 
@@ -23018,7 +23202,8 @@ FINS A 36KV, PFU-7
 		
 
 		
-
+
+
 C.T.66473
 	
 
@@ -23046,12 +23231,15 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 	
 
 LLEGENDA
 
-		
+	
+	
 
 
 		
@@ -23138,7 +23326,9 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 05
 
 
@@ -23162,7 +23352,8 @@ CT-01
 
 LLEGENDA
 
-		
+	
+	
 
 PR-2.2
 PR-2.3
@@ -23237,7 +23428,9 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 $
 %
 &
@@ -23253,7 +23446,8 @@ $
 %./0
 +
 1+
-1++"&
+
+1++"&
 2
 +
 "3454)%
@@ -23278,7 +23472,8 @@ $
 %./0
 +
 1+
-1++"&
+
+1++"&
 2
 +
 '454)%
@@ -23303,7 +23498,8 @@ $
 %./0
 +
 1+
-1++"&
+
+1++"&
 2
 +
 -454)%
@@ -23326,7 +23522,8 @@ $
 %./0
 +
 1+
-1++"&
+
+1++"&
 2
 +
 37454)%
@@ -23349,7 +23546,8 @@ $
 %./0
 +
 1+
-1++"&
+
+1++"&
 2
 +
 ;3(454)%
@@ -23440,7 +23638,9 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 
 <!-- pàgina 274 -->
 
@@ -23466,7 +23666,9 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 
 <!-- pàgina 275 -->
 
@@ -23492,7 +23694,9 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 
 <!-- pàgina 276 -->
 
@@ -23519,7 +23723,9 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 Cable comunicacions
 Cable comunicacions
 Cable comunicacions
@@ -23652,7 +23858,9 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 Cable comunicacions
 Cable comunicacions
 Cable comunicacions
@@ -23784,7 +23992,9 @@ Carretera A-2 P.K.543 - Poligon 4 Parcel·la 99 i 95
 T.M. DE JORBA
 ASSERR TECHNICAL SERVICES S.L.
 22 de gener de 2025
-
+
+
+
 
 	
 

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2014/2c8a5c66-8ab2-4504-a5ba-15d16373bcde/ACTA%2001%20ORD%2029-01-2014.pdf"
-data: "2014"
+data: "2014-01-29"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2014/2c8a5c66-8ab2-4504-a5ba-15d16373bcde/ACTA%2001%20ORD%2029-01-2014.pdf"
 pagines: 11
 paraules: 4329

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2017/978c15da-d45d-4a2b-8057-5d1bfbdd1840/07-ACTA%2024-07-17.pdf"
-data: "2024-07-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/825360009/2017/978c15da-d45d-4a2b-8057-5d1bfbdd1840/07-ACTA%2024-07-17.pdf"
 pagines: 4
 paraules: 1000

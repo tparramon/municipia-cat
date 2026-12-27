@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 117/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+117+LLIC+OBRES+JOAN+GUITART+09092022.pdf/74294fc5-f4ad-4b0e-8eaf-8d31ca0a83f0"
-data: "2022"
+data: "2022-09-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+117+LLIC+OBRES+JOAN+GUITART+09092022.pdf/74294fc5-f4ad-4b0e-8eaf-8d31ca0a83f0"
 pagines: 2
 paraules: 566

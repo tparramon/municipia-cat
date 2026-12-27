@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[25.04.2012] Acta Ple Ordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2012/7da71b5f-9fb6-4dad-a808-d55147bc8bcc/4.-%2025-04-2012ord.pdf"
-data: "2012"
+data: "2012-04-25"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2012/7da71b5f-9fb6-4dad-a808-d55147bc8bcc/4.-%2025-04-2012ord.pdf"
 pagines: 5
 paraules: 1443

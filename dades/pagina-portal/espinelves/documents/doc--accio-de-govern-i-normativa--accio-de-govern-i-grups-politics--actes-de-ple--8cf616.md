@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2023/70b44e8f-327f-459a-92a2-7a12162f63bd/ACTA%20PLE%20EXTRAORDINARI%20%205_2023%2005072023.pdf"
-data: "2023"
+data: "2023-07-05"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2023/70b44e8f-327f-459a-92a2-7a12162f63bd/ACTA%20PLE%20EXTRAORDINARI%20%205_2023%2005072023.pdf"
 pagines: 6
 paraules: 2213

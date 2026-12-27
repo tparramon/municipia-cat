@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2021/19d17d28-68b8-4cde-8053-c327aca7496e/PLE_11112021.pdf"
-data: "2021"
+data: "2021-11-11"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2021/19d17d28-68b8-4cde-8053-c327aca7496e/PLE_11112021.pdf"
 pagines: 24
 paraules: 8356

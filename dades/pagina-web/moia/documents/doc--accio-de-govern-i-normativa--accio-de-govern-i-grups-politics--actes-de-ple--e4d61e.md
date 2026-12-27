@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "Número 3"
 url: "http://www.moia.cat/web/wp-content/uploads/2021/01/20200413_2020-02-19-Esborrany-Acta-Ple-sessió-Ordinària.pdf"
-data: "2021"
+data: "2020-02-19"
 pdf: "http://www.moia.cat/web/wp-content/uploads/2021/01/20200413_2020-02-19-Esborrany-Acta-Ple-sessió-Ordinària.pdf"
 pagines: 111
 paraules: 46273

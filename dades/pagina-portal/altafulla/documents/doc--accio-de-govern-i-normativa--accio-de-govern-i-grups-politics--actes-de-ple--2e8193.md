@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301200000/2026/65e90c5e-7af5-4fd9-a50e-edbaadaef3e3/Acta%20Ple%2023-02-2026.pdf"
-data: "2026"
+data: "2026-02-23"
 pdf: "https://media.seu-e.cat/acteca/4301200000/2026/65e90c5e-7af5-4fd9-a50e-edbaadaef3e3/Acta%20Ple%2023-02-2026.pdf"
 pagines: 19
 paraules: 9313

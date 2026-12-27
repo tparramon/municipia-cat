@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43097"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309760009/2016/6be4c80b-e4cd-4a8b-af85-90bee0528f6a/03.-%20%20Acta%20Ple%2025-04-16-extra.pdf"
-data: "2025-04-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/4309760009/2016/6be4c80b-e4cd-4a8b-af85-90bee0528f6a/03.-%20%20Acta%20Ple%2025-04-16-extra.pdf"
 pagines: 24
 paraules: 9140

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08290"
 titol: "Ordenança reguladora de patrocini, donacions i mecenatge"
 url: "https://www.ullastrell.cat/media/repository/documents_oficials/ordenances_reguladores/20240801_Uns_altres_Exp_519-2024_Anunci_BOP_Bcn_01-08-2024.pdf"
-data: "2024"
+data: "2024-08-01"
 pdf: "https://www.ullastrell.cat/media/repository/documents_oficials/ordenances_reguladores/20240801_Uns_altres_Exp_519-2024_Anunci_BOP_Bcn_01-08-2024.pdf"
 pagines: 24
 paraules: 8018

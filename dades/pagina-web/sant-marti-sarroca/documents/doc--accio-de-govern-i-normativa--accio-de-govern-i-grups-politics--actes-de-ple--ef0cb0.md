@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08227"
 titol: "Llegir l'ordre del dia."
 url: "https://www.santmartisarroca.cat/media/repository/2026/documents/ordre_dia_Ple_2026-10-29.pdf"
-data: "2026"
+data: "2026-10-29"
 pdf: "https://www.santmartisarroca.cat/media/repository/2026/documents/ordre_dia_Ple_2026-10-29.pdf"
 pagines: 1
 paraules: 283

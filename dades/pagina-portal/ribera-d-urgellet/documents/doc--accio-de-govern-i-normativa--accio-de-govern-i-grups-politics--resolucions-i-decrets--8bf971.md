@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 87/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+87+LLIC+OBRES+JUAN+CARLOS+DONAIRE+30062022.pdf/6f79e865-bc0d-4569-a192-2accde931c05"
-data: "2022"
+data: "2022-06-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+87+LLIC+OBRES+JUAN+CARLOS+DONAIRE+30062022.pdf/6f79e865-bc0d-4569-a192-2accde931c05"
 pagines: 2
 paraules: 566

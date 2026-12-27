@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704120002/2014/ecdfa29d-76cd-49d2-9065-0239ef8f9ca2/02.%20PLE%20EXTRAORDINARI%2010-03-14.PDF"
-data: "2010-03-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/1704120002/2014/ecdfa29d-76cd-49d2-9065-0239ef8f9ca2/02.%20PLE%20EXTRAORDINARI%2010-03-14.PDF"
 pagines: 6
 paraules: 2318

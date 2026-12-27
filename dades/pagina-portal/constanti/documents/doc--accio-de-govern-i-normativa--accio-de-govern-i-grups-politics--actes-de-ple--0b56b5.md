@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2022/4c482ac9-cd92-447f-842c-9b653ec64b8e/ACTA%20AP%2006-22%20-%2001-12-22.pdf"
-data: "2001-12-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2022/4c482ac9-cd92-447f-842c-9b653ec64b8e/ACTA%20AP%2006-22%20-%2001-12-22.pdf"
 pagines: 35
 paraules: 15449

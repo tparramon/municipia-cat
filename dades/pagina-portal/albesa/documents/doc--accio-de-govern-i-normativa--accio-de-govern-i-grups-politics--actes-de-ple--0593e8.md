@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2015/82d64662-40b7-43d8-8024-10a7e0665ea5/16.ACTA%20DEL%20PLE%20DE%2004-12-2015.doc"
-data: "2015"
+data: "2015-12-04"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2015/82d64662-40b7-43d8-8024-10a7e0665ea5/16.ACTA%20DEL%20PLE%20DE%2004-12-2015.doc"
 pagines: 1
 paraules: 2723

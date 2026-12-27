@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08162"
 titol: "DEC_ALC_2022_473_APROVACIÓ LIQUIDACIÓ PRESSUPOST EXERCICI 2021_09092022"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/DEC_ALC_2022_473_APROVACIO-LIQUIDACIO-PRESSUPOST-EXERCICI-2021_09092022.pdf"
-data: "2023"
+data: "2022-09-09"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/DEC_ALC_2022_473_APROVACIO-LIQUIDACIO-PRESSUPOST-EXERCICI-2021_09092022.pdf"
 pagines: 3
 paraules: 1724

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 4 de març de 2024"
 url: "https://www.ametlla.cat/media/repository/jgl/2024/MARc/ACORDS_APROVATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_DATA_4-3-2024.pdf"
-data: "2024"
+data: "2024-03-04"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2024/MARc/ACORDS_APROVATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_DATA_4-3-2024.pdf"
 pagines: 1
 paraules: 463

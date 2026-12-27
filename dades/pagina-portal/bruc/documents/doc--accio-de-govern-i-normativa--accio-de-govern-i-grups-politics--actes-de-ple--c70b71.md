@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2020/651c309f-b253-4473-9c95-6eca060e7d1a/Acta%20sessi%f3%20ordin%e0ria%2016092020v%20309102020_rvBO.pdf"
-data: "2020"
+data: "2020-09-16"
 pdf: "https://media.seu-e.cat/acteca/802530008/2020/651c309f-b253-4473-9c95-6eca060e7d1a/Acta%20sessi%f3%20ordin%e0ria%2016092020v%20309102020_rvBO.pdf"
 pagines: 32
 paraules: 15790

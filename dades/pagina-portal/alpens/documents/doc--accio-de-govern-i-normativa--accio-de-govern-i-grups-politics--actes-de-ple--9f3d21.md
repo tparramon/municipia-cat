@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800440003/2021/9735b94b-9584-4278-a4fb-77a56ed6a384/ACTA_PLE_07-2021_16-12-2021_definitiva.pdf"
-data: "2021"
+data: "2021-12-16"
 pdf: "https://media.seu-e.cat/acteca/800440003/2021/9735b94b-9584-4278-a4fb-77a56ed6a384/ACTA_PLE_07-2021_16-12-2021_definitiva.pdf"
 pagines: 21
 paraules: 10471

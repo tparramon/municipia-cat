@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2019/a178cc76-a03e-46b6-895d-cb137f564a74/8.%20Acta%20ple%20del%20cartip%e0s%20-%2027-06-2019.pdf"
-data: "2019"
+data: "2019-06-27"
 pdf: "https://media.seu-e.cat/acteca/803120002/2019/a178cc76-a03e-46b6-895d-cb137f564a74/8.%20Acta%20ple%20del%20cartip%e0s%20-%2027-06-2019.pdf"
 pagines: 19
 paraules: 7580

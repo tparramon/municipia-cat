@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 111/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+111+LLIC+OBRES+EDISTRIBUCION+14092026.pdf/58b6ec7d-bb81-4833-b86b-30fa6e97d292"
-data: "2026"
+data: "2026-09-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+111+LLIC+OBRES+EDISTRIBUCION+14092026.pdf/58b6ec7d-bb81-4833-b86b-30fa6e97d292"
 pagines: 5
 paraules: 1450

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309600000/2022/2cb03b80-95ab-4f77-b6f0-179ffd8a915e/02122022_Ple%20ordinari.pdf"
-data: "2022"
+data: "2022-12-02"
 pdf: "https://media.seu-e.cat/acteca/4309600000/2022/2cb03b80-95ab-4f77-b6f0-179ffd8a915e/02122022_Ple%20ordinari.pdf"
 pagines: 35
 paraules: 16068

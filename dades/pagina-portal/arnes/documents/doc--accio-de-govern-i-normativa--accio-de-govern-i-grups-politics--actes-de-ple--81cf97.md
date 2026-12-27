@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301890004/2022/8d2069d8-c411-46da-a1f7-d61f43cd7fa9/acta%20ple%2018-05-2022.pdf"
-data: "2022"
+data: "2022-05-18"
 pdf: "https://media.seu-e.cat/acteca/4301890004/2022/8d2069d8-c411-46da-a1f7-d61f43cd7fa9/acta%20ple%2018-05-2022.pdf"
 pagines: 27
 paraules: 5563

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2019/05144bb7-12ff-4a59-a112-a2fe221bea16/2.ACTA%2026-03-2019%20ordinaria.pdf"
-data: "2019"
+data: "2019-03-26"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2019/05144bb7-12ff-4a59-a112-a2fe221bea16/2.ACTA%2026-03-2019%20ordinaria.pdf"
 pagines: 6
 paraules: 373

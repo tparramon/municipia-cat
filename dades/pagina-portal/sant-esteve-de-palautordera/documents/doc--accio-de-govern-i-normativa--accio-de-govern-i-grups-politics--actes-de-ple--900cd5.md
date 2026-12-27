@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2021/7a778cbb-a521-4e24-b886-dc5219a34eee/Acta%20sessi%f3%20extraordin%e0ria%20Ple%2024-3-2021.pdf"
-data: "2021"
+data: "2021-03-24"
 pdf: "https://media.seu-e.cat/acteca/820740003/2021/7a778cbb-a521-4e24-b886-dc5219a34eee/Acta%20sessi%f3%20extraordin%e0ria%20Ple%2024-3-2021.pdf"
 pagines: 15
 paraules: 5642

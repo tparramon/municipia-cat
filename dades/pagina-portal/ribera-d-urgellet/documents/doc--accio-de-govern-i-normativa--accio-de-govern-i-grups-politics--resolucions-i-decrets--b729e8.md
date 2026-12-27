@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 39/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+39+ADJUDICACIO+A+CASSA+30042025.pdf/56a3e674-a160-4076-b1c0-442ea6bd5473"
-data: "2025"
+data: "2025-04-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+39+ADJUDICACIO+A+CASSA+30042025.pdf/56a3e674-a160-4076-b1c0-442ea6bd5473"
 pagines: 2
 paraules: 361

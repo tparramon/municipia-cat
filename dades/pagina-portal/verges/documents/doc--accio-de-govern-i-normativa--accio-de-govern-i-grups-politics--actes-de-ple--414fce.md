@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17211"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721160009/2022/59ad9bf1-7657-4827-ac0c-0ca7446ad5e6/PO%2029092022%20-%205.pdf"
-data: "2022"
+data: "2022-09-29"
 pdf: "https://media.seu-e.cat/acteca/1721160009/2022/59ad9bf1-7657-4827-ac0c-0ca7446ad5e6/PO%2029092022%20-%205.pdf"
 pagines: 9
 paraules: 3086

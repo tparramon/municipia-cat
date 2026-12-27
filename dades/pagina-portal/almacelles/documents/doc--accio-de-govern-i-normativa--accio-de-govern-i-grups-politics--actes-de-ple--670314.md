@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25019"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501940003/2021/e2b25623-813c-4ba8-9262-f9f518294e8f/Certificat%20presa%20possessi%f3%20alcaldia%20Ple%2024-11-2021.pdf"
-data: "2021"
+data: "2021-11-24"
 pdf: "https://media.seu-e.cat/acteca/2501940003/2021/e2b25623-813c-4ba8-9262-f9f518294e8f/Certificat%20presa%20possessi%f3%20alcaldia%20Ple%2024-11-2021.pdf"
 pagines: 2
 paraules: 359

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2010/bb408438-c382-42a9-8eb3-ac3be6662b73/1213.03.014%20Ple%2015-12-2010%20per%20EACAT.pdf"
-data: "2010"
+data: "2010-12-15"
 pdf: "https://media.seu-e.cat/acteca/821350006/2010/bb408438-c382-42a9-8eb3-ac3be6662b73/1213.03.014%20Ple%2015-12-2010%20per%20EACAT.pdf"
 pagines: 21
 paraules: 9681

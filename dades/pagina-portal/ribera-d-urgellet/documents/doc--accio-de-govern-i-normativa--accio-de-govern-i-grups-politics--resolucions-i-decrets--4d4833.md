@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 82/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+82+MONICA+SANCHEZ+05072021.pdf/7805161e-545b-48a2-b34f-93d0dc8e8bfd"
-data: "2021"
+data: "2021-07-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+82+MONICA+SANCHEZ+05072021.pdf/7805161e-545b-48a2-b34f-93d0dc8e8bfd"
 pagines: 2
 paraules: 562

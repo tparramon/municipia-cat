@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "Acta Ple Ordinari de 30 de Setembre de 2025"
 url: "https://www.sentiu.cat/ajuntament/actes-de-plens/7-acta-ple-ordinari-30092025.pdf/view"
-data: "2025"
+data: "2025-09-30"
 pdf: "https://www.sentiu.cat/ajuntament/actes-de-plens/7-acta-ple-ordinari-30092025.pdf/view"
 pagines: 7
 paraules: 872

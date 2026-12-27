@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 44/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+44+ADAMO+20032023.pdf/2e7d0905-97f3-41c0-90be-6d8be568cd68"
-data: "2023"
+data: "2023-03-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+44+ADAMO+20032023.pdf/2e7d0905-97f3-41c0-90be-6d8be568cd68"
 pagines: 2
 paraules: 558

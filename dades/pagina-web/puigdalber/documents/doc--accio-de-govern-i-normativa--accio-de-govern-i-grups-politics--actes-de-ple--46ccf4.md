@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08174"
 titol: "Acta 03-18 de 30 de juliol de 2018"
 url: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2018/1-aple-03-18-30072018-_2.pdf"
-data: "2018"
+data: "2018-07-30"
 pdf: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2018/1-aple-03-18-30072018-_2.pdf"
 pagines: 6
 paraules: 2272

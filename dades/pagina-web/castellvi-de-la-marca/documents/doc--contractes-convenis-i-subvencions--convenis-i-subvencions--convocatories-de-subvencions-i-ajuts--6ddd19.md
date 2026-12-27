@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "08065"
 titol: "APROVACIÓ BASES DE LES SUBVENCIONS A ENTITATS I ASSOCIACIONS SENSE ÀNIM DE LUCRE DE CAIRE ESPORTIU DE L'EXERCICI 2026"
 url: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/subvencions_i_ajuts/2026/ENTITATS_ESPORTIVES/ANUNCI_PUBLICACIO_BOPB_16032026_16032026.pdf"
-data: "2026"
+data: "2026-03-16"
 pdf: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/subvencions_i_ajuts/2026/ENTITATS_ESPORTIVES/ANUNCI_PUBLICACIO_BOPB_16032026_16032026.pdf"
 pagines: 26
 paraules: 5671

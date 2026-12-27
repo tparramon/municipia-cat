@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni CEM Cal Maristany"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_AULA-DE-MUSICA-CAL-FIGUERES-2023_SIGNAT-PER-TOTS_19092023.pdf"
-data: "2024"
+data: "2023-09-19"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_AULA-DE-MUSICA-CAL-FIGUERES-2023_SIGNAT-PER-TOTS_19092023.pdf"
 pagines: 6
 paraules: 2734

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2011/cd9ecdd4-7328-4292-8386-7e1fd0f2bfa1/PLEEXTRAOR11062011.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2011/cd9ecdd4-7328-4292-8386-7e1fd0f2bfa1/PLEEXTRAOR11062011.pdf"
 pagines: 2
 paraules: 935

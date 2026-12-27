@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Acta de la Sessió Ordinària (25 de novembre de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/acta-po-25-11-2019-1197536.pdf"
-data: "2019"
+data: "2019-11-25"
 pdf: "https://docs.hoobaweb.com/2063/acta-po-25-11-2019-1197536.pdf"
 pagines: 23
 paraules: 9940

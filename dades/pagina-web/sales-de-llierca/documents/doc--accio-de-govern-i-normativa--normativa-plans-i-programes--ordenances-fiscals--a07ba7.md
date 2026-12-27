@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17154"
 titol: "Ordenança reguladora definitiva de l’impost sobre béns i immobles (2015)"
 url: "https://salesdellierca.cat/media/sites/191/BOP-245-22-12-2015.pdf"
-data: "2015"
+data: "2015-12-22"
 pdf: "https://salesdellierca.cat/media/sites/191/BOP-245-22-12-2015.pdf"
 pagines: 3
 paraules: 1859

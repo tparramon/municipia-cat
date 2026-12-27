@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 130/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+130+LLIC+OBRES+MANEL+GARCIA+04102021.pdf/98b9879f-85a2-47ef-bcbd-a2c5159fe725"
-data: "2021"
+data: "2021-10-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+130+LLIC+OBRES+MANEL+GARCIA+04102021.pdf/98b9879f-85a2-47ef-bcbd-a2c5159fe725"
 pagines: 2
 paraules: 566

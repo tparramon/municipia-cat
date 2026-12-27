@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810170005/2022/f2d7ef77-addc-45fd-bec2-2cb82a408f70/EXTRACTE%20ACORDS%20APROVATS%20JGL%2004052022.pdf"
-data: "2022"
+data: "2022-05-04"
 pdf: "https://media.seu-e.cat/acteca/810170005/2022/f2d7ef77-addc-45fd-bec2-2cb82a408f70/EXTRACTE%20ACORDS%20APROVATS%20JGL%2004052022.pdf"
 pagines: 2
 paraules: 512

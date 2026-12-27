@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Acta del Ple del dia 7 d'abril de 2026"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2026/2_2026_07042026/ACTA_PLE_2_2026_ORDINARI_07042026.pdf"
-data: "2026"
+data: "2026-04-07"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2026/2_2026_07042026/ACTA_PLE_2_2026_ORDINARI_07042026.pdf"
 pagines: 17
 paraules: 8973

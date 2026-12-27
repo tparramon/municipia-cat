@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2016/a6268cf8-674d-41a2-91ae-4b0a44e27896/Acta%20definitiva%20Ple%201-12-2016.pdf"
-data: "2016"
+data: "2016-12-01"
 pdf: "https://media.seu-e.cat/acteca/828300000/2016/a6268cf8-674d-41a2-91ae-4b0a44e27896/Acta%20definitiva%20Ple%201-12-2016.pdf"
 pagines: 34
 paraules: 11089

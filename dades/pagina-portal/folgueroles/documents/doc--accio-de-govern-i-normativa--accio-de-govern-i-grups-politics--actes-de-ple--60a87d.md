@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808320002/2022/9b2d9e06-ad03-44a8-8e1d-742b8b9acb3e/ACTA%20PLE%2026072022%20PER%20TRAMETRE.pdf"
-data: "2022"
+data: "2022-07-26"
 pdf: "https://media.seu-e.cat/acteca/808320002/2022/9b2d9e06-ad03-44a8-8e1d-742b8b9acb3e/ACTA%20PLE%2026072022%20PER%20TRAMETRE.pdf"
 pagines: 16
 paraules: 7042

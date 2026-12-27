@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 33/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+33+BASES+PEO+BRIGADA+11032026.pdf/5d10d7df-768b-456c-9bd1-c7f2296fc986"
-data: "2026"
+data: "2026-03-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+33+BASES+PEO+BRIGADA+11032026.pdf/5d10d7df-768b-456c-9bd1-c7f2296fc986"
 pagines: 13
 paraules: 4497

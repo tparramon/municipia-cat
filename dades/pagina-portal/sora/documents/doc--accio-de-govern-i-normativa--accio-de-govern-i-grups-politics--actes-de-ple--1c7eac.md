@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827260009/2019/f5915d02-2e09-4fbf-ba14-aab108aa3102/ACTA_PLE_2019_4_ACTA%20PLE%20SESSIO%20EXTRAORDINARIA%20I%20URGENT_17102019_23122019.PDF"
-data: "2019"
+data: "2019-10-17"
 pdf: "https://media.seu-e.cat/acteca/827260009/2019/f5915d02-2e09-4fbf-ba14-aab108aa3102/ACTA_PLE_2019_4_ACTA%20PLE%20SESSIO%20EXTRAORDINARIA%20I%20URGENT_17102019_23122019.PDF"
 pagines: 4
 paraules: 1500

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 17 d'abril de 2023"
 url: "https://www.ametlla.cat/media/repository/jgl/2023/ABRIL/ACORDS_APROVATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_DATA_17-4-2023.pdf"
-data: "2023"
+data: "2023-04-17"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2023/ABRIL/ACORDS_APROVATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_DATA_17-4-2023.pdf"
 pagines: 1
 paraules: 368

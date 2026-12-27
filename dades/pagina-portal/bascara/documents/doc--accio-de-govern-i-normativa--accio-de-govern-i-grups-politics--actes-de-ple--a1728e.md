@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2021/2e328e59-beb4-4c32-b6e2-fd715b0fbbc8/PLE%20SESSIO%20ORDINARIA%2017062021.pdf"
-data: "2021"
+data: "2021-06-17"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2021/2e328e59-beb4-4c32-b6e2-fd715b0fbbc8/PLE%20SESSIO%20ORDINARIA%2017062021.pdf"
 pagines: 23
 paraules: 6561

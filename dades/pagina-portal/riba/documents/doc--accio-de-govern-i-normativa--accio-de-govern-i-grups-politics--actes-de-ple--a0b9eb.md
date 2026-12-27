@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43124"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312480001/2026/c6a747de-7b01-40ed-9953-50d60ce68296/Acta%2018062026.pdf"
-data: "2026"
+data: "2026-06-18"
 pdf: "https://media.seu-e.cat/acteca/4312480001/2026/c6a747de-7b01-40ed-9953-50d60ce68296/Acta%2018062026.pdf"
 pagines: 11
 paraules: 4414

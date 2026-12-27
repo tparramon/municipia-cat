@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 147/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+147+ASSABENTAT+NURIA+REQUENA+20122023.pdf/fd2372fe-7848-48e3-9cd8-b9d9c5177655"
-data: "2023"
+data: "2023-12-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+147+ASSABENTAT+NURIA+REQUENA+20122023.pdf/fd2372fe-7848-48e3-9cd8-b9d9c5177655"
 pagines: 4
 paraules: 1206

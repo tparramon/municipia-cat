@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2021/80616d00-eb58-4413-bbb0-fc0a2c6bc432/20211202_Acta_ACTA%20PLE%202021-0007%20[Acta%20sessi%f3%20extraordin%e0ria%20Ple%20de%205-11-2021].doc"
-data: "2021"
+data: "2021-11-05"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2021/80616d00-eb58-4413-bbb0-fc0a2c6bc432/20211202_Acta_ACTA%20PLE%202021-0007%20[Acta%20sessi%f3%20extraordin%e0ria%20Ple%20de%205-11-2021].doc"
 pagines: 1
 paraules: 9976

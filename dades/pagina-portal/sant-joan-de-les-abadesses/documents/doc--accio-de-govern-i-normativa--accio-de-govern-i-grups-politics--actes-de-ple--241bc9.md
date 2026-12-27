@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2023/fb158c8c-5413-46f6-bd0f-8a285b9441d3/6.%20ACTA%20PLE%20DE%2030112023.pdf"
-data: "2023"
+data: "2023-11-30"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2023/fb158c8c-5413-46f6-bd0f-8a285b9441d3/6.%20ACTA%20PLE%20DE%2030112023.pdf"
 pagines: 56
 paraules: 26027

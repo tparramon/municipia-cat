@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824760009/2021/dc98488c-9456-45a2-9094-f056fa20e578/ESBORRANY%20ACTA%20PLE%20ORDINARI%2028122021.pdf"
-data: "2021"
+data: "2021-12-28"
 pdf: "https://media.seu-e.cat/acteca/824760009/2021/dc98488c-9456-45a2-9094-f056fa20e578/ESBORRANY%20ACTA%20PLE%20ORDINARI%2028122021.pdf"
 pagines: 13
 paraules: 6314

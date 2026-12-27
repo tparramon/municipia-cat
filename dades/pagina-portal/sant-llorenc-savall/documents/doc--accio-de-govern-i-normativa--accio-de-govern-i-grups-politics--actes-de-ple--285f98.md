@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2022/5da703c7-28c0-45f3-aadc-9d64a308115a/Acta%20ple%20ordinari%2030-6-2022.pdf"
-data: "2022"
+data: "2022-06-30"
 pdf: "https://media.seu-e.cat/acteca/822330008/2022/5da703c7-28c0-45f3-aadc-9d64a308115a/Acta%20ple%20ordinari%2030-6-2022.pdf"
 pagines: 129
 paraules: 52366

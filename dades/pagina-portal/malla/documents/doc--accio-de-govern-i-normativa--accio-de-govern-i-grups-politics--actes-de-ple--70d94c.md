@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811150006/2012/09f981a7-447c-4957-86b8-c72bb775e0b2/10-Acta%20Ple%20ORDINARI%2030-11-2012%20APROVADA.doc"
-data: "2012"
+data: "2012-11-30"
 pdf: "https://media.seu-e.cat/acteca/811150006/2012/09f981a7-447c-4957-86b8-c72bb775e0b2/10-Acta%20Ple%20ORDINARI%2030-11-2012%20APROVADA.doc"
 pagines: 1
 paraules: 858

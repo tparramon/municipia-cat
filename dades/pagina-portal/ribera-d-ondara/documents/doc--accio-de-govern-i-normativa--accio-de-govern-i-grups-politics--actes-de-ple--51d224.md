@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2026/08ad684d-1e55-4165-858f-401266cbf458/ACTA%20PO%20N%daM.%206-2026%20DE%202-10-2026.pdf"
-data: "2026"
+data: "2026-10-02"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2026/08ad684d-1e55-4165-858f-401266cbf458/ACTA%20PO%20N%daM.%206-2026%20DE%202-10-2026.pdf"
 pagines: 12
 paraules: 3028

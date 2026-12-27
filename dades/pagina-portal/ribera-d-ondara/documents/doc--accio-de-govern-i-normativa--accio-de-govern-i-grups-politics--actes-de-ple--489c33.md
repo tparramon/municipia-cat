@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2025/8fcca149-ca6d-4786-ba64-60423764ce6a/ACTA%20NUM%203-25-PO%2031-07-2025-EXTRACTE.pdf"
-data: "2025"
+data: "2025-07-31"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2025/8fcca149-ca6d-4786-ba64-60423764ce6a/ACTA%20NUM%203-25-PO%2031-07-2025-EXTRACTE.pdf"
 pagines: 11
 paraules: 2219

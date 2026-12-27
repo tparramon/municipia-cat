@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08129"
 titol: "Acta del ple del 2 de març de 2021"
 url: "https://www.muntanyola.cat/media/repository/documents_oficials/actes_del_ple/02_Ple_02-03-2021_poliesportiva.doc.pdf"
-data: "2021"
+data: "2021-03-02"
 pdf: "https://www.muntanyola.cat/media/repository/documents_oficials/actes_del_ple/02_Ple_02-03-2021_poliesportiva.doc.pdf"
 pagines: 2
 paraules: 1194

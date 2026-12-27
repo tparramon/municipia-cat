@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2021/cf2508c4-c46b-4c8f-bed0-04b5be9d4348/ACTA_PLE%20ORDINARI%20MAIG%2006_2021%2027052021.pdf"
-data: "2021"
+data: "2021-05-27"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2021/cf2508c4-c46b-4c8f-bed0-04b5be9d4348/ACTA_PLE%20ORDINARI%20MAIG%2006_2021%2027052021.pdf"
 pagines: 41
 paraules: 23016

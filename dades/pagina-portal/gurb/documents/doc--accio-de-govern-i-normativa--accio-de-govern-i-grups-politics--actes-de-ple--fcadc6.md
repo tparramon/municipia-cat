@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2019/8ebd1169-cf93-42f2-aa65-34b9c949c0de/ACTA%20DEL%20PLE%20DESEMBRE%2016122019-31-61.pdf"
-data: "2019"
+data: "2019-12-16"
 pdf: "https://media.seu-e.cat/acteca/810000000/2019/8ebd1169-cf93-42f2-aa65-34b9c949c0de/ACTA%20DEL%20PLE%20DESEMBRE%2016122019-31-61.pdf"
 pagines: 31
 paraules: 2050

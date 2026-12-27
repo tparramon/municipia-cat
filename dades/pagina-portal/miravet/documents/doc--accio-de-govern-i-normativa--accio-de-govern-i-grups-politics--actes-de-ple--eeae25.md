@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43084"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308460009/2011/5daea8d4-51e9-4c97-bf9d-217cf71e7e9e/p04.2011_20052011_Signada.pdf"
-data: "2011"
+data: "2011-05-20"
 pdf: "https://media.seu-e.cat/acteca/4308460009/2011/5daea8d4-51e9-4c97-bf9d-217cf71e7e9e/p04.2011_20052011_Signada.pdf"
 pagines: 13
 paraules: 1721

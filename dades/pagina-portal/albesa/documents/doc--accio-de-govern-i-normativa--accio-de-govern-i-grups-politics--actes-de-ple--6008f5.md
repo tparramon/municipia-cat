@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2014/ae2827e8-1303-46ba-bbef-5fc37d863524/ACTA%2001%20DEL%20PLE%20DE%2020-02-2014.doc"
-data: "2014"
+data: "2014-02-20"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2014/ae2827e8-1303-46ba-bbef-5fc37d863524/ACTA%2001%20DEL%20PLE%20DE%2020-02-2014.doc"
 pagines: 1
 paraules: 796

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08027"
 titol: "Convocatòria"
 url: "https://www.lescabanyes.cat/media/repository/Plens_i_juntes/Plens/Plens_2024/Convocatoria_Ple_Extraordinari_10-04-2024.pdf"
-data: "2024"
+data: "2024-04-10"
 pdf: "https://www.lescabanyes.cat/media/repository/Plens_i_juntes/Plens/Plens_2024/Convocatoria_Ple_Extraordinari_10-04-2024.pdf"
 pagines: 1
 paraules: 237

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2023/2ad4c680-9e40-4dd2-b133-05a42374c130/ACTA%20DEL%20PLE%202023-0007%20[ACTA%20PLE%20EXTRAORDINARI%2017-06-23%20CONSTITUCIO%20AJUNTAMENT].pdf"
-data: "2017-06-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/826710007/2023/2ad4c680-9e40-4dd2-b133-05a42374c130/ACTA%20DEL%20PLE%202023-0007%20[ACTA%20PLE%20EXTRAORDINARI%2017-06-23%20CONSTITUCIO%20AJUNTAMENT].pdf"
 pagines: 4
 paraules: 1290

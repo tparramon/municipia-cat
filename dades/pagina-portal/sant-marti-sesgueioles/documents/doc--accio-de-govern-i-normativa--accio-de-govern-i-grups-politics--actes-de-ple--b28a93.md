@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2022/40f68e81-90b5-4fa0-9809-4b67cd4d7842/Acta%20Ple%20ordinari%2031-01-2022.pdf"
-data: "2022"
+data: "2022-01-31"
 pdf: "https://media.seu-e.cat/acteca/822860009/2022/40f68e81-90b5-4fa0-9809-4b67cd4d7842/Acta%20Ple%20ordinari%2031-01-2022.pdf"
 pagines: 34
 paraules: 15174

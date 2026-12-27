@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43124"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312480001/2020/d688eba7-e239-4b61-92ef-6b5bc940f915/ACTA%20PLE%206-2020%201-09-2020.pdf"
-data: "2020"
+data: "2020-09-01"
 pdf: "https://media.seu-e.cat/acteca/4312480001/2020/d688eba7-e239-4b61-92ef-6b5bc940f915/ACTA%20PLE%206-2020%201-09-2020.pdf"
 pagines: 59
 paraules: 23738

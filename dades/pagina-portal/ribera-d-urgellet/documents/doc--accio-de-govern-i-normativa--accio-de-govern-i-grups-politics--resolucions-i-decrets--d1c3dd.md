@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 98/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+98+DELEGA+TINENT+ALCALDE+12082026.pdf/32aa911b-dd84-4022-b215-03075e4cce2c"
-data: "2026"
+data: "2026-08-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+98+DELEGA+TINENT+ALCALDE+12082026.pdf/32aa911b-dd84-4022-b215-03075e4cce2c"
 pagines: 1
 paraules: 223

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2025/eb1e8946-f8f3-47a6-9694-1fe1ee4c674a/ACTA%20PLE%20PO13012025%20-%201-.pdf"
-data: "2025"
+data: "2025-01-13"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2025/eb1e8946-f8f3-47a6-9694-1fe1ee4c674a/ACTA%20PLE%20PO13012025%20-%201-.pdf"
 pagines: 28
 paraules: 14181

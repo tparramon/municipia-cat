@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2022/abf23961-f1f9-4084-a57b-008ff56ee31b/Acta%20Ple%202022-05%20de%20data%2025-07-22%20aprovada.pdf"
-data: "2025-07-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2022/abf23961-f1f9-4084-a57b-008ff56ee31b/Acta%20Ple%202022-05%20de%20data%2025-07-22%20aprovada.pdf"
 pagines: 10
 paraules: 3746

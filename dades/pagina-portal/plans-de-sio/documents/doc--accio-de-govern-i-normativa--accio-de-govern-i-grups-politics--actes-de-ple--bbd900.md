@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25911"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591180001/2014/0c455dda-9b83-480c-aed7-d38b160b90f4/ACTA%2024-09-14.doc"
-data: "2024-09-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/2591180001/2014/0c455dda-9b83-480c-aed7-d38b160b90f4/ACTA%2024-09-14.doc"
 pagines: 1
 paraules: 1195

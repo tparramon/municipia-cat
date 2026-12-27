@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 32/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+32+PAGAMENTS+MAR%C3%87+24032022+WEB.pdf/ee10695b-2dc4-4caa-bbb8-dd7f06dc4566"
-data: "2022"
+data: "2022-03-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+32+PAGAMENTS+MAR%C3%87+24032022+WEB.pdf/ee10695b-2dc4-4caa-bbb8-dd7f06dc4566"
 pagines: 1
 paraules: 117

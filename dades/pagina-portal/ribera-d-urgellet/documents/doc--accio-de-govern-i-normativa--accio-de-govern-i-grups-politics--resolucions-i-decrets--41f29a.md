@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 83/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+83+AUTORITZACIO+SOCIETAT+CA%C3%87ADORS+09092025.pdf/7141e058-dc63-4026-a64f-653623fdfaea"
-data: "2025"
+data: "2025-09-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+83+AUTORITZACIO+SOCIETAT+CA%C3%87ADORS+09092025.pdf/7141e058-dc63-4026-a64f-653623fdfaea"
 pagines: 5
 paraules: 1895

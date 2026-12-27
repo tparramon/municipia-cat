@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08048"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804840003/2025/7ff5bf14-c517-4143-bb96-0755c1006b17/ACTA_PLE_2025%206_ACTA_PLE__ACTA_PLE__Acta%20ple%20extraodinari%2024%20de%20mar%e7%20de%202025_26032025_26032025_26032025.pdf"
-data: "2025"
+data: "2025-03-26"
 pdf: "https://media.seu-e.cat/acteca/804840003/2025/7ff5bf14-c517-4143-bb96-0755c1006b17/ACTA_PLE_2025%206_ACTA_PLE__ACTA_PLE__Acta%20ple%20extraodinari%2024%20de%20mar%e7%20de%202025_26032025_26032025_26032025.pdf"
 pagines: 37
 paraules: 17691

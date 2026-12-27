@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 117/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+117+SOL+BESTRETA+DEL+75%25+25072024.pdf/0bb6294c-ecb9-4b9c-8d95-04306ef4c74d"
-data: "2024"
+data: "2024-07-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+117+SOL+BESTRETA+DEL+75%25+25072024.pdf/0bb6294c-ecb9-4b9c-8d95-04306ef4c74d"
 pagines: 1
 paraules: 218

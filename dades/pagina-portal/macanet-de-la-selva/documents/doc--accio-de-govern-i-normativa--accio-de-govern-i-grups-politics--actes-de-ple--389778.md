@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710300000/2023/103cc56d-c459-4ad0-ba53-285ee02cbecb/ACTA%20PLE%2031072023.pdf"
-data: "2023"
+data: "2023-07-31"
 pdf: "https://media.seu-e.cat/acteca/1710300000/2023/103cc56d-c459-4ad0-ba53-285ee02cbecb/ACTA%20PLE%2031072023.pdf"
 pagines: 29
 paraules: 10881

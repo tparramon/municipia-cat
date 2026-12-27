@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta de la Comissió de Govern del dia 8 d'agost de 2022"
 url: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2022/8._Acta_CG_08-08-2022_Censurado.pdf"
-data: "2022"
+data: "2022-08-08"
 pdf: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2022/8._Acta_CG_08-08-2022_Censurado.pdf"
 pagines: 46
 paraules: 20437

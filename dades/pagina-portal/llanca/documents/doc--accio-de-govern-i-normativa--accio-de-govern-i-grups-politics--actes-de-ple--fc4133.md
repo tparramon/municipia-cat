@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2026/c9fb2f70-a0c9-470a-bcff-907267b6defc/Acta%20Ple%2026-02%20de%20data%2013-04-26%20APROVADA.pdf"
-data: "2013-04-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2026/c9fb2f70-a0c9-470a-bcff-907267b6defc/Acta%20Ple%2026-02%20de%20data%2013-04-26%20APROVADA.pdf"
 pagines: 17
 paraules: 6284

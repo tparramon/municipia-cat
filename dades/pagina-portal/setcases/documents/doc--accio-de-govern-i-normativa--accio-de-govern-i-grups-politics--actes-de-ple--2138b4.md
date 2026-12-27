@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2023/f2055fc3-d0e6-4d21-96ef-08e6e4a0e79c/ACTA%20PLE%20ORDINARI%20DE%20DADTA%2012122023_compressed.pdf"
-data: "2023"
+data: "2023-12-12"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2023/f2055fc3-d0e6-4d21-96ef-08e6e4a0e79c/ACTA%20PLE%20ORDINARI%20DE%20DADTA%2012122023_compressed.pdf"
 pagines: 83
 paraules: 29337

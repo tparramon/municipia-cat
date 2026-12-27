@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2011/82d6ecb5-d089-4bb1-ba42-0d480a1cbd27/ACTA%20DARRER%20PLE%20LEGISLATURA%208-6-2011.doc"
-data: "2011"
+data: "2011-06-08"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2011/82d6ecb5-d089-4bb1-ba42-0d480a1cbd27/ACTA%20DARRER%20PLE%20LEGISLATURA%208-6-2011.doc"
 pagines: 1
 paraules: 472

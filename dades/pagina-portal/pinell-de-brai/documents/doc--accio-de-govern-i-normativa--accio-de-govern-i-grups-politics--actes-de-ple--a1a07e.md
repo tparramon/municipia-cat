@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2023/f5c421d4-5a37-41fb-a5a3-18872963209a/PLE%2012%2004-12-2023.pdf"
-data: "2023"
+data: "2023-12-04"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2023/f5c421d4-5a37-41fb-a5a3-18872963209a/PLE%2012%2004-12-2023.pdf"
 pagines: 20
 paraules: 9360

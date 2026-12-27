@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43066"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306660009/2017/6520672a-542f-4855-88fb-f2e8343a2d28/ACTA%20PLENARI%2010-04-2017.pdf"
-data: "2017"
+data: "2017-04-10"
 pdf: "https://media.seu-e.cat/acteca/4306660009/2017/6520672a-542f-4855-88fb-f2e8343a2d28/ACTA%20PLENARI%2010-04-2017.pdf"
 pagines: 18
 paraules: 8501

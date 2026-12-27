@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08290"
 titol: "Pla de Transició Energètica (PAESC) d'Ullastrell"
 url: "https://www.ullastrell.cat/media/repository/documents_oficials/ordenances_reguladores/20240802_Uns_altres_Exp_400-2024_Publicacio_BOP_Bcn_02-08-2024-2.pdf"
-data: "2024"
+data: "2024-08-02"
 pdf: "https://www.ullastrell.cat/media/repository/documents_oficials/ordenances_reguladores/20240802_Uns_altres_Exp_400-2024_Publicacio_BOP_Bcn_02-08-2024-2.pdf"
 pagines: 4
 paraules: 1363

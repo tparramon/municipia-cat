@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 145/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+145+ADJUDICACIO+EXKVEM+30102026.pdf/66649192-95f9-4f64-b8ea-6f89c6dae1cc"
-data: "2026"
+data: "2026-10-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+145+ADJUDICACIO+EXKVEM+30102026.pdf/66649192-95f9-4f64-b8ea-6f89c6dae1cc"
 pagines: 2
 paraules: 404

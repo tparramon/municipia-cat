@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Acta del ple extraordinari 17 de desembre 2012"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2012/acta_sessio_extraordinaria_17-12-2012.pdf"
-data: "2012"
+data: "2012-12-17"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2012/acta_sessio_extraordinaria_17-12-2012.pdf"
 pagines: 4
 paraules: 1662

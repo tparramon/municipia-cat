@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 162/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+162+ADJUDICA+BIONDES+I+PALS+CTRA+TORA+08112024.pdf/3eeedb4e-97a0-433e-a581-c1269a84a5cc"
-data: "2024"
+data: "2024-11-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+162+ADJUDICA+BIONDES+I+PALS+CTRA+TORA+08112024.pdf/3eeedb4e-97a0-433e-a581-c1269a84a5cc"
 pagines: 2
 paraules: 526

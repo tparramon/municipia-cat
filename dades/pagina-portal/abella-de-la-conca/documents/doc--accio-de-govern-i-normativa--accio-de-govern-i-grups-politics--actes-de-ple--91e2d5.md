@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500190004/2017/de8bf5ad-d801-48ba-88d5-5dec52f250d3/acta%20ext.urgent%201-3-2017..4.pdf"
-data: "2017"
+data: "2017-03-01"
 pdf: "https://media.seu-e.cat/acteca/2500190004/2017/de8bf5ad-d801-48ba-88d5-5dec52f250d3/acta%20ext.urgent%201-3-2017..4.pdf"
 pagines: 3
 paraules: 1167

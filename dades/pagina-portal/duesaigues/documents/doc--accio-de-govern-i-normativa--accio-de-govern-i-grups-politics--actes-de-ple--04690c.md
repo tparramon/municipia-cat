@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43053"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305370005/2015/73d5fa48-e8ed-4a59-9e5c-cdecface75a5/Acta%20%daltim%20Ple%2010-06-2015.pdf"
-data: "2015"
+data: "2015-06-10"
 pdf: "https://media.seu-e.cat/acteca/4305370005/2015/73d5fa48-e8ed-4a59-9e5c-cdecface75a5/Acta%20%daltim%20Ple%2010-06-2015.pdf"
 pagines: 2
 paraules: 438

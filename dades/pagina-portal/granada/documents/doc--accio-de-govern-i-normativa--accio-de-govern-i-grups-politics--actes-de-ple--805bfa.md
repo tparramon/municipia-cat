@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2022/927e5256-dbae-45a7-8601-7c17e305c492/ACTA%20PLE%20NUM%202%20DEL%2017-3-2022.pdf"
-data: "2022"
+data: "2022-03-17"
 pdf: "https://media.seu-e.cat/acteca/809450006/2022/927e5256-dbae-45a7-8601-7c17e305c492/ACTA%20PLE%20NUM%202%20DEL%2017-3-2022.pdf"
 pagines: 26
 paraules: 11386

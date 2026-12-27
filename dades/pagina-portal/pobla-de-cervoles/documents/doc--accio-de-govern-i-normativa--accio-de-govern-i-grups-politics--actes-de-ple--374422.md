@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25169"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516920002/2019/facdc3b2-6250-41a1-80e8-6f8cbca8a52e/ACTA%20PLE%2029012019.pdf"
-data: "2019"
+data: "2019-01-29"
 pdf: "https://media.seu-e.cat/acteca/2516920002/2019/facdc3b2-6250-41a1-80e8-6f8cbca8a52e/ACTA%20PLE%2029012019.pdf"
 pagines: 5
 paraules: 2296

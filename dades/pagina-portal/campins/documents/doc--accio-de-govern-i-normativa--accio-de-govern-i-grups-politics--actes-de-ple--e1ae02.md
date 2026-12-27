@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2020/2d536f36-adf3-4287-a7cd-d38f19b0d1c1/Acta%20Ple%20ordinari%2021-9-2020.pdf"
-data: "2020"
+data: "2020-09-21"
 pdf: "https://media.seu-e.cat/acteca/803990004/2020/2d536f36-adf3-4287-a7cd-d38f19b0d1c1/Acta%20Ple%20ordinari%2021-9-2020.pdf"
 pagines: 14
 paraules: 4941

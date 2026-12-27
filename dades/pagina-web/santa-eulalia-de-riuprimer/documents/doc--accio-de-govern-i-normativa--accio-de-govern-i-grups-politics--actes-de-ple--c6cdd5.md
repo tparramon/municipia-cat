@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple extraordinari 9 de novembre de 2021"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_EXTRAORDINARI_09112021.pdf"
-data: "2021"
+data: "2021-11-09"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_EXTRAORDINARI_09112021.pdf"
 pagines: 6
 paraules: 3054

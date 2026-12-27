@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08094"
 titol: "Acta de la junta de govern del 2 de març de 2026"
 url: "https://www.lagranada.cat/media/repository/documents_oficials/actes_del_ple/ACTA_JGL_NUM_4_DEL_2-3-2026.pdf"
-data: "2026"
+data: "2026-03-02"
 pdf: "https://www.lagranada.cat/media/repository/documents_oficials/actes_del_ple/ACTA_JGL_NUM_4_DEL_2-3-2026.pdf"
 pagines: 39
 paraules: 14797

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2019/2a80f8f1-2bad-4a0a-be45-a068a34ca609/12-19%20ACTA%20SESSI%d3%20PLE%20DE%2030-12-2019.pdf"
-data: "2019"
+data: "2019-12-30"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2019/2a80f8f1-2bad-4a0a-be45-a068a34ca609/12-19%20ACTA%20SESSI%d3%20PLE%20DE%2030-12-2019.pdf"
 pagines: 18
 paraules: 7866

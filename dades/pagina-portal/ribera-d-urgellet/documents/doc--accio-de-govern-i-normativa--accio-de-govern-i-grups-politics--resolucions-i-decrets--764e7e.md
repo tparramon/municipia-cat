@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 101/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+101+ADJUDICACIO+COTO+CA%C3%87A+MONTANT+18062024.pdf/813d0951-b7c9-4854-8295-4b8f2db4abc9"
-data: "2024"
+data: "2024-06-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+101+ADJUDICACIO+COTO+CA%C3%87A+MONTANT+18062024.pdf/813d0951-b7c9-4854-8295-4b8f2db4abc9"
 pagines: 3
 paraules: 582

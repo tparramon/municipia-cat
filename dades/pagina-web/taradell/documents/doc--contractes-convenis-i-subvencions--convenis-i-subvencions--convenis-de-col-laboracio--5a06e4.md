@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08278"
 titol: "Aprovació dels convenis de col·laboració entre l'Ajuntament de Taradell i diverses entitats del municipi 2023"
 url: "https://www.taradell.cat/documents/aprovacio-dels-convenis-de-collaboracio-entre-lajuntament-de-taradell-i-diverses-entitats-del-municipi-2023-12122023-105149.pdf"
-data: "2023"
+data: "2023-12-12"
 pdf: "https://www.taradell.cat/documents/aprovacio-dels-convenis-de-collaboracio-entre-lajuntament-de-taradell-i-diverses-entitats-del-municipi-2023-12122023-105149.pdf"
 pagines: 2
 paraules: 530

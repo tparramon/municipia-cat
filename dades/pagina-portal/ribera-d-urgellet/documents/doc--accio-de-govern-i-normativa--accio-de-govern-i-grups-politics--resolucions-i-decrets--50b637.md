@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 42/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+42+LLIC+OBRES+JESUS+ARI%C3%91O+20032023.pdf/8cb44fb8-5fbd-4137-add5-fdd179583a0f"
-data: "2023"
+data: "2023-03-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+42+LLIC+OBRES+JESUS+ARI%C3%91O+20032023.pdf/8cb44fb8-5fbd-4137-add5-fdd179583a0f"
 pagines: 2
 paraules: 544

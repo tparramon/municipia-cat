@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2021/416a0abe-7183-4589-a468-9ea569af061e/ACTA%20PLE%20ORDINARI%2011_2021%2007102021.pdf"
-data: "2021"
+data: "2021-10-07"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2021/416a0abe-7183-4589-a468-9ea569af061e/ACTA%20PLE%20ORDINARI%2011_2021%2007102021.pdf"
 pagines: 49
 paraules: 28647

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25140"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514030008/2026/902b8b0d-696e-4776-b098-b8b14bc2802a/Acta%2016-03-26.pdf"
-data: "2016-03-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/2514030008/2026/902b8b0d-696e-4776-b098-b8b14bc2802a/Acta%2016-03-26.pdf"
 pagines: 3
 paraules: 1086

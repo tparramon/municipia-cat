@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Prórroga SAIAR 2024"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_PRORROGA-SAIAR-2024_22122023.pdf"
-data: "2024"
+data: "2023-12-22"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_PRORROGA-SAIAR-2024_22122023.pdf"
 pagines: 3
 paraules: 911

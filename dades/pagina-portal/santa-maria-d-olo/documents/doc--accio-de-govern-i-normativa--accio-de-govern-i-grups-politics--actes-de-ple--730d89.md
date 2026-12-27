@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2017/6d586ed4-2f80-4fe8-a6aa-600d72ffb780/ACTA%2002_17%20EXTRAORDINARIA%2002032017.pdf"
-data: "2017"
+data: "2017-03-02"
 pdf: "https://media.seu-e.cat/acteca/825890004/2017/6d586ed4-2f80-4fe8-a6aa-600d72ffb780/ACTA%2002_17%20EXTRAORDINARIA%2002032017.pdf"
 pagines: 16
 paraules: 6587

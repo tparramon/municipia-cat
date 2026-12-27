@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2020/6a3eb7c9-3567-45a2-8dd3-b91a4c3965bb/Acta%201%20ordinaria%20de%204-3-2020.pdf"
-data: "2020"
+data: "2020-03-04"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2020/6a3eb7c9-3567-45a2-8dd3-b91a4c3965bb/Acta%201%20ordinaria%20de%204-3-2020.pdf"
 pagines: 7
 paraules: 2087

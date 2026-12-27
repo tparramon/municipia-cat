@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 116/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+116+LLIC+PEUSA+08092022.pdf/abe032d7-4db1-475b-af76-1e1c7045ace7"
-data: "2022"
+data: "2022-09-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+116+LLIC+PEUSA+08092022.pdf/abe032d7-4db1-475b-af76-1e1c7045ace7"
 pagines: 2
 paraules: 564

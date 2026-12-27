@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Convocatòria del ple ordinari del dia 11 de març de 2026"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/02/CONVOC_PLE_ORDINARI_2_2026_11032026_04032026.pdf"
-data: "2026"
+data: "2026-03-11"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/02/CONVOC_PLE_ORDINARI_2_2026_11032026_04032026.pdf"
 pagines: 1
 paraules: 272

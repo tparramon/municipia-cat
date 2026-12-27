@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17075"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707540003/2019/ce23df95-eaa1-4e00-8bbe-dd3c6a07cda8/acta%20ple%20setembre%20garrigas%2010032020.pdf"
-data: "2019"
+data: "2020-03-10"
 pdf: "https://media.seu-e.cat/acteca/1707540003/2019/ce23df95-eaa1-4e00-8bbe-dd3c6a07cda8/acta%20ple%20setembre%20garrigas%2010032020.pdf"
 pagines: 15
 paraules: 5505

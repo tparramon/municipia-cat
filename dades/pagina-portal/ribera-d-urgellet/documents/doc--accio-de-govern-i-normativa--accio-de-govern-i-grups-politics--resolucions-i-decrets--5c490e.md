@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 65/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+65+LLIC+OBRES+FRANCESC+SIMON+25052026.pdf/a2a36e3f-88a2-4a61-a55e-5fc19ba450ed"
-data: "2026"
+data: "2026-05-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+65+LLIC+OBRES+FRANCESC+SIMON+25052026.pdf/a2a36e3f-88a2-4a61-a55e-5fc19ba450ed"
 pagines: 4
 paraules: 1178

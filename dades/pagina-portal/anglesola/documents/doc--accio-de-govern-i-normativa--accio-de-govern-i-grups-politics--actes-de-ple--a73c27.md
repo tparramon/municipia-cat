@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2013/6c2d91d9-330d-49f8-b719-a0eaffc0208c/ACTA%20%20PLE%2021-02-13.doc"
-data: "2021-02-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2013/6c2d91d9-330d-49f8-b719-a0eaffc0208c/ACTA%20%20PLE%2021-02-13.doc"
 pagines: 1
 paraules: 3440

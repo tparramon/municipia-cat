@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08141"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814190004/2019/9e798a61-3e4c-4d29-a437-fe2105500eab/ACTA%20DEL%20PLE%202019-0004%20[Acta%20Ple%2012-06-19].pdf"
-data: "2012-06-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/814190004/2019/9e798a61-3e4c-4d29-a437-fe2105500eab/ACTA%20DEL%20PLE%202019-0004%20[Acta%20Ple%2012-06-19].pdf"
 pagines: 2
 paraules: 459

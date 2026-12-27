@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2013/8e866783-9be2-42fc-91fb-dd0e268d7fb9/Acta%2052013%20de%2008102013.pdf"
-data: "2013"
+data: "2013-10-08"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2013/8e866783-9be2-42fc-91fb-dd0e268d7fb9/Acta%2052013%20de%2008102013.pdf"
 pagines: 15
 paraules: 6299

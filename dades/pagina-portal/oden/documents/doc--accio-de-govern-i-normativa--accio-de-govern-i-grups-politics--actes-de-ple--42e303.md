@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514840003/2012/04c2d641-b23d-46c4-8d0f-087b5793bce9/Acta%2030062012.pdf"
-data: "2012"
+data: "2012-06-30"
 pdf: "https://media.seu-e.cat/acteca/2514840003/2012/04c2d641-b23d-46c4-8d0f-087b5793bce9/Acta%2030062012.pdf"
 pagines: 9
 paraules: 4278

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 106/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+106+DESESTIMAR+RECURS+REPOSICIO+07092026.pdf/6e19d6ea-0515-48ce-88e3-cf69e8683884"
-data: "2026"
+data: "2026-09-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+106+DESESTIMAR+RECURS+REPOSICIO+07092026.pdf/6e19d6ea-0515-48ce-88e3-cf69e8683884"
 pagines: 2
 paraules: 428

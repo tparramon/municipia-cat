@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713870005/2020/5421f230-bed2-42f8-b5e7-b35857d6c183/ACTA%205-2020%20DEL%20PLE%2030092020.pdf"
-data: "2020"
+data: "2020-09-30"
 pdf: "https://media.seu-e.cat/acteca/1713870005/2020/5421f230-bed2-42f8-b5e7-b35857d6c183/ACTA%205-2020%20DEL%20PLE%2030092020.pdf"
 pagines: 52
 paraules: 21408

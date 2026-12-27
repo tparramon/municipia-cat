@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "Acta Ple ordinari del 25 de juliol de 2024"
 url: "https://www.savall.cat/media/repository/documents_oficials/JGL_I_PLENS_2022-2026/ACTA_PLE_ORDINARI_25-7-2024.pdf"
-data: "2024"
+data: "2024-07-25"
 pdf: "https://www.savall.cat/media/repository/documents_oficials/JGL_I_PLENS_2022-2026/ACTA_PLE_ORDINARI_25-7-2024.pdf"
 pagines: 32
 paraules: 15143

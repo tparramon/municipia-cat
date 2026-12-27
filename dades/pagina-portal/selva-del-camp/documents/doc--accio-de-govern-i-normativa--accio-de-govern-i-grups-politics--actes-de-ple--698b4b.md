@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2015/812165ef-991d-4b58-99c2-27a5f3d181f4/acta%20ple%2030-6-2015-ok.pdf"
-data: "2015"
+data: "2015-06-30"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2015/812165ef-991d-4b58-99c2-27a5f3d181f4/acta%20ple%2030-6-2015-ok.pdf"
 pagines: 30
 paraules: 10004

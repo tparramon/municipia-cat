@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2020/40728647-27e7-4377-b412-0401669e97d0/ACTA%20PLE%2010-12-20%20EXTRAORDINARI.pdf"
-data: "2010-12-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/826710007/2020/40728647-27e7-4377-b412-0401669e97d0/ACTA%20PLE%2010-12-20%20EXTRAORDINARI.pdf"
 pagines: 3
 paraules: 694

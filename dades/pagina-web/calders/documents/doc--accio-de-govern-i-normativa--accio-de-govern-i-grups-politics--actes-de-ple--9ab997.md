@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta de la Comissió de Govern del dia 4 de maig de 2021"
 url: "https://www.calders.cat/media/repository/5._Acta_CG_04-05-2021.pdf"
-data: "2021"
+data: "2021-05-04"
 pdf: "https://www.calders.cat/media/repository/5._Acta_CG_04-05-2021.pdf"
 pagines: 6
 paraules: 2735

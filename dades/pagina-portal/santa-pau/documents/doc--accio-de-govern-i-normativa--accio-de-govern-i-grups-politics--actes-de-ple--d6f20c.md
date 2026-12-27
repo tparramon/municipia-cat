@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2022/153bf00d-7193-41eb-8be0-b18fe8ded47b/ACTA_JGL_21122022.pdf"
-data: "2022"
+data: "2022-12-21"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2022/153bf00d-7193-41eb-8be0-b18fe8ded47b/ACTA_JGL_21122022.pdf"
 pagines: 13
 paraules: 7282

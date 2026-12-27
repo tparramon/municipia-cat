@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 65/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+65+LIBORIO+ZAMORANO+26052021.pdf/7e3d1d69-8c6a-4a24-97ae-c7abaef2c9cc"
-data: "2021"
+data: "2021-05-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+65+LIBORIO+ZAMORANO+26052021.pdf/7e3d1d69-8c6a-4a24-97ae-c7abaef2c9cc"
 pagines: 1
 paraules: 161

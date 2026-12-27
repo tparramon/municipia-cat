@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2014/e46c89eb-5fbb-4ef2-93ec-43f1f762a5dd/Sessi%f3%2019-05-2014.pdf"
-data: "2014"
+data: "2014-05-19"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2014/e46c89eb-5fbb-4ef2-93ec-43f1f762a5dd/Sessi%f3%2019-05-2014.pdf"
 pagines: 1
 paraules: 268

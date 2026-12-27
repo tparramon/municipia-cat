@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2020/c081da5b-9e94-49fb-bdb0-80b5825ca34f/ACTA%20PLE%20EXT.%2027-01-2020.pdf"
-data: "2020"
+data: "2020-01-27"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2020/c081da5b-9e94-49fb-bdb0-80b5825ca34f/ACTA%20PLE%20EXT.%2027-01-2020.pdf"
 pagines: 16
 paraules: 7302

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2016/dd735f4e-9327-4495-837e-9f36b77bcf92/acta%20ple%205-10-2016%20-%20ok.pdf"
-data: "2016"
+data: "2016-10-05"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2016/dd735f4e-9327-4495-837e-9f36b77bcf92/acta%20ple%205-10-2016%20-%20ok.pdf"
 pagines: 66
 paraules: 25451

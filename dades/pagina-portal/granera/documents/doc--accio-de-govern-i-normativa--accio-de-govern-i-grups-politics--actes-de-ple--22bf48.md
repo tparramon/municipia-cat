@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08095"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809580001/2019/9cdbd9e6-da99-4cb2-a5d0-f291e3488d05/PLE%20SESSI%d3%20CONSTITUTIVA%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/809580001/2019/9cdbd9e6-da99-4cb2-a5d0-f291e3488d05/PLE%20SESSI%d3%20CONSTITUTIVA%2015062019.pdf"
 pagines: 3
 paraules: 198

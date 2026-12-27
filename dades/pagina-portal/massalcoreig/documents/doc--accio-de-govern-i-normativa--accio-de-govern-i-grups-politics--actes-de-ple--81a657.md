@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2025/53526783-04c4-409a-b551-c994af71af9a/2025-5%20Acta%20del%20Ple%202025-0005,%2018-12-2025.pdf"
-data: "2025"
+data: "2025-12-18"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2025/53526783-04c4-409a-b551-c994af71af9a/2025-5%20Acta%20del%20Ple%202025-0005,%2018-12-2025.pdf"
 pagines: 10
 paraules: 3419

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2017/6a6cd1d7-083c-4089-afab-1533b69d1408/ACTA%20PLE%20DESEMBRE%2020122017.pdf"
-data: "2017"
+data: "2017-12-20"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2017/6a6cd1d7-083c-4089-afab-1533b69d1408/ACTA%20PLE%20DESEMBRE%2020122017.pdf"
 pagines: 5
 paraules: 1805

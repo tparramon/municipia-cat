@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2022/f57a3f23-0f47-4e8c-a9de-dae8885ccc51/Acta%20ple%20ordinari%2029032022_Signada.pdf"
-data: "2022"
+data: "2022-03-29"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2022/f57a3f23-0f47-4e8c-a9de-dae8885ccc51/Acta%20ple%20ordinari%2029032022_Signada.pdf"
 pagines: 40
 paraules: 15705

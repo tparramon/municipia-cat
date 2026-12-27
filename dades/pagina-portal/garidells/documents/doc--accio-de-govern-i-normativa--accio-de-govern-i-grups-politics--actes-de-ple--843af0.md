@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43066"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306660009/2019/061beda5-e986-4555-bdbf-fd66c2dc20f8/12%20-%20Acta%20Ple%20Extraordinari%2022-10-2019.pdf"
-data: "2019"
+data: "2019-10-22"
 pdf: "https://media.seu-e.cat/acteca/4306660009/2019/061beda5-e986-4555-bdbf-fd66c2dc20f8/12%20-%20Acta%20Ple%20Extraordinari%2022-10-2019.pdf"
 pagines: 8
 paraules: 2960

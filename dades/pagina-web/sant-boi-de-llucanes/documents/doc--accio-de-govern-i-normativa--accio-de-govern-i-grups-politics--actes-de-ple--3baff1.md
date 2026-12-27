@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Endarreriment Ple juliol"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/04/DEC_ALC_2026_107_ENDARRERIMENT_PLE_JULIOL_23062026.pdf"
-data: "2026"
+data: "2026-06-23"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/04/DEC_ALC_2026_107_ENDARRERIMENT_PLE_JULIOL_23062026.pdf"
 pagines: 1
 paraules: 246

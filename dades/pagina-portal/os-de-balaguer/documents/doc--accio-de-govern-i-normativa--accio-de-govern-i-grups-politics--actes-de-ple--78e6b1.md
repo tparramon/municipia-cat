@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2017/0415f2c5-36df-4e5f-8653-b31ab74a24fa/ACTA%20PLE17%2003-07-2017%20extraordinari%20Possessi%f3%20Francesc%20Goixart%20-%20Transegre%20-%20Festius%202018.pdf"
-data: "2017"
+data: "2017-07-03"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2017/0415f2c5-36df-4e5f-8653-b31ab74a24fa/ACTA%20PLE17%2003-07-2017%20extraordinari%20Possessi%f3%20Francesc%20Goixart%20-%20Transegre%20-%20Festius%202018.pdf"
 pagines: 2
 paraules: 1540

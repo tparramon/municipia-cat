@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2016/fe332c52-5063-45fa-ae3e-b77d648fd3af/SESSI%d3%201.%20Acta%20ple%20ord.%2029-1-2016.pdf"
-data: "2016"
+data: "2016-01-29"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2016/fe332c52-5063-45fa-ae3e-b77d648fd3af/SESSI%d3%201.%20Acta%20ple%20ord.%2029-1-2016.pdf"
 pagines: 9
 paraules: 2937

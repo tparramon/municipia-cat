@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2026/c22972ca-3b8c-479c-b642-874d8a1b8e63/BORRADOR%20ACTA%20PLE%2003-11-2026.pdf"
-data: "2026"
+data: "2026-11-03"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2026/c22972ca-3b8c-479c-b642-874d8a1b8e63/BORRADOR%20ACTA%20PLE%2003-11-2026.pdf"
 pagines: 112
 paraules: 51759

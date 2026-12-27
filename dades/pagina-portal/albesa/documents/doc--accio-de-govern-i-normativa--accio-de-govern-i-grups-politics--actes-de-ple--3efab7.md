@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2014/46c863ae-e2ec-4738-9b82-7a1c30b233c8/ACTA%2013%20DEL%20PLE%20DE%2029-12-2014.doc"
-data: "2014"
+data: "2014-12-29"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2014/46c863ae-e2ec-4738-9b82-7a1c30b233c8/ACTA%2013%20DEL%20PLE%20DE%2029-12-2014.doc"
 pagines: 1
 paraules: 3493

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802880001/2023/bd4907ef-5ccc-41dd-bd47-c35a5e014338/ACTA_PLE_2023_11_ACTA%20PLE%2002.11.2023_14122023.pdf"
-data: "2023"
+data: "2023-12-14"
 pdf: "https://media.seu-e.cat/acteca/802880001/2023/bd4907ef-5ccc-41dd-bd47-c35a5e014338/ACTA_PLE_2023_11_ACTA%20PLE%2002.11.2023_14122023.pdf"
 pagines: 8
 paraules: 2672

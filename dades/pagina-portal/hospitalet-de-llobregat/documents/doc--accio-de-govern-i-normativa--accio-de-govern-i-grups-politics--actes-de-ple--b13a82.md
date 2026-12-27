@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810170005/2012/2fccc17d-686c-4781-8e63-8785fe7616a3/Extractes%20Ple%20extraordinari%2023-10-2012.pdf"
-data: "2012"
+data: "2012-10-23"
 pdf: "https://media.seu-e.cat/acteca/810170005/2012/2fccc17d-686c-4781-8e63-8785fe7616a3/Extractes%20Ple%20extraordinari%2023-10-2012.pdf"
 pagines: 2
 paraules: 218

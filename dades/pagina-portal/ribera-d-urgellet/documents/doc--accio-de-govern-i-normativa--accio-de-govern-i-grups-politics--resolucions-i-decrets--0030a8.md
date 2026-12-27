@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 20/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+20+ADJUDICACIO+ADRALL+05032025.pdf/3097877e-54c6-4c62-9f02-3f3d4238fdb4"
-data: "2025"
+data: "2025-03-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+20+ADJUDICACIO+ADRALL+05032025.pdf/3097877e-54c6-4c62-9f02-3f3d4238fdb4"
 pagines: 2
 paraules: 350

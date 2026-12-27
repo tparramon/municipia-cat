@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809020002/2017/57fb8796-db10-4dcc-b210-6aee4ca81730/ACTA%20DE%20LA%20SESSI%d3%20ORDIN%c0RIA%2012122017.pdf"
-data: "2017"
+data: "2017-12-12"
 pdf: "https://media.seu-e.cat/acteca/809020002/2017/57fb8796-db10-4dcc-b210-6aee4ca81730/ACTA%20DE%20LA%20SESSI%d3%20ORDIN%c0RIA%2012122017.pdf"
 pagines: 6
 paraules: 2295

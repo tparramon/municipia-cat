@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 84/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+84+MIGUEL+ANDRES+21062022.pdf/93e6e846-f04d-40c8-a91c-4d0a98785d5a"
-data: "2022"
+data: "2022-06-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+84+MIGUEL+ANDRES+21062022.pdf/93e6e846-f04d-40c8-a91c-4d0a98785d5a"
 pagines: 1
 paraules: 202

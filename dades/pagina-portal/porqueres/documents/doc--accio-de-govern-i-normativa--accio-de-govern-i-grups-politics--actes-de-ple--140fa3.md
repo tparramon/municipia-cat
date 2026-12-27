@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2026/f399bf4e-13c2-4dce-b3a6-7f73aed82e7b/ACTA%20PLE%20EXTRAORDINARIA%2015062026.pdf"
-data: "2026"
+data: "2026-06-15"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2026/f399bf4e-13c2-4dce-b3a6-7f73aed82e7b/ACTA%20PLE%20EXTRAORDINARIA%2015062026.pdf"
 pagines: 11
 paraules: 4800

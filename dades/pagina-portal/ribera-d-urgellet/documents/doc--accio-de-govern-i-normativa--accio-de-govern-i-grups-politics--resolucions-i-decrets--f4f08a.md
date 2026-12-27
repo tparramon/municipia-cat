@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 9/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+9+PAGAMENTS+GENER+29012025.pdf/dd60339c-c0c8-4164-87f6-3c10f133671d"
-data: "2025"
+data: "2025-01-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+9+PAGAMENTS+GENER+29012025.pdf/dd60339c-c0c8-4164-87f6-3c10f133671d"
 pagines: 1
 paraules: 204

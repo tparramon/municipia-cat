@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17065"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706560009/2025/ca6a846e-f352-4613-986c-9b0b37e97089/PLE2025000004_ACTA16072025.pdf"
-data: "2025"
+data: "2025-07-16"
 pdf: "https://media.seu-e.cat/acteca/1706560009/2025/ca6a846e-f352-4613-986c-9b0b37e97089/PLE2025000004_ACTA16072025.pdf"
 pagines: 29
 paraules: 11585

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2012/0662f4df-4cdf-4931-b929-0e9cf92d1e97/2-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2021-03-2012.doc"
-data: "2012"
+data: "2012-03-21"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2012/0662f4df-4cdf-4931-b929-0e9cf92d1e97/2-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2021-03-2012.doc"
 pagines: 1
 paraules: 3482

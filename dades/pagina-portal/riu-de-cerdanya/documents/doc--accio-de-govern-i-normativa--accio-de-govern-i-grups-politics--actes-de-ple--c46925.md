@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2021/5dc0bc9c-6e87-4cf4-9357-42a61f75b875/15-ACTA%20DE%20SESSI%d3%20DEL%20PLE%2029092021.pdf"
-data: "2021"
+data: "2021-09-29"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2021/5dc0bc9c-6e87-4cf4-9357-42a61f75b875/15-ACTA%20DE%20SESSI%d3%20DEL%20PLE%2029092021.pdf"
 pagines: 12
 paraules: 3454

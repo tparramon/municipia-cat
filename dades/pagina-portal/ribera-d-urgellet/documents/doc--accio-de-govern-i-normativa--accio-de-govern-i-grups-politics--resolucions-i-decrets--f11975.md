@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 79/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+79+TINENTS+ALCALDIA+03072023.pdf/30e2b220-21a3-4ca6-9663-940f454e0d72"
-data: "2023"
+data: "2023-07-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+79+TINENTS+ALCALDIA+03072023.pdf/30e2b220-21a3-4ca6-9663-940f454e0d72"
 pagines: 1
 paraules: 188

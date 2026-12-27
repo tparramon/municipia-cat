@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824390004/2016/3c5da8ce-c94e-48f4-86cd-d47cd086ebbb/Acord%20del%20ple%20de%2018-10-2016.pdf"
-data: "2016"
+data: "2016-10-18"
 pdf: "https://media.seu-e.cat/acteca/824390004/2016/3c5da8ce-c94e-48f4-86cd-d47cd086ebbb/Acord%20del%20ple%20de%2018-10-2016.pdf"
 pagines: 1
 paraules: 198

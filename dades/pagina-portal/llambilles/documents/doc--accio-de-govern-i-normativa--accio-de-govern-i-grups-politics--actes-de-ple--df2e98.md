@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2026/d918ea0e-d891-464e-b08f-26148244240e/BORRADOR%20NO%20APROVAT%20ACTA%20PLE%2016-06-26.pdf"
-data: "2016-06-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2026/d918ea0e-d891-464e-b08f-26148244240e/BORRADOR%20NO%20APROVAT%20ACTA%20PLE%2016-06-26.pdf"
 pagines: 56
 paraules: 25823

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43009"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300940003/2012/93ebc634-340c-4eae-98b4-2cd32b9ada12/1%20-%20Ple%20ordinari%2004-1-2012.doc"
-data: "2012"
+data: "2012-01-04"
 pdf: "https://media.seu-e.cat/acteca/4300940003/2012/93ebc634-340c-4eae-98b4-2cd32b9ada12/1%20-%20Ple%20ordinari%2004-1-2012.doc"
 pagines: 1
 paraules: 3538

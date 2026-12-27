@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Projecte"
 url: "https://www.jorba.cat/media/repository/documents_oficials/2026/PROJECT_INSTAL.LACIO_GESPA_ARTIFICIAL_ADEQUACIO_CAMP_FUTBOL_MUNICIPAL_ESMENAT_28052026.PDF"
-data: "2026"
+data: "2026-05-28"
 pdf: "https://www.jorba.cat/media/repository/documents_oficials/2026/PROJECT_INSTAL.LACIO_GESPA_ARTIFICIAL_ADEQUACIO_CAMP_FUTBOL_MUNICIPAL_ESMENAT_28052026.PDF"
 pagines: 348
 paraules: 126427

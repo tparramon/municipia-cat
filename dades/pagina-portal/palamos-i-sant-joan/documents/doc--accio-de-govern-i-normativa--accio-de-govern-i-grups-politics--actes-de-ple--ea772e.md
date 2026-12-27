@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17118"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711810007/2022/dd24d6da-50ca-4afa-b348-68d7c9434198/Acta_Ple_03_15-03-2022_S.pdf"
-data: "2022"
+data: "2022-03-15"
 pdf: "https://media.seu-e.cat/acteca/1711810007/2022/dd24d6da-50ca-4afa-b348-68d7c9434198/Acta_Ple_03_15-03-2022_S.pdf"
 pagines: 21
 paraules: 7013

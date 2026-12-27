@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08201"
 titol: "Document Word OF13_TAXA PARADES"
 url: "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_F13_TAXA_PARADES_04012024.DOCX"
-data: "2024"
+data: "2024-01-04"
 pdf: "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_F13_TAXA_PARADES_04012024.DOCX"
 pagines: 1
 paraules: 1283

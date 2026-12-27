@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2022/f3d502af-fa6f-4387-8259-16e14e6db0b6/ACTA%20DEL%20PLE%202022-0004%20[Acta%20de%20Ple%20sessi%f3%20extraordin%e0ria%2019-4-2022].pdf"
-data: "2022"
+data: "2022-04-19"
 pdf: "https://media.seu-e.cat/acteca/803990004/2022/f3d502af-fa6f-4387-8259-16e14e6db0b6/ACTA%20DEL%20PLE%202022-0004%20[Acta%20de%20Ple%20sessi%f3%20extraordin%e0ria%2019-4-2022].pdf"
 pagines: 5
 paraules: 1907

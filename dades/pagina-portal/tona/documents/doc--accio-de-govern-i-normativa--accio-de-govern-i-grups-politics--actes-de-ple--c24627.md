@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2020/0c0abc9a-11c4-41a7-9b13-22a147fcae84/2020-07-09_Acta%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20Ple_8-2020.pdf"
-data: "2020"
+data: "2020-07-09"
 pdf: "https://media.seu-e.cat/acteca/828300000/2020/0c0abc9a-11c4-41a7-9b13-22a147fcae84/2020-07-09_Acta%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20Ple_8-2020.pdf"
 pagines: 9
 paraules: 3060

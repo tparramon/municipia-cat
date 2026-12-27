@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2025/27385a67-dfb9-4899-859f-4df8e7afedb1/5-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2025-06-2025.pdf"
-data: "2025"
+data: "2025-06-25"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2025/27385a67-dfb9-4899-859f-4df8e7afedb1/5-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2025-06-2025.pdf"
 pagines: 28
 paraules: 13858

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2014/3abd4a19-2750-4bed-b7a8-8afb3cc8e830/Acta%209%20Ple%20extraordinari%2010-12-2014%20StPau.pdf"
-data: "2014"
+data: "2014-12-10"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2014/3abd4a19-2750-4bed-b7a8-8afb3cc8e830/Acta%209%20Ple%20extraordinari%2010-12-2014%20StPau.pdf"
 pagines: 4
 paraules: 2007

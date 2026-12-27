@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301890004/2017/7d13e06f-b51d-496f-a119-eab6a80b9942/1%20ACTA%20PLE%20EXTRAI%20URGENT%2025-10-2017signat.pdf"
-data: "2017"
+data: "2017-10-25"
 pdf: "https://media.seu-e.cat/acteca/4301890004/2017/7d13e06f-b51d-496f-a119-eab6a80b9942/1%20ACTA%20PLE%20EXTRAI%20URGENT%2025-10-2017signat.pdf"
 pagines: 3
 paraules: 1181

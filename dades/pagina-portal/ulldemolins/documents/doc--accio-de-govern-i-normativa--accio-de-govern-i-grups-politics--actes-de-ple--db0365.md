@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2023/0b697722-ad69-4681-8661-3c04ea78217b/Ple%20ordinari%2009-03-2023.pdf"
-data: "2023"
+data: "2023-03-09"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2023/0b697722-ad69-4681-8661-3c04ea78217b/Ple%20ordinari%2009-03-2023.pdf"
 pagines: 27
 paraules: 11837

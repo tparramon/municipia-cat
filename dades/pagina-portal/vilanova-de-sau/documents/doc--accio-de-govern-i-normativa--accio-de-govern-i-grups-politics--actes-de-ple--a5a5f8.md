@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2021/981f8d01-5486-46e2-94ba-6a6ca7bfdc61/ACTA_PLE_2021_4_ACTA_PLE__SESSIO%20EXTRAORDINARIA%2022%20DE%20MAR%c7%20DE%202021_15032021_15032021.PDF"
-data: "2021"
+data: "2021-03-15"
 pdf: "https://media.seu-e.cat/acteca/830360009/2021/981f8d01-5486-46e2-94ba-6a6ca7bfdc61/ACTA_PLE_2021_4_ACTA_PLE__SESSIO%20EXTRAORDINARIA%2022%20DE%20MAR%c7%20DE%202021_15032021_15032021.PDF"
 pagines: 17
 paraules: 7204

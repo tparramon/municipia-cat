@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2016/256130f0-0697-4727-bf69-f87c887ebbd3/Acta%20Ple%20Ord.%2029-9-2016%20n%BA7..docx"
-data: "2016"
+data: "2016-09-29"
 pdf: "https://media.seu-e.cat/acteca/804250006/2016/256130f0-0697-4727-bf69-f87c887ebbd3/Acta%20Ple%20Ord.%2029-9-2016%20n%BA7..docx"
 pagines: 1
 paraules: 5704

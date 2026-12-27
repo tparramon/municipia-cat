@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Acta del ple extraordinari del 24 de març"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2014/acta_ple_24-03-2014.pdf"
-data: "2014"
+data: "2014-03-24"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2014/acta_ple_24-03-2014.pdf"
 pagines: 3
 paraules: 1214

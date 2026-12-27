@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17159"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715950006/2025/047d9152-c8d5-4922-8281-5be8ee8bf080/ACTA%20PLE%20ORDIN%c0RI%206%2017-06-2025.pdf"
-data: "2025"
+data: "2025-06-17"
 pdf: "https://media.seu-e.cat/acteca/1715950006/2025/047d9152-c8d5-4922-8281-5be8ee8bf080/ACTA%20PLE%20ORDIN%c0RI%206%2017-06-2025.pdf"
 pagines: 187
 paraules: 86001

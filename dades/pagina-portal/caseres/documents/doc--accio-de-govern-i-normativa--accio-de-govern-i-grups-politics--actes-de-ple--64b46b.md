@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304190004/2010/c4ac8aba-1a98-49fe-94a1-be390dc95220/Acta%20Ple%2020-12-2010.pdf"
-data: "2010"
+data: "2010-12-20"
 pdf: "https://media.seu-e.cat/acteca/4304190004/2010/c4ac8aba-1a98-49fe-94a1-be390dc95220/Acta%20Ple%2020-12-2010.pdf"
 pagines: 9
 paraules: 3843

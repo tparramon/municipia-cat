@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2017/1a8ee84c-d2a5-4664-97c8-2bdea62ae24f/ACTA%20JGL%2020-04-2017.pdf"
-data: "2017"
+data: "2017-04-20"
 pdf: "https://media.seu-e.cat/acteca/816400000/2017/1a8ee84c-d2a5-4664-97c8-2bdea62ae24f/ACTA%20JGL%2020-04-2017.pdf"
 pagines: 6
 paraules: 1979

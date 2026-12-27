@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17161"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716160009/2024/5ef0dc42-3f2a-459d-9d6c-dae58d7f1294/PLE%20EXTRAORDINARI%2014052024.pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://media.seu-e.cat/acteca/1716160009/2024/5ef0dc42-3f2a-459d-9d6c-dae58d7f1294/PLE%20EXTRAORDINARI%2014052024.pdf"
 pagines: 20
 paraules: 7503

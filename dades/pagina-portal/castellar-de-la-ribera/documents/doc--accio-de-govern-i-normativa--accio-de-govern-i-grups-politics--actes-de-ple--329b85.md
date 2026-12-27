@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2506420002/2019/f36b614b-4577-4fdc-bf09-966fb378c66e/N%fam.%2010%20de%2007-08-2019.pdf"
-data: "2019"
+data: "2019-08-07"
 pdf: "https://media.seu-e.cat/acteca/2506420002/2019/f36b614b-4577-4fdc-bf09-966fb378c66e/N%fam.%2010%20de%2007-08-2019.pdf"
 pagines: 5
 paraules: 985

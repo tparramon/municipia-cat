@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43053"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305370005/2015/6f255a71-81de-416a-b00e-1ceb5fa65ead/Acta%20Ple%20organitzaci%f3%2025-06-2015.pdf"
-data: "2015"
+data: "2015-06-25"
 pdf: "https://media.seu-e.cat/acteca/4305370005/2015/6f255a71-81de-416a-b00e-1ceb5fa65ead/Acta%20Ple%20organitzaci%f3%2025-06-2015.pdf"
 pagines: 7
 paraules: 2286

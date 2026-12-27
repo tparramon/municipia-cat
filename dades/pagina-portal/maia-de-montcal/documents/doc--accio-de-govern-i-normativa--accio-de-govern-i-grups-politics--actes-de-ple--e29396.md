@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2014/5e9e6009-0b07-449c-8b8b-3e4018d4560e/04-2014%20DATA%2028-04-2014%20ACTA%20PLE%20EXTRA.pdf"
-data: "2014"
+data: "2014-04-28"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2014/5e9e6009-0b07-449c-8b8b-3e4018d4560e/04-2014%20DATA%2028-04-2014%20ACTA%20PLE%20EXTRA.pdf"
 pagines: 1
 paraules: 309

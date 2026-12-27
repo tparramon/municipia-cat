@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43109"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310930008/2023/f43d0f89-88fd-4bd9-8010-961278604529/3.%20Ple%20ordinari%2027042023.pdf"
-data: "2023"
+data: "2023-04-27"
 pdf: "https://media.seu-e.cat/acteca/4310930008/2023/f43d0f89-88fd-4bd9-8010-961278604529/3.%20Ple%20ordinari%2027042023.pdf"
 pagines: 7
 paraules: 2443

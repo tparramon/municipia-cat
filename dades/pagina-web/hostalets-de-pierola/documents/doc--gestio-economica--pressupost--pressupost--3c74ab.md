@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08162"
 titol: "Estat liquidació Pressupost Despeses Class. Programa 2023"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2025/02/OBLIGACIONS-RECONEGUDES-NETES-CLASSIFICACIO-ECONOMICA-I-PROGRAMA_13092024.pdf"
-data: "2023"
+data: "2024-09-13"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2025/02/OBLIGACIONS-RECONEGUDES-NETES-CLASSIFICACIO-ECONOMICA-I-PROGRAMA_13092024.pdf"
 pagines: 39
 paraules: 4978

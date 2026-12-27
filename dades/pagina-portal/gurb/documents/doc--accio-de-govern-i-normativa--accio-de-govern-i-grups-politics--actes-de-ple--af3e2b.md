@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2020/d40c8c60-65c4-4861-9c52-df16c041582f/ACTA%20SETEMBRE%20NUM%209%2028092020.pdf"
-data: "2020"
+data: "2020-09-28"
 pdf: "https://media.seu-e.cat/acteca/810000000/2020/d40c8c60-65c4-4861-9c52-df16c041582f/ACTA%20SETEMBRE%20NUM%209%2028092020.pdf"
 pagines: 3
 paraules: 1324

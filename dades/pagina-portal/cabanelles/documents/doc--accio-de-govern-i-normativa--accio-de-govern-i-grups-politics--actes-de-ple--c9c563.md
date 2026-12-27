@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2019/f079d3ed-dfe1-4c91-8e04-dc9797f27b07/ACTA_PLE%206.2019%20DE%2015062019%20PLE%20EXTRAORDINARI%20CONSTITUCIO%2009072019%20.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2019/f079d3ed-dfe1-4c91-8e04-dc9797f27b07/ACTA_PLE%206.2019%20DE%2015062019%20PLE%20EXTRAORDINARI%20CONSTITUCIO%2009072019%20.pdf"
 pagines: 6
 paraules: 389

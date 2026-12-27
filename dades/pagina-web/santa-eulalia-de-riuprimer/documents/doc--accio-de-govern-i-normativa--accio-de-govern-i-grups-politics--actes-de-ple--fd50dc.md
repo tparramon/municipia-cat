@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Acta del ple ordinari del 26 de maig 2014"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2014/acta_26-05-2014.pdf"
-data: "2014"
+data: "2014-05-26"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2014/acta_26-05-2014.pdf"
 pagines: 4
 paraules: 1641

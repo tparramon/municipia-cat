@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta Ple Extraordinari dia 31 d'octubre de 2024"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2024/P-31102024.pdf"
-data: "2024"
+data: "2024-10-31"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2024/P-31102024.pdf"
 pagines: 14
 paraules: 5290

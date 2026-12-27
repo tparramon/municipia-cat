@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2020/7c195281-3c3e-4519-8157-53fbccdf244e/01-%20Acta%20n%BA%201%20-%20Ple%2030-01-2020.pdf"
-data: "2020"
+data: "2020-01-30"
 pdf: "https://media.seu-e.cat/acteca/804620002/2020/7c195281-3c3e-4519-8157-53fbccdf244e/01-%20Acta%20n%BA%201%20-%20Ple%2030-01-2020.pdf"
 pagines: 56
 paraules: 25972

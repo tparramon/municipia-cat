@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25013"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501380001/2011/029702ba-9555-4382-94c3-8dd002a8b116/Ple%20extraordinari%2019052011acta.doc"
-data: "2011"
+data: "2011-05-19"
 pdf: "https://media.seu-e.cat/acteca/2501380001/2011/029702ba-9555-4382-94c3-8dd002a8b116/Ple%20extraordinari%2019052011acta.doc"
 pagines: 1
 paraules: 2625

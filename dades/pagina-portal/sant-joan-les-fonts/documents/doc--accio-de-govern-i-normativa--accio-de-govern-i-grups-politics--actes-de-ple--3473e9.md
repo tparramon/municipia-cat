@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2023/e5ef6c45-acce-4624-aadf-32beba70caeb/ACTA%20PLE%20EXTRAORDINARI%2023022023%20SIGNADA.pdf"
-data: "2023"
+data: "2023-02-23"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2023/e5ef6c45-acce-4624-aadf-32beba70caeb/ACTA%20PLE%20EXTRAORDINARI%2023022023%20SIGNADA.pdf"
 pagines: 23
 paraules: 8343

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2018/68d10bf2-04d3-4533-8d05-09a862e9656c/acta%20ple%2021-08-2018.doc"
-data: "2018"
+data: "2018-08-21"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2018/68d10bf2-04d3-4533-8d05-09a862e9656c/acta%20ple%2021-08-2018.doc"
 pagines: 1
 paraules: 924

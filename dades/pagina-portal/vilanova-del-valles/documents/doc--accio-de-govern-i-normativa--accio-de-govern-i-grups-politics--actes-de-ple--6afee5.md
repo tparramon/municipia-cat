@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08902"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890240003/2015/cc051691-d4e1-442a-9401-aafc5aa90c52/exurgent22122015.docx"
-data: "2015"
+data: "2015-12-22"
 pdf: "https://media.seu-e.cat/acteca/890240003/2015/cc051691-d4e1-442a-9401-aafc5aa90c52/exurgent22122015.docx"
 pagines: 1
 paraules: 16370

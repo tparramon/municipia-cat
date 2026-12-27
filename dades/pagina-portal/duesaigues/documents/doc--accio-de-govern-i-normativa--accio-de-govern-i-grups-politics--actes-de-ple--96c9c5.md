@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43053"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305370005/2014/366348e4-d3d8-41ed-9987-5ca9ad2b00e7/ACTA%20PLE%2023-04-2014.pdf"
-data: "2014"
+data: "2014-04-23"
 pdf: "https://media.seu-e.cat/acteca/4305370005/2014/366348e4-d3d8-41ed-9987-5ca9ad2b00e7/ACTA%20PLE%2023-04-2014.pdf"
 pagines: 2
 paraules: 434

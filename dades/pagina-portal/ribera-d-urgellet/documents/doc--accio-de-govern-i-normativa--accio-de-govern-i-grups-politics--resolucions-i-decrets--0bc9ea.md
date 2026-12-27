@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 88/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+88+DELEGA+TINENT+ALCALDE+16072026.pdf/b097f098-8384-4458-9f34-6f908cfbc675"
-data: "2026"
+data: "2026-07-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+88+DELEGA+TINENT+ALCALDE+16072026.pdf/b097f098-8384-4458-9f34-6f908cfbc675"
 pagines: 2
 paraules: 424

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822700000/2022/dabbeb0e-0225-4eee-8da4-6ee1e0530525/07.-%20ACTA%20PLE%2003-11-2022.pdf"
-data: "2022"
+data: "2022-11-03"
 pdf: "https://media.seu-e.cat/acteca/822700000/2022/dabbeb0e-0225-4eee-8da4-6ee1e0530525/07.-%20ACTA%20PLE%2003-11-2022.pdf"
 pagines: 90
 paraules: 40733

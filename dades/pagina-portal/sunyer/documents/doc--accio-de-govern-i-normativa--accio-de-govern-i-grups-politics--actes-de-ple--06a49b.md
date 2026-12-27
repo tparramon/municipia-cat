@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2014/e72f702f-1845-4b96-8c1e-7d33caed7cb7/PLE%20EXTRAORDIN.%2021-05-14.pdf"
-data: "2021-05-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2014/e72f702f-1845-4b96-8c1e-7d33caed7cb7/PLE%20EXTRAORDIN.%2021-05-14.pdf"
 pagines: 5
 paraules: 2079

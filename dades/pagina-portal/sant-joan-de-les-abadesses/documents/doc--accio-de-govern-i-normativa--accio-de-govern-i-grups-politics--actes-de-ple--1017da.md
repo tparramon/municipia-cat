@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2026/9dc2a8f4-d88b-4c0e-af64-be57bee21ed3/ACTA%20PLENARI%20MUNICIPAL%20DE%2025052026.pdf"
-data: "2026"
+data: "2026-05-25"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2026/9dc2a8f4-d88b-4c0e-af64-be57bee21ed3/ACTA%20PLENARI%20MUNICIPAL%20DE%2025052026.pdf"
 pagines: 13
 paraules: 5497

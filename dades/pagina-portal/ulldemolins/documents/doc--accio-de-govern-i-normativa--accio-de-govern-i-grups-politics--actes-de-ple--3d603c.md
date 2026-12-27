@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2024/a931c3a5-dbf1-4c69-a71b-f66afba6d8d5/7%2008082024%20Ple%20exxtraordinari.pdf"
-data: "2024"
+data: "2024-08-08"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2024/a931c3a5-dbf1-4c69-a71b-f66afba6d8d5/7%2008082024%20Ple%20exxtraordinari.pdf"
 pagines: 33
 paraules: 13856

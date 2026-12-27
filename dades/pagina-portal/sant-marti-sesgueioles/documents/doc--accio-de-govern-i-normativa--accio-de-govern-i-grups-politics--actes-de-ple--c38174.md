@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2022/d62277b4-bd03-48b8-9f2f-3849218916c6/Acta%20Ple%20ordinari%2025-07-2022.pdf"
-data: "2022"
+data: "2022-07-25"
 pdf: "https://media.seu-e.cat/acteca/822860009/2022/d62277b4-bd03-48b8-9f2f-3849218916c6/Acta%20Ple%20ordinari%2025-07-2022.pdf"
 pagines: 8
 paraules: 3117

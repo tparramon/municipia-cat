@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2021/c6973542-5531-4caf-b069-3371d98198bf/07%20PLE%20ORDINARI%20%2027-07-2021.pdf"
-data: "2021"
+data: "2021-07-27"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2021/c6973542-5531-4caf-b069-3371d98198bf/07%20PLE%20ORDINARI%20%2027-07-2021.pdf"
 pagines: 11
 paraules: 5060

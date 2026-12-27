@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2021/fadc5cba-eea3-4023-a2d9-64eb912caf66/ACTA%20PLE%2013%20DEL%2028092021.pdf"
-data: "2021"
+data: "2021-09-28"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2021/fadc5cba-eea3-4023-a2d9-64eb912caf66/ACTA%20PLE%2013%20DEL%2028092021.pdf"
 pagines: 12
 paraules: 4704

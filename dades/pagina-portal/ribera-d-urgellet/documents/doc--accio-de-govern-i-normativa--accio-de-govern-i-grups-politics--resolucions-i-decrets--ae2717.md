@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 166/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+166+LLIC+OBRES+MARSELL+CAUP+16122026.pdf/1a9cd30b-da46-47a6-9e89-a1da3b5c31f2"
-data: "2026"
+data: "2026-12-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+166+LLIC+OBRES+MARSELL+CAUP+16122026.pdf/1a9cd30b-da46-47a6-9e89-a1da3b5c31f2"
 pagines: 8
 paraules: 2498

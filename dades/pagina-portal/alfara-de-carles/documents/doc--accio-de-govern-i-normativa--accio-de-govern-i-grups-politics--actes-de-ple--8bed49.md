@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2012/462e33ba-1941-46bb-8c7c-101aca8098e6/acta%20ple%20ordinari%2027-9-2012.pdf"
-data: "2012"
+data: "2012-09-27"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2012/462e33ba-1941-46bb-8c7c-101aca8098e6/acta%20ple%20ordinari%2027-9-2012.pdf"
 pagines: 18
 paraules: 6898

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 17/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC17+TANCAMENT+VEDAT+PIRINEUS+03032022.pdf/b5e5a979-c0d8-44f3-936c-5cf0f8d74e83"
-data: "2022"
+data: "2022-03-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC17+TANCAMENT+VEDAT+PIRINEUS+03032022.pdf/b5e5a979-c0d8-44f3-936c-5cf0f8d74e83"
 pagines: 3
 paraules: 933

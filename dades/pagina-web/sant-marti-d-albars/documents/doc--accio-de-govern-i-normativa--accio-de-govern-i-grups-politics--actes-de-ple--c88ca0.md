@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Acta del Ple del dia 3 de juny de 2026 - PENDENT"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2026/02_2026_25032026/ACTA_PLE_2_2026_ORDINARI_25032026.pdf"
-data: "2026"
+data: "2026-03-25"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2026/02_2026_25032026/ACTA_PLE_2_2026_ORDINARI_25032026.pdf"
 pagines: 8
 paraules: 3378

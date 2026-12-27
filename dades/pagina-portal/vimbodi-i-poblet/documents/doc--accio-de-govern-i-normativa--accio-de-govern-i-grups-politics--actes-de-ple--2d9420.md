@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43176"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317630008/2011/6bd1b93c-9535-42d5-8b9a-9116e0ed50c3/Acta%2011-11%20de%2026-10-11.pdf"
-data: "2026-10-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4317630008/2011/6bd1b93c-9535-42d5-8b9a-9116e0ed50c3/Acta%2011-11%20de%2026-10-11.pdf"
 pagines: 7
 paraules: 1913

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301730008/2015/67d65f2f-2da0-4d9c-b071-6a0c69ac25ff/Acta%20PLE%2020-03-2015.pdf"
-data: "2015"
+data: "2015-03-20"
 pdf: "https://media.seu-e.cat/acteca/4301730008/2015/67d65f2f-2da0-4d9c-b071-6a0c69ac25ff/Acta%20PLE%2020-03-2015.pdf"
 pagines: 11
 paraules: 5273

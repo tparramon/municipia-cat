@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 88/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+88+DIVISIO+HORITZONTAL+14072021.pdf/b833e21e-49d2-4b6f-a71d-748a129c4760"
-data: "2021"
+data: "2021-07-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+88+DIVISIO+HORITZONTAL+14072021.pdf/b833e21e-49d2-4b6f-a71d-748a129c4760"
 pagines: 2
 paraules: 512

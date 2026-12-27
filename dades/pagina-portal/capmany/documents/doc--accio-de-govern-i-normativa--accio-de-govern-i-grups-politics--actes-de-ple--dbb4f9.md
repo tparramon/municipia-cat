@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2017/8f8b11db-a6a5-48af-8511-36e8e381abf2/ACTA%20PLE%20SETEMBRE%2028092017.pdf"
-data: "2017"
+data: "2017-09-28"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2017/8f8b11db-a6a5-48af-8511-36e8e381abf2/ACTA%20PLE%20SETEMBRE%2028092017.pdf"
 pagines: 8
 paraules: 336

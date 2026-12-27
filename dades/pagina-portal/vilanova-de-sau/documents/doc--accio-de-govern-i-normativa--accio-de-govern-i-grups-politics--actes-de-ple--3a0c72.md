@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2022/84344e6e-343c-46c4-92e4-1d44d40fa5d6/ACTA_PLE_2022_1_SESSIO%20ORDINARIA%207%20DE%20FEBRER%20DE%202022_31012022.pdf"
-data: "2022"
+data: "2022-01-31"
 pdf: "https://media.seu-e.cat/acteca/830360009/2022/84344e6e-343c-46c4-92e4-1d44d40fa5d6/ACTA_PLE_2022_1_SESSIO%20ORDINARIA%207%20DE%20FEBRER%20DE%202022_31012022.pdf"
 pagines: 19
 paraules: 8235

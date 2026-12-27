@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 69/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+69+TARGETA+DOLORES+DALMAU+03062022.pdf/3e815415-2df2-4d8c-b3f4-0f5fd4d511b7"
-data: "2022"
+data: "2022-06-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+69+TARGETA+DOLORES+DALMAU+03062022.pdf/3e815415-2df2-4d8c-b3f4-0f5fd4d511b7"
 pagines: 1
 paraules: 169

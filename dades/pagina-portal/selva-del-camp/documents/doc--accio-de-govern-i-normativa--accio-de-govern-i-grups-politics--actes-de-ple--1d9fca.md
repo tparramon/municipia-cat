@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2018/e30c0de0-0220-4b80-a15e-b32c92c6e745/Acta%20PLE%2011-12-2018,%20sessi%f3%20ordin%e0ria.pdf"
-data: "2018"
+data: "2018-12-11"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2018/e30c0de0-0220-4b80-a15e-b32c92c6e745/Acta%20PLE%2011-12-2018,%20sessi%f3%20ordin%e0ria.pdf"
 pagines: 55
 paraules: 18832

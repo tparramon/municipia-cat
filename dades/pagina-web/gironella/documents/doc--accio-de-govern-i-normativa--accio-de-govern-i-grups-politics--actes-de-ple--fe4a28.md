@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08092"
 titol: "PLE EXTRA 2025 12 16 anonimitzat compressed 1"
 url: "https://gironella.cat/wp-content/uploads/2026/02/PLE-EXTRA-2025-12-16_anonimitzat_compressed-1.pdf"
-data: "2026"
+data: "2025-12-16"
 pdf: "https://gironella.cat/wp-content/uploads/2026/02/PLE-EXTRA-2025-12-16_anonimitzat_compressed-1.pdf"
 pagines: 32
 paraules: 11546

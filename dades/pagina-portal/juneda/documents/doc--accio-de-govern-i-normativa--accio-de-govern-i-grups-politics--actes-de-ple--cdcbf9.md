@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2020/d9e67d28-1d7d-4033-a0b4-c1f88b7c9319/ActaPleExtr%2022-12-20.doc"
-data: "2022-12-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2020/d9e67d28-1d7d-4033-a0b4-c1f88b7c9319/ActaPleExtr%2022-12-20.doc"
 pagines: 1
 paraules: 3411

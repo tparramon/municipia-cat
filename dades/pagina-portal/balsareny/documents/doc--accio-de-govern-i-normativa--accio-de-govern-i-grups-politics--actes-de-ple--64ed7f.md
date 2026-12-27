@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2023/7b798eef-6af5-4cd5-9219-ad86cc908b8c/Acta%202-5-2023%20anonimitzada.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/801800000/2023/7b798eef-6af5-4cd5-9219-ad86cc908b8c/Acta%202-5-2023%20anonimitzada.pdf"
 pagines: 3
 paraules: 819

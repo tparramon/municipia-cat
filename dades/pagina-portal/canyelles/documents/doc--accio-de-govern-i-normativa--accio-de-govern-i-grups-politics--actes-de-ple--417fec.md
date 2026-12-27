@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08043"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804310007/2019/c8ad1d7a-f527-475f-bb4f-4f88539534a2/7-2019%20-%20Extraordinari%20de%20constituci%f3.pdf"
-data: "2019"
+data: "2019-07-02"
 pdf: "https://media.seu-e.cat/acteca/804310007/2019/c8ad1d7a-f527-475f-bb4f-4f88539534a2/7-2019%20-%20Extraordinari%20de%20constituci%f3.pdf"
 pagines: 5
 paraules: 2510

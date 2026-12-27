@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17086"
 titol: "10 04 2024"
 url: "https://www.seu-e.cat/documents/1679215/16943818/10-04-2024+jg+la+jonquera+Censurat.pdf/fb14b4f2-fdb4-4ed4-b9b6-dc19092d2f67"
-data: "2024"
+data: "2024-04-10"
 pdf: "https://www.seu-e.cat/documents/1679215/16943818/10-04-2024+jg+la+jonquera+Censurat.pdf/fb14b4f2-fdb4-4ed4-b9b6-dc19092d2f67"
 pagines: 2
 paraules: 485

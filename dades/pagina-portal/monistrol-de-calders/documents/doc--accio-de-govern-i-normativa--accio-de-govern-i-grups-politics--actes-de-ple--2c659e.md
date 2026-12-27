@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812870005/2010/207d4584-7571-4045-af31-6ae210fb888a/08-10-09-30SETEMBRE%20-ACTA%20SOMC30092010.doc"
-data: "2010"
+data: "2010-09-30"
 pdf: "https://media.seu-e.cat/acteca/812870005/2010/207d4584-7571-4045-af31-6ae210fb888a/08-10-09-30SETEMBRE%20-ACTA%20SOMC30092010.doc"
 pagines: 1
 paraules: 3839

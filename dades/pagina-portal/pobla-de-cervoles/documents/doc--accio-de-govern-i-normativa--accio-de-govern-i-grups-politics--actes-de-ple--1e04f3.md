@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25169"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516920002/2022/b9aa5ab9-7ced-463b-a745-aef126eeceb5/ACTA%20PLE%2031012022.pdf"
-data: "2022"
+data: "2022-01-31"
 pdf: "https://media.seu-e.cat/acteca/2516920002/2022/b9aa5ab9-7ced-463b-a745-aef126eeceb5/ACTA%20PLE%2031012022.pdf"
 pagines: 6
 paraules: 1925

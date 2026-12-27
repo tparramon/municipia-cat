@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2017/0f31fbcc-ece7-4bb3-ab23-d6f76a5b20c2/ACTA%2007042017%20APROVADA.pdf"
-data: "2017"
+data: "2017-04-07"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2017/0f31fbcc-ece7-4bb3-ab23-d6f76a5b20c2/ACTA%2007042017%20APROVADA.pdf"
 pagines: 16
 paraules: 6007

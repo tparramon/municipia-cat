@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 12/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+12+PRECINTE+AIGUA+ANTONI+HERNANDEZ+23012023.pdf/ab50ac6f-0098-4c95-8f42-d4808f20062a"
-data: "2023"
+data: "2023-01-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+12+PRECINTE+AIGUA+ANTONI+HERNANDEZ+23012023.pdf/ab50ac6f-0098-4c95-8f42-d4808f20062a"
 pagines: 1
 paraules: 138

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25247"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524770005/2024/37617bde-51ec-406d-a3c4-78da85d162d4/2024_3_Acta_EXTRAordinaria_16042024.pdf"
-data: "2024"
+data: "2024-04-16"
 pdf: "https://media.seu-e.cat/acteca/2524770005/2024/37617bde-51ec-406d-a3c4-78da85d162d4/2024_3_Acta_EXTRAordinaria_16042024.pdf"
 pagines: 1
 paraules: 232

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2022/9101049b-a3fb-442f-9817-7f1746892db9/09%20Ple%2005-09-2022.pdf"
-data: "2022"
+data: "2022-09-05"
 pdf: "https://media.seu-e.cat/acteca/800760009/2022/9101049b-a3fb-442f-9817-7f1746892db9/09%20Ple%2005-09-2022.pdf"
 pagines: 41
 paraules: 14089

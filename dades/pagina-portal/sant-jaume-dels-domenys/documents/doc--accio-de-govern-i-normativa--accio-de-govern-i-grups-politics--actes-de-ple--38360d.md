@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2012/23088840-0abf-4007-a31b-349beca12b4a/ACTA%2027-09-2012.doc"
-data: "2012"
+data: "2012-09-27"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2012/23088840-0abf-4007-a31b-349beca12b4a/ACTA%2027-09-2012.doc"
 pagines: 1
 paraules: 30734

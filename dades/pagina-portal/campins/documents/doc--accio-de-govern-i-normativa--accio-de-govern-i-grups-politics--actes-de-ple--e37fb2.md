@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2022/683f134f-5929-4d3d-a7ab-c8098c23c4cc/ACTA%20DEL%20PLE%202022-0009%20sessi%f3%20extraordin%e0ria%2024-10-2022.pdf"
-data: "2022"
+data: "2022-10-24"
 pdf: "https://media.seu-e.cat/acteca/803990004/2022/683f134f-5929-4d3d-a7ab-c8098c23c4cc/ACTA%20DEL%20PLE%202022-0009%20sessi%f3%20extraordin%e0ria%2024-10-2022.pdf"
 pagines: 49
 paraules: 20459

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 69/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+69+LLIC+OBRES+CP+LA+COROMINA+08062026+%281%29.pdf/89fbcbba-fd6a-4430-92ea-c30f1f174223"
-data: "2026"
+data: "2026-06-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+69+LLIC+OBRES+CP+LA+COROMINA+08062026+%281%29.pdf/89fbcbba-fd6a-4430-92ea-c30f1f174223"
 pagines: 6
 paraules: 1391

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2518630008/2017/79341043-33d6-404e-acd6-af28cbd72181/Acta%205%20de%2024-10-2017.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/2518630008/2017/79341043-33d6-404e-acd6-af28cbd72181/Acta%205%20de%2024-10-2017.pdf"
 pagines: 3
 paraules: 1220

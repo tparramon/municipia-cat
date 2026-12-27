@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinària del ple del dia 10 de gener de 2024"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2024/2024_01/ACTA_PLE_2024_1_ORDINARI_10012024.pdf"
-data: "2024"
+data: "2024-01-10"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2024/2024_01/ACTA_PLE_2024_1_ORDINARI_10012024.pdf"
 pagines: 4
 paraules: 1845

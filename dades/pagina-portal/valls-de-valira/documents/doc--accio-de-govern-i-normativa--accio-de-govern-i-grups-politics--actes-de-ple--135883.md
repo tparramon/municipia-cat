@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523980001/2018/f61665bc-69f2-4faf-9973-2173099d4f21/3-ACTA%20PLE%2029-05-2018.pdf"
-data: "2018"
+data: "2018-05-29"
 pdf: "https://media.seu-e.cat/acteca/2523980001/2018/f61665bc-69f2-4faf-9973-2173099d4f21/3-ACTA%20PLE%2029-05-2018.pdf"
 pagines: 37
 paraules: 22240

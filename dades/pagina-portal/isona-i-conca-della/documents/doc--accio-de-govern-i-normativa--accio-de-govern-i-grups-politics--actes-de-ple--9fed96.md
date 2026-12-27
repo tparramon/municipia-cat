@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2017/384e5e5a-82e6-4dbb-a1ce-ddb5a82ec724/112.-%20Acta%20plenari%20ordinari%2002-2017,%2006-04-2017.pdf"
-data: "2017"
+data: "2017-04-06"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2017/384e5e5a-82e6-4dbb-a1ce-ddb5a82ec724/112.-%20Acta%20plenari%20ordinari%2002-2017,%2006-04-2017.pdf"
 pagines: 48
 paraules: 18872

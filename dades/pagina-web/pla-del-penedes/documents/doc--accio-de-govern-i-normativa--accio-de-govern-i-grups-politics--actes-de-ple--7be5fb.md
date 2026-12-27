@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Ordinari del 28 d'octubre del 2021"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_ORDINARI_28-10-2021.pdf"
-data: "2021"
+data: "2021-10-28"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_ORDINARI_28-10-2021.pdf"
 pagines: 145
 paraules: 81325

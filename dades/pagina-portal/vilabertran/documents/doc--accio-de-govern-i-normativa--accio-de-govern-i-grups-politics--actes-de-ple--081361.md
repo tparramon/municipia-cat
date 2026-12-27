@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2021/c60a7911-23c3-4569-817a-b758da5b83ee/ACTA%20PLE%209%20DEL%2006072021.pdf"
-data: "2021"
+data: "2021-07-06"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2021/c60a7911-23c3-4569-817a-b758da5b83ee/ACTA%20PLE%209%20DEL%2006072021.pdf"
 pagines: 5
 paraules: 1811

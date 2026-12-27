@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2024/f5f87da3-9647-4639-b158-08717581574d/Acta%20sessi%f3%20Ple%20ordinari%2020-3-2024%20aprovada%20amb%20modificacions%20en%20sessi%f3%20de%20Ple%20de%2015-5-2024.pdf"
-data: "2024"
+data: "2024-03-20"
 pdf: "https://media.seu-e.cat/acteca/820740003/2024/f5f87da3-9647-4639-b158-08717581574d/Acta%20sessi%f3%20Ple%20ordinari%2020-3-2024%20aprovada%20amb%20modificacions%20en%20sessi%f3%20de%20Ple%20de%2015-5-2024.pdf"
 pagines: 34
 paraules: 8845

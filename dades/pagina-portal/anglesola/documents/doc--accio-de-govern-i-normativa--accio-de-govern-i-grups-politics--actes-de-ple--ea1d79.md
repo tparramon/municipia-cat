@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2018/44a6a9e1-e93b-468f-a9d8-03edfb5a792b/11%20Acta%20ple%20ordinari_ple%20juliol_07092018.pdf"
-data: "2018"
+data: "2018-09-07"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2018/44a6a9e1-e93b-468f-a9d8-03edfb5a792b/11%20Acta%20ple%20ordinari_ple%20juliol_07092018.pdf"
 pagines: 19
 paraules: 7441

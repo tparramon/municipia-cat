@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08174"
 titol: "Acta 03-19 de 29 d'abril de 2019"
 url: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2019/1-aple-03-19-29042019-w.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2019/1-aple-03-19-29042019-w.pdf"
 pagines: 5
 paraules: 1376

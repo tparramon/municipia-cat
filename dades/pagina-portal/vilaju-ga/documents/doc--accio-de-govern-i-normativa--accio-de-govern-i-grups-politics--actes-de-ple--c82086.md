@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2014/56363558-f582-45ff-956f-1a37645fb84f/Acta%20PE%2010-02-14.pdf"
-data: "2010-02-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2014/56363558-f582-45ff-956f-1a37645fb84f/Acta%20PE%2010-02-14.pdf"
 pagines: 4
 paraules: 891

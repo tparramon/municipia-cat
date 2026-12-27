@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08062"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806200000/2017/ccbfcf3d-4cbf-4ba3-86ac-73ae2ebd8c33/ACTA%20DEL%20PLE%202017-0001%20[ACTA%20PLE%2003-01-17]-2.pdf"
-data: "2003-01-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/806200000/2017/ccbfcf3d-4cbf-4ba3-86ac-73ae2ebd8c33/ACTA%20DEL%20PLE%202017-0001%20[ACTA%20PLE%2003-01-17]-2.pdf"
 pagines: 3
 paraules: 1266

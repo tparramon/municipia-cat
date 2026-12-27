@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25076"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507660009/2015/7de127e0-1f5e-4f16-85e9-ded154c86f1a/07%20de%2013-06-2015%20acta%20constitucio.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/2507660009/2015/7de127e0-1f5e-4f16-85e9-ded154c86f1a/07%20de%2013-06-2015%20acta%20constitucio.pdf"
 pagines: 6
 paraules: 1587

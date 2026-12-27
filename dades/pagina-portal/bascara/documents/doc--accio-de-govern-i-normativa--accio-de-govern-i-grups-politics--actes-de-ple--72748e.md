@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2011/6307f306-6d5a-4b8f-b2cb-aa3d794c35d9/ACTA%20PLE%20ORDINARI%201-7-2011.doc"
-data: "2011"
+data: "2011-07-01"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2011/6307f306-6d5a-4b8f-b2cb-aa3d794c35d9/ACTA%20PLE%20ORDINARI%201-7-2011.doc"
 pagines: 1
 paraules: 1596

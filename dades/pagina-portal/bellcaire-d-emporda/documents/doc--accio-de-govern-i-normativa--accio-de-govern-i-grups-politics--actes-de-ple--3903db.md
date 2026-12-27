@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701820002/2020/f254e6fa-39fb-4b4a-9614-3521a5490707/ACTA%20PLE%20ORDINARI%2025052020.pdf"
-data: "2020"
+data: "2020-05-25"
 pdf: "https://media.seu-e.cat/acteca/1701820002/2020/f254e6fa-39fb-4b4a-9614-3521a5490707/ACTA%20PLE%20ORDINARI%2025052020.pdf"
 pagines: 10
 paraules: 2258

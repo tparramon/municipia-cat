@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2020/8b4543a5-1be2-4706-8457-0b27f230ec78/Acta%20Ple%20sessi%f3%20ordin%e0ria%201-7-2020.pdf"
-data: "2020"
+data: "2020-07-01"
 pdf: "https://media.seu-e.cat/acteca/820740003/2020/8b4543a5-1be2-4706-8457-0b27f230ec78/Acta%20Ple%20sessi%f3%20ordin%e0ria%201-7-2020.pdf"
 pagines: 24
 paraules: 10112

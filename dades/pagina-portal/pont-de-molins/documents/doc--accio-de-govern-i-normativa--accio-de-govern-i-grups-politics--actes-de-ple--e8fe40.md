@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2013/c0dc646e-fe41-449b-9f5c-1031ed22a935/Acta%20PO%2017-10-2013.pdf"
-data: "2013"
+data: "2013-10-17"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2013/c0dc646e-fe41-449b-9f5c-1031ed22a935/Acta%20PO%2017-10-2013.pdf"
 pagines: 28
 paraules: 9421

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2024/dec201b2-de7d-4a36-9fc3-40dd7aa1186d/03-PLE%20ORDINARI%2026-03-2024.pdf"
-data: "2024"
+data: "2024-03-26"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2024/dec201b2-de7d-4a36-9fc3-40dd7aa1186d/03-PLE%20ORDINARI%2026-03-2024.pdf"
 pagines: 20
 paraules: 9165

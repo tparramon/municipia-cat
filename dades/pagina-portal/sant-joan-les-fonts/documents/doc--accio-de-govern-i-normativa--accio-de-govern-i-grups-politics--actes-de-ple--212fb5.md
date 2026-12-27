@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2025/48481d30-2e5e-4c38-aeef-eb07e3be7379/ACTA%20PLE%20SESSIO%20EXTRAORD%2011122025.pdf"
-data: "2025"
+data: "2025-12-11"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2025/48481d30-2e5e-4c38-aeef-eb07e3be7379/ACTA%20PLE%20SESSIO%20EXTRAORD%2011122025.pdf"
 pagines: 22
 paraules: 9338

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2024/3e28d2db-03ed-4c67-b93c-4ccb763ca4ab/ACTA%20PLE%20EXTRA%2008072024.pdf"
-data: "2024"
+data: "2024-07-08"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2024/3e28d2db-03ed-4c67-b93c-4ccb763ca4ab/ACTA%20PLE%20EXTRA%2008072024.pdf"
 pagines: 7
 paraules: 2079

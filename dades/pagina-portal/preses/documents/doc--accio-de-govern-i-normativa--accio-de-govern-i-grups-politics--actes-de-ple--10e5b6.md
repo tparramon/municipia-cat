@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713900000/2026/a0a90a6c-b8e5-4d51-ac16-bcf2975ff4c5/ACTA%20PLE%2005_2026%20DE%2015102026.pdf"
-data: "2026"
+data: "2026-10-15"
 pdf: "https://media.seu-e.cat/acteca/1713900000/2026/a0a90a6c-b8e5-4d51-ac16-bcf2975ff4c5/ACTA%20PLE%2005_2026%20DE%2015102026.pdf"
 pagines: 54
 paraules: 23857

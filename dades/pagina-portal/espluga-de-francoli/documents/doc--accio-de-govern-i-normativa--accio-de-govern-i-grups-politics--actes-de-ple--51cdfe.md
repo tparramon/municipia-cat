@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2020/1b8699cc-7563-4ffc-bf5b-c861a7d8eeb3/Acta%20PLE%2021-05-2020.pdf"
-data: "2020"
+data: "2020-05-21"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2020/1b8699cc-7563-4ffc-bf5b-c861a7d8eeb3/Acta%20PLE%2021-05-2020.pdf"
 pagines: 22
 paraules: 9264

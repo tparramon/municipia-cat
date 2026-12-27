@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08145"
 titol: "ACORD DEL PLE DE 17 D'OCTUBRE DE 2023 DE MODIFICACIÓ DEL RÈGIM DE DEDICACIÓ D'UN REGIDOR"
 url: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/els-regidors-del-consistori-en-el-mandat-municipal-2015-2019/retribucions-i-bens-patrimonials-dels-carrecs-electes-municipals/retribucions-dels-carrecs-electes/acord_ple-modificacio-del-regim-de-dedicacio-dun-regidor-de-la-corporacio-17102023.pdf/view"
-data: "2023"
+data: "2023-10-17"
 pdf: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/els-regidors-del-consistori-en-el-mandat-municipal-2015-2019/retribucions-i-bens-patrimonials-dels-carrecs-electes-municipals/retribucions-dels-carrecs-electes/acord_ple-modificacio-del-regim-de-dedicacio-dun-regidor-de-la-corporacio-17102023.pdf/view"
 pagines: 5
 paraules: 695

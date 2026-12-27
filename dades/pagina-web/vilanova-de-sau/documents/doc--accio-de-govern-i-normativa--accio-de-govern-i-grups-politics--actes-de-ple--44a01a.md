@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta Ple 29 d'abril de 2019"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2019/actes/acta_ple_003_2019_extr_abril_29042019.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2019/actes/acta_ple_003_2019_extr_abril_29042019.pdf"
 pagines: 2
 paraules: 571

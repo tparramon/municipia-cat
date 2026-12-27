@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25074"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507400000/2019/0e57c410-0194-44ce-8f6a-0702d62a36f3/Acta%2002-12-19%20signat.pdf"
-data: "2002-12-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2507400000/2019/0e57c410-0194-44ce-8f6a-0702d62a36f3/Acta%2002-12-19%20signat.pdf"
 pagines: 20
 paraules: 6277

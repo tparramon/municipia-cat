@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2023/02eabe08-e8ca-46ae-b117-3dacd08803bf/Acta%20n%BA8%2026-6-2023%20Sorteig%20Mesas.pdf"
-data: "2023"
+data: "2023-06-26"
 pdf: "https://media.seu-e.cat/acteca/804250006/2023/02eabe08-e8ca-46ae-b117-3dacd08803bf/Acta%20n%BA8%2026-6-2023%20Sorteig%20Mesas.pdf"
 pagines: 1
 paraules: 307

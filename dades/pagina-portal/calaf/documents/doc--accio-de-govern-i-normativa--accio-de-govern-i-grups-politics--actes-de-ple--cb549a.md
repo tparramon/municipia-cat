@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2021/cbc67681-b75e-4526-be7f-0b87f2632ab7/3.%20ACTA%20DEL%20PLE%202021-0003%20[Acta%20sessi%f3%20ordin%e0ria%2022-03-2021].pdf"
-data: "2021"
+data: "2021-03-22"
 pdf: "https://media.seu-e.cat/acteca/803120002/2021/cbc67681-b75e-4526-be7f-0b87f2632ab7/3.%20ACTA%20DEL%20PLE%202021-0003%20[Acta%20sessi%f3%20ordin%e0ria%2022-03-2021].pdf"
 pagines: 26
 paraules: 9977

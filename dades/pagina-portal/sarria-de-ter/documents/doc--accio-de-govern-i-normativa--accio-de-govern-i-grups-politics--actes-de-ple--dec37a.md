@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718640003/2026/be8b90da-ba00-4d2e-9a9c-2a8fcdd36039/Acta%20sessi%f3%20%20Ple%2028-07-2026.pdf"
-data: "2026"
+data: "2026-07-28"
 pdf: "https://media.seu-e.cat/acteca/1718640003/2026/be8b90da-ba00-4d2e-9a9c-2a8fcdd36039/Acta%20sessi%f3%20%20Ple%2028-07-2026.pdf"
 pagines: 14
 paraules: 5486

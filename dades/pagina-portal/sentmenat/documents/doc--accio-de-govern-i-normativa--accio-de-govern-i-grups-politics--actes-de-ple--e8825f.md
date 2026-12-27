@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2024/19b1dd7e-6d66-403a-bbe6-25543a4a6784/20240604_ACTA%20DEL%20PLE%202024-0005%20[ACTA%20PLE%2025-04-24].pdf"
-data: "2025-04-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/826710007/2024/19b1dd7e-6d66-403a-bbe6-25543a4a6784/20240604_ACTA%20DEL%20PLE%202024-0005%20[ACTA%20PLE%2025-04-24].pdf"
 pagines: 36
 paraules: 12283

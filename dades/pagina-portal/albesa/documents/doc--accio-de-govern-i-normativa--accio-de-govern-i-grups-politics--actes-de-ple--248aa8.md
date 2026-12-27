@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2023/7401e0f9-8a1c-485e-8e37-f8103b7964ac/ACTA%20PLE%2028-06-2023%20SESSIO%20EXT%20URGENT.pdf"
-data: "2023"
+data: "2023-06-28"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2023/7401e0f9-8a1c-485e-8e37-f8103b7964ac/ACTA%20PLE%2028-06-2023%20SESSIO%20EXT%20URGENT.pdf"
 pagines: 3
 paraules: 856

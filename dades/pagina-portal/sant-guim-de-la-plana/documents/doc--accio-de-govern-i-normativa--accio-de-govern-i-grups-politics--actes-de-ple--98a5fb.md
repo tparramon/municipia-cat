@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25197"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2519770005/2017/715fa308-094f-4081-8900-f580af862e7c/ACTA%2023-2-2017.pdf"
-data: "2017"
+data: "2017-02-23"
 pdf: "https://media.seu-e.cat/acteca/2519770005/2017/715fa308-094f-4081-8900-f580af862e7c/ACTA%2023-2-2017.pdf"
 pagines: 4
 paraules: 802

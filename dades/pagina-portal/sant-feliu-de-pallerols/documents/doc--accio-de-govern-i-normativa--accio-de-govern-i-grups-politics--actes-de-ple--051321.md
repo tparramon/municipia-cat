@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17161"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716160009/2017/a70e836b-3c75-45b2-86ff-40b0ce688a85/ACTA%20007-2017%20DE%2031-05-2017.pdf"
-data: "2017"
+data: "2017-05-31"
 pdf: "https://media.seu-e.cat/acteca/1716160009/2017/a70e836b-3c75-45b2-86ff-40b0ce688a85/ACTA%20007-2017%20DE%2031-05-2017.pdf"
 pagines: 13
 paraules: 3993

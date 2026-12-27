@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2010/7e1dd235-0e4f-4d19-a6d5-466ae0f88c2e/Ple%20ordinari%2016-09-10.pdf"
-data: "2016-09-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/810690004/2010/7e1dd235-0e4f-4d19-a6d5-466ae0f88c2e/Ple%20ordinari%2016-09-10.pdf"
 pagines: 24
 paraules: 12649

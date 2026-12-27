@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25911"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591180001/2017/bcef737f-c9af-43e1-904c-3b23b1d6c833/acta%2013-02-2017%20extraord.doc"
-data: "2017"
+data: "2017-02-13"
 pdf: "https://media.seu-e.cat/acteca/2591180001/2017/bcef737f-c9af-43e1-904c-3b23b1d6c833/acta%2013-02-2017%20extraord.doc"
 pagines: 1
 paraules: 865

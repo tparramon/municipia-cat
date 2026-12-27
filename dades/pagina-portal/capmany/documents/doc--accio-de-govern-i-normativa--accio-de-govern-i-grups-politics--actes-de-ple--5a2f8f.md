@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2023/bb8567a9-2cbf-47ec-81ba-a1a5680b9594/ACTA_PLE%20ORDINARI%2009_2023%2020072023.pdf"
-data: "2023"
+data: "2023-07-20"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2023/bb8567a9-2cbf-47ec-81ba-a1a5680b9594/ACTA_PLE%20ORDINARI%2009_2023%2020072023.pdf"
 pagines: 13
 paraules: 6864

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2013/a0e86ff0-84b9-4c00-9cdd-34679dc8fdc9/3%20PLE%2021-02-13%20Extra.pdf"
-data: "2021-02-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/819950006/2013/a0e86ff0-84b9-4c00-9cdd-34679dc8fdc9/3%20PLE%2021-02-13%20Extra.pdf"
 pagines: 9
 paraules: 4106

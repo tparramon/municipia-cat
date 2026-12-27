@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2015/8da51a63-111c-4a71-958a-361409042dd4/1-%20ACTA%20DEL%20PLE%20extraordinari%20%20del%20%2011-03-2015.pdf"
-data: "2015"
+data: "2015-03-11"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2015/8da51a63-111c-4a71-958a-361409042dd4/1-%20ACTA%20DEL%20PLE%20extraordinari%20%20del%20%2011-03-2015.pdf"
 pagines: 9
 paraules: 3744

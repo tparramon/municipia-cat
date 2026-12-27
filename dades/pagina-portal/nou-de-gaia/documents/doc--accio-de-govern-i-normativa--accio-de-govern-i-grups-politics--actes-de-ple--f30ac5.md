@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43097"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309760009/2024/7641fa15-312e-4a6e-aa24-ca7a0045e2c1/Acta_8%2018-09-2024%20extraord.pdf"
-data: "2024"
+data: "2024-09-18"
 pdf: "https://media.seu-e.cat/acteca/4309760009/2024/7641fa15-312e-4a6e-aa24-ca7a0045e2c1/Acta_8%2018-09-2024%20extraord.pdf"
 pagines: 123
 paraules: 51170

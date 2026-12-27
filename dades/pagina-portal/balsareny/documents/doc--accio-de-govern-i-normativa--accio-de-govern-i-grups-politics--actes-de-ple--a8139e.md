@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2025/a27a5825-60da-4d4e-9449-f4296f4b5a1f/ACTA%2031-7-2025%20I%20anonimitzada.pdf"
-data: "2025"
+data: "2025-07-31"
 pdf: "https://media.seu-e.cat/acteca/801800000/2025/a27a5825-60da-4d4e-9449-f4296f4b5a1f/ACTA%2031-7-2025%20I%20anonimitzada.pdf"
 pagines: 122
 paraules: 15217

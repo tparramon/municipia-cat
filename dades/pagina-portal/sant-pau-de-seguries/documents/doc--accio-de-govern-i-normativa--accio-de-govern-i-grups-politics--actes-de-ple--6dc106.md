@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2013/2362a2b7-2ca7-4757-9d2d-7bdad8975e0f/AcPLE%202013-06-12%20N%2003%20AprovadaSignada.pdf"
-data: "2013"
+data: "2013-06-12"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2013/2362a2b7-2ca7-4757-9d2d-7bdad8975e0f/AcPLE%202013-06-12%20N%2003%20AprovadaSignada.pdf"
 pagines: 4
 paraules: 2012

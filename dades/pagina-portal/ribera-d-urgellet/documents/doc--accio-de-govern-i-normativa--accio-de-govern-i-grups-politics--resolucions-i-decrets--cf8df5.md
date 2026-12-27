@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 129/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+129+PAGAMENTS+DESEMBRE+05122025.pdf/481401ed-79be-4b87-bd23-410909ab166f"
-data: "2025"
+data: "2025-12-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+129+PAGAMENTS+DESEMBRE+05122025.pdf/481401ed-79be-4b87-bd23-410909ab166f"
 pagines: 1
 paraules: 165

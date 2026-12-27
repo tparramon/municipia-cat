@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2021/fe011086-f2ba-419d-88d2-59f82bc1fc4d/ACTA%20JGL%2021-10-2021.pdf"
-data: "2021"
+data: "2021-10-21"
 pdf: "https://media.seu-e.cat/acteca/816400000/2021/fe011086-f2ba-419d-88d2-59f82bc1fc4d/ACTA%20JGL%2021-10-2021.pdf"
 pagines: 26
 paraules: 11690

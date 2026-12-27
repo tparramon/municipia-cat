@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2017/b9471025-5baf-41d0-9647-9573da75b1d9/PLE%20ORDINARI%2013-03-2017.pdf"
-data: "2017"
+data: "2017-03-13"
 pdf: "https://media.seu-e.cat/acteca/816400000/2017/b9471025-5baf-41d0-9647-9573da75b1d9/PLE%20ORDINARI%2013-03-2017.pdf"
 pagines: 34
 paraules: 16670

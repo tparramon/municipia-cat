@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2019/b8204351-e326-4f6f-b5ed-47ed229335e0/ple%20ordinari%207-2019%2025072019.pdf"
-data: "2019"
+data: "2019-07-25"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2019/b8204351-e326-4f6f-b5ed-47ed229335e0/ple%20ordinari%207-2019%2025072019.pdf"
 pagines: 14
 paraules: 8254

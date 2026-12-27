@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43089"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308970005/2018/cace5089-bfb5-4d74-a4af-c14508985337/acta%2016102018%20extraordinaria.pdf"
-data: "2018"
+data: "2018-10-16"
 pdf: "https://media.seu-e.cat/acteca/4308970005/2018/cace5089-bfb5-4d74-a4af-c14508985337/acta%2016102018%20extraordinaria.pdf"
 pagines: 11
 paraules: 5527

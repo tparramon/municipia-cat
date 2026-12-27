@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820800000/2022/9cef9a67-dd84-4c3f-9092-c1b21976b470/ACTA%20JUNTA%20PORTAVEUS%202022-0015%20[Acta%20Junta%20Portaveus%2013-09-2022].pdf"
-data: "2022"
+data: "2022-09-13"
 pdf: "https://media.seu-e.cat/acteca/820800000/2022/9cef9a67-dd84-4c3f-9092-c1b21976b470/ACTA%20JUNTA%20PORTAVEUS%202022-0015%20[Acta%20Junta%20Portaveus%2013-09-2022].pdf"
 pagines: 4
 paraules: 1092

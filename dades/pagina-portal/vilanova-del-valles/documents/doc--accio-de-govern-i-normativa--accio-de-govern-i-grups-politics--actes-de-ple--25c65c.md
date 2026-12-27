@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08902"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890240003/2011/5fa727e3-4296-4f62-bc21-306dcb4e56d9/ex08062011tancament.doc"
-data: "2011"
+data: "2011-06-08"
 pdf: "https://media.seu-e.cat/acteca/890240003/2011/5fa727e3-4296-4f62-bc21-306dcb4e56d9/ex08062011tancament.doc"
 pagines: 1
 paraules: 483

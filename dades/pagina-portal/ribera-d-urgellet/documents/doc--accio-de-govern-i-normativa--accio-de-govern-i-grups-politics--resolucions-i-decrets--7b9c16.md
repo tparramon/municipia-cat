@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 122/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+122+DELEGA+TINENT+ALCALDE+02082024.pdf/66689284-b197-4ee7-bd8d-09aabf3a6de9"
-data: "2024"
+data: "2024-08-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+122+DELEGA+TINENT+ALCALDE+02082024.pdf/66689284-b197-4ee7-bd8d-09aabf3a6de9"
 pagines: 1
 paraules: 349

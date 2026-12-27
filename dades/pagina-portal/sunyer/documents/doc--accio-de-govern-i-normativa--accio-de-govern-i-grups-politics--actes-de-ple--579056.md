@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2023/fa865ad6-28f8-4789-9d88-225f79165a5a/Ple%20extraord.%2006-11-23%20signat.pdf"
-data: "2006-11-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2023/fa865ad6-28f8-4789-9d88-225f79165a5a/Ple%20extraord.%2006-11-23%20signat.pdf"
 pagines: 4
 paraules: 1626

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08268"
 titol: "SOL·LICITUD"
 url: "https://www.cercs.cat/media/repository/ajuntament/anuncis/doc/2026/SOL_IMPRES_SOLLICITUD_2026_02122026.pdf"
-data: "2026"
+data: "2026-12-02"
 pdf: "https://www.cercs.cat/media/repository/ajuntament/anuncis/doc/2026/SOL_IMPRES_SOLLICITUD_2026_02122026.pdf"
 pagines: 1
 paraules: 463

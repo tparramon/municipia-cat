@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple Extraordinari dia 24 de gener de 2020"
 url: "https://www.fogarsdelaselva.cat/media/repository/import/documents/documents/24012020.pdf"
-data: "2020"
+data: "2020-01-24"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/import/documents/documents/24012020.pdf"
 pagines: 6
 paraules: 2059

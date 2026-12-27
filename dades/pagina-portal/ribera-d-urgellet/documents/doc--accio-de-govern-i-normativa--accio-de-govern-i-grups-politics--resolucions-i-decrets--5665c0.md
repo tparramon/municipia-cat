@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 86/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+86+ARXIU+OBRES+MARIA+ROSA+VILANOVA+15072026.pdf/79497e0f-ba4e-4670-beb8-e77a9f5cd585"
-data: "2026"
+data: "2026-07-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+86+ARXIU+OBRES+MARIA+ROSA+VILANOVA+15072026.pdf/79497e0f-ba4e-4670-beb8-e77a9f5cd585"
 pagines: 5
 paraules: 1137

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08280"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828020002/2023/ea412dc6-620b-437b-bf4f-d40caf797fb4/2023_10_PLE%20ORDINARI_14122023.pdf"
-data: "2023"
+data: "2023-12-14"
 pdf: "https://media.seu-e.cat/acteca/828020002/2023/ea412dc6-620b-437b-bf4f-d40caf797fb4/2023_10_PLE%20ORDINARI_14122023.pdf"
 pagines: 9
 paraules: 4701

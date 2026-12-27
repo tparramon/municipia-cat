@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08225"
 titol: "Document Word 04. Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/normativa_fiscal/2027/OF_04_IMPOST_INCREMENT_VALOR_TERRENYS_URBANS_15072026.doc"
-data: "2027"
+data: "2026-07-15"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/normativa_fiscal/2027/OF_04_IMPOST_INCREMENT_VALOR_TERRENYS_URBANS_15072026.doc"
 pagines: 1
 paraules: 6527

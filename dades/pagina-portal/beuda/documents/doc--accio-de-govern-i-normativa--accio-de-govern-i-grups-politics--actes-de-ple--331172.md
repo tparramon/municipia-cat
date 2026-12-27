@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702160009/2023/c0cb34ec-2e1c-4ddb-8f6d-2ce848323b2f/ACTA%20PLE%20SESSIO%20ORDINARIA%202023%2011%20CELEBRADA%2014092023.pdf"
-data: "2023"
+data: "2023-09-14"
 pdf: "https://media.seu-e.cat/acteca/1702160009/2023/c0cb34ec-2e1c-4ddb-8f6d-2ce848323b2f/ACTA%20PLE%20SESSIO%20ORDINARIA%202023%2011%20CELEBRADA%2014092023.pdf"
 pagines: 14
 paraules: 7214

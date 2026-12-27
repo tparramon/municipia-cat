@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17083"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708340003/2024/9753628a-641f-4964-a150-ed3cb90a516e/PLEO%2001102024.pdf"
-data: "2024"
+data: "2024-10-01"
 pdf: "https://media.seu-e.cat/acteca/1708340003/2024/9753628a-641f-4964-a150-ed3cb90a516e/PLEO%2001102024.pdf"
 pagines: 33
 paraules: 13528

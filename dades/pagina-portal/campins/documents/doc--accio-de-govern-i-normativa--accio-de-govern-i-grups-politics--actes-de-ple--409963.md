@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2015/455c4a60-1723-4fc7-9e08-1984d50a3ef2/Acta%204%20de%2027-04-2015.pdf"
-data: "2015"
+data: "2015-04-27"
 pdf: "https://media.seu-e.cat/acteca/803990004/2015/455c4a60-1723-4fc7-9e08-1984d50a3ef2/Acta%204%20de%2027-04-2015.pdf"
 pagines: 2
 paraules: 491

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2023/34d955ad-249c-4d0e-b10f-250869421121/ACTA%20PLE%20EXTRA_CARTIPAS%2005_22062023.pdf"
-data: "2023"
+data: "2023-06-22"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2023/34d955ad-249c-4d0e-b10f-250869421121/ACTA%20PLE%20EXTRA_CARTIPAS%2005_22062023.pdf"
 pagines: 15
 paraules: 5292

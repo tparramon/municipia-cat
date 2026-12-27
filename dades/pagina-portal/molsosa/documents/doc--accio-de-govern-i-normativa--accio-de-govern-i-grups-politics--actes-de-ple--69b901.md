@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2016/4278e21d-8b84-4121-8a65-1e8c3abcab3e/Acta%20%203%20de%2017-6-2016.pdf"
-data: "2016"
+data: "2016-06-17"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2016/4278e21d-8b84-4121-8a65-1e8c3abcab3e/Acta%20%203%20de%2017-6-2016.pdf"
 pagines: 4
 paraules: 1959

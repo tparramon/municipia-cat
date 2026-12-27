@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 106/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+106+LLIC+OBRES+ANTONI+NADAL+16082021.pdf/61ee776f-8d1d-4754-a7d7-89b8e3e5aa4f"
-data: "2021"
+data: "2021-08-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+106+LLIC+OBRES+ANTONI+NADAL+16082021.pdf/61ee776f-8d1d-4754-a7d7-89b8e3e5aa4f"
 pagines: 2
 paraules: 578

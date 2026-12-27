@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703720002/2015/6dbc19ee-b6a4-42a6-b44b-90931551a05a/Ple%20ordinari%2027-2-2015.pdf"
-data: "2015"
+data: "2015-02-27"
 pdf: "https://media.seu-e.cat/acteca/1703720002/2015/6dbc19ee-b6a4-42a6-b44b-90931551a05a/Ple%20ordinari%2027-2-2015.pdf"
 pagines: 7
 paraules: 3601

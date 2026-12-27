@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25036"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503650006/2012/2fba1bf7-b7a7-4c84-969a-8f362d9a15f2/ACTA%20PLE%20ORDINARI%20DIA%2028-09-2012.pdf"
-data: "2012"
+data: "2012-09-28"
 pdf: "https://media.seu-e.cat/acteca/2503650006/2012/2fba1bf7-b7a7-4c84-969a-8f362d9a15f2/ACTA%20PLE%20ORDINARI%20DIA%2028-09-2012.pdf"
 pagines: 11
 paraules: 4372

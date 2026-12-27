@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 128/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+128+LINIES+FONAMENTALS+PRESSUPOST+30082024.pdf/d794434a-aefc-4c66-b868-c44f63f81e6d"
-data: "2024"
+data: "2024-08-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+128+LINIES+FONAMENTALS+PRESSUPOST+30082024.pdf/d794434a-aefc-4c66-b868-c44f63f81e6d"
 pagines: 5
 paraules: 1212

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2025/45b35c71-cd1a-42d6-bca8-9e4874fd39e5/3.-%20ACTA%20PLE%20EXTRAORDINARI%2008042025.pdf"
-data: "2025"
+data: "2025-04-08"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2025/45b35c71-cd1a-42d6-bca8-9e4874fd39e5/3.-%20ACTA%20PLE%20EXTRAORDINARI%2008042025.pdf"
 pagines: 2
 paraules: 1015

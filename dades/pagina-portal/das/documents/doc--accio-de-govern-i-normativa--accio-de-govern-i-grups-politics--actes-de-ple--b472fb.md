@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2021/928580c7-153b-4637-8b3c-bf4c99a762fa/Acta%20n%BA%201%20-%20sorteig%20mesa%20electoral%20-%2020-01-2021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2021/928580c7-153b-4637-8b3c-bf4c99a762fa/Acta%20n%BA%201%20-%20sorteig%20mesa%20electoral%20-%2020-01-2021.pdf"
 pagines: 3
 paraules: 888

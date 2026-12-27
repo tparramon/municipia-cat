@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2012/7a8b02b4-23f2-40b7-bff3-a421b9479d46/ACTA%20PLE%20ORDINARI%2025-07-12%20_Autoguardado_.pdf"
-data: "2025-07-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/829000000/2012/7a8b02b4-23f2-40b7-bff3-a421b9479d46/ACTA%20PLE%20ORDINARI%2025-07-12%20_Autoguardado_.pdf"
 pagines: 17
 paraules: 7920

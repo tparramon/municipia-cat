@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 99/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+99+LLIC+1A+OCUPA+JULIA+REQUENA+18072022.pdf/58577085-cde4-4bc8-8abf-20a80cdbb316"
-data: "2022"
+data: "2022-07-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+99+LLIC+1A+OCUPA+JULIA+REQUENA+18072022.pdf/58577085-cde4-4bc8-8abf-20a80cdbb316"
 pagines: 1
 paraules: 188

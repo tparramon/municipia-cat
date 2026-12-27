@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2021/6f3d0682-577d-4e93-81fe-36f382495e65/ACTA%20PLE%20EXTRAORDINARI%2017052021.pdf"
-data: "2021"
+data: "2021-05-17"
 pdf: "https://media.seu-e.cat/acteca/823310007/2021/6f3d0682-577d-4e93-81fe-36f382495e65/ACTA%20PLE%20EXTRAORDINARI%2017052021.pdf"
 pagines: 8
 paraules: 464

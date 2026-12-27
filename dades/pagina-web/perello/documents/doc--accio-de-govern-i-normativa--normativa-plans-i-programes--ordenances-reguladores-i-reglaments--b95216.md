@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43104"
 titol: "Ordenança municipal de camins"
 url: "http://www.elperello.cat/sites/elperello/files/recursos/Ordenances/2000-12-14_bopt_ordenanca_camins.pdf"
-data: "2000"
+data: "2000-12-14"
 pdf: "http://www.elperello.cat/sites/elperello/files/recursos/Ordenances/2000-12-14_bopt_ordenanca_camins.pdf"
 pagines: 24
 paraules: 23832

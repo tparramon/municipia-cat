@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704050006/2011/c7865b74-8de2-4275-850e-07abcc3bc454/ACTA%2021112011.pdf"
-data: "2011"
+data: "2011-11-21"
 pdf: "https://media.seu-e.cat/acteca/1704050006/2011/c7865b74-8de2-4275-850e-07abcc3bc454/ACTA%2021112011.pdf"
 pagines: 10
 paraules: 4426

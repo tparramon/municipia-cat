@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Convocatòria Ple Ordinari (25 de maig de 2020) (PDF)"
 url: "https://docs.hoobaweb.com/2063/decret-alcaldia-convocatoria-po-25-05-2020-1271759.pdf"
-data: "2020"
+data: "2020-05-25"
 pdf: "https://docs.hoobaweb.com/2063/decret-alcaldia-convocatoria-po-25-05-2020-1271759.pdf"
 pagines: 2
 paraules: 106

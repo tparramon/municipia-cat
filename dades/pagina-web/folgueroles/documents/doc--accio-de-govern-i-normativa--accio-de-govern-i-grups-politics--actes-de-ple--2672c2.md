@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta ple ordinari del 4 de novembre de 2025"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2025/ACTA_PLE_04112025_SIGNADA.pdf"
-data: "2025"
+data: "2025-11-04"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2025/ACTA_PLE_04112025_SIGNADA.pdf"
 pagines: 24
 paraules: 11775

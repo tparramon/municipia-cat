@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2026/b369086a-eabb-4c21-ad59-671a266a64d8/ACTA%20DEL%20PLE%20DE%20SETEMBRE%20AJ%20GURB%2014092026.pdf"
-data: "2026"
+data: "2026-09-14"
 pdf: "https://media.seu-e.cat/acteca/810000000/2026/b369086a-eabb-4c21-ad59-671a266a64d8/ACTA%20DEL%20PLE%20DE%20SETEMBRE%20AJ%20GURB%2014092026.pdf"
 pagines: 88
 paraules: 45941

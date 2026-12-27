@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2023/f2e23ad3-df5f-4957-bcec-47fc00a758ec/ACTA%2011-12-2023.pdf"
-data: "2023"
+data: "2023-12-11"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2023/f2e23ad3-df5f-4957-bcec-47fc00a758ec/ACTA%2011-12-2023.pdf"
 pagines: 24
 paraules: 13472

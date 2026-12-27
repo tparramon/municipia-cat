@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2022/a0febe30-29d2-41ec-9842-d1a6712f7b83/05-PLE%20EXTRAORDINARI%2012-07-2022.pdf"
-data: "2022"
+data: "2022-07-12"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2022/a0febe30-29d2-41ec-9842-d1a6712f7b83/05-PLE%20EXTRAORDINARI%2012-07-2022.pdf"
 pagines: 6
 paraules: 2520

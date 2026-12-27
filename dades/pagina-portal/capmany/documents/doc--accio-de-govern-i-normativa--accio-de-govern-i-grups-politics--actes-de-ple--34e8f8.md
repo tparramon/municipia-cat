@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2024/ca7fe994-efa6-4876-be86-9a656c6d59ff/ACTA_PLE%20ORDINARI%20ABRIL%2004_2024%2017042024.pdf"
-data: "2024"
+data: "2024-04-17"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2024/ca7fe994-efa6-4876-be86-9a656c6d59ff/ACTA_PLE%20ORDINARI%20ABRIL%2004_2024%2017042024.pdf"
 pagines: 11
 paraules: 4826

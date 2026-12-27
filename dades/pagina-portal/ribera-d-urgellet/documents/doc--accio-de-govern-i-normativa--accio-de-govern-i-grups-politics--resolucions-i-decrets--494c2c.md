@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 99/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+99+LLIC+OBRES+HUGO+VALERIO+11062024.pdf/78e156ce-0ecd-49a6-91b9-978ba4f3ecfc"
-data: "2024"
+data: "2024-06-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+99+LLIC+OBRES+HUGO+VALERIO+11062024.pdf/78e156ce-0ecd-49a6-91b9-978ba4f3ecfc"
 pagines: 5
 paraules: 1569

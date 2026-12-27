@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acta-1"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2019/acta_jgl_n1_22-1-2019.pdf"
-data: "2019"
+data: "2019-01-22"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2019/acta_jgl_n1_22-1-2019.pdf"
 pagines: 27
 paraules: 6567

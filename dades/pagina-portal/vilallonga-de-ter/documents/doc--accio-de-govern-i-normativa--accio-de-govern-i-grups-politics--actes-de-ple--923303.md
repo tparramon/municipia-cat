@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2014/a8716b1e-6ea8-4621-94ae-9ed14d6b556c/Acta%208%20Ple%206-11-2014.pdf"
-data: "2014"
+data: "2014-11-06"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2014/a8716b1e-6ea8-4621-94ae-9ed14d6b556c/Acta%208%20Ple%206-11-2014.pdf"
 pagines: 10
 paraules: 5441

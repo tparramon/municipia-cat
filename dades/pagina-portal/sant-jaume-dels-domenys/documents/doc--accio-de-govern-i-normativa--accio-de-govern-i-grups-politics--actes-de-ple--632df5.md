@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2019/c81b79ce-34e3-412d-927c-0bcf0034f485/ACTA%20PLE%20OR.%2016-09-2019.pdf"
-data: "2019"
+data: "2019-09-16"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2019/c81b79ce-34e3-412d-927c-0bcf0034f485/ACTA%20PLE%20OR.%2016-09-2019.pdf"
 pagines: 14
 paraules: 6809

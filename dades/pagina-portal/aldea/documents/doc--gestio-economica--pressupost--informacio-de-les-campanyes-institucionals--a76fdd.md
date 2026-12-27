@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
 municipi: "43904"
 titol: "Publicitat 2024"
 url: "https://www.seu-e.cat/documents/28831/17012748/publicitat+a+28-11-2024.pdf/d5584343-c86e-4502-8911-46e0c68acba3"
-data: "2024"
+data: "2024-11-28"
 pdf: "https://www.seu-e.cat/documents/28831/17012748/publicitat+a+28-11-2024.pdf/d5584343-c86e-4502-8911-46e0c68acba3"
 pagines: 5
 paraules: 1196

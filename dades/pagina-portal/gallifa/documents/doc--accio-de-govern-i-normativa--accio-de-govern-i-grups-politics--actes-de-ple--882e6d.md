@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08087"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808790004/2015/34662c4b-6ffb-4693-b878-29bd2fec8a28/ACTA%2030012015%20imprimible.pdf"
-data: "2015"
+data: "2015-01-30"
 pdf: "https://media.seu-e.cat/acteca/808790004/2015/34662c4b-6ffb-4693-b878-29bd2fec8a28/ACTA%2030012015%20imprimible.pdf"
 pagines: 3
 paraules: 1020

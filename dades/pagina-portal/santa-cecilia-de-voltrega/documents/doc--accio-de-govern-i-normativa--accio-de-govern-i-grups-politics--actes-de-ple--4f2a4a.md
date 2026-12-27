@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824390004/2015/be7d77b8-a2b4-4616-b981-959eab70d7d3/PLE%2013-06-2015.doc"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/824390004/2015/be7d77b8-a2b4-4616-b981-959eab70d7d3/PLE%2013-06-2015.doc"
 pagines: 1
 paraules: 1644

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315410007/2022/dcc0c2e2-80f9-4134-b944-2ab2002a112a/Acta%20Ple%2022-12-2022.pdf"
-data: "2022"
+data: "2022-12-22"
 pdf: "https://media.seu-e.cat/acteca/4315410007/2022/dcc0c2e2-80f9-4134-b944-2ab2002a112a/Acta%20Ple%2022-12-2022.pdf"
 pagines: 14
 paraules: 4745

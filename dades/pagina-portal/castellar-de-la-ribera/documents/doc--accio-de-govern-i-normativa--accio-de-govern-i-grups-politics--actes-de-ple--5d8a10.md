@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2506420002/2010/4ba5986d-52e1-4382-aea3-7e8a6a0570ee/Acta7%20EXTRAORDINARIA%2024-09-2010.doc"
-data: "2010"
+data: "2010-09-24"
 pdf: "https://media.seu-e.cat/acteca/2506420002/2010/4ba5986d-52e1-4382-aea3-7e8a6a0570ee/Acta7%20EXTRAORDINARIA%2024-09-2010.doc"
 pagines: 1
 paraules: 993

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2023/d7c873c0-927e-4530-bf95-f35693a1c86c/ACTA%20PLE%20EXTRAORDINARI%2001-02-2023.pdf"
-data: "2023"
+data: "2023-02-01"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2023/d7c873c0-927e-4530-bf95-f35693a1c86c/ACTA%20PLE%20EXTRAORDINARI%2001-02-2023.pdf"
 pagines: 17
 paraules: 9512

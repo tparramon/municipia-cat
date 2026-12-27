@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43060"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306070005/2020/25be66b8-8c3f-43f2-ac21-61c21f63755f/Acta%20Ple%20%2025-05-2020.pdf"
-data: "2020"
+data: "2020-05-25"
 pdf: "https://media.seu-e.cat/acteca/4306070005/2020/25be66b8-8c3f-43f2-ac21-61c21f63755f/Acta%20Ple%20%2025-05-2020.pdf"
 pagines: 21
 paraules: 10855

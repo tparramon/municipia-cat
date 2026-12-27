@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507720002/2019/3a2077f1-f8b5-4d83-8798-7b6445371ca9/ACTA%201-03-2019.pdf"
-data: "2019"
+data: "2019-03-01"
 pdf: "https://media.seu-e.cat/acteca/2507720002/2019/3a2077f1-f8b5-4d83-8798-7b6445371ca9/ACTA%201-03-2019.pdf"
 pagines: 29
 paraules: 8303

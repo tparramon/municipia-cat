@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2022/b8501c3b-3b5a-46d1-80e3-ba33d8585392/ACTA%20PLE%20EXTR%2019-07-2022.pdf"
-data: "2022"
+data: "2022-07-19"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2022/b8501c3b-3b5a-46d1-80e3-ba33d8585392/ACTA%20PLE%20EXTR%2019-07-2022.pdf"
 pagines: 40
 paraules: 19743

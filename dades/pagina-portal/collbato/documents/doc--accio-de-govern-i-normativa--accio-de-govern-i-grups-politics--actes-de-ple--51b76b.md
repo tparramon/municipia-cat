@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2025/27de4ce5-7660-48f5-b5cc-3db7d4422225/CertificatPLE29122025_conveni%20encomana%20gestio%20PIGSS.pdf"
-data: "2025"
+data: "2025-12-29"
 pdf: "https://media.seu-e.cat/acteca/806920002/2025/27de4ce5-7660-48f5-b5cc-3db7d4422225/CertificatPLE29122025_conveni%20encomana%20gestio%20PIGSS.pdf"
 pagines: 3
 paraules: 928

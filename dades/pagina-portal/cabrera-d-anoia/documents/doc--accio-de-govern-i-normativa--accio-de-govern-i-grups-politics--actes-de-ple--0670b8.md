@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802880001/2026/9c7b631c-a6b5-42d5-9542-e96d4acd1f93/02%20-08.04%20Acta%20ple%20extraordinari%2008-04-2026.pdf"
-data: "2026"
+data: "2026-04-08"
 pdf: "https://media.seu-e.cat/acteca/802880001/2026/9c7b631c-a6b5-42d5-9542-e96d4acd1f93/02%20-08.04%20Acta%20ple%20extraordinari%2008-04-2026.pdf"
 pagines: 3
 paraules: 1063

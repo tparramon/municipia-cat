@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2023/53f8933b-28bc-479b-bf75-5eef9b5527a7/4.ACTA%20PLE%2006-06-23%20extra%20aprovar%20ultimes%20actes.pdf"
-data: "2006-06-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2023/53f8933b-28bc-479b-bf75-5eef9b5527a7/4.ACTA%20PLE%2006-06-23%20extra%20aprovar%20ultimes%20actes.pdf"
 pagines: 2
 paraules: 290

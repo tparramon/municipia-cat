@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2020/1302df84-53e7-4faa-a114-fb8f144f9feb/ACTA_PLE_2020_5_ORDINARI_14072020.pdf"
-data: "2020"
+data: "2020-07-14"
 pdf: "https://media.seu-e.cat/acteca/820160009/2020/1302df84-53e7-4faa-a114-fb8f144f9feb/ACTA_PLE_2020_5_ORDINARI_14072020.pdf"
 pagines: 7
 paraules: 2569

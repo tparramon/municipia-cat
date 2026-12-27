@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2012/2a58fbe5-643d-4e2d-9679-7e41bfe664c6/Ple%20extraordinari%2020-12-12.pdf"
-data: "2020-12-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/810690004/2012/2a58fbe5-643d-4e2d-9679-7e41bfe664c6/Ple%20extraordinari%2020-12-12.pdf"
 pagines: 45
 paraules: 20469

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703910007/2018/1e58309c-3a56-40d8-ac2b-454fc61b4f0b/Acta%20ple%20extraordinari%2030-10-2018.pdf"
-data: "2018"
+data: "2018-10-30"
 pdf: "https://media.seu-e.cat/acteca/1703910007/2018/1e58309c-3a56-40d8-ac2b-454fc61b4f0b/Acta%20ple%20extraordinari%2030-10-2018.pdf"
 pagines: 19
 paraules: 8811

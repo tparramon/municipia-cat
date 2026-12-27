@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802660009/2020/98896f17-a0de-406e-9ab8-66940a0439c6/acta_ple_2_2020_%2010022020.pdf"
-data: "2020"
+data: "2020-02-10"
 pdf: "https://media.seu-e.cat/acteca/802660009/2020/98896f17-a0de-406e-9ab8-66940a0439c6/acta_ple_2_2020_%2010022020.pdf"
 pagines: 17
 paraules: 7291

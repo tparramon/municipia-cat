@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25036"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503650006/2013/3a42b0a2-1a59-40f3-9db6-485adcdd917f/ACTA%20PLE%20EXTRAORDINARI%20DIA%2012-02-2013.pdf"
-data: "2013"
+data: "2013-02-12"
 pdf: "https://media.seu-e.cat/acteca/2503650006/2013/3a42b0a2-1a59-40f3-9db6-485adcdd917f/ACTA%20PLE%20EXTRAORDINARI%20DIA%2012-02-2013.pdf"
 pagines: 8
 paraules: 3269

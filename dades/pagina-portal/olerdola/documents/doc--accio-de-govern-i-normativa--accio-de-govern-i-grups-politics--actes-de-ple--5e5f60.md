@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2025/5515c29a-0902-436c-9209-31e9e21377be/7%20ACTA_PLE%20OLERDOLA%20DE%20DATA%2005082025.pdf"
-data: "2025"
+data: "2025-08-05"
 pdf: "https://media.seu-e.cat/acteca/814580001/2025/5515c29a-0902-436c-9209-31e9e21377be/7%20ACTA_PLE%20OLERDOLA%20DE%20DATA%2005082025.pdf"
 pagines: 44
 paraules: 20520

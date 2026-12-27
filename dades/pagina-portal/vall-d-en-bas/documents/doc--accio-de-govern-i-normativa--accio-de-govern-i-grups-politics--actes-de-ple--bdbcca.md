@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2024/0be6871f-ea0d-42ec-a327-dc945830d688/Acta%20Ple%2024092024_signada.pdf"
-data: "2024"
+data: "2024-09-24"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2024/0be6871f-ea0d-42ec-a327-dc945830d688/Acta%20Ple%2024092024_signada.pdf"
 pagines: 39
 paraules: 14927

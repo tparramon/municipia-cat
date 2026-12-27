@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2017/fb8f4f4a-1f83-45d9-a985-dfd086033d8c/ACTA%203-7-2017.pdf"
-data: "2017"
+data: "2017-07-03"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2017/fb8f4f4a-1f83-45d9-a985-dfd086033d8c/ACTA%203-7-2017.pdf"
 pagines: 8
 paraules: 3705

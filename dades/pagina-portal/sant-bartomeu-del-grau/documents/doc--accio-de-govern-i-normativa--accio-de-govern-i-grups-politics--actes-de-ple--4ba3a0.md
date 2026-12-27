@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2012/ce85616a-6c40-43e5-9e4b-027d31a535fa/7%20PLE%2025-07-12%20Extra.pdf"
-data: "2025-07-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/819950006/2012/ce85616a-6c40-43e5-9e4b-027d31a535fa/7%20PLE%2025-07-12%20Extra.pdf"
 pagines: 5
 paraules: 1766

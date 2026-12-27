@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2017/19ae5649-0d7d-4b46-854a-f94709989132/ACTA%20ANONI%20JGL_30012017.pdf"
-data: "2017"
+data: "2017-01-30"
 pdf: "https://media.seu-e.cat/acteca/814580001/2017/19ae5649-0d7d-4b46-854a-f94709989132/ACTA%20ANONI%20JGL_30012017.pdf"
 pagines: 3
 paraules: 189

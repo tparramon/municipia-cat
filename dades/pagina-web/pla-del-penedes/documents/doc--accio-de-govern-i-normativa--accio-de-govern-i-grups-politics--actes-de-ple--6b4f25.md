@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Ordinari - 21 d'octubre 2025"
 url: "https://www.elpladelpenedes.cat/media/repository/imatges_noticies/2025/12_Desembre/ACTA_PLE__ORDINARI_21-10-2025.pdf"
-data: "2025"
+data: "2025-10-21"
 pdf: "https://www.elpladelpenedes.cat/media/repository/imatges_noticies/2025/12_Desembre/ACTA_PLE__ORDINARI_21-10-2025.pdf"
 pagines: 192
 paraules: 81154

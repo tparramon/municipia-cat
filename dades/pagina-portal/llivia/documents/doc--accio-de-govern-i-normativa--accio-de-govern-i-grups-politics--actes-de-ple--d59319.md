@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2012/4bebbd56-66b2-42c2-af69-64fbf99656ce/Esborrany%20acta%20Ple%20dia%2004-10-2012,%20n%fam.%204-2012.pdf"
-data: "2012"
+data: "2012-10-04"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2012/4bebbd56-66b2-42c2-af69-64fbf99656ce/Esborrany%20acta%20Ple%20dia%2004-10-2012,%20n%fam.%204-2012.pdf"
 pagines: 16
 paraules: 6951

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08004"
 titol: "Addenda conveni agrupació d'entitats - Programa treball i formació 2026"
 url: "https://www.alpens.cat/media/repository/documents_oficials/convenis/treball_i_formacio_2026/CONV_ADDENDA_TREBALL_I_FORMACIO_2026_16092026.pdf"
-data: "2026"
+data: "2026-09-16"
 pdf: "https://www.alpens.cat/media/repository/documents_oficials/convenis/treball_i_formacio_2026/CONV_ADDENDA_TREBALL_I_FORMACIO_2026_16092026.pdf"
 pagines: 4
 paraules: 1104

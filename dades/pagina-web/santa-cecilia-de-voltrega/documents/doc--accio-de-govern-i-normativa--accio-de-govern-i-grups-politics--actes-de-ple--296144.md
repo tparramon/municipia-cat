@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Acta del Ple del dia 17 de juny de 2023"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2023/04_17062023/ACTA_PLE_4_2023_CONSTITUCIO_17062023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2023/04_17062023/ACTA_PLE_4_2023_CONSTITUCIO_17062023.pdf"
 pagines: 4
 paraules: 1759

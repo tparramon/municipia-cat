@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2016/01017a30-4995-453d-a2ef-bd69a3b0b2d0/ACTA%20PLE%20EX.%2031-08-2016.pdf"
-data: "2016"
+data: "2016-08-31"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2016/01017a30-4995-453d-a2ef-bd69a3b0b2d0/ACTA%20PLE%20EX.%2031-08-2016.pdf"
 pagines: 2
 paraules: 724

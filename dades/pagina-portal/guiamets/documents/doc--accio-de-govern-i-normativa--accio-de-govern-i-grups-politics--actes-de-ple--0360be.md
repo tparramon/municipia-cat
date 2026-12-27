@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2011/bb86acdf-54c0-48cd-bc15-ecd0765978b7/7-%20ACTA%20PLE%20extraordinari%2027-07-2011.doc"
-data: "2011"
+data: "2011-07-27"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2011/bb86acdf-54c0-48cd-bc15-ecd0765978b7/7-%20ACTA%20PLE%20extraordinari%2027-07-2011.doc"
 pagines: 1
 paraules: 288

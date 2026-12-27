@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2017/cf14add4-77e7-4e72-a68a-b9afac13951d/01%2008%20002%20005%202017%20ACTA%20PLE%20MAR%c7%2030032017.pdf"
-data: "2017"
+data: "2017-03-30"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2017/cf14add4-77e7-4e72-a68a-b9afac13951d/01%2008%20002%20005%202017%20ACTA%20PLE%20MAR%c7%2030032017.pdf"
 pagines: 16
 paraules: 751

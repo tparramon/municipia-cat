@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2015/2290a24c-e2ee-4203-86bf-19418e2dfa95/02.%20Acta%20del%20ple%20extraordinari%2020-01-15.pdf"
-data: "2020-01-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2015/2290a24c-e2ee-4203-86bf-19418e2dfa95/02.%20Acta%20del%20ple%20extraordinari%2020-01-15.pdf"
 pagines: 9
 paraules: 3939

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2023/4c84d162-6b74-414f-97be-ed3f2d719808/1.-%20ACTA%20PLE%20ORDINARI%20M%2023012023.pdf"
-data: "2023"
+data: "2023-01-23"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2023/4c84d162-6b74-414f-97be-ed3f2d719808/1.-%20ACTA%20PLE%20ORDINARI%20M%2023012023.pdf"
 pagines: 22
 paraules: 10797

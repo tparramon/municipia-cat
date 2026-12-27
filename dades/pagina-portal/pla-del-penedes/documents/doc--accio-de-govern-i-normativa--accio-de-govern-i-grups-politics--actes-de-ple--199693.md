@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2025/79cb443c-5b7a-4803-9808-ef363c604900/ACTA%20JGL%2006-05-2025.pdf"
-data: "2025"
+data: "2025-05-06"
 pdf: "https://media.seu-e.cat/acteca/816400000/2025/79cb443c-5b7a-4803-9808-ef363c604900/ACTA%20JGL%2006-05-2025.pdf"
 pagines: 34
 paraules: 1830

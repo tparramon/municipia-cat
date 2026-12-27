@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17120"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712080001/2017/b4543185-bbe3-42eb-acb5-e42c03c0ca0b/ACTA%20PLE%2026102017.pdf"
-data: "2017"
+data: "2017-10-26"
 pdf: "https://media.seu-e.cat/acteca/1712080001/2017/b4543185-bbe3-42eb-acb5-e42c03c0ca0b/ACTA%20PLE%2026102017.pdf"
 pagines: 25
 paraules: 1737

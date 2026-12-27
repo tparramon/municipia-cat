@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2021/c8a74623-007d-4225-8b0c-34a5b58b6940/ACTA%20PEXU%201-2021%20DE%2020-01-21%20EXTRACTE.pdf"
-data: "2020-01-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2021/c8a74623-007d-4225-8b0c-34a5b58b6940/ACTA%20PEXU%201-2021%20DE%2020-01-21%20EXTRACTE.pdf"
 pagines: 4
 paraules: 632

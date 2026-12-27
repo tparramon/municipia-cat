@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 146/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+146+LLIC+OBRES+DOLORS+VIDAL+29112021.pdf/b1d66a4a-f434-4cd9-9b55-17426dca4649"
-data: "2021"
+data: "2021-11-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+146+LLIC+OBRES+DOLORS+VIDAL+29112021.pdf/b1d66a4a-f434-4cd9-9b55-17426dca4649"
 pagines: 2
 paraules: 570

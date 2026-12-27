@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2011/47f42ffd-8758-4ec2-b6c5-52dc3c5a8eda/acta%20ple%206-7-2011.pdf"
-data: "2011"
+data: "2011-07-06"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2011/47f42ffd-8758-4ec2-b6c5-52dc3c5a8eda/acta%20ple%206-7-2011.pdf"
 pagines: 12
 paraules: 4295

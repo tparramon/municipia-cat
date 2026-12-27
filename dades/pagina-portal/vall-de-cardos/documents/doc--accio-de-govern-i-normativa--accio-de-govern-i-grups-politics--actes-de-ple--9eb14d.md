@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590100000/2019/7a2b5192-0d98-4b27-83cd-e748d53c4e37/ACTA%20PLE_ORD_26072019.pdf"
-data: "2019"
+data: "2019-07-26"
 pdf: "https://media.seu-e.cat/acteca/2590100000/2019/7a2b5192-0d98-4b27-83cd-e748d53c4e37/ACTA%20PLE_ORD_26072019.pdf"
 pagines: 23
 paraules: 7266

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17050"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705020002/2020/63ee7945-c86d-4893-bf15-52379ec0a46a/Acta%20Ple%2021-12-2020.pdf"
-data: "2020"
+data: "2020-12-21"
 pdf: "https://media.seu-e.cat/acteca/1705020002/2020/63ee7945-c86d-4893-bf15-52379ec0a46a/Acta%20Ple%2021-12-2020.pdf"
 pagines: 16
 paraules: 10010

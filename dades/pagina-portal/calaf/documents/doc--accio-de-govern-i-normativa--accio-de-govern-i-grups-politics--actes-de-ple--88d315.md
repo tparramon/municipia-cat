@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2023/69bc25c5-9d0b-4c77-85f9-ae37c6682b16/1.%20ACTA%20DEL%20PLE%202023-0001%20[Acta%20sessi%f3%20ordin%e0ria%2030-01-2023].pdf"
-data: "2023"
+data: "2023-01-30"
 pdf: "https://media.seu-e.cat/acteca/803120002/2023/69bc25c5-9d0b-4c77-85f9-ae37c6682b16/1.%20ACTA%20DEL%20PLE%202023-0001%20[Acta%20sessi%f3%20ordin%e0ria%2030-01-2023].pdf"
 pagines: 43
 paraules: 20551

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 142/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+142+ADJUDICACI%C3%93+27102022.pdf/3037428f-fa77-466e-be67-46a88af9b36e"
-data: "2022"
+data: "2022-10-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+142+ADJUDICACI%C3%93+27102022.pdf/3037428f-fa77-466e-be67-46a88af9b36e"
 pagines: 2
 paraules: 276

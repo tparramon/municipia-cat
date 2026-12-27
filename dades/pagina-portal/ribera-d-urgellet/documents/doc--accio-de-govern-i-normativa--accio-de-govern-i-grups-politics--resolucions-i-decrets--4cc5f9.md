@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 47/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+47+LLIC+OBRES+MANEL+JOVAL+31032026.pdf/81bbd329-70a7-47c5-9bc1-91f1a3149046"
-data: "2026"
+data: "2026-03-31"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+47+LLIC+OBRES+MANEL+JOVAL+31032026.pdf/81bbd329-70a7-47c5-9bc1-91f1a3149046"
 pagines: 5
 paraules: 1191

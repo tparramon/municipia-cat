@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2024/85321a7b-83f0-41a3-b08e-8fa79c03f5ef/ACTA%20DEL%20PLE%20DE%20MAIG%202024%20signada%2023052024.pdf"
-data: "2024"
+data: "2024-05-23"
 pdf: "https://media.seu-e.cat/acteca/810000000/2024/85321a7b-83f0-41a3-b08e-8fa79c03f5ef/ACTA%20DEL%20PLE%20DE%20MAIG%202024%20signada%2023052024.pdf"
 pagines: 41
 paraules: 29332

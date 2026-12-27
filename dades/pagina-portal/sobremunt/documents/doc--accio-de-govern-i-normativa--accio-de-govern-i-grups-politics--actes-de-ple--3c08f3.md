@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827110007/2024/899054df-a0a2-4a79-906f-3a4c3b3044b2/ACTA_PLE__EXTRAORDINARI%20SORTEIG%20MEMBRES%20MESA%20ELECCIONS%20PARLAMENT%20EUROPEU_16052024.pdf"
-data: "2024"
+data: "2024-05-16"
 pdf: "https://media.seu-e.cat/acteca/827110007/2024/899054df-a0a2-4a79-906f-3a4c3b3044b2/ACTA_PLE__EXTRAORDINARI%20SORTEIG%20MEMBRES%20MESA%20ELECCIONS%20PARLAMENT%20EUROPEU_16052024.pdf"
 pagines: 2
 paraules: 294

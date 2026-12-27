@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2021/094f37be-b84e-425f-b17b-d3cd0b34da1b/8-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2004-10-2021.pdf"
-data: "2021"
+data: "2021-10-04"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2021/094f37be-b84e-425f-b17b-d3cd0b34da1b/8-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2004-10-2021.pdf"
 pagines: 25
 paraules: 9430

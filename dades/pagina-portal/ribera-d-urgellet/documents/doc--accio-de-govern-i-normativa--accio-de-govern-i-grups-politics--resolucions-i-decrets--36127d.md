@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 68/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+68+CAL+NANO+08062026.pdf/a5f72af4-35fe-48c5-8c04-f39aed0bd12e"
-data: "2026"
+data: "2026-06-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+68+CAL+NANO+08062026.pdf/a5f72af4-35fe-48c5-8c04-f39aed0bd12e"
 pagines: 5
 paraules: 1169

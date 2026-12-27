@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2022/a3eeb32c-4e98-4393-911f-4b6a08721c44/acta%20ple%20extraordinari%20s.7.2022%20de%2009122022.pdf"
-data: "2022"
+data: "2022-12-09"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2022/a3eeb32c-4e98-4393-911f-4b6a08721c44/acta%20ple%20extraordinari%20s.7.2022%20de%2009122022.pdf"
 pagines: 76
 paraules: 29652

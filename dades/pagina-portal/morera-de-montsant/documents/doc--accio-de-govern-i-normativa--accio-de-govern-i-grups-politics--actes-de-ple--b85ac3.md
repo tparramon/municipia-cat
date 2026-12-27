@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309600000/2024/b0e7937b-1f9e-4295-aaa2-80a35a5efe74/2%2016022024%20Ple%20extraordinari%20urgent.pdf"
-data: "2024"
+data: "2024-02-16"
 pdf: "https://media.seu-e.cat/acteca/4309600000/2024/b0e7937b-1f9e-4295-aaa2-80a35a5efe74/2%2016022024%20Ple%20extraordinari%20urgent.pdf"
 pagines: 4
 paraules: 1775

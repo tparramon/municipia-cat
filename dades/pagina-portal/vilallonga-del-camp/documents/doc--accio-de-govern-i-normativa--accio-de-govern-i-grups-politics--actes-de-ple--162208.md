@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2010/ec363310-85c4-4dcd-8910-51a95a8f78fa/ACTA%20SESSI%d3%20ORDIN%c0RIA%202-9-2010.doc"
-data: "2010"
+data: "2010-09-02"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2010/ec363310-85c4-4dcd-8910-51a95a8f78fa/ACTA%20SESSI%d3%20ORDIN%c0RIA%202-9-2010.doc"
 pagines: 1
 paraules: 6159

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2012/07d1adff-c699-4579-91d2-520a55d289ef/ACTA%2003-09-2012.TRAMESA%20TELEM%c0TICA.doc"
-data: "2012"
+data: "2012-09-03"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2012/07d1adff-c699-4579-91d2-520a55d289ef/ACTA%2003-09-2012.TRAMESA%20TELEM%c0TICA.doc"
 pagines: 1
 paraules: 15703

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 2 de juny de 2015"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2015/2015-06-02_1.pdf"
-data: "2015"
+data: "2015-06-02"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2015/2015-06-02_1.pdf"
 pagines: 6
 paraules: 2712

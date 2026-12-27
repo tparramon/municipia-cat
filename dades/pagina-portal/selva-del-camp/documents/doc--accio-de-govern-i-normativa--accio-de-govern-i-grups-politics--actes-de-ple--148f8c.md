@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2022/45eff3f2-3409-4f8d-9409-b307ddc03266/4.ACTA%20Ple%2028-6-2022_ordinari_s.pdf"
-data: "2022"
+data: "2022-06-28"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2022/45eff3f2-3409-4f8d-9409-b307ddc03266/4.ACTA%20Ple%2028-6-2022_ordinari_s.pdf"
 pagines: 45
 paraules: 18168

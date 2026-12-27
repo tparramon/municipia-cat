@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2023/0212d32f-9032-4f91-bffd-4fb66da49642/ACTA%20PLE%20ORDINARI%2010_28122023.pdf"
-data: "2023"
+data: "2023-12-28"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2023/0212d32f-9032-4f91-bffd-4fb66da49642/ACTA%20PLE%20ORDINARI%2010_28122023.pdf"
 pagines: 21
 paraules: 6729

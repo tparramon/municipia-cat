@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2019/8827865b-d666-4e48-86e2-9fc231a0192c/Acta%20Ple%20Extraordinari%20Urgent%2014112019.pdf"
-data: "2019"
+data: "2019-11-14"
 pdf: "https://media.seu-e.cat/acteca/813790004/2019/8827865b-d666-4e48-86e2-9fc231a0192c/Acta%20Ple%20Extraordinari%20Urgent%2014112019.pdf"
 pagines: 8
 paraules: 492

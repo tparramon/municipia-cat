@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08087"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808790004/2015/8dc5c8d9-bc55-4db2-8f09-3457cfe945a1/ACTA%2029082015.pdf"
-data: "2015"
+data: "2015-08-29"
 pdf: "https://media.seu-e.cat/acteca/808790004/2015/8dc5c8d9-bc55-4db2-8f09-3457cfe945a1/ACTA%2029082015.pdf"
 pagines: 12
 paraules: 3985

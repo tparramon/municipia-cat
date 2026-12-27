@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2010/10f866df-c902-4a73-8eef-db6f7c0f86d9/PLE%202010-10-20%20N05%20EACAT.pdf"
-data: "2010"
+data: "2010-10-20"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2010/10f866df-c902-4a73-8eef-db6f7c0f86d9/PLE%202010-10-20%20N05%20EACAT.pdf"
 pagines: 7
 paraules: 2778

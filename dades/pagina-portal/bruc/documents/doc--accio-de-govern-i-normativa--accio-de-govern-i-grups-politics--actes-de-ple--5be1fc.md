@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2017/9dffc2b2-3bdb-445f-ad40-309bd0b32b36/ACTA%20PLE%2026042017%2004.pdf"
-data: "2017"
+data: "2017-04-26"
 pdf: "https://media.seu-e.cat/acteca/802530008/2017/9dffc2b2-3bdb-445f-ad40-309bd0b32b36/ACTA%20PLE%2026042017%2004.pdf"
 pagines: 19
 paraules: 8550

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2021/2da63fdc-3b27-4a97-acd0-ddc1cba61b1a/ACTA_PLE_13052021_SIGNADA.pdf"
-data: "2021"
+data: "2021-05-13"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2021/2da63fdc-3b27-4a97-acd0-ddc1cba61b1a/ACTA_PLE_13052021_SIGNADA.pdf"
 pagines: 54
 paraules: 20698

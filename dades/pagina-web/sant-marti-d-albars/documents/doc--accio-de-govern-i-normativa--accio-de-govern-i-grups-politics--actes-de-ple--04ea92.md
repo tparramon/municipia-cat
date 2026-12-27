@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Acta del Ple del dia 15 de maig de 2024"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2024/4_2024_15052024/ACTA_PLE_4_2024_ORDINARIA_15052024.pdf"
-data: "2024"
+data: "2024-05-15"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2024/4_2024_15052024/ACTA_PLE_4_2024_ORDINARIA_15052024.pdf"
 pagines: 12
 paraules: 5909

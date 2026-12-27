@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2013/b41ee55c-c958-4a76-bb11-0d2c4e9390cf/Acta%2028-06-2013.pdf"
-data: "2013"
+data: "2013-06-28"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2013/b41ee55c-c958-4a76-bb11-0d2c4e9390cf/Acta%2028-06-2013.pdf"
 pagines: 4
 paraules: 1989

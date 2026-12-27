@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2014/d35fca6f-37af-4c7c-9a68-7123e87471c7/ACTA%20PLE%20DE%2025-07-14.pdf"
-data: "2025-07-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2014/d35fca6f-37af-4c7c-9a68-7123e87471c7/ACTA%20PLE%20DE%2025-07-14.pdf"
 pagines: 11
 paraules: 8236

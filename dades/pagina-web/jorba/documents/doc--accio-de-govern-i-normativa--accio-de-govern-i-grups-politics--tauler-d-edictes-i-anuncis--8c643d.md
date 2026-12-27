@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Acta d'ESMENA de l'acte de 29 de febrer de 2024, de constitució del tribunal de selecció del procés de selecció mitjançant concurs-oposició lliure d'una plaça d'auxiliar administratiu/iva mitjançant nomenament d'un fucnionari/aÌ€ria interí/na per substitució transitoÌ€ria del seu titular i constitució d'una borsa de treball per cobrir futures substitucions i vacants."
 url: "https://www.jorba.cat/media/repository/anuncis/2024/ACTA_ESMENA_ACTA_CONSTIT_TRIB_SELEC_PROVA_CATALA_AUX_ADMIN_SUBSTIT_04032024__1_.pdf"
-data: "2024"
+data: "2024-03-04"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2024/ACTA_ESMENA_ACTA_CONSTIT_TRIB_SELEC_PROVA_CATALA_AUX_ADMIN_SUBSTIT_04032024__1_.pdf"
 pagines: 2
 paraules: 721

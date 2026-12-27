@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 90/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+90+LLIC+OBRES+VANTAGE+TOWERS+SLU+29092025.pdf/ec0df63f-328e-4532-b0ee-39ec9c7d73cb"
-data: "2025"
+data: "2025-09-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+90+LLIC+OBRES+VANTAGE+TOWERS+SLU+29092025.pdf/ec0df63f-328e-4532-b0ee-39ec9c7d73cb"
 pagines: 5
 paraules: 1063

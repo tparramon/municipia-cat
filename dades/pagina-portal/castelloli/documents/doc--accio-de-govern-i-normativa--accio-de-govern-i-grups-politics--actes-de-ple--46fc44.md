@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806360009/2016/35e1c3b6-32ee-4550-a5bd-da392afcca92/101%2001%2002%2001%2000%2049%202016%20ACTA_PLE%2014072016.doc"
-data: "2016"
+data: "2016-07-14"
 pdf: "https://media.seu-e.cat/acteca/806360009/2016/35e1c3b6-32ee-4550-a5bd-da392afcca92/101%2001%2002%2001%2000%2049%202016%20ACTA_PLE%2014072016.doc"
 pagines: 1
 paraules: 4687

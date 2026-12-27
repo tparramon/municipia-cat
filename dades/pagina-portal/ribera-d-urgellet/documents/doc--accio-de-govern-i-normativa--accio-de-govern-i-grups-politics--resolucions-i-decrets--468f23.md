@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 112/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+112+CONTRAC+JOAQUIM+ANGAS+10072024.pdf/7feced79-c0da-465f-9c5b-a272176b6b33"
-data: "2024"
+data: "2024-07-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+112+CONTRAC+JOAQUIM+ANGAS+10072024.pdf/7feced79-c0da-465f-9c5b-a272176b6b33"
 pagines: 2
 paraules: 593

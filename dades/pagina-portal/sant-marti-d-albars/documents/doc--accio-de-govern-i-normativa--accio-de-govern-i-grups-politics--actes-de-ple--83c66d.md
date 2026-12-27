@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822510007/2021/39fbaabd-b275-41b1-85f3-d357e26f5f6a/ACTA_PLE%201-2020%20EXTRA%20URGENT%2020012021.doc"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/822510007/2021/39fbaabd-b275-41b1-85f3-d357e26f5f6a/ACTA_PLE%201-2020%20EXTRA%20URGENT%2020012021.doc"
 pagines: 1
 paraules: 408

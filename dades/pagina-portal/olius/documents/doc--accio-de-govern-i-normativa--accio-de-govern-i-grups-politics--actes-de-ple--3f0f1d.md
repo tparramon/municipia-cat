@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25151"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515170005/2026/2b32bb94-2ca1-4ec7-b890-cf0ad95c5b87/ACTA%20PLE%20EXTRAORDINARI%2016062025_ANONIM.pdf"
-data: "2026"
+data: "2025-06-16"
 pdf: "https://media.seu-e.cat/acteca/2515170005/2026/2b32bb94-2ca1-4ec7-b890-cf0ad95c5b87/ACTA%20PLE%20EXTRAORDINARI%2016062025_ANONIM.pdf"
 pagines: 18
 paraules: 4945

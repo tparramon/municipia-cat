@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2022/129986df-6322-47d7-8ca3-58894a18aa92/ACTA%20PLE%2008%2013-12-2022_desembre_ordinaria.pdf"
-data: "2022"
+data: "2022-12-13"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2022/129986df-6322-47d7-8ca3-58894a18aa92/ACTA%20PLE%2008%2013-12-2022_desembre_ordinaria.pdf"
 pagines: 37
 paraules: 17219

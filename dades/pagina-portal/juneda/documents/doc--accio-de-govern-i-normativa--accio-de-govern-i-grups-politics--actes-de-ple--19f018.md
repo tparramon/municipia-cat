@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2019/e8f1db85-5a28-4292-8ad8-f1fd060bf961/PLE_04072019-CARTIPAS_acta.pdf"
-data: "2019"
+data: "2019-07-04"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2019/e8f1db85-5a28-4292-8ad8-f1fd060bf961/PLE_04072019-CARTIPAS_acta.pdf"
 pagines: 15
 paraules: 5594

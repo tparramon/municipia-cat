@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 71/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+71+AUTORITZA+CLUB+CICLISTA+ARFA+25042024.pdf/bcae223a-c311-45bd-b0c1-470f07e95c05"
-data: "2024"
+data: "2024-04-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+71+AUTORITZA+CLUB+CICLISTA+ARFA+25042024.pdf/bcae223a-c311-45bd-b0c1-470f07e95c05"
 pagines: 2
 paraules: 353

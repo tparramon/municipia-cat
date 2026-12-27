@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 142/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+142+AUTORITZACIO+SOCIETAT+CA%C3%87ADORS+28102026.pdf/7528e14e-a870-4400-9e37-b11702b5134c"
-data: "2026"
+data: "2026-10-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+142+AUTORITZACIO+SOCIETAT+CA%C3%87ADORS+28102026.pdf/7528e14e-a870-4400-9e37-b11702b5134c"
 pagines: 5
 paraules: 1920

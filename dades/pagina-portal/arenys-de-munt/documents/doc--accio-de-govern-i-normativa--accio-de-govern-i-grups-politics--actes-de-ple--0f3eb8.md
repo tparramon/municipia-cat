@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2025/6375389e-e295-4be6-8c21-1c7c6fa5b4ce/11%20Ple%2018-11-2025.pdf"
-data: "2025"
+data: "2025-11-18"
 pdf: "https://media.seu-e.cat/acteca/800760009/2025/6375389e-e295-4be6-8c21-1c7c6fa5b4ce/11%20Ple%2018-11-2025.pdf"
 pagines: 49
 paraules: 18326

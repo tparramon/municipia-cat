@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2015/7ffc7fc9-7743-4de5-810b-789a5f9cee04/ACTA%20PLE%209-04-2015.docx"
-data: "2015"
+data: "2015-04-09"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2015/7ffc7fc9-7743-4de5-810b-789a5f9cee04/ACTA%20PLE%209-04-2015.docx"
 pagines: 1
 paraules: 621

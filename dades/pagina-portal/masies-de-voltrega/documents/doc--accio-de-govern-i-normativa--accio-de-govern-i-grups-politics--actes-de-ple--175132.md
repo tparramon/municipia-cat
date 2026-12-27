@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08117"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811730008/2017/5b10296b-8c2f-4f58-b6aa-29cfb8b07be8/ACTA%20SESSI%d3%2021082017.pdf"
-data: "2017"
+data: "2017-08-21"
 pdf: "https://media.seu-e.cat/acteca/811730008/2017/5b10296b-8c2f-4f58-b6aa-29cfb8b07be8/ACTA%20SESSI%d3%2021082017.pdf"
 pagines: 5
 paraules: 2093

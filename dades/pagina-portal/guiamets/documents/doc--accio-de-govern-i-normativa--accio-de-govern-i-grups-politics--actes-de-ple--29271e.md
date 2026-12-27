@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2019/d1317d99-2c45-45f8-a017-fc2b2cc003d6/ACTA%20PLE%20ORGANITZACI%d3%2015-07-2019.pdf"
-data: "2019"
+data: "2019-07-15"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2019/d1317d99-2c45-45f8-a017-fc2b2cc003d6/ACTA%20PLE%20ORGANITZACI%d3%2015-07-2019.pdf"
 pagines: 11
 paraules: 3409

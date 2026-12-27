@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple ordinari del 28 de gener de 2014"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2014/ple_2014-01-28.pdf"
-data: "2014"
+data: "2014-01-28"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2014/ple_2014-01-28.pdf"
 pagines: 3
 paraules: 1096

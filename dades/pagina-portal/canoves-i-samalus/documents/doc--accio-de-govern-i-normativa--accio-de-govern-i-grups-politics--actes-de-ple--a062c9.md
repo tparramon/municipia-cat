@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2010/c080dd04-0bc0-462a-8668-12e5bd70554c/Ple%20ord.%20n%BA9%2025-11-2010.doc"
-data: "2010"
+data: "2010-11-25"
 pdf: "https://media.seu-e.cat/acteca/804250006/2010/c080dd04-0bc0-462a-8668-12e5bd70554c/Ple%20ord.%20n%BA9%2025-11-2010.doc"
 pagines: 1
 paraules: 42773

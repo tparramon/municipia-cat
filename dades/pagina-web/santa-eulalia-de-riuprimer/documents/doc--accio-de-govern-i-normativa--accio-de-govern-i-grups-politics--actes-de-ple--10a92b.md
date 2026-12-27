@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Acta del ple ordinari del 25 de novembre 2015"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2013/acta_ple_ordinari_25-11-2013.pdf"
-data: "2015"
+data: "2013-11-25"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2013/acta_ple_ordinari_25-11-2013.pdf"
 pagines: 11
 paraules: 4740

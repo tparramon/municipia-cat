@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "Ordre del dia"
 url: "https://www.savall.cat/media/repository/documents_oficials/actes_del_ple/2026/Ordre_del_dia_Ple_ordinari_del_24-09-2026.pdf"
-data: "2026"
+data: "2026-09-24"
 pdf: "https://www.savall.cat/media/repository/documents_oficials/actes_del_ple/2026/Ordre_del_dia_Ple_ordinari_del_24-09-2026.pdf"
 pagines: 1
 paraules: 361

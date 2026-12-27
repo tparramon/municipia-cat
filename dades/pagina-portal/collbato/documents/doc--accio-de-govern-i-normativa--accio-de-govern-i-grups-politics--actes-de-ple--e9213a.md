@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2022/b64aa3d9-2872-422f-8060-eff4e245ba97/ACTA%20SESSIO%20NUMERO%205%20DEL%20PLE%20ORDINARI%2026-09-2022.pdf"
-data: "2022"
+data: "2022-09-26"
 pdf: "https://media.seu-e.cat/acteca/806920002/2022/b64aa3d9-2872-422f-8060-eff4e245ba97/ACTA%20SESSIO%20NUMERO%205%20DEL%20PLE%20ORDINARI%2026-09-2022.pdf"
 pagines: 36
 paraules: 17769

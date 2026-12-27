@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2023/57bba36b-4917-4cdb-9b15-e6af86da23c0/20230602_ACTA%20DEL%20PLE%202023-0003%20[Acta%20ple%20sessi%f3%20extraordin%e0ria%2011-4-2023].pdf"
-data: "2023"
+data: "2023-04-11"
 pdf: "https://media.seu-e.cat/acteca/803990004/2023/57bba36b-4917-4cdb-9b15-e6af86da23c0/20230602_ACTA%20DEL%20PLE%202023-0003%20[Acta%20ple%20sessi%f3%20extraordin%e0ria%2011-4-2023].pdf"
 pagines: 11
 paraules: 4463

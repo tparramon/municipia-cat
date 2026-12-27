@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2021/c9dc3715-ac86-4a8c-8f33-851e39fbba9a/11-PLE%20EXTRAORDINARI%2022-12-2021.pdf"
-data: "2021"
+data: "2021-12-22"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2021/c9dc3715-ac86-4a8c-8f33-851e39fbba9a/11-PLE%20EXTRAORDINARI%2022-12-2021.pdf"
 pagines: 11
 paraules: 5069

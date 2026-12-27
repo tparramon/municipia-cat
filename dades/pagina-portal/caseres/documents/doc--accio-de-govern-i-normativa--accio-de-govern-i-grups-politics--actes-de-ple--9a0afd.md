@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304190004/2011/7884c072-7c0f-4325-b768-bf04d9495594/Acta%20Ple%2022-03-2011.pdf"
-data: "2011"
+data: "2011-03-22"
 pdf: "https://media.seu-e.cat/acteca/4304190004/2011/7884c072-7c0f-4325-b768-bf04d9495594/Acta%20Ple%2022-03-2011.pdf"
 pagines: 12
 paraules: 5214

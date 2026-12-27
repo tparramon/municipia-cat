@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2019/c32fe9b7-c857-4510-bcae-3a6abfa1881d/20190819_ACTA%20DEL%20PLE%202019-0008%20[ACTA%20PLE%20ORDINARI%2005-08-19].pdf"
-data: "2005-08-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2019/c32fe9b7-c857-4510-bcae-3a6abfa1881d/20190819_ACTA%20DEL%20PLE%202019-0008%20[ACTA%20PLE%20ORDINARI%2005-08-19].pdf"
 pagines: 6
 paraules: 2013

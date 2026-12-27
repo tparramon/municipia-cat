@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 13/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+13+EDITA+ARNELLA+16022022.pdf/1c77d07b-86ab-4239-bb6d-de30a8a96a79"
-data: "2022"
+data: "2022-02-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+13+EDITA+ARNELLA+16022022.pdf/1c77d07b-86ab-4239-bb6d-de30a8a96a79"
 pagines: 1
 paraules: 146

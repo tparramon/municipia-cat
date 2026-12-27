@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702160009/2025/daeeed6b-19d0-434d-8640-4184c356c30f/ACTA%202025%204%20PLE%20SESSIO%20EXTRAORDINARIA%2030062025.pdf"
-data: "2025"
+data: "2025-06-30"
 pdf: "https://media.seu-e.cat/acteca/1702160009/2025/daeeed6b-19d0-434d-8640-4184c356c30f/ACTA%202025%204%20PLE%20SESSIO%20EXTRAORDINARIA%2030062025.pdf"
 pagines: 4
 paraules: 1529

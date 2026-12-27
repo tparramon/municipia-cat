@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2025/50e05340-4569-4cdd-ad5b-f61dddcea7c1/ACTA_PLE_2025_3_Ordinari%20del%20dia%202%20de%20juny%20de%202025_03062025.PDF"
-data: "2025"
+data: "2025-06-03"
 pdf: "https://media.seu-e.cat/acteca/800230008/2025/50e05340-4569-4cdd-ad5b-f61dddcea7c1/ACTA_PLE_2025_3_Ordinari%20del%20dia%202%20de%20juny%20de%202025_03062025.PDF"
 pagines: 39
 paraules: 13636

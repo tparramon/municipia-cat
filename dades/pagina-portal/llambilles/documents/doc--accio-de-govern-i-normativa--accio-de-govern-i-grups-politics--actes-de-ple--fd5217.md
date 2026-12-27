@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2024/389fed38-b6b4-47ef-b847-2eed841d4461/ESBORRANY%20ACTA%20PLE%20EXTR%2022-10-24.pdf"
-data: "2022-10-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2024/389fed38-b6b4-47ef-b847-2eed841d4461/ESBORRANY%20ACTA%20PLE%20EXTR%2022-10-24.pdf"
 pagines: 101
 paraules: 46060

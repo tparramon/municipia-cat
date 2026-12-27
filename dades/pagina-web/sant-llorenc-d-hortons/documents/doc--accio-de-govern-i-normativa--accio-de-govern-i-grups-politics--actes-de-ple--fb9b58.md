@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08222"
 titol: "ANUNCI CONVOCATÒRIA DE PLE"
 url: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2026/ANUNCI_06_PLE_EXTRAORDINARI_04112026.pdf"
-data: "2026"
+data: "2026-11-04"
 pdf: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2026/ANUNCI_06_PLE_EXTRAORDINARI_04112026.pdf"
 pagines: 1
 paraules: 165

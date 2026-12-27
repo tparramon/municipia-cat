@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 28 de maig de 2025"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2025/3_2025_28052025/DEC_CONVOCATORIA_PLE_ORDINARI_28052025_23052025.pdf"
-data: "2025"
+data: "2025-05-28"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2025/3_2025_28052025/DEC_CONVOCATORIA_PLE_ORDINARI_28052025_23052025.pdf"
 pagines: 1
 paraules: 424

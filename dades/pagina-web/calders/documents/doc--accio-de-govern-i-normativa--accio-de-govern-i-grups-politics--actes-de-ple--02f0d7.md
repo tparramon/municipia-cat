@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta de la Comissió de Govern del dia 7 de juny de 2021"
 url: "https://www.calders.cat/media/repository/6._Acta_CG_07-06-2021.pdf"
-data: "2021"
+data: "2021-06-07"
 pdf: "https://www.calders.cat/media/repository/6._Acta_CG_07-06-2021.pdf"
 pagines: 10
 paraules: 4426

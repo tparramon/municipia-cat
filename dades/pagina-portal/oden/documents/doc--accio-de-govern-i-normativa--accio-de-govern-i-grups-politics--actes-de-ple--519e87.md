@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514840003/2012/f0283935-f088-4170-8cc7-b3f371dac336/ACTA%2029102012.docx"
-data: "2012"
+data: "2012-10-29"
 pdf: "https://media.seu-e.cat/acteca/2514840003/2012/f0283935-f088-4170-8cc7-b3f371dac336/ACTA%2029102012.docx"
 pagines: 1
 paraules: 3126

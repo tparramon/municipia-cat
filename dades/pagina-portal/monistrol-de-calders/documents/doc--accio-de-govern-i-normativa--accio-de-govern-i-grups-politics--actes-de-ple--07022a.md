@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812870005/2015/97808a91-a5e8-47ab-9109-e443274d235e/05-2015%20ACTA%20PLE%20%20ORDINARI%2005-05-2015.pdf"
-data: "2015"
+data: "2015-05-05"
 pdf: "https://media.seu-e.cat/acteca/812870005/2015/97808a91-a5e8-47ab-9109-e443274d235e/05-2015%20ACTA%20PLE%20%20ORDINARI%2005-05-2015.pdf"
 pagines: 15
 paraules: 6381

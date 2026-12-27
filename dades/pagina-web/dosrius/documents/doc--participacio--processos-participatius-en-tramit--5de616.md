@@ -6,7 +6,7 @@ seccio: "participacio/processos-participatius-en-tramit"
 municipi: "08075"
 titol: "Reglament de participació ciutadana de l'Ajuntament de Dosrius"
 url: "https://www.dosrius.cat/media/repository/organitzacio_ajuntament/Reglament_de_participacio_ciutadana_de_Dosrius_aprovat_definitivament_26-10-2018.pdf"
-data: "2018"
+data: "2018-10-26"
 pdf: "https://www.dosrius.cat/media/repository/organitzacio_ajuntament/Reglament_de_participacio_ciutadana_de_Dosrius_aprovat_definitivament_26-10-2018.pdf"
 pagines: 22
 paraules: 10519

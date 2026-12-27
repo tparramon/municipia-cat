@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890580001/2014/940b27f6-5fee-4e9b-8e1c-f0519d1b539b/ple%20extraordinari%20nu.%2011,%2030-12-2014.pdf"
-data: "2014"
+data: "2014-12-30"
 pdf: "https://media.seu-e.cat/acteca/890580001/2014/940b27f6-5fee-4e9b-8e1c-f0519d1b539b/ple%20extraordinari%20nu.%2011,%2030-12-2014.pdf"
 pagines: 4
 paraules: 1114

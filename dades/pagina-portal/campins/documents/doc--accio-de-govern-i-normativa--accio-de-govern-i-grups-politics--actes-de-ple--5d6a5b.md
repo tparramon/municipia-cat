@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2021/09bab649-0576-4c9f-8088-6d243631168f/Acta%20Ple%20sessi%f3%20ordin%e0ria%2020-9-2021.pdf"
-data: "2021"
+data: "2021-09-20"
 pdf: "https://media.seu-e.cat/acteca/803990004/2021/09bab649-0576-4c9f-8088-6d243631168f/Acta%20Ple%20sessi%f3%20ordin%e0ria%2020-9-2021.pdf"
 pagines: 11
 paraules: 4834

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2020/6eceb270-d8bf-4f9e-80e9-dac00561eaed/Acta%20n%BA10%20-Ple%20ordinari%20%2021-12-2020.pdf"
-data: "2020"
+data: "2020-12-21"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2020/6eceb270-d8bf-4f9e-80e9-dac00561eaed/Acta%20n%BA10%20-Ple%20ordinari%20%2021-12-2020.pdf"
 pagines: 9
 paraules: 3634

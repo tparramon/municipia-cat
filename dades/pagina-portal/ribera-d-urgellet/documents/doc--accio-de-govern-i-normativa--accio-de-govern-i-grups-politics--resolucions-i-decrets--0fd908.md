@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 109/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+109+INICI+EXPEDIENT+25082021.pdf/d2cf5a10-6310-4477-b42f-60dd82899de7"
-data: "2021"
+data: "2021-08-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+109+INICI+EXPEDIENT+25082021.pdf/d2cf5a10-6310-4477-b42f-60dd82899de7"
 pagines: 1
 paraules: 241

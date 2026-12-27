@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2020/60553cdd-f08d-4dc6-bb4f-9ec626c5f99c/4-Ple%20ordinari%2030-09-2020.pdf"
-data: "2020"
+data: "2020-09-30"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2020/60553cdd-f08d-4dc6-bb4f-9ec626c5f99c/4-Ple%20ordinari%2030-09-2020.pdf"
 pagines: 32
 paraules: 14008

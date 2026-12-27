@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2014/b376a13b-aff2-4d2a-bb9a-7b410ff466ed/Acta%2028-04-2014.pdf"
-data: "2014"
+data: "2014-04-28"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2014/b376a13b-aff2-4d2a-bb9a-7b410ff466ed/Acta%2028-04-2014.pdf"
 pagines: 7
 paraules: 1989

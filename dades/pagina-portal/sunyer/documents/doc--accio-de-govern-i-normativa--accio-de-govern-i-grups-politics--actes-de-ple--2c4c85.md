@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2014/0f5abda3-1bc2-4038-a5ac-b88cdfb51c54/PLE%20EXTRAOR.%2009-04-14.pdf"
-data: "2009-04-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2014/0f5abda3-1bc2-4038-a5ac-b88cdfb51c54/PLE%20EXTRAOR.%2009-04-14.pdf"
 pagines: 1
 paraules: 251

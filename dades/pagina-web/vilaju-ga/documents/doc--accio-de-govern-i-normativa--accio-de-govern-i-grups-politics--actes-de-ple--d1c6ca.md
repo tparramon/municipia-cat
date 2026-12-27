@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Convotactòria Ple Ordinari (25 de novembre de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/10-decret-convocatoria-po-25-11-2019-1153833.pdf"
-data: "2019"
+data: "2019-11-25"
 pdf: "https://docs.hoobaweb.com/2063/10-decret-convocatoria-po-25-11-2019-1153833.pdf"
 pagines: 2
 paraules: 393

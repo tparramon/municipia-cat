@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 163/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+163+DESESTIMAR+AL%C2%B7LEGACIONS+PUIT+04122026.pdf/e85ff78c-94b2-4cac-8948-bec3065daadc"
-data: "2026"
+data: "2026-12-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+163+DESESTIMAR+AL%C2%B7LEGACIONS+PUIT+04122026.pdf/e85ff78c-94b2-4cac-8948-bec3065daadc"
 pagines: 3
 paraules: 1260

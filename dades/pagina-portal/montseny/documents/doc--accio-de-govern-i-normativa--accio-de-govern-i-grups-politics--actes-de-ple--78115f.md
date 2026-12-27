@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2025/4e06297c-d161-4b60-aa8e-a54a4d7bc2e0/Ple%20Extraordinari%2020032025.pdf"
-data: "2025"
+data: "2025-03-20"
 pdf: "https://media.seu-e.cat/acteca/813790004/2025/4e06297c-d161-4b60-aa8e-a54a4d7bc2e0/Ple%20Extraordinari%2020032025.pdf"
 pagines: 17
 paraules: 7878

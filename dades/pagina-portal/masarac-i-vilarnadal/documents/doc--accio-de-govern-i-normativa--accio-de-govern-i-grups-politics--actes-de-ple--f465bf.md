@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710020002/2014/e9524bd9-3115-4a50-ab51-a55d2958d2a0/Acta%202014-09-22%20URGENT%20POUM.pdf"
-data: "2014"
+data: "2014-09-22"
 pdf: "https://media.seu-e.cat/acteca/1710020002/2014/e9524bd9-3115-4a50-ab51-a55d2958d2a0/Acta%202014-09-22%20URGENT%20POUM.pdf"
 pagines: 2
 paraules: 1198

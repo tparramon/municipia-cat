@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2024/6b2f3d2b-1247-4aee-9b67-ce7789a5f93b/3%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2015-4-2024.pdf"
-data: "2024"
+data: "2024-04-15"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2024/6b2f3d2b-1247-4aee-9b67-ce7789a5f93b/3%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2015-4-2024.pdf"
 pagines: 31
 paraules: 20727

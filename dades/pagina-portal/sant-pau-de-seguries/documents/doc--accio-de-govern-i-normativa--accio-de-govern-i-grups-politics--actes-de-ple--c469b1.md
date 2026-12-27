@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2015/5d92cccf-cc1f-463a-a3e4-5a6106b196ee/Acta%207%20Ple%2026-06-2015%20Cartipas%20Aprovada.pdf"
-data: "2015"
+data: "2015-06-26"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2015/5d92cccf-cc1f-463a-a3e4-5a6106b196ee/Acta%207%20Ple%2026-06-2015%20Cartipas%20Aprovada.pdf"
 pagines: 8
 paraules: 3402

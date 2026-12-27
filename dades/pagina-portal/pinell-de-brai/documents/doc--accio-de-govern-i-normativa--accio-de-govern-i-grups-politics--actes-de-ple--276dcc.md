@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2015/562a68f9-4f92-4de8-8914-9bef587d4125/acta%20ple25-6-2015%20-%20notificacions.docx"
-data: "2015"
+data: "2015-06-25"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2015/562a68f9-4f92-4de8-8914-9bef587d4125/acta%20ple25-6-2015%20-%20notificacions.docx"
 pagines: 1
 paraules: 5479

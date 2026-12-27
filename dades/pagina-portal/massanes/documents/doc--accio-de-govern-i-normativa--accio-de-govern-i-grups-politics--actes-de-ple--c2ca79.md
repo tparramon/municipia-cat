@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710190004/2019/17d9e36a-e36b-4150-b9f5-73e6bbabfce3/ACTA%2012062019.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/1710190004/2019/17d9e36a-e36b-4150-b9f5-73e6bbabfce3/ACTA%2012062019.pdf"
 pagines: 2
 paraules: 135

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2022/2f4b6db5-3c46-47aa-a716-b6c5ca401b37/4-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2016-05-2022.pdf"
-data: "2022"
+data: "2022-05-16"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2022/2f4b6db5-3c46-47aa-a716-b6c5ca401b37/4-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2016-05-2022.pdf"
 pagines: 24
 paraules: 11728

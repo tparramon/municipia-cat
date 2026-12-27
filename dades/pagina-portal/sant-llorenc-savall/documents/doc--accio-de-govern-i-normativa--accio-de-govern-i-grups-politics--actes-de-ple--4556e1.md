@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2019/7ba9d89d-56d3-4971-9630-0001a3e2faca/ACTA%20ORDIN%c0RIA%20PLE%2017-01-2019.pdf"
-data: "2019"
+data: "2019-01-17"
 pdf: "https://media.seu-e.cat/acteca/822330008/2019/7ba9d89d-56d3-4971-9630-0001a3e2faca/ACTA%20ORDIN%c0RIA%20PLE%2017-01-2019.pdf"
 pagines: 10
 paraules: 4593

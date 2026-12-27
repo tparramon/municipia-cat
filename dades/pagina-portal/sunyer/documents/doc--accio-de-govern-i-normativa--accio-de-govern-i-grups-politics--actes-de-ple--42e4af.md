@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2022/89e31824-5b26-4a73-a9df-092b9d3ebb51/Ple%20extraord.%2010-11-22.pdf"
-data: "2010-11-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2022/89e31824-5b26-4a73-a9df-092b9d3ebb51/Ple%20extraord.%2010-11-22.pdf"
 pagines: 16
 paraules: 7228

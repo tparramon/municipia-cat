@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2022/1287b3b6-2855-435e-831e-b179a7207f46/Sessio%206_Ple%20extraordinari%2013062022.pdf"
-data: "2022"
+data: "2022-06-13"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2022/1287b3b6-2855-435e-831e-b179a7207f46/Sessio%206_Ple%20extraordinari%2013062022.pdf"
 pagines: 109
 paraules: 31944

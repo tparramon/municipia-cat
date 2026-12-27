@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2026/e66deac8-cebb-4ab7-ac09-01ccc9b89c41/04_2026_Acta_Ple_Ordinari_01072026.pdf"
-data: "2026"
+data: "2026-07-01"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2026/e66deac8-cebb-4ab7-ac09-01ccc9b89c41/04_2026_Acta_Ple_Ordinari_01072026.pdf"
 pagines: 18
 paraules: 7227

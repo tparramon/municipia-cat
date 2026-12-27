@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2012/c19b5f28-2d17-4ef3-8c7c-f1eb6e579c54/11.%20Acta%20Ple%20Ordinari%2018-12-12.pdf"
-data: "2018-12-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2012/c19b5f28-2d17-4ef3-8c7c-f1eb6e579c54/11.%20Acta%20Ple%20Ordinari%2018-12-12.pdf"
 pagines: 22
 paraules: 7915

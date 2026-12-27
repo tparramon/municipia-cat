@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2017/ccb7c8f7-3b7e-4b43-b370-ef493ebbf118/12%20ACTA_SESSI%d3%20EXTRD_24102017.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2017/ccb7c8f7-3b7e-4b43-b370-ef493ebbf118/12%20ACTA_SESSI%d3%20EXTRD_24102017.pdf"
 pagines: 3
 paraules: 772

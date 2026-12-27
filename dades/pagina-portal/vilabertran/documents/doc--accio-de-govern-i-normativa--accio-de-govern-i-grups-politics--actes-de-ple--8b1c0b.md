@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2022/7b9c0dbb-d816-4f22-be05-28d058e305be/Acta%20JGL%20de%2015022022.pdf"
-data: "2022"
+data: "2022-02-15"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2022/7b9c0dbb-d816-4f22-be05-28d058e305be/Acta%20JGL%20de%2015022022.pdf"
 pagines: 7
 paraules: 2509

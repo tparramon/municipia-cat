@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 48/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+48+LLIC+OBRES+OLDWOOD+18032024.pdf/18a93ab7-109f-4151-834d-f7955673b4c8"
-data: "2024"
+data: "2024-03-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+48+LLIC+OBRES+OLDWOOD+18032024.pdf/18a93ab7-109f-4151-834d-f7955673b4c8"
 pagines: 6
 paraules: 2092

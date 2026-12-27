@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08059"
 titol: "acta ple 28 de gener de 2021 ordinari Acta"
 url: "https://www.castellfollitdelboix.cat/media/repository/ACTA_2GENER_28012021.pdf"
-data: "2021"
+data: "2021-01-28"
 pdf: "https://www.castellfollitdelboix.cat/media/repository/ACTA_2GENER_28012021.pdf"
 pagines: 13
 paraules: 3707

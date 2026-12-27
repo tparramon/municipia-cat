@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Acta del Ple del dia 29 d'abril de 2025"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2025/2_2025_29042025/ACTA_PLE_2_2025_ORDINARI_29042025.pdf"
-data: "2025"
+data: "2025-04-29"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2025/2_2025_29042025/ACTA_PLE_2_2025_ORDINARI_29042025.pdf"
 pagines: 10
 paraules: 4708

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2026/94148dfa-e8bc-4d5b-9bde-6dd7ea7eec07/ACTA%20DEL%20PLE%20EXTRAORD%208%2004112026_s.pdf"
-data: "2026"
+data: "2026-11-04"
 pdf: "https://media.seu-e.cat/acteca/802530008/2026/94148dfa-e8bc-4d5b-9bde-6dd7ea7eec07/ACTA%20DEL%20PLE%20EXTRAORD%208%2004112026_s.pdf"
 pagines: 47
 paraules: 19805

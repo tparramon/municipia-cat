@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 136/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+136+LLIC+OBRES+MONTSERRAT+BRUGULAT+16092024.pdf/42764881-6591-480b-83d2-6e38cefa4fba"
-data: "2024"
+data: "2024-09-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+136+LLIC+OBRES+MONTSERRAT+BRUGULAT+16092024.pdf/42764881-6591-480b-83d2-6e38cefa4fba"
 pagines: 6
 paraules: 1266

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2019/e923e72e-12b7-4dbf-a3af-b3483d73fc6e/01%20ACTA%20PLE%20ORDINARIA%2014-01-2019.pdf"
-data: "2019"
+data: "2019-01-14"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2019/e923e72e-12b7-4dbf-a3af-b3483d73fc6e/01%20ACTA%20PLE%20ORDINARIA%2014-01-2019.pdf"
 pagines: 5
 paraules: 2272

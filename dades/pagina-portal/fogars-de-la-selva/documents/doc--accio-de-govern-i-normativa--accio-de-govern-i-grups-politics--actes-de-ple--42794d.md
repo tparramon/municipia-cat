@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808260009/2026/a5623109-32c0-4b05-9d81-120be2de6485/ACTA%20PLE%2025092026.pdf"
-data: "2026"
+data: "2026-09-25"
 pdf: "https://media.seu-e.cat/acteca/808260009/2026/a5623109-32c0-4b05-9d81-120be2de6485/ACTA%20PLE%2025092026.pdf"
 pagines: 6
 paraules: 1982

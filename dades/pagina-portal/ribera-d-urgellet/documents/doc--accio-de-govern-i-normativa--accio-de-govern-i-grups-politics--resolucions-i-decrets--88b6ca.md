@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 8/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+8+PAGAMENTS+GENER+20012026.pdf/43591461-c116-4dde-8f28-7c6165eeb336"
-data: "2026"
+data: "2026-01-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+8+PAGAMENTS+GENER+20012026.pdf/43591461-c116-4dde-8f28-7c6165eeb336"
 pagines: 3
 paraules: 703

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25048"
 titol: "Acta sessió extraordinària 19 de desembre de 2023"
 url: "https://www.bell-lloc.cat/ajuntament/plens/actes/ACTAPLE19122023.pdf"
-data: "2023"
+data: "2023-12-19"
 pdf: "https://www.bell-lloc.cat/ajuntament/plens/actes/ACTAPLE19122023.pdf"
 pagines: 9
 paraules: 3535

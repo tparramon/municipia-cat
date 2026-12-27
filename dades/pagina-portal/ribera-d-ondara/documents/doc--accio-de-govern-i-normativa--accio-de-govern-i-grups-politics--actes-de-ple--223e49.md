@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2018/3b99eab0-1677-4c49-9709-0d9b6e16f98e/ACTA%20N%daM.%206-2018%20DE%2025-10-18%20EXTRACTE%20ENVIADA.pdf"
-data: "2025-10-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2018/3b99eab0-1677-4c49-9709-0d9b6e16f98e/ACTA%20N%daM.%206-2018%20DE%2025-10-18%20EXTRACTE%20ENVIADA.pdf"
 pagines: 5
 paraules: 1083

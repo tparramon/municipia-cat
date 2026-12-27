@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2024/5d959070-52a6-422a-a878-beb4be053f10/ACTA%20PLE%20EXT.%2025-06-2024.pdf"
-data: "2024"
+data: "2024-06-25"
 pdf: "https://media.seu-e.cat/acteca/816400000/2024/5d959070-52a6-422a-a878-beb4be053f10/ACTA%20PLE%20EXT.%2025-06-2024.pdf"
 pagines: 7
 paraules: 427

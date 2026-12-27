@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2024/112e22c5-11e4-4dc8-b8e0-4e1b7cf3978d/ACTA%20PLE%20ORDINARI%20DE%20DATA%2017092024_compressed.pdf"
-data: "2024"
+data: "2024-09-17"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2024/112e22c5-11e4-4dc8-b8e0-4e1b7cf3978d/ACTA%20PLE%20ORDINARI%20DE%20DATA%2017092024_compressed.pdf"
 pagines: 56
 paraules: 18664

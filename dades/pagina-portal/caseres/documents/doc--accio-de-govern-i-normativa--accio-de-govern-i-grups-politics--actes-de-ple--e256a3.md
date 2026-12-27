@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304190004/2011/ffd893b2-6b02-43d6-8183-4efbe040b33f/Acta%20Ple%2027-09-2011.pdf_signat.pdf"
-data: "2011"
+data: "2011-09-27"
 pdf: "https://media.seu-e.cat/acteca/4304190004/2011/ffd893b2-6b02-43d6-8183-4efbe040b33f/Acta%20Ple%2027-09-2011.pdf_signat.pdf"
 pagines: 34
 paraules: 15816

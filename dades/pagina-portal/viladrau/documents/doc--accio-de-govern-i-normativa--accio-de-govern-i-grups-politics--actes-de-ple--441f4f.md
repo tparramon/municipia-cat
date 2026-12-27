@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2025/974dface-88ff-4e7f-9644-31f50b3ed334/ACTA%20PLE%20EXTRAORDINARI%2013102025%20-%208-.pdf"
-data: "2025"
+data: "2025-10-13"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2025/974dface-88ff-4e7f-9644-31f50b3ed334/ACTA%20PLE%20EXTRAORDINARI%2013102025%20-%208-.pdf"
 pagines: 49
 paraules: 25262

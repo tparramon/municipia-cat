@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2022/e7baebfb-dc71-4195-a24c-c5268770f85a/ACTA_PLE_2022_7_220901-SESSIO%20ORDINARIA%20PLE_22122022.pdf"
-data: "2022"
+data: "2022-12-22"
 pdf: "https://media.seu-e.cat/acteca/890190004/2022/e7baebfb-dc71-4195-a24c-c5268770f85a/ACTA_PLE_2022_7_220901-SESSIO%20ORDINARIA%20PLE_22122022.pdf"
 pagines: 22
 paraules: 9192

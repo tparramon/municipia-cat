@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703720002/2014/ca1a0253-00d1-40cc-a051-99eb9ea7e5ab/Ple%20ordinari%2031-10-2014.pdf"
-data: "2014"
+data: "2014-10-31"
 pdf: "https://media.seu-e.cat/acteca/1703720002/2014/ca1a0253-00d1-40cc-a051-99eb9ea7e5ab/Ple%20ordinari%2031-10-2014.pdf"
 pagines: 10
 paraules: 5516

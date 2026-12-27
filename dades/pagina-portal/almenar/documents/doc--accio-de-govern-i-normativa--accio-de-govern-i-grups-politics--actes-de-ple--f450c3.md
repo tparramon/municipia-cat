@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502150006/2022/dbecbf16-d5a0-4d79-81bc-242f434f9068/PLE%2021-04-2022.pdf"
-data: "2022"
+data: "2022-04-21"
 pdf: "https://media.seu-e.cat/acteca/2502150006/2022/dbecbf16-d5a0-4d79-81bc-242f434f9068/PLE%2021-04-2022.pdf"
 pagines: 6
 paraules: 1718

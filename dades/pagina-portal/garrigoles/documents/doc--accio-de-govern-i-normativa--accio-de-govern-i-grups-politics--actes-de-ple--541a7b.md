@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707670005/2019/4f1b125b-d1d5-4f26-9852-0cf9809ded81/Acta%20Ple%2024-10-2019.pdf"
-data: "2019"
+data: "2019-10-24"
 pdf: "https://media.seu-e.cat/acteca/1707670005/2019/4f1b125b-d1d5-4f26-9852-0cf9809ded81/Acta%20Ple%2024-10-2019.pdf"
 pagines: 19
 paraules: 7531

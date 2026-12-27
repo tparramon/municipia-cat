@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Document Word Acta del Ple del dia 25 d'octubre de 2022"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2022/2022_04/ACTA_PLE_4_2022_ORDINARI_25102022.docx"
-data: "2022"
+data: "2022-10-25"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2022/2022_04/ACTA_PLE_4_2022_ORDINARI_25102022.docx"
 pagines: 1
 paraules: 24524

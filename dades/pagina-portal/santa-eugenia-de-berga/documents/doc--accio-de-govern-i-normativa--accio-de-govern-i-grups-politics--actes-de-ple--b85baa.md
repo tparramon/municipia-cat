@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2020/4a106591-60ea-433e-8e18-c7fac770134e/Acta%2006%202020-11-05.pdf"
-data: "2020"
+data: "2020-11-05"
 pdf: "https://media.seu-e.cat/acteca/824600000/2020/4a106591-60ea-433e-8e18-c7fac770134e/Acta%2006%202020-11-05.pdf"
 pagines: 12
 paraules: 5441

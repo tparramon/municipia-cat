@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 30/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+30+ECOGES+1A+OCUPA+LLOC+14+A+1r+1a+28022023.pdf/844780e9-1471-4c58-afe5-27c047c801b2"
-data: "2023"
+data: "2023-02-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+30+ECOGES+1A+OCUPA+LLOC+14+A+1r+1a+28022023.pdf/844780e9-1471-4c58-afe5-27c047c801b2"
 pagines: 1
 paraules: 204

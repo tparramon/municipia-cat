@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513510007/2025/ae8bf0ee-9f41-4181-ad12-e3e01274425b/20250325_Acta_ACTA%20DEL%20PLE%2013-03-2025.pdf"
-data: "2025"
+data: "2025-03-13"
 pdf: "https://media.seu-e.cat/acteca/2513510007/2025/ae8bf0ee-9f41-4181-ad12-e3e01274425b/20250325_Acta_ACTA%20DEL%20PLE%2013-03-2025.pdf"
 pagines: 4
 paraules: 1722

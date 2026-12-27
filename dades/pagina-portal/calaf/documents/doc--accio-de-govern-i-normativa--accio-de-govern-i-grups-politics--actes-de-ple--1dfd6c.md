@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2022/dbab3041-797b-4335-9deb-3a4a17a09a2b/4.%20ACTA%20DEL%20PLE%202022-0004%20[Acta%20sessi%f3%20ordin%e0ria%2025-04-2022].pdf"
-data: "2022"
+data: "2022-04-25"
 pdf: "https://media.seu-e.cat/acteca/803120002/2022/dbab3041-797b-4335-9deb-3a4a17a09a2b/4.%20ACTA%20DEL%20PLE%202022-0004%20[Acta%20sessi%f3%20ordin%e0ria%2025-04-2022].pdf"
 pagines: 39
 paraules: 16623

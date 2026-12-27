@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2013/786dd199-0be3-4b14-8cd5-a0b5a72fa7f0/20131220%20%201A%20%20ACTA%20JGL%2023-12-13%20-%20signat%20x%20ADM.pdf"
-data: "2023-12-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/821350006/2013/786dd199-0be3-4b14-8cd5-a0b5a72fa7f0/20131220%20%201A%20%20ACTA%20JGL%2023-12-13%20-%20signat%20x%20ADM.pdf"
 pagines: 81
 paraules: 35237

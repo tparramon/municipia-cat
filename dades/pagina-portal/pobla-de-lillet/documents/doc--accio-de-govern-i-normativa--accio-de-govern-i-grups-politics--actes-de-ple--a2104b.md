@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2023/7fa34013-cc57-4c5b-9492-b294c20e90d1/ACTA%20DEL%20PLE%202023-0014%20[acta%2030112023].pdf"
-data: "2023"
+data: "2023-11-30"
 pdf: "https://media.seu-e.cat/acteca/816660009/2023/7fa34013-cc57-4c5b-9492-b294c20e90d1/ACTA%20DEL%20PLE%202023-0014%20[acta%2030112023].pdf"
 pagines: 31
 paraules: 11797

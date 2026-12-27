@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2016/d3621a7f-3905-45c8-9492-09a9f42c1fcc/Acta%20n%BA%201%20-%20Ple%2028-01-2016.pdf"
-data: "2016"
+data: "2016-01-28"
 pdf: "https://media.seu-e.cat/acteca/804620002/2016/d3621a7f-3905-45c8-9492-09a9f42c1fcc/Acta%20n%BA%201%20-%20Ple%2028-01-2016.pdf"
 pagines: 71
 paraules: 38323

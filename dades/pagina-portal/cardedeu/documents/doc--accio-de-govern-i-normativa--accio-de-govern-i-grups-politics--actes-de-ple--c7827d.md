@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2018/b261307b-a83e-47c2-abf6-4e20cb336d3f/1-%20Acta%20n%BA%201%20-%20Ple%2025-01-2018.pdf"
-data: "2018"
+data: "2018-01-25"
 pdf: "https://media.seu-e.cat/acteca/804620002/2018/b261307b-a83e-47c2-abf6-4e20cb336d3f/1-%20Acta%20n%BA%201%20-%20Ple%2025-01-2018.pdf"
 pagines: 38
 paraules: 17625

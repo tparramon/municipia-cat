@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2012/2e390f3b-cd52-4b7e-a1eb-bdfcf5d03ab2/acta%20ple%20ordinari%2025-04-2012.pdf"
-data: "2012"
+data: "2012-04-25"
 pdf: "https://media.seu-e.cat/acteca/829000000/2012/2e390f3b-cd52-4b7e-a1eb-bdfcf5d03ab2/acta%20ple%20ordinari%2025-04-2012.pdf"
 pagines: 25
 paraules: 12531

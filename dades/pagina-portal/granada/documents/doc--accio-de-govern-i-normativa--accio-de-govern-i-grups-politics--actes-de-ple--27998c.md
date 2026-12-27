@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2023/9ab9a12a-f26d-45f9-b474-1a7623e02c74/ACTA%20PLE%20NUM%203%20DEL%202-5-2023%20SORTEIG%20MEMBRES%20MESES%20ELECTORALS.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/809450006/2023/9ab9a12a-f26d-45f9-b474-1a7623e02c74/ACTA%20PLE%20NUM%203%20DEL%202-5-2023%20SORTEIG%20MEMBRES%20MESES%20ELECTORALS.pdf"
 pagines: 3
 paraules: 837

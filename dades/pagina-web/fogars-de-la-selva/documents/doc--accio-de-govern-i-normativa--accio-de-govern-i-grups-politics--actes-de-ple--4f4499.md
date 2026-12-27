@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple Extraordinari dia 30 de maig de 2016"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/PE-30052016.pdf"
-data: "2016"
+data: "2016-05-30"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/PE-30052016.pdf"
 pagines: 3
 paraules: 355

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2023/ef9cc649-5a75-4c41-a9a3-3d6b9e062a9e/ACTA%20PLE%20CONSTITUCIO%20AJUNTAMENT%2017062023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2023/ef9cc649-5a75-4c41-a9a3-3d6b9e062a9e/ACTA%20PLE%20CONSTITUCIO%20AJUNTAMENT%2017062023.pdf"
 pagines: 5
 paraules: 1613

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2020/612c5a47-2d72-4bf3-8b8e-d458fa06c6fb/2%20Acta%2002-03-20.pdf"
-data: "2002-03-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2020/612c5a47-2d72-4bf3-8b8e-d458fa06c6fb/2%20Acta%2002-03-20.pdf"
 pagines: 3
 paraules: 1025

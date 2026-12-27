@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta Ple ordinari 14 d'octubre de 2019"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2019/actes/acta_ple_2019_8_sessio_ordinaria_14_octubre_de_2019_09122019.pdf"
-data: "2019"
+data: "2019-12-09"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2019/actes/acta_ple_2019_8_sessio_ordinaria_14_octubre_de_2019_09122019.pdf"
 pagines: 27
 paraules: 12072

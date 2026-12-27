@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2019/8a3ad7c6-1e19-4a72-a547-7ad247de2c2b/1032%200010%202019%20ACTA%20PLE%20EXTRAORDINARI%20URGENT%2010_14102019.pdf"
-data: "2019"
+data: "2019-10-14"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2019/8a3ad7c6-1e19-4a72-a547-7ad247de2c2b/1032%200010%202019%20ACTA%20PLE%20EXTRAORDINARI%20URGENT%2010_14102019.pdf"
 pagines: 4
 paraules: 1616

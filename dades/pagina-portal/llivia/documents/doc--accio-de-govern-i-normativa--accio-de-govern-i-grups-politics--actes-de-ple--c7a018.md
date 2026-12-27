@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2014/a07ce8b2-48f4-490e-9d15-f834ca56b421/Esborrany%20Acta%20Ple%20extraordinari%207-2014,%20de%2022-12-2014.pdf"
-data: "2014"
+data: "2014-12-22"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2014/a07ce8b2-48f4-490e-9d15-f834ca56b421/Esborrany%20Acta%20Ple%20extraordinari%207-2014,%20de%2022-12-2014.pdf"
 pagines: 9
 paraules: 3157

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "08004"
 titol: "INFORME 9_2025 Compte General corporacions locals exercici 2023"
 url: "https://www.alpens.cat/media/repository/documents_oficials/Informes_Sindicatura_Comptes_Catalunya/INF_9_2025_CGCL_EXERCICI_2023_18092025.pdf"
-data: "2023"
+data: "2025-09-18"
 pdf: "https://www.alpens.cat/media/repository/documents_oficials/Informes_Sindicatura_Comptes_Catalunya/INF_9_2025_CGCL_EXERCICI_2023_18092025.pdf"
 pagines: 144
 paraules: 44215

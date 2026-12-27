@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2016/1f9e29c7-e35b-4b27-981b-232aa56fac76/ACTA%20PLE%202016-03-31.pdf_signat.pdf_signat.pdf"
-data: "2016"
+data: "2016-03-31"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2016/1f9e29c7-e35b-4b27-981b-232aa56fac76/ACTA%20PLE%202016-03-31.pdf_signat.pdf_signat.pdf"
 pagines: 7
 paraules: 2958

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acta-24"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2021/Acta_JGL_no24_15-12-2021.pdf"
-data: "2021"
+data: "2021-12-15"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2021/Acta_JGL_no24_15-12-2021.pdf"
 pagines: 41
 paraules: 10781

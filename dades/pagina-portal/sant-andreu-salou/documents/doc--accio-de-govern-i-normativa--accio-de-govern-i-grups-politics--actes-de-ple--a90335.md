@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2023/de341dd6-9842-45f5-a93f-1574026bc3a3/ACTA%20PLE%20ORDINARI%20JULIOL%2026072023.pdf"
-data: "2023"
+data: "2023-07-26"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2023/de341dd6-9842-45f5-a93f-1574026bc3a3/ACTA%20PLE%20ORDINARI%20JULIOL%2026072023.pdf"
 pagines: 22
 paraules: 5226

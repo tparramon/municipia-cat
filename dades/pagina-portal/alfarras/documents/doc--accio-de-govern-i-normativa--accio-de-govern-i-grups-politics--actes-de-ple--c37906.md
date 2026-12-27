@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25013"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501380001/2017/490c7a7c-993a-4fe2-84b3-1c36dc09853e/Acta%2030-01-2017.pdf"
-data: "2017"
+data: "2017-01-30"
 pdf: "https://media.seu-e.cat/acteca/2501380001/2017/490c7a7c-993a-4fe2-84b3-1c36dc09853e/Acta%2030-01-2017.pdf"
 pagines: 37
 paraules: 19844

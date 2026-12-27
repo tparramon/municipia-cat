@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2015/8bad0190-8ad7-4961-b2c8-7f054978e4a3/ACTA%2009%20ORD%2023-09-2015.pdf"
-data: "2015"
+data: "2015-09-23"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2015/8bad0190-8ad7-4961-b2c8-7f054978e4a3/ACTA%2009%20ORD%2023-09-2015.pdf"
 pagines: 23
 paraules: 7754

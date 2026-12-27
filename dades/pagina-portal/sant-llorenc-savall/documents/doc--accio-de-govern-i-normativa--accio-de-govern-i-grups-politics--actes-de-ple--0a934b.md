@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2021/ef7ba099-9c5b-4128-8ba9-e2dd463c3963/PLE%20ORDINARI%2027-5-2021.pdf"
-data: "2021"
+data: "2021-05-27"
 pdf: "https://media.seu-e.cat/acteca/822330008/2021/ef7ba099-9c5b-4128-8ba9-e2dd463c3963/PLE%20ORDINARI%2027-5-2021.pdf"
 pagines: 8
 paraules: 3107

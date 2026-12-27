@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2019/9d2c44fd-ac78-464c-93c2-63d667f9ddb1/ACTA%20PLE%20ORD%2029012019.pdf"
-data: "2019"
+data: "2019-01-29"
 pdf: "https://media.seu-e.cat/acteca/814580001/2019/9d2c44fd-ac78-464c-93c2-63d667f9ddb1/ACTA%20PLE%20ORD%2029012019.pdf"
 pagines: 87
 paraules: 37580

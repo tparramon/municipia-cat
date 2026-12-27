@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2021/7c2d5d91-b3a8-4d4d-b397-305e9bb2fddd/ACTA%20PLE%20NOVEMBRE%20EXTRAORD%20URGENT%2024112021.pdf"
-data: "2021"
+data: "2021-11-24"
 pdf: "https://media.seu-e.cat/acteca/810000000/2021/7c2d5d91-b3a8-4d4d-b397-305e9bb2fddd/ACTA%20PLE%20NOVEMBRE%20EXTRAORD%20URGENT%2024112021.pdf"
 pagines: 31
 paraules: 13434

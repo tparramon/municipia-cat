@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17083"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708340003/2020/136bbd44-d6a6-4f47-8026-7f5f21bb7b93/pleordinari%2014092020.pdf"
-data: "2020"
+data: "2020-09-14"
 pdf: "https://media.seu-e.cat/acteca/1708340003/2020/136bbd44-d6a6-4f47-8026-7f5f21bb7b93/pleordinari%2014092020.pdf"
 pagines: 27
 paraules: 14307

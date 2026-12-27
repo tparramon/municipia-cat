@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2025/7a64459b-e8e1-44a5-9fdb-56ddf2ae867d/Acta_Ple_ordinari_18-12-2025.pdf"
-data: "2025"
+data: "2025-12-18"
 pdf: "https://media.seu-e.cat/acteca/830670005/2025/7a64459b-e8e1-44a5-9fdb-56ddf2ae867d/Acta_Ple_ordinari_18-12-2025.pdf"
 pagines: 21
 paraules: 6754

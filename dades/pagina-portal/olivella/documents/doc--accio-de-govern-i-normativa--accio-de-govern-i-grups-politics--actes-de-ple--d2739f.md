@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2019/8f710bac-775e-4746-9d2a-ce6414b155c2/1-Actaconstitucionouajuntament15062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/814830008/2019/8f710bac-775e-4746-9d2a-ce6414b155c2/1-Actaconstitucionouajuntament15062019.pdf"
 pagines: 9
 paraules: 3421

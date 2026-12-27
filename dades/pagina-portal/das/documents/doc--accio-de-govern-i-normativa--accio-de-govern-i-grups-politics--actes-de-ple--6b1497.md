@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2023/5fed4b00-dcf7-4063-8661-07bb468f65db/Acta%20n%BA8%20-%2028-06-2023%20-%20cartip%e0s%20municipal.pdf"
-data: "2023"
+data: "2023-06-28"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2023/5fed4b00-dcf7-4063-8661-07bb468f65db/Acta%20n%BA8%20-%2028-06-2023%20-%20cartip%e0s%20municipal.pdf"
 pagines: 6
 paraules: 2537

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2012/3485a75a-e25e-4f91-ad1c-1c1014665989/Acta%20Ple%2008%20-%2008112012%20les%20Llosses.pdf_signat.pdf"
-data: "2012"
+data: "2012-11-08"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2012/3485a75a-e25e-4f91-ad1c-1c1014665989/Acta%20Ple%2008%20-%2008112012%20les%20Llosses.pdf_signat.pdf"
 pagines: 2
 paraules: 719

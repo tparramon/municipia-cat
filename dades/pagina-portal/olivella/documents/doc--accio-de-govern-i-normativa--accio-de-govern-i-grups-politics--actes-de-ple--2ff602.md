@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2019/04bb7fcf-6e2b-4888-aeb9-87dcf1ac4fbf/Acta%20sessi%f3%20ordin%e0ria%2026112019_archivo.pdf"
-data: "2019"
+data: "2019-11-26"
 pdf: "https://media.seu-e.cat/acteca/814830008/2019/04bb7fcf-6e2b-4888-aeb9-87dcf1ac4fbf/Acta%20sessi%f3%20ordin%e0ria%2026112019_archivo.pdf"
 pagines: 32
 paraules: 15240

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 27/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+27+LLIC+OBRES+CAL+MARQUES+NAU+3+19022024.pdf/4b9a7a28-ac61-4e88-a1f5-ec95fc9c338a"
-data: "2024"
+data: "2024-02-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+27+LLIC+OBRES+CAL+MARQUES+NAU+3+19022024.pdf/4b9a7a28-ac61-4e88-a1f5-ec95fc9c338a"
 pagines: 5
 paraules: 1091

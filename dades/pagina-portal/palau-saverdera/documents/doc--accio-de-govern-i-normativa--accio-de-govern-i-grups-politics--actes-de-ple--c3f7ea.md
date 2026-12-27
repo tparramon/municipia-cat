@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17120"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712080001/2021/3e4d3940-e7cb-4ff9-ba3a-dc99bd57aa5f/ACTA%20PLE%2027052021.pdf"
-data: "2021"
+data: "2021-05-27"
 pdf: "https://media.seu-e.cat/acteca/1712080001/2021/3e4d3940-e7cb-4ff9-ba3a-dc99bd57aa5f/ACTA%20PLE%2027052021.pdf"
 pagines: 38
 paraules: 17600

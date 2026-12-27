@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301200000/2022/bb0eb98f-4884-4e87-afc4-23eb08a5cc72/Acta%20Ple%20Ext%202022-11-09%20OPOSICI%d3.pdf"
-data: "2022"
+data: "2022-11-09"
 pdf: "https://media.seu-e.cat/acteca/4301200000/2022/bb0eb98f-4884-4e87-afc4-23eb08a5cc72/Acta%20Ple%20Ext%202022-11-09%20OPOSICI%d3.pdf"
 pagines: 4
 paraules: 1485

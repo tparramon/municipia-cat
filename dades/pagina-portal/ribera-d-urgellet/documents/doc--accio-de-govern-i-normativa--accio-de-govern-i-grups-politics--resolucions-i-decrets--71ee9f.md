@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 88/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+88+DIVISIO+HORITZONTAL+PIS+MONTANT+19072023.pdf/cddda62a-fdbb-42af-a292-ddb2c08629da"
-data: "2023"
+data: "2023-07-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+88+DIVISIO+HORITZONTAL+PIS+MONTANT+19072023.pdf/cddda62a-fdbb-42af-a292-ddb2c08629da"
 pagines: 1
 paraules: 256

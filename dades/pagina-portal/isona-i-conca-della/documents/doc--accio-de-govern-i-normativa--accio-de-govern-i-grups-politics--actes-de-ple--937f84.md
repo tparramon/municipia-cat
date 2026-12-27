@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2018/be2118db-0d59-484c-a31c-96502a4513f1/Acta%20Ple%20ordinari%20122-01%2001-02-2018.pdf"
-data: "2018"
+data: "2018-02-01"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2018/be2118db-0d59-484c-a31c-96502a4513f1/Acta%20Ple%20ordinari%20122-01%2001-02-2018.pdf"
 pagines: 17
 paraules: 6831

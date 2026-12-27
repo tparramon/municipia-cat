@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2022/dd5ba2a0-caee-4a01-a29e-ca3cf770877a/20221213_Acta_Acta%20ple_ACTA%20DEL%20PLE%202022-0004%20[ACTA%20PLE%20ORDINARI%2027-09-2022].pdf"
-data: "2022"
+data: "2022-09-27"
 pdf: "https://media.seu-e.cat/acteca/809960009/2022/dd5ba2a0-caee-4a01-a29e-ca3cf770877a/20221213_Acta_Acta%20ple_ACTA%20DEL%20PLE%202022-0004%20[ACTA%20PLE%20ORDINARI%2027-09-2022].pdf"
 pagines: 10
 paraules: 5163

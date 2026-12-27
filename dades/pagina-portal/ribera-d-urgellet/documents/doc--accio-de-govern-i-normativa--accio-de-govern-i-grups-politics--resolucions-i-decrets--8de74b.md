@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 24/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+24+SOCIETAT+CA%C3%87ADORS+04032026.pdf/19ba305a-31cb-4f0f-a235-cd8a6f4d1449"
-data: "2026"
+data: "2026-03-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+24+SOCIETAT+CA%C3%87ADORS+04032026.pdf/19ba305a-31cb-4f0f-a235-cd8a6f4d1449"
 pagines: 2
 paraules: 522

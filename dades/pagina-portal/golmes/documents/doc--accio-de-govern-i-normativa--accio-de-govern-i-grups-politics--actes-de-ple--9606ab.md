@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2022/10627e30-a229-4c6c-96f1-409044954e4a/ACTA%20PLE%20ORDINARI%2009_29122022.pdf"
-data: "2022"
+data: "2022-12-29"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2022/10627e30-a229-4c6c-96f1-409044954e4a/ACTA%20PLE%20ORDINARI%2009_29122022.pdf"
 pagines: 12
 paraules: 4907

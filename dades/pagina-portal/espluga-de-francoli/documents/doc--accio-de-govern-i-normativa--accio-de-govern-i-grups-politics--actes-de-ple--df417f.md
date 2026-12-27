@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2020/5b74db03-8219-4ae6-9bac-3436e42472ef/Acta%20PLE%2008-04-2020.pdf"
-data: "2020"
+data: "2020-04-08"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2020/5b74db03-8219-4ae6-9bac-3436e42472ef/Acta%20PLE%2008-04-2020.pdf"
 pagines: 26
 paraules: 10569

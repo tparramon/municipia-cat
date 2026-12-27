@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809020002/2016/21187ab4-a29f-4a09-bb32-08825df197ae/1.-Acta%20sessi%f3%2024102016.pdf"
-data: "2016"
+data: "2016-10-24"
 pdf: "https://media.seu-e.cat/acteca/809020002/2016/21187ab4-a29f-4a09-bb32-08825df197ae/1.-Acta%20sessi%f3%2024102016.pdf"
 pagines: 11
 paraules: 4082

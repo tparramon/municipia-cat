@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2012/ba33c632-e2b0-4593-866a-4634a44bca33/ACTA%204-%2028-12-2012%20-ok.docx"
-data: "2012"
+data: "2012-12-28"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2012/ba33c632-e2b0-4593-866a-4634a44bca33/ACTA%204-%2028-12-2012%20-ok.docx"
 pagines: 1
 paraules: 5110

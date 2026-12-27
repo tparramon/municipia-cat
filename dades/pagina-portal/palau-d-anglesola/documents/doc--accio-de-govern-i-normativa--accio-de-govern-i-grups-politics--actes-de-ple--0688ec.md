@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2019/fd50bb81-69a6-48b2-9495-cbd37593fdee/4.-%20Acta%20Ple%20extraordinari%2002-07-19.pdf"
-data: "2002-07-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2019/fd50bb81-69a6-48b2-9495-cbd37593fdee/4.-%20Acta%20Ple%20extraordinari%2002-07-19.pdf"
 pagines: 18
 paraules: 7324

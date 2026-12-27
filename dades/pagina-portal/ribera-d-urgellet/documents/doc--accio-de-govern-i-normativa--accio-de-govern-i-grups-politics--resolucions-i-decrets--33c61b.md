@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 122/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+122+ADQUISICIO+VEHICLE+BRIGADA+30092026.pdf/928df2ff-4e16-4b4c-a389-0d4c2b302c14"
-data: "2026"
+data: "2026-09-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+122+ADQUISICIO+VEHICLE+BRIGADA+30092026.pdf/928df2ff-4e16-4b4c-a389-0d4c2b302c14"
 pagines: 3
 paraules: 786

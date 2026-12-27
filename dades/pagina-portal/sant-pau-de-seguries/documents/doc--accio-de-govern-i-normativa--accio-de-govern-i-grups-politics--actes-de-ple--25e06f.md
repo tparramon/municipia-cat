@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2015/f7758a2c-2d73-46de-aa73-b51e98dd0aa8/Acta%201%20Ple%2021-01-2015%20Sant%20Pau%20Aprovada.pdf"
-data: "2015"
+data: "2015-01-21"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2015/f7758a2c-2d73-46de-aa73-b51e98dd0aa8/Acta%201%20Ple%2021-01-2015%20Sant%20Pau%20Aprovada.pdf"
 pagines: 7
 paraules: 3814

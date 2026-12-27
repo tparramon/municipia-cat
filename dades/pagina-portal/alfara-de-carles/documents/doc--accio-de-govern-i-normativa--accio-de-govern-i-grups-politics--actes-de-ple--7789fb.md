@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2013/975f15c5-2140-4031-b82e-ace08ca7a336/acta%20ordinaria%2019-12-2013.pdf"
-data: "2013"
+data: "2013-12-19"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2013/975f15c5-2140-4031-b82e-ace08ca7a336/acta%20ordinaria%2019-12-2013.pdf"
 pagines: 31
 paraules: 11754

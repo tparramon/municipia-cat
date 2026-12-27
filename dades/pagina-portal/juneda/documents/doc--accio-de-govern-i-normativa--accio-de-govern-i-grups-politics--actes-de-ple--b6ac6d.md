@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2022/b11717df-a727-472a-86e8-cb2a200f45de/ACTA%20PLE%202022-0007%20sessi%f3%20ordin%e0ria%2022-12-2022.pdf"
-data: "2022"
+data: "2022-12-22"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2022/b11717df-a727-472a-86e8-cb2a200f45de/ACTA%20PLE%202022-0007%20sessi%f3%20ordin%e0ria%2022-12-2022.pdf"
 pagines: 13
 paraules: 4270

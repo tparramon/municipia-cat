@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 13 de novembre 2012"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2012/2012-11-13.pdf"
-data: "2012"
+data: "2012-11-13"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2012/2012-11-13.pdf"
 pagines: 6
 paraules: 2238

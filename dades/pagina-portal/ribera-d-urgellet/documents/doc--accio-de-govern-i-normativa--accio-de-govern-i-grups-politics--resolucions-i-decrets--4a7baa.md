@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 3/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+3+LLIC+OBRES+RAMON+HUGUET+08012021.pdf/595831ba-1053-4ce3-b3a2-df8110fb99b3"
-data: "2021"
+data: "2021-01-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+3+LLIC+OBRES+RAMON+HUGUET+08012021.pdf/595831ba-1053-4ce3-b3a2-df8110fb99b3"
 pagines: 2
 paraules: 554

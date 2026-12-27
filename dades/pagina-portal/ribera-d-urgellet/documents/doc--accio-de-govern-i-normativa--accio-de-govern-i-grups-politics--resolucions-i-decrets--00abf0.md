@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 21/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+21+MODIF+CREDIT+1-2022+08032022.pdf/2e189c1d-d154-4a3d-8789-30fdc6f59984"
-data: "2022"
+data: "2022-03-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+21+MODIF+CREDIT+1-2022+08032022.pdf/2e189c1d-d154-4a3d-8789-30fdc6f59984"
 pagines: 1
 paraules: 305

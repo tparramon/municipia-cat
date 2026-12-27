@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25911"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591180001/2018/2864e622-56c5-423a-88f8-67416564fd2a/acta%2010-10-18.doc"
-data: "2010-10-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/2591180001/2018/2864e622-56c5-423a-88f8-67416564fd2a/acta%2010-10-18.doc"
 pagines: 1
 paraules: 429

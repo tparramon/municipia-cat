@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2026/bec82bf8-839a-4277-85d2-93be641c6bbe/20260218_Acta_Acta%20ple_ACTA%20PLE%202026-0001%20[Acta%20sessi%f3%20extraordin%e0ria%20Ple%2012-2-2026].pdf"
-data: "2026"
+data: "2026-02-12"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2026/bec82bf8-839a-4277-85d2-93be641c6bbe/20260218_Acta_Acta%20ple_ACTA%20PLE%202026-0001%20[Acta%20sessi%f3%20extraordin%e0ria%20Ple%2012-2-2026].pdf"
 pagines: 13
 paraules: 4198

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806730008/2016/e9e93f10-6eae-4d81-8634-a2444465a9ca/Ple%202016-03-03.pdf"
-data: "2016"
+data: "2016-03-03"
 pdf: "https://media.seu-e.cat/acteca/806730008/2016/e9e93f10-6eae-4d81-8634-a2444465a9ca/Ple%202016-03-03.pdf"
 pagines: 13
 paraules: 6127

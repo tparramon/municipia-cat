@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807060009/2015/2a2973ea-83bf-47d0-8170-3bd383f62780/ACTA_PLE%20005_2015%20EXTR_JUNY%20CONSTITUCI%d3%2013062015.doc"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/807060009/2015/2a2973ea-83bf-47d0-8170-3bd383f62780/ACTA_PLE%20005_2015%20EXTR_JUNY%20CONSTITUCI%d3%2013062015.doc"
 pagines: 1
 paraules: 1983

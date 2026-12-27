@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2018/e6049084-d649-4a8d-8fc5-4edef680f94a/7%20-%20Acta%20Ple%2027-9-2018.pdf"
-data: "2018"
+data: "2018-09-27"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2018/e6049084-d649-4a8d-8fc5-4edef680f94a/7%20-%20Acta%20Ple%2027-9-2018.pdf"
 pagines: 14
 paraules: 8909

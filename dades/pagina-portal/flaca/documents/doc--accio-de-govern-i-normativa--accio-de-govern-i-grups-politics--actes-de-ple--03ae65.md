@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2017/95c0ddf7-0cb8-46df-9bb5-7b63f815b1d2/01%20PLE%20ORDINARI%20%20%2024-01-2017.pdf"
-data: "2017"
+data: "2017-01-24"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2017/95c0ddf7-0cb8-46df-9bb5-7b63f815b1d2/01%20PLE%20ORDINARI%20%20%2024-01-2017.pdf"
 pagines: 6
 paraules: 1596

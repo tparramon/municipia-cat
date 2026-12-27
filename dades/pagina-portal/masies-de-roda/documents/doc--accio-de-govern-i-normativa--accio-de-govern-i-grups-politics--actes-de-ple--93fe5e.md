@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811670005/2018/01cb1999-e475-4391-bc92-af230622c240/1032%200001%202018%20ACTA_PLE%20FEBRER%201_18%2005_03%2020022018.pdf_signat.pdf_signat.pdf_signat.pdf_signat.pdf"
-data: "2018"
+data: "2018-02-20"
 pdf: "https://media.seu-e.cat/acteca/811670005/2018/01cb1999-e475-4391-bc92-af230622c240/1032%200001%202018%20ACTA_PLE%20FEBRER%201_18%2005_03%2020022018.pdf_signat.pdf_signat.pdf_signat.pdf_signat.pdf"
 pagines: 16
 paraules: 5149

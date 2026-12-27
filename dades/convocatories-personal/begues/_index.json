@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 403,
-  "amb_text": 256,
+  "total": 404,
+  "amb_text": 257,
   "sense_document": 47,
   "sense_text": 0,
   "pendent_ocr": 5,
   "errors": 95,
-  "pagines": 1801,
+  "pagines": 1804,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-b60bfd",
@@ -8086,6 +8086,26 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6249219",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2015-6d2447",
+   "titol": "1 plaça d'Auxiliar de biblioteca",
+   "data": "2015-06-22",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015016570.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015016570.pdf&1",
+   "fitxer": "documents/CP-2015-6d2447.md",
+   "pagines": 3,
+   "paraules": 1664,
+   "sha256": "bc02e62ba6fe6391",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6106073",
    "revisat_obsolet": null
   }
  ]

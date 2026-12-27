@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "Número 13"
 url: "http://www.moia.cat/web/wp-content/uploads/2019/05/20190123_Acta_2018-12-19.-013.-ACTA-Ple-Ordinari.pdf"
-data: "2019"
+data: "2018-12-19"
 pdf: "http://www.moia.cat/web/wp-content/uploads/2019/05/20190123_Acta_2018-12-19.-013.-ACTA-Ple-Ordinari.pdf"
 pagines: 171
 paraules: 76424

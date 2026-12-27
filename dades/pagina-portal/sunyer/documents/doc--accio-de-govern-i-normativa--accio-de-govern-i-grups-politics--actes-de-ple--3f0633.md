@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2020/dc6d4855-fd43-4180-98ac-35beb869121e/PLE%20ord.%2009-06-20.pdf"
-data: "2009-06-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2020/dc6d4855-fd43-4180-98ac-35beb869121e/PLE%20ord.%2009-06-20.pdf"
 pagines: 5
 paraules: 1976

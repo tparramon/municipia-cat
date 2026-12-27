@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 12/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+12+RUSCOS+DIONISIO+RIMADA+25012024.pdf/18ff61aa-37a8-4fdf-b1c1-5ef44986261e"
-data: "2024"
+data: "2024-01-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+12+RUSCOS+DIONISIO+RIMADA+25012024.pdf/18ff61aa-37a8-4fdf-b1c1-5ef44986261e"
 pagines: 2
 paraules: 431

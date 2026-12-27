@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta de la Comissió de Govern del dia 18 de gener de 2021"
 url: "https://www.calders.cat/media/repository/1._Acta_CG_18-01-2021.pdf"
-data: "2021"
+data: "2021-01-18"
 pdf: "https://www.calders.cat/media/repository/1._Acta_CG_18-01-2021.pdf"
 pagines: 3
 paraules: 1283

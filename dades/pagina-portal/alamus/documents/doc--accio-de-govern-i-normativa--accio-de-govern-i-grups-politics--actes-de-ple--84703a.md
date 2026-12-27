@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500450006/2024/300c5c20-153f-429b-ba60-4456ae84a8a4/02-2024.%20ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%20DEL%20PLE.pdf"
-data: "2024"
+data: "2024-02-04"
 pdf: "https://media.seu-e.cat/acteca/2500450006/2024/300c5c20-153f-429b-ba60-4456ae84a8a4/02-2024.%20ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%20DEL%20PLE.pdf"
 pagines: 15
 paraules: 5860

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25230"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523040003/2023/29cd2e26-12a0-4529-bc56-2325287cd582/ACTA%20JGL%2028-12-2023.pdf"
-data: "2023"
+data: "2023-12-28"
 pdf: "https://media.seu-e.cat/acteca/2523040003/2023/29cd2e26-12a0-4529-bc56-2325287cd582/ACTA%20JGL%2028-12-2023.pdf"
 pagines: 1
 paraules: 74

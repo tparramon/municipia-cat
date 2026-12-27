@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702160009/2025/aa39dc08-10e2-4b35-a250-f52158ff9c2c/ACTA%20SESSIO%20ORDINARIA%202025%205%20DEL%2031072025.pdf"
-data: "2025"
+data: "2025-07-31"
 pdf: "https://media.seu-e.cat/acteca/1702160009/2025/aa39dc08-10e2-4b35-a250-f52158ff9c2c/ACTA%20SESSIO%20ORDINARIA%202025%205%20DEL%2031072025.pdf"
 pagines: 116
 paraules: 52148

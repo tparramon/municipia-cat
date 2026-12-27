@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Decret endarreriment ple desembre"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/07_2026/DEC_ENCARRERIMENT_PLE_DESEMBRE_23112026.pdf"
-data: "2026"
+data: "2026-11-23"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/07_2026/DEC_ENCARRERIMENT_PLE_DESEMBRE_23112026.pdf"
 pagines: 1
 paraules: 286

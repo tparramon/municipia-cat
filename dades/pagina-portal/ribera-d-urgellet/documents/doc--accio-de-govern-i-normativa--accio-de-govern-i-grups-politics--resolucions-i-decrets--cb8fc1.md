@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 59/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+59+LLIC+OBRES+MERCE+CERDA+08052023.pdf/e0da6e36-2a1b-4477-b2b5-9d82888617de"
-data: "2023"
+data: "2023-05-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+59+LLIC+OBRES+MERCE+CERDA+08052023.pdf/e0da6e36-2a1b-4477-b2b5-9d82888617de"
 pagines: 2
 paraules: 558

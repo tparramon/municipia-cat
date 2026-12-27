@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2020/18afca8c-bc66-45d1-a9ca-552521285d26/ACTA%20DEL%20PLE%20DE%20FEBRER%2017022020-53-74.pdf"
-data: "2020"
+data: "2020-02-17"
 pdf: "https://media.seu-e.cat/acteca/810000000/2020/18afca8c-bc66-45d1-a9ca-552521285d26/ACTA%20DEL%20PLE%20DE%20FEBRER%2017022020-53-74.pdf"
 pagines: 22
 paraules: 1477

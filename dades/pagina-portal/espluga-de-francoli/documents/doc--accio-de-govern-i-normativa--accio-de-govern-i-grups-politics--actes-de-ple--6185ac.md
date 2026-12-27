@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2018/f631bc2e-2303-42ba-acc9-46d16c7df667/Acta%20del%20Ple%2001-2018%20de%2001-02-2018.pdf"
-data: "2018"
+data: "2018-02-01"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2018/f631bc2e-2303-42ba-acc9-46d16c7df667/Acta%20del%20Ple%2001-2018%20de%2001-02-2018.pdf"
 pagines: 13
 paraules: 6071

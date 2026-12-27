@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 16/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+16+AUTORITZA+CLUB+CICLISTA+ARFA+09022023.pdf/7eb67be7-3846-48f9-b530-341322a7b612"
-data: "2026"
+data: "2023-02-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+16+AUTORITZA+CLUB+CICLISTA+ARFA+09022023.pdf/7eb67be7-3846-48f9-b530-341322a7b612"
 pagines: 1
 paraules: 161

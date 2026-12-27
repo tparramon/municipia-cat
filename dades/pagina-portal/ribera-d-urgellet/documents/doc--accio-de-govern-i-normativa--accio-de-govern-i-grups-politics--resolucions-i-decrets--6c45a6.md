@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 8/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+8+PAGAMENTS+GENER+web+26012022++.pdf/1e4de023-0fc3-4ccf-b9b6-3337dbf2d9ce"
-data: "2022"
+data: "2022-01-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+8+PAGAMENTS+GENER+web+26012022++.pdf/1e4de023-0fc3-4ccf-b9b6-3337dbf2d9ce"
 pagines: 1
 paraules: 111

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Projecte executiu"
 url: "https://www.jorba.cat/media/repository/anuncis/2025/PROJECT_INSTAL.LACIO_SOLAR_FOTOVOLTAICA_ESCOLA_GUERAU_JORBA_05032025-1.PDF"
-data: "2025"
+data: "2025-03-05"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2025/PROJECT_INSTAL.LACIO_SOLAR_FOTOVOLTAICA_ESCOLA_GUERAU_JORBA_05032025-1.PDF"
 pagines: 266
 paraules: 82018

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 127/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+127+OVELLES+JULIAN+CALVET+23102023.pdf/0e3f9bec-224f-421e-8b00-8eb10d0500e9"
-data: "2023"
+data: "2023-10-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+127+OVELLES+JULIAN+CALVET+23102023.pdf/0e3f9bec-224f-421e-8b00-8eb10d0500e9"
 pagines: 2
 paraules: 333

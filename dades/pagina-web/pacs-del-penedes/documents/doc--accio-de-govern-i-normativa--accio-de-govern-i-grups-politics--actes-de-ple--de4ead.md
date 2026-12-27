@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 9 de juny de 2025 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2025/ACTA/06.AC.09-06-2025.SO.pdf"
-data: "2025"
+data: "2025-06-09"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2025/ACTA/06.AC.09-06-2025.SO.pdf"
 pagines: 27
 paraules: 12630

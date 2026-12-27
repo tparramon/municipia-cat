@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2025/aeef8720-ccca-4912-ba1f-ac97931c0a82/Acta%201%202025%20de%20la%20sessi%f3%20ordin%e0ria%20del%20ple%20municipal%20del%2016-01-2025.pdf"
-data: "2025"
+data: "2025-01-16"
 pdf: "https://media.seu-e.cat/acteca/821350006/2025/aeef8720-ccca-4912-ba1f-ac97931c0a82/Acta%201%202025%20de%20la%20sessi%f3%20ordin%e0ria%20del%20ple%20municipal%20del%2016-01-2025.pdf"
 pagines: 28
 paraules: 10488

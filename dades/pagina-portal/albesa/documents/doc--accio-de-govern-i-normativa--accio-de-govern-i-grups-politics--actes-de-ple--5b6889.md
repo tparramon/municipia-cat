@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2019/15c6a778-20eb-4ff0-be7b-5a8d47933c33/08%20ACTA%20PLE%20EXTRAORDINARIA%2011072019.pdf"
-data: "2019"
+data: "2019-07-11"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2019/15c6a778-20eb-4ff0-be7b-5a8d47933c33/08%20ACTA%20PLE%20EXTRAORDINARIA%2011072019.pdf"
 pagines: 24
 paraules: 12531

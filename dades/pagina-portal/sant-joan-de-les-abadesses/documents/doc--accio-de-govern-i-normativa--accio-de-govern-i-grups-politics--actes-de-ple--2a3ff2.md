@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2024/df52d266-3969-45b7-8e18-b50422b75a8e/9.%20ACTA%20PLE%20DE%2028112024.pdf"
-data: "2024"
+data: "2024-11-28"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2024/df52d266-3969-45b7-8e18-b50422b75a8e/9.%20ACTA%20PLE%20DE%2028112024.pdf"
 pagines: 71
 paraules: 34205

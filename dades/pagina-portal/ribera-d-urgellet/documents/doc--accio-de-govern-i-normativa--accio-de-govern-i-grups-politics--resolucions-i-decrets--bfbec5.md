@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 80/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+80+LLIC+OBRES+THOMAS+FICHOT+07072026.pdf/67481262-c68b-49bc-8cf3-8f2bba9b9860"
-data: "2026"
+data: "2026-07-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+80+LLIC+OBRES+THOMAS+FICHOT+07072026.pdf/67481262-c68b-49bc-8cf3-8f2bba9b9860"
 pagines: 9
 paraules: 2664

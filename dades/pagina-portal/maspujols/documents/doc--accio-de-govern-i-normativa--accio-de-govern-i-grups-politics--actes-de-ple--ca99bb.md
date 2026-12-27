@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308100000/2019/9446dc07-9089-4205-868c-945971af2b3d/11-%20EXTRAORD%2013-11-19.pdf"
-data: "2013-11-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4308100000/2019/9446dc07-9089-4205-868c-945971af2b3d/11-%20EXTRAORD%2013-11-19.pdf"
 pagines: 15
 paraules: 6504

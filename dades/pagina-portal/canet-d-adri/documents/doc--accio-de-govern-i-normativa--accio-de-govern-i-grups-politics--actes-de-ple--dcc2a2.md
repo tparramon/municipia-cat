@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704050006/2026/b85ae7d3-f586-4ac8-9bad-c2bbbf1875da/acta%20ple%20sessio%20extraordinaria%2028-05-2026.pdf"
-data: "2026"
+data: "2026-05-28"
 pdf: "https://media.seu-e.cat/acteca/1704050006/2026/b85ae7d3-f586-4ac8-9bad-c2bbbf1875da/acta%20ple%20sessio%20extraordinaria%2028-05-2026.pdf"
 pagines: 8
 paraules: 2943

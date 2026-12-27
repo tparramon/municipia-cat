@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2015/c72e8ed9-b012-4d16-a5e7-6dbf5ae7a822/8-%20ACTA%20DE%20LA%20SESSI%d3%20EXTRADORDIN%c0RIA%20DEL%2031-08-2015%20eleccio%20mesa%20eleccions%20al%20parlament%2027-09-2015.pdf"
-data: "2015"
+data: "2015-08-31"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2015/c72e8ed9-b012-4d16-a5e7-6dbf5ae7a822/8-%20ACTA%20DE%20LA%20SESSI%d3%20EXTRADORDIN%c0RIA%20DEL%2031-08-2015%20eleccio%20mesa%20eleccions%20al%20parlament%2027-09-2015.pdf"
 pagines: 2
 paraules: 408

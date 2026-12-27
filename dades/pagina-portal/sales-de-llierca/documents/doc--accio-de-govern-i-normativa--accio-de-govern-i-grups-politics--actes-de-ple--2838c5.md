@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2021/4207dabf-fee8-4337-8bd0-b6435618f6a8/ACTA%20APROVADA%2002-09-2021.pdf"
-data: "2021"
+data: "2021-09-02"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2021/4207dabf-fee8-4337-8bd0-b6435618f6a8/ACTA%20APROVADA%2002-09-2021.pdf"
 pagines: 7
 paraules: 2788

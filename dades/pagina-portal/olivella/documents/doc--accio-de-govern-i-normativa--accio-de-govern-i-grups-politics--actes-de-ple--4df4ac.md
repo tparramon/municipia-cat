@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2015/0eb17091-cf40-4185-845f-13ca0803f9a6/ACTA-DILIG%20PLE%20ACTES%2010-06-2015%20signada.pdf"
-data: "2015"
+data: "2015-06-10"
 pdf: "https://media.seu-e.cat/acteca/814830008/2015/0eb17091-cf40-4185-845f-13ca0803f9a6/ACTA-DILIG%20PLE%20ACTES%2010-06-2015%20signada.pdf"
 pagines: 2
 paraules: 345

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43138"
 titol: "[09.01.2025] Acta Ple Extraordinària - Ajuntament de Santa Bàrbara"
 url: "https://media.seu-e.cat/acteca/4313840003/2025/3bb22851-5bae-45dd-ad0a-9e8f9540f132/2025-01-09%20ple%20extraordinari.pdf"
-data: "2025"
+data: "2025-01-09"
 pdf: "https://media.seu-e.cat/acteca/4313840003/2025/3bb22851-5bae-45dd-ad0a-9e8f9540f132/2025-01-09%20ple%20extraordinari.pdf"
 pagines: 24
 paraules: 14335

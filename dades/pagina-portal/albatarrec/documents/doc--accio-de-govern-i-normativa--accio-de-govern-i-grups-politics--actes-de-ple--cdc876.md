@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500770005/2012/b82751ca-b487-4336-9b1a-7b2c1e6fd9de/ACTA_08062012.pdf"
-data: "2012"
+data: "2012-06-08"
 pdf: "https://media.seu-e.cat/acteca/2500770005/2012/b82751ca-b487-4336-9b1a-7b2c1e6fd9de/ACTA_08062012.pdf"
 pagines: 4
 paraules: 1411

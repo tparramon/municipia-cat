@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43903"
 titol: "Conveni Dep Drets Socials Gencat i Ajuntament 05102023"
 url: "https://camarles.cat/wp-content/uploads/2023/10/Conveni-Dep-Drets-Socials-Gencat-i-Ajuntament_05102023.pdf"
-data: "2023"
+data: "2023-10-05"
 pdf: "https://camarles.cat/wp-content/uploads/2023/10/Conveni-Dep-Drets-Socials-Gencat-i-Ajuntament_05102023.pdf"
 pagines: 21
 paraules: 7595

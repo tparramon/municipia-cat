@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704640003/2019/1528cdfb-5c28-4458-b705-d8e90ae0c3e6/PLE%2019-07-2019.pdf"
-data: "2019"
+data: "2019-07-19"
 pdf: "https://media.seu-e.cat/acteca/1704640003/2019/1528cdfb-5c28-4458-b705-d8e90ae0c3e6/PLE%2019-07-2019.pdf"
 pagines: 21
 paraules: 6726

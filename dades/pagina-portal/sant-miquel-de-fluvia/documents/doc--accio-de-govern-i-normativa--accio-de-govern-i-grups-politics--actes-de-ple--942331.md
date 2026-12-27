@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17175"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717530008/2022/315a6373-c57e-45cf-a2b2-09c23662cd7e/06.%20sessio%20extra-urg%2016052022.pdf"
-data: "2022"
+data: "2022-05-16"
 pdf: "https://media.seu-e.cat/acteca/1717530008/2022/315a6373-c57e-45cf-a2b2-09c23662cd7e/06.%20sessio%20extra-urg%2016052022.pdf"
 pagines: 6
 paraules: 3328

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315410007/2021/6ee29240-67c0-4fcb-9677-04f475ed8eb6/Acta%20Ple%2023-12-2021.pdf"
-data: "2021"
+data: "2021-12-23"
 pdf: "https://media.seu-e.cat/acteca/4315410007/2021/6ee29240-67c0-4fcb-9677-04f475ed8eb6/Acta%20Ple%2023-12-2021.pdf"
 pagines: 27
 paraules: 13268

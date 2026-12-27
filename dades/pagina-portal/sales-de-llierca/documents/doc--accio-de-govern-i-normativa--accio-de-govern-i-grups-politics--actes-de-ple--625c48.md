@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2021/27031c2b-5469-4e3c-bb64-80edad5024b9/ACTA%20PLE%204-03-2021%20SALES.pdf"
-data: "2021"
+data: "2021-03-04"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2021/27031c2b-5469-4e3c-bb64-80edad5024b9/ACTA%20PLE%204-03-2021%20SALES.pdf"
 pagines: 6
 paraules: 2528

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707730008/2025/95c989fd-80d0-49da-8ff5-859f34c29e88/Acta%20ple%2018062025.pdf"
-data: "2025"
+data: "2025-06-18"
 pdf: "https://media.seu-e.cat/acteca/1707730008/2025/95c989fd-80d0-49da-8ff5-859f34c29e88/Acta%20ple%2018062025.pdf"
 pagines: 14
 paraules: 5580

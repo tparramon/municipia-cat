@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17211"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721160009/2021/275253b6-bf07-454d-95d3-51fd0b1d62ad/Ple%20Ordinari%2030092021.pdf"
-data: "2021"
+data: "2021-09-30"
 pdf: "https://media.seu-e.cat/acteca/1721160009/2021/275253b6-bf07-454d-95d3-51fd0b1d62ad/Ple%20Ordinari%2030092021.pdf"
 pagines: 15
 paraules: 5608

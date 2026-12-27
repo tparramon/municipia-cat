@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2022/489b5868-e70e-41b0-aae6-39971439cef5/ACTA%20DEL%20PLE%202022-0009%20[ACTA%20PLE%2027-10-22].pdf"
-data: "2027-10-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/826710007/2022/489b5868-e70e-41b0-aae6-39971439cef5/ACTA%20DEL%20PLE%202022-0009%20[ACTA%20PLE%2027-10-22].pdf"
 pagines: 12
 paraules: 4989

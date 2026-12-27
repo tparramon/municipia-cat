@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2017/ff4c571a-a033-4610-ad43-4b987483ce5b/Acta%205%20Ple%2028-09-2017%20Les%20Llosses.pdf"
-data: "2017"
+data: "2017-09-28"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2017/ff4c571a-a033-4610-ad43-4b987483ce5b/Acta%205%20Ple%2028-09-2017%20Les%20Llosses.pdf"
 pagines: 13
 paraules: 7187

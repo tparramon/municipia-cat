@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2014/a4061242-2a2d-4898-87ed-6c76af614840/07.Acta%20Ple%20n%BA%2007-%2029-05-2014.doc"
-data: "2014"
+data: "2014-05-29"
 pdf: "https://media.seu-e.cat/acteca/804620002/2014/a4061242-2a2d-4898-87ed-6c76af614840/07.Acta%20Ple%20n%BA%2007-%2029-05-2014.doc"
 pagines: 1
 paraules: 58441

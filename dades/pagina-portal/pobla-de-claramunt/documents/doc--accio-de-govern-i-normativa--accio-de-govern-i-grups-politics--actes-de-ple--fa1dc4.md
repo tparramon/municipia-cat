@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816530008/2023/85edc748-9d67-451e-aed3-a1637496163d/2023_439%20ACTA%20Ple%20Sessi%f3%20Ordin%e0ria%2015-03-2023_AD.pdf"
-data: "2023"
+data: "2023-03-15"
 pdf: "https://media.seu-e.cat/acteca/816530008/2023/85edc748-9d67-451e-aed3-a1637496163d/2023_439%20ACTA%20Ple%20Sessi%f3%20Ordin%e0ria%2015-03-2023_AD.pdf"
 pagines: 16
 paraules: 7651

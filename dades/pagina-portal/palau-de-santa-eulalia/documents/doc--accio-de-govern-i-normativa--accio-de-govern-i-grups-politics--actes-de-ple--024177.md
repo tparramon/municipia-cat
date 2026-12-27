@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711940003/2018/410c27b0-ceca-4719-a8e9-925090411093/ACTA_PLE_31052018.pdf"
-data: "2018"
+data: "2018-05-31"
 pdf: "https://media.seu-e.cat/acteca/1711940003/2018/410c27b0-ceca-4719-a8e9-925090411093/ACTA_PLE_31052018.pdf"
 pagines: 7
 paraules: 1805

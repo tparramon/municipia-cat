@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2022/5f189f32-2870-4131-8ac9-cd95c1e40bbf/ACTA%20PLE%20EXTRAORDINARI%2028022022.pdf"
-data: "2022"
+data: "2022-02-28"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2022/5f189f32-2870-4131-8ac9-cd95c1e40bbf/ACTA%20PLE%20EXTRAORDINARI%2028022022.pdf"
 pagines: 14
 paraules: 6528

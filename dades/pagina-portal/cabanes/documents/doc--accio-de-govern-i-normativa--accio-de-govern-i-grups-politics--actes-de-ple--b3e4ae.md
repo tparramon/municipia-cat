@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17030"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703070005/2017/01f48981-55cd-49f6-8cc9-86a8886c57f7/ACTA%20PLE%20N%daM%2008%20SESSI%d3%20EXTRAORDIN%c0RIA%20I%20URGENT%20DE%2025%20OCTUBRE%20%2010102018.pdf"
-data: "2017"
+data: "2018-10-10"
 pdf: "https://media.seu-e.cat/acteca/1703070005/2017/01f48981-55cd-49f6-8cc9-86a8886c57f7/ACTA%20PLE%20N%daM%2008%20SESSI%d3%20EXTRAORDIN%c0RIA%20I%20URGENT%20DE%2025%20OCTUBRE%20%2010102018.pdf"
 pagines: 4
 paraules: 1129

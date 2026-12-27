@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43142"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314230008/2025/0ba766ab-7980-4429-a163-0496b00dd4b4/005_PLE%20EXT%2029072025.pdf"
-data: "2025"
+data: "2025-07-29"
 pdf: "https://media.seu-e.cat/acteca/4314230008/2025/0ba766ab-7980-4429-a163-0496b00dd4b4/005_PLE%20EXT%2029072025.pdf"
 pagines: 11
 paraules: 3587

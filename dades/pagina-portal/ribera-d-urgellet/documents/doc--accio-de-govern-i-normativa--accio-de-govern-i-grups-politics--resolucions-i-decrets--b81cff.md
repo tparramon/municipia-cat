@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 113/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+113+PAGAMENTS+AGOST+24082022+WEB.pdf/2d8d3d16-b668-491c-b637-c8f2ad1ed804"
-data: "2022"
+data: "2022-08-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+113+PAGAMENTS+AGOST+24082022+WEB.pdf/2d8d3d16-b668-491c-b637-c8f2ad1ed804"
 pagines: 1
 paraules: 132

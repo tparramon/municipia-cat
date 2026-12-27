@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 18 de maig de 2021 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2021/Acta/05.AV._18-05-2021._SO.pdf"
-data: "2021"
+data: "2021-05-18"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2021/Acta/05.AV._18-05-2021._SO.pdf"
 pagines: 65
 paraules: 18188

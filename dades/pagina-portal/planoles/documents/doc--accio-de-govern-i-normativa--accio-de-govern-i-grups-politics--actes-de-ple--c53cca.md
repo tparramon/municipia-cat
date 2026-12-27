@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2019/4553c629-7624-4ed0-8ace-19547645c282/2.ACTA_18-03-2019_ordinaria.pdf"
-data: "2019"
+data: "2019-03-18"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2019/4553c629-7624-4ed0-8ace-19547645c282/2.ACTA_18-03-2019_ordinaria.pdf"
 pagines: 36
 paraules: 2416

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 49/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+49+INF+ENERGIES+RENOVABLES+26052025.pdf/32d089e7-376e-4b81-8c38-7a108f4069b9"
-data: "2025"
+data: "2025-05-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+49+INF+ENERGIES+RENOVABLES+26052025.pdf/32d089e7-376e-4b81-8c38-7a108f4069b9"
 pagines: 5
 paraules: 1412

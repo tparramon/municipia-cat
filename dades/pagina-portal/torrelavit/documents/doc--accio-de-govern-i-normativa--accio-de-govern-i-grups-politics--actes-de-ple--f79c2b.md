@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08287"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828770005/2024/ea8fecf3-53cc-48a9-ab83-10cc0279b90b/8-%20Acta%20PLE%2004-11-2024.pdf"
-data: "2024"
+data: "2024-11-04"
 pdf: "https://media.seu-e.cat/acteca/828770005/2024/ea8fecf3-53cc-48a9-ab83-10cc0279b90b/8-%20Acta%20PLE%2004-11-2024.pdf"
 pagines: 92
 paraules: 32354

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43019"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301920002/2019/41c9dd0e-a40c-43e2-b3ce-e04348fe4a25/PLE%2022-02-2019.pdf"
-data: "2019"
+data: "2019-02-22"
 pdf: "https://media.seu-e.cat/acteca/4301920002/2019/41c9dd0e-a40c-43e2-b3ce-e04348fe4a25/PLE%2022-02-2019.pdf"
 pagines: 29
 paraules: 16587

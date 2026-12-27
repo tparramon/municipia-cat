@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2018/5df8dce7-b97b-43bb-8764-166e9878acbd/Acta%2002-2018%20PO%2014-02-2018.pdf"
-data: "2018"
+data: "2018-02-14"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2018/5df8dce7-b97b-43bb-8764-166e9878acbd/Acta%2002-2018%20PO%2014-02-2018.pdf"
 pagines: 13
 paraules: 4888

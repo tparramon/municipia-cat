@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08195"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819570005/2023/347dc823-139f-4f08-a4f1-590ac7c9437d/ACTA_PLE_10-2023_30-11-2023_firmada.pdf"
-data: "2023"
+data: "2023-11-30"
 pdf: "https://media.seu-e.cat/acteca/819570005/2023/347dc823-139f-4f08-a4f1-590ac7c9437d/ACTA_PLE_10-2023_30-11-2023_firmada.pdf"
 pagines: 3
 paraules: 1143

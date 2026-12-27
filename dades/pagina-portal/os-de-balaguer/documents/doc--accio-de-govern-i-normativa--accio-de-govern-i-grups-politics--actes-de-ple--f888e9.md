@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2016/f7cd36cb-39a3-40a8-a675-6ccb7d70e517/PLE%2014%2028-12-2016%20extraordinari%20modificaci%f3%20surd-1.pdf"
-data: "2016"
+data: "2016-12-28"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2016/f7cd36cb-39a3-40a8-a675-6ccb7d70e517/PLE%2014%2028-12-2016%20extraordinari%20modificaci%f3%20surd-1.pdf"
 pagines: 2
 paraules: 820

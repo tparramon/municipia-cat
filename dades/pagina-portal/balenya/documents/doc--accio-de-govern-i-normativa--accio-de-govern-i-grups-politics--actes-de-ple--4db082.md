@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801740003/2025/542c2f78-1010-4640-9ae0-2bd755a7aa41/PLE2025000007_27102025.pdf"
-data: "2025"
+data: "2025-10-27"
 pdf: "https://media.seu-e.cat/acteca/801740003/2025/542c2f78-1010-4640-9ae0-2bd755a7aa41/PLE2025000007_27102025.pdf"
 pagines: 17
 paraules: 5825

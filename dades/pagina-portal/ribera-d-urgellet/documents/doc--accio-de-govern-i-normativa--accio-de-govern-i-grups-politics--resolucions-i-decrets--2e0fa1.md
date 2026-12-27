@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 150/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+150+APROVACIO+INICIAL+PLADEL+06112026.pdf/4de07db7-5547-47fc-9c58-61a23ba11e7b"
-data: "2026"
+data: "2026-11-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+150+APROVACIO+INICIAL+PLADEL+06112026.pdf/4de07db7-5547-47fc-9c58-61a23ba11e7b"
 pagines: 2
 paraules: 464

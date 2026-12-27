@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2019/0465b8d0-3e9d-4406-90a0-829f71c7c535/Acta%20Ple%20ordinari%2025-3-2019.pdf"
-data: "2019"
+data: "2019-03-25"
 pdf: "https://media.seu-e.cat/acteca/810690004/2019/0465b8d0-3e9d-4406-90a0-829f71c7c535/Acta%20Ple%20ordinari%2025-3-2019.pdf"
 pagines: 28
 paraules: 12107

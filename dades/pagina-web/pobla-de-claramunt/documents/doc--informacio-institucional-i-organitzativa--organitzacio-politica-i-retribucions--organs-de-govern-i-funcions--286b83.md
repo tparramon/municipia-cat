@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Decret convocatòria Ple Extraordinari 2 de maig de 2023"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2023/2023_760_Decret_Convocatoria_Ple_Extraordinari_02-05-2023.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2023/2023_760_Decret_Convocatoria_Ple_Extraordinari_02-05-2023.pdf"
 pagines: 1
 paraules: 312

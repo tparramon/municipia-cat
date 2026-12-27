@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 26/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+26+ADJUDICACIO+TONI+SANTACREU+05032026.pdf/963eb721-8a21-4aa1-83a7-c2e343477262"
-data: "2026"
+data: "2026-03-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+26+ADJUDICACIO+TONI+SANTACREU+05032026.pdf/963eb721-8a21-4aa1-83a7-c2e343477262"
 pagines: 2
 paraules: 498

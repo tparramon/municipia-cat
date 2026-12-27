@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Anunci de la suspensió"
 url: "https://www.jorba.cat/media/repository/anuncis/2023/ANUNCI_SUSP_LLICENCIA_MP_POUM_RENOVABLES_20102023.pdf"
-data: "2023"
+data: "2023-10-20"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2023/ANUNCI_SUSP_LLICENCIA_MP_POUM_RENOVABLES_20102023.pdf"
 pagines: 2
 paraules: 708

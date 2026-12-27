@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2011/da8f12c7-7588-4eb5-bff5-159141ea6a41/ACTA%20PLE%20ORD%2009-11%20_5-10-2011_%20%20%20ratificada.pdf"
-data: "2011"
+data: "2011-10-05"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2011/da8f12c7-7588-4eb5-bff5-159141ea6a41/ACTA%20PLE%20ORD%2009-11%20_5-10-2011_%20%20%20ratificada.pdf"
 pagines: 40
 paraules: 18842

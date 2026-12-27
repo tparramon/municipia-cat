@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2018/1666f57a-9b88-4334-a3eb-816366e0d40c/Acta%20Ple%20ordinari%2029-1-2018.pdf"
-data: "2018"
+data: "2018-01-29"
 pdf: "https://media.seu-e.cat/acteca/810690004/2018/1666f57a-9b88-4334-a3eb-816366e0d40c/Acta%20Ple%20ordinari%2029-1-2018.pdf"
 pagines: 4
 paraules: 1447

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2019/d10aeeff-abb8-41b2-8856-001cfba43ee1/Acta%20n%fam.%2013%2011-11-2019%20-%20extraordin%e0ria.pdf"
-data: "2019"
+data: "2019-11-11"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2019/d10aeeff-abb8-41b2-8856-001cfba43ee1/Acta%20n%fam.%2013%2011-11-2019%20-%20extraordin%e0ria.pdf"
 pagines: 5
 paraules: 1964

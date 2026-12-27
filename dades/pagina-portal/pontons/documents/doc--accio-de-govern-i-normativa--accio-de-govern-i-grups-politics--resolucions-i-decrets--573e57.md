@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08168"
 titol: "realció Decrets Alcaldia del nº 67/2021 al nº 79/2021"
 url: "https://seu-e.cat/documents/2942637/0/relaci%C3%B3+decrets+ple+21-12-2021.pdf/6cf85a8f-05a9-4990-8014-ad5db9f445b8"
-data: "2021"
+data: "2021-12-21"
 pdf: "https://seu-e.cat/documents/2942637/0/relaci%C3%B3+decrets+ple+21-12-2021.pdf/6cf85a8f-05a9-4990-8014-ad5db9f445b8"
 pagines: 1
 paraules: 160

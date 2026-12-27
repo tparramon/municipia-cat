@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2018/bc8a33aa-2dcc-4383-92ee-065a69c8513f/3%20-ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2020-06-2018.pdf"
-data: "2018"
+data: "2018-06-20"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2018/bc8a33aa-2dcc-4383-92ee-065a69c8513f/3%20-ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2020-06-2018.pdf"
 pagines: 2
 paraules: 492

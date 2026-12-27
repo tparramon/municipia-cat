@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 43/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+43+LLIC+OBRES+LARA+CUADRADO+20032023.pdf/77461fca-76d3-463e-827d-f800baa49d8a"
-data: "2023"
+data: "2023-03-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+43+LLIC+OBRES+LARA+CUADRADO+20032023.pdf/77461fca-76d3-463e-827d-f800baa49d8a"
 pagines: 2
 paraules: 554

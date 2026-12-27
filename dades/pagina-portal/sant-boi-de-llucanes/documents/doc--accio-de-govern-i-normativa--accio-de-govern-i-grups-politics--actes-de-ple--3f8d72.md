@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2016/0ef59305-3af3-4d51-bb73-b50134c16aa9/PLE%20ORDINARI%20DE%2026-01-2016.doc"
-data: "2016"
+data: "2016-01-26"
 pdf: "https://media.seu-e.cat/acteca/820160009/2016/0ef59305-3af3-4d51-bb73-b50134c16aa9/PLE%20ORDINARI%20DE%2026-01-2016.doc"
 pagines: 1
 paraules: 5373

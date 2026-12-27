@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2012/0bd50440-162a-42f5-b17a-ca11df0bf2de/9%20PLE%2003-10-12%20Ord.pdf"
-data: "2003-10-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/819950006/2012/0bd50440-162a-42f5-b17a-ca11df0bf2de/9%20PLE%2003-10-12%20Ord.pdf"
 pagines: 10
 paraules: 4003

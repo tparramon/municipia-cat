@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 8/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+8+SOL+SUBVENCIO+NEU+14012021.pdf/5b97ef4a-2618-4a38-b58b-82668a1bcf55"
-data: "2021"
+data: "2021-01-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+8+SOL+SUBVENCIO+NEU+14012021.pdf/5b97ef4a-2618-4a38-b58b-82668a1bcf55"
 pagines: 1
 paraules: 252

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2019/e5085645-a79a-4499-aadc-cf91c3299346/ACTA_SESSIO%20ORDINARIA%205%20D%27AGOST%20DE%202019_06082019.PDF"
-data: "2019"
+data: "2019-08-06"
 pdf: "https://media.seu-e.cat/acteca/830360009/2019/e5085645-a79a-4499-aadc-cf91c3299346/ACTA_SESSIO%20ORDINARIA%205%20D%27AGOST%20DE%202019_06082019.PDF"
 pagines: 6
 paraules: 2157

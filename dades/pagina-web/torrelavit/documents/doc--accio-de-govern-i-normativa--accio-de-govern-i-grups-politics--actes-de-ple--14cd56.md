@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08287"
 titol: "Ordre del dia"
 url: "https://www.torrelavit.cat/media/repository/plens_municipals/2018/01-_ordre_del_dia_ple_07-08-2018.pdf"
-data: "2018"
+data: "2018-08-07"
 pdf: "https://www.torrelavit.cat/media/repository/plens_municipals/2018/01-_ordre_del_dia_ple_07-08-2018.pdf"
 pagines: 1
 paraules: 227

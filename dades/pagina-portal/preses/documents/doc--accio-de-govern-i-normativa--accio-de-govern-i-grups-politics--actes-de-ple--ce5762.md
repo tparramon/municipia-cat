@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713900000/2023/360691f3-de1c-4266-867b-307bfd631853/ACTA_PLE%2003_2023%2021032023.pdf"
-data: "2023"
+data: "2023-03-21"
 pdf: "https://media.seu-e.cat/acteca/1713900000/2023/360691f3-de1c-4266-867b-307bfd631853/ACTA_PLE%2003_2023%2021032023.pdf"
 pagines: 53
 paraules: 24127

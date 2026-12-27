@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple extraordinari 26 de juny de 2020"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2020/ACTA_PLE_EXTRA_26062020.pdf"
-data: "2020"
+data: "2020-06-26"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2020/ACTA_PLE_EXTRA_26062020.pdf"
 pagines: 5
 paraules: 2096

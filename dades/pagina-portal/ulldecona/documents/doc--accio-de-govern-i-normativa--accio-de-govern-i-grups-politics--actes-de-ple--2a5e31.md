@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315670005/2019/654f0f4b-be42-4ad2-bbf3-a7a94f038391/2019_06_DiligenciaPM12062019.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/4315670005/2019/654f0f4b-be42-4ad2-bbf3-a7a94f038391/2019_06_DiligenciaPM12062019.pdf"
 pagines: 1
 paraules: 215

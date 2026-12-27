@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[30.05.2012] Acta Ple Extraordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2012/cb94103a-986b-41c4-a70e-2214f9ab085a/5.-%2030-05-2012%20Ext.pdf"
-data: "2012"
+data: "2012-05-30"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2012/cb94103a-986b-41c4-a70e-2214f9ab085a/5.-%2030-05-2012%20Ext.pdf"
 pagines: 4
 paraules: 1170

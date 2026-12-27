@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17050"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705020002/2021/d4298b9d-90a6-4402-b7ae-46e67194231e/2-Acta%20ple%20mar%e7%2031-03-2021.pdf"
-data: "2021"
+data: "2021-03-31"
 pdf: "https://media.seu-e.cat/acteca/1705020002/2021/d4298b9d-90a6-4402-b7ae-46e67194231e/2-Acta%20ple%20mar%e7%2031-03-2021.pdf"
 pagines: 12
 paraules: 5985

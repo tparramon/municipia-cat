@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712540003/2014/986d3439-c251-4a15-a717-52af53f5082b/Acta%203%20Ple_26-04-2014_sorteig_membres_mesa_eleccions_europees-Aprovada.pdf"
-data: "2014"
+data: "2014-04-26"
 pdf: "https://media.seu-e.cat/acteca/1712540003/2014/986d3439-c251-4a15-a717-52af53f5082b/Acta%203%20Ple_26-04-2014_sorteig_membres_mesa_eleccions_europees-Aprovada.pdf"
 pagines: 3
 paraules: 857

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25048"
 titol: "Acta sessió extraordinària 26 de juny de 2023"
 url: "https://www.bell-lloc.cat/ajuntament/plens/actes/ACTESDEPLENS202320230011Actaple26072023.pdf"
-data: "2023"
+data: "2023-07-26"
 pdf: "https://www.bell-lloc.cat/ajuntament/plens/actes/ACTESDEPLENS202320230011Actaple26072023.pdf"
 pagines: 10
 paraules: 1955

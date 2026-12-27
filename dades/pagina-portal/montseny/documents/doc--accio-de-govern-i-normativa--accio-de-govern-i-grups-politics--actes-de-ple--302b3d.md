@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2018/c30d67f0-2cb1-4ade-8cd3-94802a2125fb/Acta%20Serveis%20Municipals%20de%20Montseny%2014-06-2018.pdf"
-data: "2018"
+data: "2018-06-14"
 pdf: "https://media.seu-e.cat/acteca/813790004/2018/c30d67f0-2cb1-4ade-8cd3-94802a2125fb/Acta%20Serveis%20Municipals%20de%20Montseny%2014-06-2018.pdf"
 pagines: 4
 paraules: 1022

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta sessió ordinària 12 d'abril de 2021"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2021/ACTA_PLE_2021_5_SESSIO_ORDINARIA_12_D_ABRIL_DE_2021_12042021.PDF"
-data: "2021"
+data: "2021-04-12"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2021/ACTA_PLE_2021_5_SESSIO_ORDINARIA_12_D_ABRIL_DE_2021_12042021.PDF"
 pagines: 8
 paraules: 2801

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824180001/2018/b497c8e5-8b9a-4d22-86e7-54b85a7c2743/ACTA_PLE%20EXTRAORDINARI%2013082018.pdf"
-data: "2018"
+data: "2018-08-13"
 pdf: "https://media.seu-e.cat/acteca/824180001/2018/b497c8e5-8b9a-4d22-86e7-54b85a7c2743/ACTA_PLE%20EXTRAORDINARI%2013082018.pdf"
 pagines: 10
 paraules: 624

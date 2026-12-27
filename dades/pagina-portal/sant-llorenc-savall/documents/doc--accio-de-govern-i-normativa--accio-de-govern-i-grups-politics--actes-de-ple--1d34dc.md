@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2018/dfb5afef-00a6-42e8-8a42-b9c5d5f11bd2/ple%20extraordinari%20i%20urgent%204-10-2018.pdf"
-data: "2018"
+data: "2018-10-04"
 pdf: "https://media.seu-e.cat/acteca/822330008/2018/dfb5afef-00a6-42e8-8a42-b9c5d5f11bd2/ple%20extraordinari%20i%20urgent%204-10-2018.pdf"
 pagines: 3
 paraules: 1019

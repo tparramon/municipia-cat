@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2019/7f3ec6d7-3621-4ced-ab5c-e3f83a75c4a0/Acta%20Ple%20ordinari%2026022019.pdf"
-data: "2019"
+data: "2019-02-26"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2019/7f3ec6d7-3621-4ced-ab5c-e3f83a75c4a0/Acta%20Ple%20ordinari%2026022019.pdf"
 pagines: 28
 paraules: 11706

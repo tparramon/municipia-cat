@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810170005/2013/17518510-4a94-4758-a022-f98938fcd725/EXTRACTES%20JGL%2025-06-2013.pdf"
-data: "2013"
+data: "2013-06-25"
 pdf: "https://media.seu-e.cat/acteca/810170005/2013/17518510-4a94-4758-a022-f98938fcd725/EXTRACTES%20JGL%2025-06-2013.pdf"
 pagines: 5
 paraules: 1150

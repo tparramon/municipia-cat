@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 6/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+6+ADJUDICACI%C3%93+PONT+D%27ESPIA+10012023.pdf/848d0daf-6d79-4441-bd0a-a115e8df72d7"
-data: "2023"
+data: "2023-01-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+6+ADJUDICACI%C3%93+PONT+D%27ESPIA+10012023.pdf/848d0daf-6d79-4441-bd0a-a115e8df72d7"
 pagines: 1
 paraules: 282

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2019/e31be161-dcf6-4602-855a-145621cb165e/3.%20Acta%20Ple%2022-03-2019.pdf"
-data: "2019"
+data: "2019-03-22"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2019/e31be161-dcf6-4602-855a-145621cb165e/3.%20Acta%20Ple%2022-03-2019.pdf"
 pagines: 7
 paraules: 2990

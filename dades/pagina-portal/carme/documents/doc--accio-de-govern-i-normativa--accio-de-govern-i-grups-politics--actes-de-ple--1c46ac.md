@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08048"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804840003/2024/62d154d6-5d1e-4c4d-9c76-52d02f6aa9d3/ACTA_PLE_2024%2011_Acta%20ple%20ext.%20urgent%2025%20de%20juny%20_29072024.pdf"
-data: "2024"
+data: "2024-07-29"
 pdf: "https://media.seu-e.cat/acteca/804840003/2024/62d154d6-5d1e-4c4d-9c76-52d02f6aa9d3/ACTA_PLE_2024%2011_Acta%20ple%20ext.%20urgent%2025%20de%20juny%20_29072024.pdf"
 pagines: 4
 paraules: 1961

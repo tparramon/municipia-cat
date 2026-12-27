@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2024/59c6d8ae-3269-420a-8b40-8766479e52a6/Acta%20Ple%20sessi%f3%20extraorin%e0ria%2016-4-2024.pdf"
-data: "2024"
+data: "2024-04-16"
 pdf: "https://media.seu-e.cat/acteca/820740003/2024/59c6d8ae-3269-420a-8b40-8766479e52a6/Acta%20Ple%20sessi%f3%20extraorin%e0ria%2016-4-2024.pdf"
 pagines: 64
 paraules: 7171

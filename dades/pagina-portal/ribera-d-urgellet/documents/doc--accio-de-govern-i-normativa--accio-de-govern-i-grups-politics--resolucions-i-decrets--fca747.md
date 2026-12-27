@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 129/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+129+APROVA+PLEC+CONDICIONS+23092022.pdf/38647678-120f-4833-8707-f0b3de48c69c"
-data: "2022"
+data: "2022-09-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+129+APROVA+PLEC+CONDICIONS+23092022.pdf/38647678-120f-4833-8707-f0b3de48c69c"
 pagines: 4
 paraules: 1257

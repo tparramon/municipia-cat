@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2016/8b0974a1-3950-4e96-8649-83870eca9b9c/ACTA%20DE%20LA%20SESSI%d3%20PLE%2015-02-2016.pdf"
-data: "2016"
+data: "2016-02-15"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2016/8b0974a1-3950-4e96-8649-83870eca9b9c/ACTA%20DE%20LA%20SESSI%d3%20PLE%2015-02-2016.pdf"
 pagines: 6
 paraules: 2862

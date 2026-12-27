@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 90/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+90+TEMPS+X+CURES+05072022.pdf/735d3bed-226e-482f-aa1d-fd4011cadec4"
-data: "2022"
+data: "2022-07-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+90+TEMPS+X+CURES+05072022.pdf/735d3bed-226e-482f-aa1d-fd4011cadec4"
 pagines: 3
 paraules: 1222

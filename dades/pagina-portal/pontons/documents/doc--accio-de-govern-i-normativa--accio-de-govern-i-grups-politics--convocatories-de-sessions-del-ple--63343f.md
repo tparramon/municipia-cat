@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08168"
 titol: "ordre del dia ple ordinari dia 14 de juliol de 2020"
 url: "https://seu-e.cat/documents/3237227/0/convocatoria+i+odre+del+dia+14072020.pdf/a806346a-196f-4975-9708-fb09f3ec68da"
-data: "2020"
+data: "2020-07-14"
 pdf: "https://seu-e.cat/documents/3237227/0/convocatoria+i+odre+del+dia+14072020.pdf/a806346a-196f-4975-9708-fb09f3ec68da"
 pagines: 1
 paraules: 141

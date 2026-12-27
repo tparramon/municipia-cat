@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718640003/2020/d9876bdb-fff3-47b0-8935-4fff5b971c73/PLE%20MUNICIPAL%20-%20ORDINARI%20-%20OCTUBRE%2028102020.pdf"
-data: "2020"
+data: "2020-10-28"
 pdf: "https://media.seu-e.cat/acteca/1718640003/2020/d9876bdb-fff3-47b0-8935-4fff5b971c73/PLE%20MUNICIPAL%20-%20ORDINARI%20-%20OCTUBRE%2028102020.pdf"
 pagines: 24
 paraules: 11655

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2026/13cdd76d-c212-42a4-9ad0-f57dc647fe85/Acta%20Ple%20ordinari%2027-07-2026.pdf"
-data: "2026"
+data: "2026-07-27"
 pdf: "https://media.seu-e.cat/acteca/810690004/2026/13cdd76d-c212-42a4-9ad0-f57dc647fe85/Acta%20Ple%20ordinari%2027-07-2026.pdf"
 pagines: 32
 paraules: 10399

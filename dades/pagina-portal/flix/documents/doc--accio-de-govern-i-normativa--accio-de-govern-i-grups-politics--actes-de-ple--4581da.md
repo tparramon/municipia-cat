@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43060"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306070005/2025/639de79a-400c-4b95-818e-79fd6637ac2f/20260126_Uns%20altres_ACTA%20PLE%203-2025%2009-07-25.pdf"
-data: "2009-07-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/4306070005/2025/639de79a-400c-4b95-818e-79fd6637ac2f/20260126_Uns%20altres_ACTA%20PLE%203-2025%2009-07-25.pdf"
 pagines: 52
 paraules: 21405

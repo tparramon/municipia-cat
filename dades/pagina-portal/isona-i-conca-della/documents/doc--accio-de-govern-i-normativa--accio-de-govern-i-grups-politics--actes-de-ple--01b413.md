@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2017/d27ca287-c517-43de-b1de-6d576c4183da/118.-%20Acta%20plenari%2008-2017,%2005-10-2017.pdf"
-data: "2017"
+data: "2017-10-05"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2017/d27ca287-c517-43de-b1de-6d576c4183da/118.-%20Acta%20plenari%2008-2017,%2005-10-2017.pdf"
 pagines: 24
 paraules: 9705

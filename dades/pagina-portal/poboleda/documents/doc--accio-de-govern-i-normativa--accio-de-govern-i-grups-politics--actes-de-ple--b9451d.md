@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2023/4c891e33-d1af-414c-af89-635d1ddf9013/17062023_Ple%20ordinari.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2023/4c891e33-d1af-414c-af89-635d1ddf9013/17062023_Ple%20ordinari.pdf"
 pagines: 19
 paraules: 7626

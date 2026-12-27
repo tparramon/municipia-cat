@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812870005/2015/b136e538-89f0-445b-9c74-5c0ee240bfa3/03-2015%20ACTA%20PLE%20EXTRAORDINARI%2030-03-2015.pdf"
-data: "2015"
+data: "2015-03-03"
 pdf: "https://media.seu-e.cat/acteca/812870005/2015/b136e538-89f0-445b-9c74-5c0ee240bfa3/03-2015%20ACTA%20PLE%20EXTRAORDINARI%2030-03-2015.pdf"
 pagines: 9
 paraules: 3328

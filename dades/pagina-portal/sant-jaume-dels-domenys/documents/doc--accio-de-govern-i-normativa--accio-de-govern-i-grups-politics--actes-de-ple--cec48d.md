@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2018/79c3bc7c-64b9-4963-a414-ab890e54720b/ACTA%20DEL%20PLE%202018-0001%20[ACTA%20PLE%20EXTRAORDINARI%2017-05-2018].pdf"
-data: "2018"
+data: "2018-05-17"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2018/79c3bc7c-64b9-4963-a414-ab890e54720b/ACTA%20DEL%20PLE%202018-0001%20[ACTA%20PLE%20EXTRAORDINARI%2017-05-2018].pdf"
 pagines: 16
 paraules: 6185

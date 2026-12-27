@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple dia 26 de juliol de 2019"
 url: "https://www.fogarsdelaselva.cat/media/repository/import/documents/documents/26072019.pdf"
-data: "2019"
+data: "2019-07-26"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/import/documents/documents/26072019.pdf"
 pagines: 12
 paraules: 4075

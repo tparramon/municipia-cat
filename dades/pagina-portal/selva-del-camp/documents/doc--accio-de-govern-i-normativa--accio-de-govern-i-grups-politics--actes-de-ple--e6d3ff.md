@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2018/8e26d43e-2893-40b5-a504-e3e4b1da8fb2/Acta%20PLE%2024-4-2018-ok.pdf"
-data: "2018"
+data: "2018-04-24"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2018/8e26d43e-2893-40b5-a504-e3e4b1da8fb2/Acta%20PLE%2024-4-2018-ok.pdf"
 pagines: 40
 paraules: 15546

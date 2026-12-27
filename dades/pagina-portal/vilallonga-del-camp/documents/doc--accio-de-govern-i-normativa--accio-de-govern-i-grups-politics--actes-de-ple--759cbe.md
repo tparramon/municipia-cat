@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2014/d8d72c09-53f2-4d23-bbfb-7ec20fd36553/JUNTA%20DE%20GOVERN%2022-9-2014.docx"
-data: "2014"
+data: "2014-09-22"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2014/d8d72c09-53f2-4d23-bbfb-7ec20fd36553/JUNTA%20DE%20GOVERN%2022-9-2014.docx"
 pagines: 1
 paraules: 620

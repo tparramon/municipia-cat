@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2020/0c8c6651-dfaa-4af8-9777-b977861b5304/ACTA%20DEL%20PLE%202020-07%20de%2021-10-20%20APROVADA.pdf"
-data: "2021-10-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2020/0c8c6651-dfaa-4af8-9777-b977861b5304/ACTA%20DEL%20PLE%202020-07%20de%2021-10-20%20APROVADA.pdf"
 pagines: 5
 paraules: 1498

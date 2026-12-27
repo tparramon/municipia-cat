@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704050006/2025/f7dd1fc2-a690-4f92-874e-927249239d52/Acta%20ple%20sessi%f3%20ordin%e0ri%2027-03-2025.pdf"
-data: "2025"
+data: "2025-03-27"
 pdf: "https://media.seu-e.cat/acteca/1704050006/2025/f7dd1fc2-a690-4f92-874e-927249239d52/Acta%20ple%20sessi%f3%20ordin%e0ri%2027-03-2025.pdf"
 pagines: 30
 paraules: 12807

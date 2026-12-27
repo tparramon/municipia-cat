@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 02. ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 24 DE FEBRER DE 2021"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/0A2.-Sessio-2021-02-24-Ordinaria-de-Ple-Municipal-del-24-de-febrer-de-20210A.pdf"
-data: "2021"
+data: "2021-02-24"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/0A2.-Sessio-2021-02-24-Ordinaria-de-Ple-Municipal-del-24-de-febrer-de-20210A.pdf"
 pagines: 21
 paraules: 9079

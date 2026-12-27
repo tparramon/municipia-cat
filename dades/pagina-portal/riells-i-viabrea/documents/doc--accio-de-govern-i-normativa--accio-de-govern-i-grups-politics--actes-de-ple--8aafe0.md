@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2010/48d4e7b8-96e0-49ab-8d14-b25c1ca48fab/ACTA%20PLE%2006-09-2010.tramesa%20telem%e0tica.doc"
-data: "2010"
+data: "2010-09-06"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2010/48d4e7b8-96e0-49ab-8d14-b25c1ca48fab/ACTA%20PLE%2006-09-2010.tramesa%20telem%e0tica.doc"
 pagines: 1
 paraules: 15514

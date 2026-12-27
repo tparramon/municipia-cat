@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315410007/2022/22027cab-f8d9-4a1c-ac08-df28b8a78ee5/Acta%20Ple%2030-11-2022.pdf"
-data: "2022"
+data: "2022-11-30"
 pdf: "https://media.seu-e.cat/acteca/4315410007/2022/22027cab-f8d9-4a1c-ac08-df28b8a78ee5/Acta%20Ple%2030-11-2022.pdf"
 pagines: 31
 paraules: 10242

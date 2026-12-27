@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2019/cf1c5c47-b3bc-4d23-a6ac-7da1793cb86f/Acta%20del%20Ple%2018-03-2019-sig.pdf"
-data: "2019"
+data: "2019-03-18"
 pdf: "https://media.seu-e.cat/acteca/817860009/2019/cf1c5c47-b3bc-4d23-a6ac-7da1793cb86f/Acta%20del%20Ple%2018-03-2019-sig.pdf"
 pagines: 3
 paraules: 919

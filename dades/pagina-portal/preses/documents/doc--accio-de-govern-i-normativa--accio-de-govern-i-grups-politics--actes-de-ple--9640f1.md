@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713900000/2017/d8f9738e-7de2-4184-8858-dd0d137cccca/ACTA%20PLE%2003_2017_25-05-2017%20PUB.pdf"
-data: "2017"
+data: "2017-05-25"
 pdf: "https://media.seu-e.cat/acteca/1713900000/2017/d8f9738e-7de2-4184-8858-dd0d137cccca/ACTA%20PLE%2003_2017_25-05-2017%20PUB.pdf"
 pagines: 44
 paraules: 20336

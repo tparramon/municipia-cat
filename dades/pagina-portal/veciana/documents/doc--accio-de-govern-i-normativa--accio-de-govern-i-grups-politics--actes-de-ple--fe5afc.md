@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08297"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829750006/2012/de133273-eeff-478d-8bac-d9bf1bca10de/Ple%20urgent%2028-03-2012.pdf"
-data: "2012"
+data: "2012-03-28"
 pdf: "https://media.seu-e.cat/acteca/829750006/2012/de133273-eeff-478d-8bac-d9bf1bca10de/Ple%20urgent%2028-03-2012.pdf"
 pagines: 1
 paraules: 528

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2018/050b429c-1499-4a08-87ce-d99c70d15fab/ACTA_PLE_15112018_06_EXTRAORD.pdf"
-data: "2018"
+data: "2018-11-15"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2018/050b429c-1499-4a08-87ce-d99c70d15fab/ACTA_PLE_15112018_06_EXTRAORD.pdf"
 pagines: 2
 paraules: 856

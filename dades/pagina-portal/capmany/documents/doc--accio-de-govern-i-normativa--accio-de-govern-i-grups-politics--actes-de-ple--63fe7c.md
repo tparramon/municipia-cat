@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2019/bde251f2-970f-4934-afb0-a04f84c2a8ce/ACTA_PLE%20ORDINARI%2014_2019%2028112019.pdf"
-data: "2019"
+data: "2019-11-28"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2019/bde251f2-970f-4934-afb0-a04f84c2a8ce/ACTA_PLE%20ORDINARI%2014_2019%2028112019.pdf"
 pagines: 12
 paraules: 820

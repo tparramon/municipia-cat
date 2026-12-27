@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703530008/2010/92898827-b9bd-4d94-a9ef-3ec9687004c7/Acta%2009-2010%20Sessi%f3%20extraordin%e0ria%20Ple%2015-12-2010.doc"
-data: "2010"
+data: "2010-12-15"
 pdf: "https://media.seu-e.cat/acteca/1703530008/2010/92898827-b9bd-4d94-a9ef-3ec9687004c7/Acta%2009-2010%20Sessi%f3%20extraordin%e0ria%20Ple%2015-12-2010.doc"
 pagines: 1
 paraules: 613

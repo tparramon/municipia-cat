@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827110007/2011/920d8ee1-80c9-45b9-baca-aae5ffeb3f62/acta08062011%20ultima%20de%20la%20legislatura.pdf"
-data: "2011"
+data: "2011-06-08"
 pdf: "https://media.seu-e.cat/acteca/827110007/2011/920d8ee1-80c9-45b9-baca-aae5ffeb3f62/acta08062011%20ultima%20de%20la%20legislatura.pdf"
 pagines: 1
 paraules: 237

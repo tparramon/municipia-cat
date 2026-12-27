@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 42/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+42+LLIC+OBRES+ADELINA+BESOL%C3%8D+07052025.pdf/7b67cfbb-9d41-4d3d-9dd6-bd7a07d8b823"
-data: "2025"
+data: "2025-05-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+42+LLIC+OBRES+ADELINA+BESOL%C3%8D+07052025.pdf/7b67cfbb-9d41-4d3d-9dd6-bd7a07d8b823"
 pagines: 6
 paraules: 1593

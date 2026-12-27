@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 94/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+94+LLIC+OBRES+DOLORS+PATSI+31072023.pdf/696b42cb-5287-4e3a-a894-e4a9a57aa1a0"
-data: "2023"
+data: "2023-07-31"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+94+LLIC+OBRES+DOLORS+PATSI+31072023.pdf/696b42cb-5287-4e3a-a894-e4a9a57aa1a0"
 pagines: 2
 paraules: 549

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08256"
 titol: "Ple ordinari"
 url: "https://www.santamariademartorelles.cat/media/repository/agenda/Ple_ordinari_15-09-2022.pdf"
-data: "2022"
+data: "2022-09-15"
 pdf: "https://www.santamariademartorelles.cat/media/repository/agenda/Ple_ordinari_15-09-2022.pdf"
 pagines: 2
 paraules: 565

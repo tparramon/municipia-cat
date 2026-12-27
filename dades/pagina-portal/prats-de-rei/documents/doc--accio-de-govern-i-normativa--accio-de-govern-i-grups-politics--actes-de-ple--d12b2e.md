@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817050006/2024/4852fa86-3058-430b-9638-73316a1d6d33/ACTA%20SESSIO%20ORDINARIA%209%2022072024.pdf"
-data: "2024"
+data: "2024-07-22"
 pdf: "https://media.seu-e.cat/acteca/817050006/2024/4852fa86-3058-430b-9638-73316a1d6d33/ACTA%20SESSIO%20ORDINARIA%209%2022072024.pdf"
 pagines: 12
 paraules: 5771

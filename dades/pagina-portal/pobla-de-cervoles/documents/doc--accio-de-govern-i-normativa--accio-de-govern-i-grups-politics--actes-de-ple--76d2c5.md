@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25169"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516920002/2022/ff02c759-93c5-4449-8a42-bfe365284696/ACTA%20PLE%2029032022.pdf"
-data: "2022"
+data: "2022-03-29"
 pdf: "https://media.seu-e.cat/acteca/2516920002/2022/ff02c759-93c5-4449-8a42-bfe365284696/ACTA%20PLE%2029032022.pdf"
 pagines: 16
 paraules: 6283

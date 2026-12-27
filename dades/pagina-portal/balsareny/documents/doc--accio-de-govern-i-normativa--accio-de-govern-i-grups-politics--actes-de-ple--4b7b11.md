@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2026/f6f890d8-3bf9-4f1e-8c1d-5544abc7c28a/Acta%2029-1-2026%20anonimitzada.pdf"
-data: "2026"
+data: "2026-01-29"
 pdf: "https://media.seu-e.cat/acteca/801800000/2026/f6f890d8-3bf9-4f1e-8c1d-5544abc7c28a/Acta%2029-1-2026%20anonimitzada.pdf"
 pagines: 40
 paraules: 14368

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812870005/2015/4f6d5f08-86df-4762-95a4-4a2639997ff8/ACTA%20PLE%2013-06-2015%20CONSTITUCIO%20AJUNTAMENT%202015%20definitiva%20.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/812870005/2015/4f6d5f08-86df-4762-95a4-4a2639997ff8/ACTA%20PLE%2013-06-2015%20CONSTITUCIO%20AJUNTAMENT%202015%20definitiva%20.pdf"
 pagines: 10
 paraules: 3416

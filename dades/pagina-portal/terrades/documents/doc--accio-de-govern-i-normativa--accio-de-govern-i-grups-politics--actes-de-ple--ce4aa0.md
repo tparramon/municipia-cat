@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17196"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719620002/2023/a33df1e5-b966-4bd3-8967-e94038f4460c/tmp6696998469504182095ACTA_PLE_ORDINARI_5_OCTUBRE_2023_31102023.docx.pdf"
-data: "2023"
+data: "2023-10-31"
 pdf: "https://media.seu-e.cat/acteca/1719620002/2023/a33df1e5-b966-4bd3-8967-e94038f4460c/tmp6696998469504182095ACTA_PLE_ORDINARI_5_OCTUBRE_2023_31102023.docx.pdf"
 pagines: 29
 paraules: 11437

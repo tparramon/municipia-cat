@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 10 d'abril de 2024 - Extraordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2024/ACTA/04._AC.10-04-2024.SE.pdf"
-data: "2024"
+data: "2024-04-10"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2024/ACTA/04._AC.10-04-2024.SE.pdf"
 pagines: 6
 paraules: 2546

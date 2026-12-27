@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Ordinari del 27 de maig del 2021"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_ORDINARI_27-05-2021.pdf"
-data: "2021"
+data: "2021-05-27"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_ORDINARI_27-05-2021.pdf"
 pagines: 50
 paraules: 26002

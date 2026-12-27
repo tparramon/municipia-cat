@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2014/4176bc99-0efa-4eeb-9dc4-f9c066db23fa/3-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%203-03-2014-%20VERSI%d3%20INTERVENCIONS.docx"
-data: "2014"
+data: "2014-03-03"
 pdf: "https://media.seu-e.cat/acteca/803700000/2014/4176bc99-0efa-4eeb-9dc4-f9c066db23fa/3-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%203-03-2014-%20VERSI%d3%20INTERVENCIONS.docx"
 pagines: 1
 paraules: 8122

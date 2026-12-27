@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2019/5bc3a918-eb1b-4b0c-a277-1783e3befc71/ACTA%20PLE%204%20EXTRAORDINARI%20URGENT%20DATA%2030042019.pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://media.seu-e.cat/acteca/817990004/2019/5bc3a918-eb1b-4b0c-a277-1783e3befc71/ACTA%20PLE%204%20EXTRAORDINARI%20URGENT%20DATA%2030042019.pdf"
 pagines: 2
 paraules: 132

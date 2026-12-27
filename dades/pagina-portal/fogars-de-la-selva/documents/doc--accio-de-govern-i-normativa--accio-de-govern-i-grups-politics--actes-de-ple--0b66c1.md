@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808260009/2023/9ea1f46f-ce0b-4621-a169-837fa31cbbaa/ACTA%20PLE%2031032023%20SIGNADA.pdf"
-data: "2023"
+data: "2023-03-31"
 pdf: "https://media.seu-e.cat/acteca/808260009/2023/9ea1f46f-ce0b-4621-a169-837fa31cbbaa/ACTA%20PLE%2031032023%20SIGNADA.pdf"
 pagines: 13
 paraules: 6457

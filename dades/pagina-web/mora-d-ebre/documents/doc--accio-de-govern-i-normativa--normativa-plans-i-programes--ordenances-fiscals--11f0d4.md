@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43093"
 titol: "Correcció d’errades (2022)"
 url: "https://www.moradebre.cat/wp-content/uploads/ANUNCI-BOPT-24102022.pdf"
-data: "2022"
+data: "2022-10-24"
 pdf: "https://www.moradebre.cat/wp-content/uploads/ANUNCI-BOPT-24102022.pdf"
 pagines: 8
 paraules: 3404

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2020/3c3f3374-eef2-4228-81c8-9a69ad91a8f9/Acta%20PLE%2025-06-2020.pdf"
-data: "2020"
+data: "2020-06-25"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2020/3c3f3374-eef2-4228-81c8-9a69ad91a8f9/Acta%20PLE%2025-06-2020.pdf"
 pagines: 52
 paraules: 19866

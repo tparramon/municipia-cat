@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 131/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+131+DECLARA+DESERT+08102026.pdf/daf919ae-6ed3-4e13-b7a1-dfd4679d81cd"
-data: "2026"
+data: "2026-10-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+131+DECLARA+DESERT+08102026.pdf/daf919ae-6ed3-4e13-b7a1-dfd4679d81cd"
 pagines: 2
 paraules: 332

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 10. ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 28 D´OCTUBRE DE 2020"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/10.-Sessio-2020-10-28-Ordinaria-de-Ple-Municipal-del-28-doctubre-de-2020.pdf"
-data: "2020"
+data: "2020-10-28"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/10.-Sessio-2020-10-28-Ordinaria-de-Ple-Municipal-del-28-doctubre-de-2020.pdf"
 pagines: 24
 paraules: 11704

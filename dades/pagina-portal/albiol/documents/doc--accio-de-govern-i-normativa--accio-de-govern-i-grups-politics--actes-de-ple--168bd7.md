@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2019/f3bed6ab-5873-45a7-b777-6d64cb77e784/Acta%20Junta%20de%20Govern%2015-11-2019%20Num.%2031.pdf"
-data: "2019"
+data: "2019-11-15"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2019/f3bed6ab-5873-45a7-b777-6d64cb77e784/Acta%20Junta%20de%20Govern%2015-11-2019%20Num.%2031.pdf"
 pagines: 5
 paraules: 1692

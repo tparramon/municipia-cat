@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2012/864e04cf-36fb-468d-bb71-3095cbd23e6f/Ple%2009%202012-09-06.pdf"
-data: "2012"
+data: "2012-09-06"
 pdf: "https://media.seu-e.cat/acteca/827850006/2012/864e04cf-36fb-468d-bb71-3095cbd23e6f/Ple%2009%202012-09-06.pdf"
 pagines: 12
 paraules: 4394

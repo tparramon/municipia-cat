@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 20 de gener de 2021 - Extraordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2021/Acta/03.AC._20-01-2021.SE.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2021/Acta/03.AC._20-01-2021.SE.pdf"
 pagines: 3
 paraules: 873

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 122/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+122+LLIC+OBRES+JORGINA+ALTIMIR+27092021.pdf/a8163bea-954a-496d-a891-471f64b758d8"
-data: "2021"
+data: "2021-09-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+122+LLIC+OBRES+JORGINA+ALTIMIR+27092021.pdf/a8163bea-954a-496d-a891-471f64b758d8"
 pagines: 2
 paraules: 572

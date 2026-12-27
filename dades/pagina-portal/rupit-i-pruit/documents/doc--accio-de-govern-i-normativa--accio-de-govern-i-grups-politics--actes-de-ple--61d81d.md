@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2023/e9963799-d44f-4f61-a45d-c2e892ce7448/ACTA_PLE_2023_4_ACTA%20PLE%20MES%20D%20ABRIL_08062023.PDF"
-data: "2023"
+data: "2023-06-08"
 pdf: "https://media.seu-e.cat/acteca/890190004/2023/e9963799-d44f-4f61-a45d-c2e892ce7448/ACTA_PLE_2023_4_ACTA%20PLE%20MES%20D%20ABRIL_08062023.PDF"
 pagines: 29
 paraules: 11260

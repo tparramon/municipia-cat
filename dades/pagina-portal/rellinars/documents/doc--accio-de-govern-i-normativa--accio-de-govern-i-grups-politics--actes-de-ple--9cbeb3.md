@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2018/ca25cb24-b220-4fa6-ac92-3257c6c930a3/Acta%20PLE%203%20ordinari%20data%2025072018.pdf"
-data: "2018"
+data: "2018-07-25"
 pdf: "https://media.seu-e.cat/acteca/817990004/2018/ca25cb24-b220-4fa6-ac92-3257c6c930a3/Acta%20PLE%203%20ordinari%20data%2025072018.pdf"
 pagines: 15
 paraules: 938

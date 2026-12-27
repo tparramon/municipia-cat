@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2011/a0886bc2-39e0-446a-ae4d-02a248c89805/ACTA%2024-10-2011.pdf"
-data: "2011"
+data: "2011-10-24"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2011/a0886bc2-39e0-446a-ae4d-02a248c89805/ACTA%2024-10-2011.pdf"
 pagines: 2
 paraules: 355

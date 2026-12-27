@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2012/c20c7d7a-26f2-4ef3-a03b-600dc1495afb/6-%20ACTA%20PLE%20extraordinari%2009-08-2012.doc"
-data: "2012"
+data: "2012-08-09"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2012/c20c7d7a-26f2-4ef3-a03b-600dc1495afb/6-%20ACTA%20PLE%20extraordinari%2009-08-2012.doc"
 pagines: 1
 paraules: 952

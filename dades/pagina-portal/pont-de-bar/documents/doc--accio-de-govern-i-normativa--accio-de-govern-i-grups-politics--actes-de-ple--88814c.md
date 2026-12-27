@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25030"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503060009/2021/70ddce2f-07f5-44e3-bf72-3ba57ad24509/02%2006-04-2021%20Esborrany%20acta%20Ple%20-Sense%20dades%20personals-.pdf"
-data: "2021"
+data: "2021-04-06"
 pdf: "https://media.seu-e.cat/acteca/2503060009/2021/70ddce2f-07f5-44e3-bf72-3ba57ad24509/02%2006-04-2021%20Esborrany%20acta%20Ple%20-Sense%20dades%20personals-.pdf"
 pagines: 9
 paraules: 4473

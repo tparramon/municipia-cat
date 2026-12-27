@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2023/728c904b-955b-4883-8e6a-0e1b39820ada/Acta%20ple%20sessi%f3%204-12-2023.pdf"
-data: "2023"
+data: "2023-12-04"
 pdf: "https://media.seu-e.cat/acteca/803990004/2023/728c904b-955b-4883-8e6a-0e1b39820ada/Acta%20ple%20sessi%f3%204-12-2023.pdf"
 pagines: 12
 paraules: 4060

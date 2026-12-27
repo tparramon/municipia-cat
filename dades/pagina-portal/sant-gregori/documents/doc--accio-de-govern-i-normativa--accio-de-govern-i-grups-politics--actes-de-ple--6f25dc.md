@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2022/68092ed9-a8cb-4c63-826b-32c8f86c5e32/02-PLE%2014-03-2022%20ACTA_signada.pdf"
-data: "2022"
+data: "2022-03-14"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2022/68092ed9-a8cb-4c63-826b-32c8f86c5e32/02-PLE%2014-03-2022%20ACTA_signada.pdf"
 pagines: 26
 paraules: 10648

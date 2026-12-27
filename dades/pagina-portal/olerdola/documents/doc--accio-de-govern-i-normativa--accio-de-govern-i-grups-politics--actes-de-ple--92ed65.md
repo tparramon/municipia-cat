@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2019/b9600717-d7ea-4527-8478-97fd9ea4e2c3/ACTA%20PLE%20EXTRA%20URGENT%2015102019.pdf"
-data: "2019"
+data: "2019-10-15"
 pdf: "https://media.seu-e.cat/acteca/814580001/2019/b9600717-d7ea-4527-8478-97fd9ea4e2c3/ACTA%20PLE%20EXTRA%20URGENT%2015102019.pdf"
 pagines: 5
 paraules: 330

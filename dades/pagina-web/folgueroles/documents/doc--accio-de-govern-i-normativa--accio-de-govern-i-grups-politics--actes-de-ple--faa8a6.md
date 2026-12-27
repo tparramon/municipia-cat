@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta del Ple Extraordinari de 2 de novembre de 2021"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_02112021_SIGNADA.pdf"
-data: "2021"
+data: "2021-11-02"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_02112021_SIGNADA.pdf"
 pagines: 10
 paraules: 5094

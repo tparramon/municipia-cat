@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 101/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+101+COST+EFECTIU+SERVEIS+20102025.pdf/abd42e01-173c-4a1a-90eb-54952944bcc0"
-data: "2025"
+data: "2025-10-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+101+COST+EFECTIU+SERVEIS+20102025.pdf/abd42e01-173c-4a1a-90eb-54952944bcc0"
 pagines: 3
 paraules: 839

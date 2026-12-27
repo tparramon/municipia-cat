@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303790004/2021/315e712b-a18f-463e-bbe4-ad86288369d6/ACTA%2010%20-%2017-06-2021.pdf"
-data: "2021"
+data: "2021-06-17"
 pdf: "https://media.seu-e.cat/acteca/4303790004/2021/315e712b-a18f-463e-bbe4-ad86288369d6/ACTA%2010%20-%2017-06-2021.pdf"
 pagines: 167
 paraules: 76152

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890580001/2015/87fef533-0da6-486d-9a8b-07daa4a3a11c/ACTA%20PLE%20ORDINARI,%2018-09-15.pdf"
-data: "2018-09-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/890580001/2015/87fef533-0da6-486d-9a8b-07daa4a3a11c/ACTA%20PLE%20ORDINARI,%2018-09-15.pdf"
 pagines: 14
 paraules: 6865

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 135/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+135+LLIC+OBRES+MARIA+ANGELS+ROQUET+11102022.pdf/c6d84aeb-9180-4ad1-9a03-92f46c9ef487"
-data: "2022"
+data: "2022-10-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+135+LLIC+OBRES+MARIA+ANGELS+ROQUET+11102022.pdf/c6d84aeb-9180-4ad1-9a03-92f46c9ef487"
 pagines: 2
 paraules: 571

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 107/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+107+APROV+INICIAL+PROJECTE+24082021.pdf/58244816-d7a0-4ea4-add2-7609f6d41384"
-data: "2021"
+data: "2021-08-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+107+APROV+INICIAL+PROJECTE+24082021.pdf/58244816-d7a0-4ea4-add2-7609f6d41384"
 pagines: 1
 paraules: 286

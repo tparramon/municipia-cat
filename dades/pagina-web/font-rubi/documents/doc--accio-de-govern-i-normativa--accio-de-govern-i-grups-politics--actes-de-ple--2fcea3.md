@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple ordinari del 31 de maig de 2016"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2016/ple_2016-05-31_0.pdf"
-data: "2016"
+data: "2016-05-31"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2016/ple_2016-05-31_0.pdf"
 pagines: 32
 paraules: 12199

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2026/047e3f9f-21b6-4816-a85d-fc3b65e4d653/Acta_Sessio_12_ple_ordinari_25-09-2026.pdf"
-data: "2026"
+data: "2026-09-25"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2026/047e3f9f-21b6-4816-a85d-fc3b65e4d653/Acta_Sessio_12_ple_ordinari_25-09-2026.pdf"
 pagines: 24
 paraules: 8803

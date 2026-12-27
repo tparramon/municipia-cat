@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 97/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+97+LLIC+OBRES+JORGINA+ALTIMIR+04062024.pdf/af227005-006b-430b-8204-a11d116d0895"
-data: "2024"
+data: "2024-06-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+97+LLIC+OBRES+JORGINA+ALTIMIR+04062024.pdf/af227005-006b-430b-8204-a11d116d0895"
 pagines: 5
 paraules: 1393

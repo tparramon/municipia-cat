@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Anunci d'aprovació de la convocatòria i les bases."
 url: "https://www.jorba.cat/media/repository/anuncis/2024/ANUNCI_BASES_OPOS_CONVOC_SELEC_FUNC_INTER_AUX_ADMIN_SUBSTIT_BORSA_25012024.pdf"
-data: "2024"
+data: "2024-01-25"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2024/ANUNCI_BASES_OPOS_CONVOC_SELEC_FUNC_INTER_AUX_ADMIN_SUBSTIT_BORSA_25012024.pdf"
 pagines: 10
 paraules: 5170

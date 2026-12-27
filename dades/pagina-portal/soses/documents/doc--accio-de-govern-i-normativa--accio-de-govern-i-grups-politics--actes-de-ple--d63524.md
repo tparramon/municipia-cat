@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2023/a0db28d9-512b-4bdb-94b5-858841c7745a/Acta%20Ple%2003-2023_E_02052023_Meses_Anonimitzada.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2023/a0db28d9-512b-4bdb-94b5-858841c7745a/Acta%20Ple%2003-2023_E_02052023_Meses_Anonimitzada.pdf"
 pagines: 5
 paraules: 1167

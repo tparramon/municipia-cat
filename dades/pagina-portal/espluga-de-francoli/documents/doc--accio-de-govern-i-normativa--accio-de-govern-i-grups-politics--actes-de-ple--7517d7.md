@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2011/42692e35-ee83-4485-b5bf-6f23de9002e1/20110611%20Acta%20Ple%20municipal%20del%2011-06-2011.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2011/42692e35-ee83-4485-b5bf-6f23de9002e1/20110611%20Acta%20Ple%20municipal%20del%2011-06-2011.pdf"
 pagines: 3
 paraules: 1256

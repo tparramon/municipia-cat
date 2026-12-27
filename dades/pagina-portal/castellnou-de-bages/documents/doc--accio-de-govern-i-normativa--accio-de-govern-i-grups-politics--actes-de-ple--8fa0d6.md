@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08062"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806200000/2021/53e341d2-2e80-4732-af30-9502c75cbdee/ACTA%20DEL%20PLE%202021-0007%20[Acta%20Ple%20ord%2013-07-21].pdf"
-data: "2013-07-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/806200000/2021/53e341d2-2e80-4732-af30-9502c75cbdee/ACTA%20DEL%20PLE%202021-0007%20[Acta%20Ple%20ord%2013-07-21].pdf"
 pagines: 14
 paraules: 4772

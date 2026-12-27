@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705240003/2021/0fd7e958-f78a-4426-b3d6-604e3fa8f0fc/ACTA%20PLE%2027092021_SIURANA.pdf"
-data: "2021"
+data: "2021-09-27"
 pdf: "https://media.seu-e.cat/acteca/1705240003/2021/0fd7e958-f78a-4426-b3d6-604e3fa8f0fc/ACTA%20PLE%2027092021_SIURANA.pdf"
 pagines: 13
 paraules: 4360

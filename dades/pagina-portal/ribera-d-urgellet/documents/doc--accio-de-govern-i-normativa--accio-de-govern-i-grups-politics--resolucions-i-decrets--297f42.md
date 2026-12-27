@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 136/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+136+GERARD+SANTASUSAGNA+14102022.pdf/e58ff567-bde0-4650-9842-c885a9a8fc26"
-data: "2022"
+data: "2022-10-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+136+GERARD+SANTASUSAGNA+14102022.pdf/e58ff567-bde0-4650-9842-c885a9a8fc26"
 pagines: 1
 paraules: 144

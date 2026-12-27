@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2020/29143ad3-451e-4cf3-ae88-7957586e742f/PLE%20ORDINARI%2030102020.pdf"
-data: "2020"
+data: "2020-10-30"
 pdf: "https://media.seu-e.cat/acteca/823970005/2020/29143ad3-451e-4cf3-ae88-7957586e742f/PLE%20ORDINARI%2030102020.pdf"
 pagines: 24
 paraules: 13959

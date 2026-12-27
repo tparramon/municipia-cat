@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2020/d9162455-7905-4887-b120-e94404cf01f7/5.%20Acta%20PE%2010-08-2020.pdf"
-data: "2020"
+data: "2020-08-10"
 pdf: "https://media.seu-e.cat/acteca/803120002/2020/d9162455-7905-4887-b120-e94404cf01f7/5.%20Acta%20PE%2010-08-2020.pdf"
 pagines: 4
 paraules: 1053

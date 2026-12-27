@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 35/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+35+PAGAMENTS+MAR%C3%87+13032026.pdf/be63f7e8-c193-43ec-b655-03c5c2321097"
-data: "2026"
+data: "2026-03-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+35+PAGAMENTS+MAR%C3%87+13032026.pdf/be63f7e8-c193-43ec-b655-03c5c2321097"
 pagines: 3
 paraules: 587

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "Acta del ple del 4 d'abril de 2017"
 url: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2017/2017-04-04_acta.pdf"
-data: "2017"
+data: "2017-04-04"
 pdf: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2017/2017-04-04_acta.pdf"
 pagines: 19
 paraules: 7329

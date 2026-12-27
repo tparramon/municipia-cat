@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2023/85bc34f3-834b-4047-bae7-79c2b73bfb13/9-23%20Acta%20de%20la%20sessi%f3%20del%20Ple%20del%2028-06-2023.pdf"
-data: "2023"
+data: "2023-06-28"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2023/85bc34f3-834b-4047-bae7-79c2b73bfb13/9-23%20Acta%20de%20la%20sessi%f3%20del%20Ple%20del%2028-06-2023.pdf"
 pagines: 10
 paraules: 3852

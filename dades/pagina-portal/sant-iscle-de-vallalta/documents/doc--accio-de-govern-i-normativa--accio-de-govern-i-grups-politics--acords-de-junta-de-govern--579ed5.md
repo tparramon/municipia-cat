@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08193"
 titol: "Enllaç acta"
 url: "http://santiscledevallalta.webmunicipal.diba.cat/media/repository/documents_oficials/Actes_JGL/2022/01_ACTA_JGL_SO_10-01-2022.pdf"
-data: "2022"
+data: "2022-01-10"
 pdf: "https://santiscledevallalta.webmunicipal.diba.cat/media/repository/documents_oficials/Actes_JGL/2022/01_ACTA_JGL_SO_10-01-2022.pdf"
 pagines: 6
 paraules: 2229

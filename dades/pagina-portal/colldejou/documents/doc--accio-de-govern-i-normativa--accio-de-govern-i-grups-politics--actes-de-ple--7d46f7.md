@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2022/f4315f03-e4b7-4725-a577-a012c65fa235/3-%20Acta%20Ple%2003-06-2022.pdf"
-data: "2022"
+data: "2022-06-03"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2022/f4315f03-e4b7-4725-a577-a012c65fa235/3-%20Acta%20Ple%2003-06-2022.pdf"
 pagines: 14
 paraules: 6468

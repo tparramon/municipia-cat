@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2025/d453150b-0b7a-459b-811c-b3639924521e/05-PLE%2014-07-2025%20ACTA%20signada.pdf"
-data: "2025"
+data: "2025-07-14"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2025/d453150b-0b7a-459b-811c-b3639924521e/05-PLE%2014-07-2025%20ACTA%20signada.pdf"
 pagines: 21
 paraules: 9382

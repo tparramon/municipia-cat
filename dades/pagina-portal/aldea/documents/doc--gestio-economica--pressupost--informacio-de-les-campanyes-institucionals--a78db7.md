@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
 municipi: "43904"
 titol: "Publicitat 2022"
 url: "https://www.seu-e.cat/documents/28831/12751019/publicitat+11-11-2022.pdf/a470f66c-4489-4198-9e8d-5c3ba6774592"
-data: "2022"
+data: "2022-11-11"
 pdf: "https://www.seu-e.cat/documents/28831/12751019/publicitat+11-11-2022.pdf/a470f66c-4489-4198-9e8d-5c3ba6774592"
 pagines: 4
 paraules: 1022

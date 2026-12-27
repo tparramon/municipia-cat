@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-10: 5 de juny de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-06-05.pdf/79bc462f-2eb5-4bea-8fa5-93dac300a8a9"
-data: "2026"
+data: "2026-06-05"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-06-05.pdf/79bc462f-2eb5-4bea-8fa5-93dac300a8a9"
 pagines: 22
 paraules: 11723

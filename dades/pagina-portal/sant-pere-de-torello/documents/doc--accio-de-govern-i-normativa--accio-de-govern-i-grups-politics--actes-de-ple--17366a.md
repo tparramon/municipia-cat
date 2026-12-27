@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2020/c19b6a67-30e9-4d36-925e-dd787124959e/02-ACTA%20PLE%20MAR%c7%20O%2009032020.pdf"
-data: "2020"
+data: "2020-03-09"
 pdf: "https://media.seu-e.cat/acteca/823310007/2020/c19b6a67-30e9-4d36-925e-dd787124959e/02-ACTA%20PLE%20MAR%c7%20O%2009032020.pdf"
 pagines: 51
 paraules: 20663

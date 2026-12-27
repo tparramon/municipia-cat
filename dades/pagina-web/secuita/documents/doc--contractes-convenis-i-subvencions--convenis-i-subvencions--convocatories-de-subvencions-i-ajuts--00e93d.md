@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "43144"
 titol: "Relació de les subvencions atorgades per la Diputació de Tarragona l’exercici 2021"
 url: "https://lasecuita.cat/wp-content/uploads/2021/10/lasecuita-subvencions-DIPTA-27122021.pdf"
-data: "2021"
+data: "2021-12-27"
 pdf: "https://lasecuita.cat/wp-content/uploads/2021/10/lasecuita-subvencions-DIPTA-27122021.pdf"
 pagines: 2
 paraules: 149

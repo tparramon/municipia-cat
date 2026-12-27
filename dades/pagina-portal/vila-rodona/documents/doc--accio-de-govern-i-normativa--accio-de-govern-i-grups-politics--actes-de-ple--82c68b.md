@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2022/e21a9aba-e796-49bd-b93d-1eee00c5afcb/ACTA%20PLE%2031-05-2022.pdf"
-data: "2022"
+data: "2022-05-31"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2022/e21a9aba-e796-49bd-b93d-1eee00c5afcb/ACTA%20PLE%2031-05-2022.pdf"
 pagines: 30
 paraules: 11658

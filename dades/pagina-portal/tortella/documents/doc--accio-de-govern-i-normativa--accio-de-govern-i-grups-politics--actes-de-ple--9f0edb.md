@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17200"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720010007/2020/270b00f3-cffc-4a67-9516-08c24cfdb38f/ACTA%20PLE%20EXTRA%2029102020.pdf"
-data: "2020"
+data: "2020-10-29"
 pdf: "https://media.seu-e.cat/acteca/1720010007/2020/270b00f3-cffc-4a67-9516-08c24cfdb38f/ACTA%20PLE%20EXTRA%2029102020.pdf"
 pagines: 9
 paraules: 2337

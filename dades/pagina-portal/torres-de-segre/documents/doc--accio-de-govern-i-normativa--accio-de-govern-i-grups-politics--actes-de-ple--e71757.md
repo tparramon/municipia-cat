@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2020/1f875e57-153d-4039-a02a-3352c3b5b554/ACTA%20PL-202004%2001-12-2020%20EXTRAORDIN%c0RIA.pdf"
-data: "2020"
+data: "2020-12-01"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2020/1f875e57-153d-4039-a02a-3352c3b5b554/ACTA%20PL-202004%2001-12-2020%20EXTRAORDIN%c0RIA.pdf"
 pagines: 4
 paraules: 1325

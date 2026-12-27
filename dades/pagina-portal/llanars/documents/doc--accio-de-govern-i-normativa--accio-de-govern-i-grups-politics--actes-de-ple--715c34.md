@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17091"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709110007/2024/5f441b33-0587-4e8c-83ce-dd3747fbeeef/ACTA%20PLE2024000008%20EXTRAORDINARI%2028112024.pdf"
-data: "2024"
+data: "2024-11-28"
 pdf: "https://media.seu-e.cat/acteca/1709110007/2024/5f441b33-0587-4e8c-83ce-dd3747fbeeef/ACTA%20PLE2024000008%20EXTRAORDINARI%2028112024.pdf"
 pagines: 17
 paraules: 6459

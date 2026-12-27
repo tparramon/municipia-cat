@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2024/fbde0e34-b758-4065-b025-c8d994754cc0/10.%20ACTA%20PLE%20DE%2030122024.pdf"
-data: "2024"
+data: "2024-12-30"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2024/fbde0e34-b758-4065-b025-c8d994754cc0/10.%20ACTA%20PLE%20DE%2030122024.pdf"
 pagines: 3
 paraules: 779

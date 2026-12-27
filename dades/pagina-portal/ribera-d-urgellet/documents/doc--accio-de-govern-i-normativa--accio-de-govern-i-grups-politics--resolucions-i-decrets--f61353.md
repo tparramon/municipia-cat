@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 39/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+39+PRORROGA+RAMON+GIRO+17032026.pdf/2b0c7eb0-f622-47ff-a579-c834b8076ac2"
-data: "2026"
+data: "2026-03-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+39+PRORROGA+RAMON+GIRO+17032026.pdf/2b0c7eb0-f622-47ff-a579-c834b8076ac2"
 pagines: 4
 paraules: 1029

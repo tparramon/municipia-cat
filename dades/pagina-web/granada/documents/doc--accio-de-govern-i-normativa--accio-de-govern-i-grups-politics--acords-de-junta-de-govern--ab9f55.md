@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08094"
 titol: "Convocatoria junta govern del 2 de març de 2026"
 url: "https://www.lagranada.cat/media/repository/documents_oficials/juntes_govern/CONVOCATORIA_JGL_NUM_4_DEL_2-3-2026.pdf"
-data: "2026"
+data: "2026-03-02"
 pdf: "https://www.lagranada.cat/media/repository/documents_oficials/juntes_govern/CONVOCATORIA_JGL_NUM_4_DEL_2-3-2026.pdf"
 pagines: 2
 paraules: 528

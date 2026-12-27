@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703910007/2019/d1f7506c-10f7-4822-9e03-fcd56088bf39/Acta%20Ple%2030-04-2019-E.pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://media.seu-e.cat/acteca/1703910007/2019/d1f7506c-10f7-4822-9e03-fcd56088bf39/Acta%20Ple%2030-04-2019-E.pdf"
 pagines: 5
 paraules: 777

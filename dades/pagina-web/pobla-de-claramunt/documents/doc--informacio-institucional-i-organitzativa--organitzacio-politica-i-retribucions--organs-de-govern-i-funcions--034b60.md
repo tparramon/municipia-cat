@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "EDICTE CONVOCATORIA Ple extraordinari del 14 d'octubre de 2020"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2020/EDICTE_CONVOCATORIA_Ple_extraordinari_14-10-2020.pdf"
-data: "2020"
+data: "2020-10-14"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2020/EDICTE_CONVOCATORIA_Ple_extraordinari_14-10-2020.pdf"
 pagines: 1
 paraules: 315

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511160009/2017/ed42e32a-78bb-41ed-9e8d-45664097cf6a/ACTA%204%2020-04-17.pdf"
-data: "2020-04-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/2511160009/2017/ed42e32a-78bb-41ed-9e8d-45664097cf6a/ACTA%204%2020-04-17.pdf"
 pagines: 8
 paraules: 2863

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2018/9b5da26f-2d05-4146-96d2-e29cbc97238c/5-18%20ACTA%20SESSI%d3%20PLE%20DEL%2027-12-2018.pdf"
-data: "2018"
+data: "2018-12-27"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2018/9b5da26f-2d05-4146-96d2-e29cbc97238c/5-18%20ACTA%20SESSI%d3%20PLE%20DEL%2027-12-2018.pdf"
 pagines: 5
 paraules: 1745

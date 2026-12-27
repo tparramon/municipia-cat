@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2021/e7d4c912-2cff-43ee-98e8-53402f97a40c/ACTA_PLE_2021_10_SESSIO%20ORDINARIA%2013%20DE%20DESEMBRE%20DE%202021_30112021.pdf"
-data: "2021"
+data: "2021-11-30"
 pdf: "https://media.seu-e.cat/acteca/830360009/2021/e7d4c912-2cff-43ee-98e8-53402f97a40c/ACTA_PLE_2021_10_SESSIO%20ORDINARIA%2013%20DE%20DESEMBRE%20DE%202021_30112021.pdf"
 pagines: 3
 paraules: 975

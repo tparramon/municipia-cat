@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2022/0782236f-31d2-43fc-9875-997a2c7c357e/ACTA_PLE_2022_2_Acta%20del%20Ple%2006-04-2022_sig.pdf"
-data: "2022"
+data: "2022-04-06"
 pdf: "https://media.seu-e.cat/acteca/817860009/2022/0782236f-31d2-43fc-9875-997a2c7c357e/ACTA_PLE_2022_2_Acta%20del%20Ple%2006-04-2022_sig.pdf"
 pagines: 4
 paraules: 1154

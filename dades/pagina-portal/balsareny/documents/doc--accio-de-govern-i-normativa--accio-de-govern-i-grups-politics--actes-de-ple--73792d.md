@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2025/69c8c489-f4de-47f1-962c-6928979c9171/ACTA%20PLE%2030-1-2025%20anonimitzada.pdf"
-data: "2025"
+data: "2025-01-30"
 pdf: "https://media.seu-e.cat/acteca/801800000/2025/69c8c489-f4de-47f1-962c-6928979c9171/ACTA%20PLE%2030-1-2025%20anonimitzada.pdf"
 pagines: 82
 paraules: 30170

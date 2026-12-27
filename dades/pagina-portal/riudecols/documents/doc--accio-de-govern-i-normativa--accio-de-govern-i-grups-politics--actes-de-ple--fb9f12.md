@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312860009/2012/19c5ca59-c753-41a3-93eb-d56970103b77/acta%20ple%2017-10-2012.pdf"
-data: "2012"
+data: "2012-10-17"
 pdf: "https://media.seu-e.cat/acteca/4312860009/2012/19c5ca59-c753-41a3-93eb-d56970103b77/acta%20ple%2017-10-2012.pdf"
 pagines: 36
 paraules: 18186

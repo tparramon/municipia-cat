@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Convocatòria Ple dia 01 d'abril de 2022"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2022/CP-01042022.pdf"
-data: "2022"
+data: "2022-04-01"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2022/CP-01042022.pdf"
 pagines: 1
 paraules: 247

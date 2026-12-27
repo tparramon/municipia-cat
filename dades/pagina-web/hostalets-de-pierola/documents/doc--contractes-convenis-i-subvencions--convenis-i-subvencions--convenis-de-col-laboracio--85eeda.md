@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Convocatòria i bases ajudes a l’escolarització 2021"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2022/02/Anunci-al-BOP-i-taulell-convocatòria-AJUTS-ESCOLARITZACIO-2021-2022-1-1.pdf"
-data: "2021"
+data: "2022-01-01"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2022/02/Anunci-al-BOP-i-taulell-convocatòria-AJUTS-ESCOLARITZACIO-2021-2022-1-1.pdf"
 pagines: 5
 paraules: 2108

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08905"
 titol: "Fitxer PDF Tarifes de la llar d'infants pel curs 2026-27"
 url: "https://www.lapalmadecervello.cat/media/repository/documents_oficials/PROP_ACORD_126_2026_JGL_-_Aprovacio%CC%81_de_les_tarifes_de_la_llar_d_infants_pel_curs_2026-2027_19052026.PDF"
-data: "2026"
+data: "2026-05-19"
 pdf: "https://www.lapalmadecervello.cat/media/repository/documents_oficials/PROP_ACORD_126_2026_JGL_-_Aprovacio%CC%81_de_les_tarifes_de_la_llar_d_infants_pel_curs_2026-2027_19052026.PDF"
 pagines: 1
 paraules: 244

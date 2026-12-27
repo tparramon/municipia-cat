@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2017/52fe84fd-ff69-4ddc-bc75-04b86f2ba803/acta%20ple%2027-01-2017%20-%20copia.docx"
-data: "2017"
+data: "2017-01-27"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2017/52fe84fd-ff69-4ddc-bc75-04b86f2ba803/acta%20ple%2027-01-2017%20-%20copia.docx"
 pagines: 1
 paraules: 14464

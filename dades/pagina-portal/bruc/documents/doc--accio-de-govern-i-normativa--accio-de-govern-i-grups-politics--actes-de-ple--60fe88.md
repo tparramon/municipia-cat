@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2013/20e4ce26-9983-4c6b-b12a-282df716b92c/ACTA_PLE%2019062013%2001.pdf"
-data: "2013"
+data: "2013-06-19"
 pdf: "https://media.seu-e.cat/acteca/802530008/2013/20e4ce26-9983-4c6b-b12a-282df716b92c/ACTA_PLE%2019062013%2001.pdf"
 pagines: 12
 paraules: 5772

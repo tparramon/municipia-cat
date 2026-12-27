@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2012/1d48a9ef-d9d1-4673-bdb9-87f4680c352c/1.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%209-1-2012.docx"
-data: "2012"
+data: "2012-01-09"
 pdf: "https://media.seu-e.cat/acteca/803700000/2012/1d48a9ef-d9d1-4673-bdb9-87f4680c352c/1.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%209-1-2012.docx"
 pagines: 1
 paraules: 3898

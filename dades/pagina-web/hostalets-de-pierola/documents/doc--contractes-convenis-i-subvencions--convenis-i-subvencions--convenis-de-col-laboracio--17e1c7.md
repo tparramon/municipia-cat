@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni Planetary Action"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_COL·LABORACIO-PLANETARY-ACTION-2023_18012023.pdf"
-data: "2024"
+data: "2023-01-18"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_COL·LABORACIO-PLANETARY-ACTION-2023_18012023.pdf"
 pagines: 4
 paraules: 1320

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08104"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810430008/2026/2e71ac54-1cb8-493d-aadd-c7661afbe03d/ACTA_PLE_2026_2_PLE%20ORDINARI%20DE%20DATA%2029%20ABRIL%20DE%202026_20072026.pdf"
-data: "2026"
+data: "2026-07-20"
 pdf: "https://media.seu-e.cat/acteca/810430008/2026/2e71ac54-1cb8-493d-aadd-c7661afbe03d/ACTA_PLE_2026_2_PLE%20ORDINARI%20DE%20DATA%2029%20ABRIL%20DE%202026_20072026.pdf"
 pagines: 23
 paraules: 6834

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 157/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+157+PAGAMENTS+NOVEMBRE+25112026.pdf/a5a91493-01bf-48e5-8d33-6ce650dc1ac1"
-data: "2026"
+data: "2026-11-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+157+PAGAMENTS+NOVEMBRE+25112026.pdf/a5a91493-01bf-48e5-8d33-6ce650dc1ac1"
 pagines: 7
 paraules: 1586

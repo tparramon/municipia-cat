@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 97/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+97+CONTRACTACIO+MONITORA+27072021.pdf/77b0d9c8-95a7-46bd-86bd-f9521f08c29c"
-data: "2021"
+data: "2021-07-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+97+CONTRACTACIO+MONITORA+27072021.pdf/77b0d9c8-95a7-46bd-86bd-f9521f08c29c"
 pagines: 2
 paraules: 432

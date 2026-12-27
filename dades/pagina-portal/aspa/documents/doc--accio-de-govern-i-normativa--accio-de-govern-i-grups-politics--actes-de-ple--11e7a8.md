@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25036"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503650006/2013/f9ca35fe-58a8-4f6a-9dcd-2962c2801610/ACTA%20PLE%20EXTRORDINARI%20DIA%2027-08-2013.pdf"
-data: "2013"
+data: "2013-08-27"
 pdf: "https://media.seu-e.cat/acteca/2503650006/2013/f9ca35fe-58a8-4f6a-9dcd-2962c2801610/ACTA%20PLE%20EXTRORDINARI%20DIA%2027-08-2013.pdf"
 pagines: 2
 paraules: 467

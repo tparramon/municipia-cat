@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2021/45b9c810-7e16-46af-bcc0-c8aea432809e/Acta%20Ple%2030032021_signada.pdf"
-data: "2021"
+data: "2021-03-30"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2021/45b9c810-7e16-46af-bcc0-c8aea432809e/Acta%20Ple%2030032021_signada.pdf"
 pagines: 71
 paraules: 37370

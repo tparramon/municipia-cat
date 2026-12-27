@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Acta del Ple del dia 13 d'abril de 2026"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/02_2026/ACTA_PLE_2_2026_13042026_ORDINARI_16042026.pdf"
-data: "2026"
+data: "2026-04-13"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/02_2026/ACTA_PLE_2_2026_13042026_ORDINARI_16042026.pdf"
 pagines: 7
 paraules: 3882

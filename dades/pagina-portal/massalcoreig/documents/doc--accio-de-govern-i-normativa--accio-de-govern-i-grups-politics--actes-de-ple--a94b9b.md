@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2019/d405b08b-6001-4b4b-b935-dfe242edb2ff/1-19%20ACTA%20SESSI%d3%20PLE%20DEL%2001-03-2019.pdf"
-data: "2019"
+data: "2019-03-01"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2019/d405b08b-6001-4b4b-b935-dfe242edb2ff/1-19%20ACTA%20SESSI%d3%20PLE%20DEL%2001-03-2019.pdf"
 pagines: 13
 paraules: 5038

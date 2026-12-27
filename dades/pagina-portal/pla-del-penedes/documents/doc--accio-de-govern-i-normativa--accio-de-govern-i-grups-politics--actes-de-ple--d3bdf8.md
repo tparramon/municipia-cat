@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2010/b7d7e8f6-e702-41d9-bc24-b7b624af47df/ACTA%20PLE%2024-11-2010.%20PDF.pdf"
-data: "2010"
+data: "2010-11-24"
 pdf: "https://media.seu-e.cat/acteca/816400000/2010/b7d7e8f6-e702-41d9-bc24-b7b624af47df/ACTA%20PLE%2024-11-2010.%20PDF.pdf"
 pagines: 16
 paraules: 6481

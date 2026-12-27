@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2022/7107184d-3c2f-4059-8729-6206b6723b15/20220927_Acta_Acta%20ple_ACTA%20DEL%20PLE%202022-0003%20[ACTA%20PLE%20ORDINARI%2021-06-2022].pdf"
-data: "2022"
+data: "2022-06-21"
 pdf: "https://media.seu-e.cat/acteca/809960009/2022/7107184d-3c2f-4059-8729-6206b6723b15/20220927_Acta_Acta%20ple_ACTA%20DEL%20PLE%202022-0003%20[ACTA%20PLE%20ORDINARI%2021-06-2022].pdf"
 pagines: 16
 paraules: 7692

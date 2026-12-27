@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2015/36599b05-b9cc-492d-b1c3-1fa1812f06eb/ACTA%20PLE%20DE%2027-11-15.pdf"
-data: "2027-11-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2015/36599b05-b9cc-492d-b1c3-1fa1812f06eb/ACTA%20PLE%20DE%2027-11-15.pdf"
 pagines: 34
 paraules: 15250

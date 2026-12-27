@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2019/95835809-0af2-48cf-a7d5-1aecdcdc64a7/Acta%20Ple%20extraordinari%2013-06-19.pdf"
-data: "2013-06-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/830670005/2019/95835809-0af2-48cf-a7d5-1aecdcdc64a7/Acta%20Ple%20extraordinari%2013-06-19.pdf"
 pagines: 2
 paraules: 230

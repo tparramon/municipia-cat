@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08287"
 titol: "3. IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
 url: "https://www.torrelavit.cat/media/repository/normativa/fiscal/2025/ORDEN_FISCAL_NUMERO_3_REGULADORA_DE_L_IMPOST_DE_VEHICLES_DE_TRACCIO_MECANICA_23102024_23102024.PDF"
-data: "2025"
+data: "2024-10-23"
 pdf: "https://www.torrelavit.cat/media/repository/normativa/fiscal/2025/ORDEN_FISCAL_NUMERO_3_REGULADORA_DE_L_IMPOST_DE_VEHICLES_DE_TRACCIO_MECANICA_23102024_23102024.PDF"
 pagines: 13
 paraules: 4378

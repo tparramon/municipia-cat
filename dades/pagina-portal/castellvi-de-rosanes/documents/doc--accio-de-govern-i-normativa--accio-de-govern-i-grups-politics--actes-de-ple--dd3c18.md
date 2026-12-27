@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08066"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806670005/2019/44d6059b-13af-482c-b3a6-24a58e3f08b9/JGL2019000017%2021102019.pdf"
-data: "2019"
+data: "2019-10-21"
 pdf: "https://media.seu-e.cat/acteca/806670005/2019/44d6059b-13af-482c-b3a6-24a58e3f08b9/JGL2019000017%2021102019.pdf"
 pagines: 27
 paraules: 1809

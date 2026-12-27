@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302520002/2025/67800a12-9026-451f-a243-3411da28e3c0/01_Sessio_num_01_2025_17012025.pdf"
-data: "2025"
+data: "2025-01-17"
 pdf: "https://media.seu-e.cat/acteca/4302520002/2025/67800a12-9026-451f-a243-3411da28e3c0/01_Sessio_num_01_2025_17012025.pdf"
 pagines: 139
 paraules: 93162

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703910007/2018/7b8e0973-d94f-4c3f-bb98-6dd9dd56d58d/Acta%20Ple%2002-10-18.pdf"
-data: "2002-10-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/1703910007/2018/7b8e0973-d94f-4c3f-bb98-6dd9dd56d58d/Acta%20Ple%2002-10-18.pdf"
 pagines: 29
 paraules: 11970

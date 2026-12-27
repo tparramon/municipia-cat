@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2023/9525939f-a178-482b-b78a-b108d469276c/Acta%20%20Ple%20202301%20E%2026012023.pdf"
-data: "2023"
+data: "2023-01-26"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2023/9525939f-a178-482b-b78a-b108d469276c/Acta%20%20Ple%20202301%20E%2026012023.pdf"
 pagines: 8
 paraules: 2809

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 130/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+130+ADJUDICACIO+A+EXKVEM+11122025.pdf/9bd1c513-5e66-45af-b5ad-6de158cc7afa"
-data: "2025"
+data: "2025-12-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+130+ADJUDICACIO+A+EXKVEM+11122025.pdf/9bd1c513-5e66-45af-b5ad-6de158cc7afa"
 pagines: 2
 paraules: 517

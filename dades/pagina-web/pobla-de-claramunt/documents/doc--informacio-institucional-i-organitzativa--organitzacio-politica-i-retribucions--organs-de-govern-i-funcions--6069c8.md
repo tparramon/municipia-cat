@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Decret convocatòria Ple ordinari 20 de març de 2024"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2024/2024_297__Decret_Convocatoria_PLE_Ordinari_20-03-2024.pdf"
-data: "2024"
+data: "2024-03-20"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2024/2024_297__Decret_Convocatoria_PLE_Ordinari_20-03-2024.pdf"
 pagines: 2
 paraules: 857

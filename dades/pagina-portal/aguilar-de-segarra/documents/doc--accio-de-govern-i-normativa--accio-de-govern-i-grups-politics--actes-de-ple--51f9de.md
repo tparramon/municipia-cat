@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2020/ca3dc535-c13d-44df-9e95-12bca9c53dbf/ACTA_PLE_2020_4_PLE%20DEL%20DIA%201%20DE%20JUNY%20DE%202020_24112020.pdf"
-data: "2020"
+data: "2020-11-24"
 pdf: "https://media.seu-e.cat/acteca/800230008/2020/ca3dc535-c13d-44df-9e95-12bca9c53dbf/ACTA_PLE_2020_4_PLE%20DEL%20DIA%201%20DE%20JUNY%20DE%202020_24112020.pdf"
 pagines: 6
 paraules: 2159

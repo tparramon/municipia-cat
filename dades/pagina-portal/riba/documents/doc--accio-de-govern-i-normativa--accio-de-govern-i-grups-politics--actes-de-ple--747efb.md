@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43124"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312480001/2021/14254cd4-8027-4581-9799-5e833373a21b/ACTA%20PLE%205-2021%2010-08-2021.pdf"
-data: "2021"
+data: "2021-08-10"
 pdf: "https://media.seu-e.cat/acteca/4312480001/2021/14254cd4-8027-4581-9799-5e833373a21b/ACTA%20PLE%205-2021%2010-08-2021.pdf"
 pagines: 117
 paraules: 41389

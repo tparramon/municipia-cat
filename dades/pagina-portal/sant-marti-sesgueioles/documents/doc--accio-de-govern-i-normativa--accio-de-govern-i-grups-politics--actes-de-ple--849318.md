@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2023/2a5e0711-b311-428b-9788-8a21636aa6f1/Convocat%f2ria%20Ple%20extraordinari%2014-06-2023.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/822860009/2023/2a5e0711-b311-428b-9788-8a21636aa6f1/Convocat%f2ria%20Ple%20extraordinari%2014-06-2023.pdf"
 pagines: 1
 paraules: 205

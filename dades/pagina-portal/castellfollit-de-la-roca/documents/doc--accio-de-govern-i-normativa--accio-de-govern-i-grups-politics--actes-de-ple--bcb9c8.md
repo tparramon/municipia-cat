@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704640003/2018/babc1e2d-cd46-4b06-be66-6688472379eb/Acta_23102018.pdf"
-data: "2018"
+data: "2018-10-23"
 pdf: "https://media.seu-e.cat/acteca/1704640003/2018/babc1e2d-cd46-4b06-be66-6688472379eb/Acta_23102018.pdf"
 pagines: 17
 paraules: 5961

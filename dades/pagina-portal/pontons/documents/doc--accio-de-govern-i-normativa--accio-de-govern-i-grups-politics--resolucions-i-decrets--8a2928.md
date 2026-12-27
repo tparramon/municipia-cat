@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08168"
 titol: "relació Decrets Alcaldia del nº 42/2021 al nº 66/2021"
 url: "https://seu-e.cat/documents/2942637/0/relaci%C3%B3+decrets+ple+28-09-2021.pdf/a84fa48f-a7a0-4844-8ff6-e4306a6fb654"
-data: "2021"
+data: "2021-09-28"
 pdf: "https://seu-e.cat/documents/2942637/0/relaci%C3%B3+decrets+ple+28-09-2021.pdf/a84fa48f-a7a0-4844-8ff6-e4306a6fb654"
 pagines: 1
 paraules: 276

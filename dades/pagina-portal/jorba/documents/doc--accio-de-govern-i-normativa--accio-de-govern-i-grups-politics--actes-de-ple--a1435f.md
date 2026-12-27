@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810380001/2020/6d0d146a-66e5-4a57-aacd-d11b93746df9/ACTA_PLE%2030072020.pdf"
-data: "2020"
+data: "2020-07-30"
 pdf: "https://media.seu-e.cat/acteca/810380001/2020/6d0d146a-66e5-4a57-aacd-d11b93746df9/ACTA_PLE%2030072020.pdf"
 pagines: 22
 paraules: 11794

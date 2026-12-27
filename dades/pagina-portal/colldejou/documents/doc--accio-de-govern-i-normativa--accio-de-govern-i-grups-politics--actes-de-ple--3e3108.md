@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2021/b24ba97e-8152-42cb-9a66-0e548b960cd1/8.%20Acta%20Ple%2029-10-2021.pdf"
-data: "2021"
+data: "2021-10-29"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2021/b24ba97e-8152-42cb-9a66-0e548b960cd1/8.%20Acta%20Ple%2029-10-2021.pdf"
 pagines: 16
 paraules: 6662

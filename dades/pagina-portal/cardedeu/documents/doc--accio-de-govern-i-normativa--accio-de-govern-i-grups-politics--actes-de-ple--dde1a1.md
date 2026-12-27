@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2022/697bfb77-716c-4eae-b261-aa006ce05890/04%20-%20Acta%20n%BA%204%20-%20Ple%2028-04-2022.pdf"
-data: "2022"
+data: "2022-04-28"
 pdf: "https://media.seu-e.cat/acteca/804620002/2022/697bfb77-716c-4eae-b261-aa006ce05890/04%20-%20Acta%20n%BA%204%20-%20Ple%2028-04-2022.pdf"
 pagines: 142
 paraules: 49899

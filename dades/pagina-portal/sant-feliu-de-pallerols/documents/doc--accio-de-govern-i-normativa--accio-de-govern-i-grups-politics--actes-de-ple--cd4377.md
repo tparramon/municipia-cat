@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17161"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716160009/2021/fd845092-11fb-42e9-8aaf-89d9dce55ae9/ACTA_dades_personals_PLE_EXTRAORDINARI_20012021_SORTEIG_MEMBRES_MESA.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/1716160009/2021/fd845092-11fb-42e9-8aaf-89d9dce55ae9/ACTA_dades_personals_PLE_EXTRAORDINARI_20012021_SORTEIG_MEMBRES_MESA.pdf"
 pagines: 2
 paraules: 443

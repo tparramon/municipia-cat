@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2012/05eed862-6f8a-4637-9e77-383d69090718/ACTA%20PLE%2021-5-2012.pdf"
-data: "2012"
+data: "2012-05-21"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2012/05eed862-6f8a-4637-9e77-383d69090718/ACTA%20PLE%2021-5-2012.pdf"
 pagines: 3
 paraules: 1041

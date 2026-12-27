@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305740003/2013/825cb408-29e4-4a09-aabe-d0a00214864c/ACTA%2005PE%2028-11-2013.pdf"
-data: "2013"
+data: "2013-11-28"
 pdf: "https://media.seu-e.cat/acteca/4305740003/2013/825cb408-29e4-4a09-aabe-d0a00214864c/ACTA%2005PE%2028-11-2013.pdf"
 pagines: 2
 paraules: 883

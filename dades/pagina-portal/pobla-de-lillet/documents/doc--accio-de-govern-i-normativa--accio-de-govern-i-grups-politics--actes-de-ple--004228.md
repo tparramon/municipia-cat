@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2019/93013f13-68ad-4559-b310-0b9675a25a6c/20190520_ACTA%20DE%20JUNTA%20DE%20GOVERN%202019-0001%20[ACTA%20JGL%2016-05-19].pdf"
-data: "2016-05-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/816660009/2019/93013f13-68ad-4559-b310-0b9675a25a6c/20190520_ACTA%20DE%20JUNTA%20DE%20GOVERN%202019-0001%20[ACTA%20JGL%2016-05-19].pdf"
 pagines: 12
 paraules: 5022

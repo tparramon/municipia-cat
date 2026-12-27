@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2012/3e996071-daba-4828-a8e9-045433ac8f6f/06-%20Ple%2020-06-2012%20Ordinari.pdf"
-data: "2012"
+data: "2012-06-20"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2012/3e996071-daba-4828-a8e9-045433ac8f6f/06-%20Ple%2020-06-2012%20Ordinari.pdf"
 pagines: 24
 paraules: 7834

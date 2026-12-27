@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 169/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+169+LLIC+OBRES+JOSE+MANUEL+ALASTUEY+18112024.pdf/73537111-b9ac-4abe-91dd-4af66a2f027d"
-data: "2024"
+data: "2024-11-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+169+LLIC+OBRES+JOSE+MANUEL+ALASTUEY+18112024.pdf/73537111-b9ac-4abe-91dd-4af66a2f027d"
 pagines: 8
 paraules: 2139

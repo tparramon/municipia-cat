@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2016/b1f21422-7422-4160-b1ac-c8fbc3b53547/ACTA%2021-07-2016.pdf"
-data: "2016"
+data: "2016-07-21"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2016/b1f21422-7422-4160-b1ac-c8fbc3b53547/ACTA%2021-07-2016.pdf"
 pagines: 22
 paraules: 10022

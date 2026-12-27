@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2024/a436c486-faaf-41ca-ae7e-1e3cf7b78913/Acta%202%20%20Ple%20ord.%2018032024.pdf"
-data: "2024"
+data: "2024-03-18"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2024/a436c486-faaf-41ca-ae7e-1e3cf7b78913/Acta%202%20%20Ple%20ord.%2018032024.pdf"
 pagines: 19
 paraules: 11339

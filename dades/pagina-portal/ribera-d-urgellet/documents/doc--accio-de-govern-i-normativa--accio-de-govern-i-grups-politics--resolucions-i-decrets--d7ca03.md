@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 55/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+55+1A+OCUPACIO+OLIVERS+1+DEL+PLA+18062025.pdf/45c888aa-0792-40b1-b30b-4c1ae9082be3"
-data: "2025"
+data: "2025-06-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+55+1A+OCUPACIO+OLIVERS+1+DEL+PLA+18062025.pdf/45c888aa-0792-40b1-b30b-4c1ae9082be3"
 pagines: 4
 paraules: 892

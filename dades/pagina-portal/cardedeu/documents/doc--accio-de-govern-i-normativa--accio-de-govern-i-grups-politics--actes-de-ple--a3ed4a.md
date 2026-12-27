@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2013/899ac7b4-934e-4caf-a3ae-8a786a91bc6e/05-Acta%20Ple%20n%BA%2005%20-%20ordinari%2026-09-2013.doc"
-data: "2013"
+data: "2013-09-26"
 pdf: "https://media.seu-e.cat/acteca/804620002/2013/899ac7b4-934e-4caf-a3ae-8a786a91bc6e/05-Acta%20Ple%20n%BA%2005%20-%20ordinari%2026-09-2013.doc"
 pagines: 1
 paraules: 32530

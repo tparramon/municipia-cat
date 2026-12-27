@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2025/8f085c61-fd59-4ddf-965a-3620561b952d/16%20-%20Acta%20n%BA%2016-%20Ple%2027-12-2025%20extraordinari%20i%20urgent.pdf"
-data: "2025"
+data: "2025-12-27"
 pdf: "https://media.seu-e.cat/acteca/804620002/2025/8f085c61-fd59-4ddf-965a-3620561b952d/16%20-%20Acta%20n%BA%2016-%20Ple%2027-12-2025%20extraordinari%20i%20urgent.pdf"
 pagines: 30
 paraules: 12816

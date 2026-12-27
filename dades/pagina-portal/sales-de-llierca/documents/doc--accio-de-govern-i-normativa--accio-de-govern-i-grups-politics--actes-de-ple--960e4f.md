@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2013/757df8d3-e193-48a3-9050-477a6b35a0c9/Ple%2020-06-2013.pdf"
-data: "2013"
+data: "2013-06-20"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2013/757df8d3-e193-48a3-9050-477a6b35a0c9/Ple%2020-06-2013.pdf"
 pagines: 12
 paraules: 3806

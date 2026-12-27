@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple Extraordinari dia 14 d'octubre de 2019"
 url: "https://www.fogarsdelaselva.cat/media/repository/import/documents/documents/14102019.pdf"
-data: "2019"
+data: "2019-10-14"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/import/documents/documents/14102019.pdf"
 pagines: 6
 paraules: 1866

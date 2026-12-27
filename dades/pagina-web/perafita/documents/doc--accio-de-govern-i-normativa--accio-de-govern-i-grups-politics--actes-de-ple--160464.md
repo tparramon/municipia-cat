@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "Ple 16 de setembre de 2022 - Ordinari"
 url: "https://www.perafita.cat/media/repository/Scan_2022-09-15-125107416.pdf"
-data: "2022"
+data: "2022-09-15"
 pdf: "https://www.perafita.cat/media/repository/Scan_2022-09-15-125107416.pdf"
 pagines: 1
 paraules: 326

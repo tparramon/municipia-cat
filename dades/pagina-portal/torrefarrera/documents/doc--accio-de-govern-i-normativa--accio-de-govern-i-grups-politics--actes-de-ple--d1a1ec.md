@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2022/0677b81b-2969-443b-a20f-2efc57d10b95/Acta%20PLE%2025-10-2022.pdf"
-data: "2022"
+data: "2022-10-25"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2022/0677b81b-2969-443b-a20f-2efc57d10b95/Acta%20PLE%2025-10-2022.pdf"
 pagines: 55
 paraules: 28391

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2012/f4f15cb8-f83d-4eb5-8eb9-b27e74f74536/ACTA%20PLE%2030-03-2012.%20tramesa%20telem%e0tica.doc"
-data: "2012"
+data: "2012-03-30"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2012/f4f15cb8-f83d-4eb5-8eb9-b27e74f74536/ACTA%20PLE%2030-03-2012.%20tramesa%20telem%e0tica.doc"
 pagines: 1
 paraules: 9710

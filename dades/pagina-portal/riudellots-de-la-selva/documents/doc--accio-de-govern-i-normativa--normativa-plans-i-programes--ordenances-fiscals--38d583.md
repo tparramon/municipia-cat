@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17150"
 titol: "Llibre Ordenances fiscals 2026"
 url: "https://seu-e.cat/documents/28820/6311968/Llibre+Ordenances+fiscals+2026+12032026/a18503fa-3ef4-4cd2-9bbc-9dc47e9962d3"
-data: "2026"
+data: "2026-03-12"
 pdf: "https://seu-e.cat/documents/28820/6311968/Llibre+Ordenances+fiscals+2026+12032026/a18503fa-3ef4-4cd2-9bbc-9dc47e9962d3"
 pagines: 154
 paraules: 56190

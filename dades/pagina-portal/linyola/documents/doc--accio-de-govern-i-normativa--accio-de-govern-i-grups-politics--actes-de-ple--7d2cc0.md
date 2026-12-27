@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2026/e2274f3d-eb0e-4db9-b44a-74dc1f62b93d/4%20-%20%20Acta%20-%20Ple%20Sessio%20Ordinaria%2028-5-2026.pdf"
-data: "2026"
+data: "2026-05-28"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2026/e2274f3d-eb0e-4db9-b44a-74dc1f62b93d/4%20-%20%20Acta%20-%20Ple%20Sessio%20Ordinaria%2028-5-2026.pdf"
 pagines: 9
 paraules: 4863

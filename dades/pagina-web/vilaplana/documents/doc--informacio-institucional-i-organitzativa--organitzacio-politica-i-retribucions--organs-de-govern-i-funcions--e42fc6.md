@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[29.02.2012] Acta Ple Ordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2012/edf0f17b-3d60-427f-997f-a6af2abe879a/2.-%2029-02-2012%20ord.pdf"
-data: "2012"
+data: "2012-02-29"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2012/edf0f17b-3d60-427f-997f-a6af2abe879a/2.-%2029-02-2012%20ord.pdf"
 pagines: 9
 paraules: 2919

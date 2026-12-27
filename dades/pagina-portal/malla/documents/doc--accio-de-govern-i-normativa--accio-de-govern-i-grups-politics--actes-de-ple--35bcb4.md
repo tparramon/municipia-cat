@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811150006/2011/24a99e99-c9c6-4fc9-a377-7b7299493041/3-Acta%20Ple%20ORDINARI%2031-03-2011-APROVADA.doc"
-data: "2011"
+data: "2011-03-31"
 pdf: "https://media.seu-e.cat/acteca/811150006/2011/24a99e99-c9c6-4fc9-a377-7b7299493041/3-Acta%20Ple%20ORDINARI%2031-03-2011-APROVADA.doc"
 pagines: 1
 paraules: 3110

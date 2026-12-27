@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704050006/2025/89ae8de7-fdd6-411f-be9a-1df6de4c2da3/Acta%20ple%20sessi%f3%20ordin%e0ri%2026-06-2025.pdf"
-data: "2025"
+data: "2025-06-26"
 pdf: "https://media.seu-e.cat/acteca/1704050006/2025/89ae8de7-fdd6-411f-be9a-1df6de4c2da3/Acta%20ple%20sessi%f3%20ordin%e0ri%2026-06-2025.pdf"
 pagines: 26
 paraules: 10404

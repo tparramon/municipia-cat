@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 155/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+155+LLIC+OBRES+GUILLEM+ENRENCH+18102024.pdf/44570ffe-43d5-4f66-991d-b6528cc979ac"
-data: "2024"
+data: "2024-10-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+155+LLIC+OBRES+GUILLEM+ENRENCH+18102024.pdf/44570ffe-43d5-4f66-991d-b6528cc979ac"
 pagines: 6
 paraules: 1485

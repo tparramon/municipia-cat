@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2017/3fcf778b-379f-47d7-894f-baa85fc6df32/9.%20Acta%20Ple%2023-10-2017.pdf"
-data: "2017"
+data: "2017-10-23"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2017/3fcf778b-379f-47d7-894f-baa85fc6df32/9.%20Acta%20Ple%2023-10-2017.pdf"
 pagines: 2
 paraules: 735

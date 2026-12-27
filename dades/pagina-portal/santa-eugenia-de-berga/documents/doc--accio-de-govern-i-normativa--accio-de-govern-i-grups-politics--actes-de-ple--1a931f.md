@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2020/3730b9cc-9840-437d-bc4b-8de3572e22c2/Acta%2001%202020-05-21.pdf"
-data: "2020"
+data: "2020-05-21"
 pdf: "https://media.seu-e.cat/acteca/824600000/2020/3730b9cc-9840-437d-bc4b-8de3572e22c2/Acta%2001%202020-05-21.pdf"
 pagines: 47
 paraules: 22682

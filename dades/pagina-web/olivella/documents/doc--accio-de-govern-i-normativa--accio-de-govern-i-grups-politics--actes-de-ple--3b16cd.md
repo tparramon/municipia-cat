@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "Convocatòria Ple extraordinari 11 juliol 2023"
 url: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_11072023/CONVO_PLE_11072023_PLE.docx.pdf"
-data: "2023"
+data: "2023-07-11"
 pdf: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_11072023/CONVO_PLE_11072023_PLE.docx.pdf"
 pagines: 1
 paraules: 318

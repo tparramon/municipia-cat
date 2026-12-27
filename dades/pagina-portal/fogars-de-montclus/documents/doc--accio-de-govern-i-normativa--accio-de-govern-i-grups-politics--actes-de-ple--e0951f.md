@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2024/9d9c98ed-6574-4c3a-8b6c-615a181cf35d/Acta%20Junta%20Govern%20Local%2031072024.pdf"
-data: "2024"
+data: "2024-07-31"
 pdf: "https://media.seu-e.cat/acteca/808110007/2024/9d9c98ed-6574-4c3a-8b6c-615a181cf35d/Acta%20Junta%20Govern%20Local%2031072024.pdf"
 pagines: 17
 paraules: 6483

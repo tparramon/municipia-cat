@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2013/2ea44a9f-380d-41a1-a733-e931ad06e18e/Acta%20Ple%2022-11-2013.doc"
-data: "2013"
+data: "2013-11-22"
 pdf: "https://media.seu-e.cat/acteca/808110007/2013/2ea44a9f-380d-41a1-a733-e931ad06e18e/Acta%20Ple%2022-11-2013.doc"
 pagines: 1
 paraules: 2248

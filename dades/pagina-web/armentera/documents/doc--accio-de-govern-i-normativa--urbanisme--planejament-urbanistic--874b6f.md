@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17011"
 titol: "NNSS mod. 2007"
 url: "http://armentera.cat/wp-content/uploads/2026/03/02-dogc-09-03-2007-text-refos-mod-puntual-nnuu-de-les-nnss.pdf"
-data: "2007"
+data: "2007-03-09"
 pdf: "http://armentera.cat/wp-content/uploads/2026/03/02-dogc-09-03-2007-text-refos-mod-puntual-nnuu-de-les-nnss.pdf"
 pagines: 6
 paraules: 3184

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 14/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+14+APROVA+INICIAL+MEM%C3%92RIES+VALORADES+I+SOL+SUBVENCI%C3%93+02022024.pdf/de6f3e49-75bf-4be1-8a62-0621173bfdc5"
-data: "2024"
+data: "2024-02-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+14+APROVA+INICIAL+MEM%C3%92RIES+VALORADES+I+SOL+SUBVENCI%C3%93+02022024.pdf/de6f3e49-75bf-4be1-8a62-0621173bfdc5"
 pagines: 2
 paraules: 324

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 69/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+69+CONTRACT+XENIA+ORELLANA+16042024.pdf/0b75af45-9183-4d55-8308-7e92565c9053"
-data: "2024"
+data: "2024-04-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+69+CONTRACT+XENIA+ORELLANA+16042024.pdf/0b75af45-9183-4d55-8308-7e92565c9053"
 pagines: 2
 paraules: 690

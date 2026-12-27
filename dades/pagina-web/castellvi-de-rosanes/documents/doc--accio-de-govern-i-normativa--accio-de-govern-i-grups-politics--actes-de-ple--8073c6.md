@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08066"
 titol: "Convocatòria i ordre del dia de la sessió ordinària del ple 04/2026 de 22 de juliol"
 url: "https://www.castellviderosanes.cat/media/repository/ajuntament/plens/2026/Convocatoria_ordre_dia_ple_04_2026_22072026.pdf"
-data: "2026"
+data: "2026-07-22"
 pdf: "https://www.castellviderosanes.cat/media/repository/ajuntament/plens/2026/Convocatoria_ordre_dia_ple_04_2026_22072026.pdf"
 pagines: 1
 paraules: 276

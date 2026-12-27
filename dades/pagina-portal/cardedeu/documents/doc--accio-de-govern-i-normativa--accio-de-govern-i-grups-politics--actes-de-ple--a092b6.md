@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2018/6403a337-6666-4c90-9a20-a2295fe7fb95/3-%20Acta%20n%BA%203%20-%20Ple%2028-03-2018.pdf"
-data: "2018"
+data: "2018-03-28"
 pdf: "https://media.seu-e.cat/acteca/804620002/2018/6403a337-6666-4c90-9a20-a2295fe7fb95/3-%20Acta%20n%BA%203%20-%20Ple%2028-03-2018.pdf"
 pagines: 61
 paraules: 31676

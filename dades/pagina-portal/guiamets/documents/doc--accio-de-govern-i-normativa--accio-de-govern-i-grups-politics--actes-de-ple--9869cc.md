@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2025/022fd5da-d4d2-4fae-b65c-8ba9b512e6be/7-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2028-08-2025.pdf"
-data: "2025"
+data: "2025-08-28"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2025/022fd5da-d4d2-4fae-b65c-8ba9b512e6be/7-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2028-08-2025.pdf"
 pagines: 45
 paraules: 17468

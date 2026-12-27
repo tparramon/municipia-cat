@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812870005/2016/87188f08-1eb4-4bb1-8bca-b4bc59d72f97/01-ACTA%20DEL%20PLE%20%2028-01-2016_ORDINARI.pdf"
-data: "2016"
+data: "2016-01-28"
 pdf: "https://media.seu-e.cat/acteca/812870005/2016/87188f08-1eb4-4bb1-8bca-b4bc59d72f97/01-ACTA%20DEL%20PLE%20%2028-01-2016_ORDINARI.pdf"
 pagines: 13
 paraules: 5603

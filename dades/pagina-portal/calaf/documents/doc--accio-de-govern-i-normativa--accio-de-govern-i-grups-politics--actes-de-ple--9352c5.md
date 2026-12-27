@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2022/c799374c-c026-4292-abb1-0a27fdc89374/ACTA%20DEL%20PLE%202022-0001%20[Acta%20sessi%f3%20extraordin%e0ria%2021-01-2022].pdf"
-data: "2022"
+data: "2022-01-21"
 pdf: "https://media.seu-e.cat/acteca/803120002/2022/c799374c-c026-4292-abb1-0a27fdc89374/ACTA%20DEL%20PLE%202022-0001%20[Acta%20sessi%f3%20extraordin%e0ria%2021-01-2022].pdf"
 pagines: 19
 paraules: 7746

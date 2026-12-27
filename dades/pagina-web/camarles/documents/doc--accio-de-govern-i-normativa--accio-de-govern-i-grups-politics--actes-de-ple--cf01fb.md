@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "23022022"
 url: "https://camarles.cat/wp-content/uploads/2022/02/01_23022022.pdf"
-data: "2022"
+data: "2022-02-23"
 pdf: "https://camarles.cat/wp-content/uploads/2022/02/01_23022022.pdf"
 pagines: 3
 paraules: 528

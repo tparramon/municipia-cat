@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2025/36394ab2-16d9-4908-a4a5-b9055d17a294/Acta%205-6-2025%20anonimitzada.pdf"
-data: "2025"
+data: "2025-06-05"
 pdf: "https://media.seu-e.cat/acteca/801800000/2025/36394ab2-16d9-4908-a4a5-b9055d17a294/Acta%205-6-2025%20anonimitzada.pdf"
 pagines: 155
 paraules: 52643

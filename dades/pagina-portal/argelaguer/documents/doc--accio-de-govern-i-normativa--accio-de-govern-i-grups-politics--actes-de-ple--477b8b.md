@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2025/6c71a409-c1fd-404e-a69e-91dafa072ade/ACTA%20APROVADA%20PLE%205-03-2025.pdf"
-data: "2025"
+data: "2025-03-05"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2025/6c71a409-c1fd-404e-a69e-91dafa072ade/ACTA%20APROVADA%20PLE%205-03-2025.pdf"
 pagines: 23
 paraules: 8044

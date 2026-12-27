@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08059"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/805940003/2015/361212e4-4aae-4c24-a6fc-adcd53127a49/acta%208%20%20setembre%2002092015.pdf"
-data: "2015"
+data: "2015-09-02"
 pdf: "https://media.seu-e.cat/acteca/805940003/2015/361212e4-4aae-4c24-a6fc-adcd53127a49/acta%208%20%20setembre%2002092015.pdf"
 pagines: 1
 paraules: 229

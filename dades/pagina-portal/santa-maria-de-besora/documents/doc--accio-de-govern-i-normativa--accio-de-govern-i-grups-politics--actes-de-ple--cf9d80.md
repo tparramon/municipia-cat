@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2019/37ccd6f6-8efc-4813-bdfd-8426b1805b71/ACTA%20PLE%20CARTIP%c0S%2015-07-19.pdf"
-data: "2015-07-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/825360009/2019/37ccd6f6-8efc-4813-bdfd-8426b1805b71/ACTA%20PLE%20CARTIP%c0S%2015-07-19.pdf"
 pagines: 7
 paraules: 2257

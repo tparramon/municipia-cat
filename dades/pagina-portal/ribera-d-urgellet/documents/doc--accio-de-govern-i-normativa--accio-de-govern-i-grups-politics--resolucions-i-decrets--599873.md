@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 151/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+151+AUTORITZACIO+SOCIETAT+CA%C3%87ADORS+08102024.pdf/74c4804e-c95b-4a6d-a7b2-46a22f5b71d0"
-data: "2024"
+data: "2024-10-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+151+AUTORITZACIO+SOCIETAT+CA%C3%87ADORS+08102024.pdf/74c4804e-c95b-4a6d-a7b2-46a22f5b71d0"
 pagines: 5
 paraules: 1873

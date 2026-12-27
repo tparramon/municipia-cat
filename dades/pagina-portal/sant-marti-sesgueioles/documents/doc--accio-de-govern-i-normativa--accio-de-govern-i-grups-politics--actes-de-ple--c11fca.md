@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2019/bf67f1b9-f625-4e37-bb30-40cdc0a3cd3a/01%2008%20002%20069%202019%20ACTA%20SESSIO%20ORDINARIA%2023122019.signat.pdf"
-data: "2019"
+data: "2019-12-23"
 pdf: "https://media.seu-e.cat/acteca/822860009/2019/bf67f1b9-f625-4e37-bb30-40cdc0a3cd3a/01%2008%20002%20069%202019%20ACTA%20SESSIO%20ORDINARIA%2023122019.signat.pdf"
 pagines: 11
 paraules: 4714

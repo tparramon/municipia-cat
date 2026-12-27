@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2019/d8dcca59-404d-42de-90e8-9aac19d84905/1.ACTA%2014-01-19%20ordinaria.pdf"
-data: "2014-01-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2019/d8dcca59-404d-42de-90e8-9aac19d84905/1.ACTA%2014-01-19%20ordinaria.pdf"
 pagines: 19
 paraules: 1209

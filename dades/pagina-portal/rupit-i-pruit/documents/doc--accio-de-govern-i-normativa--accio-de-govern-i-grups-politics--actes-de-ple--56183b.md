@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2023/49eecca1-a4b4-4742-93c3-881f9a93c8be/ACTA_PLE_2023_2_ORDINARIA%20MES%20DE%20GENER_25042023.PDF"
-data: "2023"
+data: "2023-04-25"
 pdf: "https://media.seu-e.cat/acteca/890190004/2023/49eecca1-a4b4-4742-93c3-881f9a93c8be/ACTA_PLE_2023_2_ORDINARIA%20MES%20DE%20GENER_25042023.PDF"
 pagines: 12
 paraules: 4643

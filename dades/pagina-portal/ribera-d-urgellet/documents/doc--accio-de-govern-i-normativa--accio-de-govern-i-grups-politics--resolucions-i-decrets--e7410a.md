@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 60/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+60+INCORPORA+ROMANENT+20062025.pdf/4625c8af-1748-4739-a729-483903088308"
-data: "2025"
+data: "2025-06-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+60+INCORPORA+ROMANENT+20062025.pdf/4625c8af-1748-4739-a729-483903088308"
 pagines: 2
 paraules: 319

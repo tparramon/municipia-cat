@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712540003/2016/37591cd6-9bf6-4d6d-a0ca-42f5b9c83abd/Acta%206%20Ple%2027-09-2016%20Pardines.pdf"
-data: "2016"
+data: "2016-09-27"
 pdf: "https://media.seu-e.cat/acteca/1712540003/2016/37591cd6-9bf6-4d6d-a0ca-42f5b9c83abd/Acta%206%20Ple%2027-09-2016%20Pardines.pdf"
 pagines: 23
 paraules: 11259

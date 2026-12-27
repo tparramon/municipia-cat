@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 18 de juny de 2024"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2024/13_ACTA_JGL_18-06-2024.pdf"
-data: "2024"
+data: "2024-06-18"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2024/13_ACTA_JGL_18-06-2024.pdf"
 pagines: 18
 paraules: 9628

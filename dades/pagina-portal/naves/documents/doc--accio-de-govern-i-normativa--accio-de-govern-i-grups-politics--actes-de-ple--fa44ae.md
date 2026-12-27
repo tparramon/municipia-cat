@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2026/3ff64004-cf53-4572-b180-3af70a413fb7/Acta%204-26%20del%20Ple%20ordinari%20de%2029-05-2026.pdf"
-data: "2026"
+data: "2026-05-29"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2026/3ff64004-cf53-4572-b180-3af70a413fb7/Acta%204-26%20del%20Ple%20ordinari%20de%2029-05-2026.pdf"
 pagines: 12
 paraules: 5249

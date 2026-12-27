@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2023/3a9bb215-f4fe-46a3-8d3d-322b2f2722b0/03%2014-06-2023%20-Darrera%20sessi%f3%20-%20-sense%20dades%20personals-.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2023/3a9bb215-f4fe-46a3-8d3d-322b2f2722b0/03%2014-06-2023%20-Darrera%20sessi%f3%20-%20-sense%20dades%20personals-.pdf"
 pagines: 3
 paraules: 1059

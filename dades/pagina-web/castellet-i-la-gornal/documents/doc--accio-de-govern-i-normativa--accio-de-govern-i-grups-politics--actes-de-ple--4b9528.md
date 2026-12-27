@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "Anunci convocatòria ple extraordinari de data 28 de maig de 2026"
 url: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2026/ANUNCI_ANUNCI_PLE_EXTRAORDINARI_28052026.pdf"
-data: "2026"
+data: "2026-05-28"
 pdf: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2026/ANUNCI_ANUNCI_PLE_EXTRAORDINARI_28052026.pdf"
 pagines: 1
 paraules: 321

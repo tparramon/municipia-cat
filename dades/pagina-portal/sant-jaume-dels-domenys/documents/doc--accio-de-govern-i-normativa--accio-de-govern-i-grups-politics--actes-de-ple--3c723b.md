@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2026/76582ad7-2550-4ed8-912a-b08245a95dfe/ACTA%20DEL%20PLE%202026-0007%20[ACTA%20PLE%20EXT.%2011-08-2026].pdf"
-data: "2026"
+data: "2026-08-11"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2026/76582ad7-2550-4ed8-912a-b08245a95dfe/ACTA%20DEL%20PLE%202026-0007%20[ACTA%20PLE%20EXT.%2011-08-2026].pdf"
 pagines: 9
 paraules: 5110

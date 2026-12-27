@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722880001/2016/677c4530-242d-4129-8640-c6973eb93a22/8-%20ACTA%20ple%20extraordinari%2027-10-2016.pdf"
-data: "2016"
+data: "2016-10-27"
 pdf: "https://media.seu-e.cat/acteca/1722880001/2016/677c4530-242d-4129-8640-c6973eb93a22/8-%20ACTA%20ple%20extraordinari%2027-10-2016.pdf"
 pagines: 21
 paraules: 7857

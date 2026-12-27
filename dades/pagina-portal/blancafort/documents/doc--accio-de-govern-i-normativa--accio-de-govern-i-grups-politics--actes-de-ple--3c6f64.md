@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302900000/2020/9e23c182-106a-407a-9087-fbb9483b0501/ACTA%20PLE%202020-4%20Sessi%f3%20extraordin%e0ria%2007-07-2020.pdf"
-data: "2020"
+data: "2020-07-07"
 pdf: "https://media.seu-e.cat/acteca/4302900000/2020/9e23c182-106a-407a-9087-fbb9483b0501/ACTA%20PLE%202020-4%20Sessi%f3%20extraordin%e0ria%2007-07-2020.pdf"
 pagines: 10
 paraules: 3103

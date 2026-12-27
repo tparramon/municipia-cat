@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810170005/2024/cd1fbd4a-1168-4417-8b8e-be4783cc4ab0/EXTRACTE%20JGL%2013-11-24.pdf"
-data: "2013-11-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/810170005/2024/cd1fbd4a-1168-4417-8b8e-be4783cc4ab0/EXTRACTE%20JGL%2013-11-24.pdf"
 pagines: 2
 paraules: 466

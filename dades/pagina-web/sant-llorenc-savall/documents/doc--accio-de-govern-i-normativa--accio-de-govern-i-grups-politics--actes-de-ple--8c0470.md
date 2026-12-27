@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "Acta Ple Municipal ordinari del 29 d'abril de 2021"
 url: "https://www.savall.cat/media/repository/directori/Acta_Ple_Municipal_ordinari_del_29-4-2021.pdf"
-data: "2021"
+data: "2021-04-29"
 pdf: "https://www.savall.cat/media/repository/directori/Acta_Ple_Municipal_ordinari_del_29-4-2021.pdf"
 pagines: 28
 paraules: 13589

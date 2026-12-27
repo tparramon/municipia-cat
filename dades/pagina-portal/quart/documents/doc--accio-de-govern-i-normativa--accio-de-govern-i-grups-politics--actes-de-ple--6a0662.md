@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17142"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714260009/2014/03ef8e3e-cc46-4336-9e03-86cc4735d6de/01%20Acta%20Ple%20Extraordinari%2014102014%20numerat.pdf"
-data: "2014"
+data: "2014-10-14"
 pdf: "https://media.seu-e.cat/acteca/1714260009/2014/03ef8e3e-cc46-4336-9e03-86cc4735d6de/01%20Acta%20Ple%20Extraordinari%2014102014%20numerat.pdf"
 pagines: 20
 paraules: 5822

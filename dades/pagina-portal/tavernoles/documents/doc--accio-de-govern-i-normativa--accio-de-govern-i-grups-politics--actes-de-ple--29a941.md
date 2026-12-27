@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2021/dc62c6b6-baa5-4799-9883-c9e430a24331/ACTA%20SESSIO%20EXTRAORDINARIA%2014062021.pdf"
-data: "2021"
+data: "2021-06-14"
 pdf: "https://media.seu-e.cat/acteca/827500000/2021/dc62c6b6-baa5-4799-9883-c9e430a24331/ACTA%20SESSIO%20EXTRAORDINARIA%2014062021.pdf"
 pagines: 6
 paraules: 2419

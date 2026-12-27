@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2018/8938f495-f327-48d9-929b-909c2a50fbde/05%20ACTA%20PLE%20EXTRAORDINARIA%2012092018.pdf"
-data: "2018"
+data: "2018-09-12"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2018/8938f495-f327-48d9-929b-909c2a50fbde/05%20ACTA%20PLE%20EXTRAORDINARIA%2012092018.pdf"
 pagines: 5
 paraules: 2326

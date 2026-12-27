@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Decret convocatoria Ple extraordinari 14 de maig del 2024"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2024/2024_1053_Decret_Convocatoria_Ple_Extraordinari_dia_14-05-2024_sorteig_meses_Elec.Europees_del_dia_9-6-2024.pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2024/2024_1053_Decret_Convocatoria_Ple_Extraordinari_dia_14-05-2024_sorteig_meses_Elec.Europees_del_dia_9-6-2024.pdf"
 pagines: 1
 paraules: 373

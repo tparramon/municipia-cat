@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310160009/2020/5affc3bb-1acd-4b7a-8a23-49ec49c7281d/Acta%2004-03-2020.pdf"
-data: "2020"
+data: "2020-03-04"
 pdf: "https://media.seu-e.cat/acteca/4310160009/2020/5affc3bb-1acd-4b7a-8a23-49ec49c7281d/Acta%2004-03-2020.pdf"
 pagines: 15
 paraules: 5742

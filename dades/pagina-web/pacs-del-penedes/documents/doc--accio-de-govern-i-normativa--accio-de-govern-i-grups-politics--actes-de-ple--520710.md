@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 18 d'octubre de 2022 - Extraordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2022/Acta/06._AC.18-10-2022.SE.pdf"
-data: "2022"
+data: "2022-10-18"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2022/Acta/06._AC.18-10-2022.SE.pdf"
 pagines: 9
 paraules: 3436

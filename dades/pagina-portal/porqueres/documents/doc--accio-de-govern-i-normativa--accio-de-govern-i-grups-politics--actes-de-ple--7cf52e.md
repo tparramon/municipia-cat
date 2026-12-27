@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2023/185d638d-be4e-4ed6-90fb-ac044743835f/ACTA%20PLE%20EXTRAORDINARIA%20I%20URGENT%2026012023.pdf"
-data: "2023"
+data: "2023-01-26"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2023/185d638d-be4e-4ed6-90fb-ac044743835f/ACTA%20PLE%20EXTRAORDINARIA%20I%20URGENT%2026012023.pdf"
 pagines: 6
 paraules: 1970

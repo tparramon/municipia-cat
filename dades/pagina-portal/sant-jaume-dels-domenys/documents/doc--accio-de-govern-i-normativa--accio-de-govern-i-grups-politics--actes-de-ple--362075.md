@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2021/81e64d19-c6dd-4112-99ac-9c30c7a7098c/ACTA%20PLE%20EXTRAORDINARI%20URGENT%2020-01-2021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2021/81e64d19-c6dd-4112-99ac-9c30c7a7098c/ACTA%20PLE%20EXTRAORDINARI%20URGENT%2020-01-2021.pdf"
 pagines: 5
 paraules: 1465

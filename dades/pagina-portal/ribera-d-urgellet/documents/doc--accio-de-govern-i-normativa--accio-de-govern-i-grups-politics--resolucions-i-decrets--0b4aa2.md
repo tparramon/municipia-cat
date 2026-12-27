@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 120/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+120+CANVI+NOM+TURISTIC+JULIAN+REQUENA+16102023.pdf/1a49b2cc-a019-4c89-b6dd-f69132385c84"
-data: "2023"
+data: "2023-10-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+120+CANVI+NOM+TURISTIC+JULIAN+REQUENA+16102023.pdf/1a49b2cc-a019-4c89-b6dd-f69132385c84"
 pagines: 3
 paraules: 639

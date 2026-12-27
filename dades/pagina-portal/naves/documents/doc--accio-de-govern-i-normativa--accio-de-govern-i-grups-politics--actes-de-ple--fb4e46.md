@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2020/aefd9ea8-0519-4118-b448-610bace7a8a4/ACTA%203%20extraordinari%2010-06-2020.pdf"
-data: "2020"
+data: "2020-06-10"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2020/aefd9ea8-0519-4118-b448-610bace7a8a4/ACTA%203%20extraordinari%2010-06-2020.pdf"
 pagines: 6
 paraules: 2188

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25093"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509310007/2025/b11aaeb6-f35b-4edf-8607-eed07afe2983/1.Acta25092025.pdf"
-data: "2025"
+data: "2025-09-25"
 pdf: "https://media.seu-e.cat/acteca/2509310007/2025/b11aaeb6-f35b-4edf-8607-eed07afe2983/1.Acta25092025.pdf"
 pagines: 7
 paraules: 2322

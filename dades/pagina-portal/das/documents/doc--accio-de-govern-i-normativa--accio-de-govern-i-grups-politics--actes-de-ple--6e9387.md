@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2020/9f9df590-a91d-4a11-b208-66f7703439e6/Acta%20n%BA1%20-Ple%20ordinari%2010-03-2020.pdf"
-data: "2020"
+data: "2020-03-10"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2020/9f9df590-a91d-4a11-b208-66f7703439e6/Acta%20n%BA1%20-Ple%20ordinari%2010-03-2020.pdf"
 pagines: 15
 paraules: 5706

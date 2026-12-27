@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Convocatòria del ple del dia 31 de gener de 2023"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2023/01_31012023/DEC_CONVOC_PLE_ORDINARI_31012023_24012023.pdf"
-data: "2023"
+data: "2023-01-31"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2023/01_31012023/DEC_CONVOC_PLE_ORDINARI_31012023_24012023.pdf"
 pagines: 1
 paraules: 391

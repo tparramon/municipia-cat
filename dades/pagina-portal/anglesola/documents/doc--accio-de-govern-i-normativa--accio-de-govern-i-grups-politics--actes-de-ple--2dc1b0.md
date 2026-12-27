@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2024/7861ffed-e21b-405f-af98-2b5b8fa7166a/05.%20ACTA%20PLE%20ORDINARI%2005042024.pdf"
-data: "2024"
+data: "2024-04-05"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2024/7861ffed-e21b-405f-af98-2b5b8fa7166a/05.%20ACTA%20PLE%20ORDINARI%2005042024.pdf"
 pagines: 14
 paraules: 5403

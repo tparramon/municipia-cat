@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08287"
 titol: "1. IMPOST SOBRE BÉNS IMMOBLES"
 url: "https://www.torrelavit.cat/media/repository/normativa/fiscal/2026/ORDEN_FISCAL_NUMERO_1_REGULADORA_IMPOST_SOBRE_BENS_IMMOBLES_2026_01102025.PDF"
-data: "2026"
+data: "2025-10-01"
 pdf: "https://www.torrelavit.cat/media/repository/normativa/fiscal/2026/ORDEN_FISCAL_NUMERO_1_REGULADORA_IMPOST_SOBRE_BENS_IMMOBLES_2026_01102025.PDF"
 pagines: 27
 paraules: 9459

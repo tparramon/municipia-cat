@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 62/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+62+LLIC+OBRES+YOLANDA+FITE+06052026.pdf/c76cdf5a-5456-499f-9f66-9190b1067dde"
-data: "2026"
+data: "2026-05-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+62+LLIC+OBRES+YOLANDA+FITE+06052026.pdf/c76cdf5a-5456-499f-9f66-9190b1067dde"
 pagines: 6
 paraules: 1799

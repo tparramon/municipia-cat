@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2020/eb7a214c-35e0-4abb-bf84-f5ba45aa1719/Acta_Ple_extraordinari_27102020.pdf"
-data: "2020"
+data: "2020-10-27"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2020/eb7a214c-35e0-4abb-bf84-f5ba45aa1719/Acta_Ple_extraordinari_27102020.pdf"
 pagines: 29
 paraules: 13442

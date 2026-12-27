@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Acta de la Sessió Extraordinària (30 d'abril de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/3-acta-de-la-sessio-extraor-30-04-2019-1153839.pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://docs.hoobaweb.com/2063/3-acta-de-la-sessio-extraor-30-04-2019-1153839.pdf"
 pagines: 11
 paraules: 3596

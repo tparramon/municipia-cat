@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2014/ce6ceb4b-db77-47b6-ad48-87e102ab26aa/PLE%20ORDINARI%2024-10-2014.doc"
-data: "2014"
+data: "2014-10-24"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2014/ce6ceb4b-db77-47b6-ad48-87e102ab26aa/PLE%20ORDINARI%2024-10-2014.doc"
 pagines: 1
 paraules: 9936

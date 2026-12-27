@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2024/26520e07-50b4-4df3-84d8-ef634a4d1ebb/ACTA%20PEX%20NUM%207-2024%20DE%20DATA%2015-05-2024.pdf"
-data: "2024"
+data: "2024-05-15"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2024/26520e07-50b4-4df3-84d8-ef634a4d1ebb/ACTA%20PEX%20NUM%207-2024%20DE%20DATA%2015-05-2024.pdf"
 pagines: 3
 paraules: 484

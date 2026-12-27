@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Extraordinari del 7 de novembre del 2019"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_EXT._07-11-2019.pdf"
-data: "2019"
+data: "2019-11-07"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_EXT._07-11-2019.pdf"
 pagines: 8
 paraules: 2730

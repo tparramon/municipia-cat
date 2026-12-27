@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2016/c071241f-241e-4564-98a3-4eb48dd9c21d/P%202016-03-29.pdf"
-data: "2016"
+data: "2016-03-29"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2016/c071241f-241e-4564-98a3-4eb48dd9c21d/P%202016-03-29.pdf"
 pagines: 7
 paraules: 2512

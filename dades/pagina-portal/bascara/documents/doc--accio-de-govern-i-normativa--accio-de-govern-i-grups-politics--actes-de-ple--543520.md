@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2024/7db4299a-956c-4ef2-8d9b-218a79f21247/ACTA%20EXTRA%20PLE%2015052024.pdf"
-data: "2024"
+data: "2024-05-15"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2024/7db4299a-956c-4ef2-8d9b-218a79f21247/ACTA%20EXTRA%20PLE%2015052024.pdf"
 pagines: 13
 paraules: 2050

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2013/ee1c7ca4-f845-4813-9927-a3734abe910c/acta%20extraordinaria%2020-03-13.pdf"
-data: "2020-03-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/829000000/2013/ee1c7ca4-f845-4813-9927-a3734abe910c/acta%20extraordinaria%2020-03-13.pdf"
 pagines: 20
 paraules: 7547

@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "25151"
 titol: "PLA MUNICIPAL DE LLUITA CONTRA EL CANVI CLIMÀTIC"
 url: "https://www.olius.cat/ajuntament/accio-climatica/plcc-olius_29-07-2024.pdf/view"
-data: "2024"
+data: "2024-07-29"
 pdf: "https://www.olius.cat/ajuntament/accio-climatica/plcc-olius_29-07-2024.pdf/view"
 pagines: 6
 paraules: 544

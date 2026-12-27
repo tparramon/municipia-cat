@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2020/125fda49-679a-4b26-a06d-098664770559/ACTA_PLE%202.2020%2003062020%20ORDINARI%2005062020.pdf"
-data: "2020"
+data: "2020-06-03"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2020/125fda49-679a-4b26-a06d-098664770559/ACTA_PLE%202.2020%2003062020%20ORDINARI%2005062020.pdf"
 pagines: 21
 paraules: 7305

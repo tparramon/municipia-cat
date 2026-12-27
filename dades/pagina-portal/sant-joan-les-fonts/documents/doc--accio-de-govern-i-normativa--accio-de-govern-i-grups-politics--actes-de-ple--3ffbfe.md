@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2022/b699282b-0db8-4e98-afe2-ec8ad03581f4/ACTA_PLE_05042022_SIGNADA.pdf"
-data: "2022"
+data: "2022-04-05"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2022/b699282b-0db8-4e98-afe2-ec8ad03581f4/ACTA_PLE_05042022_SIGNADA.pdf"
 pagines: 25
 paraules: 10901

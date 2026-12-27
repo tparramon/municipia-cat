@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2520810007/2011/067b104b-c2f5-4dc0-90fe-d94d9c0c3b03/Acta%2001-10,%2002-02-10.doc"
-data: "2002-02-10"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/2520810007/2011/067b104b-c2f5-4dc0-90fe-d94d9c0c3b03/Acta%2001-10,%2002-02-10.doc"
 pagines: 1
 paraules: 1279

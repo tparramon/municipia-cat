@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2025/59d39eed-8ac7-4e68-949c-590e88b9baca/Acta%20Ple%20extraordinari%2027-06-2025.pdf"
-data: "2025"
+data: "2025-06-27"
 pdf: "https://media.seu-e.cat/acteca/810690004/2025/59d39eed-8ac7-4e68-949c-590e88b9baca/Acta%20Ple%20extraordinari%2027-06-2025.pdf"
 pagines: 20
 paraules: 7465

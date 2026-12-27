@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Convocatòria del ple ordinari del dia 12 de juliol de 2022"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_04/CONVOC_PLE_ORDINARI_12072022_06072022.pdf"
-data: "2022"
+data: "2022-07-12"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_04/CONVOC_PLE_ORDINARI_12072022_06072022.pdf"
 pagines: 1
 paraules: 344

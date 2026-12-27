@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "Acta Ple 27 de novembre de 2019"
 url: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/11._acta_ple_27112019.pdf"
-data: "2019"
+data: "2019-11-27"
 pdf: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/11._acta_ple_27112019.pdf"
 pagines: 8
 paraules: 1996

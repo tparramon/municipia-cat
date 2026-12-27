@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Acta Ple ordinari del 18 de novembre de 2020"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2020/01_09_002_212_2020_03_ACTA_Ple_ordinari_18-11-2020.pdf"
-data: "2020"
+data: "2020-11-18"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2020/01_09_002_212_2020_03_ACTA_Ple_ordinari_18-11-2020.pdf"
 pagines: 24
 paraules: 10156

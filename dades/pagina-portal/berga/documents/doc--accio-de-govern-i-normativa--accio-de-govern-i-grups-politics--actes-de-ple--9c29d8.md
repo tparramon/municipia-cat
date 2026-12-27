@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2024/cd107c19-c574-43c2-98b4-c9fc35d567e9/ACTA%20PLE%202024-08%2012-05-24%20Extr.%20Patum_ANONIMITZADA.pdf"
-data: "2012-05-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/802290004/2024/cd107c19-c574-43c2-98b4-c9fc35d567e9/ACTA%20PLE%202024-08%2012-05-24%20Extr.%20Patum_ANONIMITZADA.pdf"
 pagines: 9
 paraules: 2924

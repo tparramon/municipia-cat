@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701230008/2025/76d68fe4-12f7-4dec-a576-bb5e4bfa466e/1.-%20ACTA%2022-01-2025.pdf"
-data: "2025"
+data: "2025-01-22"
 pdf: "https://media.seu-e.cat/acteca/1701230008/2025/76d68fe4-12f7-4dec-a576-bb5e4bfa466e/1.-%20ACTA%2022-01-2025.pdf"
 pagines: 31
 paraules: 15307

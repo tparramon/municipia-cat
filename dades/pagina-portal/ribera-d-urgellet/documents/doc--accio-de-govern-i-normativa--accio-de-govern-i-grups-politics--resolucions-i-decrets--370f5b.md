@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 9/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+9+LLIC+OBRES+LOURDES+FERNANDEZ+31012022.pdf/28a98e41-b1c9-45a4-8227-fdb4708bcc20"
-data: "2022"
+data: "2022-01-31"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+9+LLIC+OBRES+LOURDES+FERNANDEZ+31012022.pdf/28a98e41-b1c9-45a4-8227-fdb4708bcc20"
 pagines: 2
 paraules: 578

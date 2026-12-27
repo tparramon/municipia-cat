@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2023/7a0b6a18-131c-4d45-9118-0e4e3a44ef74/4-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2011-05-2023.pdf"
-data: "2023"
+data: "2023-05-11"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2023/7a0b6a18-131c-4d45-9118-0e4e3a44ef74/4-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2011-05-2023.pdf"
 pagines: 32
 paraules: 14324

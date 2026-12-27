@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25113"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511370005/2012/64b67be2-a2ab-44da-aac8-2eeb71c04d2d/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%20DEL%20PLE%2030-4-2012.pdf"
-data: "2012"
+data: "2012-04-30"
 pdf: "https://media.seu-e.cat/acteca/2511370005/2012/64b67be2-a2ab-44da-aac8-2eeb71c04d2d/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%20DEL%20PLE%2030-4-2012.pdf"
 pagines: 3
 paraules: 734

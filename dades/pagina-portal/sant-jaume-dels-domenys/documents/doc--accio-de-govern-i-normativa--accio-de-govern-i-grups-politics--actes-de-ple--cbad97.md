@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2022/acf484ed-1a90-4373-9e17-c2af259a0e80/ACTA%20DEL%20PLE%20ORDINARI%2020-06-2022.pdf"
-data: "2022"
+data: "2022-06-20"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2022/acf484ed-1a90-4373-9e17-c2af259a0e80/ACTA%20DEL%20PLE%20ORDINARI%2020-06-2022.pdf"
 pagines: 20
 paraules: 9812

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2015/a1ceb062-d961-4e9d-9ab6-84a7d6b8e7b8/01%20Acta%20extraordin%e0ria%2012-02-2015.pdf"
-data: "2015"
+data: "2015-02-12"
 pdf: "https://media.seu-e.cat/acteca/830670005/2015/a1ceb062-d961-4e9d-9ab6-84a7d6b8e7b8/01%20Acta%20extraordin%e0ria%2012-02-2015.pdf"
 pagines: 21
 paraules: 7600

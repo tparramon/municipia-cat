@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2026/8627ad94-8ba2-4e5b-8150-26f7368d6582/ACTA_PLE_2026_1_Ple%20extraordinari%20i%20urgent_25-02-2026_sig.pdf"
-data: "2026"
+data: "2026-02-25"
 pdf: "https://media.seu-e.cat/acteca/817860009/2026/8627ad94-8ba2-4e5b-8150-26f7368d6582/ACTA_PLE_2026_1_Ple%20extraordinari%20i%20urgent_25-02-2026_sig.pdf"
 pagines: 14
 paraules: 3832

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811670005/2018/679e4412-6e84-4690-8e4b-eb44e6a6a2c2/2018_10095_ACTA%20PLE%20ORD%20AGOST%204_18%2027_08%2013082018.pdf_signat.pdf_signat.pdf"
-data: "2018"
+data: "2018-08-13"
 pdf: "https://media.seu-e.cat/acteca/811670005/2018/679e4412-6e84-4690-8e4b-eb44e6a6a2c2/2018_10095_ACTA%20PLE%20ORD%20AGOST%204_18%2027_08%2013082018.pdf_signat.pdf_signat.pdf"
 pagines: 12
 paraules: 3527

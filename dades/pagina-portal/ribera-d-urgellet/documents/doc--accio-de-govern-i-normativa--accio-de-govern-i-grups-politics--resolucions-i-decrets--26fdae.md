@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 138/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+138+APROVA+MEMORIA+VALORADA+18092024.pdf/b16015f1-961a-4f3e-859c-7b9ed6a9dec5"
-data: "2024"
+data: "2024-09-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+138+APROVA+MEMORIA+VALORADA+18092024.pdf/b16015f1-961a-4f3e-859c-7b9ed6a9dec5"
 pagines: 1
 paraules: 155

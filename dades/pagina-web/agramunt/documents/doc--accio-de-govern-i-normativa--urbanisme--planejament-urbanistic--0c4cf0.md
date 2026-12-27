@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25003"
 titol: "Certificat_aprovacio_inicial_Ple_30.01.2025"
 url: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/modificacio-del-poum/certificat_aprovacio_inicial_ple_30-01-2025.pdf/view"
-data: "2025"
+data: "2025-01-30"
 pdf: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/modificacio-del-poum/certificat_aprovacio_inicial_ple_30-01-2025.pdf/view"
 pagines: 5
 paraules: 653

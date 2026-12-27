@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2016/31f24847-b009-4cee-8607-6cc0fa0c5245/acta%20ordinaria%2030-9-2016.pdf"
-data: "2016"
+data: "2016-09-30"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2016/31f24847-b009-4cee-8607-6cc0fa0c5245/acta%20ordinaria%2030-9-2016.pdf"
 pagines: 31
 paraules: 19402

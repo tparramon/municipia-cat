@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 38/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+38+LLIC+OBRES+JOAN+GUITART+05042022.pdf/dd2717e9-ad1d-4aec-bc53-a5bc954f5042"
-data: "2022"
+data: "2022-04-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+38+LLIC+OBRES+JOAN+GUITART+05042022.pdf/dd2717e9-ad1d-4aec-bc53-a5bc954f5042"
 pagines: 2
 paraules: 579

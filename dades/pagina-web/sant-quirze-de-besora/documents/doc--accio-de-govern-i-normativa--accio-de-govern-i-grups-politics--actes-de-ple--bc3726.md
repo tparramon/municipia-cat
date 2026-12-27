@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08237"
 titol: "Ordre del dia"
 url: "https://www.ajsantquirze.cat/media/repository/plens/Ordre_del_dia_26-11-2024.pdf"
-data: "2024"
+data: "2024-11-26"
 pdf: "https://www.ajsantquirze.cat/media/repository/plens/Ordre_del_dia_26-11-2024.pdf"
 pagines: 3
 paraules: 789

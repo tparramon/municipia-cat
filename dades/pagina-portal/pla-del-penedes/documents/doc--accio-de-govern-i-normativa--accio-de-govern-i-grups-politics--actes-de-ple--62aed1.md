@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2014/0129bc58-2b92-4389-b803-07317732f593/PLE%20ORDINARI%2024-11-2014.pdf"
-data: "2014"
+data: "2014-11-24"
 pdf: "https://media.seu-e.cat/acteca/816400000/2014/0129bc58-2b92-4389-b803-07317732f593/PLE%20ORDINARI%2024-11-2014.pdf"
 pagines: 36
 paraules: 14688

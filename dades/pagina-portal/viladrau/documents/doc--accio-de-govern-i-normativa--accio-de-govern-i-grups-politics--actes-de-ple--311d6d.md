@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2015/80df9831-1975-4ccd-a5af-7268f1c48745/PE%2006102015.pdf"
-data: "2015"
+data: "2015-10-06"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2015/80df9831-1975-4ccd-a5af-7268f1c48745/PE%2006102015.pdf"
 pagines: 2
 paraules: 556

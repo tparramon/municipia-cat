@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2014/3086949c-0a8c-40fa-ac28-e58a9b71e419/ACTA%20PLE%2006-03-2014.docx"
-data: "2014"
+data: "2014-03-06"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2014/3086949c-0a8c-40fa-ac28-e58a9b71e419/ACTA%20PLE%2006-03-2014.docx"
 pagines: 1
 paraules: 2516

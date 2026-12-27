@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827110007/2011/f05dbbb6-e2ab-4734-b40e-68a6ad8616b3/acta%2021092011%20aprovada%2012122011.pdf"
-data: "2011"
+data: "2011-09-21"
 pdf: "https://media.seu-e.cat/acteca/827110007/2011/f05dbbb6-e2ab-4734-b40e-68a6ad8616b3/acta%2021092011%20aprovada%2012122011.pdf"
 pagines: 7
 paraules: 2996

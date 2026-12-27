@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2015/475151d7-6c40-436c-9aec-2c0e2d668883/4.%20ACTA%20DEL%20PLE%20DE%2027-04-2015.doc"
-data: "2015"
+data: "2015-04-27"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2015/475151d7-6c40-436c-9aec-2c0e2d668883/4.%20ACTA%20DEL%20PLE%20DE%2027-04-2015.doc"
 pagines: 1
 paraules: 469

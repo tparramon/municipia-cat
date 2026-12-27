@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2012/2aa388e9-f233-4cf8-97ae-d41d6be39b09/Ple%2020-09-2012.docx"
-data: "2012"
+data: "2012-09-20"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2012/2aa388e9-f233-4cf8-97ae-d41d6be39b09/Ple%2020-09-2012.docx"
 pagines: 1
 paraules: 4248

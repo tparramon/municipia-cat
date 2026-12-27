@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "25064"
 titol: "Projecte de rehabilitació de l'edifici consistorial i actuacions de millora dels equipaments municipals"
 url: "https://castellarribera.ddl.net/ajuntament/anuncis-edictes-consultes-1/projecte-dobres-de-rehabilitacio-de-lajuntament-de-castellar-de-la-ribera-1/7-projecte-rehab-ajuntament-equip-municipals_27-04-2021.pdf/view"
-data: "2021"
+data: "2021-04-27"
 pdf: "https://castellarribera.ddl.net/ajuntament/anuncis-edictes-consultes-1/projecte-dobres-de-rehabilitacio-de-lajuntament-de-castellar-de-la-ribera-1/7-projecte-rehab-ajuntament-equip-municipals_27-04-2021.pdf/view"
 pagines: 6
 paraules: 608

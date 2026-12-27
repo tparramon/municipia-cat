@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17189"
 titol: "SENTÈNCIA 25/2021"
 url: "https://www.seu-e.cat/documents/2923246/13105705/2021-02-04+sentencia+censurat.pdf/9edfad02-a3d1-4a22-813f-196b6c477986"
-data: "2021"
+data: "2021-02-04"
 pdf: "https://www.seu-e.cat/documents/2923246/13105705/2021-02-04+sentencia+censurat.pdf/9edfad02-a3d1-4a22-813f-196b6c477986"
 pagines: 11
 paraules: 4047

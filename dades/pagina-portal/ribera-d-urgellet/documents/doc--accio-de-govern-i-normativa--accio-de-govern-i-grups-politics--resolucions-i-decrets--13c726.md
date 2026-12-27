@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 82/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+82+LLIC+OBRES+PEUSA+03072023.pdf/fcc44475-d666-4add-ada8-b8a677e1e720"
-data: "2023"
+data: "2023-07-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+82+LLIC+OBRES+PEUSA+03072023.pdf/fcc44475-d666-4add-ada8-b8a677e1e720"
 pagines: 2
 paraules: 554

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2021/02d892c0-567b-4e75-b876-9e77f348cc66/ESBORRANY%20ACTA%20PL-2021-05%2029-07-2021.pdf"
-data: "2021"
+data: "2021-07-29"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2021/02d892c0-567b-4e75-b876-9e77f348cc66/ESBORRANY%20ACTA%20PL-2021-05%2029-07-2021.pdf"
 pagines: 3
 paraules: 882

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2024/f4496a23-c858-45a0-9696-d37994a6b828/07-2024%20-%20extraordinaria%20-%2008-08-2024.pdf"
-data: "2024"
+data: "2024-08-08"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2024/f4496a23-c858-45a0-9696-d37994a6b828/07-2024%20-%20extraordinaria%20-%2008-08-2024.pdf"
 pagines: 33
 paraules: 13854

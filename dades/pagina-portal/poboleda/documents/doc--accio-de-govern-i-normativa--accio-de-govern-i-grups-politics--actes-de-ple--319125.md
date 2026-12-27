@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2025/34ec9f83-c607-418f-9559-3988503081bc/Acta%2014102025%20ordinari.pdf"
-data: "2025"
+data: "2025-10-14"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2025/34ec9f83-c607-418f-9559-3988503081bc/Acta%2014102025%20ordinari.pdf"
 pagines: 29
 paraules: 10785

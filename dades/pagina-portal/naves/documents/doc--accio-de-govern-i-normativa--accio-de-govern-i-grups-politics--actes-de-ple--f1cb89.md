@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2020/041313fc-0c3e-4ea3-861c-19db024eeaa9/ACTA%202%20extraordinari%2022-04-2020.pdf"
-data: "2020"
+data: "2020-04-22"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2020/041313fc-0c3e-4ea3-861c-19db024eeaa9/ACTA%202%20extraordinari%2022-04-2020.pdf"
 pagines: 5
 paraules: 1273

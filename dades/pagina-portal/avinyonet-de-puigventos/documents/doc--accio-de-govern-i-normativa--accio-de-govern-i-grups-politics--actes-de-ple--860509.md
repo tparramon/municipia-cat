@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701230008/2024/02eac9b0-d468-4c5e-a993-d149d60bd9d0/1.-%20ACTA%2017-01-2024.pdf"
-data: "2024"
+data: "2024-01-17"
 pdf: "https://media.seu-e.cat/acteca/1701230008/2024/02eac9b0-d468-4c5e-a993-d149d60bd9d0/1.-%20ACTA%2017-01-2024.pdf"
 pagines: 10
 paraules: 4397

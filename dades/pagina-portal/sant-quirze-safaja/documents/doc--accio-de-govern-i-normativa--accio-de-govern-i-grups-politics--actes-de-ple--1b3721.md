@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2024/ec7fe17e-c546-4d71-8611-1ae4147e2bd4/ACTA%20PLE%20EXTRA%2017102024.pdf"
-data: "2024"
+data: "2024-10-17"
 pdf: "https://media.seu-e.cat/acteca/823970005/2024/ec7fe17e-c546-4d71-8611-1ae4147e2bd4/ACTA%20PLE%20EXTRA%2017102024.pdf"
 pagines: 14
 paraules: 7493

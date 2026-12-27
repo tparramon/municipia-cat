@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2023/0feaaa0a-8046-4880-9f69-7f57b6a057d2/ACTA_PLE_2023_14_DEL%20DIA%2011%20DE%20DESEMBRE%20DE%202023_13122023.PDF"
-data: "2023"
+data: "2023-12-13"
 pdf: "https://media.seu-e.cat/acteca/800230008/2023/0feaaa0a-8046-4880-9f69-7f57b6a057d2/ACTA_PLE_2023_14_DEL%20DIA%2011%20DE%20DESEMBRE%20DE%202023_13122023.PDF"
 pagines: 13
 paraules: 4417

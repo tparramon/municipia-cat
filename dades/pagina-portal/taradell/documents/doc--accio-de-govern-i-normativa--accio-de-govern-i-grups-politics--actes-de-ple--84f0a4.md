@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2020/e06c79bb-1e83-4358-94f7-6f1b7c4e2210/Ple%2009%202020-10-08.pdf"
-data: "2020"
+data: "2020-10-08"
 pdf: "https://media.seu-e.cat/acteca/827850006/2020/e06c79bb-1e83-4358-94f7-6f1b7c4e2210/Ple%2009%202020-10-08.pdf"
 pagines: 12
 paraules: 4615

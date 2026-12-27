@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2019/07918e72-bd29-4736-8027-2b8748c1123f/9.-%20ACTA%20PLE%20EXTRAORDINARI%20Cartip%e0s%2009072019.pdf"
-data: "2019"
+data: "2019-07-09"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2019/07918e72-bd29-4736-8027-2b8748c1123f/9.-%20ACTA%20PLE%20EXTRAORDINARI%20Cartip%e0s%2009072019.pdf"
 pagines: 9
 paraules: 4493

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2020/cfeb2896-5e42-4ab9-86bc-600ce31bae69/8.APEXUR17122020_signada.pdf"
-data: "2020"
+data: "2020-12-17"
 pdf: "https://media.seu-e.cat/acteca/826130008/2020/cfeb2896-5e42-4ab9-86bc-600ce31bae69/8.APEXUR17122020_signada.pdf"
 pagines: 5
 paraules: 293

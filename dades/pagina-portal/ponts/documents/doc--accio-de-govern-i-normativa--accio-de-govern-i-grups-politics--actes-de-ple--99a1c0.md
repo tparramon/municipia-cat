@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25172"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2517280001/2010/4243352d-9474-4337-991b-c2b9df434a91/PleExtraordinariUrgent11112010.pdf"
-data: "2010"
+data: "2010-11-11"
 pdf: "https://media.seu-e.cat/acteca/2517280001/2010/4243352d-9474-4337-991b-c2b9df434a91/PleExtraordinariUrgent11112010.pdf"
 pagines: 2
 paraules: 443

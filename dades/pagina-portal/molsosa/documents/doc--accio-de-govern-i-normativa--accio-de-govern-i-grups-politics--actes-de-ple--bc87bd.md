@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2017/5d98544a-0488-4790-9a5e-db92cc51251c/Acta%201%20de%2031-03-2017.pdf"
-data: "2017"
+data: "2017-03-31"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2017/5d98544a-0488-4790-9a5e-db92cc51251c/Acta%201%20de%2031-03-2017.pdf"
 pagines: 4
 paraules: 1531

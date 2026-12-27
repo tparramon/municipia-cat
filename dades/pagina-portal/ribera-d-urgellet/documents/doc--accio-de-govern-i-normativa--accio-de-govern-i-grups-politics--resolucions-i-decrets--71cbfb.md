@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 180/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+180+LLIC+OBRES+JULI%C3%80+REQUENA+02122024.pdf/c3cf5bb7-52ad-4290-875a-46694b4c1c9e"
-data: "2024"
+data: "2024-12-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+180+LLIC+OBRES+JULI%C3%80+REQUENA+02122024.pdf/c3cf5bb7-52ad-4290-875a-46694b4c1c9e"
 pagines: 5
 paraules: 1293

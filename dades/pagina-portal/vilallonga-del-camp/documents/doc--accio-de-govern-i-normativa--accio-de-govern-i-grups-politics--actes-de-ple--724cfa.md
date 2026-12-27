@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2017/b1cd65ca-df08-4c5b-bc5f-43213110d39b/ACTA%20PLE%202_30-03-2017_.pdf"
-data: "2017"
+data: "2017-03-30"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2017/b1cd65ca-df08-4c5b-bc5f-43213110d39b/ACTA%20PLE%202_30-03-2017_.pdf"
 pagines: 6
 paraules: 1585

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2021/9ebeb0a0-a21b-4f29-a035-2a6942c1d407/ACTA_PLE%20ORDINARI%2003_2021%2026032021.pdf"
-data: "2021"
+data: "2021-03-26"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2021/9ebeb0a0-a21b-4f29-a035-2a6942c1d407/ACTA_PLE%20ORDINARI%2003_2021%2026032021.pdf"
 pagines: 64
 paraules: 34192

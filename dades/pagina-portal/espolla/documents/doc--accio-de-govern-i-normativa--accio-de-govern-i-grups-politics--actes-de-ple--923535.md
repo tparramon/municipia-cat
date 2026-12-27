@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2020/12751d87-eff1-450e-b40a-538f921663fc/ACTA_PLE%20EXTRA%2001_2020%2018022020.pdf"
-data: "2020"
+data: "2020-02-18"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2020/12751d87-eff1-450e-b40a-538f921663fc/ACTA_PLE%20EXTRA%2001_2020%2018022020.pdf"
 pagines: 17
 paraules: 1040

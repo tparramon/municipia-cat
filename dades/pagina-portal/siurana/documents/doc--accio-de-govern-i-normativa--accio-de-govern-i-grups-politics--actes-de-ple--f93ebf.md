@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705240003/2024/3e1b1113-6ed6-4247-9037-f7ccaf609c82/PLE%20ORD%2020122024.pdf"
-data: "2024"
+data: "2024-12-20"
 pdf: "https://media.seu-e.cat/acteca/1705240003/2024/3e1b1113-6ed6-4247-9037-f7ccaf609c82/PLE%20ORD%2020122024.pdf"
 pagines: 39
 paraules: 17092

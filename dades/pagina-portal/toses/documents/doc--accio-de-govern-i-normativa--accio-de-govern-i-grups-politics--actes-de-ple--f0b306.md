@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2017/f1873b69-c7a8-4d6e-8980-c9399983837b/7.%20ACTA%2008-11-2017%20extrardinari.pdf"
-data: "2017"
+data: "2017-11-08"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2017/f1873b69-c7a8-4d6e-8980-c9399983837b/7.%20ACTA%2008-11-2017%20extrardinari.pdf"
 pagines: 11
 paraules: 3477

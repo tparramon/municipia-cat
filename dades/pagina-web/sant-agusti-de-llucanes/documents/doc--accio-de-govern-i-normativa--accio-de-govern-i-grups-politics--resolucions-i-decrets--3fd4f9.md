@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08195"
 titol: "Certificat de ple donant compte de les resolucions alcaldia del ple ordinari 02-2026 de 30 d'abril de 2026"
 url: "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/CERT_PLE_DONAR_COMPTE_RESOLUCIONS_ALCALDIA_02-2026_02052026.PDF"
-data: "2026"
+data: "2026-05-02"
 pdf: "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/CERT_PLE_DONAR_COMPTE_RESOLUCIONS_ALCALDIA_02-2026_02052026.PDF"
 pagines: 2
 paraules: 468

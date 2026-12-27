@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2015/201726d0-5e15-4a94-b999-7c4dcebab9c7/Esborrany%20acta%20Ple%20001-2015%20de%2005-02-2015.pdf"
-data: "2015"
+data: "2015-02-05"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2015/201726d0-5e15-4a94-b999-7c4dcebab9c7/Esborrany%20acta%20Ple%20001-2015%20de%2005-02-2015.pdf"
 pagines: 16
 paraules: 6290

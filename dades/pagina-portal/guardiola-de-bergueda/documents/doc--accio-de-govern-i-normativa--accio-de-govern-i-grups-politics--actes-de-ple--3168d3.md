@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2017/51127698-d8d6-44f1-abec-97c47d28ebe8/ACTA%20DEL%20PLE%202017-0004%20[ACTA%20PLE%20EXTRAORDINARI%2017-10-2017].pdf"
-data: "2017"
+data: "2017-10-17"
 pdf: "https://media.seu-e.cat/acteca/809960009/2017/51127698-d8d6-44f1-abec-97c47d28ebe8/ACTA%20DEL%20PLE%202017-0004%20[ACTA%20PLE%20EXTRAORDINARI%2017-10-2017].pdf"
 pagines: 4
 paraules: 2076

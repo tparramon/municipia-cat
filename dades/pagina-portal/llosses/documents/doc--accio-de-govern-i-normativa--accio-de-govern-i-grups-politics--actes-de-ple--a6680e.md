@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2019/0569c235-b066-449f-9fe4-7fef15204c36/PLE%20EXTRA%205-2019%20CONSTITUCIO%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2019/0569c235-b066-449f-9fe4-7fef15204c36/PLE%20EXTRA%205-2019%20CONSTITUCIO%2015062019.pdf"
 pagines: 6
 paraules: 2590

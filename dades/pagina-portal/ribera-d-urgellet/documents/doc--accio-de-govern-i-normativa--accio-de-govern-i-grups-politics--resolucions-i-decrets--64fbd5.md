@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 95/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+95+JORDI+OBIOLS+01102025.pdf/29aabb8c-5464-4d41-8eb2-d3d92d593c64"
-data: "2025"
+data: "2025-10-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+95+JORDI+OBIOLS+01102025.pdf/29aabb8c-5464-4d41-8eb2-d3d92d593c64"
 pagines: 2
 paraules: 436

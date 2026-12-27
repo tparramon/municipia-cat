@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "08158"
 titol: "Atorgament d'un Ajut d'Emergència per a la recuperació dels espais del CEIP RIBALTA D'ALGEMESÍ (VALÈNCIA)"
 url: "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L00_AJUDA_ESCOLA_VALENCIA_2025/ACORD_JGL_1815J25_30072025.pdf"
-data: "2025"
+data: "2025-07-30"
 pdf: "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L00_AJUDA_ESCOLA_VALENCIA_2025/ACORD_JGL_1815J25_30072025.pdf"
 pagines: 3
 paraules: 1428

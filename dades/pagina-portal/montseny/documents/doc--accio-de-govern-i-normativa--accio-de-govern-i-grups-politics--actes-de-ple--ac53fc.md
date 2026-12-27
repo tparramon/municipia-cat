@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2015/c10ab8dc-8025-4743-9a24-36527263c65a/Acta%20Ple%2031-08-2015.pdf"
-data: "2015"
+data: "2015-08-31"
 pdf: "https://media.seu-e.cat/acteca/813790004/2015/c10ab8dc-8025-4743-9a24-36527263c65a/Acta%20Ple%2031-08-2015.pdf"
 pagines: 2
 paraules: 393

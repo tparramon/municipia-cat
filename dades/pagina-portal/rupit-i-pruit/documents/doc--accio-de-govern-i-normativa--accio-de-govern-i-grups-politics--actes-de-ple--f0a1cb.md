@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2021/440d6d16-6295-4b5a-9373-578e36ed9a10/ACTA%20PLE%2029-04-2021.pdf"
-data: "2021"
+data: "2021-04-29"
 pdf: "https://media.seu-e.cat/acteca/890190004/2021/440d6d16-6295-4b5a-9373-578e36ed9a10/ACTA%20PLE%2029-04-2021.pdf"
 pagines: 18
 paraules: 806

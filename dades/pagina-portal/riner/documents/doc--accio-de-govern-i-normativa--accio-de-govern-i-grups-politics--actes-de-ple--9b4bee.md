@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2518630008/2017/2450214f-7ffb-4218-99b1-caa42c4153f4/Acta%207%20Extraordinaria%20de%2028-11-2017.pdf"
-data: "2017"
+data: "2017-11-28"
 pdf: "https://media.seu-e.cat/acteca/2518630008/2017/2450214f-7ffb-4218-99b1-caa42c4153f4/Acta%207%20Extraordinaria%20de%2028-11-2017.pdf"
 pagines: 4
 paraules: 1372

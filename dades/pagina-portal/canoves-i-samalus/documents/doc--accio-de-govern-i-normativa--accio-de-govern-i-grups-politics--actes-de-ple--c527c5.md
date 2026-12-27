@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2019/6b9f18ad-2753-4665-af59-3650ced07e20/N%BA6%20Acta%20Ple%20Tancament%2012-6-2019%20Ext.docx"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/804250006/2019/6b9f18ad-2753-4665-af59-3650ced07e20/N%BA6%20Acta%20Ple%20Tancament%2012-6-2019%20Ext.docx"
 pagines: 1
 paraules: 637

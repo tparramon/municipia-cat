@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2018/a2da1506-815e-4e51-8966-465591cd6e4d/20190109_ACTA%20DEL%20PLE%202018-0009%20[ACTA%2027-12-18].pdf"
-data: "2027-12-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2018/a2da1506-815e-4e51-8966-465591cd6e4d/20190109_ACTA%20DEL%20PLE%202018-0009%20[ACTA%2027-12-18].pdf"
 pagines: 12
 paraules: 4003

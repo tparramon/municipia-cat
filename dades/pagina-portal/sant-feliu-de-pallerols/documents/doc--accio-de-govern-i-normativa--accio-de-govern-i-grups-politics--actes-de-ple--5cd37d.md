@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17161"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716160009/2017/27725ac5-6bf8-4b44-aede-b070313d980c/ACTA%20%20011-2017%20de%2022-11-2017.pdf"
-data: "2017"
+data: "2017-11-22"
 pdf: "https://media.seu-e.cat/acteca/1716160009/2017/27725ac5-6bf8-4b44-aede-b070313d980c/ACTA%20%20011-2017%20de%2022-11-2017.pdf"
 pagines: 20
 paraules: 1166

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 96/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+96+PAGAMENTS+JULIOL+28072026.pdf/26540c06-3f2d-4858-8b96-bf678637a4a8"
-data: "2026"
+data: "2026-07-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+96+PAGAMENTS+JULIOL+28072026.pdf/26540c06-3f2d-4858-8b96-bf678637a4a8"
 pagines: 5
 paraules: 1050

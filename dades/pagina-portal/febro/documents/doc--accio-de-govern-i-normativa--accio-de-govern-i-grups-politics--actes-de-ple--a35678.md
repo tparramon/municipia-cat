@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305740003/2011/d2462b1c-79ee-4f7d-bb4d-71dca9feceb4/ACTA%2001PE%2011-06-2011%20-%20Constituci%f3.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/4305740003/2011/d2462b1c-79ee-4f7d-bb4d-71dca9feceb4/ACTA%2001PE%2011-06-2011%20-%20Constituci%f3.pdf"
 pagines: 3
 paraules: 1062

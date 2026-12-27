@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308100000/2017/cbd85878-6cac-4a23-9446-85067c0592ed/Acta%2006042017.pdf"
-data: "2017"
+data: "2017-04-06"
 pdf: "https://media.seu-e.cat/acteca/4308100000/2017/cbd85878-6cac-4a23-9446-85067c0592ed/Acta%2006042017.pdf"
 pagines: 33
 paraules: 11355

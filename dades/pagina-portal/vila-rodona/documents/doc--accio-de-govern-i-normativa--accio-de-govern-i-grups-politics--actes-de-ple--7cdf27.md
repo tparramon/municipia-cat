@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2021/305d782a-4da3-4cab-afcc-fba431da5399/ACTA%20PLE%20EXTRAORDINARI%20URGENT%20-%2019-01-21.pdf"
-data: "2019-01-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2021/305d782a-4da3-4cab-afcc-fba431da5399/ACTA%20PLE%20EXTRAORDINARI%20URGENT%20-%2019-01-21.pdf"
 pagines: 2
 paraules: 451

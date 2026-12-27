@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43102"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310210007/2015/4c940dec-d0f0-46d3-8dce-306d751cd578/acta%20constitituci%f3%20Aj.%2013-06-15.doc"
-data: "2013-06-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/4310210007/2015/4c940dec-d0f0-46d3-8dce-306d751cd578/acta%20constitituci%f3%20Aj.%2013-06-15.doc"
 pagines: 1
 paraules: 723

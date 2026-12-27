@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2025/29ae4b46-cb7d-428e-9e7d-bcd17057d1ed/ACTA_PLE_2025_1_EXTRAORDINARI%20FEBRER_03022025.PDF"
-data: "2025"
+data: "2025-02-03"
 pdf: "https://media.seu-e.cat/acteca/824600000/2025/29ae4b46-cb7d-428e-9e7d-bcd17057d1ed/ACTA_PLE_2025_1_EXTRAORDINARI%20FEBRER_03022025.PDF"
 pagines: 5
 paraules: 1724

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2018/e6496153-0562-4d2e-bfbc-8ba6d0b6325f/7-%20Acta%20n%BA%207%20-%20Ple%2026-07-2018.pdf"
-data: "2018"
+data: "2018-07-26"
 pdf: "https://media.seu-e.cat/acteca/804620002/2018/e6496153-0562-4d2e-bfbc-8ba6d0b6325f/7-%20Acta%20n%BA%207%20-%20Ple%2026-07-2018.pdf"
 pagines: 28
 paraules: 13221

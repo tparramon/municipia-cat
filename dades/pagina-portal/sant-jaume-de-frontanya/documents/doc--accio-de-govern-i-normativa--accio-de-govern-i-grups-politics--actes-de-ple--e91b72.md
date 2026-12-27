@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08216"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821660009/2019/e1c41081-415f-429a-ae00-d38a920d6e97/ESBORRANY%20ACTA%20PLE%20EXTRAORDINARI%2009-07-2019.doc"
-data: "2019"
+data: "2019-07-09"
 pdf: "https://media.seu-e.cat/acteca/821660009/2019/e1c41081-415f-429a-ae00-d38a920d6e97/ESBORRANY%20ACTA%20PLE%20EXTRAORDINARI%2009-07-2019.doc"
 pagines: 1
 paraules: 8086

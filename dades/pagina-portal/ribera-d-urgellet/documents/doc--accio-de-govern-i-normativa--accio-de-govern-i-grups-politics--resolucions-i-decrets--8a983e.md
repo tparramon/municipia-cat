@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 121/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+121+ASSABENTAT+MONICA+GIL+02082024.pdf/37dc9280-8416-4d8c-bf45-c87d2ff72c7b"
-data: "2024"
+data: "2024-08-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+121+ASSABENTAT+MONICA+GIL+02082024.pdf/37dc9280-8416-4d8c-bf45-c87d2ff72c7b"
 pagines: 2
 paraules: 297

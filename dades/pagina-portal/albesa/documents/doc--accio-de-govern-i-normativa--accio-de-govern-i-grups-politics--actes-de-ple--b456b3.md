@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2012/b236a90a-300d-4e4f-a80b-f260a29e8c9a/ACTA%20%20DEL%20PLE%20DE%2009-07-2012.doc"
-data: "2012"
+data: "2012-07-09"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2012/b236a90a-300d-4e4f-a80b-f260a29e8c9a/ACTA%20%20DEL%20PLE%20DE%2009-07-2012.doc"
 pagines: 1
 paraules: 3266

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2021/7543b6ec-dcf2-43ef-9546-641a805fc063/7.%20Acta%20PO%2019-07-2021.pdf"
-data: "2021"
+data: "2021-07-19"
 pdf: "https://media.seu-e.cat/acteca/803120002/2021/7543b6ec-dcf2-43ef-9546-641a805fc063/7.%20Acta%20PO%2019-07-2021.pdf"
 pagines: 27
 paraules: 9352

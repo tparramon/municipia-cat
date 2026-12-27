@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 34/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+34+ACORD+ACM-IBERDROLA+12032026.pdf/f30a2b98-02f8-401d-be95-ff8074adaa22"
-data: "2026"
+data: "2026-03-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+34+ACORD+ACM-IBERDROLA+12032026.pdf/f30a2b98-02f8-401d-be95-ff8074adaa22"
 pagines: 7
 paraules: 2527

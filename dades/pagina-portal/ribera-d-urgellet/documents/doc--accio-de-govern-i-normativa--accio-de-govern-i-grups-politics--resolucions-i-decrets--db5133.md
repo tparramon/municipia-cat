@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 1/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+1+LLIC+OBRES+CLIDOM+SOLAR+10012022.pdf/58075d79-2935-46f3-8130-fb0fa2cb515c"
-data: "2022"
+data: "2022-01-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+1+LLIC+OBRES+CLIDOM+SOLAR+10012022.pdf/58075d79-2935-46f3-8130-fb0fa2cb515c"
 pagines: 2
 paraules: 572

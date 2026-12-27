@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2019/36d54df3-1421-4aee-bdfb-b1f6b3b4ad8f/16%20desembre%2023-12-19%20EXTR%20URGENT.pdf"
-data: "2023-12-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2019/36d54df3-1421-4aee-bdfb-b1f6b3b4ad8f/16%20desembre%2023-12-19%20EXTR%20URGENT.pdf"
 pagines: 6
 paraules: 2272

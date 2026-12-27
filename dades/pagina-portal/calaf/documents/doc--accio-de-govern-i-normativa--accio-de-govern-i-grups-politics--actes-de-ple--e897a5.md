@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2019/ac7e42c6-0637-4521-9150-8202d3e115b9/11.%20Acta%20PE%20urgent%20%2015-10-2019.pdf"
-data: "2019"
+data: "2019-10-15"
 pdf: "https://media.seu-e.cat/acteca/803120002/2019/ac7e42c6-0637-4521-9150-8202d3e115b9/11.%20Acta%20PE%20urgent%20%2015-10-2019.pdf"
 pagines: 4
 paraules: 1535

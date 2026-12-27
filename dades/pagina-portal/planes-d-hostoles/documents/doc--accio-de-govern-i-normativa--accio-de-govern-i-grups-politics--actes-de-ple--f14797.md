@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17133"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713340003/2018/8ad0f926-6242-45bd-b303-92fd3efe41b0/9-ACTA%20PLE%2010-10-18.pdf"
-data: "2010-10-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/1713340003/2018/8ad0f926-6242-45bd-b303-92fd3efe41b0/9-ACTA%20PLE%2010-10-18.pdf"
 pagines: 5
 paraules: 2035

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502150006/2019/aae94984-a85d-44a5-adf5-239bf13f1492/PL%2030-12-2019.pdf"
-data: "2019"
+data: "2019-12-30"
 pdf: "https://media.seu-e.cat/acteca/2502150006/2019/aae94984-a85d-44a5-adf5-239bf13f1492/PL%2030-12-2019.pdf"
 pagines: 10
 paraules: 2882

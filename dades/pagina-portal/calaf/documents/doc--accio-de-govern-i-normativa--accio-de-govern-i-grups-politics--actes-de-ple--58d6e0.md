@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2026/6dbebd48-5613-4f53-861c-2922cc447a9d/7.%20ACTA%20DEL%20PLE%202026-0007%20[Acta%20sessi%f3%20ordin%e0ria%2027-07-2026].pdf"
-data: "2026"
+data: "2026-07-27"
 pdf: "https://media.seu-e.cat/acteca/803120002/2026/6dbebd48-5613-4f53-861c-2922cc447a9d/7.%20ACTA%20DEL%20PLE%202026-0007%20[Acta%20sessi%f3%20ordin%e0ria%2027-07-2026].pdf"
 pagines: 42
 paraules: 17185

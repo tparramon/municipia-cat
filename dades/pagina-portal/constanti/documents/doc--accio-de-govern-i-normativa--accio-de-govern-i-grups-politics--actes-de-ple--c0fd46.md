@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2018/4b7f65bd-fa1e-459b-ac5f-ba97c4af52d1/ACTA%2003%20%20%20%2001-03-18%20ex.pdf"
-data: "2001-03-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2018/4b7f65bd-fa1e-459b-ac5f-ba97c4af52d1/ACTA%2003%20%20%20%2001-03-18%20ex.pdf"
 pagines: 4
 paraules: 1364

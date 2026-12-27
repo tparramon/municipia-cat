@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2025/0082752b-8456-4cfa-81e8-5ee9834f3db1/Acta%20Ple%20sessi%f3%20extraordin%e0ria%2030-4-2025.pdf"
-data: "2025"
+data: "2025-04-30"
 pdf: "https://media.seu-e.cat/acteca/820740003/2025/0082752b-8456-4cfa-81e8-5ee9834f3db1/Acta%20Ple%20sessi%f3%20extraordin%e0ria%2030-4-2025.pdf"
 pagines: 30
 paraules: 7798

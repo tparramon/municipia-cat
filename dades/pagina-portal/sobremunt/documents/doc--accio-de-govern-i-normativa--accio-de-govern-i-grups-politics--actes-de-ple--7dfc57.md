@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827110007/2015/5d8d7a80-26e3-4a9c-a24b-6dbab673184e/acta%2010062015%20ultima%20de%20la%20legislatura.pdf"
-data: "2015"
+data: "2015-06-10"
 pdf: "https://media.seu-e.cat/acteca/827110007/2015/5d8d7a80-26e3-4a9c-a24b-6dbab673184e/acta%2010062015%20ultima%20de%20la%20legislatura.pdf"
 pagines: 1
 paraules: 394

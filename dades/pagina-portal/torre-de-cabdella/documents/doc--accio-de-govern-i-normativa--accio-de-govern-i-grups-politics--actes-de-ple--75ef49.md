@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2022/6a416b2b-59e4-4d9f-8973-15b46ab88efe/20221214_Acta_ACTA%20DEL%20PLE%202022-0003%20[Acta_Ple_24-11-2022].pdf"
-data: "2022"
+data: "2022-11-24"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2022/6a416b2b-59e4-4d9f-8973-15b46ab88efe/20221214_Acta_ACTA%20DEL%20PLE%202022-0003%20[Acta_Ple_24-11-2022].pdf"
 pagines: 18
 paraules: 7206

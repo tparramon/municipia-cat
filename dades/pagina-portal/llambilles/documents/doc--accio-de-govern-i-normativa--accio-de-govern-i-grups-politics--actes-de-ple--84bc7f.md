@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2020/f6452e25-26b7-4edc-8aaa-ddc1e4d014ce/ACTA%20PLE%2005-11-2020.pdf"
-data: "2020"
+data: "2020-11-05"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2020/f6452e25-26b7-4edc-8aaa-ddc1e4d014ce/ACTA%20PLE%2005-11-2020.pdf"
 pagines: 132
 paraules: 56671

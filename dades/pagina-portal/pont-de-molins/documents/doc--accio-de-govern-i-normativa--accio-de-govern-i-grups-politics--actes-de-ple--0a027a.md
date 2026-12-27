@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2014/9ff5e619-318a-4d93-a3cb-73c0f3a8b765/Acta%20PEU%2030-12-2014.pdf"
-data: "2014"
+data: "2014-12-30"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2014/9ff5e619-318a-4d93-a3cb-73c0f3a8b765/Acta%20PEU%2030-12-2014.pdf"
 pagines: 5
 paraules: 1562

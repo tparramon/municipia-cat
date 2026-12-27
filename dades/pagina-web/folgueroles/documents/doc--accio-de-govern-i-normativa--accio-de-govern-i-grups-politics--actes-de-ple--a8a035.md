@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Convocatòria ple ordinari del 20 d'octubre de 2026"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2026/convoc_ple_15102026.pdf"
-data: "2026"
+data: "2026-10-15"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2026/convoc_ple_15102026.pdf"
 pagines: 2
 paraules: 563

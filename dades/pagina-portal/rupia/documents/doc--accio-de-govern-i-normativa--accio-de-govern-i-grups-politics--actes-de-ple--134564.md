@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2019/91fb0011-5ce2-46cd-8336-03e627577f37/5%20Acta%20CONSTITUCI%d3%20RUPI%c0%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2019/91fb0011-5ce2-46cd-8336-03e627577f37/5%20Acta%20CONSTITUCI%d3%20RUPI%c0%2015062019.pdf"
 pagines: 3
 paraules: 876

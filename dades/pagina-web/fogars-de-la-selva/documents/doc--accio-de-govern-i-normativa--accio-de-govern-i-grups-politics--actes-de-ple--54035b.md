@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta de Ple de 27 de març de 2026"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2026/AP_27032026.pdf"
-data: "2026"
+data: "2026-03-27"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2026/AP_27032026.pdf"
 pagines: 9
 paraules: 3132

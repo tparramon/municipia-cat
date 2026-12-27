@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2023/961d67cc-7b11-490b-b7f8-cacfcaef9104/20230614_Acta_Acta%20ple_ACTA%20DEL%20PLE%202023-0001%20[ACTA%20PLE%20ORDINARI%2021-03-2023].pdf"
-data: "2023"
+data: "2023-03-21"
 pdf: "https://media.seu-e.cat/acteca/809960009/2023/961d67cc-7b11-490b-b7f8-cacfcaef9104/20230614_Acta_Acta%20ple_ACTA%20DEL%20PLE%202023-0001%20[ACTA%20PLE%20ORDINARI%2021-03-2023].pdf"
 pagines: 16
 paraules: 8458

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2015/1fe481f4-d670-4015-b97f-f36c5a8eb7a7/ACTA%20DARRERA%20SESSI%d3%20DEL%20PLE%209-6-2015.docx"
-data: "2015"
+data: "2015-06-09"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2015/1fe481f4-d670-4015-b97f-f36c5a8eb7a7/ACTA%20DARRERA%20SESSI%d3%20DEL%20PLE%209-6-2015.docx"
 pagines: 1
 paraules: 507

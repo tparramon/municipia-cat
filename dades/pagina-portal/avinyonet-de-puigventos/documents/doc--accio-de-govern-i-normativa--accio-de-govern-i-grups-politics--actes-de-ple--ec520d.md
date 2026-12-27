@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701230008/2015/db1e23d4-680a-4e7f-ab5c-bca4f62f4c3f/Extra.%2025-11-2015%20eleccions%20generals.docx"
-data: "2015"
+data: "2015-11-25"
 pdf: "https://media.seu-e.cat/acteca/1701230008/2015/db1e23d4-680a-4e7f-ab5c-bca4f62f4c3f/Extra.%2025-11-2015%20eleccions%20generals.docx"
 pagines: 1
 paraules: 3198

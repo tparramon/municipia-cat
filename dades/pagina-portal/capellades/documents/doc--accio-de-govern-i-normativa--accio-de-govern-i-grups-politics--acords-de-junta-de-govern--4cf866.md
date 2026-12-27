@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08044"
 titol: "ACORDS JUNTA 2022-08-05_16.00"
 url: "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-08-05_16.00/cfa57556-c484-4a8a-be95-cddc42396293"
-data: "2022"
+data: "2022-08-05"
 pdf: "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-08-05_16.00/cfa57556-c484-4a8a-be95-cddc42396293"
 pagines: 18
 paraules: 5191

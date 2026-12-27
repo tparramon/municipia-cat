@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 39/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+39+LLIC+OBRES+JUAN+J+MEJIAS+04032024.pdf/bdfd6d57-2020-4b92-924c-492100b23900"
-data: "2024"
+data: "2024-03-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+39+LLIC+OBRES+JUAN+J+MEJIAS+04032024.pdf/bdfd6d57-2020-4b92-924c-492100b23900"
 pagines: 6
 paraules: 1488

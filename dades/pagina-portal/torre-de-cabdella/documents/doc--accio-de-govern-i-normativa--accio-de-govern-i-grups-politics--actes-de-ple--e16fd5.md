@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2021/499a1b3a-4297-4909-a6ca-5f73d2358c8a/05-28-21%20Acta_Esborrany%20d%27acta%20PLE%2028-05-2021.pdf"
-data: "2021"
+data: "2021-05-28"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2021/499a1b3a-4297-4909-a6ca-5f73d2358c8a/05-28-21%20Acta_Esborrany%20d%27acta%20PLE%2028-05-2021.pdf"
 pagines: 27
 paraules: 10036

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2021/d28e0246-14f0-4fd7-b0de-14986ce14d26/ACTA%207%20PLE%2028122021%20ordinari.pdf"
-data: "2021"
+data: "2021-12-28"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2021/d28e0246-14f0-4fd7-b0de-14986ce14d26/ACTA%207%20PLE%2028122021%20ordinari.pdf"
 pagines: 67
 paraules: 33424

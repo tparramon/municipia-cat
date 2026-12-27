@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2024/076a2dc3-a784-4dec-b94f-df584f60e63e/07-PLE%2011-11-2024%20ACTA%20signada.pdf"
-data: "2024"
+data: "2024-11-11"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2024/076a2dc3-a784-4dec-b94f-df584f60e63e/07-PLE%2011-11-2024%20ACTA%20signada.pdf"
 pagines: 34
 paraules: 14089

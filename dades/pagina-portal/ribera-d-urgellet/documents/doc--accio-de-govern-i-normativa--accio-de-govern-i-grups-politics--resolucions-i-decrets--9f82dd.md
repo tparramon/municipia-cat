@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 148/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+148+ADJUDICACIO+DAVID+SERVAT+03112026.pdf/4e26a266-fd2a-483b-98be-32264bfd4619"
-data: "2026"
+data: "2026-11-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+148+ADJUDICACIO+DAVID+SERVAT+03112026.pdf/4e26a266-fd2a-483b-98be-32264bfd4619"
 pagines: 2
 paraules: 539

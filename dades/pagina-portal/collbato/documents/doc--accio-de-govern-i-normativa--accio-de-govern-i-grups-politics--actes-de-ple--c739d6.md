@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2022/d8c28ab0-7eeb-4568-97e2-2337c74987d7/ACTA%20SESSIO%20NUMERO%204%20DEL%20PLE%20ORDINARI%2019-07-2022.pdf"
-data: "2022"
+data: "2022-07-19"
 pdf: "https://media.seu-e.cat/acteca/806920002/2022/d8c28ab0-7eeb-4568-97e2-2337c74987d7/ACTA%20SESSIO%20NUMERO%204%20DEL%20PLE%20ORDINARI%2019-07-2022.pdf"
 pagines: 52
 paraules: 22914

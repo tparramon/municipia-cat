@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 78/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+78+LLIC+OBRES+JOSEP+MARIA+PI+05082025.pdf/30be5d42-13b7-4859-afd3-dce292115598"
-data: "2025"
+data: "2025-08-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+78+LLIC+OBRES+JOSEP+MARIA+PI+05082025.pdf/30be5d42-13b7-4859-afd3-dce292115598"
 pagines: 6
 paraules: 1897

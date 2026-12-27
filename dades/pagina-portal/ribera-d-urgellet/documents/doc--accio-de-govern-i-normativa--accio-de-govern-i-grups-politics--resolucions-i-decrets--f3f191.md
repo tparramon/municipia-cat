@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 59/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+59+LLIC+OBRES+TELEFONICA+17052022.pdf/0cae8349-e03a-40fa-a284-b30b010b502d"
-data: "2022"
+data: "2022-05-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+59+LLIC+OBRES+TELEFONICA+17052022.pdf/0cae8349-e03a-40fa-a284-b30b010b502d"
 pagines: 2
 paraules: 559

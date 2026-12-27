@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2019/0e8094c0-e173-45e6-97a2-d7d460a9fb2b/Acta%20Ple%20ordinari%2029-7-2019.pdf"
-data: "2019"
+data: "2019-07-29"
 pdf: "https://media.seu-e.cat/acteca/810690004/2019/0e8094c0-e173-45e6-97a2-d7d460a9fb2b/Acta%20Ple%20ordinari%2029-7-2019.pdf"
 pagines: 24
 paraules: 11099

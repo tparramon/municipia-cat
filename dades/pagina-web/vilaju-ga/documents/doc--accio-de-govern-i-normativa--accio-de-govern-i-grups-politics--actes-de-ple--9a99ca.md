@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Convotactòria Ple Extraordinari (21 d'octubre de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/9-decret-convocatoria-pe-21-10-2019-1153831.pdf"
-data: "2019"
+data: "2019-10-21"
 pdf: "https://docs.hoobaweb.com/2063/9-decret-convocatoria-pe-21-10-2019-1153831.pdf"
 pagines: 1
 paraules: 314

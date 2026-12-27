@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2023/35a87e61-a704-46dc-a47a-7a01df1f8175/1-23%20Acta%20de%20la%20sessi%f3%20del%20Ple%20del%2010-01-2023.pdf"
-data: "2023"
+data: "2023-01-10"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2023/35a87e61-a704-46dc-a47a-7a01df1f8175/1-23%20Acta%20de%20la%20sessi%f3%20del%20Ple%20del%2010-01-2023.pdf"
 pagines: 5
 paraules: 1716

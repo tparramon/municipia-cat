@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2018/e7c5d57d-015c-42e2-aff7-b132b64bd3e3/ACTA_PLE%2005_18%20EXTRAORDI%2030112018.pdf"
-data: "2018"
+data: "2018-11-30"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2018/e7c5d57d-015c-42e2-aff7-b132b64bd3e3/ACTA_PLE%2005_18%20EXTRAORDI%2030112018.pdf"
 pagines: 22
 paraules: 1068

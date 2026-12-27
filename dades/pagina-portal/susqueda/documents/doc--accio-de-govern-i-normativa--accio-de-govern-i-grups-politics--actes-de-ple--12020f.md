@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17194"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719460009/2019/656ced38-b92b-47ab-bb0c-8aef683aa235/ACTA_7_PLE_EXTRAORDINARI_CARTIPAS_05072021.pdf"
-data: "2019"
+data: "2021-07-05"
 pdf: "https://media.seu-e.cat/acteca/1719460009/2019/656ced38-b92b-47ab-bb0c-8aef683aa235/ACTA_7_PLE_EXTRAORDINARI_CARTIPAS_05072021.pdf"
 pagines: 8
 paraules: 2817

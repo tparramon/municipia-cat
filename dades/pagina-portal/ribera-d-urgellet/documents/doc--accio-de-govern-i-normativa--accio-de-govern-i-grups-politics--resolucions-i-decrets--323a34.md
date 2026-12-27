@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 109/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+109+INICI+EXPEDIENT+23102025.pdf/98693ab5-ddb1-45bb-808c-d46ee15e6a8a"
-data: "2025"
+data: "2025-10-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+109+INICI+EXPEDIENT+23102025.pdf/98693ab5-ddb1-45bb-808c-d46ee15e6a8a"
 pagines: 2
 paraules: 59

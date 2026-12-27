@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 131/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+131+ADJUDICACIO+A+DAVID+SERVAT+31102023.pdf/c5d81ca8-06ad-4774-9537-8839083e5202"
-data: "2023"
+data: "2023-10-31"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+131+ADJUDICACIO+A+DAVID+SERVAT+31102023.pdf/c5d81ca8-06ad-4774-9537-8839083e5202"
 pagines: 2
 paraules: 506

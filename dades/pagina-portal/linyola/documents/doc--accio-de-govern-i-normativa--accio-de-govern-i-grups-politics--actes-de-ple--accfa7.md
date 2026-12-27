@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2023/6e11dbdd-a250-4f7d-bd2f-c3a637253fa5/8%20-%20%20Acta%20Ple%20Sessio%20Extraordinaria%205-7-2023.pdf"
-data: "2023"
+data: "2023-07-05"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2023/6e11dbdd-a250-4f7d-bd2f-c3a637253fa5/8%20-%20%20Acta%20Ple%20Sessio%20Extraordinaria%205-7-2023.pdf"
 pagines: 9
 paraules: 4003

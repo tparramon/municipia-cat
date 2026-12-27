@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 173/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+173+LLIC+OBRES+MARIA+GLORIA+ALONSO+25112024.pdf/386ef2bb-9ba7-4943-8bb8-7f379daa0c46"
-data: "2024"
+data: "2024-11-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+173+LLIC+OBRES+MARIA+GLORIA+ALONSO+25112024.pdf/386ef2bb-9ba7-4943-8bb8-7f379daa0c46"
 pagines: 6
 paraules: 1311

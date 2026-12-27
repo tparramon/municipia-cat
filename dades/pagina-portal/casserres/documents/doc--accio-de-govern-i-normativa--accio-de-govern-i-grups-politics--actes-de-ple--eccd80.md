@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08049"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804970005/2025/4d808cbd-6569-4af4-bee5-c763529a3160/03%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2012-06-2025.pdf"
-data: "2025"
+data: "2025-06-12"
 pdf: "https://media.seu-e.cat/acteca/804970005/2025/4d808cbd-6569-4af4-bee5-c763529a3160/03%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2012-06-2025.pdf"
 pagines: 28
 paraules: 11443

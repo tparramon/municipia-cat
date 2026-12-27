@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2011/94ab480c-09dd-4868-b0a8-fc8a87d9ac77/PLE%20ORGANITZACI%d3%2016-06-11.doc"
-data: "2016-06-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2011/94ab480c-09dd-4868-b0a8-fc8a87d9ac77/PLE%20ORGANITZACI%d3%2016-06-11.doc"
 pagines: 1
 paraules: 933

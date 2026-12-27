@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2012/7be9fb77-ce14-45a9-a4e8-be73a2771abb/6%20-%20APEX15-5-2012.pdf"
-data: "2012"
+data: "2012-05-15"
 pdf: "https://media.seu-e.cat/acteca/826130008/2012/7be9fb77-ce14-45a9-a4e8-be73a2771abb/6%20-%20APEX15-5-2012.pdf"
 pagines: 4
 paraules: 1591

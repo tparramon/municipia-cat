@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08296"
 titol: "Anunci convocatoria 28042026"
 url: "https://www.vallromanes.cat/media/repository/noticies/2026/Plens/Anunci_convocatoria_28042026.pdf"
-data: "2026"
+data: "2026-04-28"
 pdf: "https://www.vallromanes.cat/media/repository/noticies/2026/Plens/Anunci_convocatoria_28042026.pdf"
 pagines: 1
 paraules: 155

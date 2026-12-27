@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2023/41c96372-fa11-425d-90db-a09fcf11edff/20230608_ACTA%20DEL%20PLE%202023-0004%20[Acta%20Ple%202-5-2023-sorteig%20mesa%20Eleccions%20Municipals%202023].pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/803990004/2023/41c96372-fa11-425d-90db-a09fcf11edff/20230608_ACTA%20DEL%20PLE%202023-0004%20[Acta%20Ple%202-5-2023-sorteig%20mesa%20Eleccions%20Municipals%202023].pdf"
 pagines: 3
 paraules: 539

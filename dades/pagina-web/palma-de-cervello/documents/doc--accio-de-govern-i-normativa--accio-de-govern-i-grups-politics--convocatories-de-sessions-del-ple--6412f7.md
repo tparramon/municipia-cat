@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08905"
 titol: "Fitxer PDF Convocatòria Ple Ordiari Núm 3 (10.04.2026)"
 url: "https://www.lapalmadecervello.cat/media/repository/documents_oficials/Convocatories_Ple_2026/PLE_ORDINARI_NU%CC%81M_3_DEL_10-04-2026.pdf"
-data: "2026"
+data: "2026-04-10"
 pdf: "https://www.lapalmadecervello.cat/media/repository/documents_oficials/Convocatories_Ple_2026/PLE_ORDINARI_NU%CC%81M_3_DEL_10-04-2026.pdf"
 pagines: 1
 paraules: 417

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 51/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+51+LLIC+OBRES+MARIA+LLUISA+PUIG+05042023.pdf/3132ab28-4d5e-4275-86ae-701413a9bb35"
-data: "2023"
+data: "2023-04-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+51+LLIC+OBRES+MARIA+LLUISA+PUIG+05042023.pdf/3132ab28-4d5e-4275-86ae-701413a9bb35"
 pagines: 2
 paraules: 562

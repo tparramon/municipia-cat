@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2015/fb83fa7e-fc60-47b7-88d2-fdd44a57bc22/ACTA%20SESSIO%20EXTRAORDINARIA%2024-11-2015.docx"
-data: "2015"
+data: "2015-11-24"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2015/fb83fa7e-fc60-47b7-88d2-fdd44a57bc22/ACTA%20SESSIO%20EXTRAORDINARIA%2024-11-2015.docx"
 pagines: 1
 paraules: 505

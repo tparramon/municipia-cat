@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 70/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+70+LLIC+OBRES+AEROPORT+BOMBERS+21072025.pdf/829b7d4c-47c9-406e-941d-acf7108e6a1f"
-data: "2025"
+data: "2025-07-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+70+LLIC+OBRES+AEROPORT+BOMBERS+21072025.pdf/829b7d4c-47c9-406e-941d-acf7108e6a1f"
 pagines: 3
 paraules: 581

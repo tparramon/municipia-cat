@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 54/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+54+LLIC+OBRES+XAVIER+BULLICH+03052021.pdf/be1bce97-2aa5-4c7b-a509-44c0662d19d5"
-data: "2021"
+data: "2021-05-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+54+LLIC+OBRES+XAVIER+BULLICH+03052021.pdf/be1bce97-2aa5-4c7b-a509-44c0662d19d5"
 pagines: 2
 paraules: 571

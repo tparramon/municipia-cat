@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 115/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+115+LLIC+OBRES+CONXITA+RAMONEDA+13092021.pdf/f9a0a02a-bb3c-4896-a18d-f0d17c1c44f6"
-data: "2021"
+data: "2021-09-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+115+LLIC+OBRES+CONXITA+RAMONEDA+13092021.pdf/f9a0a02a-bb3c-4896-a18d-f0d17c1c44f6"
 pagines: 2
 paraules: 564

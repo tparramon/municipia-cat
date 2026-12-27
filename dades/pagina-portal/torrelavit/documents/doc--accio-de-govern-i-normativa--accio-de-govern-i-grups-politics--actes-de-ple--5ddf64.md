@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08287"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828770005/2021/667ef3b1-908d-43a1-862d-de6f0a3aa2e3/01-%20Acta%20PLE%2018-01-2021.pdf"
-data: "2021"
+data: "2021-01-18"
 pdf: "https://media.seu-e.cat/acteca/828770005/2021/667ef3b1-908d-43a1-862d-de6f0a3aa2e3/01-%20Acta%20PLE%2018-01-2021.pdf"
 pagines: 54
 paraules: 27646

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2020/b0cf1beb-aea3-43bb-9eff-e4c8c36b9f59/Acta%20del%20Ple%2026-06-2020_Firmadoc.pdf"
-data: "2020"
+data: "2020-06-26"
 pdf: "https://media.seu-e.cat/acteca/817860009/2020/b0cf1beb-aea3-43bb-9eff-e4c8c36b9f59/Acta%20del%20Ple%2026-06-2020_Firmadoc.pdf"
 pagines: 2
 paraules: 734

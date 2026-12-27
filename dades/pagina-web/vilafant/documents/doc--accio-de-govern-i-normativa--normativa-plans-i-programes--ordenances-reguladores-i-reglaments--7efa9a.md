@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17221"
 titol: "pdf 21.05.2020"
 url: "https://www.vilafant.cat/per-temes/educacio-i-lleure/documentacio-pagina-deducacio-i-lleure/recomanacions-dormitoris-menjador-i-lavabos-18052020.pdf"
-data: "2020"
+data: "2020-05-18"
 pdf: "https://www.vilafant.cat/per-temes/educacio-i-lleure/documentacio-pagina-deducacio-i-lleure/recomanacions-dormitoris-menjador-i-lavabos-18052020.pdf"
 pagines: 2
 paraules: 203

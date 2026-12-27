@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711940003/2023/a4fa65f5-01aa-47d0-81b1-ce2c72df02c9/ACTA%20PLE%20ORDINARI%2004042023.pdf"
-data: "2023"
+data: "2023-04-04"
 pdf: "https://media.seu-e.cat/acteca/1711940003/2023/a4fa65f5-01aa-47d0-81b1-ce2c72df02c9/ACTA%20PLE%20ORDINARI%2004042023.pdf"
 pagines: 79
 paraules: 28228

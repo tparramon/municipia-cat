@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2023/34cd1442-117d-4517-b5ed-8e4a1c7eedbc/ACTA%20DEL%20PLE%202023-0011%20[acta%2028092023].pdf"
-data: "2023"
+data: "2023-09-28"
 pdf: "https://media.seu-e.cat/acteca/816660009/2023/34cd1442-117d-4517-b5ed-8e4a1c7eedbc/ACTA%20DEL%20PLE%202023-0011%20[acta%2028092023].pdf"
 pagines: 105
 paraules: 44558

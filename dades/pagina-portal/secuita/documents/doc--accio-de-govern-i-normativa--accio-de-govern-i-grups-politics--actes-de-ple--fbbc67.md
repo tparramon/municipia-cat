@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314440003/2012/0cf0c51a-1fbf-43d7-9078-099a9cfd58de/09%20Ple%2029-10-2012.pdf"
-data: "2012"
+data: "2012-10-29"
 pdf: "https://media.seu-e.cat/acteca/4314440003/2012/0cf0c51a-1fbf-43d7-9078-099a9cfd58de/09%20Ple%2029-10-2012.pdf"
 pagines: 4
 paraules: 1684

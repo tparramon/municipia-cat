@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2012/69958b07-80fb-4fe5-aceb-c2bfc057ffab/Acta%20PO%2016-07-2012.pdf"
-data: "2012"
+data: "2012-07-16"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2012/69958b07-80fb-4fe5-aceb-c2bfc057ffab/Acta%20PO%2016-07-2012.pdf"
 pagines: 14
 paraules: 4661

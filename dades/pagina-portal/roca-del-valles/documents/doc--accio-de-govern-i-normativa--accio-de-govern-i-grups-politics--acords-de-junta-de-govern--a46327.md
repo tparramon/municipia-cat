@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-11: 19 de juny de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-06-19.pdf/41e70eec-a4f3-4182-93c8-7f145e1d9745"
-data: "2026"
+data: "2026-06-19"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-06-19.pdf/41e70eec-a4f3-4182-93c8-7f145e1d9745"
 pagines: 1
 paraules: 256

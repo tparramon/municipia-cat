@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 3/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+3+PAGAMENTS+GENER+17012025.pdf/1855eb0b-cc27-4459-a85b-6381c88de997"
-data: "2025"
+data: "2025-01-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+3+PAGAMENTS+GENER+17012025.pdf/1855eb0b-cc27-4459-a85b-6381c88de997"
 pagines: 3
 paraules: 627

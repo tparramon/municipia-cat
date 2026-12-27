@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2026/0d805689-a04c-4c06-a55d-ca67a18291cd/ACTA%20PLE%20EXTRA%20ANONI%2002112026.pdf"
-data: "2026"
+data: "2026-11-02"
 pdf: "https://media.seu-e.cat/acteca/814580001/2026/0d805689-a04c-4c06-a55d-ca67a18291cd/ACTA%20PLE%20EXTRA%20ANONI%2002112026.pdf"
 pagines: 34
 paraules: 3029

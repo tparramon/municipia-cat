@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2019/1707a407-f4a6-44d4-93c1-04151e6d9642/ACTA%20JG%202019-04-24.pdf"
-data: "2019"
+data: "2019-04-24"
 pdf: "https://media.seu-e.cat/acteca/826710007/2019/1707a407-f4a6-44d4-93c1-04151e6d9642/ACTA%20JG%202019-04-24.pdf"
 pagines: 24
 paraules: 11315

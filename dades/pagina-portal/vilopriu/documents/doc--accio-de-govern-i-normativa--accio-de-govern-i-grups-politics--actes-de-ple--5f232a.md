@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2018/0707f7dc-391f-47c3-b9b2-92007413a0dd/2%20Acta%2026-03-18.pdf"
-data: "2026-03-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2018/0707f7dc-391f-47c3-b9b2-92007413a0dd/2%20Acta%2026-03-18.pdf"
 pagines: 2
 paraules: 668

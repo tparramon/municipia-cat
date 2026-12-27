@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "Ordre del dia"
 url: "https://www.arenysdemunt.cat/media/repository/anys/2025/secretaria/12_Ple_EXT_25-11-2025.pdf"
-data: "2025"
+data: "2025-11-25"
 pdf: "https://www.arenysdemunt.cat/media/repository/anys/2025/secretaria/12_Ple_EXT_25-11-2025.pdf"
 pagines: 1
 paraules: 93

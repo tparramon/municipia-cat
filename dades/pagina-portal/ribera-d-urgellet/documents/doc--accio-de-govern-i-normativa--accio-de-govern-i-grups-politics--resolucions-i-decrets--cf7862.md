@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 142/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+142+SOL+BESTRETA+27092024.pdf/27ba1377-4c6d-433b-9738-85f50dc3001a"
-data: "2024"
+data: "2024-09-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+142+SOL+BESTRETA+27092024.pdf/27ba1377-4c6d-433b-9738-85f50dc3001a"
 pagines: 1
 paraules: 162

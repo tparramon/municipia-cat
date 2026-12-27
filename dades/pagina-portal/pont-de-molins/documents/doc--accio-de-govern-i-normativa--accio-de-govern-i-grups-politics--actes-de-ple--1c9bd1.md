@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2015/e1ee1ec0-44a2-46df-a037-2257a3cc6b94/Acta%2030-07-2015.pdf"
-data: "2015"
+data: "2015-07-30"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2015/e1ee1ec0-44a2-46df-a037-2257a3cc6b94/Acta%2030-07-2015.pdf"
 pagines: 9
 paraules: 3591

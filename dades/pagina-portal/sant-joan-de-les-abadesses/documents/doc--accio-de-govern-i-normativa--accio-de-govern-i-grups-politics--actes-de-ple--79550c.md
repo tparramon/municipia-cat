@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2011/cfb5df4b-e6c0-48a4-bf86-2f91ae43aa3f/ACTA%20PLE%20DE%2026-04-11.doc"
-data: "2026-04-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2011/cfb5df4b-e6c0-48a4-bf86-2f91ae43aa3f/ACTA%20PLE%20DE%2026-04-11.doc"
 pagines: 1
 paraules: 5929

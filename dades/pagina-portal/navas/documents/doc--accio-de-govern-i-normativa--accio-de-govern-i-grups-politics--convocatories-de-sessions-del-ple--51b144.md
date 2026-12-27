@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08141"
 titol: "Ple municipal ordinari 2023 nº1 (16/01/23)"
 url: "https://seu-e.cat/documents/28853/0/16-01-2023+ANUNCI+CONVOCAT%C3%92RIA.pdf/84ce26af-f87e-45b1-ad6f-d6ec805fe0fb"
-data: "2023"
+data: "2023-01-16"
 pdf: "https://seu-e.cat/documents/28853/0/16-01-2023+ANUNCI+CONVOCAT%C3%92RIA.pdf/84ce26af-f87e-45b1-ad6f-d6ec805fe0fb"
 pagines: 1
 paraules: 175

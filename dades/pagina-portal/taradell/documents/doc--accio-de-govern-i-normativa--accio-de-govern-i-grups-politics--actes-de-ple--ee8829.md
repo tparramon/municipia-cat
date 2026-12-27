@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2017/80343dee-d91c-4ad0-ab26-e1a9795248e4/Ple%2010%2002-10-2017%20urgent.pdf"
-data: "2017"
+data: "2017-10-02"
 pdf: "https://media.seu-e.cat/acteca/827850006/2017/80343dee-d91c-4ad0-ab26-e1a9795248e4/Ple%2010%2002-10-2017%20urgent.pdf"
 pagines: 3
 paraules: 803

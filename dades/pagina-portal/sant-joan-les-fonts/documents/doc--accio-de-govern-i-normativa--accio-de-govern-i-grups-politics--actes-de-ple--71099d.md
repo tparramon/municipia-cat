@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2025/947f38e5-9455-45f7-8499-2e45c8dfcc9f/ACTA_PLE_ORDINARI_16012025_SIGNADA.pdf"
-data: "2025"
+data: "2025-01-16"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2025/947f38e5-9455-45f7-8499-2e45c8dfcc9f/ACTA_PLE_ORDINARI_16012025_SIGNADA.pdf"
 pagines: 13
 paraules: 5231

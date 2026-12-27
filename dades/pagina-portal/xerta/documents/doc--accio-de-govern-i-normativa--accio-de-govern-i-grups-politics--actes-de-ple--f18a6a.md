@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2015/7b8bec96-bf2d-490f-8011-54149307fc7c/16.%20ACTA%20PLE%20ORDINARI%2004-09-15.pdf"
-data: "2004-09-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2015/7b8bec96-bf2d-490f-8011-54149307fc7c/16.%20ACTA%20PLE%20ORDINARI%2004-09-15.pdf"
 pagines: 4
 paraules: 1957

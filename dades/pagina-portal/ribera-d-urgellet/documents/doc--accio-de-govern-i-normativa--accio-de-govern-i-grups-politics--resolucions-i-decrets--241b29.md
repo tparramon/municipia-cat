@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 39/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+39+LLIC+OBRES+RICARD+SALVAT+18032021.pdf/b14319e2-15e5-4425-b651-25f41a90005c"
-data: "2021"
+data: "2021-03-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+39+LLIC+OBRES+RICARD+SALVAT+18032021.pdf/b14319e2-15e5-4425-b651-25f41a90005c"
 pagines: 2
 paraules: 568

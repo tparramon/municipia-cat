@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Convocatòria del Ple del dia 5 de febrer de 2024"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/01_2024_05022024/DEC_CONVOCATORIA_PLE_ORDINARI_05022024_29012024.pdf"
-data: "2024"
+data: "2024-02-05"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/01_2024_05022024/DEC_CONVOCATORIA_PLE_ORDINARI_05022024_29012024.pdf"
 pagines: 1
 paraules: 417

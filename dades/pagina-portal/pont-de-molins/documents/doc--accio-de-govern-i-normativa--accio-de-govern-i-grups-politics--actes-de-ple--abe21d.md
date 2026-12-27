@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2019/b0ee3b63-6bbf-4252-bd45-95069ddf1637/ACTA%20PE%2022112019.pdf"
-data: "2019"
+data: "2019-11-22"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2019/b0ee3b63-6bbf-4252-bd45-95069ddf1637/ACTA%20PE%2022112019.pdf"
 pagines: 6
 paraules: 1996

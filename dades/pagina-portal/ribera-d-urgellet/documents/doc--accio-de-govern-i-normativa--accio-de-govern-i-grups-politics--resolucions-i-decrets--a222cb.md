@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 3/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+3+LLIC+OBRES+AMADEU+EROLES+12012026.pdf/497e11b0-bf5b-4f73-95a7-0b1c9c051cbd"
-data: "2026"
+data: "2026-01-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+3+LLIC+OBRES+AMADEU+EROLES+12012026.pdf/497e11b0-bf5b-4f73-95a7-0b1c9c051cbd"
 pagines: 12
 paraules: 2100

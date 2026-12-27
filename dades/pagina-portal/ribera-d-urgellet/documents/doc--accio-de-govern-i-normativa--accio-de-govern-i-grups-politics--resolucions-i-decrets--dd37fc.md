@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 45/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+45+SARA+MARTI+02052022.pdf/b8946783-3220-43eb-8bf1-0f17e71f0406"
-data: "2022"
+data: "2022-05-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+45+SARA+MARTI+02052022.pdf/b8946783-3220-43eb-8bf1-0f17e71f0406"
 pagines: 1
 paraules: 201

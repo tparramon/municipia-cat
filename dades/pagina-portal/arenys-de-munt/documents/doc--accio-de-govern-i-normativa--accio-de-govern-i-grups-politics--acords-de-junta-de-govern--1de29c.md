@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08007"
 titol: "Junta de Govern de 11 de gener de 2016"
 url: "https://seu-e.cat/documents/2474803/3390323/ACORDS+JUNTA+DE+GOVERN+11012016.pdf/43ba8863-ff7a-4980-a2e8-a4a3a0340426"
-data: "2016"
+data: "2016-01-11"
 pdf: "https://seu-e.cat/documents/2474803/3390323/ACORDS+JUNTA+DE+GOVERN+11012016.pdf/43ba8863-ff7a-4980-a2e8-a4a3a0340426"
 pagines: 10
 paraules: 5845

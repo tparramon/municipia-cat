@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2019/04ab202a-79e0-4d4a-ab0f-a09f66469e81/1032%200012%202019%20ACTA%20PLE%20ORDINARI%2012_19122019.pdf"
-data: "2019"
+data: "2019-12-19"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2019/04ab202a-79e0-4d4a-ab0f-a09f66469e81/1032%200012%202019%20ACTA%20PLE%20ORDINARI%2012_19122019.pdf"
 pagines: 15
 paraules: 6161

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2021/b9a63d55-9158-4b74-8057-29ad2407eec5/ACTA%20PLE%20ORD%2030112021.pdf"
-data: "2021"
+data: "2021-11-30"
 pdf: "https://media.seu-e.cat/acteca/814580001/2021/b9a63d55-9158-4b74-8057-29ad2407eec5/ACTA%20PLE%20ORD%2030112021.pdf"
 pagines: 70
 paraules: 35845

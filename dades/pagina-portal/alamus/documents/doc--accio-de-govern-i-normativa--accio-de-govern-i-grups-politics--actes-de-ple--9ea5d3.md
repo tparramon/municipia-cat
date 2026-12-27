@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500450006/2011/6d553f4b-3247-425d-873a-61ec7ad85e2f/acta%2027-01-11%20ex.doc"
-data: "2027-01-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/2500450006/2011/6d553f4b-3247-425d-873a-61ec7ad85e2f/acta%2027-01-11%20ex.doc"
 pagines: 1
 paraules: 1044

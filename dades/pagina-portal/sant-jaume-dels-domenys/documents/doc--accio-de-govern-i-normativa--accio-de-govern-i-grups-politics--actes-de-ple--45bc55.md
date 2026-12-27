@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2019/53df945d-d95c-4609-8c69-6c25824b0df6/ACTA%20DEL%20PLE%20EXTRAORDINARI%2025-02-2019.pdf"
-data: "2019"
+data: "2019-02-25"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2019/53df945d-d95c-4609-8c69-6c25824b0df6/ACTA%20DEL%20PLE%20EXTRAORDINARI%2025-02-2019.pdf"
 pagines: 4
 paraules: 1937

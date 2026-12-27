@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500770005/2011/7360b452-d3f8-4bd6-ab49-0c93889b7de8/acta_09122011.pdf"
-data: "2011"
+data: "2011-12-09"
 pdf: "https://media.seu-e.cat/acteca/2500770005/2011/7360b452-d3f8-4bd6-ab49-0c93889b7de8/acta_09122011.pdf"
 pagines: 7
 paraules: 1798

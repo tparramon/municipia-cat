@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2021/dbaa3415-2142-48b5-988c-89b84f740ffb/ACTA_PLE%20ORDINARI%2004_2021%2018062021.pdf"
-data: "2021"
+data: "2021-06-18"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2021/dbaa3415-2142-48b5-988c-89b84f740ffb/ACTA_PLE%20ORDINARI%2004_2021%2018062021.pdf"
 pagines: 19
 paraules: 9989

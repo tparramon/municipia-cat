@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2014/18feb8de-34a8-4208-8c2a-b95065eb486e/Ple%20extraordinari%202-10-2014.doc"
-data: "2014"
+data: "2014-10-02"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2014/18feb8de-34a8-4208-8c2a-b95065eb486e/Ple%20extraordinari%202-10-2014.doc"
 pagines: 1
 paraules: 990

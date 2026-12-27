@@ -6,7 +6,7 @@ seccio: "participacio/processos-participatius-en-tramit"
 municipi: "17223"
 titol: "Certificat aprovació PLE 19.12.2025 (PDF)"
 url: "https://docs.hoobaweb.com/2063/cert-acord-pe19122025-aprov-pla-local-joventut-2025-2030.pdf"
-data: "2025"
+data: "2025-12-19"
 pdf: "https://docs.hoobaweb.com/2063/cert-acord-pe19122025-aprov-pla-local-joventut-2025-2030.pdf"
 pagines: 2
 paraules: 830

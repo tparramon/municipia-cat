@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2021/bef8b4b6-9f72-402f-8540-3f7351c92ada/Acta%202%20ordinaria%20de%20%205-05-2021.pdf"
-data: "2021"
+data: "2021-05-05"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2021/bef8b4b6-9f72-402f-8540-3f7351c92ada/Acta%202%20ordinaria%20de%20%205-05-2021.pdf"
 pagines: 12
 paraules: 4554

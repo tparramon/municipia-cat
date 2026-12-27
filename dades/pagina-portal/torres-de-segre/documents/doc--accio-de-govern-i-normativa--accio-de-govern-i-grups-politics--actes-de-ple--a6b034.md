@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2013/a1e29b5c-91a6-468c-bd9c-6c7fea6ebed5/PLE%202013%2019%20EXTRAOR.%202013-02-23.pdf"
-data: "2013"
+data: "2013-02-23"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2013/a1e29b5c-91a6-468c-bd9c-6c7fea6ebed5/PLE%202013%2019%20EXTRAOR.%202013-02-23.pdf"
 pagines: 3
 paraules: 983

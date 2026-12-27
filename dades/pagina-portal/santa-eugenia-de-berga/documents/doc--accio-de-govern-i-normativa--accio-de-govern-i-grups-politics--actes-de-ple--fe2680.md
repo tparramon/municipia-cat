@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2021/9183ad4d-a9c6-4c91-946b-8a6f37759ad8/ACTA_PLE_2021_4_ORDINARI%2030%20SETEMBRE%202021_26122021_compressed.pdf"
-data: "2021"
+data: "2021-12-26"
 pdf: "https://media.seu-e.cat/acteca/824600000/2021/9183ad4d-a9c6-4c91-946b-8a6f37759ad8/ACTA_PLE_2021_4_ORDINARI%2030%20SETEMBRE%202021_26122021_compressed.pdf"
 pagines: 423
 paraules: 214791

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302900000/2023/4881d816-c588-46f0-bffd-e9536b586aa1/4-2023%20Acta%20Ple%20ordinari%20de%2018%20de%20maig%20de%202023.pdf"
-data: "2023"
+data: "2023-04-01"
 pdf: "https://media.seu-e.cat/acteca/4302900000/2023/4881d816-c588-46f0-bffd-e9536b586aa1/4-2023%20Acta%20Ple%20ordinari%20de%2018%20de%20maig%20de%202023.pdf"
 pagines: 22
 paraules: 7364

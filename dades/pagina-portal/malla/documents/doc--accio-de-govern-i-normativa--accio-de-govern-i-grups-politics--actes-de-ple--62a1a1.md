@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811150006/2010/e3180c9f-e658-491e-8fe8-e136b952f5c8/11-Acta%20PLE%20ORDINARI%2025-11-2010-APROVADA.doc"
-data: "2010"
+data: "2010-11-25"
 pdf: "https://media.seu-e.cat/acteca/811150006/2010/e3180c9f-e658-491e-8fe8-e136b952f5c8/11-Acta%20PLE%20ORDINARI%2025-11-2010-APROVADA.doc"
 pagines: 1
 paraules: 1395

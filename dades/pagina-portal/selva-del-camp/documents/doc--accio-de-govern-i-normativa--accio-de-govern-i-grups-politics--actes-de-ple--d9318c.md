@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2017/be13948f-8cae-4867-99ea-81a3e4006f98/Acta%20PLE%2024-10-2017_ok.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2017/be13948f-8cae-4867-99ea-81a3e4006f98/Acta%20PLE%2024-10-2017_ok.pdf"
 pagines: 90
 paraules: 32878

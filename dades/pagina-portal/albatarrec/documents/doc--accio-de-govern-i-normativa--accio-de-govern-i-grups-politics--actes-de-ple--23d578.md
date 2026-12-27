@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500770005/2017/b85fcaa5-719f-4c2d-b1b0-18660bf251c4/ACTA%20DEL%20PLE%202017-0004%20[ACTA%20PLE%2022-6-2017]-2.pdf"
-data: "2017"
+data: "2017-06-22"
 pdf: "https://media.seu-e.cat/acteca/2500770005/2017/b85fcaa5-719f-4c2d-b1b0-18660bf251c4/ACTA%20DEL%20PLE%202017-0004%20[ACTA%20PLE%2022-6-2017]-2.pdf"
 pagines: 4
 paraules: 742

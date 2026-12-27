@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2024/79e87707-22b2-478d-bb84-1478e0be14b1/ACTA_PLE_2024_7_Ple%20ordinari_21-06-2024.pdf"
-data: "2024"
+data: "2024-06-21"
 pdf: "https://media.seu-e.cat/acteca/817860009/2024/79e87707-22b2-478d-bb84-1478e0be14b1/ACTA_PLE_2024_7_Ple%20ordinari_21-06-2024.pdf"
 pagines: 65
 paraules: 19535

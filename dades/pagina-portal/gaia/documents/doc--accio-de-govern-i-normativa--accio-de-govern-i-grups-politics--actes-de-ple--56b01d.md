@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809020002/2018/7a94fbff-c6c4-4fb8-8a8e-717c4c904d49/Acta%20sessio%2016012018_firmada.pdf"
-data: "2018"
+data: "2018-01-16"
 pdf: "https://media.seu-e.cat/acteca/809020002/2018/7a94fbff-c6c4-4fb8-8a8e-717c4c904d49/Acta%20sessio%2016012018_firmada.pdf"
 pagines: 11
 paraules: 4369

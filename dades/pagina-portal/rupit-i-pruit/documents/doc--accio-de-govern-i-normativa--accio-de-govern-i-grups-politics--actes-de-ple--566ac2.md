@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2022/1c2c3b8c-e668-4ac3-96b9-586e2642ecc8/ACTA_PLE_2023_1_ORDINARI%20MES%20D%27OCTUBRE_25042023.PDF"
-data: "2022"
+data: "2023-04-25"
 pdf: "https://media.seu-e.cat/acteca/890190004/2022/1c2c3b8c-e668-4ac3-96b9-586e2642ecc8/ACTA_PLE_2023_1_ORDINARI%20MES%20D%27OCTUBRE_25042023.PDF"
 pagines: 22
 paraules: 7949

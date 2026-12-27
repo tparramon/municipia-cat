@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 151/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+151+APROV+BASES+29112022.pdf/43ee93a3-a4bb-4665-9122-41090a553947"
-data: "2022"
+data: "2022-11-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+151+APROV+BASES+29112022.pdf/43ee93a3-a4bb-4665-9122-41090a553947"
 pagines: 15
 paraules: 7660

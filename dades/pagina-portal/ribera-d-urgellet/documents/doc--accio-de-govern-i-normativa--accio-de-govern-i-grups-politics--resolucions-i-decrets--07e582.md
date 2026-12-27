@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 40/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+40+PLA+PRESSUPOSTARI+MIG+TERMINI+20032026.pdf/f5132d7a-a062-4058-90f2-52eea3019330"
-data: "2026"
+data: "2026-03-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+40+PLA+PRESSUPOSTARI+MIG+TERMINI+20032026.pdf/f5132d7a-a062-4058-90f2-52eea3019330"
 pagines: 4
 paraules: 1158

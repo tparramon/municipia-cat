@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Acta del Ple del dia 28 de gener de 2025"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2025/1_2025_28012025/ACTA_PLE_1_2025_ORDINARI_28012025.pdf"
-data: "2025"
+data: "2025-01-28"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2025/1_2025_28012025/ACTA_PLE_1_2025_ORDINARI_28012025.pdf"
 pagines: 5
 paraules: 2137

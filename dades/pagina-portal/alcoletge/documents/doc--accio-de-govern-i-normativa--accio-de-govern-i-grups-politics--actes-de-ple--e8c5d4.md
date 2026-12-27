@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501220002/2011/c9db4959-4be4-4b6b-b8d3-670640a60b10/actaoke31032011.exturg.bin.pdf"
-data: "2011"
+data: "2011-03-31"
 pdf: "https://media.seu-e.cat/acteca/2501220002/2011/c9db4959-4be4-4b6b-b8d3-670640a60b10/actaoke31032011.exturg.bin.pdf"
 pagines: 5
 paraules: 2914

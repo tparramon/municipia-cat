@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2023/0b592bc0-6482-4400-8601-2620acdc0047/07%20Ple%2023-06-2023%20-%20sorteig.pdf"
-data: "2023"
+data: "2023-06-23"
 pdf: "https://media.seu-e.cat/acteca/800760009/2023/0b592bc0-6482-4400-8601-2620acdc0047/07%20Ple%2023-06-2023%20-%20sorteig.pdf"
 pagines: 43
 paraules: 6686

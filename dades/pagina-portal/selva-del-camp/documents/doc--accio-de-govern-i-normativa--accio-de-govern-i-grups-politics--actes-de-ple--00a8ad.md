@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2024/c181d83a-f26d-46cc-b8b2-487d9d010ff5/5-ACTA_PLE-18-06-2024_ordinaria_signat.pdf"
-data: "2024"
+data: "2024-06-18"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2024/c181d83a-f26d-46cc-b8b2-487d9d010ff5/5-ACTA_PLE-18-06-2024_ordinaria_signat.pdf"
 pagines: 23
 paraules: 9168

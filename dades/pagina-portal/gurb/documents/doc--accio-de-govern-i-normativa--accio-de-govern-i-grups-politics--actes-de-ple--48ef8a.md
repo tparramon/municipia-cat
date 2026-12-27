@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2022/3a97852a-dbd0-43e5-8ca8-358eba4dcb4a/PLE%20ACTA%20DE%20FEBRER%202022-1-30.pdf"
-data: "2022"
+data: "2022-01-30"
 pdf: "https://media.seu-e.cat/acteca/810000000/2022/3a97852a-dbd0-43e5-8ca8-358eba4dcb4a/PLE%20ACTA%20DE%20FEBRER%202022-1-30.pdf"
 pagines: 30
 paraules: 12060

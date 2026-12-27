@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 144/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+144+ASSABENTAT+LES+FLORS+GRAMOS+05122023.pdf/3254dc75-1dd5-4a83-a03a-e561eef11d61"
-data: "2023"
+data: "2023-12-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+144+ASSABENTAT+LES+FLORS+GRAMOS+05122023.pdf/3254dc75-1dd5-4a83-a03a-e561eef11d61"
 pagines: 5
 paraules: 1157

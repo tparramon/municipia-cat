@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 106/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+106+APROVACIO+PSS+DIPOSIT+KARTING+PLA+01072024.pdf/675606cf-10f8-4f08-9c77-76a21a5218ba"
-data: "2024"
+data: "2024-07-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+106+APROVACIO+PSS+DIPOSIT+KARTING+PLA+01072024.pdf/675606cf-10f8-4f08-9c77-76a21a5218ba"
 pagines: 2
 paraules: 438

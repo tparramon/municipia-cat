@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513510007/2024/e7148991-4c7b-4d5e-9329-1a6cc6a572ed/20241224_Acta_Acta%20ple_ACTA%20PLE%2023-12-24.pdf"
-data: "2023-12-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/2513510007/2024/e7148991-4c7b-4d5e-9329-1a6cc6a572ed/20241224_Acta_Acta%20ple_ACTA%20PLE%2023-12-24.pdf"
 pagines: 18
 paraules: 9185

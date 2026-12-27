@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17019"
 titol: "Estat d'execució 4t trimestre 2021"
 url: "https://www.seu-e.cat/documents/27723/12439929/estejefresgasing-1-1-21+a+31-12-2021/37ad8ae7-9875-454c-94df-adec7e3e5d8e"
-data: "2021"
+data: "2021-12-31"
 pdf: "https://www.seu-e.cat/documents/27723/12439929/estejefresgasing-1-1-21+a+31-12-2021/37ad8ae7-9875-454c-94df-adec7e3e5d8e"
 pagines: 1
 paraules: 557

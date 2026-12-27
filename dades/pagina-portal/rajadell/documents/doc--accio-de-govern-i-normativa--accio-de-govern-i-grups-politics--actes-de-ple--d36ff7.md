@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2022/ea65e625-7a08-4792-a680-7c7dfa3996ba/ACTA_PLE_2022_1_ordin%e0ria%2016-03-2022_sig.pdf"
-data: "2022"
+data: "2022-03-16"
 pdf: "https://media.seu-e.cat/acteca/817860009/2022/ea65e625-7a08-4792-a680-7c7dfa3996ba/ACTA_PLE_2022_1_ordin%e0ria%2016-03-2022_sig.pdf"
 pagines: 12
 paraules: 3842

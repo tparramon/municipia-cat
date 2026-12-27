@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2025/8de368e9-b703-4038-b83e-4a525f4941d3/ACTA%20PLE%20NUM.%203%20DE%2017-07-2025.pdf"
-data: "2025"
+data: "2025-07-17"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2025/8de368e9-b703-4038-b83e-4a525f4941d3/ACTA%20PLE%20NUM.%203%20DE%2017-07-2025.pdf"
 pagines: 10
 paraules: 2202

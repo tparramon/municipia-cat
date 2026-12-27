@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507720002/2017/202eedc0-d4e6-436c-8020-ba589eaa5908/ACTA%20SESSI%d3%202-6-2017.pdf"
-data: "2017"
+data: "2017-06-02"
 pdf: "https://media.seu-e.cat/acteca/2507720002/2017/202eedc0-d4e6-436c-8020-ba589eaa5908/ACTA%20SESSI%d3%202-6-2017.pdf"
 pagines: 42
 paraules: 13737

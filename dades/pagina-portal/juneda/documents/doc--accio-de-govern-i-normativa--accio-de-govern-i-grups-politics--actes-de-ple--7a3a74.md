@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2020/89836e47-eaab-4790-a6cc-f3f87e31030f/ActaPle%2026-11-2020.doc"
-data: "2020"
+data: "2020-11-26"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2020/89836e47-eaab-4790-a6cc-f3f87e31030f/ActaPle%2026-11-2020.doc"
 pagines: 1
 paraules: 16508

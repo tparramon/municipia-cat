@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08204"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820420002/2010/2e7d896d-4277-4e5a-af78-398cc6da02c4/ACTA%20DE%20LA%20SESSI%d3%20PLEN%c0RIA%20EXTRAORDIN%c0RIA%202-11-2010%20NOMENAMENT%20ALCALDE.doc"
-data: "2010"
+data: "2010-11-02"
 pdf: "https://media.seu-e.cat/acteca/820420002/2010/2e7d896d-4277-4e5a-af78-398cc6da02c4/ACTA%20DE%20LA%20SESSI%d3%20PLEN%c0RIA%20EXTRAORDIN%c0RIA%202-11-2010%20NOMENAMENT%20ALCALDE.doc"
 pagines: 1
 paraules: 1021

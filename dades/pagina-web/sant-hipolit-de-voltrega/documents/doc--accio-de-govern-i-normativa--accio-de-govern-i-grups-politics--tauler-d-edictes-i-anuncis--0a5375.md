@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08215"
 titol: "ANUNCI llista provisional d'admesos/es i exclosos/es per participar en el procés d'una borsa de treball per cobrir absències del personal administratiu"
 url: "https://www.santhipolitdevoltrega.cat/media/repository/ajuntament/convocatories-de-personal/2026/ANUNCI_LLISTA_PROVISONAL_ADMESOS_I_EXCLOSOS_PROCES_SELECCIO_BORSA_DE_TREBALL_DE_PERSONAL_ADMINISTRATIU_30032026.PDF"
-data: "2026"
+data: "2026-03-30"
 pdf: "https://www.santhipolitdevoltrega.cat/media/repository/ajuntament/convocatories-de-personal/2026/ANUNCI_LLISTA_PROVISONAL_ADMESOS_I_EXCLOSOS_PROCES_SELECCIO_BORSA_DE_TREBALL_DE_PERSONAL_ADMINISTRATIU_30032026.PDF"
 pagines: 3
 paraules: 620

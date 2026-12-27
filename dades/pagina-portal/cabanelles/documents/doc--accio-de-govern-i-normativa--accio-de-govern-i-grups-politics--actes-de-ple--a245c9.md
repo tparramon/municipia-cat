@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2019/315bc452-fd47-4785-b153-4932dc3ff4c3/ACTA_PLE%207.2019%2012062019%20EXTRAORDINARI%2009072019.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2019/315bc452-fd47-4785-b153-4932dc3ff4c3/ACTA_PLE%207.2019%2012062019%20EXTRAORDINARI%2009072019.pdf"
 pagines: 1
 paraules: 72

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Convocatòria Ple 2 de novembre de 2026"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2026/ODPE-02112026.pdf"
-data: "2026"
+data: "2026-11-02"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2026/ODPE-02112026.pdf"
 pagines: 1
 paraules: 145

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Convocatòria del ple ordinari del dia 8 de novembre de 2022"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_06/CONVOC_PLE_ORDINARI_08112022_03112022.pdf"
-data: "2022"
+data: "2022-11-08"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_06/CONVOC_PLE_ORDINARI_08112022_03112022.pdf"
 pagines: 1
 paraules: 327

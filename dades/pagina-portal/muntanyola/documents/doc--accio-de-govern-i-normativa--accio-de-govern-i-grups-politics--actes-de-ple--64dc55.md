@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08129"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812900000/2025/9789066e-1833-4d63-a83e-89a6e558a263/04%20Acta%20Ple%20ordinari%2015-07-25.pdf"
-data: "2015-07-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/812900000/2025/9789066e-1833-4d63-a83e-89a6e558a263/04%20Acta%20Ple%20ordinari%2015-07-25.pdf"
 pagines: 6
 paraules: 2749

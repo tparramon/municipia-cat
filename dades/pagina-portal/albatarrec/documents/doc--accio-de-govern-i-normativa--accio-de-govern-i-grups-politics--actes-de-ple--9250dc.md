@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500770005/2011/358b7849-7a0e-432a-a700-d161d93ff07e/acta_23092011.pdf"
-data: "2011"
+data: "2011-09-23"
 pdf: "https://media.seu-e.cat/acteca/2500770005/2011/358b7849-7a0e-432a-a700-d161d93ff07e/acta_23092011.pdf"
 pagines: 6
 paraules: 1930

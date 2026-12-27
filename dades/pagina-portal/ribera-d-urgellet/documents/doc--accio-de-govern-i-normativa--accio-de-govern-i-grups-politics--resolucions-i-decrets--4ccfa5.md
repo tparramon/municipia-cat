@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 18/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+18+LLIC+OBRES+JORDI+JULI%C3%80+05022024.pdf/3d7c2ed0-87c9-4e7a-ad10-528423316ae6"
-data: "2024"
+data: "2024-02-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+18+LLIC+OBRES+JORDI+JULI%C3%80+05022024.pdf/3d7c2ed0-87c9-4e7a-ad10-528423316ae6"
 pagines: 5
 paraules: 1408

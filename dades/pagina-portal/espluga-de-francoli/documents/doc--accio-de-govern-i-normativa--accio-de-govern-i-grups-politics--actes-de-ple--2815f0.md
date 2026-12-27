@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2016/83398a73-596a-44ed-aeda-8a0d25ac8efd/Esborrany%20Acta%20del%20Ple%202-2016%20de%2025-02-2016.pdf"
-data: "2016"
+data: "2016-02-25"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2016/83398a73-596a-44ed-aeda-8a0d25ac8efd/Esborrany%20Acta%20del%20Ple%202-2016%20de%2025-02-2016.pdf"
 pagines: 14
 paraules: 6284

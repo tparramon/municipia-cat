@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08152"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/815210007/2026/4121070b-5b98-4378-b1a4-f7039cf582a5/ACTA%20PLE%20EXT%2029072026_2026_13.pdf"
-data: "2026"
+data: "2026-07-29"
 pdf: "https://media.seu-e.cat/acteca/815210007/2026/4121070b-5b98-4378-b1a4-f7039cf582a5/ACTA%20PLE%20EXT%2029072026_2026_13.pdf"
 pagines: 6
 paraules: 2583

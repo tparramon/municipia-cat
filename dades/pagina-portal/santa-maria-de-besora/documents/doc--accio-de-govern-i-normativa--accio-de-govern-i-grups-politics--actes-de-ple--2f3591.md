@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2026/d501281c-6977-4786-b385-322d379b174b/ACTA%20Ple%20%2004-11-2026.pdf"
-data: "2026"
+data: "2026-11-04"
 pdf: "https://media.seu-e.cat/acteca/825360009/2026/d501281c-6977-4786-b385-322d379b174b/ACTA%20Ple%20%2004-11-2026.pdf"
 pagines: 2
 paraules: 537

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315670005/2024/b00355a3-d4eb-48e0-a78e-021220720769/202404_ActaPM14052024.pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://media.seu-e.cat/acteca/4315670005/2024/b00355a3-d4eb-48e0-a78e-021220720769/202404_ActaPM14052024.pdf"
 pagines: 57
 paraules: 27815

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2021/3687e586-49d8-4e8a-aca2-a0149d251a61/1.%20Acta%20PE%20urgent%2020-01-2021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/803120002/2021/3687e586-49d8-4e8a-aca2-a0149d251a61/1.%20Acta%20PE%20urgent%2020-01-2021.pdf"
 pagines: 4
 paraules: 1253

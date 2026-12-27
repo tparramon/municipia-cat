@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2019/4ab0a585-1ff2-4506-a936-1f2068c68a62/ACTA%20NU.%207-2019%20E%2012-07-19%20EXTRACTE.pdf"
-data: "2012-07-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2019/4ab0a585-1ff2-4506-a936-1f2068c68a62/ACTA%20NU.%207-2019%20E%2012-07-19%20EXTRACTE.pdf"
 pagines: 7
 paraules: 1500

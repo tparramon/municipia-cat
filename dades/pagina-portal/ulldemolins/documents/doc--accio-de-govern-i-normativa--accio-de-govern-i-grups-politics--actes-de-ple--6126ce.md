@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2021/40cbbb3d-7c0c-443d-9347-a5f954cecbbf/2-Ple%20extraordinari%20i%20urgent%20mesa%20electoral%2025-01-2021.pdf"
-data: "2021"
+data: "2021-01-25"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2021/40cbbb3d-7c0c-443d-9347-a5f954cecbbf/2-Ple%20extraordinari%20i%20urgent%20mesa%20electoral%2025-01-2021.pdf"
 pagines: 5
 paraules: 1613

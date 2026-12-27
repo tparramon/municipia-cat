@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17209"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720950006/2012/570707a2-8473-48a7-9cfd-3d1046e9386c/PE%2013-04-12%20mati%20DEF.doc"
-data: "2013-04-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/1720950006/2012/570707a2-8473-48a7-9cfd-3d1046e9386c/PE%2013-04-12%20mati%20DEF.doc"
 pagines: 1
 paraules: 317

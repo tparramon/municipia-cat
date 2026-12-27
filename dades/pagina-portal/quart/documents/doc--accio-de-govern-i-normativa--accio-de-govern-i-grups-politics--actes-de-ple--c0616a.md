@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17142"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714260009/2012/5bc92e0b-5972-4097-9725-b24257e32a1c/00%20Acta%20ple%20extraordinari%2020122012.doc"
-data: "2012"
+data: "2012-12-20"
 pdf: "https://media.seu-e.cat/acteca/1714260009/2012/5bc92e0b-5972-4097-9725-b24257e32a1c/00%20Acta%20ple%20extraordinari%2020122012.doc"
 pagines: 1
 paraules: 11652

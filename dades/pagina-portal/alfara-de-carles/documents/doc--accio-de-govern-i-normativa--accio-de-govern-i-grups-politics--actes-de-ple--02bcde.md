@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2014/a2b5f7bd-cf50-4ac1-9a7a-0c7753929bd2/acta%20extraordinaria%2027-10-2014.pdf"
-data: "2014"
+data: "2014-10-27"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2014/a2b5f7bd-cf50-4ac1-9a7a-0c7753929bd2/acta%20extraordinaria%2027-10-2014.pdf"
 pagines: 19
 paraules: 6265

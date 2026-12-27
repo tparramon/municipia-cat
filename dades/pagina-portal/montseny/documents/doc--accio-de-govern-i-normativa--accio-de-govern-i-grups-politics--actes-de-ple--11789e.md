@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2020/913b25d7-fc88-4414-9fb5-06e1cfcff5dc/Acta%20Ple%2021122020.pdf"
-data: "2020"
+data: "2020-12-21"
 pdf: "https://media.seu-e.cat/acteca/813790004/2020/913b25d7-fc88-4414-9fb5-06e1cfcff5dc/Acta%20Ple%2021122020.pdf"
 pagines: 17
 paraules: 1041

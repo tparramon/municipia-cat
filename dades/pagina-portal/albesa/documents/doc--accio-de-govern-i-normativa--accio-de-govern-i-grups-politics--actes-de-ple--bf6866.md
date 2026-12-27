@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2025/bae94185-19b0-4622-9648-4226afe7e73f/Acta%20Ple%20Extr%2014082025.pdf"
-data: "2025"
+data: "2025-08-14"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2025/bae94185-19b0-4622-9648-4226afe7e73f/Acta%20Ple%20Extr%2014082025.pdf"
 pagines: 38
 paraules: 15083

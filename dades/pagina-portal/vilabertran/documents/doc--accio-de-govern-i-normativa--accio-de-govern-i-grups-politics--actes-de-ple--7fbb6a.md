@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2021/b1de6bc6-c2d9-48ac-8c71-1348c124d21f/ACTA%20PLE%204%20DEL%2008042021.pdf"
-data: "2021"
+data: "2021-04-08"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2021/b1de6bc6-c2d9-48ac-8c71-1348c124d21f/ACTA%20PLE%204%20DEL%2008042021.pdf"
 pagines: 15
 paraules: 5887

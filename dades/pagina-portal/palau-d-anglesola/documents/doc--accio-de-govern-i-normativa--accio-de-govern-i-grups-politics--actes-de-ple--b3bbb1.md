@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2024/3218c690-866b-440c-9ff8-68cf32e0b19c/3.Acta%20ple%20extraordinari%2017-4-2024.pdf"
-data: "2024"
+data: "2024-04-17"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2024/3218c690-866b-440c-9ff8-68cf32e0b19c/3.Acta%20ple%20extraordinari%2017-4-2024.pdf"
 pagines: 25
 paraules: 8550

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2020/5bc0c130-8e5d-4187-be26-612881fe14df/Acta%20del%20Ple%208-2020%20de%2001-10-2020.pdf"
-data: "2020"
+data: "2020-10-01"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2020/5bc0c130-8e5d-4187-be26-612881fe14df/Acta%20del%20Ple%208-2020%20de%2001-10-2020.pdf"
 pagines: 8
 paraules: 2743

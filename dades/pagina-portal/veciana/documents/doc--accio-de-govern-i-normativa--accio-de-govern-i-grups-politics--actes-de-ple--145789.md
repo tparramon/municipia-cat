@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08297"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829750006/2014/c82fb9ae-c742-4cc4-801a-f15a9798e536/acta%20ple%20extraordinari%20del%2019-02-14.doc"
-data: "2019-02-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/829750006/2014/c82fb9ae-c742-4cc4-801a-f15a9798e536/acta%20ple%20extraordinari%20del%2019-02-14.doc"
 pagines: 1
 paraules: 5411

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25016"
 titol: "Aprovació definitiva mapa de capacitat acústica BOP 129 19.07.2013"
 url: "https://www.alguaire.cat/ajuntament/reglaments-i-normatives/reglaments/aprovacio-definitiva-mapa-de-capacitat-acustica-del-municipi-d2019alguaire-bop-129-19-07-2013.pdf"
-data: "2013"
+data: "2013-07-19"
 pdf: "https://www.alguaire.cat/ajuntament/reglaments-i-normatives/reglaments/aprovacio-definitiva-mapa-de-capacitat-acustica-del-municipi-d2019alguaire-bop-129-19-07-2013.pdf"
 pagines: 9
 paraules: 3888

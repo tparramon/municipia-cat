@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2021/60b50504-18b9-4c30-b5ea-9ba73faa5e6f/ACTA%20PLE%20ORDINARI%2029032021.pdf"
-data: "2021"
+data: "2021-03-29"
 pdf: "https://media.seu-e.cat/acteca/823310007/2021/60b50504-18b9-4c30-b5ea-9ba73faa5e6f/ACTA%20PLE%20ORDINARI%2029032021.pdf"
 pagines: 23
 paraules: 1284

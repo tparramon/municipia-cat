@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08189"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818970005/2024/88ed8a6a-91fa-4821-a06b-ddc9a8ed412a/Acta%20ple%20%2006-24,%20de%2015-05-24%20membres%20mesa%20eleccions%20EUROPA.pdf"
-data: "2015-05-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/818970005/2024/88ed8a6a-91fa-4821-a06b-ddc9a8ed412a/Acta%20ple%20%2006-24,%20de%2015-05-24%20membres%20mesa%20eleccions%20EUROPA.pdf"
 pagines: 2
 paraules: 635

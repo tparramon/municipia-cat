@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08203"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820370005/2014/0dc7e66f-89b7-4e13-85d8-da7b67fcd261/02.%20Acta%20del%20Ple%20extraordinari%20del%2027-02-2014..doc"
-data: "2014"
+data: "2014-02-27"
 pdf: "https://media.seu-e.cat/acteca/820370005/2014/0dc7e66f-89b7-4e13-85d8-da7b67fcd261/02.%20Acta%20del%20Ple%20extraordinari%20del%2027-02-2014..doc"
 pagines: 1
 paraules: 1751

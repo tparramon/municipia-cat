@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 57/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+57+LLIC+OBRES+NURIA+FICAPAL+10052021.pdf/1095de4b-2041-4701-8c7e-ccbab6175f43"
-data: "2021"
+data: "2021-05-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+57+LLIC+OBRES+NURIA+FICAPAL+10052021.pdf/1095de4b-2041-4701-8c7e-ccbab6175f43"
 pagines: 2
 paraules: 558

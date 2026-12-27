@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 107/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+107+LLIC+OBRES+MATILDE+MASANA+18092023.pdf/b6a05caa-353a-4683-ae5a-932183d326ab"
-data: "2023"
+data: "2023-09-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+107+LLIC+OBRES+MATILDE+MASANA+18092023.pdf/b6a05caa-353a-4683-ae5a-932183d326ab"
 pagines: 2
 paraules: 560

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta Ple ordinari del 22 de juliol de 2025"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2025/ACTA_PLE_22072025_SIGNADA.pdf"
-data: "2025"
+data: "2025-07-22"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2025/ACTA_PLE_22072025_SIGNADA.pdf"
 pagines: 46
 paraules: 24530

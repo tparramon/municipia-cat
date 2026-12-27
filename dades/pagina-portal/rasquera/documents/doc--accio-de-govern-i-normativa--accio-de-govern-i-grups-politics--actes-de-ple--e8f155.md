@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43121"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312120002/2011/b4bedf53-d239-4a1b-8f76-3c20c3d73c8f/ACTA%20SESSI%d3%20EXT.%20PLE%20ORGANITZACI%d3%20de%2028-06-2011.pdf"
-data: "2011"
+data: "2011-06-28"
 pdf: "https://media.seu-e.cat/acteca/4312120002/2011/b4bedf53-d239-4a1b-8f76-3c20c3d73c8f/ACTA%20SESSI%d3%20EXT.%20PLE%20ORGANITZACI%d3%20de%2028-06-2011.pdf"
 pagines: 12
 paraules: 4209

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2015/31c3f902-8d2e-4029-bba1-75243f005fba/ACTA%20DE%20LA%20SESSI%d3%20DE%20CONSTITUCI%d3%2013062015.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2015/31c3f902-8d2e-4029-bba1-75243f005fba/ACTA%20DE%20LA%20SESSI%d3%20DE%20CONSTITUCI%d3%2013062015.pdf"
 pagines: 4
 paraules: 1436

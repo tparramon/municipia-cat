@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acta 21"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2025/Acta_JGL_no21_30-10-2025.pdf"
-data: "2025"
+data: "2025-10-30"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2025/Acta_JGL_no21_30-10-2025.pdf"
 pagines: 22
 paraules: 6599

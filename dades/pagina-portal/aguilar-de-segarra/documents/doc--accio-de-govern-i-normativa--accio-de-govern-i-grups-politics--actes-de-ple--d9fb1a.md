@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2023/4c65d3e0-c9e4-4e78-92dd-5f1aa7a57644/ACTA_PLE_2023_8_DE%20CONSTITUCI%d3%20DE%20L%20AJUNTAMENT%20I%20ELECCI%d3%20D%20ALCALDE_27062023.pdf"
-data: "2023"
+data: "2023-06-27"
 pdf: "https://media.seu-e.cat/acteca/800230008/2023/4c65d3e0-c9e4-4e78-92dd-5f1aa7a57644/ACTA_PLE_2023_8_DE%20CONSTITUCI%d3%20DE%20L%20AJUNTAMENT%20I%20ELECCI%d3%20D%20ALCALDE_27062023.pdf"
 pagines: 8
 paraules: 2134

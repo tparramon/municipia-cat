@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2012/dac3250e-6db3-40cd-969e-d125a202d370/ok-acta%20PLE%2029-3-2012-N.pdf"
-data: "2012"
+data: "2012-03-29"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2012/dac3250e-6db3-40cd-969e-d125a202d370/ok-acta%20PLE%2029-3-2012-N.pdf"
 pagines: 41
 paraules: 17300

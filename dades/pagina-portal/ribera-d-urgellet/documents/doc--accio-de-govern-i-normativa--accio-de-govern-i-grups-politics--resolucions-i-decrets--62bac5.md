@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 24/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+24+LLIC+OBRES+JOAN+GRAELL+12032025.pdf/62b0d54b-bf1d-4d03-b35b-33202e683ce8"
-data: "2025"
+data: "2025-03-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+24+LLIC+OBRES+JOAN+GRAELL+12032025.pdf/62b0d54b-bf1d-4d03-b35b-33202e683ce8"
 pagines: 4
 paraules: 1022

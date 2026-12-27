@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2016/90131b81-b724-418d-a020-bccff407f31a/ACTA%2013-9-2016.pdf"
-data: "2016"
+data: "2016-09-13"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2016/90131b81-b724-418d-a020-bccff407f31a/ACTA%2013-9-2016.pdf"
 pagines: 9
 paraules: 3673

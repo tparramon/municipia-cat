@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 98/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+98+ASSABENTAT+MASOVERIA+ROCAMARTI+08102025.pdf/2e6485db-eff3-47f2-87b9-fdc02db5388f"
-data: "2025"
+data: "2025-10-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+98+ASSABENTAT+MASOVERIA+ROCAMARTI+08102025.pdf/2e6485db-eff3-47f2-87b9-fdc02db5388f"
 pagines: 2
 paraules: 468

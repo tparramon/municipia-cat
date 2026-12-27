@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2016/4a16cfd9-0f45-47af-a0c0-619ea40a1170/acta%20ple%2020-05-2016%20%20per%20notificar%20-%20copia.docx"
-data: "2016"
+data: "2016-05-20"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2016/4a16cfd9-0f45-47af-a0c0-619ea40a1170/acta%20ple%2020-05-2016%20%20per%20notificar%20-%20copia.docx"
 pagines: 1
 paraules: 2719

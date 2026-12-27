@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 165/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+165+LLIC+OBRES+JORDI+VALLE+18112024.pdf/7382a807-821b-4a94-98a3-012941b642da"
-data: "2024"
+data: "2024-11-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+165+LLIC+OBRES+JORDI+VALLE+18112024.pdf/7382a807-821b-4a94-98a3-012941b642da"
 pagines: 6
 paraules: 1274

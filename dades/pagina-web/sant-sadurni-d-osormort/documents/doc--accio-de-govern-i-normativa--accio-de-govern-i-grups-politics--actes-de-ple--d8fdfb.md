@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Convocatòria del Ple del dia 3 d'agost de 2026"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/04-_2026/DEC_CONVOCATORIA_PLE_EXTRAORDINARI_03082026_27072026.pdf"
-data: "2026"
+data: "2026-08-03"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/04-_2026/DEC_CONVOCATORIA_PLE_EXTRAORDINARI_03082026_27072026.pdf"
 pagines: 1
 paraules: 371

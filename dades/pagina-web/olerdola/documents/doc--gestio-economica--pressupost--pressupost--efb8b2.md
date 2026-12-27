@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Modificació de pressupost 12/2025"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2025/decret-2025decr000466-modificacio-de-pressupost-12_2025-generacio-de-credits-23062025.pdf/view"
-data: "2025"
+data: "2025-06-23"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2025/decret-2025decr000466-modificacio-de-pressupost-12_2025-generacio-de-credits-23062025.pdf/view"
 pagines: 5
 paraules: 661

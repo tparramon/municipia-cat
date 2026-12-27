@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 114/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+114+LLIC+OBRES+JOSEP+MEYA+03102023.pdf/078f9d9a-b76c-4375-92ba-d30a48435d44"
-data: "2023"
+data: "2023-10-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+114+LLIC+OBRES+JOSEP+MEYA+03102023.pdf/078f9d9a-b76c-4375-92ba-d30a48435d44"
 pagines: 6
 paraules: 1470

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2015/f0fb521c-5465-413d-a8a0-598359969db6/3-2015%20ACTA%20PE%20%2028%20ABRIL.pdf"
-data: "2015"
+data: "2015-03-06"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2015/f0fb521c-5465-413d-a8a0-598359969db6/3-2015%20ACTA%20PE%20%2028%20ABRIL.pdf"
 pagines: 3
 paraules: 514

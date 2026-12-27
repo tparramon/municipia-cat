@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2016/82d659f8-dae4-474d-8099-4db9b6cc7f5c/ACTA%20PLE%20ORDINARI%2025-10-2016.doc"
-data: "2016"
+data: "2016-10-25"
 pdf: "https://media.seu-e.cat/acteca/820160009/2016/82d659f8-dae4-474d-8099-4db9b6cc7f5c/ACTA%20PLE%20ORDINARI%2025-10-2016.doc"
 pagines: 1
 paraules: 14744

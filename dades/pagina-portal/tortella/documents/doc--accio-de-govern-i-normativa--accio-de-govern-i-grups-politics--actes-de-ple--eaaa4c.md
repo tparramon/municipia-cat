@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17200"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720010007/2021/a11ede6f-7687-4ef4-a208-9b0a7db66617/acta%20ple%2027092021.pdf"
-data: "2021"
+data: "2021-09-27"
 pdf: "https://media.seu-e.cat/acteca/1720010007/2021/a11ede6f-7687-4ef4-a208-9b0a7db66617/acta%20ple%2027092021.pdf"
 pagines: 17
 paraules: 5683

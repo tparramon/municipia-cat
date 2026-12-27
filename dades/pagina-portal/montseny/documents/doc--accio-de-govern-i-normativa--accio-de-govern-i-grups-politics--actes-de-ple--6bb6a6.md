@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2017/66508fa4-f235-4b74-9b99-15c65e30e336/Acta%20Ple%2024-04-2017.pdf"
-data: "2017"
+data: "2017-04-24"
 pdf: "https://media.seu-e.cat/acteca/813790004/2017/66508fa4-f235-4b74-9b99-15c65e30e336/Acta%20Ple%2024-04-2017.pdf"
 pagines: 2
 paraules: 891

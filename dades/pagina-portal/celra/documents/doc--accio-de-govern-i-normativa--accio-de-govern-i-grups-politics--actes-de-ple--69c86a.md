@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17049"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704990004/2021/fdf016f5-e3e3-42b3-bcae-40b99db943ab/acta%20extraordinaria%2020-01-21.pdf"
-data: "2020-01-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/1704990004/2021/fdf016f5-e3e3-42b3-bcae-40b99db943ab/acta%20extraordinaria%2020-01-21.pdf"
 pagines: 4
 paraules: 252

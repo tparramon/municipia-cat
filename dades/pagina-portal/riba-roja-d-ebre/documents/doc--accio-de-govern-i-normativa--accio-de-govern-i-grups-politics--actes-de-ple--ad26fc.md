@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312510007/2024/3e0c9565-259e-475b-8a96-2e90d8d8150f/Acta%206%20Ple%20ordinari%2021-06-2024.pdf"
-data: "2024"
+data: "2024-06-21"
 pdf: "https://media.seu-e.cat/acteca/4312510007/2024/3e0c9565-259e-475b-8a96-2e90d8d8150f/Acta%206%20Ple%20ordinari%2021-06-2024.pdf"
 pagines: 71
 paraules: 29939

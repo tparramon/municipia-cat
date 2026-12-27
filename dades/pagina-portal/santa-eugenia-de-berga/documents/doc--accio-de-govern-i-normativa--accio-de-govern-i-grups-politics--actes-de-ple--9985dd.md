@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2025/2161c988-accb-4ae6-bdf5-cf20ef6a5c1d/ACTA_PLE_2025-8-EXTRAORDINARI%2013%20NOVEMBRE_13112025.PDF"
-data: "2025"
+data: "2025-11-13"
 pdf: "https://media.seu-e.cat/acteca/824600000/2025/2161c988-accb-4ae6-bdf5-cf20ef6a5c1d/ACTA_PLE_2025-8-EXTRAORDINARI%2013%20NOVEMBRE_13112025.PDF"
 pagines: 18
 paraules: 6625

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2014/35ac001c-40ea-4c0e-ba1d-d388c6cb4e0f/acta%20ordinaria%2025-9-2014.pdf"
-data: "2014"
+data: "2014-09-25"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2014/35ac001c-40ea-4c0e-ba1d-d388c6cb4e0f/acta%20ordinaria%2025-9-2014.pdf"
 pagines: 13
 paraules: 4807

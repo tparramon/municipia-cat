@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2025/b63d8627-d2e4-4d38-a1b3-2927d099ceec/4-ACTA_PLE_21-07-2025_extraordin%e0ria_signada.pdf"
-data: "2025"
+data: "2025-07-21"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2025/b63d8627-d2e4-4d38-a1b3-2927d099ceec/4-ACTA_PLE_21-07-2025_extraordin%e0ria_signada.pdf"
 pagines: 9
 paraules: 3282

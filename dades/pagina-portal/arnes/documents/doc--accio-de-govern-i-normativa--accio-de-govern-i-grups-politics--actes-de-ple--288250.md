@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301890004/2017/7e7007cf-fbd0-4718-b2c4-600fdb04d822/ACTA%20EXTRA%2010%2022-11-17%20DEF-1signat.pdf"
-data: "2022-11-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/4301890004/2017/7e7007cf-fbd0-4718-b2c4-600fdb04d822/ACTA%20EXTRA%2010%2022-11-17%20DEF-1signat.pdf"
 pagines: 11
 paraules: 4406

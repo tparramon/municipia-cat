@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2025/275ce461-f4d7-4bda-a926-bb5bfb4bc145/Acta%2023-01-25%20post.docx"
-data: "2023-01-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/803120002/2025/275ce461-f4d7-4bda-a926-bb5bfb4bc145/Acta%2023-01-25%20post.docx"
 pagines: 1
 paraules: 2399

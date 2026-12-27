@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "Ple 8 d'octubre de 2025 - Ordinari"
 url: "https://www.perafita.cat/media/repository/CONVOC_PLE_ORDINARI_8_D_OCTUBRE_29092025.PDF"
-data: "2025"
+data: "2025-09-29"
 pdf: "https://www.perafita.cat/media/repository/CONVOC_PLE_ORDINARI_8_D_OCTUBRE_29092025.PDF"
 pagines: 1
 paraules: 325

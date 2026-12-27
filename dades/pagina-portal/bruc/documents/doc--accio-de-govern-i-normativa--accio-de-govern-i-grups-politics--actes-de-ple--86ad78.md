@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2023/07c8c21d-dbc2-404b-a08e-67b26b92ad12/ACTA%20PLE%20EXTRAORDINARI%2017062023_s.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/802530008/2023/07c8c21d-dbc2-404b-a08e-67b26b92ad12/ACTA%20PLE%20EXTRAORDINARI%2017062023_s.pdf"
 pagines: 5
 paraules: 1140

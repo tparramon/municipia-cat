@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08193"
 titol: "Enllaç acta"
 url: "https://www.seu-e.cat/documents/3453157/15434927/12_ACTA_JGL_SE_14-06-2023/da90fb58-ec6d-41e0-aa6a-cb3b5327ba68"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://www.seu-e.cat/documents/3453157/15434927/12_ACTA_JGL_SE_14-06-2023/da90fb58-ec6d-41e0-aa6a-cb3b5327ba68"
 pagines: 1
 paraules: 266

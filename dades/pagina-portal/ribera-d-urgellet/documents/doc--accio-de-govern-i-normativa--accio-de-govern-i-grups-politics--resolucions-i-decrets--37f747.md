@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 2/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+2+ASSABENTAT+JULIAN+REQUENA+12012026.pdf/c5e9e86a-f8cd-4069-aa19-ae207ce43eb9"
-data: "2026"
+data: "2026-01-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+2+ASSABENTAT+JULIAN+REQUENA+12012026.pdf/c5e9e86a-f8cd-4069-aa19-ae207ce43eb9"
 pagines: 2
 paraules: 276

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Acta ple de 20 de gener de 2021"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2021/PLE_01_2021/Acta_ple_20012021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2021/PLE_01_2021/Acta_ple_20012021.pdf"
 pagines: 2
 paraules: 414

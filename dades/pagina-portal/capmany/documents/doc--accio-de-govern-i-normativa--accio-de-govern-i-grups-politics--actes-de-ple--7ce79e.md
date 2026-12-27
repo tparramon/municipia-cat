@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2019/32d9a37a-424a-45e5-b878-55f8a9165f31/ACTA_PLE%20ORDINARI%20AGOST%2029082019.pdf"
-data: "2019"
+data: "2019-08-29"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2019/32d9a37a-424a-45e5-b878-55f8a9165f31/ACTA_PLE%20ORDINARI%20AGOST%2029082019.pdf"
 pagines: 21
 paraules: 1453

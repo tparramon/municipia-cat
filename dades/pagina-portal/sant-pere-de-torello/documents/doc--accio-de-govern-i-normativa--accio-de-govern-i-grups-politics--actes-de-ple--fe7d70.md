@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2018/4d49e125-160b-4261-b130-4f3ac3f6fb35/01-ACTAPLEFEBRER%2012022018.doc"
-data: "2018"
+data: "2018-02-12"
 pdf: "https://media.seu-e.cat/acteca/823310007/2018/4d49e125-160b-4261-b130-4f3ac3f6fb35/01-ACTAPLEFEBRER%2012022018.doc"
 pagines: 1
 paraules: 1933

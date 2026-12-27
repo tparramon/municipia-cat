@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25036"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503650006/2012/6f86bfd1-83f7-45a7-a0c4-8e4a768acee0/ACTA%20PLE%20ORDINARI%20DIA%2010-02-2012.pdf"
-data: "2012"
+data: "2012-02-10"
 pdf: "https://media.seu-e.cat/acteca/2503650006/2012/6f86bfd1-83f7-45a7-a0c4-8e4a768acee0/ACTA%20PLE%20ORDINARI%20DIA%2010-02-2012.pdf"
 pagines: 8
 paraules: 2794

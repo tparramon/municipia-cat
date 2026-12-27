@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17195"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719590004/2019/981db544-d668-434c-8987-db1a338a8da2/ACTA%20JUNTA%20GOVERN%2027-08-2019.pdf"
-data: "2019"
+data: "2019-08-27"
 pdf: "https://media.seu-e.cat/acteca/1719590004/2019/981db544-d668-434c-8987-db1a338a8da2/ACTA%20JUNTA%20GOVERN%2027-08-2019.pdf"
 pagines: 7
 paraules: 2790

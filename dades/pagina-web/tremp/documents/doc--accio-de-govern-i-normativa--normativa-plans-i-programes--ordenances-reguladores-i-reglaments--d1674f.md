@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25234"
 titol: "Consulta el text de les ordenances fiscals (darrera aprovació 30 de novembre de 2026)"
 url: "https://www.ajuntamentdetremp.cat/documents/2026-ordenances-fiscals-10122026.pdf"
-data: "2026"
+data: "2026-12-10"
 pdf: "https://www.ajuntamentdetremp.cat/documents/2026-ordenances-fiscals-10122026.pdf"
 pagines: 147
 paraules: 73809

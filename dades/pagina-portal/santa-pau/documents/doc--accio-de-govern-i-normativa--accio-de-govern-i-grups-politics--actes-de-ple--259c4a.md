@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2018/01ead7dc-01c0-439f-b6cf-ea52c08c37e3/ActaPle28112018.pdf"
-data: "2018"
+data: "2018-11-28"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2018/01ead7dc-01c0-439f-b6cf-ea52c08c37e3/ActaPle28112018.pdf"
 pagines: 14
 paraules: 5903

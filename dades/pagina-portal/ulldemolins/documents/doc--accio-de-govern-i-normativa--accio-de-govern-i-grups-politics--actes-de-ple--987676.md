@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2022/2ec78d71-d1dc-487e-b0d7-3b56bc3f58ba/Ple%20ordinari%2013-07-2022.pdf"
-data: "2022"
+data: "2022-07-13"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2022/2ec78d71-d1dc-487e-b0d7-3b56bc3f58ba/Ple%20ordinari%2013-07-2022.pdf"
 pagines: 57
 paraules: 19792

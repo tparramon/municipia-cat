@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2012/1de0d06f-72f0-420b-94e2-15115d7fba5a/ACTA%20PLE%20ORDINARI%2026-1-2012.doc"
-data: "2012"
+data: "2012-01-26"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2012/1de0d06f-72f0-420b-94e2-15115d7fba5a/ACTA%20PLE%20ORDINARI%2026-1-2012.doc"
 pagines: 1
 paraules: 5085

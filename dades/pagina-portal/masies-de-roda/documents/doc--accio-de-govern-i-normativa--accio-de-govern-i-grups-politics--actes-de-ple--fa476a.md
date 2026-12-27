@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811670005/2019/5325cd78-4c3d-4ce3-a0c5-166930360c09/2019_190%20ACTA_PLE%20MAIG%204_19%2027_05%2027052019%20FIRMAT.pdf"
-data: "2019"
+data: "2019-05-27"
 pdf: "https://media.seu-e.cat/acteca/811670005/2019/5325cd78-4c3d-4ce3-a0c5-166930360c09/2019_190%20ACTA_PLE%20MAIG%204_19%2027_05%2027052019%20FIRMAT.pdf"
 pagines: 5
 paraules: 1487

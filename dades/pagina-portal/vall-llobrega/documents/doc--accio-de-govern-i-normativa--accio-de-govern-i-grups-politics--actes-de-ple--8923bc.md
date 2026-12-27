@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17209"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720950006/2022/6dc02fec-c45c-4f10-b3a4-5293ecbebf53/ACTA%20PLE%20ORDINARI%2007072022.pdf"
-data: "2022"
+data: "2022-07-07"
 pdf: "https://media.seu-e.cat/acteca/1720950006/2022/6dc02fec-c45c-4f10-b3a4-5293ecbebf53/ACTA%20PLE%20ORDINARI%2007072022.pdf"
 pagines: 1
 paraules: 74

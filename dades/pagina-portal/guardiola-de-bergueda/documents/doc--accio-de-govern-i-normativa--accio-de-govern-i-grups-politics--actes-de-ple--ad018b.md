@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2024/13eab98c-b1ba-4c66-9491-2a6005b9397a/20250318_Acta_Acta%20ple_ACTA%20DEL%20PLE%202024-0010%20[ACTA%20PLE%20ORDINARI%2017-12-2024].pdf"
-data: "2024"
+data: "2024-12-17"
 pdf: "https://media.seu-e.cat/acteca/809960009/2024/13eab98c-b1ba-4c66-9491-2a6005b9397a/20250318_Acta_Acta%20ple_ACTA%20DEL%20PLE%202024-0010%20[ACTA%20PLE%20ORDINARI%2017-12-2024].pdf"
 pagines: 14
 paraules: 7830

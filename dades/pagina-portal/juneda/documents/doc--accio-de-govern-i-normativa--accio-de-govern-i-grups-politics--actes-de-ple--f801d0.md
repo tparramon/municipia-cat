@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2019/6ed74e6c-30b7-49ba-96ab-89dc0586de16/Ple_15062019-constituci%f3Ajuntament.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2019/6ed74e6c-30b7-49ba-96ab-89dc0586de16/Ple_15062019-constituci%f3Ajuntament.pdf"
 pagines: 7
 paraules: 2629

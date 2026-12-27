@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2019/9bea7bb1-94e1-487a-a77d-c2e0d25c2a44/ACTA%2029042019.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2019/9bea7bb1-94e1-487a-a77d-c2e0d25c2a44/ACTA%2029042019.pdf"
 pagines: 3
 paraules: 633

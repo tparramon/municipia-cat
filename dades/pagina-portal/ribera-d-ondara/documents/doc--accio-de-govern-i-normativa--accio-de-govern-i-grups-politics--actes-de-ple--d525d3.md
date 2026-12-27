@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2025/2622da1a-b6fb-4450-ab42-d34901834022/ACTA%20NUM%204-25-PEX%2023-12-2025-%20INTEGRA.pdf"
-data: "2025"
+data: "2025-12-23"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2025/2622da1a-b6fb-4450-ab42-d34901834022/ACTA%20NUM%204-25-PEX%2023-12-2025-%20INTEGRA.pdf"
 pagines: 7
 paraules: 2046

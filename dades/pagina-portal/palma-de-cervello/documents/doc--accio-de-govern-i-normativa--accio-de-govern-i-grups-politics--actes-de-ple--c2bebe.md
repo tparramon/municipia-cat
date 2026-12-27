@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890580001/2015/25f571c7-2f0d-4d8a-929f-f506a3cc5270/ple%20ordinari%20num.%201,%2009-01-2015.pdf"
-data: "2015"
+data: "2015-01-09"
 pdf: "https://media.seu-e.cat/acteca/890580001/2015/25f571c7-2f0d-4d8a-929f-f506a3cc5270/ple%20ordinari%20num.%201,%2009-01-2015.pdf"
 pagines: 2
 paraules: 821

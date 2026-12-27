@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43093"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309390004/2023/56935f44-150f-4998-a215-b4f98c6feb91/ACTA%2012%20PLE%2028-12-2023.pdf"
-data: "2023"
+data: "2023-12-28"
 pdf: "https://media.seu-e.cat/acteca/4309390004/2023/56935f44-150f-4998-a215-b4f98c6feb91/ACTA%2012%20PLE%2028-12-2023.pdf"
 pagines: 41
 paraules: 16349

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704640003/2017/95f0f902-0196-4e6b-bb5d-d3907571820b/Acta%20Ple%2023-11-2017.pdf"
-data: "2017"
+data: "2017-11-23"
 pdf: "https://media.seu-e.cat/acteca/1704640003/2017/95f0f902-0196-4e6b-bb5d-d3907571820b/Acta%20Ple%2023-11-2017.pdf"
 pagines: 2
 paraules: 526

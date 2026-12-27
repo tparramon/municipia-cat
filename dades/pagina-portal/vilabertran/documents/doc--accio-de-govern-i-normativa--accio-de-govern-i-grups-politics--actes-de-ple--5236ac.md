@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2020/96c00028-e249-40ed-9f6f-fd0b2880bf77/PLE%20EXTRAORD%2014052020.pdf"
-data: "2020"
+data: "2020-05-14"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2020/96c00028-e249-40ed-9f6f-fd0b2880bf77/PLE%20EXTRAORD%2014052020.pdf"
 pagines: 9
 paraules: 570

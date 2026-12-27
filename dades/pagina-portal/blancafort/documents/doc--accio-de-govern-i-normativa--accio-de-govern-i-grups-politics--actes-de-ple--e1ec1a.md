@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302900000/2020/bd6afce1-afbf-4a44-9222-be075c803042/ACTA%20PLE%202020-3%20Sessi%f3%20ordin%e0ria_25-06-2020.pdf"
-data: "2020"
+data: "2020-06-25"
 pdf: "https://media.seu-e.cat/acteca/4302900000/2020/bd6afce1-afbf-4a44-9222-be075c803042/ACTA%20PLE%202020-3%20Sessi%f3%20ordin%e0ria_25-06-2020.pdf"
 pagines: 46
 paraules: 17892

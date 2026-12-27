@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827110007/2012/ec97996d-4d12-45a8-abcf-8abf08a409f0/acta%2026032012%20aprovada%2007052012.pdf"
-data: "2012"
+data: "2012-03-26"
 pdf: "https://media.seu-e.cat/acteca/827110007/2012/ec97996d-4d12-45a8-abcf-8abf08a409f0/acta%2026032012%20aprovada%2007052012.pdf"
 pagines: 4
 paraules: 1394

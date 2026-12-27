@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2023/e256a035-1e0c-47a0-b879-b65d60a64337/ACTA_PLE%20EXTRAORDINARI_CARTIPAS_MUNICIPAL%2008_2023%2027062023.pdf"
-data: "2023"
+data: "2023-06-27"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2023/e256a035-1e0c-47a0-b879-b65d60a64337/ACTA_PLE%20EXTRAORDINARI_CARTIPAS_MUNICIPAL%2008_2023%2027062023.pdf"
 pagines: 43
 paraules: 21109

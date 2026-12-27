@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[05.06.2013] Acta Ple Extraordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2013/1746e9dd-1231-4670-89e5-58ee5f371ec7/5.-%2005-06-2013%20Extraordin%e0ria.pdf"
-data: "2013"
+data: "2013-06-05"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2013/1746e9dd-1231-4670-89e5-58ee5f371ec7/5.-%2005-06-2013%20Extraordin%e0ria.pdf"
 pagines: 7
 paraules: 2665

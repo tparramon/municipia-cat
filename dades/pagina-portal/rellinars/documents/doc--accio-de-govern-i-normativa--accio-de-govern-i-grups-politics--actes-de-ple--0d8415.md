@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2019/dc2c9b08-4ab2-4922-b500-f69826b559f0/Acta%20PLE%204%20extraordinari%20data%2020112019.pdf"
-data: "2019"
+data: "2019-11-20"
 pdf: "https://media.seu-e.cat/acteca/817990004/2019/dc2c9b08-4ab2-4922-b500-f69826b559f0/Acta%20PLE%204%20extraordinari%20data%2020112019.pdf"
 pagines: 2
 paraules: 315

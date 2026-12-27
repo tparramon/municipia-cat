@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2025/1057b95b-2183-4e22-baaf-e548b876c978/ActaPle_21052025.pdf"
-data: "2025"
+data: "2025-05-21"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2025/1057b95b-2183-4e22-baaf-e548b876c978/ActaPle_21052025.pdf"
 pagines: 29
 paraules: 14689

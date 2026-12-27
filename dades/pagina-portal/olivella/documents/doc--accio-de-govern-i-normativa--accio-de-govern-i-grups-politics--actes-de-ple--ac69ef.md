@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2015/a008601c-9257-4d44-8f9d-358661e323f3/ACTA%20PLE%20EXT%2028-04-2015%20signada.pdf"
-data: "2015"
+data: "2015-04-28"
 pdf: "https://media.seu-e.cat/acteca/814830008/2015/a008601c-9257-4d44-8f9d-358661e323f3/ACTA%20PLE%20EXT%2028-04-2015%20signada.pdf"
 pagines: 16
 paraules: 6741

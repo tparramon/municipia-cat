@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08005"
 titol: "Projecte executiu de les actuacions de la morfologia del torrent de la Mina, estabilització de talussos, reducció de la inundabilitat i millora ambiental"
 url: "https://www.ametlla.cat/media/repository/documents/2025/PROJECTE_MA-3155-2025_APROVAT_DEFINITIVAMENT_JGL_17-11-2025_Signat.pdf"
-data: "2025"
+data: "2025-11-17"
 pdf: "https://www.ametlla.cat/media/repository/documents/2025/PROJECTE_MA-3155-2025_APROVAT_DEFINITIVAMENT_JGL_17-11-2025_Signat.pdf"
 pagines: 585
 paraules: 186318

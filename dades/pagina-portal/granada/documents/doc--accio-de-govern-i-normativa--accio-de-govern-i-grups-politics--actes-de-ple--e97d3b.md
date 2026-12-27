@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2024/a1a76714-9439-4cc3-a8c9-e6f4b9dc8834/ACTA%20PLE%20ORDINARI%20NUM%208%2023-12-2024.pdf"
-data: "2024"
+data: "2024-12-23"
 pdf: "https://media.seu-e.cat/acteca/809450006/2024/a1a76714-9439-4cc3-a8c9-e6f4b9dc8834/ACTA%20PLE%20ORDINARI%20NUM%208%2023-12-2024.pdf"
 pagines: 22
 paraules: 8287

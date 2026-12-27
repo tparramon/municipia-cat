@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2021/c631ca05-1430-4db3-84d2-8bbff22cef2a/Acta%2029-7-2021%20anonimitzada.pdf"
-data: "2021"
+data: "2021-07-29"
 pdf: "https://media.seu-e.cat/acteca/801800000/2021/c631ca05-1430-4db3-84d2-8bbff22cef2a/Acta%2029-7-2021%20anonimitzada.pdf"
 pagines: 59
 paraules: 26063

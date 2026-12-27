@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302900000/2022/47d97bc4-9cdb-49c0-a6eb-7ef79e4405b9/9.%20Acta%20Ple%20extraordinari%20urgent%20de%20data%2031-10-2022.pdf"
-data: "2022"
+data: "2022-10-31"
 pdf: "https://media.seu-e.cat/acteca/4302900000/2022/47d97bc4-9cdb-49c0-a6eb-7ef79e4405b9/9.%20Acta%20Ple%20extraordinari%20urgent%20de%20data%2031-10-2022.pdf"
 pagines: 3
 paraules: 670

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "Acta del Ple"
 url: "https://www.vilalbasasserra.cat/media/repository/documents_oficials/actes_del_ple/2024/Acta_Ple_14-03-2024.pdf"
-data: "2024"
+data: "2024-03-14"
 pdf: "https://www.vilalbasasserra.cat/media/repository/documents_oficials/actes_del_ple/2024/Acta_Ple_14-03-2024.pdf"
 pagines: 39
 paraules: 14075

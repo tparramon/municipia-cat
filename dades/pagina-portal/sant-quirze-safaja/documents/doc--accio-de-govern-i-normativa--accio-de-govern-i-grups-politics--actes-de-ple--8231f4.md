@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2019/1aae142f-43e4-46a5-b908-f2423194287a/ACTA%20PLE%20ORDIN%2001032019.pdf"
-data: "2019"
+data: "2019-03-01"
 pdf: "https://media.seu-e.cat/acteca/823970005/2019/1aae142f-43e4-46a5-b908-f2423194287a/ACTA%20PLE%20ORDIN%2001032019.pdf"
 pagines: 19
 paraules: 1330

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2018/60ab7ccc-9cf0-4668-8e19-79a39cbc0a34/Acta%20Ple%2005022018.pdf"
-data: "2018"
+data: "2018-02-05"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2018/60ab7ccc-9cf0-4668-8e19-79a39cbc0a34/Acta%20Ple%2005022018.pdf"
 pagines: 15
 paraules: 8332

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 58/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+58+SOL+SUBVENCIO+NEU+20062025.pdf/e7e2ca4e-c8ed-4481-acd3-3eb1d452a657"
-data: "2025"
+data: "2025-06-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+58+SOL+SUBVENCIO+NEU+20062025.pdf/e7e2ca4e-c8ed-4481-acd3-3eb1d452a657"
 pagines: 1
 paraules: 191

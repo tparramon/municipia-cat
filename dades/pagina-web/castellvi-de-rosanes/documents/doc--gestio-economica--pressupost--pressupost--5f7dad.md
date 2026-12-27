@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08066"
 titol: "Estat d'execució de despeses quart trimestre 2024"
 url: "https://www.castellviderosanes.cat/media/repository/ajuntament/Pressupostos/2024/DESPESES_A_31122024.pdf"
-data: "2024"
+data: "2024-12-31"
 pdf: "https://www.castellviderosanes.cat/media/repository/ajuntament/Pressupostos/2024/DESPESES_A_31122024.pdf"
 pagines: 7
 paraules: 3960

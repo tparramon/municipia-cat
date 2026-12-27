@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314950006/2023/37275e89-8e9f-4f88-820c-37f13b67aaf7/Acta%20Ple%20sessi%f3%20extraord.%20organitzaci%f3%2019-07-2023.pdf"
-data: "2023"
+data: "2023-07-19"
 pdf: "https://media.seu-e.cat/acteca/4314950006/2023/37275e89-8e9f-4f88-820c-37f13b67aaf7/Acta%20Ple%20sessi%f3%20extraord.%20organitzaci%f3%2019-07-2023.pdf"
 pagines: 30
 paraules: 10510

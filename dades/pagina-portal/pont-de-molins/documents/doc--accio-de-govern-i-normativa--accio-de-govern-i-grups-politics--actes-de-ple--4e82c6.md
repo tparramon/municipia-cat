@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2019/f85cc771-c887-4af8-9ac8-b0761c93bffe/ACTA%20PEU%2014022019.pdf"
-data: "2019"
+data: "2019-02-14"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2019/f85cc771-c887-4af8-9ac8-b0761c93bffe/ACTA%20PEU%2014022019.pdf"
 pagines: 12
 paraules: 4804

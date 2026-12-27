@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 32/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+32+ADJUDICACIO+A+CASSA+DIPOSIT+KARTING+PLA+26022024.pdf/66b5d716-113d-4fb0-b161-3a213794364d"
-data: "2024"
+data: "2024-02-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+32+ADJUDICACIO+A+CASSA+DIPOSIT+KARTING+PLA+26022024.pdf/66b5d716-113d-4fb0-b161-3a213794364d"
 pagines: 1
 paraules: 220

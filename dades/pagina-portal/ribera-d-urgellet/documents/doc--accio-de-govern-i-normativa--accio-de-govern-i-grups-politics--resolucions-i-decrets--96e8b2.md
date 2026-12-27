@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 43/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+43+PAGAMENTS+MAR%C3%87+05032024.pdf/eb89ac73-e874-41c3-bdc0-eea755b7b8bc"
-data: "2024"
+data: "2024-03-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+43+PAGAMENTS+MAR%C3%87+05032024.pdf/eb89ac73-e874-41c3-bdc0-eea755b7b8bc"
 pagines: 1
 paraules: 159

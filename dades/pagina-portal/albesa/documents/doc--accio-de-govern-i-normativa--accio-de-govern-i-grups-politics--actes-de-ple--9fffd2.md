@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2019/4a662f38-0ead-481c-936f-d114fef2bcb2/03%20ACTA%20PLE%20EXTRAORDINARIA%2001042019.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2019/4a662f38-0ead-481c-936f-d114fef2bcb2/03%20ACTA%20PLE%20EXTRAORDINARIA%2001042019.pdf"
 pagines: 2
 paraules: 597

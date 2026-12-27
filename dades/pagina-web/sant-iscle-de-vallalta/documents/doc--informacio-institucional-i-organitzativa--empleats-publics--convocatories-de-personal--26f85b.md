@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "08193"
 titol: "1. Anunci BOPB_ Bases i convocatòria del procés selectiu per concurs oposició d'una plaça d'educador/a de la llar d'infants "Vallalta"."
 url: "https://www.santiscle.cat/media/repository/documents_oficials/Anuncis_oferta_publica/2022/Educador-a_llar_Concurs_oposicio/1._ANUNCI_119-2022_BOPB_PUBLICAT_19-12-2022_CONCURS-OPOSICIO.pdf"
-data: "2022"
+data: "2022-12-19"
 pdf: "https://www.santiscle.cat/media/repository/documents_oficials/Anuncis_oferta_publica/2022/Educador-a_llar_Concurs_oposicio/1._ANUNCI_119-2022_BOPB_PUBLICAT_19-12-2022_CONCURS-OPOSICIO.pdf"
 pagines: 32
 paraules: 13976

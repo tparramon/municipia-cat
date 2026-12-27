@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[25.02.2013] Acta Ple Extraordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2013/1f237a9f-5874-4a65-973b-0bd1078a452e/2.-%2025-02-2013%20Extraordin%e0ria.pdf"
-data: "2013"
+data: "2013-02-25"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2013/1f237a9f-5874-4a65-973b-0bd1078a452e/2.-%2025-02-2013%20Extraordin%e0ria.pdf"
 pagines: 3
 paraules: 747

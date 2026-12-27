@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2016/d968800c-50ad-41fa-bca1-9f6c4996aaab/Acta%20Ple%20Ordinari%2024-11-2016%20n%BA9..docx"
-data: "2016"
+data: "2016-11-24"
 pdf: "https://media.seu-e.cat/acteca/804250006/2016/d968800c-50ad-41fa-bca1-9f6c4996aaab/Acta%20Ple%20Ordinari%2024-11-2016%20n%BA9..docx"
 pagines: 1
 paraules: 5453

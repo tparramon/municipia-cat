@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2015/916a915d-2c26-4d55-b607-441433095c69/Acta%20Ple%20Ordinari%2024-9-2015%20n%BA9.docx"
-data: "2015"
+data: "2015-09-24"
 pdf: "https://media.seu-e.cat/acteca/804250006/2015/916a915d-2c26-4d55-b607-441433095c69/Acta%20Ple%20Ordinari%2024-9-2015%20n%BA9.docx"
 pagines: 1
 paraules: 3179

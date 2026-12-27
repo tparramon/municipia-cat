@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302520002/2023/836b6901-3b0e-49f4-93b9-59f2681b4bee/07_Sessio_Plenaria_num_07_2023_17062023_Constitucio_Ajuntament.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/4302520002/2023/836b6901-3b0e-49f4-93b9-59f2681b4bee/07_Sessio_Plenaria_num_07_2023_17062023_Constitucio_Ajuntament.pdf"
 pagines: 22
 paraules: 8436

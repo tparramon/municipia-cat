@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302650006/2020/9bcdf357-b202-4f0a-a9ad-e7dae3ba71e3/PLE%20ORDINARI%2025062020.pdf"
-data: "2020"
+data: "2020-06-25"
 pdf: "https://media.seu-e.cat/acteca/4302650006/2020/9bcdf357-b202-4f0a-a9ad-e7dae3ba71e3/PLE%20ORDINARI%2025062020.pdf"
 pagines: 12
 paraules: 3939

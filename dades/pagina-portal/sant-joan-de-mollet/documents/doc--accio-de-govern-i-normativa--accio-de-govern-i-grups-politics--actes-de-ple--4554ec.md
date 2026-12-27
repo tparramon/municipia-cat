@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17168"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716800000/2019/fc3a91f6-e276-4ed1-b312-0757762922ae/ACTE_PLE_13%2020062019.pdf"
-data: "2019"
+data: "2019-06-20"
 pdf: "https://media.seu-e.cat/acteca/1716800000/2019/fc3a91f6-e276-4ed1-b312-0757762922ae/ACTE_PLE_13%2020062019.pdf"
 pagines: 11
 paraules: 4982

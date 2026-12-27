@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2018/6cfc920e-ad8b-45eb-9cbd-c182798ae0de/ACTA%20DEL%20PLE%20ORDINARI%2020-12-2018.pdf"
-data: "2018"
+data: "2018-12-20"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2018/6cfc920e-ad8b-45eb-9cbd-c182798ae0de/ACTA%20DEL%20PLE%20ORDINARI%2020-12-2018.pdf"
 pagines: 51
 paraules: 26219

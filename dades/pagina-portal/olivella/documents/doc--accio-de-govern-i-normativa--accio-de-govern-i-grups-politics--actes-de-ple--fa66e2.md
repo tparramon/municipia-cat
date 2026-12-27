@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2015/ff83f50c-480d-49bf-9900-56033eefa09f/ACTA%20PLE%20CONSTITUCI%d3%2013-06-2015%20signada.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/814830008/2015/ff83f50c-480d-49bf-9900-56033eefa09f/ACTA%20PLE%20CONSTITUCI%d3%2013-06-2015%20signada.pdf"
 pagines: 12
 paraules: 4799

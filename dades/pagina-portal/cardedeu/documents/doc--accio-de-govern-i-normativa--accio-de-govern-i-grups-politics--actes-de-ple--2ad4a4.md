@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2016/704de311-3da0-43f0-bc29-bc4033c4ea18/Acta%20n%BA%202%20-%20Ple%2025-02-2016.pdf"
-data: "2016"
+data: "2016-02-25"
 pdf: "https://media.seu-e.cat/acteca/804620002/2016/704de311-3da0-43f0-bc29-bc4033c4ea18/Acta%20n%BA%202%20-%20Ple%2025-02-2016.pdf"
 pagines: 79
 paraules: 44680

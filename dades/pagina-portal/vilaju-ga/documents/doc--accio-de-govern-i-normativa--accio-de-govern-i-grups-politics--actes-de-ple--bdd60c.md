@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2012/1801f4ca-805d-466d-9449-19e99676eee3/ACTA%20DEL%20PLE%20EXT.%20DATA%20%2027-11-2012.pdf"
-data: "2012"
+data: "2012-11-27"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2012/1801f4ca-805d-466d-9449-19e99676eee3/ACTA%20DEL%20PLE%20EXT.%20DATA%20%2027-11-2012.pdf"
 pagines: 3
 paraules: 595

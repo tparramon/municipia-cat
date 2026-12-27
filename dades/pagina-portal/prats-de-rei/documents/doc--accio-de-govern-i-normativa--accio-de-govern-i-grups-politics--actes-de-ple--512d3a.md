@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817050006/2023/7004366b-04ff-4c73-ab44-9c223830b7a2/ACTA%202023_09%20EXTRAORDINARIA%2017062023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/817050006/2023/7004366b-04ff-4c73-ab44-9c223830b7a2/ACTA%202023_09%20EXTRAORDINARIA%2017062023.pdf"
 pagines: 11
 paraules: 3907

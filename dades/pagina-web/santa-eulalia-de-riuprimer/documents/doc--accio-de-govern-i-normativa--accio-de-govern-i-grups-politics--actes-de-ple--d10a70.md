@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple ordinari 25 de setembre de 2023"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2023/ACTA_PLE_25-09-2023.pdf"
-data: "2023"
+data: "2023-09-25"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2023/ACTA_PLE_25-09-2023.pdf"
 pagines: 29
 paraules: 16723

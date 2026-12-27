@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2011/0cf1ff56-0cfe-4826-b463-fbe5232235a2/ACTA%20PLE%20EXTRAORDINARI%2022-01-2011.%20PDF.pdf"
-data: "2011"
+data: "2011-01-22"
 pdf: "https://media.seu-e.cat/acteca/816400000/2011/0cf1ff56-0cfe-4826-b463-fbe5232235a2/ACTA%20PLE%20EXTRAORDINARI%2022-01-2011.%20PDF.pdf"
 pagines: 3
 paraules: 548

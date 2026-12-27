@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 89/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+89+INICI+FHN+17072026.pdf/05d97761-8a21-47e6-adb2-98ec460b718b"
-data: "2026"
+data: "2026-07-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+89+INICI+FHN+17072026.pdf/05d97761-8a21-47e6-adb2-98ec460b718b"
 pagines: 1
 paraules: 168

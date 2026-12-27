@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08296"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829690004/2011/3d1e3344-f351-40ac-a7a7-6241a5b13d16/acta%20ple%2020-01-11.pdf"
-data: "2020-01-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/829690004/2011/3d1e3344-f351-40ac-a7a7-6241a5b13d16/acta%20ple%2020-01-11.pdf"
 pagines: 27
 paraules: 10470

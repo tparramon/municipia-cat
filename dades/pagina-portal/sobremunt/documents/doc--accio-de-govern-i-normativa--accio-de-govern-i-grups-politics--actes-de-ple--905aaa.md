@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827110007/2024/fce2dd5f-1488-48d7-8581-73e18f3c7403/ACTA_PLE__PLE%2017%20ABRIL%20SORTEIG%20MEMBRES%20MESA_16052024.pdf"
-data: "2024"
+data: "2024-05-16"
 pdf: "https://media.seu-e.cat/acteca/827110007/2024/fce2dd5f-1488-48d7-8581-73e18f3c7403/ACTA_PLE__PLE%2017%20ABRIL%20SORTEIG%20MEMBRES%20MESA_16052024.pdf"
 pagines: 2
 paraules: 285

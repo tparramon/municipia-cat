@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43164"
 titol: "Decrets any 2021"
 url: "https://seu-e.cat/documents/1151743/15022010/Decrets+any+2021/598a0ab1-76b4-4ae1-aad6-e5cd6c484cd5"
-data: "2021"
+data: "2010-02-15"
 pdf: "https://seu-e.cat/documents/1151743/15022010/Decrets+any+2021/598a0ab1-76b4-4ae1-aad6-e5cd6c484cd5"
 pagines: 19
 paraules: 6857

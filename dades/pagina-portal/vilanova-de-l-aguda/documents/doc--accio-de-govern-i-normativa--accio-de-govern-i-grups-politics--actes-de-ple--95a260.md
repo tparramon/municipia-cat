@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25249"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524960009/2021/e92cf250-6b72-4fb1-8bfc-4651f7571372/ACTA%20N%daM.%202.2021%20PO_03062021.pdf"
-data: "2021"
+data: "2021-06-03"
 pdf: "https://media.seu-e.cat/acteca/2524960009/2021/e92cf250-6b72-4fb1-8bfc-4651f7571372/ACTA%20N%daM.%202.2021%20PO_03062021.pdf"
 pagines: 65
 paraules: 30931

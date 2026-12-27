@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 6/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+6+BAIXA+ESTRANGERS+NO+COMUNITARIS+18012022.pdf/869047f0-512a-4045-b93c-9dd23570065e"
-data: "2022"
+data: "2022-01-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+6+BAIXA+ESTRANGERS+NO+COMUNITARIS+18012022.pdf/869047f0-512a-4045-b93c-9dd23570065e"
 pagines: 1
 paraules: 177

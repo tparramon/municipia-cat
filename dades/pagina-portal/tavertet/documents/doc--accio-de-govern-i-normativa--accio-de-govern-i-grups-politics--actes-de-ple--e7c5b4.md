@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08280"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828020002/2020/66ea59c9-b417-4dd5-86c5-e83b77e17d55/Acta%20n%fam.1%2003062020.pdf"
-data: "2020"
+data: "2020-06-03"
 pdf: "https://media.seu-e.cat/acteca/828020002/2020/66ea59c9-b417-4dd5-86c5-e83b77e17d55/Acta%20n%fam.1%2003062020.pdf"
 pagines: 9
 paraules: 3154

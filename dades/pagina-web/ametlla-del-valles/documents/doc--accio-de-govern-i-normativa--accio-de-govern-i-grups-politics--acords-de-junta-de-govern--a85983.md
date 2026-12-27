@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 19 d'octubre de 2020"
 url: "https://www.ametlla.cat/media/repository/jgl/2020/OCTUBRE/JGL_19102020.pdf"
-data: "2020"
+data: "2020-10-19"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2020/OCTUBRE/JGL_19102020.pdf"
 pagines: 1
 paraules: 573

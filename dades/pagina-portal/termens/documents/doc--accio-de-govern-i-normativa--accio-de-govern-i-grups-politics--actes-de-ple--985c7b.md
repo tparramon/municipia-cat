@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522060009/2010/d1741b4f-958c-489a-81a2-f407d6eaf5de/acta%20PL2010-11-09.doc"
-data: "2010"
+data: "2010-11-09"
 pdf: "https://media.seu-e.cat/acteca/2522060009/2010/d1741b4f-958c-489a-81a2-f407d6eaf5de/acta%20PL2010-11-09.doc"
 pagines: 1
 paraules: 7568

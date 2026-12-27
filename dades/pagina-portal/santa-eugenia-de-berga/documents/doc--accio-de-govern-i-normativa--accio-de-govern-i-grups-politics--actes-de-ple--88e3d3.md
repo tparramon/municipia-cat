@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2018/c0826d2a-a6ee-4fb7-9d4b-b9564d5a40da/2018_10005_ACTA_03%20SESSIO%20PLE%20JUNY%2002102018.pdf"
-data: "2018"
+data: "2018-10-02"
 pdf: "https://media.seu-e.cat/acteca/824600000/2018/c0826d2a-a6ee-4fb7-9d4b-b9564d5a40da/2018_10005_ACTA_03%20SESSIO%20PLE%20JUNY%2002102018.pdf"
 pagines: 14
 paraules: 5653

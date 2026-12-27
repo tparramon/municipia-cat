@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08005"
 titol: "Ple extraordinari i urgent 21 de desembre de 2016"
 url: "http://www.ametlla.cat/media/repository/plens/ordres_dia_plens/2016/pe_21122016.pdf"
-data: "2016"
+data: "2016-12-21"
 pdf: "http://www.ametlla.cat/media/repository/plens/ordres_dia_plens/2016/pe_21122016.pdf"
 pagines: 1
 paraules: 161

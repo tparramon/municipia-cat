@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2016/94225fa1-41fe-4ac1-af10-7098c13b4263/Acta%20num%204%2021092016.pdf"
-data: "2016"
+data: "2016-09-21"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2016/94225fa1-41fe-4ac1-af10-7098c13b4263/Acta%20num%204%2021092016.pdf"
 pagines: 11
 paraules: 4155

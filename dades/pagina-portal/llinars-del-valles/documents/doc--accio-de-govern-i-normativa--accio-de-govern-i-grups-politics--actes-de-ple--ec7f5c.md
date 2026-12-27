@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2018/76105227-36e3-4b5c-afe8-5dd52f513474/Acta%20Ple%20ordinari%2026-7-2018.pdf"
-data: "2018"
+data: "2018-07-26"
 pdf: "https://media.seu-e.cat/acteca/810690004/2018/76105227-36e3-4b5c-afe8-5dd52f513474/Acta%20Ple%20ordinari%2026-7-2018.pdf"
 pagines: 12
 paraules: 4772

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2022/56121fa4-132a-4d6c-813b-fe2ad02f324f/ple%20ordinari%2007-10-2022.pdf"
-data: "2022"
+data: "2022-10-07"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2022/56121fa4-132a-4d6c-813b-fe2ad02f324f/ple%20ordinari%2007-10-2022.pdf"
 pagines: 54
 paraules: 18199

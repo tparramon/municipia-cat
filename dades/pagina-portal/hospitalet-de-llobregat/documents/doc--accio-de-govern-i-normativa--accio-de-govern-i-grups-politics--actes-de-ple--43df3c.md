@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810170005/2017/a5ae9065-4ea7-4cb6-8ec2-9bfb854b22d5/EXTRACTE%20ACORDS%20JUNTA%20DE%20GOVERN%20LOCAL%2018042017.pdf"
-data: "2017"
+data: "2017-04-18"
 pdf: "https://media.seu-e.cat/acteca/810170005/2017/a5ae9065-4ea7-4cb6-8ec2-9bfb854b22d5/EXTRACTE%20ACORDS%20JUNTA%20DE%20GOVERN%20LOCAL%2018042017.pdf"
 pagines: 3
 paraules: 785

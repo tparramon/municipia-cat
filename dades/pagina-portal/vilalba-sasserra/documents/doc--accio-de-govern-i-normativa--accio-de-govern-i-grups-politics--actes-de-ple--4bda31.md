@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2016/8500f35f-96c8-4854-ad8f-5c9de194d96b/02%20Acta%20extraordin%e0ria%2017-03-2016.pdf"
-data: "2016"
+data: "2016-03-17"
 pdf: "https://media.seu-e.cat/acteca/830670005/2016/8500f35f-96c8-4854-ad8f-5c9de194d96b/02%20Acta%20extraordin%e0ria%2017-03-2016.pdf"
 pagines: 9
 paraules: 3502

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701820002/2020/e21e11ea-c121-477c-b9a6-711d9ef64ed5/ACTA%20PLE%20ORDINARI%2028092020.pdf"
-data: "2020"
+data: "2020-09-28"
 pdf: "https://media.seu-e.cat/acteca/1701820002/2020/e21e11ea-c121-477c-b9a6-711d9ef64ed5/ACTA%20PLE%20ORDINARI%2028092020.pdf"
 pagines: 13
 paraules: 2568

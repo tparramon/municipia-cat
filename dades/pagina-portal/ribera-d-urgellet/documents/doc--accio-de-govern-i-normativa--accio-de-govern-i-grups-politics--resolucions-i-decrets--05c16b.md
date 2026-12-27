@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 102/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+102+LLIC+OBRES+TELEFONICA+21102025.pdf/af46b306-0f46-409b-a6bd-b8730abe3fae"
-data: "2025"
+data: "2025-10-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+102+LLIC+OBRES+TELEFONICA+21102025.pdf/af46b306-0f46-409b-a6bd-b8730abe3fae"
 pagines: 5
 paraules: 1251

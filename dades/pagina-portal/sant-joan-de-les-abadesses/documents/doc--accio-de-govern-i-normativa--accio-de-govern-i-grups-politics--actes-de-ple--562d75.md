@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2021/20ac685e-1dfb-4de7-b6f7-dac43d24b51c/ACTA%20PLE%20DEE%2021042021.pdf"
-data: "2021"
+data: "2021-04-21"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2021/20ac685e-1dfb-4de7-b6f7-dac43d24b51c/ACTA%20PLE%20DEE%2021042021.pdf"
 pagines: 77
 paraules: 32280

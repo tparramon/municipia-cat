@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43059"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305930008/2013/41cfc55a-72cd-45f3-a3eb-5881d298881d/Ple%20ordinari%207-2013,%2024-07-2013.pdf"
-data: "2013"
+data: "2013-07-24"
 pdf: "https://media.seu-e.cat/acteca/4305930008/2013/41cfc55a-72cd-45f3-a3eb-5881d298881d/Ple%20ordinari%207-2013,%2024-07-2013.pdf"
 pagines: 6
 paraules: 2243

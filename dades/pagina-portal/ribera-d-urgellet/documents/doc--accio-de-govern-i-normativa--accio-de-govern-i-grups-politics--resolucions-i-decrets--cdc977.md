@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 51/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+51+DAVID+CARO+15042021.pdf/e8105a95-d762-4b03-977e-a517054f98c4"
-data: "2021"
+data: "2021-04-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+51+DAVID+CARO+15042021.pdf/e8105a95-d762-4b03-977e-a517054f98c4"
 pagines: 2
 paraules: 559

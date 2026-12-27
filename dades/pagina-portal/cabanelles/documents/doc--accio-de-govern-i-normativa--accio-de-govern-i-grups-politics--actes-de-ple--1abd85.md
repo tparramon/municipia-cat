@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2017/a5b77426-18e5-4363-9592-0b47e3fc8964/01%2008%20002%20001%202017%20ACTA_PLE%2001-2017%2027032017%20GOVERNACIO%20COMPRIMIT.pdf"
-data: "2017"
+data: "2017-03-27"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2017/a5b77426-18e5-4363-9592-0b47e3fc8964/01%2008%20002%20001%202017%20ACTA_PLE%2001-2017%2027032017%20GOVERNACIO%20COMPRIMIT.pdf"
 pagines: 13
 paraules: 1017

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "08158"
 titol: "ATORGAMENT (2025) D'UN AJUT HUMANITARI D'EMERGÈNCIA PER LA CRISI HUMANITÀRIA DERIVADA PEL GENOCIDI PRODUÏT A LA ZONA DE GAZA (PALESTINA)"
 url: "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L00_AJUDA_GAZA_2025/ACORD_JGL_1223J25_22122025.pdf"
-data: "2025"
+data: "2025-12-22"
 pdf: "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L00_AJUDA_GAZA_2025/ACORD_JGL_1223J25_22122025.pdf"
 pagines: 4
 paraules: 1993

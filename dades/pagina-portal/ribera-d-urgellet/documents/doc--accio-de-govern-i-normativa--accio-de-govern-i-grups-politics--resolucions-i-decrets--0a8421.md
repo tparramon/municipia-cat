@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 47/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+47+LLIC+OBRES+TELEFONICA+02052022.pdf/8a0b8ae1-9550-4862-ab32-84ec51ddf164"
-data: "2022"
+data: "2022-05-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+47+LLIC+OBRES+TELEFONICA+02052022.pdf/8a0b8ae1-9550-4862-ab32-84ec51ddf164"
 pagines: 2
 paraules: 555

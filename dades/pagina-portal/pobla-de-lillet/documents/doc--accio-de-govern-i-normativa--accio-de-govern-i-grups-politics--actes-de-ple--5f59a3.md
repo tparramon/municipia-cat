@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2017/8adac456-c0e9-4d39-b14d-36024f1f5a67/ACTA%20DEL%20PLE%202017-0004%20[acta%2026-07-2017].pdf"
-data: "2017"
+data: "2017-07-26"
 pdf: "https://media.seu-e.cat/acteca/816660009/2017/8adac456-c0e9-4d39-b14d-36024f1f5a67/ACTA%20DEL%20PLE%202017-0004%20[acta%2026-07-2017].pdf"
 pagines: 17
 paraules: 3875

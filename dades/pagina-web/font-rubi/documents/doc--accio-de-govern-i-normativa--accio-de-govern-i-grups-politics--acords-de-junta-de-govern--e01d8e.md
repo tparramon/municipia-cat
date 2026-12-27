@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 2 de juliol de 2013"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2013/2013-07-02_0.pdf"
-data: "2013"
+data: "2013-07-02"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2013/2013-07-02_0.pdf"
 pagines: 5
 paraules: 2047

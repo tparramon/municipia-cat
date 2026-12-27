@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2015/5ce44d1b-0915-4b3e-b5bc-d068fbc781f1/ACTA%20S.%20EXTRAORDIN%c0RIA%2029-12-2015.docx"
-data: "2015"
+data: "2015-12-29"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2015/5ce44d1b-0915-4b3e-b5bc-d068fbc781f1/ACTA%20S.%20EXTRAORDIN%c0RIA%2029-12-2015.docx"
 pagines: 1
 paraules: 4062

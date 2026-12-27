@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2019/400d9785-858e-460e-8009-3c71b136b581/Acta%20n%fam.%208%2015-06-2019%20-%20consititucio%20nou%20consitori.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2019/400d9785-858e-460e-8009-3c71b136b581/Acta%20n%fam.%208%2015-06-2019%20-%20consititucio%20nou%20consitori.pdf"
 pagines: 6
 paraules: 1546

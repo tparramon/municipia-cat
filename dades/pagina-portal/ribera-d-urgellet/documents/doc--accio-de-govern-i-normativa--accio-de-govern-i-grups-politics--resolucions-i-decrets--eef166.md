@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 106/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+106+MODIFICACIO+CREDIT+3-2025+22102025.pdf/9be9fdd2-9b94-4ed6-b457-ca8083b929d3"
-data: "2025"
+data: "2025-10-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+106+MODIFICACIO+CREDIT+3-2025+22102025.pdf/9be9fdd2-9b94-4ed6-b457-ca8083b929d3"
 pagines: 2
 paraules: 441

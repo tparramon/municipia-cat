@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2021/475bbbb8-2aaf-43fd-a638-6dda22540657/ACTA%20PLE%20MUNICIPAL%2025-11-2021.pdf"
-data: "2021"
+data: "2021-11-25"
 pdf: "https://media.seu-e.cat/acteca/822330008/2021/475bbbb8-2aaf-43fd-a638-6dda22540657/ACTA%20PLE%20MUNICIPAL%2025-11-2021.pdf"
 pagines: 12
 paraules: 5625

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2025/a53e1623-3590-45a6-ab1c-ebcb2f448c62/ACTA%20DEL%20PLE%202025-0001%20[ACTA%20PLE%20ORDINARI%2018-03-2025].pdf"
-data: "2025"
+data: "2025-03-18"
 pdf: "https://media.seu-e.cat/acteca/809960009/2025/a53e1623-3590-45a6-ab1c-ebcb2f448c62/ACTA%20DEL%20PLE%202025-0001%20[ACTA%20PLE%20ORDINARI%2018-03-2025].pdf"
 pagines: 9
 paraules: 4844

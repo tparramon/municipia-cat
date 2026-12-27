@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816070005/2011/ea7d3f1b-5936-4f1c-a2a6-334b3f14ad06/SESSI%d3%20DE%20CONSTITUCI%d3%2011062011-Mig%20corregida.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/816070005/2011/ea7d3f1b-5936-4f1c-a2a6-334b3f14ad06/SESSI%d3%20DE%20CONSTITUCI%d3%2011062011-Mig%20corregida.pdf"
 pagines: 6
 paraules: 2440

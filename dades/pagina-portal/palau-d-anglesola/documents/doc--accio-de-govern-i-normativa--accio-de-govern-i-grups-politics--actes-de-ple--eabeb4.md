@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2017/9c8a2388-9fad-42ad-b5d6-1254f22f530a/Ple%2028-06-2017.pdf"
-data: "2017"
+data: "2017-06-28"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2017/9c8a2388-9fad-42ad-b5d6-1254f22f530a/Ple%2028-06-2017.pdf"
 pagines: 21
 paraules: 10497

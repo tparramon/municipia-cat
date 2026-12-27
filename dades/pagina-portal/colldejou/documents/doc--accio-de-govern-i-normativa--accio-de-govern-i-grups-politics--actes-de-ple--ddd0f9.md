@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2019/ed57177d-c96b-43d4-96fc-604582214e80/5.%20Acta%20Ple%2028-04-2019.pdf"
-data: "2019"
+data: "2019-04-28"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2019/ed57177d-c96b-43d4-96fc-604582214e80/5.%20Acta%20Ple%2028-04-2019.pdf"
 pagines: 2
 paraules: 482

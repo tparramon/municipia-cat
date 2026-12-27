@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2023/cb3cd288-7796-4c3c-b791-fbe9a96fff9a/ACTA%20PLE%2014-06-2023.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2023/cb3cd288-7796-4c3c-b791-fbe9a96fff9a/ACTA%20PLE%2014-06-2023.pdf"
 pagines: 1
 paraules: 336

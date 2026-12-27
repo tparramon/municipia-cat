@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17091"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709110007/2021/8a74de76-c3c0-4908-ad95-4a42c88f6995/ACTA%20PLE2021000006%20ORDINARIA%2030092021.pdf"
-data: "2021"
+data: "2021-09-30"
 pdf: "https://media.seu-e.cat/acteca/1709110007/2021/8a74de76-c3c0-4908-ad95-4a42c88f6995/ACTA%20PLE2021000006%20ORDINARIA%2030092021.pdf"
 pagines: 14
 paraules: 4624

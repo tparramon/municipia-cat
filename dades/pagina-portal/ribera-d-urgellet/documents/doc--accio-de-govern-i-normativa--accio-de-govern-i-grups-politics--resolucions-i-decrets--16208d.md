@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 85/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+85+LINIES+FONAMENTALS+PRESSUPOST+09092025.pdf/d3d6b427-ba29-4f27-91b9-a4af0b5f0a5d"
-data: "2025"
+data: "2025-09-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+85+LINIES+FONAMENTALS+PRESSUPOST+09092025.pdf/d3d6b427-ba29-4f27-91b9-a4af0b5f0a5d"
 pagines: 6
 paraules: 1273

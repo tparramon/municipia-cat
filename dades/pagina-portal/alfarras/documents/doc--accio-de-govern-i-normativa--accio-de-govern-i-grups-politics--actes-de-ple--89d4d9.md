@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25013"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501380001/2015/a8be48af-2a9c-463b-881a-a4abe84742aa/Acta%2018-05-2015.pdf_signat.pdf"
-data: "2015"
+data: "2015-05-18"
 pdf: "https://media.seu-e.cat/acteca/2501380001/2015/a8be48af-2a9c-463b-881a-a4abe84742aa/Acta%2018-05-2015.pdf_signat.pdf"
 pagines: 5
 paraules: 1513

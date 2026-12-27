@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814300000/2023/b5eff590-aa16-4e69-babc-d0d3769a6585/Acta%2012%20de%2021-09-2023.docx"
-data: "2023"
+data: "2023-09-21"
 pdf: "https://media.seu-e.cat/acteca/814300000/2023/b5eff590-aa16-4e69-babc-d0d3769a6585/Acta%2012%20de%2021-09-2023.docx"
 pagines: 1
 paraules: 5383

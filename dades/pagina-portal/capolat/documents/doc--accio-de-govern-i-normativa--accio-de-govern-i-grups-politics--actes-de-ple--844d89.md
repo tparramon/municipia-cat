@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804590004/2023/e2f58671-6332-46f2-b580-30289ab64b2f/ACTA_PLE%20ORDINARI%208.11.2022_22112022.pdf"
-data: "2023"
+data: "2022-11-22"
 pdf: "https://media.seu-e.cat/acteca/804590004/2023/e2f58671-6332-46f2-b580-30289ab64b2f/ACTA_PLE%20ORDINARI%208.11.2022_22112022.pdf"
 pagines: 8
 paraules: 2456

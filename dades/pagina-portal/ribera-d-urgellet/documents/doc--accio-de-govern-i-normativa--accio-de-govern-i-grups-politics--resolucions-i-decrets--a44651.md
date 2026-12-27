@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 69/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+69+LLIC+OBRES+CLIDOM+SOLAR+06062023.pdf/2cdc4d41-34fd-4f76-b897-25597470995a"
-data: "2023"
+data: "2023-06-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+69+LLIC+OBRES+CLIDOM+SOLAR+06062023.pdf/2cdc4d41-34fd-4f76-b897-25597470995a"
 pagines: 2
 paraules: 556

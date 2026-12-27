@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2026/477e40f5-7325-49cb-9f67-8d9d702174aa/ACTA%20PLE%20ORD%20ANONI%2013102026.pdf"
-data: "2026"
+data: "2026-10-13"
 pdf: "https://media.seu-e.cat/acteca/814580001/2026/477e40f5-7325-49cb-9f67-8d9d702174aa/ACTA%20PLE%20ORD%20ANONI%2013102026.pdf"
 pagines: 43
 paraules: 17939

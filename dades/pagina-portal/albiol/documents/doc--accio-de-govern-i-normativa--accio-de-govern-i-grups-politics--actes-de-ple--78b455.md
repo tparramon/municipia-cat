@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2025/259baf8e-c92c-480f-8b32-c5cbf02afb7c/04-%20acta%20de%2024-9-2025.pdf"
-data: "2025"
+data: "2025-09-24"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2025/259baf8e-c92c-480f-8b32-c5cbf02afb7c/04-%20acta%20de%2024-9-2025.pdf"
 pagines: 11
 paraules: 4283

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2021/4e3ff42f-98c0-4144-9383-2c931e24416c/ACTA%20PLE%20SO%2017032021_postJP_160420211618565771039.pdf.pdf"
-data: "2021"
+data: "2021-03-17"
 pdf: "https://media.seu-e.cat/acteca/802530008/2021/4e3ff42f-98c0-4144-9383-2c931e24416c/ACTA%20PLE%20SO%2017032021_postJP_160420211618565771039.pdf.pdf"
 pagines: 21
 paraules: 10614

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2520810007/2013/4056f487-8a55-45c8-a87a-b1e2cf821cc4/Acta%2001-13,%2023-01-13.doc"
-data: "2023-01-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/2520810007/2013/4056f487-8a55-45c8-a87a-b1e2cf821cc4/Acta%2001-13,%2023-01-13.doc"
 pagines: 1
 paraules: 2791

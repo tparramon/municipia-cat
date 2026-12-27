@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2019/2829fd54-36ad-4a00-b114-953a2d6bc4f7/ACTA_PLE_2019_10_SESSIO%20ORDINARIA%209%20DESEMBRE%20DE%202019_09122019.PDF"
-data: "2019"
+data: "2019-12-09"
 pdf: "https://media.seu-e.cat/acteca/830360009/2019/2829fd54-36ad-4a00-b114-953a2d6bc4f7/ACTA_PLE_2019_10_SESSIO%20ORDINARIA%209%20DESEMBRE%20DE%202019_09122019.PDF"
 pagines: 13
 paraules: 4229

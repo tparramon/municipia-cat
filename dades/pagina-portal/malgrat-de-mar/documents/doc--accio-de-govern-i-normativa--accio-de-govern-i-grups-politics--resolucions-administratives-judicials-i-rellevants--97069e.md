@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08110"
 titol: "Document"
 url: "https://seu-e.cat/documents/804755/20288420/02_Sent%C3%A8ncia+60-2025+de+04-02-2025_M+NIEVES+OLIVERA_Censurado.pdf/42747522-77b1-4140-ac42-f0ec98c391fa"
-data: "2025"
+data: "2025-02-04"
 pdf: "https://seu-e.cat/documents/804755/20288420/02_Sent%C3%A8ncia+60-2025+de+04-02-2025_M+NIEVES+OLIVERA_Censurado.pdf/42747522-77b1-4140-ac42-f0ec98c391fa"
 pagines: 6
 paraules: 1992

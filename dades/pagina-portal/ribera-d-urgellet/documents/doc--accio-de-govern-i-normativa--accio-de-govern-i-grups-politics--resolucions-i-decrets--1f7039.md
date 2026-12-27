@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 133/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+133+PRORROGA+OBRES+PERE+ALBOS+13112023.pdf/28089e01-6514-45a1-844f-36676f6696fe"
-data: "2023"
+data: "2023-11-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+133+PRORROGA+OBRES+PERE+ALBOS+13112023.pdf/28089e01-6514-45a1-844f-36676f6696fe"
 pagines: 3
 paraules: 813

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni AMPA Llar d’Infants"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_AMPA-GUARDERIA-LA-GRANOTA-2023-PENDIENTE-FIRMA-_11082023.pdf"
-data: "2024"
+data: "2023-08-11"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_AMPA-GUARDERIA-LA-GRANOTA-2023-PENDIENTE-FIRMA-_11082023.pdf"
 pagines: 6
 paraules: 1800

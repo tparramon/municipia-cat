@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43060"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306070005/2023/e7b7b8fe-f026-4eaf-8a1d-48aa54b6346c/Acta%20de%20la%20Junta%20de%20Govern%20n%BA%2020%20de%20data%2018-09-23.pdf"
-data: "2018-09-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/4306070005/2023/e7b7b8fe-f026-4eaf-8a1d-48aa54b6346c/Acta%20de%20la%20Junta%20de%20Govern%20n%BA%2020%20de%20data%2018-09-23.pdf"
 pagines: 41
 paraules: 16558

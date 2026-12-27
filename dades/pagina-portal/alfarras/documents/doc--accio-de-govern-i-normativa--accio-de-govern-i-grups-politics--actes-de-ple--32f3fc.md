@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25013"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501380001/2015/0db2def2-c8a9-4a25-a50f-5ae9085c06bc/Ple%201%20extraordinari%2009022015%20Acta.docx"
-data: "2015"
+data: "2015-02-09"
 pdf: "https://media.seu-e.cat/acteca/2501380001/2015/0db2def2-c8a9-4a25-a50f-5ae9085c06bc/Ple%201%20extraordinari%2009022015%20Acta.docx"
 pagines: 1
 paraules: 1987

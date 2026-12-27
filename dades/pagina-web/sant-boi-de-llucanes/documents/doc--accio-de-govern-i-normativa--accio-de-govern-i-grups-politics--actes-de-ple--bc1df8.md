@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Nou endarreriment del Ple del mes de gener"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_01/DEC_ALC_2022_5_ENDARRERIMENT_PLE_18012022_11012022.pdf"
-data: "2022"
+data: "2022-01-18"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_01/DEC_ALC_2022_5_ENDARRERIMENT_PLE_18012022_11012022.pdf"
 pagines: 1
 paraules: 293

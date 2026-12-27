@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43107"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310740003/2023/a2b9614e-4910-43b9-b54d-f9042daa0c9c/PE%2006072023.pdf"
-data: "2023"
+data: "2023-07-06"
 pdf: "https://media.seu-e.cat/acteca/4310740003/2023/a2b9614e-4910-43b9-b54d-f9042daa0c9c/PE%2006072023.pdf"
 pagines: 166
 paraules: 56988

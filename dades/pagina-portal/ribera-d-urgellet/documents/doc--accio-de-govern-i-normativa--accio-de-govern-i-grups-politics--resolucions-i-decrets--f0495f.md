@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 185/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+185+INICI+EXP+MODIFCACIO+ORDENAN%C3%87A+AIGUA+11122024.pdf/7aa05dcf-8dec-4f06-ba38-161345d5865e"
-data: "2024"
+data: "2024-12-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+185+INICI+EXP+MODIFCACIO+ORDENAN%C3%87A+AIGUA+11122024.pdf/7aa05dcf-8dec-4f06-ba38-161345d5865e"
 pagines: 2
 paraules: 311

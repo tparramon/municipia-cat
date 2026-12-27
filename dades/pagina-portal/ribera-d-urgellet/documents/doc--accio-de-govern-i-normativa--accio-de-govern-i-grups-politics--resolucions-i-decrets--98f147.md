@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 105/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+105+DESESTIMAR+AL%C2%B7LEGACIONS+CLARA+CAMPI+07092026.pdf/f1da4f07-4f0a-4deb-a0c7-244d8f247aad"
-data: "2026"
+data: "2026-09-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+105+DESESTIMAR+AL%C2%B7LEGACIONS+CLARA+CAMPI+07092026.pdf/f1da4f07-4f0a-4deb-a0c7-244d8f247aad"
 pagines: 7
 paraules: 2423

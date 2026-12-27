@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316490004/2025/4c4b6ece-b37b-4711-8a50-23b6da72c81c/Acta%20ple%20ordinari%2029-1-2025.pdf"
-data: "2025"
+data: "2025-01-29"
 pdf: "https://media.seu-e.cat/acteca/4316490004/2025/4c4b6ece-b37b-4711-8a50-23b6da72c81c/Acta%20ple%20ordinari%2029-1-2025.pdf"
 pagines: 14
 paraules: 6740

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2021/ebb362e9-4605-41d8-a41a-c42bf4338c52/Ple%20ord.%2031-08-2021.pdf"
-data: "2021"
+data: "2021-08-31"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2021/ebb362e9-4605-41d8-a41a-c42bf4338c52/Ple%20ord.%2031-08-2021.pdf"
 pagines: 14
 paraules: 7979

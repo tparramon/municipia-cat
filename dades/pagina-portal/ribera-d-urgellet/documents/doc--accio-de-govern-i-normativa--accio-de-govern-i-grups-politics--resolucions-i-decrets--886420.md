@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 6/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+6+ADJUDICACIO+PEDRO+MARTIN+16012026.pdf/89e4095c-b07b-4f66-a684-039bc2c9da50"
-data: "2026"
+data: "2026-01-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+6+ADJUDICACIO+PEDRO+MARTIN+16012026.pdf/89e4095c-b07b-4f66-a684-039bc2c9da50"
 pagines: 3
 paraules: 710

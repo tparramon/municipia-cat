@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710610007/2018/52c463a8-0fa5-4a64-80b6-a34aaed3e7d8/ACTA%20DE%2026%20D%27ABRIL%20N%daM%2002%20ORDIN%c0RIA%2010102018_.pdf"
-data: "2018"
+data: "2018-10-10"
 pdf: "https://media.seu-e.cat/acteca/1710610007/2018/52c463a8-0fa5-4a64-80b6-a34aaed3e7d8/ACTA%20DE%2026%20D%27ABRIL%20N%daM%2002%20ORDIN%c0RIA%2010102018_.pdf"
 pagines: 17
 paraules: 4782

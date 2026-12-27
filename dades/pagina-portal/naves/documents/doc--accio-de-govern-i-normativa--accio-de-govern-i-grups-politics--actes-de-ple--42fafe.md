@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2020/1a73b2c8-4582-4538-be1a-ff30daf50644/ACTA%204%20ordinaria%2029-07-2020.pdf"
-data: "2020"
+data: "2020-07-29"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2020/1a73b2c8-4582-4538-be1a-ff30daf50644/ACTA%204%20ordinaria%2029-07-2020.pdf"
 pagines: 8
 paraules: 2214

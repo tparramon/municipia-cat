@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 63/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+63+PAGAMENTS+MAIG+08052026.pdf/e15ad82a-e7af-4f93-a1a6-d62d1182665b"
-data: "2026"
+data: "2026-05-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+63+PAGAMENTS+MAIG+08052026.pdf/e15ad82a-e7af-4f93-a1a6-d62d1182665b"
 pagines: 2
 paraules: 354

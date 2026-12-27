@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "Acta Ple EXTRAORDINARI 21.09.2023"
 url: "https://www.odena.cat/media/repository/actes_del_ple/plens_2023/Acta_Ple_21-09-2023_aprovada.pdf"
-data: "2023"
+data: "2023-09-21"
 pdf: "https://www.odena.cat/media/repository/actes_del_ple/plens_2023/Acta_Ple_21-09-2023_aprovada.pdf"
 pagines: 12
 paraules: 5540

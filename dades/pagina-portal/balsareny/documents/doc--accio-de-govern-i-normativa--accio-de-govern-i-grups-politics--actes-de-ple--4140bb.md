@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2018/3c79c444-0614-435d-9829-8ab184eaff00/Acta%20anonimitzada%2025-1-2018.pdf"
-data: "2018"
+data: "2018-01-25"
 pdf: "https://media.seu-e.cat/acteca/801800000/2018/3c79c444-0614-435d-9829-8ab184eaff00/Acta%20anonimitzada%2025-1-2018.pdf"
 pagines: 13
 paraules: 5696

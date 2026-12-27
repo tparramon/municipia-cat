@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08181"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818100000/2011/490bba92-d417-4548-9409-03ea8fbb34bf/acta%20ple%2025-10-11.pdf"
-data: "2025-10-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/818100000/2011/490bba92-d417-4548-9409-03ea8fbb34bf/acta%20ple%2025-10-11.pdf"
 pagines: 5
 paraules: 1925

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08141"
 titol: "Ple municipal ordinari 2022 nº2 (21/03/22)"
 url: "https://seu-e.cat/documents/13767832/0/Ple+municipal+ordinari+2022+n%C2%BA2+%2821-03-2022%29.pdf/0b993e47-11f4-4683-9656-b9014dad8672"
-data: "2022"
+data: "2022-03-21"
 pdf: "https://seu-e.cat/documents/13767832/0/Ple+municipal+ordinari+2022+n%C2%BA2+%2821-03-2022%29.pdf/0b993e47-11f4-4683-9656-b9014dad8672"
 pagines: 2
 paraules: 293

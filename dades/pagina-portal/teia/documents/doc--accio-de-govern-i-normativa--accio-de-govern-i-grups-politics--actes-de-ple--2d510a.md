@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08281"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828190004/2013/84616a65-0fac-4e3d-8df8-7f4bedaf777c/2-PLE%202013-02-14%20Extraordinari.pdf"
-data: "2013"
+data: "2013-02-14"
 pdf: "https://media.seu-e.cat/acteca/828190004/2013/84616a65-0fac-4e3d-8df8-7f4bedaf777c/2-PLE%202013-02-14%20Extraordinari.pdf"
 pagines: 20
 paraules: 9889

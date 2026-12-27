@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta de la Comissió de Govern del dia 5 de novembre de 2019"
 url: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2019/11-acta-cg-05-11-2019.pdf"
-data: "2019"
+data: "2019-11-05"
 pdf: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2019/11-acta-cg-05-11-2019.pdf"
 pagines: 4
 paraules: 1512

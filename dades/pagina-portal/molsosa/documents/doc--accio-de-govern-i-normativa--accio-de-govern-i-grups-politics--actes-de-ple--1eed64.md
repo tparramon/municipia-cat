@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2011/fdbc5dae-5c62-4290-826a-23271bc9b17a/ACTA_23-02-2011.doc"
-data: "2011"
+data: "2011-02-23"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2011/fdbc5dae-5c62-4290-826a-23271bc9b17a/ACTA_23-02-2011.doc"
 pagines: 1
 paraules: 949

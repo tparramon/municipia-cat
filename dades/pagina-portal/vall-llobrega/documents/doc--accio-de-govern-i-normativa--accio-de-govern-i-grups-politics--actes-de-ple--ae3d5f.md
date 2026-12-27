@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17209"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720950006/2021/16e280c5-b842-4af1-959c-4b76372c9a15/ACTE%20PLE%20ORDINARIA%2008072021.pdf"
-data: "2021"
+data: "2021-07-08"
 pdf: "https://media.seu-e.cat/acteca/1720950006/2021/16e280c5-b842-4af1-959c-4b76372c9a15/ACTE%20PLE%20ORDINARIA%2008072021.pdf"
 pagines: 25
 paraules: 10832

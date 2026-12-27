@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2015/387c52a2-d892-4c95-8bd7-2286d1de3f77/20151211%20%20ACTA%20def%20%20PO%2010-12-15%20x%20ADM-signat.pdf"
-data: "2010-12-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/821350006/2015/387c52a2-d892-4c95-8bd7-2286d1de3f77/20151211%20%20ACTA%20def%20%20PO%2010-12-15%20x%20ADM-signat.pdf"
 pagines: 66
 paraules: 17181

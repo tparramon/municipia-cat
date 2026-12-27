@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2011/8cc4b8de-2ac0-44bb-b585-0b696405d7b4/ACTA%20PLE%20ORDINARI%2031-3-2011.doc"
-data: "2011"
+data: "2011-03-31"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2011/8cc4b8de-2ac0-44bb-b585-0b696405d7b4/ACTA%20PLE%20ORDINARI%2031-3-2011.doc"
 pagines: 1
 paraules: 6375

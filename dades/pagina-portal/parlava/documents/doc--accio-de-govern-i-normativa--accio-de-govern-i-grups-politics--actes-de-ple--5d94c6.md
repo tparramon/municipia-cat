@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17126"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712670005/2015/75624e60-cba2-4419-86f0-7129c67ec1b0/1%20de%2019-2-2015.pdf"
-data: "2015"
+data: "2015-02-19"
 pdf: "https://media.seu-e.cat/acteca/1712670005/2015/75624e60-cba2-4419-86f0-7129c67ec1b0/1%20de%2019-2-2015.pdf"
 pagines: 8
 paraules: 3641

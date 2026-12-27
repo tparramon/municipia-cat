@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2025/1834d280-895e-4b22-8746-01e4f982e131/04-PLE%20EXTRAORDINARI%2017-06-2025.pdf"
-data: "2025"
+data: "2025-06-17"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2025/1834d280-895e-4b22-8746-01e4f982e131/04-PLE%20EXTRAORDINARI%2017-06-2025.pdf"
 pagines: 7
 paraules: 2259

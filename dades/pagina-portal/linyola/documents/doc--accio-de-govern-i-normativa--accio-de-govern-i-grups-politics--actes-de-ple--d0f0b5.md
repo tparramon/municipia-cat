@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2022/7c1a7d37-ca47-4569-afb5-f6c452d9953c/5%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2028-9-2022.pdf"
-data: "2022"
+data: "2022-09-28"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2022/7c1a7d37-ca47-4569-afb5-f6c452d9953c/5%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2028-9-2022.pdf"
 pagines: 11
 paraules: 8178

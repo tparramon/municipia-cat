@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 100/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+100+ACTA+DE+COMPROMIS+AMB+INCASOL+21072022.pdf/77aa3892-cc63-4b28-a8d7-917a10849117"
-data: "2022"
+data: "2022-07-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+100+ACTA+DE+COMPROMIS+AMB+INCASOL+21072022.pdf/77aa3892-cc63-4b28-a8d7-917a10849117"
 pagines: 2
 paraules: 1083

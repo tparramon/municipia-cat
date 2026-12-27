@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314440003/2016/462c7ee4-e1bc-4816-b6bf-d9f7293c6e13/08%20ple%2030-05-2016%20eleccions.pdf"
-data: "2016"
+data: "2016-05-30"
 pdf: "https://media.seu-e.cat/acteca/4314440003/2016/462c7ee4-e1bc-4816-b6bf-d9f7293c6e13/08%20ple%2030-05-2016%20eleccions.pdf"
 pagines: 3
 paraules: 1109

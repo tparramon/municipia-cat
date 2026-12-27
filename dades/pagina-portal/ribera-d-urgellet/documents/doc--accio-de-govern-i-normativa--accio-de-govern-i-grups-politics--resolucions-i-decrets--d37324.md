@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 71/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+71+APROVACIO+CERTIFICACIO+21072025.pdf/0940d9e9-a27e-4db4-86a8-43bed307d5b1"
-data: "2025"
+data: "2025-07-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+71+APROVACIO+CERTIFICACIO+21072025.pdf/0940d9e9-a27e-4db4-86a8-43bed307d5b1"
 pagines: 1
 paraules: 156

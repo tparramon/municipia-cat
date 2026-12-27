@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08094"
 titol: "Convocatòria junta"
 url: "https://www.lagranada.cat/media/repository/documents_oficials/juntes_govern/CONVOCATORIA_JGL_NUM_19_9-12-2026.pdf"
-data: "2026"
+data: "2026-12-09"
 pdf: "https://www.lagranada.cat/media/repository/documents_oficials/juntes_govern/CONVOCATORIA_JGL_NUM_19_9-12-2026.pdf"
 pagines: 2
 paraules: 577

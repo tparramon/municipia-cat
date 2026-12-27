@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17014"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701440003/2016/38b0b606-5c80-48f2-9c62-87b3660eaf29/Acta%20Ple%2029062016.doc"
-data: "2016"
+data: "2016-06-29"
 pdf: "https://media.seu-e.cat/acteca/1701440003/2016/38b0b606-5c80-48f2-9c62-87b3660eaf29/Acta%20Ple%2029062016.doc"
 pagines: 1
 paraules: 3660

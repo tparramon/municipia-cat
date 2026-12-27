@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2013/3ddd0eb7-e08a-4dce-bd15-2fc4640a138b/ACTA%2021-6-2013.pdf"
-data: "2013"
+data: "2013-06-21"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2013/3ddd0eb7-e08a-4dce-bd15-2fc4640a138b/ACTA%2021-6-2013.pdf"
 pagines: 2
 paraules: 833

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390390004/2019/2cead827-ee59-44f4-9847-297ce9eab1d8/13-Ple%2014-11-2019.pdf"
-data: "2019"
+data: "2019-11-14"
 pdf: "https://media.seu-e.cat/acteca/4390390004/2019/2cead827-ee59-44f4-9847-297ce9eab1d8/13-Ple%2014-11-2019.pdf"
 pagines: 3
 paraules: 1076

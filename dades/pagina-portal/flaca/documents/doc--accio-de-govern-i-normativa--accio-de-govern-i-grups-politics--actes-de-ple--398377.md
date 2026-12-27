@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2020/6688681d-44b3-4cdf-ba80-b4a10dd61e8a/02-JGLO%2028-01-2020.pdf"
-data: "2020"
+data: "2020-01-28"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2020/6688681d-44b3-4cdf-ba80-b4a10dd61e8a/02-JGLO%2028-01-2020.pdf"
 pagines: 23
 paraules: 10344

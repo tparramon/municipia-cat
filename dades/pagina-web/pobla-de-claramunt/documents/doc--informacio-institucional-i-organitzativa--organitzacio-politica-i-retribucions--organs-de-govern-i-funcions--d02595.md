@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Decret Convocatòria Ple Extraordinari 19 de juny del 2024"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2024/2024_1405_Decret_Convocatoria_Ple_Extraordinari_19-06-2024.pdf"
-data: "2024"
+data: "2024-06-19"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2024/2024_1405_Decret_Convocatoria_Ple_Extraordinari_19-06-2024.pdf"
 pagines: 1
 paraules: 480

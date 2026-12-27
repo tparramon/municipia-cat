@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2020/7ef5ef16-d280-4ca6-86a4-ffbf54db3598/1-Aprovaci%f3%20Acta%20Ple%20ordinari%2031032020_signada.pdf"
-data: "2020"
+data: "2020-03-31"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2020/7ef5ef16-d280-4ca6-86a4-ffbf54db3598/1-Aprovaci%f3%20Acta%20Ple%20ordinari%2031032020_signada.pdf"
 pagines: 32
 paraules: 12634

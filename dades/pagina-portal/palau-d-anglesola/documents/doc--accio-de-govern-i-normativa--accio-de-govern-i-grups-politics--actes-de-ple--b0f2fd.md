@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2018/8a014cd8-0519-4421-a450-2a789aa492b8/Ple%20ord.%2027-06-18.pdf"
-data: "2027-06-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2018/8a014cd8-0519-4421-a450-2a789aa492b8/Ple%20ord.%2027-06-18.pdf"
 pagines: 35
 paraules: 16875

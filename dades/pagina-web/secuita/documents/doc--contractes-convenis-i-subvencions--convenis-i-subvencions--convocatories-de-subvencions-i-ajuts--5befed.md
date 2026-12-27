@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "43144"
 titol: "Relació de les subvencions atorgades per la Diputació de Tarragona l’exercici 2019"
 url: "https://lasecuita.cat/wp-content/uploads/2021/09/lasecuita-subvencions-dipta-2019-actualitzacio-08092021.pdf"
-data: "2019"
+data: "2021-09-08"
 pdf: "https://lasecuita.cat/wp-content/uploads/2021/09/lasecuita-subvencions-dipta-2019-actualitzacio-08092021.pdf"
 pagines: 2
 paraules: 209

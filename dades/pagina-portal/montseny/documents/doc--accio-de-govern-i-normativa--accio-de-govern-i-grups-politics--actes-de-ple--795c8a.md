@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2017/81a6125c-e125-489d-bd07-e9d65e37c2c3/PLE%203-4-2017.pdf"
-data: "2017"
+data: "2017-04-03"
 pdf: "https://media.seu-e.cat/acteca/813790004/2017/81a6125c-e125-489d-bd07-e9d65e37c2c3/PLE%203-4-2017.pdf"
 pagines: 10
 paraules: 4662

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2023/ccd2ef26-5d65-4f46-a31c-caa409cb489d/acta%20ple%20cabanelles%20se%205.2023%2017062023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2023/ccd2ef26-5d65-4f46-a31c-caa409cb489d/acta%20ple%20cabanelles%20se%205.2023%2017062023.pdf"
 pagines: 7
 paraules: 2734

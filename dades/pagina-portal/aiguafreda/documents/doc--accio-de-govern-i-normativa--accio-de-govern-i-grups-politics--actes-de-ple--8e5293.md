@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08014"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801420002/2017/3d1705a2-602e-4fc0-b2a5-0bee134f8edb/ACTA%20DEL%20PLE%202017-0005%20[Acta%20Ple%20%20Extraordinari%2019-10-2017].pdf"
-data: "2017"
+data: "2017-10-19"
 pdf: "https://media.seu-e.cat/acteca/801420002/2017/3d1705a2-602e-4fc0-b2a5-0bee134f8edb/ACTA%20DEL%20PLE%202017-0005%20[Acta%20Ple%20%20Extraordinari%2019-10-2017].pdf"
 pagines: 7
 paraules: 3230

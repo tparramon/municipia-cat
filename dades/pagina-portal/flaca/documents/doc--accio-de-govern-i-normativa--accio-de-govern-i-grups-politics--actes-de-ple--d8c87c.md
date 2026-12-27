@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2023/3208cde1-f26a-48b0-a3c4-08e3a03c1c0d/09-PLE%20ORDINARI%2025-07-2023.pdf"
-data: "2023"
+data: "2023-07-25"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2023/3208cde1-f26a-48b0-a3c4-08e3a03c1c0d/09-PLE%20ORDINARI%2025-07-2023.pdf"
 pagines: 12
 paraules: 5731

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811150006/2023/0452dc06-761a-4143-a562-fa4614600d2f/Acta%20Ple%20%205%20extr.%20ajuntament_CARTIPAS%20PLE%2027-6-2023.docx"
-data: "2023"
+data: "2023-06-27"
 pdf: "https://media.seu-e.cat/acteca/811150006/2023/0452dc06-761a-4143-a562-fa4614600d2f/Acta%20Ple%20%205%20extr.%20ajuntament_CARTIPAS%20PLE%2027-6-2023.docx"
 pagines: 1
 paraules: 2542

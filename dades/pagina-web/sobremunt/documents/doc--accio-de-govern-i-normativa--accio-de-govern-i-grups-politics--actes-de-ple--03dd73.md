@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "Acta 25 octubre de 2022"
 url: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/ACTA_PLE__ACTA_PLE_25_D_OCTUBRE_DE_2022_19112022.pdf"
-data: "2022"
+data: "2022-11-19"
 pdf: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/ACTA_PLE__ACTA_PLE_25_D_OCTUBRE_DE_2022_19112022.pdf"
 pagines: 45
 paraules: 21516

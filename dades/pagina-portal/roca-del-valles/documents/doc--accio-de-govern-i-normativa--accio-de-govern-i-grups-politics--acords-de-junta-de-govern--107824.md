@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-9: 22 de maig de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-05-22.pdf/370ff9ff-bbd8-41b1-b4e7-e2262fa0743d"
-data: "2026"
+data: "2026-05-22"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-05-22.pdf/370ff9ff-bbd8-41b1-b4e7-e2262fa0743d"
 pagines: 2
 paraules: 449

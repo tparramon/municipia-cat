@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 33/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+33+LLIC+OBRES+GAS+NATURAL+09032023.pdf/b4d296ec-2719-46f7-bc97-5c502750bfca"
-data: "2023"
+data: "2023-03-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+33+LLIC+OBRES+GAS+NATURAL+09032023.pdf/b4d296ec-2719-46f7-bc97-5c502750bfca"
 pagines: 2
 paraules: 594

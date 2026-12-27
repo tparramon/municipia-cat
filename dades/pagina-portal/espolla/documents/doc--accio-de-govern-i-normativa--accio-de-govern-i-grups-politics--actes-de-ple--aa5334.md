@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2021/31d98293-c1af-4b83-9092-37c462d0e5f0/ACTA_PLE%20EXTRA%2002_2021%2001022021.pdf"
-data: "2021"
+data: "2021-02-01"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2021/31d98293-c1af-4b83-9092-37c462d0e5f0/ACTA_PLE%20EXTRA%2002_2021%2001022021.pdf"
 pagines: 11
 paraules: 5849

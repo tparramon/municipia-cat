@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 72/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+72+APROVA+BASES+I+CONTRACTACIO+12062023.pdf/5a15ac84-448e-445a-a04d-88b76abd4350"
-data: "2023"
+data: "2023-06-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+72+APROVA+BASES+I+CONTRACTACIO+12062023.pdf/5a15ac84-448e-445a-a04d-88b76abd4350"
 pagines: 1
 paraules: 213

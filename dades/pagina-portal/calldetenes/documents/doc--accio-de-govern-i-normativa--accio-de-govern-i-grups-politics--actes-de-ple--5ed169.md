@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2012/a9c05a92-476f-45bd-b74e-08e13a86ed07/5.-ACTA%20DE%20SESSI%d3%20EXTRAORDINARIA%20DEL%20PLE%20%20DE%2022-3-2012.docx"
-data: "2012"
+data: "2012-03-22"
 pdf: "https://media.seu-e.cat/acteca/803700000/2012/a9c05a92-476f-45bd-b74e-08e13a86ed07/5.-ACTA%20DE%20SESSI%d3%20EXTRAORDINARIA%20DEL%20PLE%20%20DE%2022-3-2012.docx"
 pagines: 1
 paraules: 3690

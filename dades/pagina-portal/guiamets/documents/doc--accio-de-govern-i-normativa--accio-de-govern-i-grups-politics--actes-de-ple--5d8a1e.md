@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2017/5e641f5b-f1e0-4721-ae0d-102ef10c6d08/8%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2014-12-2017.pdf"
-data: "2017"
+data: "2017-12-14"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2017/5e641f5b-f1e0-4721-ae0d-102ef10c6d08/8%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2014-12-2017.pdf"
 pagines: 8
 paraules: 2291

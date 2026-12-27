@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704640003/2025/f65c4dfc-8738-463b-aa25-7fa1309a9136/ACTA_PLE_19032025_FIRMADA_26052025.pdf"
-data: "2025"
+data: "2025-03-19"
 pdf: "https://media.seu-e.cat/acteca/1704640003/2025/f65c4dfc-8738-463b-aa25-7fa1309a9136/ACTA_PLE_19032025_FIRMADA_26052025.pdf"
 pagines: 26
 paraules: 8942

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818590004/2024/3fb0814b-022b-4165-bf48-911c10e274b9/ACTA%20PLE%2008-05-11%20SIGNADA.pdf"
-data: "2008-05-11"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/818590004/2024/3fb0814b-022b-4165-bf48-911c10e274b9/ACTA%20PLE%2008-05-11%20SIGNADA.pdf"
 pagines: 40
 paraules: 17466

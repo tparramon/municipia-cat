@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08065"
 titol: "Acta"
 url: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/actes_del_ple/2023/actes/ACTA_CONSTITUCIO_17062023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/actes_del_ple/2023/actes/ACTA_CONSTITUCIO_17062023.pdf"
 pagines: 3
 paraules: 1956

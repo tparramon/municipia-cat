@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2018/10226386-6e8e-429b-9568-ad0d30863bfb/2-ActaPle30-10-2018.pdf"
-data: "2018"
+data: "2018-10-30"
 pdf: "https://media.seu-e.cat/acteca/814830008/2018/10226386-6e8e-429b-9568-ad0d30863bfb/2-ActaPle30-10-2018.pdf"
 pagines: 140
 paraules: 58545

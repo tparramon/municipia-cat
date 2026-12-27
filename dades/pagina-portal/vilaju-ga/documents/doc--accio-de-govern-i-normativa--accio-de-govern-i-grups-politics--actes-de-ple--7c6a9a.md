@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2013/84c988e7-90c4-4a7b-b671-5054fa52561b/ACTA%20PLE%20EXT.%2029-01-2013.pdf"
-data: "2013"
+data: "2013-01-29"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2013/84c988e7-90c4-4a7b-b671-5054fa52561b/ACTA%20PLE%20EXT.%2029-01-2013.pdf"
 pagines: 8
 paraules: 2322

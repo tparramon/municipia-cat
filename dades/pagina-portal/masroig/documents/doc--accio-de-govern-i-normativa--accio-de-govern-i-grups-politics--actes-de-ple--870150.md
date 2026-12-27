@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43082"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308250006/2011/b18fad74-318f-4710-8b62-ed2003dc8479/05-11-ACTA-EXTR-%2007-07-11-organitzaci%f3-signada.pdf"
-data: "2007-07-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4308250006/2011/b18fad74-318f-4710-8b62-ed2003dc8479/05-11-ACTA-EXTR-%2007-07-11-organitzaci%f3-signada.pdf"
 pagines: 4
 paraules: 2131

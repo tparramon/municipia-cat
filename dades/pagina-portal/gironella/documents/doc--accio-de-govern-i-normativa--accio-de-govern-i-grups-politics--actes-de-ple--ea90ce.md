@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809240003/2011/d09a5a3e-959f-4676-bd54-d117b9d347a2/ACTA%20PLE%202011-06-30.pdf"
-data: "2011"
+data: "2011-06-30"
 pdf: "https://media.seu-e.cat/acteca/809240003/2011/d09a5a3e-959f-4676-bd54-d117b9d347a2/ACTA%20PLE%202011-06-30.pdf"
 pagines: 18
 paraules: 5782

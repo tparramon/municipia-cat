@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Convotactòria Ple Extraordinari (30 d'abril de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/3-decret-convocatoria-pe-30-04-2019-1153822.pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://docs.hoobaweb.com/2063/3-decret-convocatoria-pe-30-04-2019-1153822.pdf"
 pagines: 2
 paraules: 377

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17130"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713060009/2015/55453021-5a23-48c7-8405-68ee10f840f9/acta%20ple%20%2007-12-2015.pdf"
-data: "2015"
+data: "2015-12-07"
 pdf: "https://media.seu-e.cat/acteca/1713060009/2015/55453021-5a23-48c7-8405-68ee10f840f9/acta%20ple%20%2007-12-2015.pdf"
 pagines: 5
 paraules: 1562

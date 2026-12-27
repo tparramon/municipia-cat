@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2016/8af9d90d-07b8-492b-bb0f-601875c33572/Acta%20n%BA%2010%20-%20Ple%2027-10-2016.pdf"
-data: "2016"
+data: "2016-10-27"
 pdf: "https://media.seu-e.cat/acteca/804620002/2016/8af9d90d-07b8-492b-bb0f-601875c33572/Acta%20n%BA%2010%20-%20Ple%2027-10-2016.pdf"
 pagines: 12
 paraules: 5890

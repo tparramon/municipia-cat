@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2025/cdc3ad05-1823-4e59-8752-2b31b5e3e186/ACTA%20DEL%20PLE%20ORDINARI%20OCTUBRE%202025%2013102025.pdf"
-data: "2025"
+data: "2025-10-13"
 pdf: "https://media.seu-e.cat/acteca/810000000/2025/cdc3ad05-1823-4e59-8752-2b31b5e3e186/ACTA%20DEL%20PLE%20ORDINARI%20OCTUBRE%202025%2013102025.pdf"
 pagines: 65
 paraules: 33444

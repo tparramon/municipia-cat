@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2021/2fbff625-c288-42aa-bc5a-528d6a5ef79f/Acta%20Ple%20de%2023122021.pdf"
-data: "2021"
+data: "2021-12-23"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2021/2fbff625-c288-42aa-bc5a-528d6a5ef79f/Acta%20Ple%20de%2023122021.pdf"
 pagines: 4
 paraules: 1366

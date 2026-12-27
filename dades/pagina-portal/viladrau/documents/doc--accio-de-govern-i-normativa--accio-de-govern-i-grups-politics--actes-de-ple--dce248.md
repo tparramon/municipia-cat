@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2026/a7efaf43-a8d0-4160-9a1d-ef9f300c6d93/ACTA%20PLE%20PE%2002022026%20-2-.pdf"
-data: "2026"
+data: "2026-02-02"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2026/a7efaf43-a8d0-4160-9a1d-ef9f300c6d93/ACTA%20PLE%20PE%2002022026%20-2-.pdf"
 pagines: 9
 paraules: 4575

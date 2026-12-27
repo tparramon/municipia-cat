@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 11/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+11+ASSABENTAT+GEMMA+SANSA+02022026.pdf/45791594-7d9c-45af-9d2b-7ec62f78c337"
-data: "2026"
+data: "2026-02-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+11+ASSABENTAT+GEMMA+SANSA+02022026.pdf/45791594-7d9c-45af-9d2b-7ec62f78c337"
 pagines: 2
 paraules: 290

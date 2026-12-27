@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2020/b22e6d48-62db-45cf-ad22-a926545eb2b4/2%20ACTA%20DE%20PLE%2019062020.pdf"
-data: "2020"
+data: "2020-06-19"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2020/b22e6d48-62db-45cf-ad22-a926545eb2b4/2%20ACTA%20DE%20PLE%2019062020.pdf"
 pagines: 15
 paraules: 5068

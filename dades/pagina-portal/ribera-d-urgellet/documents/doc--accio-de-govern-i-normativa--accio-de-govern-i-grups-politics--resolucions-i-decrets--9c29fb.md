@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 14/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+14+JOSEFA+PUBILL+29012021.pdf/510d3024-0e1b-4054-8c1b-fbf98e777e1b"
-data: "2021"
+data: "2021-01-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+14+JOSEFA+PUBILL+29012021.pdf/510d3024-0e1b-4054-8c1b-fbf98e777e1b"
 pagines: 2
 paraules: 421

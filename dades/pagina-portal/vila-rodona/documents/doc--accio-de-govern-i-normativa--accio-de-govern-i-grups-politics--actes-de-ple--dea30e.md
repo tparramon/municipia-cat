@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2017/f97f7a04-3224-401d-af4d-02cd4748d15a/ACTA%20DEL%20PLE%202017%20-%20ACTA%2002-10-17.pdf"
-data: "2002-10-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2017/f97f7a04-3224-401d-af4d-02cd4748d15a/ACTA%20DEL%20PLE%202017%20-%20ACTA%2002-10-17.pdf"
 pagines: 52
 paraules: 18999

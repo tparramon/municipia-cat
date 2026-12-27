@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2013/517dc976-5dcb-4f62-a23d-5cd647b01f06/ACTA%20SESSI%d3%20EXTRAORDINARIA%2020-02-13.pdf"
-data: "2020-02-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/829000000/2013/517dc976-5dcb-4f62-a23d-5cd647b01f06/ACTA%20SESSI%d3%20EXTRAORDINARIA%2020-02-13.pdf"
 pagines: 6
 paraules: 2945

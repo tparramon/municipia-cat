@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2021/7365f69f-a06c-41f4-94e3-c6191223973f/1-21%20ACTA%20SESSI%d3%20PLE%20DEL%2020-01-2021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2021/7365f69f-a06c-41f4-94e3-c6191223973f/1-21%20ACTA%20SESSI%d3%20PLE%20DEL%2020-01-2021.pdf"
 pagines: 4
 paraules: 1344

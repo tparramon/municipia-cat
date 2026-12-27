@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17161"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716160009/2017/130eb839-3264-4643-bce9-f25f07d43fb7/ACTA%20008-2017%20DE%2012-07-2017.pdf"
-data: "2017"
+data: "2017-07-12"
 pdf: "https://media.seu-e.cat/acteca/1716160009/2017/130eb839-3264-4643-bce9-f25f07d43fb7/ACTA%20008-2017%20DE%2012-07-2017.pdf"
 pagines: 15
 paraules: 5162

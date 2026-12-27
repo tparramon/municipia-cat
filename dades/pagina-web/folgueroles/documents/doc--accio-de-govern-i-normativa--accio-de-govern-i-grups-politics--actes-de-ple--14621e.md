@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Ple Ordinari 13 de maig de 2025"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2025/convoc_ple_13052025.pdf"
-data: "2025"
+data: "2025-05-13"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2025/convoc_ple_13052025.pdf"
 pagines: 2
 paraules: 130

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2024/ba6c36ca-3fb7-4c7b-91e6-afdfb96b6e42/ACTA%20SESSIO%20ORDINARIA%2001%2022012024.pdf"
-data: "2024"
+data: "2024-01-22"
 pdf: "https://media.seu-e.cat/acteca/822860009/2024/ba6c36ca-3fb7-4c7b-91e6-afdfb96b6e42/ACTA%20SESSIO%20ORDINARIA%2001%2022012024.pdf"
 pagines: 11
 paraules: 3772

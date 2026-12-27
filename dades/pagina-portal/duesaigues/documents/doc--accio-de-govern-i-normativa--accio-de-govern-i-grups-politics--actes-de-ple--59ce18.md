@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43053"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305370005/2014/fb293797-4528-4c39-9d98-d04e36165669/Acta%20ple%20extra%206-11-2014.pdf"
-data: "2014"
+data: "2014-11-06"
 pdf: "https://media.seu-e.cat/acteca/4305370005/2014/fb293797-4528-4c39-9d98-d04e36165669/Acta%20ple%20extra%206-11-2014.pdf"
 pagines: 7
 paraules: 2439

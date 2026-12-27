@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 17/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+17+LLIC+TANIA+RIVAS+03032025.pdf/b3b2b24f-1a8c-4571-96cd-437ad763814b"
-data: "2025"
+data: "2025-03-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+17+LLIC+TANIA+RIVAS+03032025.pdf/b3b2b24f-1a8c-4571-96cd-437ad763814b"
 pagines: 3
 paraules: 778

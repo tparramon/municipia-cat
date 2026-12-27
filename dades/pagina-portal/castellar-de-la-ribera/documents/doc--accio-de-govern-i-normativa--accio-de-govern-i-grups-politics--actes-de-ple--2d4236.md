@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2506420002/2011/db567410-2b7c-401f-b120-f5af8ea85ed8/Acta1%20EXTRAORDINARIA%2019-01-2011.doc"
-data: "2011"
+data: "2011-01-19"
 pdf: "https://media.seu-e.cat/acteca/2506420002/2011/db567410-2b7c-401f-b120-f5af8ea85ed8/Acta1%20EXTRAORDINARIA%2019-01-2011.doc"
 pagines: 1
 paraules: 654

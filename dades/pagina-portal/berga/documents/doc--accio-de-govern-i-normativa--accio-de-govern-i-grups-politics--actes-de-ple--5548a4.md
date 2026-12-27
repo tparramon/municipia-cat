@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2026/473ae91b-efc7-47b0-b105-775290dac76c/ACTA%20PL_2026_11%20de%2003-09-26%20ANON.pdf"
-data: "2003-09-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/802290004/2026/473ae91b-efc7-47b0-b105-775290dac76c/ACTA%20PL_2026_11%20de%2003-09-26%20ANON.pdf"
 pagines: 45
 paraules: 15564

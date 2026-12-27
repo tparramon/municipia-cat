@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2024/0dddf99f-d08d-4b37-b54f-bf12355348b5/2-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2025-03-2024.pdf"
-data: "2024"
+data: "2024-03-25"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2024/0dddf99f-d08d-4b37-b54f-bf12355348b5/2-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2025-03-2024.pdf"
 pagines: 14
 paraules: 6894

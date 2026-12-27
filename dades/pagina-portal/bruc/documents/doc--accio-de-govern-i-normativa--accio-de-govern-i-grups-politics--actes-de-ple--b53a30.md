@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2019/2b4f6ce7-837a-4bbc-a142-5c52a988cc0c/ACTA%20%20SE%2001042019.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/802530008/2019/2b4f6ce7-837a-4bbc-a142-5c52a988cc0c/ACTA%20%20SE%2001042019.pdf"
 pagines: 26
 paraules: 9321

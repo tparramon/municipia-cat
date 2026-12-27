@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2019/e8f3ae6f-e437-40a6-9379-06bc2fd4c411/Acta%20n%fam.%205%2029-04-2019%20-%20sorteig%20mesa%20electoral%20locals.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2019/e8f3ae6f-e437-40a6-9379-06bc2fd4c411/Acta%20n%fam.%205%2029-04-2019%20-%20sorteig%20mesa%20electoral%20locals.pdf"
 pagines: 2
 paraules: 667

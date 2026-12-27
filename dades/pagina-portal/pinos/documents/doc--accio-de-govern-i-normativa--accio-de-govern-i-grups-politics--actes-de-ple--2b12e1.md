@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516730008/2012/63a56730-de3c-4d40-be50-9a269089562e/PLE05102012.pdf"
-data: "2012"
+data: "2012-10-05"
 pdf: "https://media.seu-e.cat/acteca/2516730008/2012/63a56730-de3c-4d40-be50-9a269089562e/PLE05102012.pdf"
 pagines: 13
 paraules: 6522

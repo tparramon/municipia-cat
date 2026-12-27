@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2021/b422b8ca-eb36-43e9-b832-460a4aea5136/ACTA%20DE%20SESSI%d3%20DEL%20PLE%2020122021.pdf"
-data: "2021"
+data: "2021-12-20"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2021/b422b8ca-eb36-43e9-b832-460a4aea5136/ACTA%20DE%20SESSI%d3%20DEL%20PLE%2020122021.pdf"
 pagines: 9
 paraules: 2124

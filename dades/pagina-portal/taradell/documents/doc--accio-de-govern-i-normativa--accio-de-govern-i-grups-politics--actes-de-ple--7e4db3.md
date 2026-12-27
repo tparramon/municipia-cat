@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2020/09a82922-cf8f-4362-a12e-e5e4858aaebf/Acta%20Ple%20extra%2030-04-2020.pdf"
-data: "2020"
+data: "2020-04-30"
 pdf: "https://media.seu-e.cat/acteca/827850006/2020/09a82922-cf8f-4362-a12e-e5e4858aaebf/Acta%20Ple%20extra%2030-04-2020.pdf"
 pagines: 35
 paraules: 14776

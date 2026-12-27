@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890580001/2014/150c26af-4d7f-451f-9774-0fb7298d7ae9/ple%20ordinari%20num.%2010,%2014-11-2014.pdf"
-data: "2014"
+data: "2014-11-14"
 pdf: "https://media.seu-e.cat/acteca/890580001/2014/150c26af-4d7f-451f-9774-0fb7298d7ae9/ple%20ordinari%20num.%2010,%2014-11-2014.pdf"
 pagines: 6
 paraules: 1995

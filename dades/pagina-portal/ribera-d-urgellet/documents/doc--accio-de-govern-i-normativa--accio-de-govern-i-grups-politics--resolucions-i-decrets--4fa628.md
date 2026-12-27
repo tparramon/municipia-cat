@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 120/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+120+CANVI+DE+NOM+24092021.pdf/29df2ceb-98b0-4b78-b3ff-e7bc4f05fa95"
-data: "2021"
+data: "2021-09-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+120+CANVI+DE+NOM+24092021.pdf/29df2ceb-98b0-4b78-b3ff-e7bc4f05fa95"
 pagines: 1
 paraules: 257

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 31 de juliol de 2024"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2024/5_2024_31072024/DEC_CONVOCATORIA_PLE_31072024___26072024.pdf"
-data: "2024"
+data: "2024-07-31"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2024/5_2024_31072024/DEC_CONVOCATORIA_PLE_31072024___26072024.pdf"
 pagines: 1
 paraules: 483

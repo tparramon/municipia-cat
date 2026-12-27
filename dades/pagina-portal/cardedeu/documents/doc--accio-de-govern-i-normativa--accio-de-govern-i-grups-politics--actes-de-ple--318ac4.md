@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2022/7f21782e-69b1-47f2-94f5-588470789a76/10%20-%20Acta%20n%BA%2010%20-%20Ple%2029-09-2022.pdf"
-data: "2022"
+data: "2022-09-29"
 pdf: "https://media.seu-e.cat/acteca/804620002/2022/7f21782e-69b1-47f2-94f5-588470789a76/10%20-%20Acta%20n%BA%2010%20-%20Ple%2029-09-2022.pdf"
 pagines: 29
 paraules: 11165

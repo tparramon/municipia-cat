@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 4 de febrer de 2026 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2026/ACTA/02._AC.04-02-2026.SO.pdf"
-data: "2026"
+data: "2026-02-04"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2026/ACTA/02._AC.04-02-2026.SO.pdf"
 pagines: 27
 paraules: 12387

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08188"
 titol: "Modificació"
 url: "https://www.sagas.cat/media/repository/Anuncis/MODIFICACIO_PUNTUAL_PLA_ESPECIAL_CASAPONSA_09-10-2026.pdf"
-data: "2026"
+data: "2026-10-09"
 pdf: "https://www.sagas.cat/media/repository/Anuncis/MODIFICACIO_PUNTUAL_PLA_ESPECIAL_CASAPONSA_09-10-2026.pdf"
 pagines: 37
 paraules: 8042

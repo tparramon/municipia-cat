@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2018/9cdab4f4-a2c7-45b0-a19a-51a39a1afef5/ACTA_PLE%20005%202018%20ORD_OCTUBRE%2001102018.pdf"
-data: "2018"
+data: "2018-10-01"
 pdf: "https://media.seu-e.cat/acteca/830360009/2018/9cdab4f4-a2c7-45b0-a19a-51a39a1afef5/ACTA_PLE%20005%202018%20ORD_OCTUBRE%2001102018.pdf"
 pagines: 3
 paraules: 980

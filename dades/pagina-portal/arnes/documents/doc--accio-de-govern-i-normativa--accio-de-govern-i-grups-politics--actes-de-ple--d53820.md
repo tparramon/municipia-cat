@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301890004/2017/53562657-a47f-4a72-bba1-5f4b1f6433b3/ACTA%209%20PLE%20ORGANITZACI%d3%20%2022-11-2017-signat.pdf"
-data: "2017"
+data: "2017-11-22"
 pdf: "https://media.seu-e.cat/acteca/4301890004/2017/53562657-a47f-4a72-bba1-5f4b1f6433b3/ACTA%209%20PLE%20ORGANITZACI%d3%20%2022-11-2017-signat.pdf"
 pagines: 10
 paraules: 3566

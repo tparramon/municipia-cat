@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 47/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+47++PAGAMENTS+MAR%C3%87+web+24032023.pdf/4174698b-1239-4846-b328-2c2baa140418"
-data: "2023"
+data: "2023-03-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+47++PAGAMENTS+MAR%C3%87+web+24032023.pdf/4174698b-1239-4846-b328-2c2baa140418"
 pagines: 1
 paraules: 132

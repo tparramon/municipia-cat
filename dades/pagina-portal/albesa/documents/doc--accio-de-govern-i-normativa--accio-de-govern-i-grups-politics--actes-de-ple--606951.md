@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2013/dc54a57b-e91f-434b-99c3-66d7f08a427d/1ACTA%20DEL%20PLE%20DE%2028-01-2013.doc"
-data: "2013"
+data: "2013-01-28"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2013/dc54a57b-e91f-434b-99c3-66d7f08a427d/1ACTA%20DEL%20PLE%20DE%2028-01-2013.doc"
 pagines: 1
 paraules: 7827

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2018/699d4188-5a2e-4fda-bdb7-51c949970201/ACTA%20SESSIO%20EXT%2026022018.pdf"
-data: "2018"
+data: "2018-02-26"
 pdf: "https://media.seu-e.cat/acteca/822860009/2018/699d4188-5a2e-4fda-bdb7-51c949970201/ACTA%20SESSIO%20EXT%2026022018.pdf"
 pagines: 2
 paraules: 750

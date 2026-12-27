@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2024/df504b7f-e644-4254-b907-a9b1b7cd712c/11%20ACTA%20SO%2002-12-2024.pdf"
-data: "2024"
+data: "2024-12-02"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2024/df504b7f-e644-4254-b907-a9b1b7cd712c/11%20ACTA%20SO%2002-12-2024.pdf"
 pagines: 82
 paraules: 34775

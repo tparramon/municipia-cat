@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 79/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+79+LLIC+OBRES+LASEUPORC+05082025.pdf/2ee523a9-9146-4eb8-9fb2-dbd069a59065"
-data: "2025"
+data: "2025-08-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+79+LLIC+OBRES+LASEUPORC+05082025.pdf/2ee523a9-9146-4eb8-9fb2-dbd069a59065"
 pagines: 8
 paraules: 2251

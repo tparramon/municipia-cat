@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Acta Ple ordinari 27 de setembre de 2021"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_ORDINARI_27092021.pdf"
-data: "2021"
+data: "2021-09-27"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_ORDINARI_27092021.pdf"
 pagines: 12
 paraules: 6615

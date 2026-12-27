@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2013/831b2fc0-ec89-49e7-845a-dd0487b49b9f/2011-2015%20PLE%2025%202013-12-30.pdf"
-data: "2013"
+data: "2013-12-30"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2013/831b2fc0-ec89-49e7-845a-dd0487b49b9f/2011-2015%20PLE%2025%202013-12-30.pdf"
 pagines: 14
 paraules: 12472

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2025/8b19eaa2-9106-4002-ac4d-233ef7619a48/ACTA_PLE_2025_3_ORDINARI%2026%20DE%20MAIG_13102025.PDF"
-data: "2025"
+data: "2025-10-13"
 pdf: "https://media.seu-e.cat/acteca/807870005/2025/8b19eaa2-9106-4002-ac4d-233ef7619a48/ACTA_PLE_2025_3_ORDINARI%2026%20DE%20MAIG_13102025.PDF"
 pagines: 12
 paraules: 4871

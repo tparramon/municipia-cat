@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25129"
 titol: "Acta del Ple de 13 d'abril de 2024"
 url: "https://www.llobera.cat/ajuntament/actes-dels-plens/num-8-de-13-04-2024-extraordinaria.pdf/view"
-data: "2024"
+data: "2024-04-13"
 pdf: "https://www.llobera.cat/ajuntament/actes-dels-plens/num-8-de-13-04-2024-extraordinaria.pdf/view"
 pagines: 5
 paraules: 605

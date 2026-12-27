@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25094"
 titol: "DOGC NÚM. 4198-17.8.2004 NNSS FORADADA"
 url: "https://www.foradada.cat/ajuntament/informacio-urbanistica/normes-subsidiaries-de-planejament/dogc-num-4198-17-8-2004-nnss-foradada.pdf/@@download/file"
-data: "2004"
+data: "2004-08-17"
 pdf: "https://www.foradada.cat/ajuntament/informacio-urbanistica/normes-subsidiaries-de-planejament/dogc-num-4198-17-8-2004-nnss-foradada.pdf/@@download/file"
 pagines: 23
 paraules: 33031

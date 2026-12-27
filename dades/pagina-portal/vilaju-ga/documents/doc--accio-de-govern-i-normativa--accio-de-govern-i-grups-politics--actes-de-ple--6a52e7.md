@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2013/0766fee9-be6b-4e54-9bf0-7f3f68c9d9f9/Acta%20PE%2021-10-13.pdf"
-data: "2021-10-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2013/0766fee9-be6b-4e54-9bf0-7f3f68c9d9f9/Acta%20PE%2021-10-13.pdf"
 pagines: 6
 paraules: 1698

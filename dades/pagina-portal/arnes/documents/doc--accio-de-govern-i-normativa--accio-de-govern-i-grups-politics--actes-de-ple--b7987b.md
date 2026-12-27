@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301890004/2018/aa9c30a2-ec82-4b28-977a-a90088bbb57d/ACTA%20ORD%20%201%20%2017-01-18.pdf"
-data: "2017-01-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/4301890004/2018/aa9c30a2-ec82-4b28-977a-a90088bbb57d/ACTA%20ORD%20%201%20%2017-01-18.pdf"
 pagines: 7
 paraules: 2430

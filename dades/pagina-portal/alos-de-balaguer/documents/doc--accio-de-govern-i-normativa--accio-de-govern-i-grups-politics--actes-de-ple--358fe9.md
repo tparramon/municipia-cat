@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502200000/2022/be1cb459-ef0d-43e6-8349-20c4fb0765cf/ACTA%20PLE%20URGENT%20ACORD%2030122022.pdf"
-data: "2022"
+data: "2022-12-30"
 pdf: "https://media.seu-e.cat/acteca/2502200000/2022/be1cb459-ef0d-43e6-8349-20c4fb0765cf/ACTA%20PLE%20URGENT%20ACORD%2030122022.pdf"
 pagines: 4
 paraules: 971

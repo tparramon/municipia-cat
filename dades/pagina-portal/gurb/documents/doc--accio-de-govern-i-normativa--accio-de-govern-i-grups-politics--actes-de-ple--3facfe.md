@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2026/c4cf5893-3f21-40e0-a2c8-10f1fa968976/ACTA%20PLE%20ORDINARI%20ABRIL%2013042026.pdf"
-data: "2026"
+data: "2026-04-13"
 pdf: "https://media.seu-e.cat/acteca/810000000/2026/c4cf5893-3f21-40e0-a2c8-10f1fa968976/ACTA%20PLE%20ORDINARI%20ABRIL%2013042026.pdf"
 pagines: 74
 paraules: 44145

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2020/f837b4b0-6f35-44fa-9290-671fdd7b23c4/2%20acta%20ple%20extraordinari%20urgent%2027-5-2020.pdf"
-data: "2020"
+data: "2020-05-27"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2020/f837b4b0-6f35-44fa-9290-671fdd7b23c4/2%20acta%20ple%20extraordinari%20urgent%2027-5-2020.pdf"
 pagines: 4
 paraules: 1364

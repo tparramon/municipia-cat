@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2019/7549e7e3-b4ec-40f4-afce-8196f9e807d2/Acta%20Ple%20Extraordinari%2016-12-2019.pdf"
-data: "2019"
+data: "2019-12-16"
 pdf: "https://media.seu-e.cat/acteca/810690004/2019/7549e7e3-b4ec-40f4-afce-8196f9e807d2/Acta%20Ple%20Extraordinari%2016-12-2019.pdf"
 pagines: 15
 paraules: 5646

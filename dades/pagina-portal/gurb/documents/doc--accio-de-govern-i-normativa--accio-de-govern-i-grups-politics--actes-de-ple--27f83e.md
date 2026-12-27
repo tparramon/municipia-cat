@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2021/6d6d62a2-0f9e-4e8a-a9ee-42b6e0bffeab/ACTA%20PLE%20FEBRER%2008022021.pdf"
-data: "2021"
+data: "2021-02-08"
 pdf: "https://media.seu-e.cat/acteca/810000000/2021/6d6d62a2-0f9e-4e8a-a9ee-42b6e0bffeab/ACTA%20PLE%20FEBRER%2008022021.pdf"
 pagines: 45
 paraules: 27135

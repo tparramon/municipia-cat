@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302650006/2021/445572b1-8907-4ff6-8c41-b3d13b82c219/PLE%2029012021%20ORDINARIA.pdf"
-data: "2021"
+data: "2021-01-29"
 pdf: "https://media.seu-e.cat/acteca/4302650006/2021/445572b1-8907-4ff6-8c41-b3d13b82c219/PLE%2029012021%20ORDINARIA.pdf"
 pagines: 11
 paraules: 4851

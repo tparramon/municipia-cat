@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08145"
 titol: "OCTUBRE 2022 - INDEMNITZACIONS PER ASSISTÈNCIES A ÒRGANS COL·LEGIATS"
 url: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/els-regidors-del-consistori-en-el-mandat-municipal-2015-2019/retribucions-i-bens-patrimonials-dels-carrecs-electes-municipals/retribucions-dels-carrecs-electes/x2022001691-decret-2022decr000658-indemnitzacions-regidors-octubre-11112022.pdf/view"
-data: "2022"
+data: "2022-11-11"
 pdf: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/els-regidors-del-consistori-en-el-mandat-municipal-2015-2019/retribucions-i-bens-patrimonials-dels-carrecs-electes-municipals/retribucions-dels-carrecs-electes/x2022001691-decret-2022decr000658-indemnitzacions-regidors-octubre-11112022.pdf/view"
 pagines: 5
 paraules: 671

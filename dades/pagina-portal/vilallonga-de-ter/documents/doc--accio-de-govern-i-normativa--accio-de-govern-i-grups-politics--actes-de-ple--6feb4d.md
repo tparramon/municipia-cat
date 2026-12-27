@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2016/8cde64fb-d298-4712-8779-e2dc4305966b/Acta%208%20Ple%2001-12-2016.pdf"
-data: "2016"
+data: "2016-12-01"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2016/8cde64fb-d298-4712-8779-e2dc4305966b/Acta%208%20Ple%2001-12-2016.pdf"
 pagines: 15
 paraules: 8113

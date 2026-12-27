@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2021/74d6064d-a9bb-4106-8b51-ff1e18203ae8/3%20Acta%20Ple%202021-07-30%20extraordinari.pdf"
-data: "2021"
+data: "2021-07-30"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2021/74d6064d-a9bb-4106-8b51-ff1e18203ae8/3%20Acta%20Ple%202021-07-30%20extraordinari.pdf"
 pagines: 2
 paraules: 654

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816530008/2021/be31ca8a-0095-4870-ab5b-6403bf1da694/01%2009%20002%20269%202021%2003%20ACTA%20Ple%20ordinari%2015-09-2021.pdf"
-data: "2021"
+data: "2021-09-15"
 pdf: "https://media.seu-e.cat/acteca/816530008/2021/be31ca8a-0095-4870-ab5b-6403bf1da694/01%2009%20002%20269%202021%2003%20ACTA%20Ple%20ordinari%2015-09-2021.pdf"
 pagines: 35
 paraules: 11428

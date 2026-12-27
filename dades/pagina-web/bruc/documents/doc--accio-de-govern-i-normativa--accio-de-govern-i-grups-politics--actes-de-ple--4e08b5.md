@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "C5 - Pmp 4 trimestre 2025"
 url: "https://www.bruc.cat/media/repository/plens/2026/18032026/C5_PMP_4T_2025.pdf"
-data: "2025"
+data: "2026-03-18"
 pdf: "https://www.bruc.cat/media/repository/plens/2026/18032026/C5_PMP_4T_2025.pdf"
 pagines: 1
 paraules: 59

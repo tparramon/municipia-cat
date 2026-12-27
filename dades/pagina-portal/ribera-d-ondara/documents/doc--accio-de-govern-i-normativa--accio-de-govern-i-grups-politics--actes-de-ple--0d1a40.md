@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2022/f2bf2343-fd16-46d0-b832-8151bdf883cc/ACTA%20PO%20NUM.%205%20DE%2005-12-2022%20EXTRACTE.pdf"
-data: "2022"
+data: "2022-12-05"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2022/f2bf2343-fd16-46d0-b832-8151bdf883cc/ACTA%20PO%20NUM.%205%20DE%2005-12-2022%20EXTRACTE.pdf"
 pagines: 9
 paraules: 1887

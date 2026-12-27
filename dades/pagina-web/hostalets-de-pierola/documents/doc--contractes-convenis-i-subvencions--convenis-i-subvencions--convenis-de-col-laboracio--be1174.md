@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni Associació Gatets"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_SUBVENCIO-ASSOCIACIO-GATETS-2023-SIGNAT-TOTES-LES-PARTS_22052023.pdf"
-data: "2024"
+data: "2023-05-22"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_SUBVENCIO-ASSOCIACIO-GATETS-2023-SIGNAT-TOTES-LES-PARTS_22052023.pdf"
 pagines: 5
 paraules: 2298

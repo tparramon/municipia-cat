@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2024/0a60fd27-632d-48eb-9875-4f3fa3414a75/acta%20ple%20ordinari%2031012024.pdf"
-data: "2024"
+data: "2024-01-31"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2024/0a60fd27-632d-48eb-9875-4f3fa3414a75/acta%20ple%20ordinari%2031012024.pdf"
 pagines: 10
 paraules: 4123

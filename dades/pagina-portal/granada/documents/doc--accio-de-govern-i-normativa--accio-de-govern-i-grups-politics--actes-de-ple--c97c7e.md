@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2021/69a01a87-32a7-490a-ab5e-e730d00ea3a5/PLE%20EXTRAOR.%20URGENT%2020-12-2021.pdf"
-data: "2021"
+data: "2021-12-20"
 pdf: "https://media.seu-e.cat/acteca/809450006/2021/69a01a87-32a7-490a-ab5e-e730d00ea3a5/PLE%20EXTRAOR.%20URGENT%2020-12-2021.pdf"
 pagines: 2
 paraules: 710

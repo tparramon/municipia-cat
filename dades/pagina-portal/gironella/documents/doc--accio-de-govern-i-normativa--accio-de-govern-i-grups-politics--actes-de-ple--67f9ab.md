@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809240003/2015/cb0f1531-8ac2-4485-af30-02b80b40cd29/ACTA%20JGL%2014122015.pdf"
-data: "2015"
+data: "2015-12-14"
 pdf: "https://media.seu-e.cat/acteca/809240003/2015/cb0f1531-8ac2-4485-af30-02b80b40cd29/ACTA%20JGL%2014122015.pdf"
 pagines: 30
 paraules: 8350

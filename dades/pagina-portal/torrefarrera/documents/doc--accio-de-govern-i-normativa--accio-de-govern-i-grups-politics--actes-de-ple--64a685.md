@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2022/6a73b13b-4f76-4cef-9433-090ea1460da6/Acta%20PLE%2018-05-22.pdf"
-data: "2018-05-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2022/6a73b13b-4f76-4cef-9433-090ea1460da6/Acta%20PLE%2018-05-22.pdf"
 pagines: 105
 paraules: 53706

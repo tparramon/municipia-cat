@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2021/e4e937d3-87b7-44df-8408-ab224c35661e/ACTA%20NUM.%203-2021%20DE%2011-06-2021%20EXTRACTE%20publicar.pdf"
-data: "2021"
+data: "2021-06-11"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2021/e4e937d3-87b7-44df-8408-ab224c35661e/ACTA%20NUM.%203-2021%20DE%2011-06-2021%20EXTRACTE%20publicar.pdf"
 pagines: 9
 paraules: 1946

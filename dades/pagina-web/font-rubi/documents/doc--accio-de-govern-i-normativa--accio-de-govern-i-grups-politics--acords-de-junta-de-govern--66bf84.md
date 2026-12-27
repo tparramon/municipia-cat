@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 18 d'octubre de 2022"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2022/19_ACTA_JGL_18-10-2022.pdf"
-data: "2022"
+data: "2022-10-18"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2022/19_ACTA_JGL_18-10-2022.pdf"
 pagines: 17
 paraules: 8764

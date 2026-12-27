@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 22/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+22+ADJUDICACIO+A+CASSA+06032025.pdf/ab5e83a5-8442-4a0f-aeae-e7c0197ce6e1"
-data: "2025"
+data: "2025-03-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+22+ADJUDICACIO+A+CASSA+06032025.pdf/ab5e83a5-8442-4a0f-aeae-e7c0197ce6e1"
 pagines: 2
 paraules: 499

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17086"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708650006/2021/48e828ea-b181-4283-b391-b12380ead9ca/PLE_ACTA%20EXTRAOR%2012042021.pdf"
-data: "2021"
+data: "2021-04-12"
 pdf: "https://media.seu-e.cat/acteca/1708650006/2021/48e828ea-b181-4283-b391-b12380ead9ca/PLE_ACTA%20EXTRAOR%2012042021.pdf"
 pagines: 5
 paraules: 3044

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827110007/2021/1265e732-962a-4544-92d7-76e99ccf214a/ACTA_PLE_2021_7_ACTA%20PLE%20EXTRAORDINARI%2026%20D%27OCTUBRE%20DE%202021_15112021.pdf"
-data: "2021"
+data: "2021-11-15"
 pdf: "https://media.seu-e.cat/acteca/827110007/2021/1265e732-962a-4544-92d7-76e99ccf214a/ACTA_PLE_2021_7_ACTA%20PLE%20EXTRAORDINARI%2026%20D%27OCTUBRE%20DE%202021_15112021.pdf"
 pagines: 12
 paraules: 4271

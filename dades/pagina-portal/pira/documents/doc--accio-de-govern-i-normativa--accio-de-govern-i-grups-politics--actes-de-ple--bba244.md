@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43107"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310740003/2025/44469a9b-d8bb-4baf-ad44-79df60768b16/PE%2004-09-2025.pdf"
-data: "2025"
+data: "2025-09-04"
 pdf: "https://media.seu-e.cat/acteca/4310740003/2025/44469a9b-d8bb-4baf-ad44-79df60768b16/PE%2004-09-2025.pdf"
 pagines: 27
 paraules: 10748

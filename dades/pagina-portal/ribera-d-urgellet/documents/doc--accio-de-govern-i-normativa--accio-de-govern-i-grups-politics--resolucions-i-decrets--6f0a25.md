@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 88/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+88+LLIC+OBRES+RAMADERIA+MARQUET+17092025.pdf/7d149458-2312-46bf-9c99-dcb1651adadc"
-data: "2025"
+data: "2025-09-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+88+LLIC+OBRES+RAMADERIA+MARQUET+17092025.pdf/7d149458-2312-46bf-9c99-dcb1651adadc"
 pagines: 6
 paraules: 1441

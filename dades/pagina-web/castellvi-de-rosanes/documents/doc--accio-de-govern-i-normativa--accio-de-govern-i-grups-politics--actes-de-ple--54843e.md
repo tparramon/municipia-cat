@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08066"
 titol: "Convocatòria i ordre del dia de la sessió plenària extraordinària 08/2026 de 23 de desembre"
 url: "https://www.castellviderosanes.cat/media/repository/ajuntament/plens/2026/Convocatoria_ordre_dia_pla_08_2026_23122026.pdf"
-data: "2026"
+data: "2026-12-23"
 pdf: "https://www.castellviderosanes.cat/media/repository/ajuntament/plens/2026/Convocatoria_ordre_dia_pla_08_2026_23122026.pdf"
 pagines: 1
 paraules: 248

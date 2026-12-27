@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25189"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2518980001/2019/6f7be2b9-59af-4fe2-ae7f-cff0d9aa0682/ACTA%20DE%20LA%20DARRERA%20SESSI%d3%20DEL%20PLE%20%20DE%2012062019.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/2518980001/2019/6f7be2b9-59af-4fe2-ae7f-cff0d9aa0682/ACTA%20DE%20LA%20DARRERA%20SESSI%d3%20DEL%20PLE%20%20DE%2012062019.pdf"
 pagines: 2
 paraules: 369

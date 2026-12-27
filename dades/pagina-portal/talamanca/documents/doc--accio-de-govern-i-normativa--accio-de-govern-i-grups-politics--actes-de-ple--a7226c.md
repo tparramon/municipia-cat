@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08277"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827790004/2025/7cee2b37-4383-4422-8112-c8d8d9f8078a/ACTA_PLE_2025_6_Acta%20PLE-24_07_2025-6_25072025.PDF"
-data: "2025"
+data: "2025-07-25"
 pdf: "https://media.seu-e.cat/acteca/827790004/2025/7cee2b37-4383-4422-8112-c8d8d9f8078a/ACTA_PLE_2025_6_Acta%20PLE-24_07_2025-6_25072025.PDF"
 pagines: 3
 paraules: 738

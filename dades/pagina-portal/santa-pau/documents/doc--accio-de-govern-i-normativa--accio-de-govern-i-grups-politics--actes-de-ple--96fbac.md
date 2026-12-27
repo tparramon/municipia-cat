@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2025/997a9722-0fe7-4f50-b76c-792e6bb57ce1/Ple_Ordinari_19032025.pdf"
-data: "2025"
+data: "2025-03-19"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2025/997a9722-0fe7-4f50-b76c-792e6bb57ce1/Ple_Ordinari_19032025.pdf"
 pagines: 45
 paraules: 20625

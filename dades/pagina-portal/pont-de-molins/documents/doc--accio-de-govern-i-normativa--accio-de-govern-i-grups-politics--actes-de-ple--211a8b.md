@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2020/24a5da3d-43ff-46af-a734-75ea5b135b05/ACTA%20PO%2001092020.pdf"
-data: "2020"
+data: "2020-09-01"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2020/24a5da3d-43ff-46af-a734-75ea5b135b05/ACTA%20PO%2001092020.pdf"
 pagines: 13
 paraules: 5140

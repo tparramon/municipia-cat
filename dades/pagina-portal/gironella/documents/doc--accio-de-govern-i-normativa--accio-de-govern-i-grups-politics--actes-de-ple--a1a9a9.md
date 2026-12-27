@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809240003/2025/33aa77a9-13b0-49c6-8165-2a0e79b004f8/ACTA%20PLE%202025-09-02%20ORD.pdf"
-data: "2025"
+data: "2025-09-02"
 pdf: "https://media.seu-e.cat/acteca/809240003/2025/33aa77a9-13b0-49c6-8165-2a0e79b004f8/ACTA%20PLE%202025-09-02%20ORD.pdf"
 pagines: 7
 paraules: 2492

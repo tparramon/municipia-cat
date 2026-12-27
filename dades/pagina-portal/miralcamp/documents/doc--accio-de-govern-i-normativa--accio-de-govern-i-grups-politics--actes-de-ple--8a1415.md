@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513510007/2023/d93e1b6b-ea57-46b4-ac54-4a60a63046cd/20230615_Acta_Acta%20ple_ACTA%20PLE%20EXTR.%202-05-2023%20ELECCIONS%20MUNICIPALS%20MESES%202023.G.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/2513510007/2023/d93e1b6b-ea57-46b4-ac54-4a60a63046cd/20230615_Acta_Acta%20ple_ACTA%20PLE%20EXTR.%202-05-2023%20ELECCIONS%20MUNICIPALS%20MESES%202023.G.pdf"
 pagines: 3
 paraules: 674

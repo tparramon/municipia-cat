@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08049"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804970005/2025/9a3119d5-4934-485a-b227-bd746a603459/04%20ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2010-09-2025.pdf"
-data: "2025"
+data: "2025-09-10"
 pdf: "https://media.seu-e.cat/acteca/804970005/2025/9a3119d5-4934-485a-b227-bd746a603459/04%20ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2010-09-2025.pdf"
 pagines: 16
 paraules: 6951

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 70/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+70+CONTRACT+PURIFICACION+MARTIN+16042024.pdf/4daa4de9-1195-4b4a-88b9-d8b568ffda9e"
-data: "2024"
+data: "2024-04-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+70+CONTRACT+PURIFICACION+MARTIN+16042024.pdf/4daa4de9-1195-4b4a-88b9-d8b568ffda9e"
 pagines: 2
 paraules: 457

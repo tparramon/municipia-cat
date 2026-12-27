@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2011/134c961d-0211-43fc-8268-8ba550ae1b89/acta%20sessi%f3%2027-4-2011.doc"
-data: "2011"
+data: "2011-04-27"
 pdf: "https://media.seu-e.cat/acteca/822330008/2011/134c961d-0211-43fc-8268-8ba550ae1b89/acta%20sessi%f3%2027-4-2011.doc"
 pagines: 1
 paraules: 6373

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2013/d9714922-302e-4835-b70c-5e0baa52a153/Acta%205-2013%20de%202013-10-8.pdf"
-data: "2013"
+data: "2013-10-08"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2013/d9714922-302e-4835-b70c-5e0baa52a153/Acta%205-2013%20de%202013-10-8.pdf"
 pagines: 12
 paraules: 4083

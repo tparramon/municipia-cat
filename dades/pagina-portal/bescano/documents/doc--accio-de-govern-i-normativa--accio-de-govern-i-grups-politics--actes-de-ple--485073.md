@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2017/57fa1733-7af7-4957-a86b-ad12157cec87/ACTA%20PLE%2020-06-2017.pdf"
-data: "2017"
+data: "2017-06-20"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2017/57fa1733-7af7-4957-a86b-ad12157cec87/ACTA%20PLE%2020-06-2017.pdf"
 pagines: 8
 paraules: 3383

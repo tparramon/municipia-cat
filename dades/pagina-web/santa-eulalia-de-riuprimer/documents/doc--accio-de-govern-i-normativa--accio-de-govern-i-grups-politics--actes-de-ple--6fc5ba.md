@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Acta elecció membres mesa electoral eleccions Generals"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2019/acta_elec_membres_mesa_eleccions_grals_01042019.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2019/acta_elec_membres_mesa_eleccions_grals_01042019.pdf"
 pagines: 2
 paraules: 166

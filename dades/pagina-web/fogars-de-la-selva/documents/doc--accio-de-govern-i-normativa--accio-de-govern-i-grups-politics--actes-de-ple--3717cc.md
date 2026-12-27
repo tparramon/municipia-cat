@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta Ple dia 28 de juny de 2024"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2024/P-28062024.pdf"
-data: "2024"
+data: "2024-06-28"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2024/P-28062024.pdf"
 pagines: 5
 paraules: 1642

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple ordinari del 29 de setembre de 2015"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2015/ple_2015-09-29_0.pdf"
-data: "2015"
+data: "2015-09-29"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2015/ple_2015-09-29_0.pdf"
 pagines: 20
 paraules: 8756

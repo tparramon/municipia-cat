@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2023/0025d7e1-06a3-474e-9ce1-7225d9011b3d/01_Acta_Ple_ordinari_13-01-2023.pdf"
-data: "2023"
+data: "2023-01-13"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2023/0025d7e1-06a3-474e-9ce1-7225d9011b3d/01_Acta_Ple_ordinari_13-01-2023.pdf"
 pagines: 16
 paraules: 7459

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806360009/2021/95f25b70-01f1-4300-91fa-c74b7d9266f3/ACTA%202%2025022021%20EXTRAORDINARI.pdf"
-data: "2021"
+data: "2021-02-25"
 pdf: "https://media.seu-e.cat/acteca/806360009/2021/95f25b70-01f1-4300-91fa-c74b7d9266f3/ACTA%202%2025022021%20EXTRAORDINARI.pdf"
 pagines: 9
 paraules: 428

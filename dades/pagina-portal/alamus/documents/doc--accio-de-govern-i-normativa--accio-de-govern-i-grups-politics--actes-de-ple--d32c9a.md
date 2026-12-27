@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500450006/2017/2fc66c78-4d50-4f4f-bcd0-7971afd20597/07%20acta%2027-10-2016.pdf"
-data: "2017"
+data: "2016-10-27"
 pdf: "https://media.seu-e.cat/acteca/2500450006/2017/2fc66c78-4d50-4f4f-bcd0-7971afd20597/07%20acta%2027-10-2016.pdf"
 pagines: 15
 paraules: 6121

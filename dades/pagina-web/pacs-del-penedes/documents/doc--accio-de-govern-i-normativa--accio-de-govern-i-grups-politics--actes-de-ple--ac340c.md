@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 24 de maig de 2022 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2022/Acta/03.AC.24-05-2022.SO.pdf"
-data: "2022"
+data: "2022-05-24"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2022/Acta/03.AC.24-05-2022.SO.pdf"
 pagines: 9
 paraules: 3605

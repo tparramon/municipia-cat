@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43066"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306660009/2019/b1026771-1ade-40ee-829e-489a2ec2b91f/ACTA%2001-04-2019%20SESSI%d3%20ORDIN%c0RIA.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/4306660009/2019/b1026771-1ade-40ee-829e-489a2ec2b91f/ACTA%2001-04-2019%20SESSI%d3%20ORDIN%c0RIA.pdf"
 pagines: 35
 paraules: 13075

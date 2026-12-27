@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 99/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+99+PAGAMENTS+OCTUBRE+15102025.pdf/00ba1db4-bd41-42b3-b49e-bfe7e9851896"
-data: "2025"
+data: "2025-10-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+99+PAGAMENTS+OCTUBRE+15102025.pdf/00ba1db4-bd41-42b3-b49e-bfe7e9851896"
 pagines: 1
 paraules: 203

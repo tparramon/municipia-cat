@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2011/05d2d91c-5f74-4308-9cde-7d12c7bf7c25/ACTA%20EXT.%20I%20URGENT%2027-4-2011.doc"
-data: "2011"
+data: "2011-04-27"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2011/05d2d91c-5f74-4308-9cde-7d12c7bf7c25/ACTA%20EXT.%20I%20URGENT%2027-4-2011.doc"
 pagines: 1
 paraules: 719

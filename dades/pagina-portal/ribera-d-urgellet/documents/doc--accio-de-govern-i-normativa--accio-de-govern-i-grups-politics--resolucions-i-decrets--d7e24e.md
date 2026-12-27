@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 27/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+27+1A+OCUPACIO+C%29SANT+SEBASTIA+2%2CPLA+09032026.pdf/6a33a4f6-4201-4522-b00e-dfedef85ff82"
-data: "2026"
+data: "2026-03-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+27+1A+OCUPACIO+C%29SANT+SEBASTIA+2%2CPLA+09032026.pdf/6a33a4f6-4201-4522-b00e-dfedef85ff82"
 pagines: 5
 paraules: 1155

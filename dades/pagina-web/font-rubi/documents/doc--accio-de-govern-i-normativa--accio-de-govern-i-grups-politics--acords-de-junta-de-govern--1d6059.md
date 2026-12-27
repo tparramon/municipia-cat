@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 16 de maig de 2017"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2017/2017-05-16_0.pdf"
-data: "2017"
+data: "2017-05-16"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2017/2017-05-16_0.pdf"
 pagines: 17
 paraules: 6074

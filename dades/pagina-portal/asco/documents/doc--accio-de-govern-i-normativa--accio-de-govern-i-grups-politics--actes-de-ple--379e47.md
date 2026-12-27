@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43019"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301920002/2023/fcd2ef9d-5f2e-4189-8cb6-21e1dd3e27fa/ACTA%20DEL%20PLE%202023-0011%20[Ple%2021-09-2023].pdf"
-data: "2023"
+data: "2023-09-21"
 pdf: "https://media.seu-e.cat/acteca/4301920002/2023/fcd2ef9d-5f2e-4189-8cb6-21e1dd3e27fa/ACTA%20DEL%20PLE%202023-0011%20[Ple%2021-09-2023].pdf"
 pagines: 113
 paraules: 54860

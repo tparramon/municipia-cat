@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2012/d52cffc2-27c9-4eb2-8b72-8660c3ca0649/Ac.PLE%202012-04-27%20N%2003%20extra%20urgent.pdf"
-data: "2012"
+data: "2012-04-27"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2012/d52cffc2-27c9-4eb2-8b72-8660c3ca0649/Ac.PLE%202012-04-27%20N%2003%20extra%20urgent.pdf"
 pagines: 4
 paraules: 1588

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08152"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/815210007/2026/12f31075-ff4a-4790-a796-22ce9a7bc822/ACTA%20PLE%20EXT%20URG%2012112026_2026_15.pdf"
-data: "2026"
+data: "2026-11-12"
 pdf: "https://media.seu-e.cat/acteca/815210007/2026/12f31075-ff4a-4790-a796-22ce9a7bc822/ACTA%20PLE%20EXT%20URG%2012112026_2026_15.pdf"
 pagines: 11
 paraules: 4729

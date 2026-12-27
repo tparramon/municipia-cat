@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43138"
 titol: "[27.06.2024] Acta Ple Ordinària - Ajuntament de Santa Bàrbara"
 url: "https://media.seu-e.cat/acteca/4313840003/2024/9b4663b9-f897-46cf-b55b-18c1e185a167/2024-06-27%20PLE%20ORDINARI.pdf"
-data: "2024"
+data: "2024-06-27"
 pdf: "https://media.seu-e.cat/acteca/4313840003/2024/9b4663b9-f897-46cf-b55b-18c1e185a167/2024-06-27%20PLE%20ORDINARI.pdf"
 pagines: 82
 paraules: 27889

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2018/8cf18d13-bc12-49c3-9af6-08a1252a576a/4-%20ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2009-08-2018.pdf"
-data: "2018"
+data: "2018-08-09"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2018/8cf18d13-bc12-49c3-9af6-08a1252a576a/4-%20ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2009-08-2018.pdf"
 pagines: 12
 paraules: 5490

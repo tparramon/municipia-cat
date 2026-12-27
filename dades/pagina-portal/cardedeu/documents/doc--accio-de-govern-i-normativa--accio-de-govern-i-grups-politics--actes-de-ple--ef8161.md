@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2023/1ab45e38-e209-4db6-a555-69652fe98e2b/06%20-%20Acta%20n%BA%206%20-%20Ple%2017-06-2023%20extraordinari%20de%20constituci%f3.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/804620002/2023/1ab45e38-e209-4db6-a555-69652fe98e2b/06%20-%20Acta%20n%BA%206%20-%20Ple%2017-06-2023%20extraordinari%20de%20constituci%f3.pdf"
 pagines: 28
 paraules: 10297

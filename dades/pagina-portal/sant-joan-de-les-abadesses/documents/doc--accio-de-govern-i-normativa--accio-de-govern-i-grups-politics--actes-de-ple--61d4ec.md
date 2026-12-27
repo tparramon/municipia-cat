@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2019/7dbbae35-8b58-4a6c-997c-cc2e3644f393/ACTA%20PLE%20CONSTITUCI%d3%20AJUNTAMENT%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2019/7dbbae35-8b58-4a6c-997c-cc2e3644f393/ACTA%20PLE%20CONSTITUCI%d3%20AJUNTAMENT%2015062019.pdf"
 pagines: 8
 paraules: 278

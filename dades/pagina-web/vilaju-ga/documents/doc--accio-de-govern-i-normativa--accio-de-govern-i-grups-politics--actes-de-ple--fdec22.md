@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Convocatòria Ple Ordinari (14 de març de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/1-decret-convocatoria-14-03-2019-1153809.pdf"
-data: "2019"
+data: "2019-03-14"
 pdf: "https://docs.hoobaweb.com/2063/1-decret-convocatoria-14-03-2019-1153809.pdf"
 pagines: 2
 paraules: 367

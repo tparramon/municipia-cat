@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08222"
 titol: "ACTA DE LA SESSIÓ DEL PLE EXTRAORDINARI I URGENT DE DATA 12 DE MAIG DE 2025"
 url: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2025/ACTA_03_PLE_EXTRAORD_12052025.pdf"
-data: "2025"
+data: "2025-05-12"
 pdf: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2025/ACTA_03_PLE_EXTRAORD_12052025.pdf"
 pagines: 28
 paraules: 13336

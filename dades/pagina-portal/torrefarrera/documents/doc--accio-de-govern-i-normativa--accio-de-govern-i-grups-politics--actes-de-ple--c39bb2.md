@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2010/1bd38510-50e6-4f86-af12-0862b8bdf3ac/ACTA%20SESSIO%20EXT.%2016-12-2010.doc"
-data: "2010"
+data: "2010-12-16"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2010/1bd38510-50e6-4f86-af12-0862b8bdf3ac/ACTA%20SESSIO%20EXT.%2016-12-2010.doc"
 pagines: 1
 paraules: 1532

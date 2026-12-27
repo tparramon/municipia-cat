@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2020/578c0177-6f27-44fb-bda1-6c1846c058be/Acta%20Ple%20Ordinari%204-11-2020.pdf"
-data: "2020"
+data: "2020-11-04"
 pdf: "https://media.seu-e.cat/acteca/820740003/2020/578c0177-6f27-44fb-bda1-6c1846c058be/Acta%20Ple%20Ordinari%204-11-2020.pdf"
 pagines: 84
 paraules: 40464

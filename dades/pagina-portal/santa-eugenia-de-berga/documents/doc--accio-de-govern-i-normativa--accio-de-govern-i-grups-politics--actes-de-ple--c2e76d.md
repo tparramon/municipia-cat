@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2017/83fe5d9b-f1e0-44ea-8163-2e7e684dbb0a/Acta%2004%202017-10-25%20Esborrany.pdf"
-data: "2017"
+data: "2017-10-25"
 pdf: "https://media.seu-e.cat/acteca/824600000/2017/83fe5d9b-f1e0-44ea-8163-2e7e684dbb0a/Acta%2004%202017-10-25%20Esborrany.pdf"
 pagines: 6
 paraules: 2263

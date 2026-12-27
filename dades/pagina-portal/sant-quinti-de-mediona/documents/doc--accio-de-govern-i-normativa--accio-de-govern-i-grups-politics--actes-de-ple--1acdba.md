@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08236"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823620002/2019/81c91893-bf73-4ff2-bb66-c78bbfcedd28/Acta%20PLE%2029-4-2019.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://media.seu-e.cat/acteca/823620002/2019/81c91893-bf73-4ff2-bb66-c78bbfcedd28/Acta%20PLE%2029-4-2019.pdf"
 pagines: 36
 paraules: 18283

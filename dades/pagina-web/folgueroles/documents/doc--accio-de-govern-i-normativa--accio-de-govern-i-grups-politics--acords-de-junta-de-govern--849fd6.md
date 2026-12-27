@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08083"
 titol: "Convocatòria Junta de Govern Local del 14 de maig de 2024"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_de_juntes/2024/convoc_jgl_14052024.pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_de_juntes/2024/convoc_jgl_14052024.pdf"
 pagines: 2
 paraules: 537

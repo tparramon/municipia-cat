@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2021/76ae4c90-e394-407c-b123-2c05f6fd2992/ACTA%20PLE%20EXTRA%20ORDINARI%2005022021.pdf"
-data: "2021"
+data: "2021-02-05"
 pdf: "https://media.seu-e.cat/acteca/823970005/2021/76ae4c90-e394-407c-b123-2c05f6fd2992/ACTA%20PLE%20EXTRA%20ORDINARI%2005022021.pdf"
 pagines: 11
 paraules: 5257

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821530008/2010/f75fda13-e9b2-4d28-a42c-f46f317d1ad0/ACTA%20N%BA%206%20de%203-11-2010%20AMB%20MODIFICACIONS%20ORDENACES.doc"
-data: "2010"
+data: "2010-11-03"
 pdf: "https://media.seu-e.cat/acteca/821530008/2010/f75fda13-e9b2-4d28-a42c-f46f317d1ad0/ACTA%20N%BA%206%20de%203-11-2010%20AMB%20MODIFICACIONS%20ORDENACES.doc"
 pagines: 1
 paraules: 9863

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315670005/2023/bb630f67-f8fa-48e9-ab31-4fc8f697b20d/2023_01_ActaPM30012023.pdf"
-data: "2023"
+data: "2023-01-30"
 pdf: "https://media.seu-e.cat/acteca/4315670005/2023/bb630f67-f8fa-48e9-ab31-4fc8f697b20d/2023_01_ActaPM30012023.pdf"
 pagines: 49
 paraules: 27485

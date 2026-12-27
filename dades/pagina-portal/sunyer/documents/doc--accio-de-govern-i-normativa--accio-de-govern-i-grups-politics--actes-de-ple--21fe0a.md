@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2020/c68d4246-d416-48e6-bbe7-d49c92f804a5/PLE%20ord.%2018-08-20.pdf"
-data: "2018-08-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2020/c68d4246-d416-48e6-bbe7-d49c92f804a5/PLE%20ord.%2018-08-20.pdf"
 pagines: 8
 paraules: 4061

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2018/a1cd52a4-c09c-4c57-8fce-7c6b594213c2/PLE%20EXTRAORD%2009%2024072018.pdf"
-data: "2018"
+data: "2018-07-24"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2018/a1cd52a4-c09c-4c57-8fce-7c6b594213c2/PLE%20EXTRAORD%2009%2024072018.pdf"
 pagines: 6
 paraules: 378

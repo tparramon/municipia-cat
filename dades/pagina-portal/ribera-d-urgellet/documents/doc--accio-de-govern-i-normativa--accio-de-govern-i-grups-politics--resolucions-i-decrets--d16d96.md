@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 153/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+153+ADJUDICADIO+CONTRACTE+28122021.pdf/848e9576-d4b8-488a-90c9-4370f429dc90"
-data: "2021"
+data: "2021-12-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+153+ADJUDICADIO+CONTRACTE+28122021.pdf/848e9576-d4b8-488a-90c9-4370f429dc90"
 pagines: 2
 paraules: 436

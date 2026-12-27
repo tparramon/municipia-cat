@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801740003/2019/e38250ff-7d2c-4c38-aa9d-6aed749dbb10/ACTA%20PLE%2016%2017102019-3.pdf"
-data: "2019"
+data: "2019-10-17"
 pdf: "https://media.seu-e.cat/acteca/801740003/2019/e38250ff-7d2c-4c38-aa9d-6aed749dbb10/ACTA%20PLE%2016%2017102019-3.pdf"
 pagines: 7
 paraules: 454

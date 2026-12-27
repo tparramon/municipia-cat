@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2015/c4c2588e-1d10-4f53-8bb5-11fca34fab16/Esborrany%20acta%20Ple%20num.%209-2015,%20de%201-09-2015.pdf"
-data: "2015"
+data: "2015-09-01"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2015/c4c2588e-1d10-4f53-8bb5-11fca34fab16/Esborrany%20acta%20Ple%20num.%209-2015,%20de%201-09-2015.pdf"
 pagines: 8
 paraules: 2685

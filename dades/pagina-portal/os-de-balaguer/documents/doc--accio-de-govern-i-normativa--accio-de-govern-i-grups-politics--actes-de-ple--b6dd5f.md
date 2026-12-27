@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2014/26d9e357-cc86-4bba-9fbd-90d481a15f02/Ple18%2003-03-2014%20extraordinari.pdf"
-data: "2014"
+data: "2014-03-03"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2014/26d9e357-cc86-4bba-9fbd-90d481a15f02/Ple18%2003-03-2014%20extraordinari.pdf"
 pagines: 3
 paraules: 2033

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702800000/2020/19c3a8de-c2e3-470d-b787-c10f3a260e60/ACTA_ordinari30062020.pdf"
-data: "2020"
+data: "2020-06-30"
 pdf: "https://media.seu-e.cat/acteca/1702800000/2020/19c3a8de-c2e3-470d-b787-c10f3a260e60/ACTA_ordinari30062020.pdf"
 pagines: 7
 paraules: 2525

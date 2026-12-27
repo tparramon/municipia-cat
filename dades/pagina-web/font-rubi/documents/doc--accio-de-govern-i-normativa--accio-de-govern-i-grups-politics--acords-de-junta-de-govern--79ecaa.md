@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 14 de juny de 2023"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2023/12_ACTA_JGL_14-06-2023.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2023/12_ACTA_JGL_14-06-2023.pdf"
 pagines: 2
 paraules: 587

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2023/8d465a92-a41b-44dc-bf1f-bc111045f329/13-PLE%20ORDINARI%2028-11-2023.pdf"
-data: "2023"
+data: "2023-11-28"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2023/8d465a92-a41b-44dc-bf1f-bc111045f329/13-PLE%20ORDINARI%2028-11-2023.pdf"
 pagines: 13
 paraules: 6115

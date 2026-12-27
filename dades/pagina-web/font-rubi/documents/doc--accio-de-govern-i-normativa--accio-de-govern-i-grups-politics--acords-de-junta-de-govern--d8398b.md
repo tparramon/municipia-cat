@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 23 de maig de 2023"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2023/10_ACTA_JGL_23-05-2023.pdf"
-data: "2023"
+data: "2023-05-23"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2023/10_ACTA_JGL_23-05-2023.pdf"
 pagines: 32
 paraules: 17335

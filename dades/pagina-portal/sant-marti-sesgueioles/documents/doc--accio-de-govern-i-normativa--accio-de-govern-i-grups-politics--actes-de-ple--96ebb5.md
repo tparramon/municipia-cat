@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2019/b2304c4e-3537-454a-93df-73afa4897816/01%2008%20002%20060%202019%20ACTA%20PLE%20ORDINARI%2023092019.signat.pdf"
-data: "2019"
+data: "2019-09-23"
 pdf: "https://media.seu-e.cat/acteca/822860009/2019/b2304c4e-3537-454a-93df-73afa4897816/01%2008%20002%20060%202019%20ACTA%20PLE%20ORDINARI%2023092019.signat.pdf"
 pagines: 11
 paraules: 3869

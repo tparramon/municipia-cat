@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 124/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+124+LLIC+OBRES+MANUEL+GONZALEZ+19092022.pdf/5e78d260-80c5-45ec-b6d4-ca0b5af3171a"
-data: "2022"
+data: "2022-09-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+124+LLIC+OBRES+MANUEL+GONZALEZ+19092022.pdf/5e78d260-80c5-45ec-b6d4-ca0b5af3171a"
 pagines: 2
 paraules: 644

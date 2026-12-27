@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43907"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390760009/2017/5ec670e5-02e8-4fab-ae48-85a98615e54b/02.-%20ACTA%20ple%20extraordinari%2016-2-2017.pdf"
-data: "2017"
+data: "2017-02-16"
 pdf: "https://media.seu-e.cat/acteca/4390760009/2017/5ec670e5-02e8-4fab-ae48-85a98615e54b/02.-%20ACTA%20ple%20extraordinari%2016-2-2017.pdf"
 pagines: 5
 paraules: 2422

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta de la Comissió de Govern del dia 13 de gener de 2020"
 url: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2020/1-acta-cg-13-01-2020.pdf"
-data: "2020"
+data: "2020-01-13"
 pdf: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2020/1-acta-cg-13-01-2020.pdf"
 pagines: 4
 paraules: 1056

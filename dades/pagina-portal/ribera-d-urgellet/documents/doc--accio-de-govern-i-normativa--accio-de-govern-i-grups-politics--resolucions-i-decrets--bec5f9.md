@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 56/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+56+APROVACIO+CONVENI+MONTANT+A+COLLDARNAT+12052022.pdf/f00210ca-1994-451f-bf69-45e26c679ee7"
-data: "2022"
+data: "2022-05-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+56+APROVACIO+CONVENI+MONTANT+A+COLLDARNAT+12052022.pdf/f00210ca-1994-451f-bf69-45e26c679ee7"
 pagines: 2
 paraules: 640

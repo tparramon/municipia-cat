@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512880001/2015/776b4dd4-c207-4d66-9280-af2d2bfe87c8/acta%2013-6-2015%20Llimiana.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/2512880001/2015/776b4dd4-c207-4d66-9280-af2d2bfe87c8/acta%2013-6-2015%20Llimiana.pdf"
 pagines: 3
 paraules: 1135

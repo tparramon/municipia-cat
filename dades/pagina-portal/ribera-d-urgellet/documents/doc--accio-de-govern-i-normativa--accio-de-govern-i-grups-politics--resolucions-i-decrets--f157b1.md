@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 32/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+32+LLIC+OBRES+TELEFONICA+31032025.pdf/d7d5180d-220d-4a21-9d1f-ebdb660886af"
-data: "2025"
+data: "2025-03-31"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+32+LLIC+OBRES+TELEFONICA+31032025.pdf/d7d5180d-220d-4a21-9d1f-ebdb660886af"
 pagines: 3
 paraules: 756

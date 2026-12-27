@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801740003/2024/a44f4240-16d1-4c0a-8308-481d3bc22834/PLE2024000006_30092024.pdf"
-data: "2024"
+data: "2024-09-30"
 pdf: "https://media.seu-e.cat/acteca/801740003/2024/a44f4240-16d1-4c0a-8308-481d3bc22834/PLE2024000006_30092024.pdf"
 pagines: 17
 paraules: 7877

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08203"
 titol: "Anunci de la convocatòria"
 url: "https://www.stcebria.cat/media/repository/documents_oficials/Convocatories_JGL/2024/Anunci_de_la_convocatoria_05-01-2024.pdf"
-data: "2024"
+data: "2024-01-05"
 pdf: "https://www.stcebria.cat/media/repository/documents_oficials/Convocatories_JGL/2024/Anunci_de_la_convocatoria_05-01-2024.pdf"
 pagines: 1
 paraules: 105

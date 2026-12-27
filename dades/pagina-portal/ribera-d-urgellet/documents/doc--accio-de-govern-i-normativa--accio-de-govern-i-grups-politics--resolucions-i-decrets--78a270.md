@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 51/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+51+CONNEXIONS+ANA+ESTANY+02052022.pdf/73ffc37c-8df5-40fd-a06a-ee32068fc614"
-data: "2022"
+data: "2022-05-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+51+CONNEXIONS+ANA+ESTANY+02052022.pdf/73ffc37c-8df5-40fd-a06a-ee32068fc614"
 pagines: 1
 paraules: 269

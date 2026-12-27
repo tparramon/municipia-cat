@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309010007/2023/01f1b5eb-2187-4b0a-85bb-1d50ec1414bc/9.-%2021-12-2023%20extraordin%e0ria.pdf"
-data: "2023"
+data: "2023-12-21"
 pdf: "https://media.seu-e.cat/acteca/4309010007/2023/01f1b5eb-2187-4b0a-85bb-1d50ec1414bc/9.-%2021-12-2023%20extraordin%e0ria.pdf"
 pagines: 68
 paraules: 24754

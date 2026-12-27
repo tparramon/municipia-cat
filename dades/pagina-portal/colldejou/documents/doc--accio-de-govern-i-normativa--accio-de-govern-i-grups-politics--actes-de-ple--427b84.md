@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2019/791c334f-5715-4f49-ade7-e18eabdf2c55/4.%20Acta%20Ple%2002-04-2019.pdf"
-data: "2019"
+data: "2019-04-02"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2019/791c334f-5715-4f49-ade7-e18eabdf2c55/4.%20Acta%20Ple%2002-04-2019.pdf"
 pagines: 4
 paraules: 1465

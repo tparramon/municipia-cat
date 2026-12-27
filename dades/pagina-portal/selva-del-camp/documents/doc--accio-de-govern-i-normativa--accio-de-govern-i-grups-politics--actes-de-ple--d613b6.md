@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2018/d8749f87-5d7a-4730-b873-64ca4d7978bf/Acta%20PLE%2026-6-2018%20sess%ed%f3%20ordinaria.pdf"
-data: "2018"
+data: "2018-06-26"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2018/d8749f87-5d7a-4730-b873-64ca4d7978bf/Acta%20PLE%2026-6-2018%20sess%ed%f3%20ordinaria.pdf"
 pagines: 69
 paraules: 25453

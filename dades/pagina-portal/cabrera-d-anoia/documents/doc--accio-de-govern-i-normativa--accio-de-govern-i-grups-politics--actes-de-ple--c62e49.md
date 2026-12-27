@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802880001/2024/4ae76f81-f526-484b-9385-7e21c8b76230/07-%2010-03%20Acta%20ple%20extraordinari%2003-10-2024.pdf"
-data: "2024"
+data: "2024-10-03"
 pdf: "https://media.seu-e.cat/acteca/802880001/2024/4ae76f81-f526-484b-9385-7e21c8b76230/07-%2010-03%20Acta%20ple%20extraordinari%2003-10-2024.pdf"
 pagines: 8
 paraules: 2770

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2021/906ede75-d5fd-4b44-a873-3b53d6e561f7/7-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2025-08-2021.pdf"
-data: "2021"
+data: "2021-08-25"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2021/906ede75-d5fd-4b44-a873-3b53d6e561f7/7-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2025-08-2021.pdf"
 pagines: 5
 paraules: 1007

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 54/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+54+RELACIO+DEFINITIVA+ADMESOS+I+EXCLOSOS+22042026.pdf/c2369237-a600-4a99-b884-89b9c7380d8f"
-data: "2026"
+data: "2026-04-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+54+RELACIO+DEFINITIVA+ADMESOS+I+EXCLOSOS+22042026.pdf/c2369237-a600-4a99-b884-89b9c7380d8f"
 pagines: 4
 paraules: 652

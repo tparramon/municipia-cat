@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2012/bef2a167-0f82-45b4-b671-39144a702955/ESBORRANY%20ACTA%20PLE%20EXTRAORDINARI%2029-10-2012.doc"
-data: "2012"
+data: "2012-10-29"
 pdf: "https://media.seu-e.cat/acteca/809960009/2012/bef2a167-0f82-45b4-b671-39144a702955/ESBORRANY%20ACTA%20PLE%20EXTRAORDINARI%2029-10-2012.doc"
 pagines: 1
 paraules: 4565

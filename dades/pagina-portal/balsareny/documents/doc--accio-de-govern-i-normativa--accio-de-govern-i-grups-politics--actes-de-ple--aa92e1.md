@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2021/00483d4a-5f75-491b-b0ec-33377d53a3e7/Acta%207-10-2021%20anonimitzada.pdf"
-data: "2021"
+data: "2021-10-07"
 pdf: "https://media.seu-e.cat/acteca/801800000/2021/00483d4a-5f75-491b-b0ec-33377d53a3e7/Acta%207-10-2021%20anonimitzada.pdf"
 pagines: 55
 paraules: 21488

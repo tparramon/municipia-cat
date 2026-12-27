@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "Acta del Ple del 13 de febrer de 2025 - Extraordinari"
 url: "https://www.lagranada.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_EXTRAORDINARI_NUM_1_DEL_13-2-2025.pdf"
-data: "2025"
+data: "2025-02-13"
 pdf: "https://www.lagranada.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_EXTRAORDINARI_NUM_1_DEL_13-2-2025.pdf"
 pagines: 6
 paraules: 2402

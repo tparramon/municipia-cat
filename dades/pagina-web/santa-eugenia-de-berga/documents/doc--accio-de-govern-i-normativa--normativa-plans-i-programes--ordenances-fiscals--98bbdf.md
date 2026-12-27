@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08246"
 titol: "01 IMPOST SOBRE BÉNS IMMOBLES"
 url: "https://www.santaeugenia.cat/media/repository/Ordenances_fiscals/2026/01_IMPOST_SOBRE_BeNS_IMMOBLES_29122025.PDF"
-data: "2026"
+data: "2025-12-29"
 pdf: "https://www.santaeugenia.cat/media/repository/Ordenances_fiscals/2026/01_IMPOST_SOBRE_BeNS_IMMOBLES_29122025.PDF"
 pagines: 23
 paraules: 8348

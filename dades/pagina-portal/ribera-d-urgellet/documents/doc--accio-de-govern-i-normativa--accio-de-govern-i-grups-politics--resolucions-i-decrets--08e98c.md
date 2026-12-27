@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 63/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+63+LLIC+OBRES+THAIS+PALLARES+23052022.pdf/07a2e415-a39a-45b6-826e-a1fbabf9ace1"
-data: "2022"
+data: "2022-05-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+63+LLIC+OBRES+THAIS+PALLARES+23052022.pdf/07a2e415-a39a-45b6-826e-a1fbabf9ace1"
 pagines: 2
 paraules: 558

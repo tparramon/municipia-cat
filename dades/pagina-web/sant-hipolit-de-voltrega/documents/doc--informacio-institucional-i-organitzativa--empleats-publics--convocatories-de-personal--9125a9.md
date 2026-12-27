@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "08215"
 titol: "Acta del tribunal selecció professor de música especialitat bateria"
 url: "https://www.santhipolitdevoltrega.cat/media/repository/ajuntament/convocatories-de-personal/2025/ACTA_AVALU_PROCES_SELECCIO_PROFESSOR_DE_MUSICA_ESPECIALITAT_BATERIA_27022025.PDF"
-data: "2025"
+data: "2025-02-27"
 pdf: "https://www.santhipolitdevoltrega.cat/media/repository/ajuntament/convocatories-de-personal/2025/ACTA_AVALU_PROCES_SELECCIO_PROFESSOR_DE_MUSICA_ESPECIALITAT_BATERIA_27022025.PDF"
 pagines: 2
 paraules: 423

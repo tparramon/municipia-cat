@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 171/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+171+DELEGACIO+CELEBRACIO+23102024.pdf/345c90ae-98d0-465f-afc4-82b017f6fbbd"
-data: "2024"
+data: "2024-10-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+171+DELEGACIO+CELEBRACIO+23102024.pdf/345c90ae-98d0-465f-afc4-82b017f6fbbd"
 pagines: 1
 paraules: 265

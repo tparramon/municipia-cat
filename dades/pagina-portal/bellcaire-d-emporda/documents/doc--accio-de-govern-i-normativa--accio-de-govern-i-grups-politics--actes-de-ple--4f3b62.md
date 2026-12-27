@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701820002/2021/83ee87f4-c041-4701-9978-ca3016d48a32/ACTA%20PLE%20ORDINARI%2031052021.pdf"
-data: "2021"
+data: "2021-05-31"
 pdf: "https://media.seu-e.cat/acteca/1701820002/2021/83ee87f4-c041-4701-9978-ca3016d48a32/ACTA%20PLE%20ORDINARI%2031052021.pdf"
 pagines: 47
 paraules: 11310

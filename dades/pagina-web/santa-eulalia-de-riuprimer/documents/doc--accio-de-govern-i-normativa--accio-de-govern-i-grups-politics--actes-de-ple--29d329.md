@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Acta del sorteig dels membres mesa electoral del 29 de abril 2014"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2014/acta_29-04-2014.pdf"
-data: "2014"
+data: "2014-04-29"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2014/acta_29-04-2014.pdf"
 pagines: 2
 paraules: 888

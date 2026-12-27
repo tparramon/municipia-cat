@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2026/7db7c366-ee2d-44d7-bbd1-2f682bd864d5/1%20-Acta%20Ple%208-04-2026.pdf"
-data: "2026"
+data: "2026-04-08"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2026/7db7c366-ee2d-44d7-bbd1-2f682bd864d5/1%20-Acta%20Ple%208-04-2026.pdf"
 pagines: 12
 paraules: 4654

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 93/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+93+LLIC+OBRES+RAQUEL+BENDA%C3%91A+11072022.pdf/8a2ad96a-f86a-480c-9638-b1946b357a4d"
-data: "2022"
+data: "2022-07-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+93+LLIC+OBRES+RAQUEL+BENDA%C3%91A+11072022.pdf/8a2ad96a-f86a-480c-9638-b1946b357a4d"
 pagines: 2
 paraules: 544

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25247"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524770005/2024/1f0944d0-f855-462a-9fb3-db0857d11730/ACTA%20DEL%20PLE%202024-0008%20[Sessio_Ple_extraordinaria_08102024].pdf"
-data: "2024"
+data: "2024-10-08"
 pdf: "https://media.seu-e.cat/acteca/2524770005/2024/1f0944d0-f855-462a-9fb3-db0857d11730/ACTA%20DEL%20PLE%202024-0008%20[Sessio_Ple_extraordinaria_08102024].pdf"
 pagines: 5
 paraules: 1675

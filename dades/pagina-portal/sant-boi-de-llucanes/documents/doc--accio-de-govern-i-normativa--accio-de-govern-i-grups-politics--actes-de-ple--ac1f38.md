@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2012/2784102b-f664-4f7e-909c-bb6c93a1136e/ACTA%20PLE%20ORDINARI%2026-07-2012.doc"
-data: "2012"
+data: "2012-07-26"
 pdf: "https://media.seu-e.cat/acteca/820160009/2012/2784102b-f664-4f7e-909c-bb6c93a1136e/ACTA%20PLE%20ORDINARI%2026-07-2012.doc"
 pagines: 1
 paraules: 3006

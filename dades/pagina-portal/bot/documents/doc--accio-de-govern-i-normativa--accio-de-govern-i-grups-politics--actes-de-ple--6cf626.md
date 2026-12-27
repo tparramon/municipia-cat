@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43032"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303260009/2011/cc16841a-24af-403f-b0a5-23ad85e78b02/10-2011%20Constituci%f3%20corporaci%f3.pdf"
-data: "2011"
+data: "2011-10-02"
 pdf: "https://media.seu-e.cat/acteca/4303260009/2011/cc16841a-24af-403f-b0a5-23ad85e78b02/10-2011%20Constituci%f3%20corporaci%f3.pdf"
 pagines: 3
 paraules: 1272

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17183"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718330008/2018/cb3e2508-947b-4af3-babb-1c706fa0cfb3/Acta%205%20Ple%20ext%20urgent%2019122018_.pdf"
-data: "2018"
+data: "2018-12-19"
 pdf: "https://media.seu-e.cat/acteca/1718330008/2018/cb3e2508-947b-4af3-babb-1c706fa0cfb3/Acta%205%20Ple%20ext%20urgent%2019122018_.pdf"
 pagines: 3
 paraules: 1904

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2025/8b9d2ae6-fadb-4f13-938c-5fb485ce25e7/6%20-Acta%20Ple%2019-12-2025.pdf"
-data: "2025"
+data: "2025-12-19"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2025/8b9d2ae6-fadb-4f13-938c-5fb485ce25e7/6%20-Acta%20Ple%2019-12-2025.pdf"
 pagines: 26
 paraules: 10714

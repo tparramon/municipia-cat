@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824180001/2024/bdd4a96d-38a8-417d-ad22-3cfa4335cb5a/ACTA_PLE%207_2024%20ORDINARI%2002122024.pdf"
-data: "2024"
+data: "2024-12-02"
 pdf: "https://media.seu-e.cat/acteca/824180001/2024/bdd4a96d-38a8-417d-ad22-3cfa4335cb5a/ACTA_PLE%207_2024%20ORDINARI%2002122024.pdf"
 pagines: 4
 paraules: 1316

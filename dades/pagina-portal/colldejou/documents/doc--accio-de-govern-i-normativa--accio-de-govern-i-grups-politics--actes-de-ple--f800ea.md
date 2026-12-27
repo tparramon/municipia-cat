@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2021/2993c267-5b28-47cd-b1c8-2c0743a5ab88/6.%20Acta%20Ple%2016-07-2021.pdf"
-data: "2021"
+data: "2021-07-16"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2021/2993c267-5b28-47cd-b1c8-2c0743a5ab88/6.%20Acta%20Ple%2016-07-2021.pdf"
 pagines: 7
 paraules: 2784

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703720002/2012/b7fcbadf-fca6-4baa-96c7-86ac0b36bf6c/Acta%20Ple%208%2029102012%20APROVADA.pdf"
-data: "2012"
+data: "2012-10-29"
 pdf: "https://media.seu-e.cat/acteca/1703720002/2012/b7fcbadf-fca6-4baa-96c7-86ac0b36bf6c/Acta%20Ple%208%2029102012%20APROVADA.pdf"
 pagines: 1
 paraules: 285

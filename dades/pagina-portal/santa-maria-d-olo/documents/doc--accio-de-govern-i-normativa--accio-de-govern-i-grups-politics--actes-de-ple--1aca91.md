@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2013/192aea4d-610f-493c-8008-35fa742a95a2/Acta%208_13_SExtra_19122013.pdf"
-data: "2013"
+data: "2013-12-19"
 pdf: "https://media.seu-e.cat/acteca/825890004/2013/192aea4d-610f-493c-8008-35fa742a95a2/Acta%208_13_SExtra_19122013.pdf"
 pagines: 8
 paraules: 4492

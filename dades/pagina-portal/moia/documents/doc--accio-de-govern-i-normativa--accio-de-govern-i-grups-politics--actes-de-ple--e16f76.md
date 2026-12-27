@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813850006/2013/07b956de-81a9-4c1d-8ebc-08a3afdfcd72/5-ACTA%20PLE%20SESSI%d3%2024-05-2013%20EXTRAORD.doc"
-data: "2013"
+data: "2013-05-24"
 pdf: "https://media.seu-e.cat/acteca/813850006/2013/07b956de-81a9-4c1d-8ebc-08a3afdfcd72/5-ACTA%20PLE%20SESSI%d3%2024-05-2013%20EXTRAORD.doc"
 pagines: 1
 paraules: 10892

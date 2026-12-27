@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2020/d7df3815-1879-49da-bea0-1ad572c0eeb9/Acta__Ple_03032020__.pdf"
-data: "2020"
+data: "2020-03-03"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2020/d7df3815-1879-49da-bea0-1ad572c0eeb9/Acta__Ple_03032020__.pdf"
 pagines: 34
 paraules: 9925

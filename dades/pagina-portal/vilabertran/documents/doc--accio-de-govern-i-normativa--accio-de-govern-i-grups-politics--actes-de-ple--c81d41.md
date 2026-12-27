@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2017/a2f3befa-8f06-4289-b7f3-7c2861512c30/15%20ACTA_SESSI%d3%20ORD_28112017.pdf"
-data: "2017"
+data: "2017-11-28"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2017/a2f3befa-8f06-4289-b7f3-7c2861512c30/15%20ACTA_SESSI%d3%20ORD_28112017.pdf"
 pagines: 7
 paraules: 2464

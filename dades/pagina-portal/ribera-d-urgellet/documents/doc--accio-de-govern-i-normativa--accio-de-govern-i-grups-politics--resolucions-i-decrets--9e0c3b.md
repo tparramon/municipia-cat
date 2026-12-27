@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 6/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+6+LLIC+OBRES+FS+NEW+DEV+11012021.pdf/b05d52f8-ac55-4804-b031-157233dc3960"
-data: "2021"
+data: "2021-01-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+6+LLIC+OBRES+FS+NEW+DEV+11012021.pdf/b05d52f8-ac55-4804-b031-157233dc3960"
 pagines: 2
 paraules: 588

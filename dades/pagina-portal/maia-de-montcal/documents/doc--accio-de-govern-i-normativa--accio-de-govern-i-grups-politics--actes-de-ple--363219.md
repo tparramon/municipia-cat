@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2019/78cf9f49-7bb6-4115-8dd0-38b89aab0f42/ACTA%20EXTRA%2030042019%20MESA%20ELECCIONS.pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2019/78cf9f49-7bb6-4115-8dd0-38b89aab0f42/ACTA%20EXTRA%2030042019%20MESA%20ELECCIONS.pdf"
 pagines: 1
 paraules: 69

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2016/30e79ff0-c231-41d9-a52c-76774767e580/ACTA%20PE%2030-05-2016.doc"
-data: "2016"
+data: "2016-05-30"
 pdf: "https://media.seu-e.cat/acteca/803120002/2016/30e79ff0-c231-41d9-a52c-76774767e580/ACTA%20PE%2030-05-2016.doc"
 pagines: 1
 paraules: 537

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 15/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+15+SOL+GESTIO+FORESTAL+SOSTENIBLE+21022025.pdf/990885ba-123b-4828-b55b-0041fce77f75"
-data: "2025"
+data: "2025-02-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+15+SOL+GESTIO+FORESTAL+SOSTENIBLE+21022025.pdf/990885ba-123b-4828-b55b-0041fce77f75"
 pagines: 1
 paraules: 211

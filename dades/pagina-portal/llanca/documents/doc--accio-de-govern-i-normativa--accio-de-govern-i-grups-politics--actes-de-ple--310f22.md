@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2022/2cdb3079-fa98-4677-b00e-7de346ceb51d/acta%20Ple%202022-07%20de%20data%203-10-2022%20APROVADA.pdf"
-data: "2022"
+data: "2022-10-03"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2022/2cdb3079-fa98-4677-b00e-7de346ceb51d/acta%20Ple%202022-07%20de%20data%203-10-2022%20APROVADA.pdf"
 pagines: 17
 paraules: 6598

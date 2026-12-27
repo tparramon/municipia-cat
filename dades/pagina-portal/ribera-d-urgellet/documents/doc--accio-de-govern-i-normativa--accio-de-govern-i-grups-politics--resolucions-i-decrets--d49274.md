@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 29/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+29+LLIC+OBRES+MAPISA+27022023.pdf/69173064-70dd-444e-9385-60e1e796c3fb"
-data: "2023"
+data: "2023-02-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+29+LLIC+OBRES+MAPISA+27022023.pdf/69173064-70dd-444e-9385-60e1e796c3fb"
 pagines: 2
 paraules: 558

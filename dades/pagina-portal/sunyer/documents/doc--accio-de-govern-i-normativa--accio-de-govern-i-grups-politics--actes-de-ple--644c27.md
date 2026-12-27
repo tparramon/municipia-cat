@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2022/79b25ec8-63f5-47bc-98f9-9f928c66f8af/Ple%20extraord.%2006-09-22%20signat.pdf"
-data: "2006-09-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2022/79b25ec8-63f5-47bc-98f9-9f928c66f8af/Ple%20extraord.%2006-09-22%20signat.pdf"
 pagines: 6
 paraules: 2712

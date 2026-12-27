@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 68/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+68+ADJUDICACI%C3%93+27052022.pdf/0e54665b-2fc0-4117-ba16-c49926f0b792"
-data: "2022"
+data: "2022-05-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+68+ADJUDICACI%C3%93+27052022.pdf/0e54665b-2fc0-4117-ba16-c49926f0b792"
 pagines: 1
 paraules: 281

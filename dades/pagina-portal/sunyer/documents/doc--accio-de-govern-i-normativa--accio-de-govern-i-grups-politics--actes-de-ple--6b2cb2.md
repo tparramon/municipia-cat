@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2025/016a4be9-8f42-4ae2-9602-0ca8447dd04b/ACTA%20DEL%20PLE%202025-0005%2029-07-2025.pdf"
-data: "2025"
+data: "2025-07-29"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2025/016a4be9-8f42-4ae2-9602-0ca8447dd04b/ACTA%20DEL%20PLE%202025-0005%2029-07-2025.pdf"
 pagines: 14
 paraules: 4121

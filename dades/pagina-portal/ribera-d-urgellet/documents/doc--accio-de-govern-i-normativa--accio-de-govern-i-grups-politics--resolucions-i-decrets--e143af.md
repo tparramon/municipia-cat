@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 104/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+104+TARGETA+APARCAMENT+RAMONA+PORTA+04092026.pdf/abf2cb01-9a16-4e17-8362-381778e852cb"
-data: "2026"
+data: "2026-09-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+104+TARGETA+APARCAMENT+RAMONA+PORTA+04092026.pdf/abf2cb01-9a16-4e17-8362-381778e852cb"
 pagines: 2
 paraules: 399

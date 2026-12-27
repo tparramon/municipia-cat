@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2011/097c18e8-6f63-441d-b36f-fc83a0ad1942/ACTA%2022-12-2011.doc"
-data: "2011"
+data: "2011-12-22"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2011/097c18e8-6f63-441d-b36f-fc83a0ad1942/ACTA%2022-12-2011.doc"
 pagines: 1
 paraules: 20520

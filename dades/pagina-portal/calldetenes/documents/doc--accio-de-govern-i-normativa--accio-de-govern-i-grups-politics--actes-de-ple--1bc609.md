@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2011/800cdab1-3497-487a-8ceb-7973748ba571/ACTA%20DE%20SESSI%d3%20DEL%20PLE%20%20DE%205-09-2011.docx"
-data: "2011"
+data: "2011-09-05"
 pdf: "https://media.seu-e.cat/acteca/803700000/2011/800cdab1-3497-487a-8ceb-7973748ba571/ACTA%20DE%20SESSI%d3%20DEL%20PLE%20%20DE%205-09-2011.docx"
 pagines: 1
 paraules: 10661

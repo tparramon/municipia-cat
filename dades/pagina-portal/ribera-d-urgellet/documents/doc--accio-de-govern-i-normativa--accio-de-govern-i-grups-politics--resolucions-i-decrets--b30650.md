@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 66/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+66+ADJUDICACI%C3%93+27052021.pdf/0b7776b1-68c9-4de8-8e2d-50cdc8660bbe"
-data: "2021"
+data: "2021-05-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+66+ADJUDICACI%C3%93+27052021.pdf/0b7776b1-68c9-4de8-8e2d-50cdc8660bbe"
 pagines: 2
 paraules: 308

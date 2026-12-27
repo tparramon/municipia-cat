@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2018/0e19b63b-5b74-4ca9-a8b5-eef3f68d77a9/04%20PLE%20ORDINARI%20%2022-05-2018%20_B%c9_.pdf"
-data: "2018"
+data: "2018-05-22"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2018/0e19b63b-5b74-4ca9-a8b5-eef3f68d77a9/04%20PLE%20ORDINARI%20%2022-05-2018%20_B%c9_.pdf"
 pagines: 8
 paraules: 3181

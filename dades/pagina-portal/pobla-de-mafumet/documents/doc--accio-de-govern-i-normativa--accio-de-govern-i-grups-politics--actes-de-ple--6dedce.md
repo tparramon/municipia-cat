@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43109"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310930008/2022/1a554e8e-df4f-4dcf-bbf2-78d8e6901e6a/actas%20%206%2029092022%20extraordinaria.pdf"
-data: "2022"
+data: "2022-09-29"
 pdf: "https://media.seu-e.cat/acteca/4310930008/2022/1a554e8e-df4f-4dcf-bbf2-78d8e6901e6a/actas%20%206%2029092022%20extraordinaria.pdf"
 pagines: 11
 paraules: 3503

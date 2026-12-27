@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 90/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+90+SOL+GESTIO+FORESTAL+SOSTENIBLE+20072021.pdf/49e6532f-38d3-47db-ab85-1f6cc3f2d83d"
-data: "2021"
+data: "2021-07-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+90+SOL+GESTIO+FORESTAL+SOSTENIBLE+20072021.pdf/49e6532f-38d3-47db-ab85-1f6cc3f2d83d"
 pagines: 1
 paraules: 234

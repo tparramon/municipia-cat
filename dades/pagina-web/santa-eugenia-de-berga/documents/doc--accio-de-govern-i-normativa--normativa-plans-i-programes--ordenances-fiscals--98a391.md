@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08246"
 titol: "ORDENANÇA GENERAL DE GESTIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPALS"
 url: "https://www.santaeugenia.cat/media/repository/Ordenances_fiscals/2026/ORDENANcA_GENERAL_29122025.PDF"
-data: "2026"
+data: "2025-12-29"
 pdf: "https://www.santaeugenia.cat/media/repository/Ordenances_fiscals/2026/ORDENANcA_GENERAL_29122025.PDF"
 pagines: 50
 paraules: 18279

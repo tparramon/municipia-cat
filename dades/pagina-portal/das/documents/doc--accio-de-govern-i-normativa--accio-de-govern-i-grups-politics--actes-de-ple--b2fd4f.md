@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2024/4e89e778-d65b-4bca-ab45-e05189b2c0f5/ACTA%20PLE%2020052024%20JAUME%20RIOS.pdf"
-data: "2024"
+data: "2024-05-20"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2024/4e89e778-d65b-4bca-ab45-e05189b2c0f5/ACTA%20PLE%2020052024%20JAUME%20RIOS.pdf"
 pagines: 2
 paraules: 810

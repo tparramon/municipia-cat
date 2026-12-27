@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2021/3210537d-a40e-4349-af60-b3ddd7eefe99/Acta%20Ple%2020-12-2021.pdf"
-data: "2021"
+data: "2021-12-20"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2021/3210537d-a40e-4349-af60-b3ddd7eefe99/Acta%20Ple%2020-12-2021.pdf"
 pagines: 32
 paraules: 16763

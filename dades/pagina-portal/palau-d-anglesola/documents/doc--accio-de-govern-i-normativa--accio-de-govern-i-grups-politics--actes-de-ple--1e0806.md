@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2016/4c16297c-032a-44bc-bee9-22b0d7a2cf82/Ple%2028-9-2016.pdf"
-data: "2016"
+data: "2016-09-28"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2016/4c16297c-032a-44bc-bee9-22b0d7a2cf82/Ple%2028-9-2016.pdf"
 pagines: 13
 paraules: 8083

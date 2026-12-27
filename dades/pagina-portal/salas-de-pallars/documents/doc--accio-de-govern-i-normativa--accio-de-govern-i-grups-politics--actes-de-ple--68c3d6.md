@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25190"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2519020002/2023/ed2e1c2e-21f0-46e9-972f-4c30009df7cb/ACTA%20PLE%2010%2021-11-2023%20ordinaria%20ok.pdf"
-data: "2023"
+data: "2023-11-21"
 pdf: "https://media.seu-e.cat/acteca/2519020002/2023/ed2e1c2e-21f0-46e9-972f-4c30009df7cb/ACTA%20PLE%2010%2021-11-2023%20ordinaria%20ok.pdf"
 pagines: 17
 paraules: 7909

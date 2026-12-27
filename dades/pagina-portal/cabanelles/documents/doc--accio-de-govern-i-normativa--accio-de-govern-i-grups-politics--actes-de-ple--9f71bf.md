@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2019/91ebad17-684e-40d2-857e-075f536eee2e/ACTA_PLE%209.2019%2012072019%20ORDINARI%2027072019%20.pdf"
-data: "2019"
+data: "2019-07-12"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2019/91ebad17-684e-40d2-857e-075f536eee2e/ACTA_PLE%209.2019%2012072019%20ORDINARI%2027072019%20.pdf"
 pagines: 8
 paraules: 548

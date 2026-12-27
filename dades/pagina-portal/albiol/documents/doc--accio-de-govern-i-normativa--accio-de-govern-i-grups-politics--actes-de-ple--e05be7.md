@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2021/f4103c9a-c1b5-4b7d-b159-676a7464f5ec/02-%20acta%20ple%20de%2028-4-2021.pdf"
-data: "2021"
+data: "2021-04-28"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2021/f4103c9a-c1b5-4b7d-b159-676a7464f5ec/02-%20acta%20ple%20de%2028-4-2021.pdf"
 pagines: 23
 paraules: 10017

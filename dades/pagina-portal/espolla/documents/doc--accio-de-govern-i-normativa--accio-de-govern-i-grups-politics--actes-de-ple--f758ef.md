@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2024/0d27d046-a9a7-4b8a-a551-71cd343b15bb/ACTA_PLE%20EXTRAORDINARI%2006_2024%2007112024.pdf"
-data: "2024"
+data: "2024-11-07"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2024/0d27d046-a9a7-4b8a-a551-71cd343b15bb/ACTA_PLE%20EXTRAORDINARI%2006_2024%2007112024.pdf"
 pagines: 16
 paraules: 8058

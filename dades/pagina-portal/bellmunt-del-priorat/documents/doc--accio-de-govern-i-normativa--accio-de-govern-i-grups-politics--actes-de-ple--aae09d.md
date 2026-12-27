@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43023"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302340003/2015/8de95f6c-3f71-4e76-a0b4-0a5ba17569ae/06-2015-%20ACTA-ORDINARIA-%2025-11-2015.pdf"
-data: "2015"
+data: "2015-11-25"
 pdf: "https://media.seu-e.cat/acteca/4302340003/2015/8de95f6c-3f71-4e76-a0b4-0a5ba17569ae/06-2015-%20ACTA-ORDINARIA-%2025-11-2015.pdf"
 pagines: 12
 paraules: 5858

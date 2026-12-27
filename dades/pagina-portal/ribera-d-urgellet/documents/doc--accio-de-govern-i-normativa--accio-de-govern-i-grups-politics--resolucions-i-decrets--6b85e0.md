@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 80/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+80+RELACIO+ADMESOS+I+EXCLOSOS+08052024.pdf/6021cedc-1c59-4e82-b699-f16f08836880"
-data: "2024"
+data: "2024-05-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+80+RELACIO+ADMESOS+I+EXCLOSOS+08052024.pdf/6021cedc-1c59-4e82-b699-f16f08836880"
 pagines: 2
 paraules: 333

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08176"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817640003/2016/892798b2-3c8c-48c3-b278-cd433cf3c15e/ACTA%2025072016.pdf"
-data: "2016"
+data: "2016-07-25"
 pdf: "https://media.seu-e.cat/acteca/817640003/2016/892798b2-3c8c-48c3-b278-cd433cf3c15e/ACTA%2025072016.pdf"
 pagines: 18
 paraules: 5703

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 70/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+70+ADJUDICACIO+TONI+SANTACREU+10062026.pdf/66254e6b-27d0-42b6-aed5-ed74e311dd68"
-data: "2026"
+data: "2026-06-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+70+ADJUDICACIO+TONI+SANTACREU+10062026.pdf/66254e6b-27d0-42b6-aed5-ed74e311dd68"
 pagines: 2
 paraules: 369

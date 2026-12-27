@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2017/91add151-3ed8-44d1-93dc-478b374ce81e/Acta%20Ple%20EXT.%2022-11-2017%20N%BA8%20c.docx"
-data: "2017"
+data: "2017-11-22"
 pdf: "https://media.seu-e.cat/acteca/804250006/2017/91add151-3ed8-44d1-93dc-478b374ce81e/Acta%20Ple%20EXT.%2022-11-2017%20N%BA8%20c.docx"
 pagines: 1
 paraules: 6757

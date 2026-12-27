@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2019/310f6b5d-e004-4bf6-93e1-8c5e232493da/ACTA%20PO%20NUM.%203%20DE%2030-04-2019%20EXTRACTE.pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2019/310f6b5d-e004-4bf6-93e1-8c5e232493da/ACTA%20PO%20NUM.%203%20DE%2030-04-2019%20EXTRACTE.pdf"
 pagines: 4
 paraules: 1130

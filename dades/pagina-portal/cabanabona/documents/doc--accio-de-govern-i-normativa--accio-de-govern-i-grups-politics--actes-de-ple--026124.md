@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25060"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2506090004/2017/17621647-83c9-4486-959d-2ac8ad9fccb8/4-2017%20ple%20ordinari.pdf"
-data: "2017"
+data: "2017-04-08"
 pdf: "https://media.seu-e.cat/acteca/2506090004/2017/17621647-83c9-4486-959d-2ac8ad9fccb8/4-2017%20ple%20ordinari.pdf"
 pagines: 6
 paraules: 1463

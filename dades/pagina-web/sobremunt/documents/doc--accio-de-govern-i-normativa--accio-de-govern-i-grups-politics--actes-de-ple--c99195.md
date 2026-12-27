@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "Acta Ple 21 març de 2023"
 url: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/ACTA_PLE__ACTA_21_DE_MARc_DE_2023_03052023.pdf"
-data: "2023"
+data: "2023-05-03"
 pdf: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/ACTA_PLE__ACTA_21_DE_MARc_DE_2023_03052023.pdf"
 pagines: 26
 paraules: 9422

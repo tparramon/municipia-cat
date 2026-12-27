@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2022/3f5eef68-3773-4a08-aec2-b3553597e244/Ple%20ord.%2027-06-22%20signat.pdf"
-data: "2027-06-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2022/3f5eef68-3773-4a08-aec2-b3553597e244/Ple%20ord.%2027-06-22%20signat.pdf"
 pagines: 13
 paraules: 5363

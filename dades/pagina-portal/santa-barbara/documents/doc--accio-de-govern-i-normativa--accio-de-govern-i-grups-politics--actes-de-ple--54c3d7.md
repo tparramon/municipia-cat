@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313840003/2025/fd979c72-a49a-4f95-8c3c-58b3d1758249/2025-10-30_%20ordinari.pdf"
-data: "2025"
+data: "2025-10-30"
 pdf: "https://media.seu-e.cat/acteca/4313840003/2025/fd979c72-a49a-4f95-8c3c-58b3d1758249/2025-10-30_%20ordinari.pdf"
 pagines: 26
 paraules: 9670

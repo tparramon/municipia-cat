@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2015/5c4c3866-9f69-4823-b858-bb2e414b7615/acta%20ple%2021-7-2015.pdf"
-data: "2015"
+data: "2015-07-21"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2015/5c4c3866-9f69-4823-b858-bb2e414b7615/acta%20ple%2021-7-2015.pdf"
 pagines: 38
 paraules: 13726

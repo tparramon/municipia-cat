@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2015/e6e665cf-438a-48fd-9d9e-d869346e4dea/PLE%20EXTRA%2008072015.pdf"
-data: "2015"
+data: "2015-07-08"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2015/e6e665cf-438a-48fd-9d9e-d869346e4dea/PLE%20EXTRA%2008072015.pdf"
 pagines: 6
 paraules: 2272

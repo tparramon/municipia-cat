@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2026/18b1d1fa-4979-42e6-b6b6-14fd7b53acd2/20260708_Acta_ACTA%20DE%20JUNTA%20DE%20GOVERN%20LOCAL%202026-0012%20[Acta%20de%20sessi%f3%20de%20JGL%20de%207-7-2026].pdf"
-data: "2026"
+data: "2026-07-07"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2026/18b1d1fa-4979-42e6-b6b6-14fd7b53acd2/20260708_Acta_ACTA%20DE%20JUNTA%20DE%20GOVERN%20LOCAL%202026-0012%20[Acta%20de%20sessi%f3%20de%20JGL%20de%207-7-2026].pdf"
 pagines: 12
 paraules: 3720

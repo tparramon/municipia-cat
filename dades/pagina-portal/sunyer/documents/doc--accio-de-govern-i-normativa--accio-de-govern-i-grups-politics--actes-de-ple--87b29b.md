@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2016/c64026ac-a67f-49e5-8a42-8de400dbb47e/PLE%20ordinari%2008-07-16.pdf"
-data: "2008-07-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2016/c64026ac-a67f-49e5-8a42-8de400dbb47e/PLE%20ordinari%2008-07-16.pdf"
 pagines: 15
 paraules: 6336

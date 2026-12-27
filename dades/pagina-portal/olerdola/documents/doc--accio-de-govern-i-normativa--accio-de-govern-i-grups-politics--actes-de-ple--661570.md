@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2025/09993e2e-3591-4bdf-a4ea-5649d232569f/ACTA%20JGL%20ORD%2029122025.pdf"
-data: "2025"
+data: "2025-12-29"
 pdf: "https://media.seu-e.cat/acteca/814580001/2025/09993e2e-3591-4bdf-a4ea-5649d232569f/ACTA%20JGL%20ORD%2029122025.pdf"
 pagines: 114
 paraules: 60849

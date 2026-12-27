@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08095"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809580001/2019/89f4edd3-b86f-4da5-a175-6381d68e6e15/ACTA%20PLE%20SESSI%d3%20EXTRAORDIN%c0RIA%2018122019.pdf"
-data: "2019"
+data: "2019-12-18"
 pdf: "https://media.seu-e.cat/acteca/809580001/2019/89f4edd3-b86f-4da5-a175-6381d68e6e15/ACTA%20PLE%20SESSI%d3%20EXTRAORDIN%c0RIA%2018122019.pdf"
 pagines: 3
 paraules: 204

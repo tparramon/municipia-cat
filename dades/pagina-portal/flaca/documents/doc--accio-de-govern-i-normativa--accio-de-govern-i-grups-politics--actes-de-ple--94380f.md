@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2021/76f40a54-ef38-4f5d-9178-1bfc0a00588d/04%20PLE%20ORDINARI%20%2023-03-2021.pdf"
-data: "2021"
+data: "2021-03-23"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2021/76f40a54-ef38-4f5d-9178-1bfc0a00588d/04%20PLE%20ORDINARI%20%2023-03-2021.pdf"
 pagines: 8
 paraules: 3983

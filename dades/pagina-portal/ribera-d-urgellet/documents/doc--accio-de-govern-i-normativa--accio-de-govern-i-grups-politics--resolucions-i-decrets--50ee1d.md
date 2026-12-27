@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 30/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC30+JOSEP+ROIG+21032022.pdf/5b207c18-950b-4864-8996-0a621613bea3"
-data: "2022"
+data: "2022-03-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC30+JOSEP+ROIG+21032022.pdf/5b207c18-950b-4864-8996-0a621613bea3"
 pagines: 1
 paraules: 197

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple ordinari del 30 de gener de 2018"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2018/ple__2018-01-30_0.pdf"
-data: "2018"
+data: "2018-01-30"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2018/ple__2018-01-30_0.pdf"
 pagines: 10
 paraules: 3548

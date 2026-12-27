@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08083"
 titol: "Acta de la Junta de Govern Local de l'11 de febrer de 2025"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_de_juntes/2025/ACTA_JGL_11022025_SIGNADA.pdf"
-data: "2025"
+data: "2025-02-11"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_de_juntes/2025/ACTA_JGL_11022025_SIGNADA.pdf"
 pagines: 17
 paraules: 9143

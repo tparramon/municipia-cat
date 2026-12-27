@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2013/b21c358d-9346-4b8f-bb47-0efcdcddfe83/5%20-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2020-12-2013.pdf"
-data: "2013"
+data: "2013-12-20"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2013/b21c358d-9346-4b8f-bb47-0efcdcddfe83/5%20-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2020-12-2013.pdf"
 pagines: 11
 paraules: 3426

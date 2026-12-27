@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "DECRET CONVOCATORIA Ple extraordinari 26 de juny del 2023"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2023/2023_1439_DECRET_CONVOCATORIA_Ple_extraordinari_26-06-2023.pdf"
-data: "2023"
+data: "2023-06-26"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2023/2023_1439_DECRET_CONVOCATORIA_Ple_extraordinari_26-06-2023.pdf"
 pagines: 1
 paraules: 307

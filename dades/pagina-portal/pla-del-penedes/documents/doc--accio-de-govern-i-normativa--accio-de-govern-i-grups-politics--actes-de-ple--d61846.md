@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2016/28cf74c2-59df-4f1f-b83a-1f465bb4a8ce/PLE%20EXTRAORDINARI%208-11-2016.pdf"
-data: "2016"
+data: "2016-11-08"
 pdf: "https://media.seu-e.cat/acteca/816400000/2016/28cf74c2-59df-4f1f-b83a-1f465bb4a8ce/PLE%20EXTRAORDINARI%208-11-2016.pdf"
 pagines: 14
 paraules: 7463

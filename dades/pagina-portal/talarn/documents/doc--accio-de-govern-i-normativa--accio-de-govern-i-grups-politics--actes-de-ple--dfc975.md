@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2022/5fe67932-259b-4e75-858c-b794ceaa574e/ACTA%20PLE%2005%2020-06-2022_juny_extraordinaria.pdf"
-data: "2022"
+data: "2022-06-20"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2022/5fe67932-259b-4e75-858c-b794ceaa574e/ACTA%20PLE%2005%2020-06-2022_juny_extraordinaria.pdf"
 pagines: 18
 paraules: 7362

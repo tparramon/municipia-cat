@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08281"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828190004/2014/2ae31a2f-6706-40aa-88db-c282d73e8878/ACTA%20PLE4%20-%202014-05-29-ORD.pdf"
-data: "2014"
+data: "2014-05-29"
 pdf: "https://media.seu-e.cat/acteca/828190004/2014/2ae31a2f-6706-40aa-88db-c282d73e8878/ACTA%20PLE4%20-%202014-05-29-ORD.pdf"
 pagines: 50
 paraules: 20679

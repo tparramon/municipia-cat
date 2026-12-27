@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316710007/2018/efc9f419-d6f7-4d2c-9c38-c507ed4dc73e/1.%20PLE%2020-02-2018.pdf"
-data: "2018"
+data: "2018-02-20"
 pdf: "https://media.seu-e.cat/acteca/4316710007/2018/efc9f419-d6f7-4d2c-9c38-c507ed4dc73e/1.%20PLE%2020-02-2018.pdf"
 pagines: 2
 paraules: 247

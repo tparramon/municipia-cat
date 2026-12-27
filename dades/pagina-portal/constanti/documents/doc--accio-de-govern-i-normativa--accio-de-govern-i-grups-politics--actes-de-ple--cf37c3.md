@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2019/927aa932-96d8-4e50-b496-f1b2d9abf92f/ACTA%2002-19%20%20%20%20%2014-03-19.pdf"
-data: "2014-03-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2019/927aa932-96d8-4e50-b496-f1b2d9abf92f/ACTA%2002-19%20%20%20%20%2014-03-19.pdf"
 pagines: 43
 paraules: 18934

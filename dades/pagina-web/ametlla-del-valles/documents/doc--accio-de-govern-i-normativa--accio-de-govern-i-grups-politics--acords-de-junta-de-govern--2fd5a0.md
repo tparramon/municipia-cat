@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 28 de març de 2022"
 url: "https://www.ametlla.cat/media/repository/jgl/2022/MARc/ACORDS_ADOPTATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_DATA_28-3-2022.pdf"
-data: "2022"
+data: "2022-03-28"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2022/MARc/ACORDS_ADOPTATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_DATA_28-3-2022.pdf"
 pagines: 1
 paraules: 491

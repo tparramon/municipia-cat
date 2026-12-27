@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08287"
 titol: "6. TAXA PER LA RECOLLIDA, TRACTAMENT I ELIMINACIÓ D'ESCOMBRARIES"
 url: "https://www.torrelavit.cat/media/repository/normativa/fiscal/2025/ORDEN_FISCAL_NUMERO_6_SERVEI_DE_GESTIO_DE_RESIDUS_11102024.PDF"
-data: "2025"
+data: "2024-10-11"
 pdf: "https://www.torrelavit.cat/media/repository/normativa/fiscal/2025/ORDEN_FISCAL_NUMERO_6_SERVEI_DE_GESTIO_DE_RESIDUS_11102024.PDF"
 pagines: 14
 paraules: 4163

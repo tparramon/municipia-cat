@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 97/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+97+APROVACIO+CONVENI+AMB+EDUCACIO+18072022.pdf/3a2ecb31-5ee7-4265-9c93-fe6a962a2e52"
-data: "2022"
+data: "2022-07-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+97+APROVACIO+CONVENI+AMB+EDUCACIO+18072022.pdf/3a2ecb31-5ee7-4265-9c93-fe6a962a2e52"
 pagines: 5
 paraules: 2255

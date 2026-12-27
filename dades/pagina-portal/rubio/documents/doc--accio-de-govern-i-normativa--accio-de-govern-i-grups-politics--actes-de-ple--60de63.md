@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818590004/2023/7f3ef608-5f14-4b9c-ba2d-62d5f6c35f95/acta%20definitiva%2013-07-23.pdf"
-data: "2013-07-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/818590004/2023/7f3ef608-5f14-4b9c-ba2d-62d5f6c35f95/acta%20definitiva%2013-07-23.pdf"
 pagines: 13
 paraules: 6472

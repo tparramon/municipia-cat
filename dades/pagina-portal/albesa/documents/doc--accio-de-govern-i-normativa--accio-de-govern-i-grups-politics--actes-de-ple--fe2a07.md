@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2013/7da807bd-54f4-4581-8916-151a2d46463b/6ACTA%20DEL%20PLE%20DE%2008-07-2013.doc"
-data: "2013"
+data: "2013-07-08"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2013/7da807bd-54f4-4581-8916-151a2d46463b/6ACTA%20DEL%20PLE%20DE%2008-07-2013.doc"
 pagines: 1
 paraules: 2453

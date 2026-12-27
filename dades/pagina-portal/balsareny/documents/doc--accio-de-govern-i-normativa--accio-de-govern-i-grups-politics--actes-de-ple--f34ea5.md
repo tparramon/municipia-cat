@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2025/211e795d-25cd-4421-a22e-8fc239e5c5e1/Acta%2014-6-2025%20anonimitzada.pdf"
-data: "2025"
+data: "2025-06-14"
 pdf: "https://media.seu-e.cat/acteca/801800000/2025/211e795d-25cd-4421-a22e-8fc239e5c5e1/Acta%2014-6-2025%20anonimitzada.pdf"
 pagines: 5
 paraules: 1951

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17209"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720950006/2021/c33c92fc-c388-4333-8b67-9651ee34305a/ACTE%20PLE%20ORDINARIA%2025032021%20modificada.pdf"
-data: "2021"
+data: "2021-03-25"
 pdf: "https://media.seu-e.cat/acteca/1720950006/2021/c33c92fc-c388-4333-8b67-9651ee34305a/ACTE%20PLE%20ORDINARIA%2025032021%20modificada.pdf"
 pagines: 28
 paraules: 12455

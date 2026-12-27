@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822510007/2021/76e1816d-1c5f-4fee-b72c-db3a877700aa/ACTA_PLE%203-2021%20ORDINARI%2031032021.pdf"
-data: "2021"
+data: "2021-03-31"
 pdf: "https://media.seu-e.cat/acteca/822510007/2021/76e1816d-1c5f-4fee-b72c-db3a877700aa/ACTA_PLE%203-2021%20ORDINARI%2031032021.pdf"
 pagines: 18
 paraules: 10326

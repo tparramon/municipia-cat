@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25152"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515220002/2020/40964554-df8b-45a5-a3e8-883e5cf017cd/2.-Acta%20Ple%20Ordinari%203-7-2020.pdf"
-data: "2020"
+data: "2020-07-03"
 pdf: "https://media.seu-e.cat/acteca/2515220002/2020/40964554-df8b-45a5-a3e8-883e5cf017cd/2.-Acta%20Ple%20Ordinari%203-7-2020.pdf"
 pagines: 14
 paraules: 5290

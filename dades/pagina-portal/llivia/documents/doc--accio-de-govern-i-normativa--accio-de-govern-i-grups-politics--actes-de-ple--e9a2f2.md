@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2016/37c6af4b-4231-42d8-b558-5b05cd4ce0d2/Acta%20Ple%20Extrordinari%205-2016,%2020-10-2016.pdf"
-data: "2016"
+data: "2016-10-20"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2016/37c6af4b-4231-42d8-b558-5b05cd4ce0d2/Acta%20Ple%20Extrordinari%205-2016,%2020-10-2016.pdf"
 pagines: 24
 paraules: 8176

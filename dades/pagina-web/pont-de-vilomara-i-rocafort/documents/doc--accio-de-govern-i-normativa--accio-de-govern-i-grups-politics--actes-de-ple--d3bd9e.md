@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple 14 de juliol de 2026 - Ordinari"
 url: "https://www.elpont.cat/media/repository/plens/2026/07_JULIOL/05-26_Convocatoria_ple_14-07-2026.pdf"
-data: "2026"
+data: "2026-07-14"
 pdf: "https://www.elpont.cat/media/repository/plens/2026/07_JULIOL/05-26_Convocatoria_ple_14-07-2026.pdf"
 pagines: 2
 paraules: 439

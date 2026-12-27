@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704050006/2012/7466901f-1e45-4030-8397-52c4e952e0ea/ACTA%2023072012.pdf"
-data: "2012"
+data: "2012-07-23"
 pdf: "https://media.seu-e.cat/acteca/1704050006/2012/7466901f-1e45-4030-8397-52c4e952e0ea/ACTA%2023072012.pdf"
 pagines: 7
 paraules: 2478

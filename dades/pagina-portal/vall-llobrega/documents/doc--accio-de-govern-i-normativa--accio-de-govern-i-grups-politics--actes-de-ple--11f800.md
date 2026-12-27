@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17209"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720950006/2021/64626e3a-ee6b-4153-968e-a1e9c8211fea/ACTE%20DE%20PLE%20EXTRAORDINARI%2005032021.pdf"
-data: "2021"
+data: "2021-03-05"
 pdf: "https://media.seu-e.cat/acteca/1720950006/2021/64626e3a-ee6b-4153-968e-a1e9c8211fea/ACTE%20DE%20PLE%20EXTRAORDINARI%2005032021.pdf"
 pagines: 11
 paraules: 2320

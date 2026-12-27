@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 96/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+96+ADJUDICACI%C3%93+27072021.pdf/f7f86c81-418d-4bc3-9c79-c40116695955"
-data: "2021"
+data: "2021-07-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+96+ADJUDICACI%C3%93+27072021.pdf/f7f86c81-418d-4bc3-9c79-c40116695955"
 pagines: 1
 paraules: 346

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "Acta Ple Ordinari de 25 de juny de 2025"
 url: "https://www.sentiu.cat/ajuntament/actes-de-plens/5-acta-ple-ordinari-25062025.pdf/view"
-data: "2025"
+data: "2025-06-25"
 pdf: "https://www.sentiu.cat/ajuntament/actes-de-plens/5-acta-ple-ordinari-25062025.pdf/view"
 pagines: 7
 paraules: 872

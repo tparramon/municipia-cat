@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702930008/2022/59331de7-785a-4cf5-8e03-e63a4adce6c8/Acta%20Ple%2006-2022%2013122022.pdf"
-data: "2022"
+data: "2022-12-13"
 pdf: "https://media.seu-e.cat/acteca/1702930008/2022/59331de7-785a-4cf5-8e03-e63a4adce6c8/Acta%20Ple%2006-2022%2013122022.pdf"
 pagines: 30
 paraules: 12630

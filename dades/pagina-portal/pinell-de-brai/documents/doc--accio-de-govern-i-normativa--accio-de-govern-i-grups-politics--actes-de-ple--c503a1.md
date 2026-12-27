@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2022/342e9451-29e9-45d0-b528-a0c6f6c41abe/Acta%204%20Ple%2027-07-2022.pdf"
-data: "2022"
+data: "2022-07-27"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2022/342e9451-29e9-45d0-b528-a0c6f6c41abe/Acta%204%20Ple%2027-07-2022.pdf"
 pagines: 12
 paraules: 5351

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Acta del Ple del dia 26 de març de 2025"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2025/2_2025_26032025/ACTA_PLE_2_2025_SESSIO_ORDINARIA_26032025.pdf"
-data: "2025"
+data: "2025-03-26"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2025/2_2025_26032025/ACTA_PLE_2_2025_SESSIO_ORDINARIA_26032025.pdf"
 pagines: 5
 paraules: 2198

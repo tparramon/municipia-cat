@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2014/727100a8-e072-41c6-bdbe-251bfebc4e06/04%20Acta%20extraordin%e0ria%2029-04-2014.pdf"
-data: "2014"
+data: "2014-04-29"
 pdf: "https://media.seu-e.cat/acteca/830670005/2014/727100a8-e072-41c6-bdbe-251bfebc4e06/04%20Acta%20extraordin%e0ria%2029-04-2014.pdf"
 pagines: 2
 paraules: 333

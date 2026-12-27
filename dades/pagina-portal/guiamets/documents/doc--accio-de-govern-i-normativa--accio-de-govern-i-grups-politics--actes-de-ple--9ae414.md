@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2018/431d70e4-b05b-4cdf-9b84-c11a2a3eec3a/1%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2022-02-2018.pdf"
-data: "2018"
+data: "2018-02-22"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2018/431d70e4-b05b-4cdf-9b84-c11a2a3eec3a/1%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2022-02-2018.pdf"
 pagines: 11
 paraules: 2495

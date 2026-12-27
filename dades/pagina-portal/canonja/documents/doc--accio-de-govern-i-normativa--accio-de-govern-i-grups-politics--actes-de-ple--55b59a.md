@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43907"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390760009/2015/5182e803-bf9a-4021-8e28-3163bc1993db/Acta%20Ple%20ext%2030-06-2015%20organitzaci%f3.pdf"
-data: "2015"
+data: "2015-06-30"
 pdf: "https://media.seu-e.cat/acteca/4390760009/2015/5182e803-bf9a-4021-8e28-3163bc1993db/Acta%20Ple%20ext%2030-06-2015%20organitzaci%f3.pdf"
 pagines: 21
 paraules: 8943

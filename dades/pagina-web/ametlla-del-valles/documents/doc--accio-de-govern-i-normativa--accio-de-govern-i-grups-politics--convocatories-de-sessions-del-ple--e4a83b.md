@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08005"
 titol: "Convocatòria Ple extraordinari de 21 de febrer de 2022"
 url: "https://www.ametlla.cat/media/repository/plens/ordres_dia_plens/2022/ORDRE_DEL_DIA_PLE_EXTRAORDINARI_21-2-2022.pdf"
-data: "2022"
+data: "2022-02-21"
 pdf: "https://www.ametlla.cat/media/repository/plens/ordres_dia_plens/2022/ORDRE_DEL_DIA_PLE_EXTRAORDINARI_21-2-2022.pdf"
 pagines: 1
 paraules: 96

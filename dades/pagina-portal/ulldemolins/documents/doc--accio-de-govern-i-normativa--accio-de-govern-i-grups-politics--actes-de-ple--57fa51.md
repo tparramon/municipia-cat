@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2021/1317061b-62de-4254-b4fe-5d5b85f1b202/3-Ple%20ordinari%2025-03-2021.pdf"
-data: "2021"
+data: "2021-03-25"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2021/1317061b-62de-4254-b4fe-5d5b85f1b202/3-Ple%20ordinari%2025-03-2021.pdf"
 pagines: 13
 paraules: 5385

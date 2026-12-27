@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Convotactòria Ple Extraordinari (12 de juny de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/5-decret-convocatoria-12-06-2019-1153825.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://docs.hoobaweb.com/2063/5-decret-convocatoria-12-06-2019-1153825.pdf"
 pagines: 1
 paraules: 255

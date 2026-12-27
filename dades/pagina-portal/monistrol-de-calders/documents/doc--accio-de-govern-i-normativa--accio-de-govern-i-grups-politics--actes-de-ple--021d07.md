@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812870005/2016/e72f147d-aea5-437c-b90e-fbc32b718be7/02-ACTA%20DEL%20PLE%20%2025-02-2016_ORDINARI.pdf"
-data: "2016"
+data: "2016-02-25"
 pdf: "https://media.seu-e.cat/acteca/812870005/2016/e72f147d-aea5-437c-b90e-fbc32b718be7/02-ACTA%20DEL%20PLE%20%2025-02-2016_ORDINARI.pdf"
 pagines: 25
 paraules: 12791

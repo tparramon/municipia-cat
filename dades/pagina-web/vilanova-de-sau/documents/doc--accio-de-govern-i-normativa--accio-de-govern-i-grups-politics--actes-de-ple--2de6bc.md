@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta sessió ordinària 4 d'abril de 2022"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2022/ACTA_PLE_2022_2_SESSIO_ORDINARIA_4_D_ABRIL_DE_2022_04042022.PDF"
-data: "2022"
+data: "2022-04-04"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2022/ACTA_PLE_2022_2_SESSIO_ORDINARIA_4_D_ABRIL_DE_2022_04042022.PDF"
 pagines: 28
 paraules: 11192

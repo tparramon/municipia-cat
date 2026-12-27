@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2015/e9a0f112-57c4-4530-adeb-e01d06a2ad94/Acta%202%20Ple%202-04-2015.pdf"
-data: "2015"
+data: "2015-04-02"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2015/e9a0f112-57c4-4530-adeb-e01d06a2ad94/Acta%202%20Ple%202-04-2015.pdf"
 pagines: 11
 paraules: 5078

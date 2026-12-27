@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08141"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814190004/2017/643e472a-8df0-4f82-91e2-02921026cc1d/ACTA%20DEL%20PLE%202017-0010%20[Acta%20Ple%2020-11-17].pdf"
-data: "2020-11-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/814190004/2017/643e472a-8df0-4f82-91e2-02921026cc1d/ACTA%20DEL%20PLE%202017-0010%20[Acta%20Ple%2020-11-17].pdf"
 pagines: 28
 paraules: 14970

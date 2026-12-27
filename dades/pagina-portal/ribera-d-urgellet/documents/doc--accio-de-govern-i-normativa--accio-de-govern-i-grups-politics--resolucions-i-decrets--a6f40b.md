@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 37/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+37+RAMON+LLAS+15032021.pdf/45cbe007-a451-4abc-8ee2-dc216ee71b66"
-data: "2021"
+data: "2021-03-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+37+RAMON+LLAS+15032021.pdf/45cbe007-a451-4abc-8ee2-dc216ee71b66"
 pagines: 1
 paraules: 229

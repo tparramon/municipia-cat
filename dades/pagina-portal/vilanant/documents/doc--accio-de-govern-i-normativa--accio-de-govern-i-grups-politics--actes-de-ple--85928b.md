@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722880001/2018/047e5e85-6e10-4d6e-8cd9-cf5e67cb978a/APO%20NUM%201%2001032018.pdf"
-data: "2018"
+data: "2018-03-01"
 pdf: "https://media.seu-e.cat/acteca/1722880001/2018/047e5e85-6e10-4d6e-8cd9-cf5e67cb978a/APO%20NUM%201%2001032018.pdf"
 pagines: 21
 paraules: 8959

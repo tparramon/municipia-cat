@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43107"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310740003/2024/4eb9f283-d81b-4a2d-9306-b334273fce3d/Acta%203%20PO%2011-04-2024.pdf"
-data: "2024"
+data: "2024-04-11"
 pdf: "https://media.seu-e.cat/acteca/4310740003/2024/4eb9f283-d81b-4a2d-9306-b334273fce3d/Acta%203%20PO%2011-04-2024.pdf"
 pagines: 9
 paraules: 3776

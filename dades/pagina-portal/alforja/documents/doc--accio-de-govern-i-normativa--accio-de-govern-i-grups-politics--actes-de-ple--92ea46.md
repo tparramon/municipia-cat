@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43009"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300940003/2011/8f1a8abd-5e75-4573-9ce8-4d7c714113d0/9%20-%20Ple%20ordinari%2005-10-2011.doc"
-data: "2011"
+data: "2011-10-05"
 pdf: "https://media.seu-e.cat/acteca/4300940003/2011/8f1a8abd-5e75-4573-9ce8-4d7c714113d0/9%20-%20Ple%20ordinari%2005-10-2011.doc"
 pagines: 1
 paraules: 10747

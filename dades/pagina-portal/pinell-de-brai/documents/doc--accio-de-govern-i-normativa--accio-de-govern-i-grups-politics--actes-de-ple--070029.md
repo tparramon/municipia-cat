@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2016/cd206e76-575c-4bfc-b7cc-be7c46020894/acta%20ple%2030-12-2016%20-notifbo.docx"
-data: "2016"
+data: "2016-12-30"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2016/cd206e76-575c-4bfc-b7cc-be7c46020894/acta%20ple%2030-12-2016%20-notifbo.docx"
 pagines: 1
 paraules: 7013

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2023/d39faa49-47d8-453e-b3a2-47f6d81fa635/8-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2026-10-2023.pdf"
-data: "2023"
+data: "2023-10-26"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2023/d39faa49-47d8-453e-b3a2-47f6d81fa635/8-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2026-10-2023.pdf"
 pagines: 12
 paraules: 5327

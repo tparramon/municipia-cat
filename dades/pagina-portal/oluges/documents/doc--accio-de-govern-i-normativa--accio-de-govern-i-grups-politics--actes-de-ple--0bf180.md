@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25152"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515220002/2011/d86ba372-6b53-424a-a147-45123076c1d9/Acta%20constituci%f3%2011-06-2011.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/2515220002/2011/d86ba372-6b53-424a-a147-45123076c1d9/Acta%20constituci%f3%2011-06-2011.pdf"
 pagines: 2
 paraules: 649

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2019/7ee950cc-1c09-4d60-b32f-e0ef4b99fc41/Acta%202%20ordinaria%20de%201-04-2019.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2019/7ee950cc-1c09-4d60-b32f-e0ef4b99fc41/Acta%202%20ordinaria%20de%201-04-2019.pdf"
 pagines: 8
 paraules: 2363

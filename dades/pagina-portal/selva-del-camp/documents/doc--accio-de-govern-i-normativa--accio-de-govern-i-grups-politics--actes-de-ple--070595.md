@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2021/41179ba3-fd9c-4295-bad6-134c6c9c2fa7/Acta%20Ple%207%202021-11-26_extraordinari.pdf"
-data: "2021"
+data: "2021-11-26"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2021/41179ba3-fd9c-4295-bad6-134c6c9c2fa7/Acta%20Ple%207%202021-11-26_extraordinari.pdf"
 pagines: 11
 paraules: 4517

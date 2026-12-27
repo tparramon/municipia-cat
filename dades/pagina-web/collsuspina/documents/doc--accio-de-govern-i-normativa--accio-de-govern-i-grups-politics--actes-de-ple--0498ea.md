@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08070"
 titol: "Convocatòria Ple municipal 3 de març de 2022 Ajuntament de Collsuspina"
 url: "https://www.collsuspina.cat/media/repository/secretari/convocatories-ple/Anunci_Ple_03032022.pdf"
-data: "2022"
+data: "2022-03-03"
 pdf: "https://www.collsuspina.cat/media/repository/secretari/convocatories-ple/Anunci_Ple_03032022.pdf"
 pagines: 2
 paraules: 484

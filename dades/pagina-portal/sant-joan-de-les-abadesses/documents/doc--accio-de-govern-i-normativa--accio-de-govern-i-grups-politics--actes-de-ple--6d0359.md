@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2022/ad782ad3-78b6-4418-af52-6ac47bf2cec2/ACTA%20PLE%20DE%2030032022.pdf"
-data: "2022"
+data: "2022-03-30"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2022/ad782ad3-78b6-4418-af52-6ac47bf2cec2/ACTA%20PLE%20DE%2030032022.pdf"
 pagines: 134
 paraules: 59759

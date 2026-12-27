@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "Acta del Ple municipal del 26 d'octubre de 2022 - Extraordinària urgent"
 url: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA__NuM._8_PLE_26102022.pdf"
-data: "2022"
+data: "2022-10-26"
 pdf: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA__NuM._8_PLE_26102022.pdf"
 pagines: 11
 paraules: 5308

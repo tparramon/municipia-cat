@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2023/9cb896c1-8355-4fce-a40f-b78a4ee96eb8/ACTA%2024-04-2023.pdf"
-data: "2023"
+data: "2023-04-24"
 pdf: "https://media.seu-e.cat/acteca/825360009/2023/9cb896c1-8355-4fce-a40f-b78a4ee96eb8/ACTA%2024-04-2023.pdf"
 pagines: 12
 paraules: 3361

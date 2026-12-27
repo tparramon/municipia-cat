@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17200"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720010007/2019/8c2c2f3e-c613-4dcc-842b-99f43e6c9c89/ACTA%20PLE%2028112019.pdf"
-data: "2019"
+data: "2019-11-28"
 pdf: "https://media.seu-e.cat/acteca/1720010007/2019/8c2c2f3e-c613-4dcc-842b-99f43e6c9c89/ACTA%20PLE%2028112019.pdf"
 pagines: 30
 paraules: 8869

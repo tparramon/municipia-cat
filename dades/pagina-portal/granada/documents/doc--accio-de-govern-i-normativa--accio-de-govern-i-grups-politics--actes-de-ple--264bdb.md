@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2022/0b18d138-37ea-4d66-91ab-a93f2cc81738/ACTA%20PLE%20NUM%204%20DEL%204-10-2022.pdf"
-data: "2022"
+data: "2022-10-04"
 pdf: "https://media.seu-e.cat/acteca/809450006/2022/0b18d138-37ea-4d66-91ab-a93f2cc81738/ACTA%20PLE%20NUM%204%20DEL%204-10-2022.pdf"
 pagines: 5
 paraules: 1972

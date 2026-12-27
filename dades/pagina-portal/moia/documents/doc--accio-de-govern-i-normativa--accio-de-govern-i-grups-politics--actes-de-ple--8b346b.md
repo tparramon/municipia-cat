@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813850006/2012/7ede7157-25ef-4a0d-8f56-298013aaa4b2/7-ACTA%20PLE%2010-05-2012%20ANNA.doc"
-data: "2012"
+data: "2012-05-10"
 pdf: "https://media.seu-e.cat/acteca/813850006/2012/7ede7157-25ef-4a0d-8f56-298013aaa4b2/7-ACTA%20PLE%2010-05-2012%20ANNA.doc"
 pagines: 1
 paraules: 1690

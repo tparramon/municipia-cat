@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827110007/2023/70b57deb-2a54-4fdf-b790-3243f735e7bc/ACTA_PLE__ACTA%2021%20DE%20MAR%c7%20DE%202023_03052023.pdf"
-data: "2023"
+data: "2023-05-03"
 pdf: "https://media.seu-e.cat/acteca/827110007/2023/70b57deb-2a54-4fdf-b790-3243f735e7bc/ACTA_PLE__ACTA%2021%20DE%20MAR%c7%20DE%202023_03052023.pdf"
 pagines: 26
 paraules: 9422

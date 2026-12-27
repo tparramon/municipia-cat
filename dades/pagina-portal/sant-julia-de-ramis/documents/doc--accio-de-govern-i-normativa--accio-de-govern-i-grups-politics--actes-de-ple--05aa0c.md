@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17169"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716930008/2022/6762f43d-2519-4900-b194-6fb829a1d351/7.%2015-09-22.pdf"
-data: "2015-09-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/1716930008/2022/6762f43d-2519-4900-b194-6fb829a1d351/7.%2015-09-22.pdf"
 pagines: 5
 paraules: 1049

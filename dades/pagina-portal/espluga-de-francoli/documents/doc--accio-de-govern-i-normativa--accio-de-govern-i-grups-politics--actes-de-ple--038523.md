@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2018/fc528caf-20f7-42a6-9ac4-11e223fc3456/Esborrany%20Acta%20del%20Ple%2003-2018%20de%2005-04-2018.pdf"
-data: "2018"
+data: "2018-04-05"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2018/fc528caf-20f7-42a6-9ac4-11e223fc3456/Esborrany%20Acta%20del%20Ple%2003-2018%20de%2005-04-2018.pdf"
 pagines: 17
 paraules: 8174

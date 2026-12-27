@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2024/9db4da4c-3405-44cb-acda-43d450efc4b2/ACTA%20PLE%20ORDINARIA%2006_27062024.pdf"
-data: "2024"
+data: "2024-06-27"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2024/9db4da4c-3405-44cb-acda-43d450efc4b2/ACTA%20PLE%20ORDINARIA%2006_27062024.pdf"
 pagines: 42
 paraules: 17722

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 121/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+121+PAGAMENTS+NOVEMBRE+24112025.pdf/4c56026a-898f-4475-bb7d-40405d631561"
-data: "2025"
+data: "2025-11-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+121+PAGAMENTS+NOVEMBRE+24112025.pdf/4c56026a-898f-4475-bb7d-40405d631561"
 pagines: 3
 paraules: 678

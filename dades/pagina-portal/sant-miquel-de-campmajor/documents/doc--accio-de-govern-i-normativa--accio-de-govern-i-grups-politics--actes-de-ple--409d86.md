@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2019/92209d2e-8253-44c3-8571-2b94d5d08674/ACTA%20DEL%20PLE%20EXTRAORDINARI%2002-04-2019%20NUM%202-2019.pdf"
-data: "2019"
+data: "2019-04-02"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2019/92209d2e-8253-44c3-8571-2b94d5d08674/ACTA%20DEL%20PLE%20EXTRAORDINARI%2002-04-2019%20NUM%202-2019.pdf"
 pagines: 3
 paraules: 207

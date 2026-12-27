@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17030"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703070005/2017/3f55e289-b05a-4a70-96c3-371bcc6f53fc/ACTA%20PLE%20N%daM%2005%20SESSI%d3%20ORDIN%c0RIA%2020%20DE%20JULIOL%2016102018.pdf"
-data: "2017"
+data: "2018-10-16"
 pdf: "https://media.seu-e.cat/acteca/1703070005/2017/3f55e289-b05a-4a70-96c3-371bcc6f53fc/ACTA%20PLE%20N%daM%2005%20SESSI%d3%20ORDIN%c0RIA%2020%20DE%20JULIOL%2016102018.pdf"
 pagines: 19
 paraules: 6387

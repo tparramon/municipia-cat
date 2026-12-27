@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43109"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310930008/2022/3a2a74ca-76b2-4f21-9fbc-6b3e86dbf2f8/Acta%207%2027102022%20ordinaria.pdf"
-data: "2022"
+data: "2022-10-27"
 pdf: "https://media.seu-e.cat/acteca/4310930008/2022/3a2a74ca-76b2-4f21-9fbc-6b3e86dbf2f8/Acta%207%2027102022%20ordinaria.pdf"
 pagines: 5
 paraules: 1425

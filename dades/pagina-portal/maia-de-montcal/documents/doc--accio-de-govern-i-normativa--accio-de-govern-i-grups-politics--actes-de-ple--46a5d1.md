@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2012/3fd68bfc-f42d-4813-bd04-a2be423c91ad/ACTA%20PLE%20EXTRA%2020-11-12.pdf"
-data: "2020-11-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2012/3fd68bfc-f42d-4813-bd04-a2be423c91ad/ACTA%20PLE%20EXTRA%2020-11-12.pdf"
 pagines: 3
 paraules: 711

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 143/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+143+DELEGACIO+CELEBRACIO+05122023.pdf/e3fd9999-9780-49fd-95cc-f3ba47ab7b79"
-data: "2023"
+data: "2023-12-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+143+DELEGACIO+CELEBRACIO+05122023.pdf/e3fd9999-9780-49fd-95cc-f3ba47ab7b79"
 pagines: 2
 paraules: 457

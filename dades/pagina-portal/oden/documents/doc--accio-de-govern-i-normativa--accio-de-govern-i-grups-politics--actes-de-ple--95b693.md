@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514840003/2017/cc72c6da-06ee-4d05-805e-b6e99a55d7c4/ACTA%208%20Ple%20extraordinari%20sorteig%2022-11-2017.pdf"
-data: "2017"
+data: "2017-11-22"
 pdf: "https://media.seu-e.cat/acteca/2514840003/2017/cc72c6da-06ee-4d05-805e-b6e99a55d7c4/ACTA%208%20Ple%20extraordinari%20sorteig%2022-11-2017.pdf"
 pagines: 5
 paraules: 1470

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2019/0f6e00d9-4caf-48ee-9641-0818aa39313f/PLE%20ordinari%2025-01-19.pdf"
-data: "2025-01-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2019/0f6e00d9-4caf-48ee-9641-0818aa39313f/PLE%20ordinari%2025-01-19.pdf"
 pagines: 5
 paraules: 1828

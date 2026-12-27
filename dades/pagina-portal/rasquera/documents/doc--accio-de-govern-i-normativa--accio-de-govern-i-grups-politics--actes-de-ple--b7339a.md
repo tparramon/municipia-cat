@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43121"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312120002/2013/f5fb95f0-d940-4baf-99a6-31d6d21f398a/ACTA%20SESSI%d3%20ORDIN%c0RIA%20%20%20DEL%2012-04-2013.pdf"
-data: "2013"
+data: "2013-04-12"
 pdf: "https://media.seu-e.cat/acteca/4312120002/2013/f5fb95f0-d940-4baf-99a6-31d6d21f398a/ACTA%20SESSI%d3%20ORDIN%c0RIA%20%20%20DEL%2012-04-2013.pdf"
 pagines: 13
 paraules: 5432

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "PLE29012026"
 url: "https://camarles.cat/wp-content/uploads/2026/06/PLE29012026.pdf"
-data: "2026"
+data: "2026-01-29"
 pdf: "https://camarles.cat/wp-content/uploads/2026/06/PLE29012026.pdf"
 pagines: 133
 paraules: 49395

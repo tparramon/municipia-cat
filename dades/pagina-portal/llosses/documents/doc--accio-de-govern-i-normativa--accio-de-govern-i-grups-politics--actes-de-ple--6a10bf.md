@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2020/dd66387a-1365-41f5-b13d-6adbfc2743c0/PLE_6_24092020.pdf"
-data: "2020"
+data: "2020-09-24"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2020/dd66387a-1365-41f5-b13d-6adbfc2743c0/PLE_6_24092020.pdf"
 pagines: 8
 paraules: 2617

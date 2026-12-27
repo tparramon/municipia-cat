@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2019/9334cd5d-6bf9-4cd0-9cc7-a97d808707fc/Acta%20del%20ple%202019-10-15%20Extraordin%e0ri%20.pdf"
-data: "2019"
+data: "2019-10-15"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2019/9334cd5d-6bf9-4cd0-9cc7-a97d808707fc/Acta%20del%20ple%202019-10-15%20Extraordin%e0ri%20.pdf"
 pagines: 7
 paraules: 3262

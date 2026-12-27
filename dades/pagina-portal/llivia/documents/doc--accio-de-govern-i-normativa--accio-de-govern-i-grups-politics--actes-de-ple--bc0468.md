@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2011/01c1bfb3-77c4-4b84-8bd3-0b797d9cfdd1/Esborrany%20acta%20Ple%2005%2011-6-2011%20constituci%f3%20i%20elecci%f3%20alcaldessa.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2011/01c1bfb3-77c4-4b84-8bd3-0b797d9cfdd1/Esborrany%20acta%20Ple%2005%2011-6-2011%20constituci%f3%20i%20elecci%f3%20alcaldessa.pdf"
 pagines: 4
 paraules: 1425

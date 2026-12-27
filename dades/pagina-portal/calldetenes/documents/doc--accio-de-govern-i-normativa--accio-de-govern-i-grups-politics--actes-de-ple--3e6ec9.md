@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2012/a5338afb-764e-4cb9-95da-8fcd3cf6f326/17.-ACTA%20DE%20SESSI%d3%20EXTRAORDINARIA%20DEL%20PLE%20%20DE%2017-12-2012%20intervencions.docx"
-data: "2012"
+data: "2012-12-17"
 pdf: "https://media.seu-e.cat/acteca/803700000/2012/a5338afb-764e-4cb9-95da-8fcd3cf6f326/17.-ACTA%20DE%20SESSI%d3%20EXTRAORDINARIA%20DEL%20PLE%20%20DE%2017-12-2012%20intervencions.docx"
 pagines: 1
 paraules: 1271

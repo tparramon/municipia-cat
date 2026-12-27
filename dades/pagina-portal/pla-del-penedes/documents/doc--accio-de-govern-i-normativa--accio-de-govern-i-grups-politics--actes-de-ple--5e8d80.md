@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2015/6e815694-d1d2-447b-8312-e80a0a3e843e/ACTA%20PLE%20EXT.%2002-09-2015.pdf"
-data: "2015"
+data: "2015-09-02"
 pdf: "https://media.seu-e.cat/acteca/816400000/2015/6e815694-d1d2-447b-8312-e80a0a3e843e/ACTA%20PLE%20EXT.%2002-09-2015.pdf"
 pagines: 4
 paraules: 721

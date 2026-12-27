@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43059"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305930008/2017/b54db5cf-bdf8-4f10-ae81-d61abae466b1/8-2017%2019%20de%20setembre.pdf"
-data: "2017"
+data: "2017-08-01"
 pdf: "https://media.seu-e.cat/acteca/4305930008/2017/b54db5cf-bdf8-4f10-ae81-d61abae466b1/8-2017%2019%20de%20setembre.pdf"
 pagines: 12
 paraules: 3664

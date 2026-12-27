@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2017/577cffd1-96cd-4b27-a888-4d9adf1d8be9/Acta%20PLE%202-8-2017-ok.pdf"
-data: "2017"
+data: "2017-08-02"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2017/577cffd1-96cd-4b27-a888-4d9adf1d8be9/Acta%20PLE%202-8-2017-ok.pdf"
 pagines: 46
 paraules: 17943

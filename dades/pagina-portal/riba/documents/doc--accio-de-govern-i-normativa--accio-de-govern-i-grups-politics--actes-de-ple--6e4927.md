@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43124"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312480001/2026/621e372f-aae1-43bc-b9f7-af15f4963efb/Acta27012026.pdf"
-data: "2026"
+data: "2026-01-27"
 pdf: "https://media.seu-e.cat/acteca/4312480001/2026/621e372f-aae1-43bc-b9f7-af15f4963efb/Acta27012026.pdf"
 pagines: 24
 paraules: 8806

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2022/1cf4bdcc-3a56-40c2-aeb1-3c37b31eb24e/20230221_Acta_Acta_Acta%20Ple%20sessio%2021-12-2022.pdf"
-data: "2022"
+data: "2022-12-21"
 pdf: "https://media.seu-e.cat/acteca/820740003/2022/1cf4bdcc-3a56-40c2-aeb1-3c37b31eb24e/20230221_Acta_Acta_Acta%20Ple%20sessio%2021-12-2022.pdf"
 pagines: 46
 paraules: 21836

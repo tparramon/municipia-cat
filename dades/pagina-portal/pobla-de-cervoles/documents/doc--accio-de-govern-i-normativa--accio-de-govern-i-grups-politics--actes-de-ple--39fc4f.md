@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25169"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516920002/2019/8d49c276-4d74-4bfb-bb9e-7b076b88a642/ACTA%2002042019.pdf"
-data: "2019"
+data: "2019-04-02"
 pdf: "https://media.seu-e.cat/acteca/2516920002/2019/8d49c276-4d74-4bfb-bb9e-7b076b88a642/ACTA%2002042019.pdf"
 pagines: 3
 paraules: 971

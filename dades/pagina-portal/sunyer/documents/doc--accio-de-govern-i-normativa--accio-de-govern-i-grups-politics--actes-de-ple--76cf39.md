@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2021/780b14ab-85e5-4282-a27b-4d9984e5ce04/Ple%20ord.%2025-05-2021.pdf"
-data: "2021"
+data: "2021-05-25"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2021/780b14ab-85e5-4282-a27b-4d9984e5ce04/Ple%20ord.%2025-05-2021.pdf"
 pagines: 7
 paraules: 3082

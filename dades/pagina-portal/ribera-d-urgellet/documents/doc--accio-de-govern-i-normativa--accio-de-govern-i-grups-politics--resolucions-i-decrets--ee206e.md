@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 103/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+103+LLIC+OBRES+SOLAR+PROFIT+08092023.pdf/6715899a-49e9-4dab-8c8e-2f1b9c2e8cca"
-data: "2023"
+data: "2023-09-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+103+LLIC+OBRES+SOLAR+PROFIT+08092023.pdf/6715899a-49e9-4dab-8c8e-2f1b9c2e8cca"
 pagines: 2
 paraules: 578

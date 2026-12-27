@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25191"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2519190004/2021/e88c7150-707c-4cf9-a5c6-98eb677d3424/ACTA%20PLE%2018032021.pdf"
-data: "2021"
+data: "2021-03-18"
 pdf: "https://media.seu-e.cat/acteca/2519190004/2021/e88c7150-707c-4cf9-a5c6-98eb677d3424/ACTA%20PLE%2018032021.pdf"
 pagines: 32
 paraules: 13387

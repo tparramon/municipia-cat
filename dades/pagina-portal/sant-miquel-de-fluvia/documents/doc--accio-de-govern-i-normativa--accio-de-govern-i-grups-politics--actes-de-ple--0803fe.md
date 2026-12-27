@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17175"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717530008/2022/cb47d0f1-312d-4f74-8fd4-a46ed0319b1a/15.%20sessio%20ordinaria%2019122022.pdf"
-data: "2022"
+data: "2022-12-19"
 pdf: "https://media.seu-e.cat/acteca/1717530008/2022/cb47d0f1-312d-4f74-8fd4-a46ed0319b1a/15.%20sessio%20ordinaria%2019122022.pdf"
 pagines: 2
 paraules: 593

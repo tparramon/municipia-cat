@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2011/929d6980-6b40-4fde-b88a-12d451600a63/Acta%20sessi%f3%20constitutiva%2011-6-2011.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/826130008/2011/929d6980-6b40-4fde-b88a-12d451600a63/Acta%20sessi%f3%20constitutiva%2011-6-2011.pdf"
 pagines: 5
 paraules: 2522

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2021/76eb8160-5b73-40d6-82fa-0df06ac94028/ACTA%20JGLO%2005082021.pdf"
-data: "2021"
+data: "2021-08-05"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2021/76eb8160-5b73-40d6-82fa-0df06ac94028/ACTA%20JGLO%2005082021.pdf"
 pagines: 4
 paraules: 1462

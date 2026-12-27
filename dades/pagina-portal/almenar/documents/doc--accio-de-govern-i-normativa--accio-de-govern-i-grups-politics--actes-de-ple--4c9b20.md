@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502150006/2021/ec4ff6e8-2d20-4f1f-9017-dc64f52b37ab/PLE%2029-12-2021.pdf"
-data: "2021"
+data: "2021-12-29"
 pdf: "https://media.seu-e.cat/acteca/2502150006/2021/ec4ff6e8-2d20-4f1f-9017-dc64f52b37ab/PLE%2029-12-2021.pdf"
 pagines: 12
 paraules: 4061

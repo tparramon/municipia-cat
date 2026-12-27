@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702740003/2019/135376a1-6ce2-4ffd-95b9-04b4d6f365d1/ACTA_PLE2019000013_26112019.pdf"
-data: "2019"
+data: "2019-11-26"
 pdf: "https://media.seu-e.cat/acteca/1702740003/2019/135376a1-6ce2-4ffd-95b9-04b4d6f365d1/ACTA_PLE2019000013_26112019.pdf"
 pagines: 30
 paraules: 17619

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43138"
 titol: "[20.08.2026] Acta Ple Ordinària - Ajuntament de Santa Bàrbara"
 url: "https://media.seu-e.cat/acteca/4313840003/2026/cdf46fdc-c9e5-45fc-8959-627e55ab46a8/2026-08-20_ordin%e0ria_16.pdf"
-data: "2026"
+data: "2026-08-20"
 pdf: "https://media.seu-e.cat/acteca/4313840003/2026/cdf46fdc-c9e5-45fc-8959-627e55ab46a8/2026-08-20_ordin%e0ria_16.pdf"
 pagines: 29
 paraules: 12231

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2018/22b80dc3-b34c-4e22-8916-8d9404878812/ACTA_PLE_03072018_SIGNAT.pdf"
-data: "2018"
+data: "2018-07-03"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2018/22b80dc3-b34c-4e22-8916-8d9404878812/ACTA_PLE_03072018_SIGNAT.pdf"
 pagines: 26
 paraules: 7605

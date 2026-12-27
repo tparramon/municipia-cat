@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790320002/2018/a1971972-8f3f-400d-a8dd-30fec913f914/PLE%20ORD%2022092018%204-18.pdf"
-data: "2018"
+data: "2018-09-22"
 pdf: "https://media.seu-e.cat/acteca/1790320002/2018/a1971972-8f3f-400d-a8dd-30fec913f914/PLE%20ORD%2022092018%204-18.pdf"
 pagines: 11
 paraules: 3977

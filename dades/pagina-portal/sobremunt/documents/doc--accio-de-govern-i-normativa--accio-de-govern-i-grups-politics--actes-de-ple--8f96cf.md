@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827110007/2012/ab91ba10-423b-4728-9454-e780ed3b8346/acta%20ple%2019%20de%20desembre%202012%20aprovada%2022042013.pdf"
-data: "2012"
+data: "2013-04-22"
 pdf: "https://media.seu-e.cat/acteca/827110007/2012/ab91ba10-423b-4728-9454-e780ed3b8346/acta%20ple%2019%20de%20desembre%202012%20aprovada%2022042013.pdf"
 pagines: 14
 paraules: 5483

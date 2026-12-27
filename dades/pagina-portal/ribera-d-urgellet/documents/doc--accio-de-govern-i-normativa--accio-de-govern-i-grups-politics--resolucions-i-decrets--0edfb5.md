@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 7/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+7+EDISTRIBUCION+15012024.pdf/0ad02f65-4c6b-4100-8fc1-21ae95c3318b"
-data: "2024"
+data: "2024-01-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+7+EDISTRIBUCION+15012024.pdf/0ad02f65-4c6b-4100-8fc1-21ae95c3318b"
 pagines: 5
 paraules: 1610

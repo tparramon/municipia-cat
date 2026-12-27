@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2010/6595353f-0b1b-4e33-bd24-1745da76f219/ACTA%20PLE%20ORDINARI%208%20DE%2024-11-2010%20AJUNTAMENT%20DE%20TONA.doc"
-data: "2010"
+data: "2010-11-24"
 pdf: "https://media.seu-e.cat/acteca/828300000/2010/6595353f-0b1b-4e33-bd24-1745da76f219/ACTA%20PLE%20ORDINARI%208%20DE%2024-11-2010%20AJUNTAMENT%20DE%20TONA.doc"
 pagines: 1
 paraules: 17667

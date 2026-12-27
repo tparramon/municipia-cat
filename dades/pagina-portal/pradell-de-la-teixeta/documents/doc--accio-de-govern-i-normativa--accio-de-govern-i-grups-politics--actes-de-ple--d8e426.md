@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311530008/2019/64a69728-3b2e-49f2-ad94-aceabfb79cc6/12.-%20ACTA_PLE_27-11-2019.pdf"
-data: "2019"
+data: "2019-11-27"
 pdf: "https://media.seu-e.cat/acteca/4311530008/2019/64a69728-3b2e-49f2-ad94-aceabfb79cc6/12.-%20ACTA_PLE_27-11-2019.pdf"
 pagines: 7
 paraules: 2690

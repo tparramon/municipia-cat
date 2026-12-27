@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2019/cc445f02-4c88-4e90-81a8-d26423fdfde6/Acta%20Ple%20constitucio%20Ajuntament%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2019/cc445f02-4c88-4e90-81a8-d26423fdfde6/Acta%20Ple%20constitucio%20Ajuntament%2015062019.pdf"
 pagines: 7
 paraules: 490

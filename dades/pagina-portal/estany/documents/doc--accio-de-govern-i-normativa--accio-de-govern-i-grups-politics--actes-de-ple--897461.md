@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08079"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807900000/2025/6f01bdda-db90-4d52-8915-aa5866a97351/ACTA%20PLE%20ORDINARI%2025%20DE%20NOVEMBRE%2002022026.pdf"
-data: "2025"
+data: "2026-02-02"
 pdf: "https://media.seu-e.cat/acteca/807900000/2025/6f01bdda-db90-4d52-8915-aa5866a97351/ACTA%20PLE%20ORDINARI%2025%20DE%20NOVEMBRE%2002022026.pdf"
 pagines: 15
 paraules: 5870

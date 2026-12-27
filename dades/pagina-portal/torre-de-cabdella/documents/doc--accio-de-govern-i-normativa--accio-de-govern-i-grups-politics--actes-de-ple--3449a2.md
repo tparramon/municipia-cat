@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2018/fc032cea-45cb-4b80-b104-847fa5a1a361/CERTIFICAT%20acta%2001-02-2018.pdf"
-data: "2018"
+data: "2018-02-01"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2018/fc032cea-45cb-4b80-b104-847fa5a1a361/CERTIFICAT%20acta%2001-02-2018.pdf"
 pagines: 34
 paraules: 13973

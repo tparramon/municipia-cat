@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[13.08.2014] Acta Ple Ordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2014/db6081d2-da42-4a25-8692-bdc793c0fdff/9.-%2013-08-2014%20Ordin%e0ria.pdf"
-data: "2014"
+data: "2014-08-13"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2014/db6081d2-da42-4a25-8692-bdc793c0fdff/9.-%2013-08-2014%20Ordin%e0ria.pdf"
 pagines: 5
 paraules: 1877

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2026/c8c3587a-82ae-4666-9a5f-62e1f67f2da6/BORRADOR%20ACTA%20PLE%20EXTR.%2002-06-26.pdf"
-data: "2002-06-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2026/c8c3587a-82ae-4666-9a5f-62e1f67f2da6/BORRADOR%20ACTA%20PLE%20EXTR.%2002-06-26.pdf"
 pagines: 21
 paraules: 9466

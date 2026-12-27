@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2018/8e8747aa-ea8c-4e0d-a537-e1af2519187d/ACTA%20DEL%20PLE%202018-0002%20[ACTA%20PLE%20ORDINARI%2020-03-2018].pdf"
-data: "2018"
+data: "2018-03-20"
 pdf: "https://media.seu-e.cat/acteca/809960009/2018/8e8747aa-ea8c-4e0d-a537-e1af2519187d/ACTA%20DEL%20PLE%202018-0002%20[ACTA%20PLE%20ORDINARI%2020-03-2018].pdf"
 pagines: 10
 paraules: 5981

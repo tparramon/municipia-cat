@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Acta de la Junta de Govern local del dia 7 d'octubre de 2026"
 url: "https://www.ametlla.cat/media/repository/jgl/2026/OCTUBRE/20261014_ACTA_DE_JUNTA_DE_GOVERN_2026-0033__ACTA_JGL_07-10-2026_.pdf"
-data: "2026"
+data: "2026-10-07"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2026/OCTUBRE/20261014_ACTA_DE_JUNTA_DE_GOVERN_2026-0033__ACTA_JGL_07-10-2026_.pdf"
 pagines: 42
 paraules: 20389

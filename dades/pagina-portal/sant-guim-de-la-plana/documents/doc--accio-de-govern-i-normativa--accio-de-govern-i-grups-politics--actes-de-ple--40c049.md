@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25197"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2519770005/2019/e8e33411-6223-4f11-aa4e-c311eea701bc/1-%20ACTA%20PO%20NUM%201_18-2-2019.doc"
-data: "2019"
+data: "2019-02-18"
 pdf: "https://media.seu-e.cat/acteca/2519770005/2019/e8e33411-6223-4f11-aa4e-c311eea701bc/1-%20ACTA%20PO%20NUM%201_18-2-2019.doc"
 pagines: 1
 paraules: 2191

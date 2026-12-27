@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43093"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309390004/2023/fd733d21-df39-4ba8-8687-34e8287fb48e/ACTA%2009%20PLE_21-09-2023%20(.pdf"
-data: "2023"
+data: "2023-09-21"
 pdf: "https://media.seu-e.cat/acteca/4309390004/2023/fd733d21-df39-4ba8-8687-34e8287fb48e/ACTA%2009%20PLE_21-09-2023%20(.pdf"
 pagines: 6
 paraules: 2772

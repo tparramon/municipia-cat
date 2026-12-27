@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502200000/2013/b43cbe72-e17e-4935-bc0d-62e0a06f1613/ACTA%20sessio%20Plenaria%2025-07-2010.doc"
-data: "2013"
+data: "2010-07-25"
 pdf: "https://media.seu-e.cat/acteca/2502200000/2013/b43cbe72-e17e-4935-bc0d-62e0a06f1613/ACTA%20sessio%20Plenaria%2025-07-2010.doc"
 pagines: 1
 paraules: 714

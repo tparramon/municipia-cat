@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2018/da5cc1ab-7bbc-481f-aaf2-f378b6b0164b/ACTA%20ORDIN%c0RIA%20PLE%20MUNICIPAL%2019-7-2018.pdf"
-data: "2018"
+data: "2018-07-19"
 pdf: "https://media.seu-e.cat/acteca/822330008/2018/da5cc1ab-7bbc-481f-aaf2-f378b6b0164b/ACTA%20ORDIN%c0RIA%20PLE%20MUNICIPAL%2019-7-2018.pdf"
 pagines: 8
 paraules: 3585

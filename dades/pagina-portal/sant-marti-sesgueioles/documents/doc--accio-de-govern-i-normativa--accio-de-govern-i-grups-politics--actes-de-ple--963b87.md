@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2024/9b8585d1-ebd5-4d1b-8a34-582775832901/ACTA%20SESSIO%20EXTRAORDINARIA%2006%2013052024.pdf"
-data: "2024"
+data: "2024-05-13"
 pdf: "https://media.seu-e.cat/acteca/822860009/2024/9b8585d1-ebd5-4d1b-8a34-582775832901/ACTA%20SESSIO%20EXTRAORDINARIA%2006%2013052024.pdf"
 pagines: 2
 paraules: 498

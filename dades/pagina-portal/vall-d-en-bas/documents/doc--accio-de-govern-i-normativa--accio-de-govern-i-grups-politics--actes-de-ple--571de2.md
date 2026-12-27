@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2021/1a8ae142-9fd1-4480-b53b-4db3376c630a/Acta%20Ple%2026052021_signada.pdf"
-data: "2021"
+data: "2021-05-26"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2021/1a8ae142-9fd1-4480-b53b-4db3376c630a/Acta%20Ple%2026052021_signada.pdf"
 pagines: 37
 paraules: 17433

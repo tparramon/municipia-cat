@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702160009/2026/5ea5adcd-51ad-4896-be9c-66f8f20decb2/ACTA%20PLE%20EXTRAORDINARI%202026_08%20DE%2010112026.pdf"
-data: "2026"
+data: "2026-11-10"
 pdf: "https://media.seu-e.cat/acteca/1702160009/2026/5ea5adcd-51ad-4896-be9c-66f8f20decb2/ACTA%20PLE%20EXTRAORDINARI%202026_08%20DE%2010112026.pdf"
 pagines: 5
 paraules: 2173

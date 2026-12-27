@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43062"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306290004/2020/c0eda35c-3a26-4670-a654-d40e76a9a61e/ple%20ordinari%2020-02-2020.pdf"
-data: "2020"
+data: "2020-02-20"
 pdf: "https://media.seu-e.cat/acteca/4306290004/2020/c0eda35c-3a26-4670-a654-d40e76a9a61e/ple%20ordinari%2020-02-2020.pdf"
 pagines: 66
 paraules: 28299

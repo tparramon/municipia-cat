@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2017/9840b1cc-faa0-4745-8da0-24aa7c985ef3/Acta%20de%20la%20sessi%f3%20del%20Ple%20del%20dia%2028-06-2017.pdf"
-data: "2017"
+data: "2017-06-28"
 pdf: "https://media.seu-e.cat/acteca/828300000/2017/9840b1cc-faa0-4745-8da0-24aa7c985ef3/Acta%20de%20la%20sessi%f3%20del%20Ple%20del%20dia%2028-06-2017.pdf"
 pagines: 23
 paraules: 9085

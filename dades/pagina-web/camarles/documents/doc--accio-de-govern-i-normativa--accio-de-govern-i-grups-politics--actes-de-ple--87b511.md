@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "PLE 27032025"
 url: "https://camarles.cat/wp-content/uploads/2025/08/PLE_27032025.pdf"
-data: "2025"
+data: "2025-03-27"
 pdf: "https://camarles.cat/wp-content/uploads/2025/08/PLE_27032025.pdf"
 pagines: 11
 paraules: 4811

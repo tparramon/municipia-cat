@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Anunci"
 url: "https://www.jorba.cat/media/repository/anuncis/2023/ANUNCI_INF_PUBL_PAE_HIPICA_CAL_MORROTALLAT_08112023.pdf"
-data: "2023"
+data: "2023-11-08"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2023/ANUNCI_INF_PUBL_PAE_HIPICA_CAL_MORROTALLAT_08112023.pdf"
 pagines: 1
 paraules: 358

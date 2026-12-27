@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2023/c2dae7e9-0767-40ea-a482-2e5451d47cd4/ACTA%20PLE%20PO%2009012023.pdf"
-data: "2023"
+data: "2023-01-09"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2023/c2dae7e9-0767-40ea-a482-2e5451d47cd4/ACTA%20PLE%20PO%2009012023.pdf"
 pagines: 23
 paraules: 11756

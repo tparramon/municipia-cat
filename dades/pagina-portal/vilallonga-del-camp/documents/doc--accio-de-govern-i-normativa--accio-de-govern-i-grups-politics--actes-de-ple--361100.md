@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2015/628eab54-9e32-4b53-9c22-1f909d3f475f/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2020-4-2014.docx"
-data: "2015"
+data: "2014-04-20"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2015/628eab54-9e32-4b53-9c22-1f909d3f475f/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2020-4-2014.docx"
 pagines: 1
 paraules: 3358

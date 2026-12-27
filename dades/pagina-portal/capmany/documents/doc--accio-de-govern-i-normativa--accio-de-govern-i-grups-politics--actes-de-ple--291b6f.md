@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2020/0ee07ba3-8564-41bf-babf-cf79b365e082/ACTA_PLE%20ORDINARI%20JULIOL%2005_2020%2023072020.pdf"
-data: "2020"
+data: "2020-07-23"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2020/0ee07ba3-8564-41bf-babf-cf79b365e082/ACTA_PLE%20ORDINARI%20JULIOL%2005_2020%2023072020.pdf"
 pagines: 14
 paraules: 970

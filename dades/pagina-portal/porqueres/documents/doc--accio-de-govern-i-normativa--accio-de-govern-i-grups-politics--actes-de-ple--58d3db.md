@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2026/30bbe749-dbad-4844-975a-a27edeba24c9/ACTA%20PLE%2027072026.pdf"
-data: "2026"
+data: "2026-07-27"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2026/30bbe749-dbad-4844-975a-a27edeba24c9/ACTA%20PLE%2027072026.pdf"
 pagines: 28
 paraules: 12250

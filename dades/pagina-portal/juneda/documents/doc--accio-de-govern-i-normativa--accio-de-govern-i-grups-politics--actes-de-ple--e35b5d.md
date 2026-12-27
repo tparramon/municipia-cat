@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2020/0488e448-5ffa-4e41-8c9a-46776f66cbff/20200827_Acta_Acta%20ple_ACTA%20PLE%202020-0001%20[ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2030-1-2020].docx"
-data: "2020"
+data: "2020-01-30"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2020/0488e448-5ffa-4e41-8c9a-46776f66cbff/20200827_Acta_Acta%20ple_ACTA%20PLE%202020-0001%20[ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2030-1-2020].docx"
 pagines: 1
 paraules: 1029

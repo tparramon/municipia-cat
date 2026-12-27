@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2021/229b016b-b22c-4f47-a0dd-8b85b725ea10/Acta%20PLE%20extr%2018-01-2021.pdf"
-data: "2021"
+data: "2021-01-18"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2021/229b016b-b22c-4f47-a0dd-8b85b725ea10/Acta%20PLE%20extr%2018-01-2021.pdf"
 pagines: 9
 paraules: 3171

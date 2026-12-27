@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2016/925d4a32-d17e-4238-8d80-9c1468a6ae13/ACTA%20PLE%20OR%2016-06-2016.pdf"
-data: "2016"
+data: "2016-06-16"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2016/925d4a32-d17e-4238-8d80-9c1468a6ae13/ACTA%20PLE%20OR%2016-06-2016.pdf"
 pagines: 21
 paraules: 11964

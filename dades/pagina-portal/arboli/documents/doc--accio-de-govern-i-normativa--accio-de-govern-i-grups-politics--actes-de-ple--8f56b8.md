@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43015"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301540003/2011/2e417a23-c19c-42eb-b7e5-86edfde1c772/ACTA%20PLE%20DE%20LA%20CORPORACI%d3%20ORDINARI%2005-10-11.doc"
-data: "2005-10-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4301540003/2011/2e417a23-c19c-42eb-b7e5-86edfde1c772/ACTA%20PLE%20DE%20LA%20CORPORACI%d3%20ORDINARI%2005-10-11.doc"
 pagines: 1
 paraules: 894

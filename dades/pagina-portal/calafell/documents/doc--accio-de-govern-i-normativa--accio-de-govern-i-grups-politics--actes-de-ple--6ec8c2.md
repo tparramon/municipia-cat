@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303790004/2020/4422c18a-39bb-433b-8089-7e3ef455a21d/ACTA%20N%daM.%208%2011062020.pdf"
-data: "2020"
+data: "2020-06-11"
 pdf: "https://media.seu-e.cat/acteca/4303790004/2020/4422c18a-39bb-433b-8089-7e3ef455a21d/ACTA%20N%daM.%208%2011062020.pdf"
 pagines: 111
 paraules: 50230

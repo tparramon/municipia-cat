@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2015/cb76740a-ccca-4951-8bf5-865221cf909c/acta%20ordinaria%2026-03-2015.pdf"
-data: "2015"
+data: "2015-03-26"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2015/cb76740a-ccca-4951-8bf5-865221cf909c/acta%20ordinaria%2026-03-2015.pdf"
 pagines: 30
 paraules: 11730

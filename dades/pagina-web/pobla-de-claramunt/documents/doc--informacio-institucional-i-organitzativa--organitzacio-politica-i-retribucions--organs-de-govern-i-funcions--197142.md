@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Acta Ple ordinari del 20 de gener de 2021"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2021/01_09_002_223_2021_03_ACTA_PLE_ORDINARI_20-01-2021_ad.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2021/01_09_002_223_2021_03_ACTA_PLE_ORDINARI_20-01-2021_ad.pdf"
 pagines: 16
 paraules: 5268

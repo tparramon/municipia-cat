@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2024/d3b6a40e-f7d0-4529-9716-2a76cfc157c3/Acta%20sessi%f3%20ordin%e0ria%20de%20Ple%2020-11-2024.pdf"
-data: "2024"
+data: "2024-11-20"
 pdf: "https://media.seu-e.cat/acteca/820740003/2024/d3b6a40e-f7d0-4529-9716-2a76cfc157c3/Acta%20sessi%f3%20ordin%e0ria%20de%20Ple%2020-11-2024.pdf"
 pagines: 11
 paraules: 3409

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 25 de març de 2026"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2026/02_2026_25032026/DEC_CONVOCATORIA_PLE_ORDINARI_25032026_20032026.pdf"
-data: "2026"
+data: "2026-03-25"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2026/02_2026_25032026/DEC_CONVOCATORIA_PLE_ORDINARI_25032026_20032026.pdf"
 pagines: 1
 paraules: 374

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 135/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+135+AMPLIACIO+TERMINI+EXP.PUIT+19102026.pdf/e10d0f68-a128-4c2b-b7f8-417c0d308bd4"
-data: "2026"
+data: "2026-10-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+135+AMPLIACIO+TERMINI+EXP.PUIT+19102026.pdf/e10d0f68-a128-4c2b-b7f8-417c0d308bd4"
 pagines: 3
 paraules: 881

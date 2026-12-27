@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314440003/2018/f7757fdc-6ced-4103-9971-5737024f5567/20180921_Acta_ACTA%20DEL%20PLE%202018-0001%20[SE%2021%20%2006-08-2018].pdf"
-data: "2018"
+data: "2018-08-06"
 pdf: "https://media.seu-e.cat/acteca/4314440003/2018/f7757fdc-6ced-4103-9971-5737024f5567/20180921_Acta_ACTA%20DEL%20PLE%202018-0001%20[SE%2021%20%2006-08-2018].pdf"
 pagines: 2
 paraules: 712

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25169"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516920002/2021/9694fb87-938c-43c0-953a-8f6db0c8b3b5/ACTA%20PLE%2030042021%20-%20c%f2pia.pdf"
-data: "2021"
+data: "2021-04-30"
 pdf: "https://media.seu-e.cat/acteca/2516920002/2021/9694fb87-938c-43c0-953a-8f6db0c8b3b5/ACTA%20PLE%2030042021%20-%20c%f2pia.pdf"
 pagines: 24
 paraules: 8255

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08237"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823780001/2019/64c33832-018f-49aa-b7c6-c6d6ecbd704d/ACTA%20PLE%2072019%2015102019.pdf"
-data: "2019"
+data: "2019-10-15"
 pdf: "https://media.seu-e.cat/acteca/823780001/2019/64c33832-018f-49aa-b7c6-c6d6ecbd704d/ACTA%20PLE%2072019%2015102019.pdf"
 pagines: 4
 paraules: 1878

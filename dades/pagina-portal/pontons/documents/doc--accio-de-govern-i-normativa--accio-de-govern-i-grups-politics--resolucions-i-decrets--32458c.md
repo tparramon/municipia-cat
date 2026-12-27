@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08168"
 titol: "relació de Decrets Alcaldia del nº 82/2021 al nº 19/2022"
 url: "https://seu-e.cat/documents/2942637/0/relaci%C3%B3+decrets+ple+29-03-2022.pdf/68131fef-4f12-4824-ba30-70a0712ec783"
-data: "2021"
+data: "2022-03-29"
 pdf: "https://seu-e.cat/documents/2942637/0/relaci%C3%B3+decrets+ple+29-03-2022.pdf/68131fef-4f12-4824-ba30-70a0712ec783"
 pagines: 1
 paraules: 277

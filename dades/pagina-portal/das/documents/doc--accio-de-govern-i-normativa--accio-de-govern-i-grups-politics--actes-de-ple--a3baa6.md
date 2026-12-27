@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2023/42461eff-62ee-439f-868b-3ca6b50102d4/Acta%20n%BA9%20-%2028-06-2023%20-%20extraordinari.pdf"
-data: "2023"
+data: "2023-06-28"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2023/42461eff-62ee-439f-868b-3ca6b50102d4/Acta%20n%BA9%20-%2028-06-2023%20-%20extraordinari.pdf"
 pagines: 8
 paraules: 3237

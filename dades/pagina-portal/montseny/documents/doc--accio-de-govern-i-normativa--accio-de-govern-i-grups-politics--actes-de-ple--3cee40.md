@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2024/3693ac36-4217-4d2c-a94f-59fe5b7311a8/Acta%20Ple%20Ordinari%2028102024.pdf"
-data: "2024"
+data: "2024-10-28"
 pdf: "https://media.seu-e.cat/acteca/813790004/2024/3693ac36-4217-4d2c-a94f-59fe5b7311a8/Acta%20Ple%20Ordinari%2028102024.pdf"
 pagines: 23
 paraules: 11343

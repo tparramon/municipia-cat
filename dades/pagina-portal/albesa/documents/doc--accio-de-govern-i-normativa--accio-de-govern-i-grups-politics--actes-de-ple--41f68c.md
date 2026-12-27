@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2014/ad558d6b-83bd-4f1c-b85c-c4c132d25778/ACTA%2011%20DEL%20PLE%20DE%2020-10-2014.doc"
-data: "2014"
+data: "2014-10-20"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2014/ad558d6b-83bd-4f1c-b85c-c4c132d25778/ACTA%2011%20DEL%20PLE%20DE%2020-10-2014.doc"
 pagines: 1
 paraules: 16597

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2018/9f13f31d-49ca-4dbb-bc22-90abd3db42f2/Acta%2003-2018%20PO%2028-03-2018.pdf"
-data: "2018"
+data: "2018-03-28"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2018/9f13f31d-49ca-4dbb-bc22-90abd3db42f2/Acta%2003-2018%20PO%2028-03-2018.pdf"
 pagines: 16
 paraules: 4445

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2023/a29ceeab-3456-4609-866d-d073b031eb7f/ACTA%20PLE%20ORDINARI%2021-12-23.pdf"
-data: "2021-12-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2023/a29ceeab-3456-4609-866d-d073b031eb7f/ACTA%20PLE%20ORDINARI%2021-12-23.pdf"
 pagines: 21
 paraules: 12808

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314440003/2013/399bed3b-4ede-4137-9ce1-29871bb88bb8/14%20%20ple%2022-07-2013.pdf"
-data: "2013"
+data: "2013-07-22"
 pdf: "https://media.seu-e.cat/acteca/4314440003/2013/399bed3b-4ede-4137-9ce1-29871bb88bb8/14%20%20ple%2022-07-2013.pdf"
 pagines: 2
 paraules: 960

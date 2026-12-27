@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2015/c833d54d-2646-48a5-a92f-3872c43a7edc/2.%20ACTA%20DEL%20PLE%20DE%2023-03-2015.doc"
-data: "2015"
+data: "2015-03-23"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2015/c833d54d-2646-48a5-a92f-3872c43a7edc/2.%20ACTA%20DEL%20PLE%20DE%2023-03-2015.doc"
 pagines: 1
 paraules: 3915

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2018/efc20589-20aa-400e-b676-050ac07ed774/ACTA%20PLE%20ORDINARI%2023-01-2014.doc"
-data: "2018"
+data: "2014-01-23"
 pdf: "https://media.seu-e.cat/acteca/820160009/2018/efc20589-20aa-400e-b676-050ac07ed774/ACTA%20PLE%20ORDINARI%2023-01-2014.doc"
 pagines: 1
 paraules: 5010

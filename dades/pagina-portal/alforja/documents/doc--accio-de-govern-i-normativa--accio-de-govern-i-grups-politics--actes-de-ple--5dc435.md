@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43009"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300940003/2012/55fe15fc-9469-4446-a195-2ecc07be17f5/3.-Ple%20extraordinari%2028-03-2012.doc"
-data: "2012"
+data: "2012-03-28"
 pdf: "https://media.seu-e.cat/acteca/4300940003/2012/55fe15fc-9469-4446-a195-2ecc07be17f5/3.-Ple%20extraordinari%2028-03-2012.doc"
 pagines: 1
 paraules: 4321

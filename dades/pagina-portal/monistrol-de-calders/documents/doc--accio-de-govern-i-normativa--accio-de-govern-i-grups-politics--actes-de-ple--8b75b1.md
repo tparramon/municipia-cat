@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812870005/2010/4f345978-7642-41c6-874d-4e3bdd5fe2f8/11-10-11-26NOVEMBRE%20-%20ACTASE26112010.doc"
-data: "2010"
+data: "2010-11-26"
 pdf: "https://media.seu-e.cat/acteca/812870005/2010/4f345978-7642-41c6-874d-4e3bdd5fe2f8/11-10-11-26NOVEMBRE%20-%20ACTASE26112010.doc"
 pagines: 1
 paraules: 2291

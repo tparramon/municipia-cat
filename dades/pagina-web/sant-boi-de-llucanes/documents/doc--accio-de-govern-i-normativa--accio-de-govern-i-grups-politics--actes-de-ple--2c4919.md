@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Convocatòria del ple ordinari del dia 3 de maig de 2022"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_03/CONVOC_PLE_ORDINARI_03052022_27042022.pdf"
-data: "2022"
+data: "2022-05-03"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_03/CONVOC_PLE_ORDINARI_03052022_27042022.pdf"
 pagines: 1
 paraules: 262

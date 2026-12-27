@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2022/bc7bcf61-835d-4810-b005-17c7585dea3b/ACTAPLEJUNYPOSTJP14072022_signada.pdf"
-data: "2022"
+data: "2022-07-14"
 pdf: "https://media.seu-e.cat/acteca/802530008/2022/bc7bcf61-835d-4810-b005-17c7585dea3b/ACTAPLEJUNYPOSTJP14072022_signada.pdf"
 pagines: 33
 paraules: 12391

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816530008/2024/1d881994-cac3-4e27-a535-df55f0fb7a00/2024_295%20Acta%20PLE%20Sessi%f3%20Ordin%e0ria%2021-02-2024.pdf"
-data: "2024"
+data: "2024-02-21"
 pdf: "https://media.seu-e.cat/acteca/816530008/2024/1d881994-cac3-4e27-a535-df55f0fb7a00/2024_295%20Acta%20PLE%20Sessi%f3%20Ordin%e0ria%2021-02-2024.pdf"
 pagines: 5
 paraules: 2477

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311530008/2019/14458948-7293-4184-bf1a-5f2d235c6d8c/15.-_ACTA_PLE_23-12-2019.pdf"
-data: "2019"
+data: "2019-12-23"
 pdf: "https://media.seu-e.cat/acteca/4311530008/2019/14458948-7293-4184-bf1a-5f2d235c6d8c/15.-_ACTA_PLE_23-12-2019.pdf"
 pagines: 12
 paraules: 3601

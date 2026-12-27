@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2018/ba464da1-75e9-4e44-8e22-7b6acd73609f/Acta%20del%20Ple%2013-12-2018%20_N%fam%205-2018_signat.pdf"
-data: "2018"
+data: "2018-12-13"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2018/ba464da1-75e9-4e44-8e22-7b6acd73609f/Acta%20del%20Ple%2013-12-2018%20_N%fam%205-2018_signat.pdf"
 pagines: 27
 paraules: 1736

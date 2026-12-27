@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2020/3a683477-1548-451d-98d0-d3f83064cfa3/ACTA%20PLE%20DE%2030092020.pdf"
-data: "2020"
+data: "2020-09-30"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2020/3a683477-1548-451d-98d0-d3f83064cfa3/ACTA%20PLE%20DE%2030092020.pdf"
 pagines: 29
 paraules: 1856

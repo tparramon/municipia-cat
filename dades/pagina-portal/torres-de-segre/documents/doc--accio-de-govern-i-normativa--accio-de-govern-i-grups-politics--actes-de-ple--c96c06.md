@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2012/1ed139b1-090b-4903-9fa0-e39df8a37bff/PLE%202012%2011%20ORDINARI%202012-06-26.pdf"
-data: "2012"
+data: "2012-06-26"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2012/1ed139b1-090b-4903-9fa0-e39df8a37bff/PLE%202012%2011%20ORDINARI%202012-06-26.pdf"
 pagines: 9
 paraules: 3806

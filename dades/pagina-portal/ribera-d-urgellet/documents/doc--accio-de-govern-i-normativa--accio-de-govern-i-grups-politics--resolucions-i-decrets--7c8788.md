@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 110/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+110+ADJUDICACIO+DAVID+SERVAT+24102025+%281%29.pdf/bf95e323-0362-4f4a-b944-585d8481b206"
-data: "2025"
+data: "2025-10-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+110+ADJUDICACIO+DAVID+SERVAT+24102025+%281%29.pdf/bf95e323-0362-4f4a-b944-585d8481b206"
 pagines: 2
 paraules: 313

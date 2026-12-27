@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302520002/2023/d54a3b74-d7e0-4457-9821-adaaf0e77210/10_Sessio_Plenaria_num_10_2023_24082023_Extraordinaria.pdf"
-data: "2023"
+data: "2023-08-24"
 pdf: "https://media.seu-e.cat/acteca/4302520002/2023/d54a3b74-d7e0-4457-9821-adaaf0e77210/10_Sessio_Plenaria_num_10_2023_24082023_Extraordinaria.pdf"
 pagines: 35
 paraules: 12864

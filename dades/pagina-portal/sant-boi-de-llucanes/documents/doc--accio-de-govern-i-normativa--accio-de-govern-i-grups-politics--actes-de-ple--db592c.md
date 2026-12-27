@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2019/669399a0-dc01-4e02-aa12-0fa8ab98297d/ACTA_PLE_8_2019_ORDINARI_24092019.pdf"
-data: "2019"
+data: "2019-09-24"
 pdf: "https://media.seu-e.cat/acteca/820160009/2019/669399a0-dc01-4e02-aa12-0fa8ab98297d/ACTA_PLE_8_2019_ORDINARI_24092019.pdf"
 pagines: 8
 paraules: 2864

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25036"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503650006/2013/fc8d88e3-53cd-436a-ac75-0b4bbfb68f9c/ACTA%20PLE%20ORDINARI%20DIA%2011-04-2013.pdf"
-data: "2013"
+data: "2013-04-11"
 pdf: "https://media.seu-e.cat/acteca/2503650006/2013/fc8d88e3-53cd-436a-ac75-0b4bbfb68f9c/ACTA%20PLE%20ORDINARI%20DIA%2011-04-2013.pdf"
 pagines: 8
 paraules: 2914

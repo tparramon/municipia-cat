@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43084"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308460009/2015/53750da2-6960-4c94-a42a-53985f3ab717/PLE_182015_29122015_signada.pdf"
-data: "2015"
+data: "2015-12-29"
 pdf: "https://media.seu-e.cat/acteca/4308460009/2015/53750da2-6960-4c94-a42a-53985f3ab717/PLE_182015_29122015_signada.pdf"
 pagines: 16
 paraules: 5136

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2022/e6b0c046-7ec8-4b86-b3de-a52e28e3827c/acta%20ple%20ordinari%20juliol%2020072022%20ple2022000006.pdf"
-data: "2022"
+data: "2022-07-20"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2022/e6b0c046-7ec8-4b86-b3de-a52e28e3827c/acta%20ple%20ordinari%20juliol%2020072022%20ple2022000006.pdf"
 pagines: 36
 paraules: 11351

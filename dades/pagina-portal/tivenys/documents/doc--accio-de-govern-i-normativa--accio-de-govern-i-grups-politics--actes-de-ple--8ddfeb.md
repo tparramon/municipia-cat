@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314950006/2025/d7d98cb8-5a2f-43c7-982f-3bf47a7a9efa/Acta%20del%20Ple_26-03-2025.pdf"
-data: "2025"
+data: "2025-03-26"
 pdf: "https://media.seu-e.cat/acteca/4314950006/2025/d7d98cb8-5a2f-43c7-982f-3bf47a7a9efa/Acta%20del%20Ple_26-03-2025.pdf"
 pagines: 53
 paraules: 19093

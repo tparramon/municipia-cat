@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2012/b7b858b0-29e5-4f73-99b9-ee66e4999e08/Acta%20sessi%f3%20extraordin%e0ria%2019-03-2012.doc"
-data: "2012"
+data: "2012-03-19"
 pdf: "https://media.seu-e.cat/acteca/822860009/2012/b7b858b0-29e5-4f73-99b9-ee66e4999e08/Acta%20sessi%f3%20extraordin%e0ria%2019-03-2012.doc"
 pagines: 1
 paraules: 3522

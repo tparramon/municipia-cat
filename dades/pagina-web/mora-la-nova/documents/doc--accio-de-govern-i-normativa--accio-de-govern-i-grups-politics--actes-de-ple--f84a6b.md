@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43094"
 titol: "Resoluci 6 31 10 2019"
 url: "https://www.moralanova.cat/wp-content/uploads/14-Resoluci___6_31-10-2019.pdf"
-data: "2019"
+data: "2019-10-31"
 pdf: "https://www.moralanova.cat/wp-content/uploads/14-Resoluci___6_31-10-2019.pdf"
 pagines: 2
 paraules: 311

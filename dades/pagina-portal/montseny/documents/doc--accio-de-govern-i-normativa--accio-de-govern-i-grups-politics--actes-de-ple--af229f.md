@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2020/3e3730d9-26ea-40de-9d5a-faa890ea00da/Acta%20Ple%20Extraordinari%2030112020.pdf"
-data: "2020"
+data: "2020-11-30"
 pdf: "https://media.seu-e.cat/acteca/813790004/2020/3e3730d9-26ea-40de-9d5a-faa890ea00da/Acta%20Ple%20Extraordinari%2030112020.pdf"
 pagines: 17
 paraules: 1041

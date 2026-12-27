@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2020/0b40ab08-545c-445b-aa15-5f5ed6ceda71/registro%20acta1222260%2027012020.pdf"
-data: "2020"
+data: "2020-01-27"
 pdf: "https://media.seu-e.cat/acteca/813790004/2020/0b40ab08-545c-445b-aa15-5f5ed6ceda71/registro%20acta1222260%2027012020.pdf"
 pagines: 2
 paraules: 492

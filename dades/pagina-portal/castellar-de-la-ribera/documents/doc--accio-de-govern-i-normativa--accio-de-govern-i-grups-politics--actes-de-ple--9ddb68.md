@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2506420002/2023/a34083df-1b4d-459a-9ca4-f20b416e7d28/N%fam.%208-23%20de%20%2023-06-2023%20extraordinaria%20cartip%e0s.pdf"
-data: "2023"
+data: "2023-06-23"
 pdf: "https://media.seu-e.cat/acteca/2506420002/2023/a34083df-1b4d-459a-9ca4-f20b416e7d28/N%fam.%208-23%20de%20%2023-06-2023%20extraordinaria%20cartip%e0s.pdf"
 pagines: 12
 paraules: 3864

@@ -6,7 +6,7 @@ seccio: "gestio-economica/gestio-economica/indicadors-de-gestio-economica"
 municipi: "17111"
 titol: "Estat del deute a 31.12.2018"
 url: "https://www.seu-e.cat/documents/1911494/6212516/Estat+del+deute+a+31122018.pdf/81ff6589-b035-46e1-a4ea-b4605cc948b0"
-data: "2018"
+data: "2018-12-31"
 pdf: "https://www.seu-e.cat/documents/1911494/6212516/Estat+del+deute+a+31122018.pdf/81ff6589-b035-46e1-a4ea-b4605cc948b0"
 pagines: 1
 paraules: 80

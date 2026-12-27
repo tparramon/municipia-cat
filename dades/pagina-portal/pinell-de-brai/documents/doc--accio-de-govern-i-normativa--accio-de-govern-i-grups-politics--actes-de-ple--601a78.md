@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2018/2c056eae-ac1d-4791-99a7-8fe53da03f39/acta%20ple%2030-10-2018.doc"
-data: "2018"
+data: "2018-10-30"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2018/2c056eae-ac1d-4791-99a7-8fe53da03f39/acta%20ple%2030-10-2018.doc"
 pagines: 1
 paraules: 1241

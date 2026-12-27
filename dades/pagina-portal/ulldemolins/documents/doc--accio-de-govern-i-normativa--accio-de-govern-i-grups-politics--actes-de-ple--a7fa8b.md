@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2021/570193ea-bf4f-4273-8844-7ac75dcca564/8-Ple%20ordinari%2016-09-2021.pdf"
-data: "2021"
+data: "2021-09-16"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2021/570193ea-bf4f-4273-8844-7ac75dcca564/8-Ple%20ordinari%2016-09-2021.pdf"
 pagines: 15
 paraules: 6279

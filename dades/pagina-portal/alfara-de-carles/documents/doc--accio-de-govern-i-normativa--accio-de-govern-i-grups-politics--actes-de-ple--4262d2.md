@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2021/f4307d40-9859-4c81-b831-8ac316a8a0e6/acta%20ple%20ordinari%2030-12-2021.pdf"
-data: "2021"
+data: "2021-12-30"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2021/f4307d40-9859-4c81-b831-8ac316a8a0e6/acta%20ple%20ordinari%2030-12-2021.pdf"
 pagines: 24
 paraules: 8870

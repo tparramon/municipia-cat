@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2017/d3fa2067-bdbc-4e6d-9850-b657c8d52887/Esborrany%20Acta%20del%20Ple%2005-2017%20de%2025-05-2017.pdf"
-data: "2017"
+data: "2017-05-25"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2017/d3fa2067-bdbc-4e6d-9850-b657c8d52887/Esborrany%20Acta%20del%20Ple%2005-2017%20de%2025-05-2017.pdf"
 pagines: 15
 paraules: 6476

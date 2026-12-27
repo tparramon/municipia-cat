@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2013/cc695b40-a5dc-47c3-99a9-995f52b9a1d7/Ac.PLE%202013-02-21%20N%2001%20Aprovada.pdf_signat.pdf"
-data: "2013"
+data: "2013-02-21"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2013/cc695b40-a5dc-47c3-99a9-995f52b9a1d7/Ac.PLE%202013-02-21%20N%2001%20Aprovada.pdf_signat.pdf"
 pagines: 8
 paraules: 3786

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2017/5163294b-7894-42d0-9a9e-ced9c9e3a638/Esborrany%20Acta%20del%20Ple%2003-2017%20de%2030-03-2017.pdf"
-data: "2017"
+data: "2017-03-30"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2017/5163294b-7894-42d0-9a9e-ced9c9e3a638/Esborrany%20Acta%20del%20Ple%2003-2017%20de%2030-03-2017.pdf"
 pagines: 14
 paraules: 6033

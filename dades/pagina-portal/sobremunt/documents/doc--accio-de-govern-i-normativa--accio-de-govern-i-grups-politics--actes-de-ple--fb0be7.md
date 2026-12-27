@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827110007/2023/01d44f12-02fe-4201-85a1-857d8646a952/ACTA_PLE__ACTA%20PLE%20EXTRAORDINARI%2027%20DE%20JUNY%20DE%202023_29062023.pdf"
-data: "2023"
+data: "2023-06-29"
 pdf: "https://media.seu-e.cat/acteca/827110007/2023/01d44f12-02fe-4201-85a1-857d8646a952/ACTA_PLE__ACTA%20PLE%20EXTRAORDINARI%2027%20DE%20JUNY%20DE%202023_29062023.pdf"
 pagines: 2
 paraules: 296

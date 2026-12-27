@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2025/6a51d5ab-8dfe-4453-ae9f-7cbcb0ecb0ab/07-PLE%20EXTRAORDINARI%2028-10-2025.pdf"
-data: "2025"
+data: "2025-10-28"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2025/6a51d5ab-8dfe-4453-ae9f-7cbcb0ecb0ab/07-PLE%20EXTRAORDINARI%2028-10-2025.pdf"
 pagines: 7
 paraules: 2360

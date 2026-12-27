@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2019/3157c76a-b0bf-4401-9bdd-23b93b328bb2/Acta%204%20extraordinaria%20de%2012-06-2019%20aprovaci%f3%20actes.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2019/3157c76a-b0bf-4401-9bdd-23b93b328bb2/Acta%204%20extraordinaria%20de%2012-06-2019%20aprovaci%f3%20actes.pdf"
 pagines: 2
 paraules: 285

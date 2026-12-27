@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple dia 17 d'octubre de 2019"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/P-17102019.pdf"
-data: "2019"
+data: "2019-10-17"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/P-17102019.pdf"
 pagines: 4
 paraules: 499

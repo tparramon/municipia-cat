@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2015/de9c377b-b131-40a1-b466-bf149cd11e26/ACTA%20PLE%2027042015%2001.pdf"
-data: "2015"
+data: "2015-04-27"
 pdf: "https://media.seu-e.cat/acteca/802530008/2015/de9c377b-b131-40a1-b466-bf149cd11e26/ACTA%20PLE%2027042015%2001.pdf"
 pagines: 3
 paraules: 1069

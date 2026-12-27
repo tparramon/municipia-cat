@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 62/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+62+ADJUDICACI%C3%93+26052021.pdf/fe3e09fa-6671-4c7f-9112-85dbbf8fdbd5"
-data: "2021"
+data: "2021-05-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+62+ADJUDICACI%C3%93+26052021.pdf/fe3e09fa-6671-4c7f-9112-85dbbf8fdbd5"
 pagines: 2
 paraules: 306

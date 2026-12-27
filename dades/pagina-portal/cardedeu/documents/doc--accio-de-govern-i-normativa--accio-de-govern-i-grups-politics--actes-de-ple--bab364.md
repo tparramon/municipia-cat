@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2013/042e7313-f8f9-484b-9e5d-7cc2fca6a532/04-Acta%20Ple%20n%BA04%20-%20ordinari%2025-07-2013.doc"
-data: "2013"
+data: "2013-07-25"
 pdf: "https://media.seu-e.cat/acteca/804620002/2013/042e7313-f8f9-484b-9e5d-7cc2fca6a532/04-Acta%20Ple%20n%BA04%20-%20ordinari%2025-07-2013.doc"
 pagines: 1
 paraules: 48103

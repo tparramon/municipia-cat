@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2019/5541fdb9-97cf-435e-a2f5-9acad530cbff/ACTA%20SESSI%d3%20ORDINARIA%2016052019.pdf"
-data: "2019"
+data: "2019-05-16"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2019/5541fdb9-97cf-435e-a2f5-9acad530cbff/ACTA%20SESSI%d3%20ORDINARIA%2016052019.pdf"
 pagines: 16
 paraules: 4577

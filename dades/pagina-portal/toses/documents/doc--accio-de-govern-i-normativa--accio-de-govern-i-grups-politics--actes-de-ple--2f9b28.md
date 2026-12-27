@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2022/a5d92864-43e2-4f01-a0b1-e17277cd9c71/1-ACTA%20PLE%2025-01-22%20ordinaria.pdf"
-data: "2025-01-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2022/a5d92864-43e2-4f01-a0b1-e17277cd9c71/1-ACTA%20PLE%2025-01-22%20ordinaria.pdf"
 pagines: 35
 paraules: 13066

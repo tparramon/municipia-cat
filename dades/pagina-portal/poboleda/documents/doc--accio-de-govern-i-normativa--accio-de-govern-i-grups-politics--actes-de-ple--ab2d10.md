@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2022/c731b0cc-ab2f-4b66-9ba2-88ed9308724b/17082022_ple%20extraordinari%20i%20urgent.pdf"
-data: "2022"
+data: "2022-08-17"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2022/c731b0cc-ab2f-4b66-9ba2-88ed9308724b/17082022_ple%20extraordinari%20i%20urgent.pdf"
 pagines: 4
 paraules: 1545

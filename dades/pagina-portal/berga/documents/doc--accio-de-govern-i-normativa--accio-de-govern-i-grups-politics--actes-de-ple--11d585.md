@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2025/e2465010-6a5e-4cc8-8a78-0291b667d667/ACTA%20PL-2025-13%20de%2004-12-25%20ANON.pdf"
-data: "2004-12-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/802290004/2025/e2465010-6a5e-4cc8-8a78-0291b667d667/ACTA%20PL-2025-13%20de%2004-12-25%20ANON.pdf"
 pagines: 36
 paraules: 14352

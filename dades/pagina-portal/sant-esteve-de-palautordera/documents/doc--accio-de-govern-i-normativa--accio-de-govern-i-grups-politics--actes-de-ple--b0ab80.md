@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2020/552ba523-b1b3-45db-bd80-a78acab0f3f5/Acta%20Ple%20sessi%f3%20extraordin%e0ria%2014-8-2020.pdf"
-data: "2020"
+data: "2020-08-14"
 pdf: "https://media.seu-e.cat/acteca/820740003/2020/552ba523-b1b3-45db-bd80-a78acab0f3f5/Acta%20Ple%20sessi%f3%20extraordin%e0ria%2014-8-2020.pdf"
 pagines: 7
 paraules: 2724

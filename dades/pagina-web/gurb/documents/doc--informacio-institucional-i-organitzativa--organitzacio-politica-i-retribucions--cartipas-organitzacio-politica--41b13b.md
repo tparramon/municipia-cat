@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08100"
 titol: "Cartipàs_Anunci al BOP de data 10 de juliol de 2023"
 url: "https://www.gurb.cat/media/repository/documents_oficials/Organigrama/ANUNCI_BOPB_CARTIPAS_MUNICIPAL_10072023.pdf"
-data: "2023"
+data: "2023-07-10"
 pdf: "https://www.gurb.cat/media/repository/documents_oficials/Organigrama/ANUNCI_BOPB_CARTIPAS_MUNICIPAL_10072023.pdf"
 pagines: 3
 paraules: 709

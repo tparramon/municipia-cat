@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2021/10dd0877-da9d-485a-8817-f1a273a243d1/ACTA_PLE_2021_8_SESSIO%20ORDINARIA%204%20D%27OCTUBRE%20DE%202021_11102021.pdf"
-data: "2021"
+data: "2021-10-11"
 pdf: "https://media.seu-e.cat/acteca/830360009/2021/10dd0877-da9d-485a-8817-f1a273a243d1/ACTA_PLE_2021_8_SESSIO%20ORDINARIA%204%20D%27OCTUBRE%20DE%202021_11102021.pdf"
 pagines: 12
 paraules: 4511

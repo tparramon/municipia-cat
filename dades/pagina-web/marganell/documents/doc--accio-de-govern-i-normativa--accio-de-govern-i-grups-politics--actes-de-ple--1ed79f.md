@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "Acta del Ple municipal del 27 de maig de 2022 - Extraordinària"
 url: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA_NuM._4__PLE_27052023.pdf"
-data: "2022"
+data: "2023-05-27"
 pdf: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA_NuM._4__PLE_27052023.pdf"
 pagines: 8
 paraules: 3429

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2024/9485913b-1b7b-4007-a3d1-85e35cdf7654/ACTA%20PLE%202024-09%2013-05-24%20Extr.%20sorteig%20meses%209-J_ANONIMITZADA.pdf"
-data: "2013-05-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/802290004/2024/9485913b-1b7b-4007-a3d1-85e35cdf7654/ACTA%20PLE%202024-09%2013-05-24%20Extr.%20sorteig%20meses%209-J_ANONIMITZADA.pdf"
 pagines: 3
 paraules: 755

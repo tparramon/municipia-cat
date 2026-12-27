@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 45/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+45+SISCO+RIBO+23032023.pdf/3df099f9-9770-4ea1-8547-fb1741bfee6b"
-data: "2023"
+data: "2023-03-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+45+SISCO+RIBO+23032023.pdf/3df099f9-9770-4ea1-8547-fb1741bfee6b"
 pagines: 1
 paraules: 151

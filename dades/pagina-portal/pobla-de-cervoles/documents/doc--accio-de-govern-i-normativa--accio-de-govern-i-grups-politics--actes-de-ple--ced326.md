@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25169"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516920002/2021/f82252ac-f7fb-4647-88f2-0d306ec426e6/ACTA%20DE%20LA%20SESSI%d3%2012022021%20-%20c%f2pia.pdf"
-data: "2021"
+data: "2021-02-12"
 pdf: "https://media.seu-e.cat/acteca/2516920002/2021/f82252ac-f7fb-4647-88f2-0d306ec426e6/ACTA%20DE%20LA%20SESSI%d3%2012022021%20-%20c%f2pia.pdf"
 pagines: 11
 paraules: 4226

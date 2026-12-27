@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 21 de juny de 2022"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/ple/actes/2022/12_ACTA_JGL_21-06-2022.pdf"
-data: "2022"
+data: "2022-06-21"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/ple/actes/2022/12_ACTA_JGL_21-06-2022.pdf"
 pagines: 24
 paraules: 13495

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516540003/2021/c549d15d-1437-47c4-ae30-025e7b970458/09042021SO_amb%20esmena.pdf"
-data: "2021"
+data: "2021-04-09"
 pdf: "https://media.seu-e.cat/acteca/2516540003/2021/c549d15d-1437-47c4-ae30-025e7b970458/09042021SO_amb%20esmena.pdf"
 pagines: 34
 paraules: 16542

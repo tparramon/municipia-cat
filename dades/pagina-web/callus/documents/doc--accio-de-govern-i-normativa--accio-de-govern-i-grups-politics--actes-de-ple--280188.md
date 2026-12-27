@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08038"
 titol: "Ban ple 18 12 2019"
 url: "https://www.callus.cat/media/repository/varis/ban_ple_18-12-2019.pdf"
-data: "2019"
+data: "2019-12-18"
 pdf: "https://www.callus.cat/media/repository/varis/ban_ple_18-12-2019.pdf"
 pagines: 1
 paraules: 173

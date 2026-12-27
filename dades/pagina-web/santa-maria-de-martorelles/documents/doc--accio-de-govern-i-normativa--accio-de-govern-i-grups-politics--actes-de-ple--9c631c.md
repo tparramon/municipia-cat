@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08256"
 titol: "Decrets de convocatòria als plens extraordinari el 16 de juny de 2025"
 url: "https://www.santamariademartorelles.cat/media/repository/noticies/Plens/2025/DECRET_DE_CONVOCAToRIA_PLE_EXTRAORDINARI_16-06-2025_20.30h.pdf"
-data: "2025"
+data: "2025-06-16"
 pdf: "https://www.santamariademartorelles.cat/media/repository/noticies/Plens/2025/DECRET_DE_CONVOCAToRIA_PLE_EXTRAORDINARI_16-06-2025_20.30h.pdf"
 pagines: 1
 paraules: 132

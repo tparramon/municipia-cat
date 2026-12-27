@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 76/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+76+LLIC+OBRES+JOSEP+GALABERT+13062022.pdf/cf68f578-6645-44a3-b160-bd9dc34fd2c9"
-data: "2022"
+data: "2022-06-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+76+LLIC+OBRES+JOSEP+GALABERT+13062022.pdf/cf68f578-6645-44a3-b160-bd9dc34fd2c9"
 pagines: 2
 paraules: 566

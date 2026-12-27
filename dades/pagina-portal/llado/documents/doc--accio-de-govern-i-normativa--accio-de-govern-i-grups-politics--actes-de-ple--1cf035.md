@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17088"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708870005/2024/51f50f8d-9d00-43cb-9d66-66abe30ec7b9/7-2024%20ACTA%20EXTRA%20RENUNCIA.pdf"
-data: "2024"
+data: "2024-07-09"
 pdf: "https://media.seu-e.cat/acteca/1708870005/2024/51f50f8d-9d00-43cb-9d66-66abe30ec7b9/7-2024%20ACTA%20EXTRA%20RENUNCIA.pdf"
 pagines: 3
 paraules: 1072

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 18/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+18+ADJUDICADIO+CONTRACTE+07032022.pdf/26a06d57-e0fe-43ba-9ec2-5471889313ec"
-data: "2022"
+data: "2022-03-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+18+ADJUDICADIO+CONTRACTE+07032022.pdf/26a06d57-e0fe-43ba-9ec2-5471889313ec"
 pagines: 2
 paraules: 448

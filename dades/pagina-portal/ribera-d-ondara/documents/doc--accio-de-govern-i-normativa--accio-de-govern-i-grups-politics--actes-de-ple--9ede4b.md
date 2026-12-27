@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2023/7acc4523-ba6e-441c-8f93-bbf59e0ef921/ACTA%20PEX%20NUM%202-2023%20DE%20DATA%2002-05-2023%20EXTRACTE.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2023/7acc4523-ba6e-441c-8f93-bbf59e0ef921/ACTA%20PEX%20NUM%202-2023%20DE%20DATA%2002-05-2023%20EXTRACTE.pdf"
 pagines: 3
 paraules: 529

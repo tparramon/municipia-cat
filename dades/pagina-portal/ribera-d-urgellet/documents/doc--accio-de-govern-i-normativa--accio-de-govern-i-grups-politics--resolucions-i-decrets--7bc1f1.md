@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 129/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+129+SOL+SUBVENCIO+TRANSIT+04092024.pdf/8a58fd73-a965-424c-be47-589e8e660f77"
-data: "2024"
+data: "2024-09-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+129+SOL+SUBVENCIO+TRANSIT+04092024.pdf/8a58fd73-a965-424c-be47-589e8e660f77"
 pagines: 2
 paraules: 318

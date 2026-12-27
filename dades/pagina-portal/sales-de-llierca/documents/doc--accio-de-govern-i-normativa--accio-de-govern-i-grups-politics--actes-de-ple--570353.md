@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2013/5bfda94c-ddf6-4ecc-a35c-a5e211560341/Ple%2004-04-2013.docx"
-data: "2013"
+data: "2013-04-04"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2013/5bfda94c-ddf6-4ecc-a35c-a5e211560341/Ple%2004-04-2013.docx"
 pagines: 1
 paraules: 2907

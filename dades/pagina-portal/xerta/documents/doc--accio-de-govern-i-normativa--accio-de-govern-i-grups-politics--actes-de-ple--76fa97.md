@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2015/82be414c-502c-4861-a95f-812b3b1d64c9/04.%20Acta%20del%20ple%20ordinari%2003-02-15.pdf"
-data: "2003-02-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2015/82be414c-502c-4861-a95f-812b3b1d64c9/04.%20Acta%20del%20ple%20ordinari%2003-02-15.pdf"
 pagines: 17
 paraules: 6804

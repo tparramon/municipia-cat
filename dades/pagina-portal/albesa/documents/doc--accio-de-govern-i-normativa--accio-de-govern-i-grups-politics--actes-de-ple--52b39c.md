@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2021/00746a6a-4b93-44f1-8e56-8795d564d4f3/08%20ACTA%20PLE%2002-09-2021%20EXTRAORDINARI.pdf"
-data: "2021"
+data: "2021-09-02"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2021/00746a6a-4b93-44f1-8e56-8795d564d4f3/08%20ACTA%20PLE%2002-09-2021%20EXTRAORDINARI.pdf"
 pagines: 10
 paraules: 4993

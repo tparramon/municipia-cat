@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315410007/2022/3c0bf837-24e1-49da-8f0c-7cc29f01422d/Acta%20Ple%2010-08-2022.pdf"
-data: "2022"
+data: "2022-08-10"
 pdf: "https://media.seu-e.cat/acteca/4315410007/2022/3c0bf837-24e1-49da-8f0c-7cc29f01422d/Acta%20Ple%2010-08-2022.pdf"
 pagines: 13
 paraules: 5498

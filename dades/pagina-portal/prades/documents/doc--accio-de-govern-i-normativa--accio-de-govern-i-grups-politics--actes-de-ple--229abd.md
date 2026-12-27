@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311660009/2013/8ca5fea1-dd0f-4d0b-9bb1-cb5a0cd55aeb/ACTA%2005PO%2023-12-2013.pdf"
-data: "2013"
+data: "2013-12-23"
 pdf: "https://media.seu-e.cat/acteca/4311660009/2013/8ca5fea1-dd0f-4d0b-9bb1-cb5a0cd55aeb/ACTA%2005PO%2023-12-2013.pdf"
 pagines: 7
 paraules: 3338

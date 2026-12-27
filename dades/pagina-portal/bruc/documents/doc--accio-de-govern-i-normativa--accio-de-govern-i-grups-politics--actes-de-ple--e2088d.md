@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2020/87f6fc80-84c7-4110-a6c8-49668a31c371/ACTA%20PLE%2017062020%20SO%2009072020%201700h_DEFpost%20revisi%f3.pdf"
-data: "2020"
+data: "2020-06-17"
 pdf: "https://media.seu-e.cat/acteca/802530008/2020/87f6fc80-84c7-4110-a6c8-49668a31c371/ACTA%20PLE%2017062020%20SO%2009072020%201700h_DEFpost%20revisi%f3.pdf"
 pagines: 27
 paraules: 11132

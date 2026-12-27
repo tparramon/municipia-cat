@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta del ple ordinari de 29 de març de 2022"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2022/ACTA_PLE_29032022_SIGNADA.pdf"
-data: "2022"
+data: "2022-03-29"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2022/ACTA_PLE_29032022_SIGNADA.pdf"
 pagines: 34
 paraules: 17708

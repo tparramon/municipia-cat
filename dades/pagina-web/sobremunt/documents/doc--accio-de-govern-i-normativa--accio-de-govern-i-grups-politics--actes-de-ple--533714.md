@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "ACTA PLE EXTRAORDINARI 30 D'OCTUBRE DE 2018 Ajuntament de Sobremunt"
 url: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/6._acta_ple_30102018.pdf"
-data: "2018"
+data: "2018-10-30"
 pdf: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/6._acta_ple_30102018.pdf"
 pagines: 104
 paraules: 46426

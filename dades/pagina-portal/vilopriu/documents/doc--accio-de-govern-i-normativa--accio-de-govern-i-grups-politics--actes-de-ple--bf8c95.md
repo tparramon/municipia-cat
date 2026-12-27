@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2013/0f6e0320-e75c-4122-9219-3ee2d6982878/Sessi%f3%2020-05-2013.pdf"
-data: "2013"
+data: "2013-05-20"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2013/0f6e0320-e75c-4122-9219-3ee2d6982878/Sessi%f3%2020-05-2013.pdf"
 pagines: 2
 paraules: 536

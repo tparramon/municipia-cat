@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814450006/2017/2edbb63a-4441-4ebd-ab2e-8675df7780d4/ACTA%20PLE%20ORDINARI%2010-04-2017%20anonimitzada.doc"
-data: "2017"
+data: "2017-04-10"
 pdf: "https://media.seu-e.cat/acteca/814450006/2017/2edbb63a-4441-4ebd-ab2e-8675df7780d4/ACTA%20PLE%20ORDINARI%2010-04-2017%20anonimitzada.doc"
 pagines: 1
 paraules: 33146

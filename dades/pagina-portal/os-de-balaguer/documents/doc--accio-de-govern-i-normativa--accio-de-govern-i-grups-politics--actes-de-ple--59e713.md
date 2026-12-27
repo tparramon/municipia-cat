@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2018/a4404a69-3405-4411-9f20-597a570e0081/PLE21%2005-03-2018%20ordinari.pdf"
-data: "2018"
+data: "2018-03-05"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2018/a4404a69-3405-4411-9f20-597a570e0081/PLE21%2005-03-2018%20ordinari.pdf"
 pagines: 6
 paraules: 4235

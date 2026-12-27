@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 28 de gener de 2020 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2020/Acta/01._AC-28-01-2020.SO.pdf"
-data: "2020"
+data: "2020-01-28"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2020/Acta/01._AC-28-01-2020.SO.pdf"
 pagines: 15
 paraules: 5510

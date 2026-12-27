@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17183"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718330008/2025/d471ed13-6079-406f-a50a-52b7fb8a5331/PLE01122025.pdf"
-data: "2025"
+data: "2025-12-01"
 pdf: "https://media.seu-e.cat/acteca/1718330008/2025/d471ed13-6079-406f-a50a-52b7fb8a5331/PLE01122025.pdf"
 pagines: 12
 paraules: 5532

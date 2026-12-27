@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2026/daa9f3e9-8f2a-4a1f-81c0-a1870984ecb2/5%20Acta%20Junta%2003-06-2026.pdf"
-data: "2026"
+data: "2026-06-03"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2026/daa9f3e9-8f2a-4a1f-81c0-a1870984ecb2/5%20Acta%20Junta%2003-06-2026.pdf"
 pagines: 3
 paraules: 740

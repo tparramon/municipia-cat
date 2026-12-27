@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2019/092c04e4-d07c-48e1-9657-25a5c0cde9bf/ACTA%20PLE%2021102019.pdf"
-data: "2019"
+data: "2019-10-21"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2019/092c04e4-d07c-48e1-9657-25a5c0cde9bf/ACTA%20PLE%2021102019.pdf"
 pagines: 3
 paraules: 201

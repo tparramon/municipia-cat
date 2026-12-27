@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715820002/2012/581ecb5e-4220-44a2-9fad-482b503b4295/Acta%202012-08-03.pdf"
-data: "2012"
+data: "2012-08-03"
 pdf: "https://media.seu-e.cat/acteca/1715820002/2012/581ecb5e-4220-44a2-9fad-482b503b4295/Acta%202012-08-03.pdf"
 pagines: 2
 paraules: 692

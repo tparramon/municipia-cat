@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinària del ple del dia 10 de juliol de 2024"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2024/2024_05/ACTA_PLE_2024_5_ORDINARI_10072024.pdf"
-data: "2024"
+data: "2024-07-10"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2024/2024_05/ACTA_PLE_2024_5_ORDINARI_10072024.pdf"
 pagines: 15
 paraules: 8358

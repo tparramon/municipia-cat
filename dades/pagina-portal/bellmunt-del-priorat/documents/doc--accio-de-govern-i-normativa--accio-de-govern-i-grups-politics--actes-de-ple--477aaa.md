@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43023"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302340003/2016/17ff5494-e36e-4c85-b0c5-8d8140cfb3ea/03-2016-%20ACTA-%20EXTRAORDINARIA-%2001-06-2016.pdf"
-data: "2016"
+data: "2016-06-01"
 pdf: "https://media.seu-e.cat/acteca/4302340003/2016/17ff5494-e36e-4c85-b0c5-8d8140cfb3ea/03-2016-%20ACTA-%20EXTRAORDINARIA-%2001-06-2016.pdf"
 pagines: 3
 paraules: 1159

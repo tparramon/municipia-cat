@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2019/b73e25cd-101c-48f6-be77-66aed8fb6559/ActaPleExtraordinari_27062019.pdf"
-data: "2019"
+data: "2019-06-27"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2019/b73e25cd-101c-48f6-be77-66aed8fb6559/ActaPleExtraordinari_27062019.pdf"
 pagines: 16
 paraules: 6534

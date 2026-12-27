@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2015/f49a9150-3e2d-4ccd-90dc-466e71ed6fda/ACTA_PLE%20015%202015%20ORD_NOVEMBRE%2030112015.pdf"
-data: "2015"
+data: "2015-11-30"
 pdf: "https://media.seu-e.cat/acteca/830360009/2015/f49a9150-3e2d-4ccd-90dc-466e71ed6fda/ACTA_PLE%20015%202015%20ORD_NOVEMBRE%2030112015.pdf"
 pagines: 6
 paraules: 1786

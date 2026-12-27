@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813850006/2012/ab5443f4-1907-4f62-b82c-daecd4c45a35/12-ACTA%20PLE%2013-11-2012%20EXTRAORD.doc"
-data: "2012"
+data: "2012-11-13"
 pdf: "https://media.seu-e.cat/acteca/813850006/2012/ab5443f4-1907-4f62-b82c-daecd4c45a35/12-ACTA%20PLE%2013-11-2012%20EXTRAORD.doc"
 pagines: 1
 paraules: 4084

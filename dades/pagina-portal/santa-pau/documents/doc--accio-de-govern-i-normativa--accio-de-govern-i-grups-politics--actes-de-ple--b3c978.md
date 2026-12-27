@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2020/579f0e5e-9ce3-41d6-8175-d2b0303f57b2/ActaPleExtraordinari_09122020.pdf"
-data: "2020"
+data: "2020-12-09"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2020/579f0e5e-9ce3-41d6-8175-d2b0303f57b2/ActaPleExtraordinari_09122020.pdf"
 pagines: 11
 paraules: 4465

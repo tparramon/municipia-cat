@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2021/e26dd834-a93d-41a0-b62d-c99085db44a4/ACTA%208%20PLE%2028122021%20extr%20i%20urgent.pdf"
-data: "2021"
+data: "2021-12-28"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2021/e26dd834-a93d-41a0-b62d-c99085db44a4/ACTA%208%20PLE%2028122021%20extr%20i%20urgent.pdf"
 pagines: 10
 paraules: 4005

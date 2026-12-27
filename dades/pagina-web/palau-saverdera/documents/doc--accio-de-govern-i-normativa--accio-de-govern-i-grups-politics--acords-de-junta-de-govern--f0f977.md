@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17120"
 titol: "Jgl02042020"
 url: "https://www.palau-saverdera.cat/wp-content/uploads/2020/04/jgl02042020.pdf"
-data: "2020"
+data: "2020-04-02"
 pdf: "https://www.palau-saverdera.cat/wp-content/uploads/2020/04/jgl02042020.pdf"
 pagines: 4
 paraules: 177

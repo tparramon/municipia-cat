@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08142"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814240003/2016/06f046b4-f42c-4e1c-be0d-c4a6be155248/ACTA%2020-10-2016.docx"
-data: "2016"
+data: "2016-10-20"
 pdf: "https://media.seu-e.cat/acteca/814240003/2016/06f046b4-f42c-4e1c-be0d-c4a6be155248/ACTA%2020-10-2016.docx"
 pagines: 1
 paraules: 4431

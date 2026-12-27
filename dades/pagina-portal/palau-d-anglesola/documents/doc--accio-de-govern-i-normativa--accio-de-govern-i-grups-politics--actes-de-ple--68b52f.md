@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2023/f7ca9765-52cf-421f-b6dd-0437c5344613/Acta%20Ple%2020-07-2023.pdf"
-data: "2023"
+data: "2023-07-20"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2023/f7ca9765-52cf-421f-b6dd-0437c5344613/Acta%20Ple%2020-07-2023.pdf"
 pagines: 28
 paraules: 14168

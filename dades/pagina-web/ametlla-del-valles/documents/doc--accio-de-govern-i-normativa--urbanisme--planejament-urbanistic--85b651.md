@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08005"
 titol: "Projecte d'urbanització de la prolongació del C. Alzina i Via de servei"
 url: "https://www.ametlla.cat/media/repository/documents/2024/TERRITORI/CARRER_ALZINA/PROJECTE_URBANITZACIO_PROLLONGACIO_CARRER_ALZINA-_Ap._inicial_JGL_08-07-2024.pdf"
-data: "2024"
+data: "2024-07-08"
 pdf: "https://www.ametlla.cat/media/repository/documents/2024/TERRITORI/CARRER_ALZINA/PROJECTE_URBANITZACIO_PROLLONGACIO_CARRER_ALZINA-_Ap._inicial_JGL_08-07-2024.pdf"
 pagines: 264
 paraules: 93590

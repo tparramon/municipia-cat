@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25019"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501940003/2026/4f562bef-b3fd-4107-8ead-71a01cb0a272/3.%20Acta%20ple%20ordinari%2009-04-2026.pdf"
-data: "2026"
+data: "2026-04-09"
 pdf: "https://media.seu-e.cat/acteca/2501940003/2026/4f562bef-b3fd-4107-8ead-71a01cb0a272/3.%20Acta%20ple%20ordinari%2009-04-2026.pdf"
 pagines: 94
 paraules: 30686

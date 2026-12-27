@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2013/af2849bd-1ae4-4df7-9046-1a918086bab4/Acta%205%20Ple%207-11-2013.pdf"
-data: "2013"
+data: "2013-11-07"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2013/af2849bd-1ae4-4df7-9046-1a918086bab4/Acta%205%20Ple%207-11-2013.pdf"
 pagines: 12
 paraules: 4919

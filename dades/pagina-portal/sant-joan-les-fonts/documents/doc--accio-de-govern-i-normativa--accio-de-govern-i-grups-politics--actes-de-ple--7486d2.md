@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2023/ae2efa23-f806-406e-9d23-736f7ce2858b/ACTA_PLE_26102023_SIGNADA.pdf"
-data: "2023"
+data: "2023-10-26"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2023/ae2efa23-f806-406e-9d23-736f7ce2858b/ACTA_PLE_26102023_SIGNADA.pdf"
 pagines: 107
 paraules: 41734

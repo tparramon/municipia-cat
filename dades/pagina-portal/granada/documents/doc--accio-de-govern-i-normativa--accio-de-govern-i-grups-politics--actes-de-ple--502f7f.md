@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2024/75c24c26-f58d-4d7d-9c68-908c707c02c5/ACTA%20JGL%20NUM%203%20DEL%2019-2-2024.pdf"
-data: "2024"
+data: "2024-02-19"
 pdf: "https://media.seu-e.cat/acteca/809450006/2024/75c24c26-f58d-4d7d-9c68-908c707c02c5/ACTA%20JGL%20NUM%203%20DEL%2019-2-2024.pdf"
 pagines: 47
 paraules: 3545

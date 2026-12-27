@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2021/3bd1ca3f-c555-43b3-bd7d-c515f2183568/1032%200007%202021%20ACTA%20PLE%20ORDINARI%2007_30092021.pdf"
-data: "2021"
+data: "2021-09-30"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2021/3bd1ca3f-c555-43b3-bd7d-c515f2183568/1032%200007%202021%20ACTA%20PLE%20ORDINARI%2007_30092021.pdf"
 pagines: 22
 paraules: 9935

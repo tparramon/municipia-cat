@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple Extraordinari dia 21 de juny de 2019"
 url: "https://www.fogarsdelaselva.cat/media/repository/import/documents/documents/21062019.pdf"
-data: "2019"
+data: "2019-06-21"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/import/documents/documents/21062019.pdf"
 pagines: 16
 paraules: 4927

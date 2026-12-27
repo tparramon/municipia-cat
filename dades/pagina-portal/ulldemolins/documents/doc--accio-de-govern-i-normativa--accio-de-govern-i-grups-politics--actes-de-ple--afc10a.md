@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2022/cfb1e48b-b05b-4001-88bd-70d728a78a72/3-Ple%20ordinari%2012-05-2022.pdf"
-data: "2022"
+data: "2022-05-12"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2022/cfb1e48b-b05b-4001-88bd-70d728a78a72/3-Ple%20ordinari%2012-05-2022.pdf"
 pagines: 20
 paraules: 7707

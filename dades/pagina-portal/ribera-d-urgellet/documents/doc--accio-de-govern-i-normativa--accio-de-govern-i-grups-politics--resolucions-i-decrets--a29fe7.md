@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 65/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+65+ADJUDICACIO+A+CASSA+03072025.pdf/0e72c9d4-8a42-4ca4-8691-7954814b0521"
-data: "2025"
+data: "2025-07-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+65+ADJUDICACIO+A+CASSA+03072025.pdf/0e72c9d4-8a42-4ca4-8691-7954814b0521"
 pagines: 2
 paraules: 444

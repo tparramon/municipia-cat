@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2017/dcb84e84-52ec-47f7-8623-206cae7eeefe/Acta%20Ple%20ordinari%2017-10-2017.doc"
-data: "2017"
+data: "2017-10-17"
 pdf: "https://media.seu-e.cat/acteca/820160009/2017/dcb84e84-52ec-47f7-8623-206cae7eeefe/Acta%20Ple%20ordinari%2017-10-2017.doc"
 pagines: 1
 paraules: 3573

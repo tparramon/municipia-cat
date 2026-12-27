@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 188/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+188+LLIC+OBRES+FEDERICO+BALLESTA+17122024.pdf/86274f9e-2a08-4edc-8cef-9948b0841860"
-data: "2024"
+data: "2024-12-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+188+LLIC+OBRES+FEDERICO+BALLESTA+17122024.pdf/86274f9e-2a08-4edc-8cef-9948b0841860"
 pagines: 5
 paraules: 1619

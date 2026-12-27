@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17191"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719100000/2012/80719bec-1d8f-40a8-8ea2-54705ebb659b/ACTA%2023-01-12.pdf"
-data: "2023-01-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/1719100000/2012/80719bec-1d8f-40a8-8ea2-54705ebb659b/ACTA%2023-01-12.pdf"
 pagines: 5
 paraules: 1108

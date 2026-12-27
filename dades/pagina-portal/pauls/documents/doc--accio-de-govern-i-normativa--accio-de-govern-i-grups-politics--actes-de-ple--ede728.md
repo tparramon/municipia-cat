@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43102"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310210007/2011/13eda68b-cc55-4732-822c-4c2a77c7e238/acta%20ple%2003-05-2011.pdf"
-data: "2011"
+data: "2011-05-03"
 pdf: "https://media.seu-e.cat/acteca/4310210007/2011/13eda68b-cc55-4732-822c-4c2a77c7e238/acta%20ple%2003-05-2011.pdf"
 pagines: 1
 paraules: 208

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local d'11 de febrer de 2014"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2014/2014-02-11_0.pdf"
-data: "2014"
+data: "2014-02-11"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2014/2014-02-11_0.pdf"
 pagines: 5
 paraules: 2305

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2023/ba0667c9-16c2-4a25-9a87-52166206a522/12%20ACTA%20PLE%2020-12-2023%20SESSIO%20ORDINARIA.pdf"
-data: "2023"
+data: "2023-12-20"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2023/ba0667c9-16c2-4a25-9a87-52166206a522/12%20ACTA%20PLE%2020-12-2023%20SESSIO%20ORDINARIA.pdf"
 pagines: 14
 paraules: 7262

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2019/f2b77c30-56b0-4ae4-9c6a-e03407b55b33/ACTA%20PLE%20EXTRAORDINARI%2023-7-2019%20sig.pdf"
-data: "2019"
+data: "2019-07-23"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2019/f2b77c30-56b0-4ae4-9c6a-e03407b55b33/ACTA%20PLE%20EXTRAORDINARI%2023-7-2019%20sig.pdf"
 pagines: 17
 paraules: 6845

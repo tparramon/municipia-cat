@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 147/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+147+LLIC+OBRES+ADAMO+30092024.pdf/4636b3f6-8a36-4cc6-ae26-3349cdbba239"
-data: "2024"
+data: "2024-09-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+147+LLIC+OBRES+ADAMO+30092024.pdf/4636b3f6-8a36-4cc6-ae26-3349cdbba239"
 pagines: 6
 paraules: 1422

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2013/1aa7af6b-76bf-42b9-a1d6-58b5687c97bf/ACTA%203-2013%2003-04-2013.pdf"
-data: "2013"
+data: "2013-04-03"
 pdf: "https://media.seu-e.cat/acteca/825360009/2013/1aa7af6b-76bf-42b9-a1d6-58b5687c97bf/ACTA%203-2013%2003-04-2013.pdf"
 pagines: 9
 paraules: 3014

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2021/8cc3b2a4-bef8-4fb4-af67-8704af7fe64f/2-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2028-01-2021.pdf"
-data: "2021"
+data: "2021-01-28"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2021/8cc3b2a4-bef8-4fb4-af67-8704af7fe64f/2-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2028-01-2021.pdf"
 pagines: 3
 paraules: 1192

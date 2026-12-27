@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 128/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+128+LLIC+OBRES+ANTONI+MELSION+04102021.pdf/291b55c3-8810-4eb3-839b-eee9680dbda7"
-data: "2021"
+data: "2021-10-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+128+LLIC+OBRES+ANTONI+MELSION+04102021.pdf/291b55c3-8810-4eb3-839b-eee9680dbda7"
 pagines: 2
 paraules: 573

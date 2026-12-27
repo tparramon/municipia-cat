@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 105/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+105+ESTIMANT+AL.LEGACIONS+25062024.pdf/4f260fbd-1fb4-4e6e-b4f4-f93063ee3874"
-data: "2024"
+data: "2024-06-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+105+ESTIMANT+AL.LEGACIONS+25062024.pdf/4f260fbd-1fb4-4e6e-b4f4-f93063ee3874"
 pagines: 2
 paraules: 478

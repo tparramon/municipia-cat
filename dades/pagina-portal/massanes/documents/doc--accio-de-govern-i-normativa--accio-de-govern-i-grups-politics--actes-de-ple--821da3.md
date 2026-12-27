@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710190004/2024/e2ae3ea5-5653-403b-beca-84fded04daa6/Acta%20ple%2004042024.pdf"
-data: "2024"
+data: "2024-04-04"
 pdf: "https://media.seu-e.cat/acteca/1710190004/2024/e2ae3ea5-5653-403b-beca-84fded04daa6/Acta%20ple%2004042024.pdf"
 pagines: 62
 paraules: 25533

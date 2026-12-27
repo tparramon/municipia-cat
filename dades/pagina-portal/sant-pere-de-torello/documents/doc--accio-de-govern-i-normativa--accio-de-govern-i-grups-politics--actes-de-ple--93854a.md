@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2019/a60a4414-b3a6-4a11-b058-a62810b2387d/03-ACTAPLEMAIG%2020052019.doc"
-data: "2019"
+data: "2019-05-20"
 pdf: "https://media.seu-e.cat/acteca/823310007/2019/a60a4414-b3a6-4a11-b058-a62810b2387d/03-ACTAPLEMAIG%2020052019.doc"
 pagines: 1
 paraules: 1301

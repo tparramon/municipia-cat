@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2021/4bfb78e3-5511-4d60-b64c-85d420ca85fa/ACTA%20SESSIO%20NUMERO%209%20DEL%20PLE%20EXT%20I%20URGENT%2031-12-2021.pdf"
-data: "2021"
+data: "2021-12-31"
 pdf: "https://media.seu-e.cat/acteca/806920002/2021/4bfb78e3-5511-4d60-b64c-85d420ca85fa/ACTA%20SESSIO%20NUMERO%209%20DEL%20PLE%20EXT%20I%20URGENT%2031-12-2021.pdf"
 pagines: 62
 paraules: 26272

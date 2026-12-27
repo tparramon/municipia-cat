@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2019/562a1918-234b-433d-8ed5-96f23b74dd22/ACTA%20DEL%20PLE%20NOVEMBRE%2011112019.pdf"
-data: "2019"
+data: "2019-11-11"
 pdf: "https://media.seu-e.cat/acteca/810000000/2019/562a1918-234b-433d-8ed5-96f23b74dd22/ACTA%20DEL%20PLE%20NOVEMBRE%2011112019.pdf"
 pagines: 26
 paraules: 1724

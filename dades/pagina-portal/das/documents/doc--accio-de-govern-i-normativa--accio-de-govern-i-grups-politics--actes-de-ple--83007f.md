@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2019/76ecdda5-b750-4528-b6d1-b020d7aa9327/Acta%20n%fam.%2012%2021-10-2019%20-%20sorteig%20mesa%20electoral%20ECG%20NOV%202019.pdf"
-data: "2019"
+data: "2019-10-21"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2019/76ecdda5-b750-4528-b6d1-b020d7aa9327/Acta%20n%fam.%2012%2021-10-2019%20-%20sorteig%20mesa%20electoral%20ECG%20NOV%202019.pdf"
 pagines: 3
 paraules: 728

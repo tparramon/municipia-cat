@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25013"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501380001/2017/e5cb6ac5-1ab5-4239-a62b-8af6d03bcdd5/Acta%2019-04-2017_signada%20electr%f2nicament.pdf"
-data: "2017"
+data: "2017-04-19"
 pdf: "https://media.seu-e.cat/acteca/2501380001/2017/e5cb6ac5-1ab5-4239-a62b-8af6d03bcdd5/Acta%2019-04-2017_signada%20electr%f2nicament.pdf"
 pagines: 23
 paraules: 13496

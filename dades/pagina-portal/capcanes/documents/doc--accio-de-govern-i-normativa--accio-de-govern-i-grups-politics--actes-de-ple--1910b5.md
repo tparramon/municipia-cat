@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304020002/2011/9fec9925-6b77-4ac0-bc0d-9e1374aa8f0d/15acta_29122011.doc"
-data: "2011"
+data: "2011-12-29"
 pdf: "https://media.seu-e.cat/acteca/4304020002/2011/9fec9925-6b77-4ac0-bc0d-9e1374aa8f0d/15acta_29122011.doc"
 pagines: 1
 paraules: 565

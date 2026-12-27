@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802140003/2016/2f1063a7-79ff-43a1-8ec3-83f9e855cb09/Ple%20ordinari%2018-06-2016.docx"
-data: "2016"
+data: "2016-06-18"
 pdf: "https://media.seu-e.cat/acteca/802140003/2016/2f1063a7-79ff-43a1-8ec3-83f9e855cb09/Ple%20ordinari%2018-06-2016.docx"
 pagines: 1
 paraules: 965

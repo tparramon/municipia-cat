@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2025/e5018dd1-e3ad-4a44-9b37-ec7908cbe2e0/3.%20ACTA%20DEL%20PLE%202025-0003%20[Acta%20sessi%f3%20ordin%e0ria%2026-05-2025].pdf"
-data: "2025"
+data: "2025-05-26"
 pdf: "https://media.seu-e.cat/acteca/803120002/2025/e5018dd1-e3ad-4a44-9b37-ec7908cbe2e0/3.%20ACTA%20DEL%20PLE%202025-0003%20[Acta%20sessi%f3%20ordin%e0ria%2026-05-2025].pdf"
 pagines: 32
 paraules: 13156

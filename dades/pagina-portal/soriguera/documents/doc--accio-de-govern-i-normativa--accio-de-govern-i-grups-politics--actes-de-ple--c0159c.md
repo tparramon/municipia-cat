@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2520810007/2023/bdf2269a-bde1-4028-9b2e-10531aa4fc7a/Acta%2005-23,%2027-07-2023.pdf"
-data: "2023"
+data: "2023-07-27"
 pdf: "https://media.seu-e.cat/acteca/2520810007/2023/bdf2269a-bde1-4028-9b2e-10531aa4fc7a/Acta%2005-23,%2027-07-2023.pdf"
 pagines: 12
 paraules: 4468

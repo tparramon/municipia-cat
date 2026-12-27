@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 37/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+37+APROVA+INICIAL+MEMORIES+11042025.pdf/53ce6f63-c258-4705-a552-1cddcf5a51bb"
-data: "2025"
+data: "2025-04-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+37+APROVA+INICIAL+MEMORIES+11042025.pdf/53ce6f63-c258-4705-a552-1cddcf5a51bb"
 pagines: 2
 paraules: 383

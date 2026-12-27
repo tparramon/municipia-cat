@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17024"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702420002/2018/722a9583-483f-4dd8-bc56-9f9db8469c28/ACTA%202-2018%20PLE%20EXTRAORD%2021-02-2018.pdf"
-data: "2018"
+data: "2018-02-21"
 pdf: "https://media.seu-e.cat/acteca/1702420002/2018/722a9583-483f-4dd8-bc56-9f9db8469c28/ACTA%202-2018%20PLE%20EXTRAORD%2021-02-2018.pdf"
 pagines: 6
 paraules: 371

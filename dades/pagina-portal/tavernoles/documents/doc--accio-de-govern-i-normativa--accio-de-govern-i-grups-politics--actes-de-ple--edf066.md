@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2025/1bd8e328-402f-4e12-8517-22fe4ec3015e/ACTA%20SESSIO%20EXTRAORDINARIA%20PLE%2010%20ABRIL%202025%2010042025.pdf"
-data: "2025"
+data: "2025-04-10"
 pdf: "https://media.seu-e.cat/acteca/827500000/2025/1bd8e328-402f-4e12-8517-22fe4ec3015e/ACTA%20SESSIO%20EXTRAORDINARIA%20PLE%2010%20ABRIL%202025%2010042025.pdf"
 pagines: 5
 paraules: 1625

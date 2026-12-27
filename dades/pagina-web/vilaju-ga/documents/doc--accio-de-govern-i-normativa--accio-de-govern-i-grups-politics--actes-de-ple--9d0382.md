@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Acta de la Sessió Ordinària (3 de febrer de 2020) (PDF)"
 url: "https://docs.hoobaweb.com/2063/po-03022020-1251834.pdf"
-data: "2020"
+data: "2020-02-03"
 pdf: "https://docs.hoobaweb.com/2063/po-03022020-1251834.pdf"
 pagines: 17
 paraules: 1122

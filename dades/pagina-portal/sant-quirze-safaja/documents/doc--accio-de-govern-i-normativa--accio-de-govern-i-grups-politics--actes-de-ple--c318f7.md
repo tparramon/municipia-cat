@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2016/1d783d8d-4c54-409b-abe6-f8c4e5c0bffb/ACTA%20PLE%20EXTRA%20SIGNAT%2030092016.pdf"
-data: "2016"
+data: "2016-09-30"
 pdf: "https://media.seu-e.cat/acteca/823970005/2016/1d783d8d-4c54-409b-abe6-f8c4e5c0bffb/ACTA%20PLE%20EXTRA%20SIGNAT%2030092016.pdf"
 pagines: 2
 paraules: 126

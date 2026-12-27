@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302520002/2026/14e286e4-950c-41b4-ad9f-40eb98ed72e1/Sessio_04_2026_01062026.pdf"
-data: "2026"
+data: "2026-06-01"
 pdf: "https://media.seu-e.cat/acteca/4302520002/2026/14e286e4-950c-41b4-ad9f-40eb98ed72e1/Sessio_04_2026_01062026.pdf"
 pagines: 8
 paraules: 2991

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2024/943ea1f4-f797-41ea-b08e-20631170c644/ACTA%20DEL%20PLE%2028-05-2024.pdf"
-data: "2024"
+data: "2024-05-28"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2024/943ea1f4-f797-41ea-b08e-20631170c644/ACTA%20DEL%20PLE%2028-05-2024.pdf"
 pagines: 21
 paraules: 8015

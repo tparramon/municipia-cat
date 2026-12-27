@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2022/ea777de9-a1a9-4626-b2a8-bfe279b2699a/4.-ACTA%20PLE%2024-05-22%20ordinari.pdf"
-data: "2024-05-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2022/ea777de9-a1a9-4626-b2a8-bfe279b2699a/4.-ACTA%20PLE%2024-05-22%20ordinari.pdf"
 pagines: 19
 paraules: 7333

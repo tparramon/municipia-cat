@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 2/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+2+INICI+EXP+14012022.doc.pdf/189dc21d-62cb-4313-8726-f8b87c71dd30"
-data: "2022"
+data: "2022-01-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+2+INICI+EXP+14012022.doc.pdf/189dc21d-62cb-4313-8726-f8b87c71dd30"
 pagines: 2
 paraules: 444

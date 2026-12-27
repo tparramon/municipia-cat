@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2024/982a97bd-13a6-4907-82cb-bc6809151f0d/ACTA%20ANONIMITZADA%20JGL%2017062024.pdf"
-data: "2024"
+data: "2024-06-17"
 pdf: "https://media.seu-e.cat/acteca/814580001/2024/982a97bd-13a6-4907-82cb-bc6809151f0d/ACTA%20ANONIMITZADA%20JGL%2017062024.pdf"
 pagines: 8
 paraules: 3335

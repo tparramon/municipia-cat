@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2023/df9790c1-fd54-416a-b3e0-8db51eb26088/Acta%20sessio%20de%20Ple%20extraordina%20ria%2028-6-2023%20aprovada%20amb%20modificacions%20en%20sessio%20de%2020-9-2023.pdf"
-data: "2023"
+data: "2023-06-28"
 pdf: "https://media.seu-e.cat/acteca/820740003/2023/df9790c1-fd54-416a-b3e0-8db51eb26088/Acta%20sessio%20de%20Ple%20extraordina%20ria%2028-6-2023%20aprovada%20amb%20modificacions%20en%20sessio%20de%2020-9-2023.pdf"
 pagines: 7
 paraules: 1821

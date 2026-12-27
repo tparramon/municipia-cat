@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/resolucions-s
 municipi: "43060"
 titol: "Ple de 28 de maig de 2014"
 url: "https://seu-e.cat/documents/28975/0/Compatibilitat+ple+28-05-2014/f5da6bbd-5d59-4a1e-a43a-8c8fac7169a4"
-data: "2014"
+data: "2014-05-28"
 pdf: "https://seu-e.cat/documents/28975/0/Compatibilitat+ple+28-05-2014/f5da6bbd-5d59-4a1e-a43a-8c8fac7169a4"
 pagines: 2
 paraules: 887

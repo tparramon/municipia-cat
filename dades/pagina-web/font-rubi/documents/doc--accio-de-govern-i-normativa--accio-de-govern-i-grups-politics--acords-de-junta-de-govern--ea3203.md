@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 12 de març de 2024"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2024/06_ACTA_JGL_12-03-2024_ANONIMITZAT.pdf"
-data: "2024"
+data: "2024-03-12"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2024/06_ACTA_JGL_12-03-2024_ANONIMITZAT.pdf"
 pagines: 30
 paraules: 14695

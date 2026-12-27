@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "17220"
 titol: "document_aprovat_diligenciat_26092019.pdfInforme i memòria justificativa del Pla Econòmic i financer per al període 2019-2020"
 url: "https://www.viladrau.cat/sites/default/files/document_aprovat_diligenciat_26092019.pdf"
-data: "2019"
+data: "2019-09-26"
 pdf: "https://www.viladrau.cat/sites/default/files/document_aprovat_diligenciat_26092019.pdf"
 pagines: 27
 paraules: 1524

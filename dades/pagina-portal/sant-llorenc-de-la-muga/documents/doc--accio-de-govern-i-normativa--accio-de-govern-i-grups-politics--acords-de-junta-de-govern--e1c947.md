@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17171"
 titol: "Acta Junta Govern _21-04-2016"
 url: "https://seu-e.cat/documents/1644511/0/Acta+Junta+Govern+_21-04-2016/de0ea51b-5f13-4e75-b7b1-15373b844648"
-data: "2016"
+data: "2016-04-21"
 pdf: "https://seu-e.cat/documents/1644511/0/Acta+Junta+Govern+_21-04-2016/de0ea51b-5f13-4e75-b7b1-15373b844648"
 pagines: 3
 paraules: 624

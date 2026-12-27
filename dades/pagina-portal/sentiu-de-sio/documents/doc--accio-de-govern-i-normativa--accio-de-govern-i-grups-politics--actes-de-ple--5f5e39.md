@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2022/b9bfbb42-f5e1-4aa3-a058-08a2c8232f23/5.-%20ACTA%20PLE%20EXTRAORDINARI%2015062022.pdf"
-data: "2022"
+data: "2022-06-15"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2022/b9bfbb42-f5e1-4aa3-a058-08a2c8232f23/5.-%20ACTA%20PLE%20EXTRAORDINARI%2015062022.pdf"
 pagines: 8
 paraules: 4637

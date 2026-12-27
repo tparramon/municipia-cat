@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502540003/2018/5a76786c-353e-429e-937a-0eb4dd56a0e1/Acta%2012-04-2018-signat%20digitalment.pdf"
-data: "2018"
+data: "2018-04-12"
 pdf: "https://media.seu-e.cat/acteca/2502540003/2018/5a76786c-353e-429e-937a-0eb4dd56a0e1/Acta%2012-04-2018-signat%20digitalment.pdf"
 pagines: 3
 paraules: 1037

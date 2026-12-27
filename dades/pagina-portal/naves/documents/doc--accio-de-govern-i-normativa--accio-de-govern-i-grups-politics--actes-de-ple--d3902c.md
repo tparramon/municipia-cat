@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2025/4d001812-b6e8-4930-b350-2f452dbbe48c/Acta%204-25%20del%20ple%20ordinari%2011-07-2025.pdf"
-data: "2025"
+data: "2025-07-11"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2025/4d001812-b6e8-4930-b350-2f452dbbe48c/Acta%204-25%20del%20ple%20ordinari%2011-07-2025.pdf"
 pagines: 10
 paraules: 4069

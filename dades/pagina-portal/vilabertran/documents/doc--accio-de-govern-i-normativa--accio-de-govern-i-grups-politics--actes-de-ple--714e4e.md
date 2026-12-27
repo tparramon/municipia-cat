@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2020/a8e2e492-cd7e-433c-8a10-a35028f08bb1/PLE%20ORD%2005052020.pdf"
-data: "2020"
+data: "2020-05-05"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2020/a8e2e492-cd7e-433c-8a10-a35028f08bb1/PLE%20ORD%2005052020.pdf"
 pagines: 41
 paraules: 2706

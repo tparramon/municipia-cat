@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390390004/2022/52ded222-8e85-427f-b0c8-e8ad917c5139/3-PLE%2029-04-2022.pdf"
-data: "2022"
+data: "2022-04-29"
 pdf: "https://media.seu-e.cat/acteca/4390390004/2022/52ded222-8e85-427f-b0c8-e8ad917c5139/3-PLE%2029-04-2022.pdf"
 pagines: 26
 paraules: 11591

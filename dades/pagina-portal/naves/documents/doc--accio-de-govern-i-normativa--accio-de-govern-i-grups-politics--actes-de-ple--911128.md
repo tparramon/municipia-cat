@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2024/2bd71aca-2d77-4432-9c13-de310faddc61/ACTA%205-24%20DEL%20PLE%20ORDINARI%20DE%2020-03-2024.pdf"
-data: "2024"
+data: "2024-03-20"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2024/2bd71aca-2d77-4432-9c13-de310faddc61/ACTA%205-24%20DEL%20PLE%20ORDINARI%20DE%2020-03-2024.pdf"
 pagines: 4
 paraules: 1162

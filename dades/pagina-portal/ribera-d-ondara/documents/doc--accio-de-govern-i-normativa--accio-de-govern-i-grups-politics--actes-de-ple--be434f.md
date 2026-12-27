@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2020/20e7ab35-b430-477f-9f84-d94f428fa3c1/ACTA%20NUM.%202-2020%20DE%2006-07-2020%20EXTRACTE.pdf"
-data: "2020"
+data: "2020-07-06"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2020/20e7ab35-b430-477f-9f84-d94f428fa3c1/ACTA%20NUM.%202-2020%20DE%2006-07-2020%20EXTRACTE.pdf"
 pagines: 23
 paraules: 5930

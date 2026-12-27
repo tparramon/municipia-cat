@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2013/4c5cbe0b-a641-421b-b486-4ec31bc5b6f4/Acta%20num.%206%20Ple%20ordinari%2026-09-13.pdf"
-data: "2026-09-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/810690004/2013/4c5cbe0b-a641-421b-b486-4ec31bc5b6f4/Acta%20num.%206%20Ple%20ordinari%2026-09-13.pdf"
 pagines: 14
 paraules: 6338

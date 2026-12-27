@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2019/c37b8c6f-c312-4b23-9d03-2aa1831c8e7a/2019-04-08_Acta%20de%20la%20sessi%f3%20de%20la%20Junta%20de%20Govern%20Local.pdf"
-data: "2019"
+data: "2019-04-08"
 pdf: "https://media.seu-e.cat/acteca/828300000/2019/c37b8c6f-c312-4b23-9d03-2aa1831c8e7a/2019-04-08_Acta%20de%20la%20sessi%f3%20de%20la%20Junta%20de%20Govern%20Local.pdf"
 pagines: 13
 paraules: 5030

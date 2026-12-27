@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2017/edb9a0b7-9bbf-4484-88a6-4c5345579f26/Acta%20Ple%2026-09-2017.pdf"
-data: "2017"
+data: "2017-09-26"
 pdf: "https://media.seu-e.cat/acteca/814830008/2017/edb9a0b7-9bbf-4484-88a6-4c5345579f26/Acta%20Ple%2026-09-2017.pdf"
 pagines: 51
 paraules: 20246

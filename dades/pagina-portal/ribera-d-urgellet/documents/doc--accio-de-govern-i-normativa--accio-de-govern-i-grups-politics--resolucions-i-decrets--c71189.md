@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 31/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+31+DELEGACIO+CELEBRACIO+26032025.pdf/351e75e1-f1bf-4cf3-9feb-a6e50628910e"
-data: "2025"
+data: "2025-03-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+31+DELEGACIO+CELEBRACIO+26032025.pdf/351e75e1-f1bf-4cf3-9feb-a6e50628910e"
 pagines: 2
 paraules: 472

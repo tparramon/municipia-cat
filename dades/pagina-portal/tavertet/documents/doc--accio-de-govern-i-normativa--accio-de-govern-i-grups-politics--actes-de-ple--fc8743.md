@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08280"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828020002/2025/80ea2e83-117d-4bd5-a808-5b9a2fea16f7/2025_3_PLE%20EXTRAORDINARI_29042025.pdf"
-data: "2025"
+data: "2025-04-29"
 pdf: "https://media.seu-e.cat/acteca/828020002/2025/80ea2e83-117d-4bd5-a808-5b9a2fea16f7/2025_3_PLE%20EXTRAORDINARI_29042025.pdf"
 pagines: 9
 paraules: 3778

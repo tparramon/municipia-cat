@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2023/d4679ab3-5df6-467e-9253-6072a1f354db/04-JGL%2013-02-2023%20ACTA.SIGNAT.pdf"
-data: "2023"
+data: "2023-02-13"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2023/d4679ab3-5df6-467e-9253-6072a1f354db/04-JGL%2013-02-2023%20ACTA.SIGNAT.pdf"
 pagines: 39
 paraules: 15712

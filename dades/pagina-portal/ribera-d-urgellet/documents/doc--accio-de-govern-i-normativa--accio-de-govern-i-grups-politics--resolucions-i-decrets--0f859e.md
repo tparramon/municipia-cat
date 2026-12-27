@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 128/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+128+PAGAMENTS+OCTUBRE+23102023.pdf/0b3e22ac-b42a-45bc-bcc1-c69724ac461d"
-data: "2023"
+data: "2023-10-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+128+PAGAMENTS+OCTUBRE+23102023.pdf/0b3e22ac-b42a-45bc-bcc1-c69724ac461d"
 pagines: 2
 paraules: 277

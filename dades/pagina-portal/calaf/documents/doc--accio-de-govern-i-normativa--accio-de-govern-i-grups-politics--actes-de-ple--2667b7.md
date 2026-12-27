@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2024/8e2f1df2-a207-4d35-bddc-8d18c4037ae1/1.%20ACTA%20DEL%20PLE%202024-0001%20[Acta%20sessi%f3%20ordin%e0ria%2029-01-2024].pdf"
-data: "2024"
+data: "2024-01-29"
 pdf: "https://media.seu-e.cat/acteca/803120002/2024/8e2f1df2-a207-4d35-bddc-8d18c4037ae1/1.%20ACTA%20DEL%20PLE%202024-0001%20[Acta%20sessi%f3%20ordin%e0ria%2029-01-2024].pdf"
 pagines: 32
 paraules: 14119

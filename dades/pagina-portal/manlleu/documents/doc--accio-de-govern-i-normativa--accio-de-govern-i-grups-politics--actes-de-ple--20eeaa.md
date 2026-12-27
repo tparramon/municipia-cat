@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811200000/2026/6c136e24-3ac8-4026-8ef5-6e1aba456f61/ACTA%20PLE-5-2026%20DE%2019-05-2026.%20VERSIO%20LOPD.pdf"
-data: "2026"
+data: "2026-05-19"
 pdf: "https://media.seu-e.cat/acteca/811200000/2026/6c136e24-3ac8-4026-8ef5-6e1aba456f61/ACTA%20PLE-5-2026%20DE%2019-05-2026.%20VERSIO%20LOPD.pdf"
 pagines: 53
 paraules: 23983

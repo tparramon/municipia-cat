@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08027"
 titol: "Convocatòria"
 url: "https://www.lescabanyes.cat/media/repository/Plens_i_juntes/Plens/Plens_2025/05._Convocatoria_Ple_21-05-2025.pdf"
-data: "2025"
+data: "2025-05-21"
 pdf: "https://www.lescabanyes.cat/media/repository/Plens_i_juntes/Plens/Plens_2025/05._Convocatoria_Ple_21-05-2025.pdf"
 pagines: 1
 paraules: 440

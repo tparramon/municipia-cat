@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2019/087a385b-f531-43a7-b508-9de778ade429/129%20-%20Acta%20plenari%20ordinari%20129-01%2007-02-2019.pdf"
-data: "2019"
+data: "2019-02-07"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2019/087a385b-f531-43a7-b508-9de778ade429/129%20-%20Acta%20plenari%20ordinari%20129-01%2007-02-2019.pdf"
 pagines: 17
 paraules: 7219

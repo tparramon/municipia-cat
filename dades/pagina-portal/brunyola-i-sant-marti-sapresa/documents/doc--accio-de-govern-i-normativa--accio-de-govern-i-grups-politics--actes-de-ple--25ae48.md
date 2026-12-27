@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702800000/2017/09d92bf5-272c-46c2-a3aa-c9cb9d5f8abe/ACTA%2022112017.pdf"
-data: "2017"
+data: "2017-11-22"
 pdf: "https://media.seu-e.cat/acteca/1702800000/2017/09d92bf5-272c-46c2-a3aa-c9cb9d5f8abe/ACTA%2022112017.pdf"
 pagines: 7
 paraules: 2020

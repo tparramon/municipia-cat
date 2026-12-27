@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704640003/2018/f9771406-a03a-4241-a41f-ed27ce25cebe/Acta%20ple%20extraordinari%2029052018.pdf"
-data: "2018"
+data: "2018-05-29"
 pdf: "https://media.seu-e.cat/acteca/1704640003/2018/f9771406-a03a-4241-a41f-ed27ce25cebe/Acta%20ple%20extraordinari%2029052018.pdf"
 pagines: 20
 paraules: 6743

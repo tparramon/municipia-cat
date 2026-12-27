@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "Acta de Ple 3 d'abril de 2022"
 url: "https://www.odena.cat/media/repository/actes_del_ple/plens_2022/Acta_Ple_03-03-2022.pdf"
-data: "2022"
+data: "2022-03-03"
 pdf: "https://www.odena.cat/media/repository/actes_del_ple/plens_2022/Acta_Ple_03-03-2022.pdf"
 pagines: 49
 paraules: 9668

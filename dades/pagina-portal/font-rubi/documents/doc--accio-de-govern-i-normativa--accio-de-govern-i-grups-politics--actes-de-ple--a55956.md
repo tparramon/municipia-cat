@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808500000/2011/6c4c2ec1-ea82-4547-8c85-bf931887d976/ACTA%20PLE%2025-01-2011.pdf"
-data: "2011"
+data: "2011-01-25"
 pdf: "https://media.seu-e.cat/acteca/808500000/2011/6c4c2ec1-ea82-4547-8c85-bf931887d976/ACTA%20PLE%2025-01-2011.pdf"
 pagines: 12
 paraules: 4174

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17162"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716210007/2013/183c2659-15b5-4cc6-9096-dc475e389b16/2-2013.pdf"
-data: "2013"
+data: "2013-02-16"
 pdf: "https://media.seu-e.cat/acteca/1716210007/2013/183c2659-15b5-4cc6-9096-dc475e389b16/2-2013.pdf"
 pagines: 6
 paraules: 2150

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2023/869391df-a1d3-4525-af2b-9da09b510af0/ACTA%20DEL%20PLE%20DE%2029-09-2023.pdf"
-data: "2023"
+data: "2023-09-29"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2023/869391df-a1d3-4525-af2b-9da09b510af0/ACTA%20DEL%20PLE%20DE%2029-09-2023.pdf"
 pagines: 3
 paraules: 1317

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2014/fe46cd51-3b97-46ab-a0fb-abec31534499/4-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2010-07-2014.pdf"
-data: "2014"
+data: "2014-07-10"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2014/fe46cd51-3b97-46ab-a0fb-abec31534499/4-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2010-07-2014.pdf"
 pagines: 9
 paraules: 2262

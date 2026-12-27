@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Ordinari del 14 de juliol del 2022"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_ORDINARI__14-07-2022_.pdf"
-data: "2022"
+data: "2022-07-14"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_ORDINARI__14-07-2022_.pdf"
 pagines: 30
 paraules: 16427

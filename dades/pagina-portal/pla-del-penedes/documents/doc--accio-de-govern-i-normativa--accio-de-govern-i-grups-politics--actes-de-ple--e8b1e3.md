@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2026/1f257fce-fe5f-4bbe-96b4-4180ba04d16d/ACTA%20PO%2014-07-2026.pdf"
-data: "2026"
+data: "2026-07-14"
 pdf: "https://media.seu-e.cat/acteca/816400000/2026/1f257fce-fe5f-4bbe-96b4-4180ba04d16d/ACTA%20PO%2014-07-2026.pdf"
 pagines: 27
 paraules: 15386

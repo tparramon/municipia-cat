@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2025/f2ec617d-5503-4c90-8f3b-8b66020d3c8a/ACTA%20SO%209-6-2025.pdf"
-data: "2025"
+data: "2025-06-09"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2025/f2ec617d-5503-4c90-8f3b-8b66020d3c8a/ACTA%20SO%209-6-2025.pdf"
 pagines: 35
 paraules: 17499

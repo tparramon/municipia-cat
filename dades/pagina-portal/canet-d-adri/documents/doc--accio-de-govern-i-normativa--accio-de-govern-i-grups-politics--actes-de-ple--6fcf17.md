@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704050006/2026/53b2c476-bace-4ab2-bcef-a99b51574652/acta%20ple%20sessi%f3%20ordinaria%2026-03-2026.pdf"
-data: "2026"
+data: "2026-03-26"
 pdf: "https://media.seu-e.cat/acteca/1704050006/2026/53b2c476-bace-4ab2-bcef-a99b51574652/acta%20ple%20sessi%f3%20ordinaria%2026-03-2026.pdf"
 pagines: 32
 paraules: 11914

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816530008/2023/c58562b1-6687-4977-b50e-54f9d48cfe95/2023_1702%20ACTA%20Ple%20Sessi%f3%20Ordin%e0ria%2020-09-2023.pdf"
-data: "2023"
+data: "2023-09-20"
 pdf: "https://media.seu-e.cat/acteca/816530008/2023/c58562b1-6687-4977-b50e-54f9d48cfe95/2023_1702%20ACTA%20Ple%20Sessi%f3%20Ordin%e0ria%2020-09-2023.pdf"
 pagines: 28
 paraules: 14091

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08195"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819570005/2023/4f0a3a08-ea0c-4dad-b070-3cfcae85953a/ACTA_PLE__06-2023%20CARTIPAS%202023-2027%2028-06-2023_FIRMADA.pdf"
-data: "2023"
+data: "2023-06-28"
 pdf: "https://media.seu-e.cat/acteca/819570005/2023/4f0a3a08-ea0c-4dad-b070-3cfcae85953a/ACTA_PLE__06-2023%20CARTIPAS%202023-2027%2028-06-2023_FIRMADA.pdf"
 pagines: 7
 paraules: 2839

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08236"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823620002/2020/7c5c7fce-8f21-4ca6-ba51-415fd4ba4152/3%20ACTA%20PLE%20EXTRA%20I%20URGENT%2030-9-2020.pdf"
-data: "2020"
+data: "2020-09-30"
 pdf: "https://media.seu-e.cat/acteca/823620002/2020/7c5c7fce-8f21-4ca6-ba51-415fd4ba4152/3%20ACTA%20PLE%20EXTRA%20I%20URGENT%2030-9-2020.pdf"
 pagines: 5
 paraules: 2321

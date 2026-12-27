@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple 27 d'octubre de 2020 - Extraordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2020/Acta/06._AC-27-10-2020.pdf"
-data: "2020"
+data: "2020-10-27"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2020/Acta/06._AC-27-10-2020.pdf"
 pagines: 16
 paraules: 9403

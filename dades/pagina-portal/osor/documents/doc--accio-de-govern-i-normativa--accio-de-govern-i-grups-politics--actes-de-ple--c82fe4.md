@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2023/58bd7b29-722d-4af8-9c43-f596d9877fdc/Acta%2003-2023%2002-05-2023.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2023/58bd7b29-722d-4af8-9c43-f596d9877fdc/Acta%2003-2023%2002-05-2023.pdf"
 pagines: 3
 paraules: 513

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2015/f793262c-fc47-427c-a430-302029a6894d/2-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2015-04-2015.pdf"
-data: "2015"
+data: "2015-04-15"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2015/f793262c-fc47-427c-a430-302029a6894d/2-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2015-04-2015.pdf"
 pagines: 10
 paraules: 3337

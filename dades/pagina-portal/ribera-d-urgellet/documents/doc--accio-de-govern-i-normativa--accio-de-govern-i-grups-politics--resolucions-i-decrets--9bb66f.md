@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 138/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+138+LLIC+OBRES+MANEL+PINO+18102022.pdf/35daf1d4-f708-4f27-b0ab-ed5258bb7b4f"
-data: "2022"
+data: "2022-10-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+138+LLIC+OBRES+MANEL+PINO+18102022.pdf/35daf1d4-f708-4f27-b0ab-ed5258bb7b4f"
 pagines: 2
 paraules: 567

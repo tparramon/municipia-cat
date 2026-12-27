@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08086"
 titol: "Enllaç"
 url: "https://seu-e.cat/documents/2663179/18023077/48.+Sent%C3%A8ncia+176_2026+-+26-05-2026.pdf/47acdb43-8f02-45c8-9f69-8617d6ec84bf"
-data: "2026"
+data: "2026-05-26"
 pdf: "https://seu-e.cat/documents/2663179/18023077/48.+Sent%C3%A8ncia+176_2026+-+26-05-2026.pdf/47acdb43-8f02-45c8-9f69-8617d6ec84bf"
 pagines: 1
 paraules: 61

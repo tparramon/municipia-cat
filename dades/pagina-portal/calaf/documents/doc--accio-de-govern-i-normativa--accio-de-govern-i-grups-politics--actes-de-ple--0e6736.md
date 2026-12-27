@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2019/a6b1550c-cd46-4b71-8570-07f9fd69da0a/10.%20Acta%20PO%2023-09-2019.pdf"
-data: "2019"
+data: "2019-09-23"
 pdf: "https://media.seu-e.cat/acteca/803120002/2019/a6b1550c-cd46-4b71-8570-07f9fd69da0a/10.%20Acta%20PO%2023-09-2019.pdf"
 pagines: 24
 paraules: 7709

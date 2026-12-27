@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2015/97f477b6-1246-4835-9296-8619114c264d/6%20ACTA%20PLE%2003-06-15.pdf"
-data: "2003-06-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/819950006/2015/97f477b6-1246-4835-9296-8619114c264d/6%20ACTA%20PLE%2003-06-15.pdf"
 pagines: 2
 paraules: 346

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2020/b1807409-a1fd-4bb5-9793-18b6bd994064/ActaPle19062020.pdf"
-data: "2020"
+data: "2020-06-19"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2020/b1807409-a1fd-4bb5-9793-18b6bd994064/ActaPle19062020.pdf"
 pagines: 16
 paraules: 6455

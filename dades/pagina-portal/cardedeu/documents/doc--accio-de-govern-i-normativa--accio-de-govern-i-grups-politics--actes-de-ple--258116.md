@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2026/6b70b01e-1385-43ac-8b26-daf5acb6b051/04-%20Acta%20n%BA%204%20-%20Ple%2005-03-2026%20extraordinaria.pdf"
-data: "2026"
+data: "2026-03-05"
 pdf: "https://media.seu-e.cat/acteca/804620002/2026/6b70b01e-1385-43ac-8b26-daf5acb6b051/04-%20Acta%20n%BA%204%20-%20Ple%2005-03-2026%20extraordinaria.pdf"
 pagines: 3
 paraules: 850

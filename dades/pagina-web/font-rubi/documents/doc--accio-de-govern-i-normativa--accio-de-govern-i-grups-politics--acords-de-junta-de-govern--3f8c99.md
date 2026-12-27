@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 19 de març de 2013"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2013/2013-03-19.pdf"
-data: "2013"
+data: "2013-03-19"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2013/2013-03-19.pdf"
 pagines: 2
 paraules: 763

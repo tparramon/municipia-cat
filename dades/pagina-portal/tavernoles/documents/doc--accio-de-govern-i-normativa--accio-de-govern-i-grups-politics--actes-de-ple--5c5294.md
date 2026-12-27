@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2023/7ae8239d-3733-4275-8b2b-0a5139a2e2b0/SESSIO%20ORDINARIA%2030102023.pdf"
-data: "2023"
+data: "2023-10-30"
 pdf: "https://media.seu-e.cat/acteca/827500000/2023/7ae8239d-3733-4275-8b2b-0a5139a2e2b0/SESSIO%20ORDINARIA%2030102023.pdf"
 pagines: 7
 paraules: 2782

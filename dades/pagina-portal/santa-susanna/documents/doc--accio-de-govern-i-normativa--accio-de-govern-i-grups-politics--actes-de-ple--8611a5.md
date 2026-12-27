@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2013/8f2a6ac5-5400-4718-be29-b30827a0b5d1/2%20-%20APEX26-2-2013.pdf"
-data: "2013"
+data: "2013-02-26"
 pdf: "https://media.seu-e.cat/acteca/826130008/2013/8f2a6ac5-5400-4718-be29-b30827a0b5d1/2%20-%20APEX26-2-2013.pdf"
 pagines: 8
 paraules: 3412

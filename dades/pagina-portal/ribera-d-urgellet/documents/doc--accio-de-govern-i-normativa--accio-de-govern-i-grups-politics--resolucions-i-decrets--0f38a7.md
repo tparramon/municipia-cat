@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 144/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+144+DAVID+CARO+22112021.pdf/2e606424-9b1b-4053-9ec8-7dd6d8f2b250"
-data: "2021"
+data: "2021-11-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+144+DAVID+CARO+22112021.pdf/2e606424-9b1b-4053-9ec8-7dd6d8f2b250"
 pagines: 2
 paraules: 569

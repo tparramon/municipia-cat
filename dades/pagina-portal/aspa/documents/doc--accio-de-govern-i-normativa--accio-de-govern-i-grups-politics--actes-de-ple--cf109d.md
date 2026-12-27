@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25036"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503650006/2011/82fc8b49-3a0a-4e4e-b7e0-9e0ecf88f5a8/ACTA%20PLE%20ORDINARI%20DIA%2017-06-2011.pdf"
-data: "2011"
+data: "2011-06-17"
 pdf: "https://media.seu-e.cat/acteca/2503650006/2011/82fc8b49-3a0a-4e4e-b7e0-9e0ecf88f5a8/ACTA%20PLE%20ORDINARI%20DIA%2017-06-2011.pdf"
 pagines: 10
 paraules: 3479

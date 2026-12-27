@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Extraordinari del 10 de juny del 2021"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_EXTRAORDINARI_10-06-2021.pdf"
-data: "2021"
+data: "2021-06-10"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_EXTRAORDINARI_10-06-2021.pdf"
 pagines: 13
 paraules: 4654

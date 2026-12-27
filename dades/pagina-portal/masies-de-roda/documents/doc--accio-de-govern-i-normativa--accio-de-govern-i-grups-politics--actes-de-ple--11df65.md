@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811670005/2018/7ab0a094-8097-404f-9e98-2e660c5aa2cc/2018_10079_ACTA%20PLE%20EXTRA%20AGOST%203_18%2009_08%2031072018.pdf_signat.pdf_signat.pdf"
-data: "2018"
+data: "2018-07-31"
 pdf: "https://media.seu-e.cat/acteca/811670005/2018/7ab0a094-8097-404f-9e98-2e660c5aa2cc/2018_10079_ACTA%20PLE%20EXTRA%20AGOST%203_18%2009_08%2031072018.pdf_signat.pdf_signat.pdf"
 pagines: 3
 paraules: 1098

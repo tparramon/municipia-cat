@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2020/4309a168-fe16-4080-b16a-9ea98726b7a1/ACTA%20PE%2006022020.pdf"
-data: "2020"
+data: "2020-02-06"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2020/4309a168-fe16-4080-b16a-9ea98726b7a1/ACTA%20PE%2006022020.pdf"
 pagines: 4
 paraules: 1307

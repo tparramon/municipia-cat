@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43044"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304450006/2024/a12f2f9b-e3e0-46a1-8282-3c5813b47e89/05_ACTA%20DEL%20PLE%202024-0005%20[05_ACTA%20PLE%20EXTRAORDINAR_amb%20intervencions_PLE%2015052024].pdf"
-data: "2024"
+data: "2024-05-15"
 pdf: "https://media.seu-e.cat/acteca/4304450006/2024/a12f2f9b-e3e0-46a1-8282-3c5813b47e89/05_ACTA%20DEL%20PLE%202024-0005%20[05_ACTA%20PLE%20EXTRAORDINAR_amb%20intervencions_PLE%2015052024].pdf"
 pagines: 36
 paraules: 15976

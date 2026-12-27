@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827110007/2021/1beac691-3ec2-4ed3-b284-9a601d47fabe/ACTA_PLE_2022_1_ACTA%20PLE%2023%20DE%20NOVEMBRE%20DE%202021_13122021.pdf"
-data: "2021"
+data: "2021-12-13"
 pdf: "https://media.seu-e.cat/acteca/827110007/2021/1beac691-3ec2-4ed3-b284-9a601d47fabe/ACTA_PLE_2022_1_ACTA%20PLE%2023%20DE%20NOVEMBRE%20DE%202021_13122021.pdf"
 pagines: 31
 paraules: 12069

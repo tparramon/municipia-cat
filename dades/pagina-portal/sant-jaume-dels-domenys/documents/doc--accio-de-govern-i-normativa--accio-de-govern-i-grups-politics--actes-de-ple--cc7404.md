@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2025/4ffa491d-2dee-46af-a7b3-9890d13564ae/20260414_Uns%20altres_ACTA%20DEL%20PLE%202025-0008%20[ACTA%20PLE%20OR.%2018-12-2025].pdf"
-data: "2025"
+data: "2025-12-18"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2025/4ffa491d-2dee-46af-a7b3-9890d13564ae/20260414_Uns%20altres_ACTA%20DEL%20PLE%202025-0008%20[ACTA%20PLE%20OR.%2018-12-2025].pdf"
 pagines: 131
 paraules: 48212

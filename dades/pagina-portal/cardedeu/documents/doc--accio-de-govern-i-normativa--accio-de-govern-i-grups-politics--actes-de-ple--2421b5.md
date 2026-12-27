@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2015/5fb166df-e50f-46af-9caa-d7b9f4d26aae/12.%20Acta%20Ple%20n%BA%2012%20-%2002-09-2015%20Extraordin%e0ria.doc"
-data: "2015"
+data: "2015-09-02"
 pdf: "https://media.seu-e.cat/acteca/804620002/2015/5fb166df-e50f-46af-9caa-d7b9f4d26aae/12.%20Acta%20Ple%20n%BA%2012%20-%2002-09-2015%20Extraordin%e0ria.doc"
 pagines: 1
 paraules: 1926

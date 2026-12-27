@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2017/a74be7f1-95fc-407a-ae01-72e764cb7223/ACTA%20PLE%20GENER%2028022017.pdf"
-data: "2017"
+data: "2017-02-28"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2017/a74be7f1-95fc-407a-ae01-72e764cb7223/ACTA%20PLE%20GENER%2028022017.pdf"
 pagines: 5
 paraules: 1467

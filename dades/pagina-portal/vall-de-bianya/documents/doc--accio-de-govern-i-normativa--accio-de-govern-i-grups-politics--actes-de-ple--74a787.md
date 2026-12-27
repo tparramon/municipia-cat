@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2015/84b114d9-adce-4160-879a-05f8aaa480a3/ACTA%20PLE%20EXTRAORDINARI%2031082015%2001.pdf"
-data: "2015"
+data: "2015-08-31"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2015/84b114d9-adce-4160-879a-05f8aaa480a3/ACTA%20PLE%20EXTRAORDINARI%2031082015%2001.pdf"
 pagines: 4
 paraules: 1752

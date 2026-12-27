@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08252"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825200000/2018/a4ed144b-4890-4b50-b526-4f48d8d260a8/8ACTAPLE25072018diligencia%20signada.pdf"
-data: "2018"
+data: "2018-07-25"
 pdf: "https://media.seu-e.cat/acteca/825200000/2018/a4ed144b-4890-4b50-b526-4f48d8d260a8/8ACTAPLE25072018diligencia%20signada.pdf"
 pagines: 23
 paraules: 735

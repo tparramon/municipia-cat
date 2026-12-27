@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "Convocatoria ple extraordinari i urgent del dia 18 de desembre"
 url: "https://www.bruc.cat/media/repository/agenda/2026/12_Desembre/ANUNCI_CONVO_PLE_EXTRAORD_URG_16122026.pdf"
-data: "2026"
+data: "2026-12-16"
 pdf: "https://www.bruc.cat/media/repository/agenda/2026/12_Desembre/ANUNCI_CONVO_PLE_EXTRAORD_URG_16122026.pdf"
 pagines: 1
 paraules: 166

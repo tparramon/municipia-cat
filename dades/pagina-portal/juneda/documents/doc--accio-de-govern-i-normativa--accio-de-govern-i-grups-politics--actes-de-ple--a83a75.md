@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2023/fb79e2ff-9993-4449-8650-e146dde8194d/20230704_Acta_Acta%20ple_ACTA%20PLE%202023-0005%20[Acta%20sessi%f3%20constitutiva%20Ajuntament%2017-6-2023]-.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2023/fb79e2ff-9993-4449-8650-e146dde8194d/20230704_Acta_Acta%20ple_ACTA%20PLE%202023-0005%20[Acta%20sessi%f3%20constitutiva%20Ajuntament%2017-6-2023]-.pdf"
 pagines: 6
 paraules: 1833

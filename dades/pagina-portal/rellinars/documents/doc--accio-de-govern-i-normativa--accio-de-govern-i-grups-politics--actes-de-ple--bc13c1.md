@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2019/cd16cc21-f314-42bb-8d3e-5625938ca48b/Acta%20PLE%203%20ordinari%20data%2030102019.pdf"
-data: "2019"
+data: "2019-10-30"
 pdf: "https://media.seu-e.cat/acteca/817990004/2019/cd16cc21-f314-42bb-8d3e-5625938ca48b/Acta%20PLE%203%20ordinari%20data%2030102019.pdf"
 pagines: 20
 paraules: 6872

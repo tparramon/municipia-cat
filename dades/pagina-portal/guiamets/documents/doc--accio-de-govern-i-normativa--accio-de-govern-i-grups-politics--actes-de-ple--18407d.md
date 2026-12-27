@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2014/31af3043-639b-4993-9c35-625ae58fab33/3-%20ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%20DEL%2028-04-2014-Eleccions%202014.pdf"
-data: "2014"
+data: "2014-04-28"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2014/31af3043-639b-4993-9c35-625ae58fab33/3-%20ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%20DEL%2028-04-2014-Eleccions%202014.pdf"
 pagines: 7
 paraules: 538

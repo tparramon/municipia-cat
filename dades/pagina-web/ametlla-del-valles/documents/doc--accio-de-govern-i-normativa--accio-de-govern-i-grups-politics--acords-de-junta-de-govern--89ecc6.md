@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 1 de febrer de 2021"
 url: "https://www.ametlla.cat/media/repository/jgl/2021/FEBRER/JGL_01022021.pdf"
-data: "2021"
+data: "2021-02-01"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2021/FEBRER/JGL_01022021.pdf"
 pagines: 2
 paraules: 1001

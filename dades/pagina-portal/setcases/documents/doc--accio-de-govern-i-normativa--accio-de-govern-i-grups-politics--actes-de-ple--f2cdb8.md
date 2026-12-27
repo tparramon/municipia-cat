@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2020/f1ccd973-8df7-4204-9da8-1f63a2ae781a/PLE%20ORDINARI%2003032020.pdf"
-data: "2020"
+data: "2020-03-03"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2020/f1ccd973-8df7-4204-9da8-1f63a2ae781a/PLE%20ORDINARI%2003032020.pdf"
 pagines: 42
 paraules: 19998

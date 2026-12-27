@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 55/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+55+APROVA+LIQUIDACIO+PRESSUP+2022+20042023.pdf/b34ce7f0-a46c-4d0b-a6d4-6d7d1b05d1e6"
-data: "2023"
+data: "2023-04-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+55+APROVA+LIQUIDACIO+PRESSUP+2022+20042023.pdf/b34ce7f0-a46c-4d0b-a6d4-6d7d1b05d1e6"
 pagines: 7
 paraules: 2206

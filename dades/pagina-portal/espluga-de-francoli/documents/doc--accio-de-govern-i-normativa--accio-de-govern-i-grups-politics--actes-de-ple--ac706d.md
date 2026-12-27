@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2017/b8afd88a-41ac-4287-aa9d-06409dd14825/Esborrany%20Acta%20del%20Ple%2008-2017%20de%2014-09-2017.pdf"
-data: "2017"
+data: "2017-09-14"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2017/b8afd88a-41ac-4287-aa9d-06409dd14825/Esborrany%20Acta%20del%20Ple%2008-2017%20de%2014-09-2017.pdf"
 pagines: 7
 paraules: 2484

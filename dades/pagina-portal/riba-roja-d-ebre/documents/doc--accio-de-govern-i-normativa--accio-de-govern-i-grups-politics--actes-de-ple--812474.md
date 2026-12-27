@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312510007/2025/510e0eb5-05ef-46d1-83af-805821676562/Acta%203%20Ple%20extraordinari%20i%20urgent%2024-02-2025.pdf"
-data: "2025"
+data: "2025-02-24"
 pdf: "https://media.seu-e.cat/acteca/4312510007/2025/510e0eb5-05ef-46d1-83af-805821676562/Acta%203%20Ple%20extraordinari%20i%20urgent%2024-02-2025.pdf"
 pagines: 13
 paraules: 4408

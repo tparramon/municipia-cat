@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni CCA – Departament de Benestar Social"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_CCA-DEPARTAMENT-BENESTAR-SOCIAL-2024_28122023.pdf"
-data: "2024"
+data: "2023-12-28"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_CCA-DEPARTAMENT-BENESTAR-SOCIAL-2024_28122023.pdf"
 pagines: 7
 paraules: 3383

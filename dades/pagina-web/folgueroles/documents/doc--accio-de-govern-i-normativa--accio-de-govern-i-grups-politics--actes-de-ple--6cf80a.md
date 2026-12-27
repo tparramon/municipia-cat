@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Convocatòria de Ple extraordinari urgent del 23 de juny del 2023"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2023/convo-ple-23062023.pdf"
-data: "2023"
+data: "2023-06-23"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2023/convo-ple-23062023.pdf"
 pagines: 2
 paraules: 94

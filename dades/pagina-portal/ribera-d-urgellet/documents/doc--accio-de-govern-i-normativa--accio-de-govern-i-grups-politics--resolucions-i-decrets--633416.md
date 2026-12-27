@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 53/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+53+LLIC+OBRES+TELEFONICA+26032024.pdf/f3cb4ff4-333e-49cd-ae0b-1cf6ff04e8fd"
-data: "2024"
+data: "2024-03-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+53+LLIC+OBRES+TELEFONICA+26032024.pdf/f3cb4ff4-333e-49cd-ae0b-1cf6ff04e8fd"
 pagines: 5
 paraules: 1256

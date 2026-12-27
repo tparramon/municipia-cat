@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712540003/2013/81cbf1e0-d318-408a-8f3e-95908ff7a841/Acta_ple_03-2013_11-04-2013.pdf"
-data: "2013"
+data: "2013-04-11"
 pdf: "https://media.seu-e.cat/acteca/1712540003/2013/81cbf1e0-d318-408a-8f3e-95908ff7a841/Acta_ple_03-2013_11-04-2013.pdf"
 pagines: 29
 paraules: 12012

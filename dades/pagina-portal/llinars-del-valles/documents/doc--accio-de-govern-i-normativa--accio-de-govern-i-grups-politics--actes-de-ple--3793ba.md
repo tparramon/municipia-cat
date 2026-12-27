@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2017/f2443c37-6c16-4464-a752-f336ace68ef9/Acta_11_Ple%20ordinari%2027-11-2017].pdf"
-data: "2017"
+data: "2017-11-27"
 pdf: "https://media.seu-e.cat/acteca/810690004/2017/f2443c37-6c16-4464-a752-f336ace68ef9/Acta_11_Ple%20ordinari%2027-11-2017].pdf"
 pagines: 7
 paraules: 1844

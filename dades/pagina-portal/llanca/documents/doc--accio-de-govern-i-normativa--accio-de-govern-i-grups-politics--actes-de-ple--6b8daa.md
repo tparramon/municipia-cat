@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2012/9fb9a607-c94b-4f9c-90e2-940002e4a433/Acta%20Ple%20ord%205-12-2012.pdf"
-data: "2012"
+data: "2012-12-05"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2012/9fb9a607-c94b-4f9c-90e2-940002e4a433/Acta%20Ple%20ord%205-12-2012.pdf"
 pagines: 32
 paraules: 14644

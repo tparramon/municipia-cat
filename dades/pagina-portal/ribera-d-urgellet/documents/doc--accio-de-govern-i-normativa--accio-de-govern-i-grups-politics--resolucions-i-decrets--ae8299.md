@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 28/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+28+GRANJA+CASTELLAR+ENDERROC+19022021.pdf/6a2419b2-82ca-41a3-8c52-4c1f132176ae"
-data: "2021"
+data: "2021-02-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+28+GRANJA+CASTELLAR+ENDERROC+19022021.pdf/6a2419b2-82ca-41a3-8c52-4c1f132176ae"
 pagines: 2
 paraules: 581

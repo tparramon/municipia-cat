@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702740003/2018/927d9295-18be-44d0-ba78-fbaab3ea8fd7/ACTA%20PLE%2005%2017092018.pdf"
-data: "2018"
+data: "2018-09-17"
 pdf: "https://media.seu-e.cat/acteca/1702740003/2018/927d9295-18be-44d0-ba78-fbaab3ea8fd7/ACTA%20PLE%2005%2017092018.pdf"
 pagines: 12
 paraules: 761

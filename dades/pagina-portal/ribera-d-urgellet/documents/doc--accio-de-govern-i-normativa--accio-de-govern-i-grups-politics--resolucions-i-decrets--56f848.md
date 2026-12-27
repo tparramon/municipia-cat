@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 147/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+147+LLIC+OBRES+MONTSERRAT+OBIOLS+02112026.pdf/9903aa91-36b2-49ea-bcea-4f6a6022ee81"
-data: "2026"
+data: "2026-11-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+147+LLIC+OBRES+MONTSERRAT+OBIOLS+02112026.pdf/9903aa91-36b2-49ea-bcea-4f6a6022ee81"
 pagines: 6
 paraules: 2075

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2024/16609ed9-a52e-4a75-b66b-01a9b478a227/5.-%20ACTA%20PLE%20EXTRAORDINARI%2028052024.pdf"
-data: "2024"
+data: "2024-05-28"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2024/16609ed9-a52e-4a75-b66b-01a9b478a227/5.-%20ACTA%20PLE%20EXTRAORDINARI%2028052024.pdf"
 pagines: 2
 paraules: 1045

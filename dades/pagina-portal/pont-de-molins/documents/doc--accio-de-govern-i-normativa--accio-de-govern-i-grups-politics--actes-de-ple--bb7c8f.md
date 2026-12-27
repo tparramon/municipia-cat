@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2017/5300c983-30cb-4b33-8366-babeb0e7dab4/Acta%20PO%2006-07-2017%20signada.pdf"
-data: "2017"
+data: "2017-07-06"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2017/5300c983-30cb-4b33-8366-babeb0e7dab4/Acta%20PO%2006-07-2017%20signada.pdf"
 pagines: 16
 paraules: 488

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17191"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719100000/2012/2e01639a-dfb0-468d-8f80-6c48bdbca66f/ACTA%2003-05-12.pdf"
-data: "2003-05-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/1719100000/2012/2e01639a-dfb0-468d-8f80-6c48bdbca66f/ACTA%2003-05-12.pdf"
 pagines: 3
 paraules: 680

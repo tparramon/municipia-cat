@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704050006/2025/071f7d93-a4ba-49f6-a66a-678c9321f00a/Acta%20ple%20sessi%f3%20extraordinaria%2020-02-2025.pdf"
-data: "2025"
+data: "2025-02-20"
 pdf: "https://media.seu-e.cat/acteca/1704050006/2025/071f7d93-a4ba-49f6-a66a-678c9321f00a/Acta%20ple%20sessi%f3%20extraordinaria%2020-02-2025.pdf"
 pagines: 18
 paraules: 4624

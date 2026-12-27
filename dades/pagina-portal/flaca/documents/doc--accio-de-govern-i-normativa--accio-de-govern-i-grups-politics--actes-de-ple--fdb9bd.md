@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2020/d7dc41f5-4c3d-40de-bfc4-c50a63c286f7/03%20PLE%20ORDINARI%20%2026-05-2020.pdf"
-data: "2020"
+data: "2020-05-26"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2020/d7dc41f5-4c3d-40de-bfc4-c50a63c286f7/03%20PLE%20ORDINARI%20%2026-05-2020.pdf"
 pagines: 18
 paraules: 8640

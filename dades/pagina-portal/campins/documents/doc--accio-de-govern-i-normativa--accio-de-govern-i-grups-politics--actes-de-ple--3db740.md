@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2021/dafebde5-67b1-4031-92c6-7747bc12f649/Acta%20de%20Ple%20sessi%f3%20ordin%e0ria%208-3-2021.pdf"
-data: "2021"
+data: "2021-03-08"
 pdf: "https://media.seu-e.cat/acteca/803990004/2021/dafebde5-67b1-4031-92c6-7747bc12f649/Acta%20de%20Ple%20sessi%f3%20ordin%e0ria%208-3-2021.pdf"
 pagines: 15
 paraules: 5709

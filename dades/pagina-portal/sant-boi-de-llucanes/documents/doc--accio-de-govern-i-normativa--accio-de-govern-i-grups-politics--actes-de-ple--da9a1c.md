@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2021/db946836-8410-42ad-b7d1-c30609a27679/ACTA_PLE_2021_8_EXTRAORDINARI_14122021.pdf"
-data: "2021"
+data: "2021-12-14"
 pdf: "https://media.seu-e.cat/acteca/820160009/2021/db946836-8410-42ad-b7d1-c30609a27679/ACTA_PLE_2021_8_EXTRAORDINARI_14122021.pdf"
 pagines: 15
 paraules: 6056

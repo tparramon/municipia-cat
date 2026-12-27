@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390390004/2020/730de273-f26c-408d-ab0f-e4c7496bb2c6/6-Ple%2024-11-2020.pdf"
-data: "2020"
+data: "2020-11-24"
 pdf: "https://media.seu-e.cat/acteca/4390390004/2020/730de273-f26c-408d-ab0f-e4c7496bb2c6/6-Ple%2024-11-2020.pdf"
 pagines: 4
 paraules: 1729

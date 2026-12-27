@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812870005/2015/4de31f9b-4003-40c5-b6f9-a1b37e0db4ee/11-2015%20ACTA%20PLE%20ORDINARI%2024-09-2015%20.pdf"
-data: "2015"
+data: "2015-09-24"
 pdf: "https://media.seu-e.cat/acteca/812870005/2015/4de31f9b-4003-40c5-b6f9-a1b37e0db4ee/11-2015%20ACTA%20PLE%20ORDINARI%2024-09-2015%20.pdf"
 pagines: 38
 paraules: 19702

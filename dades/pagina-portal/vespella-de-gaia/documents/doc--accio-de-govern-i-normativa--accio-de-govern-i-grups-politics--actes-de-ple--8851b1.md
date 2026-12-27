@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316490004/2023/58cc7f4b-ad7d-4f71-a881-423c24a63e74/SESSI%d3%20ORDIN%c0RIA%2029-3-2023.pdf"
-data: "2023"
+data: "2023-03-29"
 pdf: "https://media.seu-e.cat/acteca/4316490004/2023/58cc7f4b-ad7d-4f71-a881-423c24a63e74/SESSI%d3%20ORDIN%c0RIA%2029-3-2023.pdf"
 pagines: 52
 paraules: 21915

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25076"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507660009/2015/79d4206c-53dc-49c1-8651-9588e8b4ffd7/01%20de%2015-01-2015.pdf"
-data: "2015"
+data: "2015-01-15"
 pdf: "https://media.seu-e.cat/acteca/2507660009/2015/79d4206c-53dc-49c1-8651-9588e8b4ffd7/01%20de%2015-01-2015.pdf"
 pagines: 14
 paraules: 5585

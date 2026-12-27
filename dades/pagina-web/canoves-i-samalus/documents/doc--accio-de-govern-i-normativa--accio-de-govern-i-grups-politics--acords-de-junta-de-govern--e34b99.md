@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acte-14"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2018/acta_jgl_no14_23-7-2018.pdf"
-data: "2018"
+data: "2018-07-23"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2018/acta_jgl_no14_23-7-2018.pdf"
 pagines: 48
 paraules: 10665

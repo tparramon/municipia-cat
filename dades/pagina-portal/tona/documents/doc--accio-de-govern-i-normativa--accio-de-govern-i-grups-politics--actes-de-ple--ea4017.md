@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2014/6c34904f-a1a2-4e6b-aa2b-6cf6544ceecc/Acta%20Ple%2025-06-2014.pdf"
-data: "2014"
+data: "2014-06-25"
 pdf: "https://media.seu-e.cat/acteca/828300000/2014/6c34904f-a1a2-4e6b-aa2b-6cf6544ceecc/Acta%20Ple%2025-06-2014.pdf"
 pagines: 26
 paraules: 12744

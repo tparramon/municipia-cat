@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43043"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304300000/2015/a4dcae8e-ddfb-4856-a8c9-7928a7556f43/Ple%2018-11-15.pdf"
-data: "2018-11-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/4304300000/2015/a4dcae8e-ddfb-4856-a8c9-7928a7556f43/Ple%2018-11-15.pdf"
 pagines: 50
 paraules: 14678

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2021/8b3b7360-ae0d-41b7-8457-cf73658ac8a9/ACTA%20PLE%20ORDINARI%20SETEMBRE%20SESSIO%207%20CABANELLES%2015092021.pdf"
-data: "2021"
+data: "2021-09-15"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2021/8b3b7360-ae0d-41b7-8457-cf73658ac8a9/ACTA%20PLE%20ORDINARI%20SETEMBRE%20SESSIO%207%20CABANELLES%2015092021.pdf"
 pagines: 6
 paraules: 2297

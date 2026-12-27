@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2017/c876f4ec-d03e-4690-8b21-b89e161f263c/ACTA%20PLE%20EXTRA%2017102017.pdf"
-data: "2017"
+data: "2017-10-17"
 pdf: "https://media.seu-e.cat/acteca/814580001/2017/c876f4ec-d03e-4690-8b21-b89e161f263c/ACTA%20PLE%20EXTRA%2017102017.pdf"
 pagines: 35
 paraules: 2001

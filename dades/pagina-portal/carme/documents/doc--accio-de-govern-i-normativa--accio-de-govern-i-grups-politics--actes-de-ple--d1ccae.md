@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08048"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804840003/2025/dc2d3b49-97f5-4ef4-a38e-a5b6e5d61c32/ACTA_PLE_2025%2013_Acta%20ple%20ext.%20urgent%2021%20de%20novembre_24112025.pdf"
-data: "2025"
+data: "2025-11-24"
 pdf: "https://media.seu-e.cat/acteca/804840003/2025/dc2d3b49-97f5-4ef4-a38e-a5b6e5d61c32/ACTA_PLE_2025%2013_Acta%20ple%20ext.%20urgent%2021%20de%20novembre_24112025.pdf"
 pagines: 4
 paraules: 1444

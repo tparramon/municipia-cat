@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311660009/2013/a2561b1d-ff73-4bf5-bca5-991a2100be80/ACTA%2002PO%2012-04-2013.pdf"
-data: "2013"
+data: "2013-04-12"
 pdf: "https://media.seu-e.cat/acteca/4311660009/2013/a2561b1d-ff73-4bf5-bca5-991a2100be80/ACTA%2002PO%2012-04-2013.pdf"
 pagines: 10
 paraules: 5531

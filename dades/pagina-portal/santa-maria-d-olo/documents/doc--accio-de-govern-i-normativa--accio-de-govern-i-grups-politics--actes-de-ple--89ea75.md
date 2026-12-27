@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2013/6bd2f01c-e954-4a74-8ead-4fb3764678cd/Acta%2007_13_SOrdi_31102013.pdf"
-data: "2013"
+data: "2013-10-31"
 pdf: "https://media.seu-e.cat/acteca/825890004/2013/6bd2f01c-e954-4a74-8ead-4fb3764678cd/Acta%2007_13_SOrdi_31102013.pdf"
 pagines: 13
 paraules: 6315

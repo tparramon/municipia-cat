@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17120"
 titol: "acord de Ple de 17 de juliol de 2023"
 url: "https://www.palau-saverdera.cat/wp-content/uploads/2023/07/ACORD-CALENDARI-JGL-2023-2027-17072023.pdf"
-data: "2023"
+data: "2023-07-17"
 pdf: "https://www.palau-saverdera.cat/wp-content/uploads/2023/07/ACORD-CALENDARI-JGL-2023-2027-17072023.pdf"
 pagines: 2
 paraules: 537

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2023/f89ea392-3f68-42a3-b917-2719f0811489/ACTA%20AP%2009-23%20-%2026-10-23.pdf"
-data: "2026-10-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2023/f89ea392-3f68-42a3-b917-2719f0811489/ACTA%20AP%2009-23%20-%2026-10-23.pdf"
 pagines: 18
 paraules: 8244

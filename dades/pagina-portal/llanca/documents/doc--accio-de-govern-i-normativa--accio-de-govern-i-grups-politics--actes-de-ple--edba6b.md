@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2025/27da1d3c-4f83-4077-afd7-d2aae2a37070/Acta%20Ple%20ord.%2025-03%20de%20data%202-06-2025%20aprovada.pdf"
-data: "2025"
+data: "2025-06-02"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2025/27da1d3c-4f83-4077-afd7-d2aae2a37070/Acta%20Ple%20ord.%2025-03%20de%20data%202-06-2025%20aprovada.pdf"
 pagines: 11
 paraules: 4312

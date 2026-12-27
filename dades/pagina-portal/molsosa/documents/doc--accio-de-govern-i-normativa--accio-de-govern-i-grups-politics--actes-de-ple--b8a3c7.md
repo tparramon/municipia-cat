@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2019/0c5deaf0-41f5-47b2-901d-67be1c897da7/acta12-06-2019.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2019/0c5deaf0-41f5-47b2-901d-67be1c897da7/acta12-06-2019.pdf"
 pagines: 1
 paraules: 240

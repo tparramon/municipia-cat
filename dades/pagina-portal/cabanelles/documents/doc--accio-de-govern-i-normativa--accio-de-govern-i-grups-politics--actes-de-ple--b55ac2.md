@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2020/b91a8f53-4616-46d4-ad0d-72cac89bd5a9/ACTA_PLE%201.2020%2013012020%20ORDINARI%20signat%2013012020.pdf"
-data: "2020"
+data: "2020-01-13"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2020/b91a8f53-4616-46d4-ad0d-72cac89bd5a9/ACTA_PLE%201.2020%2013012020%20ORDINARI%20signat%2013012020.pdf"
 pagines: 3
 paraules: 974

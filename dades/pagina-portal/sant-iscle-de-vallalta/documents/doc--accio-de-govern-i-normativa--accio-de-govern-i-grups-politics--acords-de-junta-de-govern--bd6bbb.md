@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08193"
 titol: "Enllaç acta"
 url: "https://seu-e.cat/documents/3453157/18711635/47_ACTA_JGL_SO_22-12-2025/9fccb23b-5193-4b70-83ba-a30c6df844ca"
-data: "2025"
+data: "2025-12-22"
 pdf: "https://seu-e.cat/documents/3453157/18711635/47_ACTA_JGL_SO_22-12-2025/9fccb23b-5193-4b70-83ba-a30c6df844ca"
 pagines: 24
 paraules: 9139

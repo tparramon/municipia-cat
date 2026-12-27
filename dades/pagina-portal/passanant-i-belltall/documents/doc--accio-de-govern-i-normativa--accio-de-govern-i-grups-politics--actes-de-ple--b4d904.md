@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310160009/2019/c4659727-507a-4589-9370-df4868d9c8c0/Acta%2023-10-2019.pdf"
-data: "2019"
+data: "2019-10-23"
 pdf: "https://media.seu-e.cat/acteca/4310160009/2019/c4659727-507a-4589-9370-df4868d9c8c0/Acta%2023-10-2019.pdf"
 pagines: 7
 paraules: 2878

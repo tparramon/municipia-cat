@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2016/6d1107c2-37d7-46ee-946e-4ef1a8b38232/Esborrany%20Acta%20del%20Ple%2010-2016%20de%2027-10-2016.pdf"
-data: "2016"
+data: "2016-10-27"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2016/6d1107c2-37d7-46ee-946e-4ef1a8b38232/Esborrany%20Acta%20del%20Ple%2010-2016%20de%2027-10-2016.pdf"
 pagines: 22
 paraules: 9475

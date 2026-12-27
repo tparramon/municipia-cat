@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08174"
 titol: "Convocatòria de Ple de 16 de desembre de 2019"
 url: "https://www.puigdalber.cat/media/repository/documents_oficials/convocatories_ple/2019/00-convocatoria-ple-16122019.pdf"
-data: "2019"
+data: "2019-12-16"
 pdf: "https://www.puigdalber.cat/media/repository/documents_oficials/convocatories_ple/2019/00-convocatoria-ple-16122019.pdf"
 pagines: 1
 paraules: 250

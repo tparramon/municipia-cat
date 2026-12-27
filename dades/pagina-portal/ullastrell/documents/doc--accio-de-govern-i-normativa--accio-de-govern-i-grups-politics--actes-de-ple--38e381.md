@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2013/4652fb74-23f7-40f6-859e-f51f4a10c9e0/ACTA%20PLE%20EXTRAORDINARI%2019-12-13.pdf"
-data: "2019-12-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/829000000/2013/4652fb74-23f7-40f6-859e-f51f4a10c9e0/ACTA%20PLE%20EXTRAORDINARI%2019-12-13.pdf"
 pagines: 14
 paraules: 2894

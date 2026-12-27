@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2011/8f903bd9-60c0-4285-89f9-909b539559da/CERTIFICAT%20acta%2006-07-2011%20cartipas.pdf"
-data: "2011"
+data: "2011-07-06"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2011/8f903bd9-60c0-4285-89f9-909b539559da/CERTIFICAT%20acta%2006-07-2011%20cartipas.pdf"
 pagines: 9
 paraules: 3131

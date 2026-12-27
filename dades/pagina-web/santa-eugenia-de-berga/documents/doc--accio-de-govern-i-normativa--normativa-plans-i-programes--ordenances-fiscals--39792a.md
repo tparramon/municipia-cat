@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08246"
 titol: "03 IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
 url: "https://www.santaeugenia.cat/media/repository/Ordenances_fiscals/2026/03_IMPOST_SOBRE_VEHICLES_DE_TRACCIo_MECaNICA_29122025.PDF"
-data: "2026"
+data: "2025-12-29"
 pdf: "https://www.santaeugenia.cat/media/repository/Ordenances_fiscals/2026/03_IMPOST_SOBRE_VEHICLES_DE_TRACCIo_MECaNICA_29122025.PDF"
 pagines: 11
 paraules: 3823

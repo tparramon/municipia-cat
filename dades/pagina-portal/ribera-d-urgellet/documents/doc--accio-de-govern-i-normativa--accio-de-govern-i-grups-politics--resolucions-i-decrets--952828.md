@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 124/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+124+PAGAMENTS+WEB+27092021.pdf/bde8b770-5fb5-4c20-853f-c966b69d8bca"
-data: "2021"
+data: "2021-09-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+124+PAGAMENTS+WEB+27092021.pdf/bde8b770-5fb5-4c20-853f-c966b69d8bca"
 pagines: 1
 paraules: 135

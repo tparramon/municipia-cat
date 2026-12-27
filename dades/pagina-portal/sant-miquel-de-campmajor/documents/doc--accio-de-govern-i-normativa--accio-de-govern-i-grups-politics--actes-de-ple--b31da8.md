@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2010/0af18fb8-0567-4991-b428-a535f2457632/Acta%20del%20Ple%2027-10-2010.doc"
-data: "2010"
+data: "2010-10-27"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2010/0af18fb8-0567-4991-b428-a535f2457632/Acta%20del%20Ple%2027-10-2010.doc"
 pagines: 1
 paraules: 778

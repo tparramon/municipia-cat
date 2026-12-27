@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 181/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+181+CONTRACTACIO+2+PEONS+05122024.pdf/1c1e0ae8-ae84-4001-9f1f-b4f7d19481a9"
-data: "2024"
+data: "2024-12-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+181+CONTRACTACIO+2+PEONS+05122024.pdf/1c1e0ae8-ae84-4001-9f1f-b4f7d19481a9"
 pagines: 2
 paraules: 476

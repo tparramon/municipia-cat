@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Anunci"
 url: "https://www.jorba.cat/media/repository/anuncis/2025/ANUNCI_INFORMACIO_PUBLICA_APROVACIO_INICIAL_PROTOCOL_ASSETJAMENT_SEXUAL_05112025.PDF"
-data: "2025"
+data: "2025-11-05"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2025/ANUNCI_INFORMACIO_PUBLICA_APROVACIO_INICIAL_PROTOCOL_ASSETJAMENT_SEXUAL_05112025.PDF"
 pagines: 1
 paraules: 460

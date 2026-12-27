@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17161"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716160009/2017/bd960bca-421c-46a2-a743-e3223a53efcd/ACTA%20001-2017%20de%2002-02-2017.pdf"
-data: "2017"
+data: "2017-02-02"
 pdf: "https://media.seu-e.cat/acteca/1716160009/2017/bd960bca-421c-46a2-a743-e3223a53efcd/ACTA%20001-2017%20de%2002-02-2017.pdf"
 pagines: 27
 paraules: 10154

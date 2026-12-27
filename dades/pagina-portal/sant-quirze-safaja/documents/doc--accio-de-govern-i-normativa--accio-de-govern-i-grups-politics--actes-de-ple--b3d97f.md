@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2019/04c0dade-dd9f-4144-acf5-7b2dc671fc92/PLE%20ORDINARI%2025102019.pdf"
-data: "2019"
+data: "2019-10-25"
 pdf: "https://media.seu-e.cat/acteca/823970005/2019/04c0dade-dd9f-4144-acf5-7b2dc671fc92/PLE%20ORDINARI%2025102019.pdf"
 pagines: 14
 paraules: 984

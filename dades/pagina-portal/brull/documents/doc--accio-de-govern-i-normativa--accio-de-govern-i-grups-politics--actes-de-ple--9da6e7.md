@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802660009/2015/77726c7b-136f-4de6-b110-34dccc81cf0b/16.-%20PLE%2029-10-2015E.pdf"
-data: "2015"
+data: "2015-10-29"
 pdf: "https://media.seu-e.cat/acteca/802660009/2015/77726c7b-136f-4de6-b110-34dccc81cf0b/16.-%20PLE%2029-10-2015E.pdf"
 pagines: 11
 paraules: 3039

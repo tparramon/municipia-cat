@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516730008/2015/c246e458-6584-410d-bdb9-9cb2c6d12b93/PLE26102015.pdf"
-data: "2015"
+data: "2015-10-26"
 pdf: "https://media.seu-e.cat/acteca/2516730008/2015/c246e458-6584-410d-bdb9-9cb2c6d12b93/PLE26102015.pdf"
 pagines: 6
 paraules: 2816

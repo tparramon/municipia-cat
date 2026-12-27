@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17086"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708650006/2025/4d855c40-fc40-4589-9d49-a804984af797/ACTA_PLE%20ACTA%2023122025.pdf"
-data: "2025"
+data: "2025-12-23"
 pdf: "https://media.seu-e.cat/acteca/1708650006/2025/4d855c40-fc40-4589-9d49-a804984af797/ACTA_PLE%20ACTA%2023122025.pdf"
 pagines: 7
 paraules: 2300

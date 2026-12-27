@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2017/2f16e629-423a-4adb-9856-5f411c1b844d/01%2008%20002%20002%202017%20ACTA_PLE%2002-2017%2011042017.pdf"
-data: "2017"
+data: "2017-04-11"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2017/2f16e629-423a-4adb-9856-5f411c1b844d/01%2008%20002%20002%202017%20ACTA_PLE%2002-2017%2011042017.pdf"
 pagines: 16
 paraules: 948

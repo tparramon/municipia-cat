@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17126"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712670005/2011/def62cba-ab46-43df-8bee-f85facdb14f7/10%20de%2030-11-2011.pdf"
-data: "2011"
+data: "2011-11-30"
 pdf: "https://media.seu-e.cat/acteca/1712670005/2011/def62cba-ab46-43df-8bee-f85facdb14f7/10%20de%2030-11-2011.pdf"
 pagines: 7
 paraules: 2970

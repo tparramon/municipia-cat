@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25036"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503650006/2013/58f7ce50-8080-477f-b0f6-990177ff2a25/ACTA%20PLE%20ORDINARI%20DIA%2020-12-2013.pdf"
-data: "2013"
+data: "2013-12-20"
 pdf: "https://media.seu-e.cat/acteca/2503650006/2013/58f7ce50-8080-477f-b0f6-990177ff2a25/ACTA%20PLE%20ORDINARI%20DIA%2020-12-2013.pdf"
 pagines: 8
 paraules: 2439

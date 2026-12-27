@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718640003/2020/aa7633ab-30d9-43fb-a39d-ba1a1f54a8de/PLE%20MUNICIPAL%20-%20ORDINARI%20-%20SETEMBRE%2023092020.pdf"
-data: "2020"
+data: "2020-09-23"
 pdf: "https://media.seu-e.cat/acteca/1718640003/2020/aa7633ab-30d9-43fb-a39d-ba1a1f54a8de/PLE%20MUNICIPAL%20-%20ORDINARI%20-%20SETEMBRE%2023092020.pdf"
 pagines: 26
 paraules: 8144

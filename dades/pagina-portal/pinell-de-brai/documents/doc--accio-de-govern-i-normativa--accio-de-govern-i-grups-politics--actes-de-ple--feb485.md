@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2015/36555dc8-70c7-4f3d-b1c5-66c110b89dec/acta%20ple%2027-3-2015%20-%20per%20notificacions.docx"
-data: "2015"
+data: "2015-03-27"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2015/36555dc8-70c7-4f3d-b1c5-66c110b89dec/acta%20ple%2027-3-2015%20-%20per%20notificacions.docx"
 pagines: 1
 paraules: 13235

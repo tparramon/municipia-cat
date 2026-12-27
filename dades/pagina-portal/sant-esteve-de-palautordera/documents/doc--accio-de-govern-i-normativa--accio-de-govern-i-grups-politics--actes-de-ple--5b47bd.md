@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2024/55989832-f430-4774-b6bb-5cf5ddadbce8/Acta%20Ple%20sessi%f3%20extraordin%e0ria%2028-2-2024%20aprovada%20en%20sessi%f3%20de%20Ple%20de%2020-3-2024.pdf"
-data: "2024"
+data: "2024-02-28"
 pdf: "https://media.seu-e.cat/acteca/820740003/2024/55989832-f430-4774-b6bb-5cf5ddadbce8/Acta%20Ple%20sessi%f3%20extraordin%e0ria%2028-2-2024%20aprovada%20en%20sessi%f3%20de%20Ple%20de%2020-3-2024.pdf"
 pagines: 82
 paraules: 22798

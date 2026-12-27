@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2014/7aaa4a78-247f-4068-b79f-be9c7e298dda/Acta%20definitiva%20Ple%205-11-2014.pdf"
-data: "2014"
+data: "2014-11-05"
 pdf: "https://media.seu-e.cat/acteca/828300000/2014/7aaa4a78-247f-4068-b79f-be9c7e298dda/Acta%20definitiva%20Ple%205-11-2014.pdf"
 pagines: 57
 paraules: 25326

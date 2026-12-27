@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2011/9db9439b-94f4-49e1-8cb4-56dba2ab90a5/ACTA%20PLE%2024-02-11%20PRIMERA%20PART.pdf"
-data: "2024-02-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/814830008/2011/9db9439b-94f4-49e1-8cb4-56dba2ab90a5/ACTA%20PLE%2024-02-11%20PRIMERA%20PART.pdf"
 pagines: 28
 paraules: 11119

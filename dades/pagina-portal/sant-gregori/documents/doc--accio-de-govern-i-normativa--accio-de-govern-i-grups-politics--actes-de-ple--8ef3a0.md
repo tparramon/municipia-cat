@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2021/8786fd1e-946d-400d-b771-b4514c976029/2-Gener%2020-01-2021_ACTA_extraordin.%20Urgent.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2021/8786fd1e-946d-400d-b771-b4514c976029/2-Gener%2020-01-2021_ACTA_extraordin.%20Urgent.pdf"
 pagines: 7
 paraules: 805

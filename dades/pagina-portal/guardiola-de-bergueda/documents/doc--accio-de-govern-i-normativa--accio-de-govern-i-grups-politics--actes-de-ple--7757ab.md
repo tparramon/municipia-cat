@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2020/5fd60f09-9db3-4d72-9616-6eec90887c20/20210316_Acta_Acta%20ple_ACTA%20DEL%20PLE%202021-0002%20[ACTA%20PLE%20ORDINARI%2015-12-2020].pdf"
-data: "2020"
+data: "2020-12-15"
 pdf: "https://media.seu-e.cat/acteca/809960009/2020/5fd60f09-9db3-4d72-9616-6eec90887c20/20210316_Acta_Acta%20ple_ACTA%20DEL%20PLE%202021-0002%20[ACTA%20PLE%20ORDINARI%2015-12-2020].pdf"
 pagines: 17
 paraules: 9970

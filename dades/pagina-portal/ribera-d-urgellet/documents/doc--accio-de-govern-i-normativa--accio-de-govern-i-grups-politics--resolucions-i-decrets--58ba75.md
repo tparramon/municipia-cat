@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 38/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+38+DIVISIO+HORITZONTAL+ALTIMIR+17032023.pdf/3aaea2a3-490f-45bf-845a-3393f082f592"
-data: "2023"
+data: "2023-03-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+38+DIVISIO+HORITZONTAL+ALTIMIR+17032023.pdf/3aaea2a3-490f-45bf-845a-3393f082f592"
 pagines: 2
 paraules: 434

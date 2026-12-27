@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2015/bab7d514-6cb1-4535-bdd2-2a6491c3590c/3.%20Acta%20Ple%20n%BA%2003%20-%2026-03-2015.doc"
-data: "2015"
+data: "2015-03-26"
 pdf: "https://media.seu-e.cat/acteca/804620002/2015/bab7d514-6cb1-4535-bdd2-2a6491c3590c/3.%20Acta%20Ple%20n%BA%2003%20-%2026-03-2015.doc"
 pagines: 1
 paraules: 38737

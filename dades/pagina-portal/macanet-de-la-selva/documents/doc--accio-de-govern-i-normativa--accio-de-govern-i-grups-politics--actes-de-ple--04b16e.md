@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710300000/2020/006fb3a5-53f3-4fd2-a2dd-cf168d03c7c0/ACTA%20PLE%2010.2020%2005102020.pdf"
-data: "2020"
+data: "2020-10-05"
 pdf: "https://media.seu-e.cat/acteca/1710300000/2020/006fb3a5-53f3-4fd2-a2dd-cf168d03c7c0/ACTA%20PLE%2010.2020%2005102020.pdf"
 pagines: 14
 paraules: 5980

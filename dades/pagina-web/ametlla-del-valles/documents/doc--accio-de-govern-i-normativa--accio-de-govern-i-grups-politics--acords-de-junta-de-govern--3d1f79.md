@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 18 de novembre de 2024"
 url: "https://www.ametlla.cat/media/repository/jgl/2024/novembre/ACORDS_APROVATS_A_LA_JUNTA_DE_GOVERN_LOCAL_18-11-2024.pdf"
-data: "2024"
+data: "2024-11-18"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2024/novembre/ACORDS_APROVATS_A_LA_JUNTA_DE_GOVERN_LOCAL_18-11-2024.pdf"
 pagines: 2
 paraules: 512

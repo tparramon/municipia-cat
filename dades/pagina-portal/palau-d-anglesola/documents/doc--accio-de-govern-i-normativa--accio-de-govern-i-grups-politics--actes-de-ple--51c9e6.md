@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2010/abaf50a7-690a-475c-af4a-e2cffa9e1959/PLE%20EXTRAORDINARI%2018-11-10.pdf"
-data: "2018-11-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2010/abaf50a7-690a-475c-af4a-e2cffa9e1959/PLE%20EXTRAORDINARI%2018-11-10.pdf"
 pagines: 7
 paraules: 3103

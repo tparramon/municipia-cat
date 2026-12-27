@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309010007/2015/23b98339-72ed-498f-8332-c3dc910779d1/01.extraordinaria%2014-01-2015.doc"
-data: "2015"
+data: "2015-01-14"
 pdf: "https://media.seu-e.cat/acteca/4309010007/2015/23b98339-72ed-498f-8332-c3dc910779d1/01.extraordinaria%2014-01-2015.doc"
 pagines: 1
 paraules: 1739

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43060"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306070005/2024/b80612c6-d1a6-4222-8870-870895a75787/20241017_Uns%20altres_Acta%20Ple%204-2024%2025-04-24.pdf"
-data: "2025-04-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/4306070005/2024/b80612c6-d1a6-4222-8870-870895a75787/20241017_Uns%20altres_Acta%20Ple%204-2024%2025-04-24.pdf"
 pagines: 76
 paraules: 35067

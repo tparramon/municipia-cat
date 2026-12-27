@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 129/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+129+COST+EFECTIU+SERVEIS+25102023.pdf/34060bfd-e050-452b-832a-c1a6c14daf0a"
-data: "2023"
+data: "2023-10-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+129+COST+EFECTIU+SERVEIS+25102023.pdf/34060bfd-e050-452b-832a-c1a6c14daf0a"
 pagines: 3
 paraules: 712

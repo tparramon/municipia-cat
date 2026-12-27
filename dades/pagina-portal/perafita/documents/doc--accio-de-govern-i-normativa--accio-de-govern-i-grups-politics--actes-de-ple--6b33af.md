@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816070005/2015/2d6714b0-5cb6-4628-967f-57719062b3b0/ACTA%20DE%20CONSTITUCIO%20%2015-06-2015.pdf"
-data: "2015"
+data: "2015-06-15"
 pdf: "https://media.seu-e.cat/acteca/816070005/2015/2d6714b0-5cb6-4628-967f-57719062b3b0/ACTA%20DE%20CONSTITUCIO%20%2015-06-2015.pdf"
 pagines: 6
 paraules: 2213

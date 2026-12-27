@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 1/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+1+LLIC+OBRES+EUSEBI+LLAHI+13012025+%281%29.pdf/459590d5-21ba-4ab3-9e9e-e43b4f23a69d"
-data: "2025"
+data: "2025-01-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+1+LLIC+OBRES+EUSEBI+LLAHI+13012025+%281%29.pdf/459590d5-21ba-4ab3-9e9e-e43b4f23a69d"
 pagines: 5
 paraules: 1448

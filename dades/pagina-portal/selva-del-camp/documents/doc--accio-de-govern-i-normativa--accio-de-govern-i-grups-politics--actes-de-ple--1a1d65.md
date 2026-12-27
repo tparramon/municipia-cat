@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2011/b54a6404-a59c-4f14-92f3-18803ae8bfd3/acta%201-3-2011.pdf"
-data: "2011"
+data: "2011-03-01"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2011/b54a6404-a59c-4f14-92f3-18803ae8bfd3/acta%201-3-2011.pdf"
 pagines: 20
 paraules: 8603

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 31/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+31+ALBERT+VIDAL+24022021.pdf/06530668-4478-4d6a-b2fd-3d3674789112"
-data: "2021"
+data: "2021-02-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+31+ALBERT+VIDAL+24022021.pdf/06530668-4478-4d6a-b2fd-3d3674789112"
 pagines: 1
 paraules: 144

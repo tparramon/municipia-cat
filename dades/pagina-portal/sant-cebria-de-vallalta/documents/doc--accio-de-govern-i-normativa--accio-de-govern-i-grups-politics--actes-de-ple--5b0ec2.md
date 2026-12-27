@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08203"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820370005/2014/f0173869-e10c-4233-bdb1-4c36f34ea774/06.%20Acta%20del%20Ple%20del%2031-7-2014.doc"
-data: "2014"
+data: "2014-07-31"
 pdf: "https://media.seu-e.cat/acteca/820370005/2014/f0173869-e10c-4233-bdb1-4c36f34ea774/06.%20Acta%20del%20Ple%20del%2031-7-2014.doc"
 pagines: 1
 paraules: 13314

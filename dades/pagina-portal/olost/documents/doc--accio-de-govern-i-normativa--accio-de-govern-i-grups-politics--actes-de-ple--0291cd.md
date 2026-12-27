@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814960009/2020/2034b502-cb46-439e-9093-df1d9b2b1a12/ACTA%20PLE%2029012020.pdf"
-data: "2020"
+data: "2020-01-29"
 pdf: "https://media.seu-e.cat/acteca/814960009/2020/2034b502-cb46-439e-9093-df1d9b2b1a12/ACTA%20PLE%2029012020.pdf"
 pagines: 33
 paraules: 14461

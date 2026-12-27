@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2024/a04165e2-03e4-4ee7-b924-954d8d875443/02%2015-04-2024%20-sense%20dades%20personals-.pdf"
-data: "2024"
+data: "2024-04-15"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2024/a04165e2-03e4-4ee7-b924-954d8d875443/02%2015-04-2024%20-sense%20dades%20personals-.pdf"
 pagines: 14
 paraules: 6629

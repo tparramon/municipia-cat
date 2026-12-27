@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2012/7ccf3157-ac5e-41ad-9911-9a89b844ebf9/03-%20Ple%2008-03-2012%200rdinari.pdf"
-data: "2012"
+data: "2012-03-08"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2012/7ccf3157-ac5e-41ad-9911-9a89b844ebf9/03-%20Ple%2008-03-2012%200rdinari.pdf"
 pagines: 26
 paraules: 8102

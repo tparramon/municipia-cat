@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707730008/2025/8a2d3841-b573-4713-a635-70c70f90c1e5/Acta%20Ple%2024032025.pdf"
-data: "2025"
+data: "2025-03-24"
 pdf: "https://media.seu-e.cat/acteca/1707730008/2025/8a2d3841-b573-4713-a635-70c70f90c1e5/Acta%20Ple%2024032025.pdf"
 pagines: 17
 paraules: 7737

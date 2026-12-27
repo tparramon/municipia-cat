@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2013/e6e8dd1b-791e-4f39-bed2-eed0e6e63f1d/PLE%20DE%2011-10-13.doc"
-data: "2011-10-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2013/e6e8dd1b-791e-4f39-bed2-eed0e6e63f1d/PLE%20DE%2011-10-13.doc"
 pagines: 1
 paraules: 4596

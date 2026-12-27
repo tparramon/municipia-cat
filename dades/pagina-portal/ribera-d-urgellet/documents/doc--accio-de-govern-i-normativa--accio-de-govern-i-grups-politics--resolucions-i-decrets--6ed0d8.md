@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 23/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+23+ADJUDICACIO+DEFINITIVA+14032022.pdf/63aa1734-1211-4735-a684-f24a420afce2"
-data: "2022"
+data: "2022-03-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+23+ADJUDICACIO+DEFINITIVA+14032022.pdf/63aa1734-1211-4735-a684-f24a420afce2"
 pagines: 2
 paraules: 537

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814450006/2016/4a341563-9ac7-49d0-a971-3ad0ea577b28/ACTA%20%20PLE%20ORDINARI%2026-09-2016%20anonimitzada.doc"
-data: "2016"
+data: "2016-09-26"
 pdf: "https://media.seu-e.cat/acteca/814450006/2016/4a341563-9ac7-49d0-a971-3ad0ea577b28/ACTA%20%20PLE%20ORDINARI%2026-09-2016%20anonimitzada.doc"
 pagines: 1
 paraules: 9342

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2018/f233f811-7188-473c-a489-50278c51bb0a/ACTA%20DEL%20PLE%202018-0006%20[Acta%20Ple%20ordinari%2012-07-18].pdf"
-data: "2012-07-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/830670005/2018/f233f811-7188-473c-a489-50278c51bb0a/ACTA%20DEL%20PLE%202018-0006%20[Acta%20Ple%20ordinari%2012-07-18].pdf"
 pagines: 30
 paraules: 11516

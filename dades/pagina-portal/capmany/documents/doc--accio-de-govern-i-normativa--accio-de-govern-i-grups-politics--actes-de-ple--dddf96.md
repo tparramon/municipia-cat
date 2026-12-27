@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2022/bba59055-cdf0-4090-b099-7bb84cf16337/ACTA_PLE%20ORDINARI%20JUNY%2006_2022%2029062022.pdf"
-data: "2022"
+data: "2022-06-29"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2022/bba59055-cdf0-4090-b099-7bb84cf16337/ACTA_PLE%20ORDINARI%20JUNY%2006_2022%2029062022.pdf"
 pagines: 23
 paraules: 12685

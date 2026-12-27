@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08269"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826900000/2019/7a05fb00-90fd-435c-a1e8-e23c4ff088bb/06%2015062019%20CONSTIT.%20OK%20FET.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/826900000/2019/7a05fb00-90fd-435c-a1e8-e23c4ff088bb/06%2015062019%20CONSTIT.%20OK%20FET.pdf"
 pagines: 11
 paraules: 4326

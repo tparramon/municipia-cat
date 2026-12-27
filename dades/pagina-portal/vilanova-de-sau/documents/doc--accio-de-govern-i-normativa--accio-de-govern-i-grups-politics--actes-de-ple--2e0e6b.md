@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2017/f9a37990-bb70-4c6a-b1cc-48a7d4b4125b/ACTA_PLE%20002%202017%20ORD_FEBRER%2006022017.pdf"
-data: "2017"
+data: "2017-02-06"
 pdf: "https://media.seu-e.cat/acteca/830360009/2017/f9a37990-bb70-4c6a-b1cc-48a7d4b4125b/ACTA_PLE%20002%202017%20ORD_FEBRER%2006022017.pdf"
 pagines: 17
 paraules: 7634

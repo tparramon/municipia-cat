@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17005"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1700590004/2011/81d81120-c0db-4598-aad0-841a7f766905/Acta%20de%20Ple%20ordinari%2001-12-2011.pdf"
-data: "2011"
+data: "2011-12-01"
 pdf: "https://media.seu-e.cat/acteca/1700590004/2011/81d81120-c0db-4598-aad0-841a7f766905/Acta%20de%20Ple%20ordinari%2001-12-2011.pdf"
 pagines: 8
 paraules: 2885

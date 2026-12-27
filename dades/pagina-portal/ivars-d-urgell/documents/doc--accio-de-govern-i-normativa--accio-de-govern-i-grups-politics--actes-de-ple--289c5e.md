@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25113"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511370005/2015/2e14aa6b-075e-4a31-96fd-ad6b07f8ff10/ACTA%20OK-%20Ple%2023-12-2015.pdf"
-data: "2015"
+data: "2015-12-23"
 pdf: "https://media.seu-e.cat/acteca/2511370005/2015/2e14aa6b-075e-4a31-96fd-ad6b07f8ff10/ACTA%20OK-%20Ple%2023-12-2015.pdf"
 pagines: 15
 paraules: 6676

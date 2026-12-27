@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Decret convocatòria Ple ordinari 25 de setembre del 2024"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2024/Decret_Convocatoria_Ple__Sessio_Ordinaria_del_dia_25-09-2024.pdf"
-data: "2024"
+data: "2024-09-25"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2024/Decret_Convocatoria_Ple__Sessio_Ordinaria_del_dia_25-09-2024.pdf"
 pagines: 2
 paraules: 734

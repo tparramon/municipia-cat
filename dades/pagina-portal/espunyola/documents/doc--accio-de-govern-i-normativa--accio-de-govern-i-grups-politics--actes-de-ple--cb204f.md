@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2023/8066bc6a-2231-41b8-a2dd-7fe897c31eb7/ACTA_PLE_2023_1_PLE%20ORDINARI%20DE%2028%20DE%20FEBRER_06062023.PDF"
-data: "2023"
+data: "2023-06-06"
 pdf: "https://media.seu-e.cat/acteca/807870005/2023/8066bc6a-2231-41b8-a2dd-7fe897c31eb7/ACTA_PLE_2023_1_PLE%20ORDINARI%20DE%2028%20DE%20FEBRER_06062023.PDF"
 pagines: 21
 paraules: 8514

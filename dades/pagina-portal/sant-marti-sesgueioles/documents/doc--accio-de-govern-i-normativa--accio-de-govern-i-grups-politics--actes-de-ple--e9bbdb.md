@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2022/8ff5112b-a2a7-4ba9-b205-3a5eb2cf4f40/Acta%20Ple%20extraordinari%2021-12-2022.pdf"
-data: "2022"
+data: "2022-12-21"
 pdf: "https://media.seu-e.cat/acteca/822860009/2022/8ff5112b-a2a7-4ba9-b205-3a5eb2cf4f40/Acta%20Ple%20extraordinari%2021-12-2022.pdf"
 pagines: 7
 paraules: 2586

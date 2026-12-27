@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 129/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+129+MONICA+SANCHEZ+04102021.pdf/e7713804-8dee-495f-9646-6efd2fae409c"
-data: "2021"
+data: "2021-10-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+129+MONICA+SANCHEZ+04102021.pdf/e7713804-8dee-495f-9646-6efd2fae409c"
 pagines: 2
 paraules: 566

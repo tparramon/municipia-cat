@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2019/a5a7956d-dff2-41a5-8158-9f26ce0d24aa/2%20-ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2002-04-2019.pdf"
-data: "2019"
+data: "2019-04-02"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2019/a5a7956d-dff2-41a5-8158-9f26ce0d24aa/2%20-ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2002-04-2019.pdf"
 pagines: 6
 paraules: 1427

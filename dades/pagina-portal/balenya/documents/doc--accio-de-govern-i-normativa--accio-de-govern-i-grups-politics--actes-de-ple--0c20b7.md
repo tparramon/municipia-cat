@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801740003/2018/10b578cc-7258-412f-b778-3e512200dd68/ACTA%20PLE%2024042018.pdf"
-data: "2018"
+data: "2018-04-24"
 pdf: "https://media.seu-e.cat/acteca/801740003/2018/10b578cc-7258-412f-b778-3e512200dd68/ACTA%20PLE%2024042018.pdf"
 pagines: 17
 paraules: 1189

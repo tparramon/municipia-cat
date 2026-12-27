@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "Acta del Ple de 27 de maig de 2025 - Ordinari"
 url: "https://www.lagranada.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_NUM_3_DEL_27-5-2025.pdf"
-data: "2025"
+data: "2025-05-27"
 pdf: "https://www.lagranada.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_NUM_3_DEL_27-5-2025.pdf"
 pagines: 18
 paraules: 8120

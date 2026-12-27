@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2015/ddc27572-1730-4a1b-b21c-026a7f44107a/Acta%20extrao.constituci%f3%2013-06-15.pdf"
-data: "2013-06-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2015/ddc27572-1730-4a1b-b21c-026a7f44107a/Acta%20extrao.constituci%f3%2013-06-15.pdf"
 pagines: 2
 paraules: 1038

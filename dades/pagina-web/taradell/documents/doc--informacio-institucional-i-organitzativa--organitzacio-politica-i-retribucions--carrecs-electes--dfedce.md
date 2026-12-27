@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08278"
 titol: "Acta del Ple municipal de l'1 de juny de 2016"
 url: "https://www.taradell.cat/documents/ple-06-2016-06-01.pdf"
-data: "2016"
+data: "2016-06-01"
 pdf: "https://www.taradell.cat/documents/ple-06-2016-06-01.pdf"
 pagines: 18
 paraules: 7908

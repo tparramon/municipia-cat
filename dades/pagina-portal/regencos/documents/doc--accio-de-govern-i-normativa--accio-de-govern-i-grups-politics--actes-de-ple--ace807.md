@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714470005/2010/5b91bad1-febc-41e6-9c7d-7fc28a3ee5dc/PO%2028-09-2010.docx"
-data: "2010"
+data: "2010-09-28"
 pdf: "https://media.seu-e.cat/acteca/1714470005/2010/5b91bad1-febc-41e6-9c7d-7fc28a3ee5dc/PO%2028-09-2010.docx"
 pagines: 1
 paraules: 3845

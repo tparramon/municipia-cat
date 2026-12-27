@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 85/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+85+PAGAMENTS+JUNY+web+21062022.pdf/99331197-1d28-41fa-aac0-5f1ee94637df"
-data: "2022"
+data: "2022-06-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+85+PAGAMENTS+JUNY+web+21062022.pdf/99331197-1d28-41fa-aac0-5f1ee94637df"
 pagines: 1
 paraules: 135

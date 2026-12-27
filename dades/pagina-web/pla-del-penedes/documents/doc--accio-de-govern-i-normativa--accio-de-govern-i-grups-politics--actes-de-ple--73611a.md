@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Extraordinari del 21 de gener del 2021​​​​​​​"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_EXTRAORDINARI_21-01-2021.pdf"
-data: "2021"
+data: "2021-01-21"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_EXTRAORDINARI_21-01-2021.pdf"
 pagines: 5
 paraules: 1071

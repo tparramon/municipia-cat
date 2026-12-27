@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2017/cc144de7-c0f0-4d02-8eba-29e2d6930ea4/ACTA_PLE%20004%202017%20ORD_ABRIL%2003042017.pdf"
-data: "2017"
+data: "2017-04-03"
 pdf: "https://media.seu-e.cat/acteca/830360009/2017/cc144de7-c0f0-4d02-8eba-29e2d6930ea4/ACTA_PLE%20004%202017%20ORD_ABRIL%2003042017.pdf"
 pagines: 7
 paraules: 2797

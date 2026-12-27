@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2013/1cc2ac5a-06bf-4214-984c-a8ec068cc1f4/C-ACTA%20EXTRAORDIN%c0RIA%2020-12-2013.doc"
-data: "2013"
+data: "2013-12-20"
 pdf: "https://media.seu-e.cat/acteca/822330008/2013/1cc2ac5a-06bf-4214-984c-a8ec068cc1f4/C-ACTA%20EXTRAORDIN%c0RIA%2020-12-2013.doc"
 pagines: 1
 paraules: 228

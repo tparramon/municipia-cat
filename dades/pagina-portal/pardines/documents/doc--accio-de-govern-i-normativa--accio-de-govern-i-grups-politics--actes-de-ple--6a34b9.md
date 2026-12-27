@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712540003/2017/32a8f37e-7d76-46f3-80b6-344d9babe027/Acta%202%20Ple%2004-04-2017%20Pardines-signat.pdf"
-data: "2017"
+data: "2017-04-04"
 pdf: "https://media.seu-e.cat/acteca/1712540003/2017/32a8f37e-7d76-46f3-80b6-344d9babe027/Acta%202%20Ple%2004-04-2017%20Pardines-signat.pdf"
 pagines: 10
 paraules: 4790

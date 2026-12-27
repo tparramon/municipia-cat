@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2011/833dee00-032e-4431-8c79-8e7544fe7409/ACTA%20PLE%2024-02-11%20SEGONA%20PART.pdf"
-data: "2024-02-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/814830008/2011/833dee00-032e-4431-8c79-8e7544fe7409/ACTA%20PLE%2024-02-11%20SEGONA%20PART.pdf"
 pagines: 40
 paraules: 11637

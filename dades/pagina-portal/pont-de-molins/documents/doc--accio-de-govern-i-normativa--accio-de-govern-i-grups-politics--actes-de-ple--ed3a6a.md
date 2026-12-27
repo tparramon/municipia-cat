@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2011/df611e26-9d9c-41d5-83c9-2b94f19b893e/Acta%2019-09-2011.doc"
-data: "2011"
+data: "2011-09-19"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2011/df611e26-9d9c-41d5-83c9-2b94f19b893e/Acta%2019-09-2011.doc"
 pagines: 1
 paraules: 5397

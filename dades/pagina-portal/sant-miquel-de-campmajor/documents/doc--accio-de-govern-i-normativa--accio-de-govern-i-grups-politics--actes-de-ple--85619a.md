@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2010/96805f35-2efb-47b6-a0e0-d2d5165639a4/Acta%20del%20Ple%2029-09-2010.doc"
-data: "2010"
+data: "2010-09-29"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2010/96805f35-2efb-47b6-a0e0-d2d5165639a4/Acta%20del%20Ple%2029-09-2010.doc"
 pagines: 1
 paraules: 1377

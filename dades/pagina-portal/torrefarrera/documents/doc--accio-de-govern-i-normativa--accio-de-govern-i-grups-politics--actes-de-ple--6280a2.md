@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2020/884df4a7-3b46-45d3-adfc-3a9d93db6038/ACTA%20DEL%20PLE%202020-0002%20[ACTA%20PLE%20EXTRAORDINARI%2029-7-2020].pdf"
-data: "2020"
+data: "2020-07-29"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2020/884df4a7-3b46-45d3-adfc-3a9d93db6038/ACTA%20DEL%20PLE%202020-0002%20[ACTA%20PLE%20EXTRAORDINARI%2029-7-2020].pdf"
 pagines: 31
 paraules: 12350

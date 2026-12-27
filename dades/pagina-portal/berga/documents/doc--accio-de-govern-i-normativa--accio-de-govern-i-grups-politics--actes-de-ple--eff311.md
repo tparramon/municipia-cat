@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2026/7a79b1fd-27e9-4879-a4a4-7afb85af9ff0/ACTA%20PL-2026-12%20de%2001-10-26%20ANON.pdf"
-data: "2001-10-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/802290004/2026/7a79b1fd-27e9-4879-a4a4-7afb85af9ff0/ACTA%20PL-2026-12%20de%2001-10-26%20ANON.pdf"
 pagines: 91
 paraules: 39527

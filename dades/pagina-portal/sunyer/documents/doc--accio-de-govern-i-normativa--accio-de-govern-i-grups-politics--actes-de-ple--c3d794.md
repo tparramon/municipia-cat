@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2015/94160abf-477a-4e95-b273-d8b9c1319ed3/PLE%20extra.%2004-12-15.pdf"
-data: "2004-12-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2015/94160abf-477a-4e95-b273-d8b9c1319ed3/PLE%20extra.%2004-12-15.pdf"
 pagines: 2
 paraules: 859

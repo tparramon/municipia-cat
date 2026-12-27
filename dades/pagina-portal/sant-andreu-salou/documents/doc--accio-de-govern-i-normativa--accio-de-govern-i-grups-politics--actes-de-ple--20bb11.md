@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2021/e9d759d3-43e2-4a99-9e3c-9999fddb7739/acta%20ple%20ordinari%2027012021.pdf"
-data: "2021"
+data: "2021-01-27"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2021/e9d759d3-43e2-4a99-9e3c-9999fddb7739/acta%20ple%20ordinari%2027012021.pdf"
 pagines: 22
 paraules: 8852

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 09. ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 22 DE SETEMBRE DE 2021"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/0A9.-Sessio-2021-09-22-Ordinaria-de-Ple-Municipal-del-22-de-setembre-de-20210A.pdf"
-data: "2021"
+data: "2021-09-22"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/0A9.-Sessio-2021-09-22-Ordinaria-de-Ple-Municipal-del-22-de-setembre-de-20210A.pdf"
 pagines: 11
 paraules: 4327

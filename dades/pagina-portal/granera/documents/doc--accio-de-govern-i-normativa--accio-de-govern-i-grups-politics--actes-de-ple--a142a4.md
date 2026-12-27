@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08095"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809580001/2020/9c69fe2d-117a-452f-947d-b2063a037a85/PLE%20SESSI%d3%20ORDIN%c0RIA%2003062020.pdf"
-data: "2020"
+data: "2020-06-03"
 pdf: "https://media.seu-e.cat/acteca/809580001/2020/9c69fe2d-117a-452f-947d-b2063a037a85/PLE%20SESSI%d3%20ORDIN%c0RIA%2003062020.pdf"
 pagines: 12
 paraules: 747

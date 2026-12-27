@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2021/5d8e9a00-9550-47c4-b1ce-3c1373b42f48/ACTA%20PLE%20DE%2024112021.pdf"
-data: "2021"
+data: "2021-11-24"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2021/5d8e9a00-9550-47c4-b1ce-3c1373b42f48/ACTA%20PLE%20DE%2024112021.pdf"
 pagines: 60
 paraules: 27859

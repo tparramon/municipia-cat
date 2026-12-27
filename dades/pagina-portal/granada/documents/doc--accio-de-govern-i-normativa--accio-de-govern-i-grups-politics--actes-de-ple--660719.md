@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2025/e8aa8465-589a-4b03-a793-d20939698f04/ACTA%20PLE%20EXTRAORDINARI%20NUM%204%20DEL%208-7-2025.pdf"
-data: "2025"
+data: "2025-07-08"
 pdf: "https://media.seu-e.cat/acteca/809450006/2025/e8aa8465-589a-4b03-a793-d20939698f04/ACTA%20PLE%20EXTRAORDINARI%20NUM%204%20DEL%208-7-2025.pdf"
 pagines: 7
 paraules: 3075

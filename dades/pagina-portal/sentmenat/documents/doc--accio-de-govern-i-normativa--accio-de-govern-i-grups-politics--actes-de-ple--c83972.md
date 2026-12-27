@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2012/6740309d-2ecc-4911-ba37-9084bfbc406d/ACTA%20PLE%2023-02-12.pdf"
-data: "2023-02-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/826710007/2012/6740309d-2ecc-4911-ba37-9084bfbc406d/ACTA%20PLE%2023-02-12.pdf"
 pagines: 25
 paraules: 12846

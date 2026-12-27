@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2018/946f9504-1ac7-4773-8d12-04e33213c209/ACTA_PLE%20SETEMBRE%2009_2018%2001102018.pdf"
-data: "2018"
+data: "2018-10-01"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2018/946f9504-1ac7-4773-8d12-04e33213c209/ACTA_PLE%20SETEMBRE%2009_2018%2001102018.pdf"
 pagines: 11
 paraules: 713

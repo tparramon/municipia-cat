@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2025/914b5760-34c4-4c34-9240-2bc0e20a1e03/ESBORRANY%20NO%20APROVAT%20ACTA%20PLE%20EXT.%2004-11-2025.pdf"
-data: "2025"
+data: "2025-11-04"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2025/914b5760-34c4-4c34-9240-2bc0e20a1e03/ESBORRANY%20NO%20APROVAT%20ACTA%20PLE%20EXT.%2004-11-2025.pdf"
 pagines: 173
 paraules: 76352

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2019/81299f8d-2699-4ab0-8bcc-f129f528b92b/ACTA%2010_2019_16-10-2019%20acta%20extraordin%e0ria%20urgent.pdf"
-data: "2019"
+data: "2019-10-16"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2019/81299f8d-2699-4ab0-8bcc-f129f528b92b/ACTA%2010_2019_16-10-2019%20acta%20extraordin%e0ria%20urgent.pdf"
 pagines: 5
 paraules: 2461

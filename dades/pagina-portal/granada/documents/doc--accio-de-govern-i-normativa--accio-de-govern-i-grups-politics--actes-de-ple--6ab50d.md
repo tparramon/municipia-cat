@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2023/ebad3f87-ea11-418d-8af9-73584d46ec4c/ACTA%20PLE%20NUM%202%20DEL%2026-4-2023.pdf"
-data: "2023"
+data: "2023-04-26"
 pdf: "https://media.seu-e.cat/acteca/809450006/2023/ebad3f87-ea11-418d-8af9-73584d46ec4c/ACTA%20PLE%20NUM%202%20DEL%2026-4-2023.pdf"
 pagines: 13
 paraules: 665

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 8 d'abril de 2014"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2014/2014-04-08_0.pdf"
-data: "2014"
+data: "2014-04-08"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2014/2014-04-08_0.pdf"
 pagines: 3
 paraules: 1511

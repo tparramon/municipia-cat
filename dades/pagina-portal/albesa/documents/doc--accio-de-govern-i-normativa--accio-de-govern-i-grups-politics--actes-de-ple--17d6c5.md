@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2017/0409d7bf-1d31-4ba7-b4fd-2d9f44002f34/04%20ACTA%20ORDINARIA%2010-07-17.pdf"
-data: "2010-07-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2017/0409d7bf-1d31-4ba7-b4fd-2d9f44002f34/04%20ACTA%20ORDINARIA%2010-07-17.pdf"
 pagines: 17
 paraules: 7419

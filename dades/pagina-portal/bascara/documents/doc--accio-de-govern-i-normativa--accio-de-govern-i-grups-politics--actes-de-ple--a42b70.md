@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2013/21b67cb7-aabc-4688-8936-5d030e16e7cd/ACTA%20PLE%20ORDINARI%2019-04-13.doc"
-data: "2019-04-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2013/21b67cb7-aabc-4688-8936-5d030e16e7cd/ACTA%20PLE%20ORDINARI%2019-04-13.doc"
 pagines: 1
 paraules: 3289

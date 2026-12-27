@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307700000/2017/87fae4bb-87da-40fe-93c5-7345781ca561/ACTA%2017022006.pdf"
-data: "2017"
+data: "2006-02-17"
 pdf: "https://media.seu-e.cat/acteca/4307700000/2017/87fae4bb-87da-40fe-93c5-7345781ca561/ACTA%2017022006.pdf"
 pagines: 5
 paraules: 1756

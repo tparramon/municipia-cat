@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2014/3d79acf6-c495-4078-baac-68ca3a10be5c/Ple%2014%202014-12-23.pdf"
-data: "2014"
+data: "2014-12-23"
 pdf: "https://media.seu-e.cat/acteca/827850006/2014/3d79acf6-c495-4078-baac-68ca3a10be5c/Ple%2014%202014-12-23.pdf"
 pagines: 20
 paraules: 7264

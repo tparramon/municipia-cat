@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 75/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+75+APROVA+PROJEC+REPARCEL%C2%B7LACIO+10062022.pdf/9a674626-4cc9-4cf7-9dff-d37cb59a9e3f"
-data: "2022"
+data: "2022-06-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+75+APROVA+PROJEC+REPARCEL%C2%B7LACIO+10062022.pdf/9a674626-4cc9-4cf7-9dff-d37cb59a9e3f"
 pagines: 1
 paraules: 277

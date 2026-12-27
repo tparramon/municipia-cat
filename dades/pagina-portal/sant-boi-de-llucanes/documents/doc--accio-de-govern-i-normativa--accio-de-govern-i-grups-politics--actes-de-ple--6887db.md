@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2011/2789435d-5887-42fe-a95e-423430919a38/ACTA%20PLE%20ORDINARI%2025-10-2011.doc"
-data: "2011"
+data: "2011-10-25"
 pdf: "https://media.seu-e.cat/acteca/820160009/2011/2789435d-5887-42fe-a95e-423430919a38/ACTA%20PLE%20ORDINARI%2025-10-2011.doc"
 pagines: 1
 paraules: 6886

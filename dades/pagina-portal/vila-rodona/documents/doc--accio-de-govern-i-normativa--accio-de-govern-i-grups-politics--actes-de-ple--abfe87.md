@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2012/05e48287-5bf4-4a97-a48f-fd1f80a07dbb/ACTA%2007-05-12.pdf"
-data: "2007-05-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2012/05e48287-5bf4-4a97-a48f-fd1f80a07dbb/ACTA%2007-05-12.pdf"
 pagines: 28
 paraules: 8120

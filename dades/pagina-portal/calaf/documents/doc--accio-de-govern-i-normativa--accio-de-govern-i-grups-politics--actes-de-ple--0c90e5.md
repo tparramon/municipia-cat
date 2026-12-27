@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2017/340ed207-1f19-4c0f-8267-e3e2426aaa00/11.%20Acta%20PO%2022-11-17.docx"
-data: "2022-11-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/803120002/2017/340ed207-1f19-4c0f-8267-e3e2426aaa00/11.%20Acta%20PO%2022-11-17.docx"
 pagines: 1
 paraules: 3270

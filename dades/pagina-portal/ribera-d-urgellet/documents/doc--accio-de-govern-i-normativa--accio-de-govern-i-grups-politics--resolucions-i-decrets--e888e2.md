@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 69/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+69+RAMADERIA+MARQUET+04062021.pdf/687fb88b-63e0-4161-98d7-50c1727a93e2"
-data: "2021"
+data: "2021-06-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+69+RAMADERIA+MARQUET+04062021.pdf/687fb88b-63e0-4161-98d7-50c1727a93e2"
 pagines: 1
 paraules: 259

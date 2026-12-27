@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824180001/2019/68f4ec16-a29d-494e-94db-eba7a84c8535/ACTA_PLE%2010-2019%20ORDINARI%2009122019.pdf"
-data: "2019"
+data: "2019-12-09"
 pdf: "https://media.seu-e.cat/acteca/824180001/2019/68f4ec16-a29d-494e-94db-eba7a84c8535/ACTA_PLE%2010-2019%20ORDINARI%2009122019.pdf"
 pagines: 3
 paraules: 201

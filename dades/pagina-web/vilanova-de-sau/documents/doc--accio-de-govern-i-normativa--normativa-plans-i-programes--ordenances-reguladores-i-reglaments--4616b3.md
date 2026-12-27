@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08303"
 titol: "Relació de proveïdors 2017"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/documents_oficials/proveidors/estadis_llistat_factures_2017_08022018.pdf"
-data: "2017"
+data: "2018-02-08"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/documents_oficials/proveidors/estadis_llistat_factures_2017_08022018.pdf"
 pagines: 13
 paraules: 14182

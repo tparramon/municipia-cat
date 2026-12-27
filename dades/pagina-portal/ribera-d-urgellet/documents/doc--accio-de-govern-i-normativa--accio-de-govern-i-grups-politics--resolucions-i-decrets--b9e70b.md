@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 155/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+155+LEGALITZA+PLANTA+BAIXA+CLARA+CAMPI+24112026.pdf/f05f098d-132f-4f73-8f0f-72341e6efe6c"
-data: "2026"
+data: "2026-11-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+155+LEGALITZA+PLANTA+BAIXA+CLARA+CAMPI+24112026.pdf/f05f098d-132f-4f73-8f0f-72341e6efe6c"
 pagines: 8
 paraules: 2969

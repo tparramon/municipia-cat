@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2024/afbcb559-a3a7-4250-a4c1-305081a53ee8/ACTA%20PLE%20EX.%2007-03-2024.pdf"
-data: "2024"
+data: "2024-03-07"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2024/afbcb559-a3a7-4250-a4c1-305081a53ee8/ACTA%20PLE%20EX.%2007-03-2024.pdf"
 pagines: 8
 paraules: 3607

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502200000/2010/1054edab-b353-44c4-b3d5-5109cd55fdcb/ACTA%20sessi%f3%20Ple%2013-09-2010.doc"
-data: "2010"
+data: "2010-09-13"
 pdf: "https://media.seu-e.cat/acteca/2502200000/2010/1054edab-b353-44c4-b3d5-5109cd55fdcb/ACTA%20sessi%f3%20Ple%2013-09-2010.doc"
 pagines: 1
 paraules: 538

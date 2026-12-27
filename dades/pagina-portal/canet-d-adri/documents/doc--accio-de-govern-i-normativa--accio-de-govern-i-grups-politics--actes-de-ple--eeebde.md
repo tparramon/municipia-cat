@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704050006/2012/f01a0aee-b9e2-43a9-a033-c7647467bef8/ACTA%2017122012.pdf"
-data: "2012"
+data: "2012-12-17"
 pdf: "https://media.seu-e.cat/acteca/1704050006/2012/f01a0aee-b9e2-43a9-a033-c7647467bef8/ACTA%2017122012.pdf"
 pagines: 7
 paraules: 2450

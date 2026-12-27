@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2012/37f71eb8-8486-4028-ba27-865d7efcde88/Ple%2027112012.pdf"
-data: "2012"
+data: "2012-11-27"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2012/37f71eb8-8486-4028-ba27-865d7efcde88/Ple%2027112012.pdf"
 pagines: 21
 paraules: 8338

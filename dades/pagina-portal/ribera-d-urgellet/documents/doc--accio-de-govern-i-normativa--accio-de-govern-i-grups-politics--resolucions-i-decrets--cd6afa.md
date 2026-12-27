@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 135/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+135+ASSABENTAT+ANGELA+VILARRUBLA+27102021.pdf/3089da30-d13f-411c-b042-696e579a1fbe"
-data: "2021"
+data: "2021-10-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+135+ASSABENTAT+ANGELA+VILARRUBLA+27102021.pdf/3089da30-d13f-411c-b042-696e579a1fbe"
 pagines: 2
 paraules: 403

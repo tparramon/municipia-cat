@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-2: 30 de gener de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-01-30.pdf/0c6aaf79-36d1-4749-929f-f688c9b2d63e"
-data: "2026"
+data: "2026-01-30"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-01-30.pdf/0c6aaf79-36d1-4749-929f-f688c9b2d63e"
 pagines: 1
 paraules: 347

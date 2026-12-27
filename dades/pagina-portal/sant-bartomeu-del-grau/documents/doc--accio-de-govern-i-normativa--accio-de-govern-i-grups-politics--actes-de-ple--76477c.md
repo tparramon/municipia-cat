@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2015/510c0fc2-cf58-430e-a32a-1cfeec2883c7/2-ACTA%2025-02-15.pdf"
-data: "2025-02-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/819950006/2015/510c0fc2-cf58-430e-a32a-1cfeec2883c7/2-ACTA%2025-02-15.pdf"
 pagines: 10
 paraules: 3599

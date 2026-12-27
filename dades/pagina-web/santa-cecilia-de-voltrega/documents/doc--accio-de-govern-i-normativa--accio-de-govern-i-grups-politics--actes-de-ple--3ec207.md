@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Acta del Ple del dia 30 de gener de 2024"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2024/1_2024_30012024/ACTA_PLE_1_2024_ORDINARI_30012024.pdf"
-data: "2024"
+data: "2024-01-30"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2024/1_2024_30012024/ACTA_PLE_1_2024_ORDINARI_30012024.pdf"
 pagines: 5
 paraules: 1992

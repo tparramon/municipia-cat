@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2026/2c991b99-8b60-472a-8876-bb70a5052505/ActaPleMar%e709032026.pdf"
-data: "2026"
+data: "2026-03-09"
 pdf: "https://media.seu-e.cat/acteca/830360009/2026/2c991b99-8b60-472a-8876-bb70a5052505/ActaPleMar%e709032026.pdf"
 pagines: 2
 paraules: 517

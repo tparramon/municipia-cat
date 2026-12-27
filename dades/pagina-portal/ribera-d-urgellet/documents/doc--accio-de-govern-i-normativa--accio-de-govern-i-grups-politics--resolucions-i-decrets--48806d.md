@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 63/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+63+BASES+PEO+BRIGADA+10042024.pdf/43edf5d0-2b40-447d-8c9b-e19a1ec39b78"
-data: "2024"
+data: "2024-04-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+63+BASES+PEO+BRIGADA+10042024.pdf/43edf5d0-2b40-447d-8c9b-e19a1ec39b78"
 pagines: 18
 paraules: 4844

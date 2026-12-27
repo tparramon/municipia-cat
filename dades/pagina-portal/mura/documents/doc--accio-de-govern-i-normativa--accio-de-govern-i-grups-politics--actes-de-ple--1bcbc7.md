@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813980001/2021/8e43cec3-2b8f-4b73-92e5-de6df7a3e745/ACTA_PLE_29032021.PDF"
-data: "2021"
+data: "2021-03-29"
 pdf: "https://media.seu-e.cat/acteca/813980001/2021/8e43cec3-2b8f-4b73-92e5-de6df7a3e745/ACTA_PLE_29032021.PDF"
 pagines: 74
 paraules: 26934

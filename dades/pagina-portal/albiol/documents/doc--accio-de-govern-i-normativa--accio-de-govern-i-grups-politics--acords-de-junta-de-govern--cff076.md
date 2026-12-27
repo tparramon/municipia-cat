@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "43003"
 titol: "Acta_Junta_Govern_15-04-2026"
 url: "https://seu-e.cat/documents/1238226/5509627/Acta_Junta_Govern_15-04-2026.pdf/4a06f2ce-c6c7-4025-8b9c-b2976047e842"
-data: "2026"
+data: "2026-04-15"
 pdf: "https://seu-e.cat/documents/1238226/5509627/Acta_Junta_Govern_15-04-2026.pdf/4a06f2ce-c6c7-4025-8b9c-b2976047e842"
 pagines: 7
 paraules: 2318

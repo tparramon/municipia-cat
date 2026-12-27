@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2017/2ce8955f-6ee2-4f5b-a5b0-8c94a9173703/ACTA_PLE%20008%202017%20ORD_OCTUBRE%2016102017.pdf"
-data: "2017"
+data: "2017-10-16"
 pdf: "https://media.seu-e.cat/acteca/830360009/2017/2ce8955f-6ee2-4f5b-a5b0-8c94a9173703/ACTA_PLE%20008%202017%20ORD_OCTUBRE%2016102017.pdf"
 pagines: 6
 paraules: 2488

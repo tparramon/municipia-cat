@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2025/3f20bb50-c460-4068-a995-de8065d5a87c/05_2025_ACTA_PLE_ORDINARI_27062025.pdf"
-data: "2025"
+data: "2025-06-27"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2025/3f20bb50-c460-4068-a995-de8065d5a87c/05_2025_ACTA_PLE_ORDINARI_27062025.pdf"
 pagines: 75
 paraules: 32061

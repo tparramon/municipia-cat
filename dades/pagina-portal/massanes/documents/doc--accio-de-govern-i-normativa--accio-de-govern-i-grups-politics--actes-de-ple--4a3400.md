@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710190004/2019/518c136d-d4b7-4953-8db7-130f45444ad4/tmp5193022278975703222ACTA_SESSI__25072019.docx"
-data: "2019"
+data: "2019-07-25"
 pdf: "https://media.seu-e.cat/acteca/1710190004/2019/518c136d-d4b7-4953-8db7-130f45444ad4/tmp5193022278975703222ACTA_SESSI__25072019.docx"
 pagines: 1
 paraules: 12815

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 50/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+50+LLIC+OBRES+JOSEP+GALABERT+15042021.pdf/03f10c48-01d2-40e9-b490-a71234237f3e"
-data: "2021"
+data: "2021-04-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+50+LLIC+OBRES+JOSEP+GALABERT+15042021.pdf/03f10c48-01d2-40e9-b490-a71234237f3e"
 pagines: 2
 paraules: 572

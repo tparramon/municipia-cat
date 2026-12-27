@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2013/58615ce5-422f-43d5-b6eb-ca934b050d66/10.-ACTA%20DE%20SESSIO%20ORDINARIA%20DEL%20PLE%207-10-2013%20INTERVENCIONS.docx"
-data: "2013"
+data: "2013-10-07"
 pdf: "https://media.seu-e.cat/acteca/803700000/2013/58615ce5-422f-43d5-b6eb-ca934b050d66/10.-ACTA%20DE%20SESSIO%20ORDINARIA%20DEL%20PLE%207-10-2013%20INTERVENCIONS.docx"
 pagines: 1
 paraules: 10360

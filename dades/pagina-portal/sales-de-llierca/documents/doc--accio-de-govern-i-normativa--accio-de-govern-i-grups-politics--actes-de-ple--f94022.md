@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2019/9513d293-8d15-469f-96ee-82bb875affd2/ACTA%20PLE%2024092019%20SIGNADA.doc"
-data: "2019"
+data: "2019-09-24"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2019/9513d293-8d15-469f-96ee-82bb875affd2/ACTA%20PLE%2024092019%20SIGNADA.doc"
 pagines: 1
 paraules: 2221

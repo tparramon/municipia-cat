@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2018/cb275f75-62f5-48e1-93be-2bb65383508a/ACTA%20PLE%202018-11-29.pdf"
-data: "2018"
+data: "2018-11-29"
 pdf: "https://media.seu-e.cat/acteca/826710007/2018/cb275f75-62f5-48e1-93be-2bb65383508a/ACTA%20PLE%202018-11-29.pdf"
 pagines: 31
 paraules: 13158

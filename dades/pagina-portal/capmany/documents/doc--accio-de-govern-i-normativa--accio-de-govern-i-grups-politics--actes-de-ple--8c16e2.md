@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2024/9f41dc5b-a531-4100-88c5-a11f4c3103c1/ACTA_PLE%20ORDINARI_OCTUBRE%2010_2024%2031102024.pdf"
-data: "2024"
+data: "2024-10-31"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2024/9f41dc5b-a531-4100-88c5-a11f4c3103c1/ACTA_PLE%20ORDINARI_OCTUBRE%2010_2024%2031102024.pdf"
 pagines: 24
 paraules: 12832

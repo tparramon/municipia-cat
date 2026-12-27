@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716680001/2021/0c28193a-f2c2-4f40-8855-13a6c2013395/ACTA%20PLE%20ORDINARI%2016122021.pdf"
-data: "2021"
+data: "2021-12-16"
 pdf: "https://media.seu-e.cat/acteca/1716680001/2021/0c28193a-f2c2-4f40-8855-13a6c2013395/ACTA%20PLE%20ORDINARI%2016122021.pdf"
 pagines: 9
 paraules: 4673

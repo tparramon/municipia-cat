@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2011/cd863b79-5fdd-411c-8e78-4563c4ac6f15/02.%20Acta%20Ple%20extraordinari%20urgent%2023-02-11.pdf"
-data: "2023-02-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2011/cd863b79-5fdd-411c-8e78-4563c4ac6f15/02.%20Acta%20Ple%20extraordinari%20urgent%2023-02-11.pdf"
 pagines: 7
 paraules: 3376

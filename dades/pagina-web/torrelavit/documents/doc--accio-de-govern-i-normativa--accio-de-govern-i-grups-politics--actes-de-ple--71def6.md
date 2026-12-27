@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08287"
 titol: "Acta del ple del 17 de juny de 2023"
 url: "https://www.torrelavit.cat/media/repository/plens_municipals/2023/05-_Acta_PLE_17-06-2023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://www.torrelavit.cat/media/repository/plens_municipals/2023/05-_Acta_PLE_17-06-2023.pdf"
 pagines: 10
 paraules: 5177

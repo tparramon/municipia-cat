@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500450006/2015/3f7add83-3d44-40cd-bb1e-70d76091274a/02%20acta%2022-05-2015.pdf"
-data: "2015"
+data: "2015-05-22"
 pdf: "https://media.seu-e.cat/acteca/2500450006/2015/3f7add83-3d44-40cd-bb1e-70d76091274a/02%20acta%2022-05-2015.pdf"
 pagines: 30
 paraules: 4682

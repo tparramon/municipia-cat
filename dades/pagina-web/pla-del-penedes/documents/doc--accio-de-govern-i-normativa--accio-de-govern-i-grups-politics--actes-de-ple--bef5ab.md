@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Ordinari del 18 de juny del 2020"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE__ORDINARI_18-06-2020.pdf"
-data: "2020"
+data: "2020-06-18"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE__ORDINARI_18-06-2020.pdf"
 pagines: 56
 paraules: 26110

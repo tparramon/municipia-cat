@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Acta de la Sessió Ordinaria (5 de desembre de 2022) (PDF)"
 url: "https://docs.hoobaweb.com/2063/acta-ple-ordinari-5-12-2022.pdf"
-data: "2022"
+data: "2022-12-05"
 pdf: "https://docs.hoobaweb.com/2063/acta-ple-ordinari-5-12-2022.pdf"
 pagines: 12
 paraules: 5127

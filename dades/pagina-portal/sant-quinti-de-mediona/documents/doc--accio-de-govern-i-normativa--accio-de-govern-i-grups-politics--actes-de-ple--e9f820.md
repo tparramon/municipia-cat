@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08236"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823620002/2025/3e7a8e7d-0c7c-40aa-8451-6768a8a87633/9%20ACTA%20PLE%20EXTRA%2015-10-25.pdf"
-data: "2015-10-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/823620002/2025/3e7a8e7d-0c7c-40aa-8451-6768a8a87633/9%20ACTA%20PLE%20EXTRA%2015-10-25.pdf"
 pagines: 23
 paraules: 10408

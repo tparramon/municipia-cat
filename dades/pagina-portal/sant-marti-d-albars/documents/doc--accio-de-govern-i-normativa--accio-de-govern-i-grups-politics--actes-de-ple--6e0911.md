@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822510007/2019/e7a0e111-e6ce-42ec-b85b-61b361386e44/ACTA_PLE%2012-2019%20ORDINARI%2011122019.pdf"
-data: "2019"
+data: "2019-12-11"
 pdf: "https://media.seu-e.cat/acteca/822510007/2019/e7a0e111-e6ce-42ec-b85b-61b361386e44/ACTA_PLE%2012-2019%20ORDINARI%2011122019.pdf"
 pagines: 4
 paraules: 268

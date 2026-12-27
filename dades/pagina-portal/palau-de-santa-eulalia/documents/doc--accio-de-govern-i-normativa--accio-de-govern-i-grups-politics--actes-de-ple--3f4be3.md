@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711940003/2021/6c4cbb94-c156-4e06-8aca-5685f77ae341/ACTA_DE_PLE_EXTRA_19102021.pdf"
-data: "2021"
+data: "2021-10-19"
 pdf: "https://media.seu-e.cat/acteca/1711940003/2021/6c4cbb94-c156-4e06-8aca-5685f77ae341/ACTA_DE_PLE_EXTRA_19102021.pdf"
 pagines: 44
 paraules: 13348

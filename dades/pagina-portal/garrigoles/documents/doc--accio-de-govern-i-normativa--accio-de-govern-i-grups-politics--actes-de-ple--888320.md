@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707670005/2017/27e2cf35-fd68-4f55-b230-cd846cf16f46/Acta%20Ple%2024-05-2017.pdf"
-data: "2017"
+data: "2017-05-24"
 pdf: "https://media.seu-e.cat/acteca/1707670005/2017/27e2cf35-fd68-4f55-b230-cd846cf16f46/Acta%20Ple%2024-05-2017.pdf"
 pagines: 3
 paraules: 1296

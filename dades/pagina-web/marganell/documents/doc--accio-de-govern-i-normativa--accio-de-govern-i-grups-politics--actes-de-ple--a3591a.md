@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "Acta del Ple municipal del 24 de març de 2022 - Ordinària"
 url: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA_NuM._3__PLEL24032022.pdf"
-data: "2022"
+data: "2022-03-24"
 pdf: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA_NuM._3__PLEL24032022.pdf"
 pagines: 39
 paraules: 18611

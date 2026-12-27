@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2015/9dca6c1a-5fd2-4b20-9a47-7c1226272556/Ple%2011%202015-07-30.pdf"
-data: "2015"
+data: "2015-07-30"
 pdf: "https://media.seu-e.cat/acteca/827850006/2015/9dca6c1a-5fd2-4b20-9a47-7c1226272556/Ple%2011%202015-07-30.pdf"
 pagines: 5
 paraules: 1704

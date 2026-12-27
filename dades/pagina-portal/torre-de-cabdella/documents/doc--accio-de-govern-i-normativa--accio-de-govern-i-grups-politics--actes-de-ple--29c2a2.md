@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2023/e061d78c-0343-4603-82d7-a6a74e0d807b/20230629_ACTA_PLE_27-06-2023.pdf"
-data: "2023"
+data: "2023-06-27"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2023/e061d78c-0343-4603-82d7-a6a74e0d807b/20230629_ACTA_PLE_27-06-2023.pdf"
 pagines: 4
 paraules: 641

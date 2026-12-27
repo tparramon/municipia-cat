@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704050006/2024/288b7d40-063b-428b-9d85-b5661d2559c5/Acta%20ple%20sessi%f3%20ordin%e0ria%2005-12-2024.pdf"
-data: "2024"
+data: "2024-12-05"
 pdf: "https://media.seu-e.cat/acteca/1704050006/2024/288b7d40-063b-428b-9d85-b5661d2559c5/Acta%20ple%20sessi%f3%20ordin%e0ria%2005-12-2024.pdf"
 pagines: 23
 paraules: 10075

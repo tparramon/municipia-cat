@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2013/2003a4bd-e9e2-4856-950b-0c210a218c03/acta%20extraordinaria%2029-1-2013.pdf"
-data: "2013"
+data: "2013-01-29"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2013/2003a4bd-e9e2-4856-950b-0c210a218c03/acta%20extraordinaria%2029-1-2013.pdf"
 pagines: 16
 paraules: 5411

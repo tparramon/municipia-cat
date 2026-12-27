@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2018/28e28ca8-be7a-471b-ac8a-16c03bcd0698/acta%2014-5-2018.pdf"
-data: "2018"
+data: "2018-05-14"
 pdf: "https://media.seu-e.cat/acteca/813790004/2018/28e28ca8-be7a-471b-ac8a-16c03bcd0698/acta%2014-5-2018.pdf"
 pagines: 5
 paraules: 2096

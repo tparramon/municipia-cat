@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2020/78d5daec-e72b-47be-afad-d9f6cbbacd68/3-acta%2018-7-2020%20Ple%20Extraordinari.pdf"
-data: "2020"
+data: "2020-07-18"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2020/78d5daec-e72b-47be-afad-d9f6cbbacd68/3-acta%2018-7-2020%20Ple%20Extraordinari.pdf"
 pagines: 9
 paraules: 4900

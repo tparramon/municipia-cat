@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2025/517659d9-df4b-45d6-b6dc-b4809fa6bbee/2025-2%20ACTA%20DEL%20PLE%202025-0002,%2030-06-2025.pdf"
-data: "2025"
+data: "2025-06-30"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2025/517659d9-df4b-45d6-b6dc-b4809fa6bbee/2025-2%20ACTA%20DEL%20PLE%202025-0002,%2030-06-2025.pdf"
 pagines: 17
 paraules: 5918

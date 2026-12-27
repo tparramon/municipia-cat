@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303790004/2019/5732d3c7-925e-4421-9230-7c93c734f192/ACTA%20PLE%20N%daM%2011%2015062019%20PLE%20DE%20CONSTITUCI%d3.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/4303790004/2019/5732d3c7-925e-4421-9230-7c93c734f192/ACTA%20PLE%20N%daM%2011%2015062019%20PLE%20DE%20CONSTITUCI%d3.pdf"
 pagines: 10
 paraules: 3485

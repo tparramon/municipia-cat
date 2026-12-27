@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08174"
 titol: "Decret convocatòria"
 url: "https://www.puigdalber.cat/media/repository/documents_oficials/convocatories_jgl/2026/DEC_ALC_2026_40_Convocatoria_JGL-17_08_2026-8_17082026.pdf"
-data: "2026"
+data: "2026-08-17"
 pdf: "https://www.puigdalber.cat/media/repository/documents_oficials/convocatories_jgl/2026/DEC_ALC_2026_40_Convocatoria_JGL-17_08_2026-8_17082026.pdf"
 pagines: 1
 paraules: 270

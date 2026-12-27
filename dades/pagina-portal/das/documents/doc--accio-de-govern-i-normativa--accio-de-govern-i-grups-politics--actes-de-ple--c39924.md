@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2019/10990dd4-81e5-45ee-8ff9-07f1efd39088/Acta%20n%fam.%207%2012-06-2019%20-%20finalitzaci%f3%20legislatura.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2019/10990dd4-81e5-45ee-8ff9-07f1efd39088/Acta%20n%fam.%207%2012-06-2019%20-%20finalitzaci%f3%20legislatura.pdf"
 pagines: 2
 paraules: 631

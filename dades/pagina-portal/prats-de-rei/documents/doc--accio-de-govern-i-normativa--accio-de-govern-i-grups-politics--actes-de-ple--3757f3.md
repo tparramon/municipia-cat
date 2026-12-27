@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817050006/2025/ba028f25-6afa-4511-8cd1-6b5f40441e4b/ACTA_PLE_2025_6_ACTA%20PLE%20ORDINARI%206.2025%20DEL%2027.05.2025_30062025.pdf"
-data: "2025"
+data: "2025-06-30"
 pdf: "https://media.seu-e.cat/acteca/817050006/2025/ba028f25-6afa-4511-8cd1-6b5f40441e4b/ACTA_PLE_2025_6_ACTA%20PLE%20ORDINARI%206.2025%20DEL%2027.05.2025_30062025.pdf"
 pagines: 14
 paraules: 4457

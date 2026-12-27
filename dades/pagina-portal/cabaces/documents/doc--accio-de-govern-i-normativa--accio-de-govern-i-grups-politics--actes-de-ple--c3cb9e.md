@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2024/ec54c75a-6f91-486f-8cde-d2d3541a1035/ACTA23102024EXTRAURGCAB.pdf"
-data: "2024"
+data: "2024-10-23"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2024/ec54c75a-6f91-486f-8cde-d2d3541a1035/ACTA23102024EXTRAURGCAB.pdf"
 pagines: 8
 paraules: 3484

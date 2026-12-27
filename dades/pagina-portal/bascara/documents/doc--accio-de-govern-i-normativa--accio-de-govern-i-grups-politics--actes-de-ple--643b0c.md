@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2021/ff8bca06-1f64-4db2-ab7e-e9d6d4f6386e/PLE%20SESSI%d3%20ORDIN%c0RIA%2022042021.pdf"
-data: "2021"
+data: "2021-04-22"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2021/ff8bca06-1f64-4db2-ab7e-e9d6d4f6386e/PLE%20SESSI%d3%20ORDIN%c0RIA%2022042021.pdf"
 pagines: 33
 paraules: 10100

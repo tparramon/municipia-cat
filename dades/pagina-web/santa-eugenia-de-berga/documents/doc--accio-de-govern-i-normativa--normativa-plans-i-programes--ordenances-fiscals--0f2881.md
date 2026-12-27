@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08246"
 titol: "07 TAXA PER EXPEDICIÓ DE DOCUMENTS ADMNISTRATIUS"
 url: "https://www.santaeugenia.cat/media/repository/Ordenances_fiscals/2026/07_TAXA_PER_EXPEDICIo_DE_DOCUMENTS_ADMINISTRATIUS_29122025.PDF"
-data: "2026"
+data: "2025-12-29"
 pdf: "https://www.santaeugenia.cat/media/repository/Ordenances_fiscals/2026/07_TAXA_PER_EXPEDICIo_DE_DOCUMENTS_ADMINISTRATIUS_29122025.PDF"
 pagines: 4
 paraules: 1151

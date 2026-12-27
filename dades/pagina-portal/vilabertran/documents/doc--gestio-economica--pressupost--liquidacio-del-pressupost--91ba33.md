@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/liquidacio-del-pressupost"
 municipi: "17214"
 titol: "Informe de control intern d'avaluació de la liquidació de l'exercici 202"
 url: "https://media.seu-e.cat/acteca/1721420002/2025/bb9851c5-d924-4b80-afe1-ee23ca4638c1/Ple%201%2025-03-2025.pdf#page=15"
-data: "2025"
+data: "2025-03-25"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2025/bb9851c5-d924-4b80-afe1-ee23ca4638c1/Ple%201%2025-03-2025.pdf#page=15"
 pagines: 39
 paraules: 14754

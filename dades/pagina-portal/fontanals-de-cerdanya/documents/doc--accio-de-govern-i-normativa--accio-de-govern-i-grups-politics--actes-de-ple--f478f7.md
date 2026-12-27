@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706940003/2025/74dde9a0-07ef-4378-ab56-8ed59ef35e2b/ACTA%2001%20PLE%20ORDINARI%2025022025.pdf"
-data: "2025"
+data: "2025-02-25"
 pdf: "https://media.seu-e.cat/acteca/1706940003/2025/74dde9a0-07ef-4378-ab56-8ed59ef35e2b/ACTA%2001%20PLE%20ORDINARI%2025022025.pdf"
 pagines: 18
 paraules: 6307

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43019"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301920002/2021/ec362e95-6a5e-4898-a22e-590b3d232935/PLE%2016-06-2021.pdf"
-data: "2021"
+data: "2021-06-16"
 pdf: "https://media.seu-e.cat/acteca/4301920002/2021/ec362e95-6a5e-4898-a22e-590b3d232935/PLE%2016-06-2021.pdf"
 pagines: 32
 paraules: 15060

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2012/05c27489-0e77-45f7-8199-addbf471479e/ACTA%20PLE%20EXTRAORDINARI%201%20DE%2001-02-2012%20-AJUNTAMENT%20DE%20TONA.doc"
-data: "2012"
+data: "2012-02-01"
 pdf: "https://media.seu-e.cat/acteca/828300000/2012/05c27489-0e77-45f7-8199-addbf471479e/ACTA%20PLE%20EXTRAORDINARI%201%20DE%2001-02-2012%20-AJUNTAMENT%20DE%20TONA.doc"
 pagines: 1
 paraules: 4111

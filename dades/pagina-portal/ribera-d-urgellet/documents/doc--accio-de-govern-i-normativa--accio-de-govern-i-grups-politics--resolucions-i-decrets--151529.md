@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 110/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+110+LLIC+OBRES+MONICA+RIVERO+14092026.pdf/df67480a-3e66-4848-9350-9a542cfcbc76"
-data: "2026"
+data: "2026-09-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+110+LLIC+OBRES+MONICA+RIVERO+14092026.pdf/df67480a-3e66-4848-9350-9a542cfcbc76"
 pagines: 5
 paraules: 1411

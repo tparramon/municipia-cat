@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2024/ad739e2c-d0c4-4c50-8f14-c08bc122981b/6%20-%20%20Acta%20Ple%20Sessio%20Extraordinaria%2027-6-2024.pdf"
-data: "2024"
+data: "2024-06-27"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2024/ad739e2c-d0c4-4c50-8f14-c08bc122981b/6%20-%20%20Acta%20Ple%20Sessio%20Extraordinaria%2027-6-2024.pdf"
 pagines: 12
 paraules: 6993

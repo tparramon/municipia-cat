@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple dia 24 de novembre de 2017"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/Acta_de_Ple_24112017.pdf"
-data: "2017"
+data: "2017-11-24"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/Acta_de_Ple_24112017.pdf"
 pagines: 3
 paraules: 434

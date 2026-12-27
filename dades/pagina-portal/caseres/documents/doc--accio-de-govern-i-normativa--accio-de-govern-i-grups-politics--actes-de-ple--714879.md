@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304190004/2019/e5ffec4f-0451-4766-a12f-d70ff33c75e1/ACTA%20PLE%20EXTRA%20I%20URGENT%2021-05-19.pdf"
-data: "2021-05-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4304190004/2019/e5ffec4f-0451-4766-a12f-d70ff33c75e1/ACTA%20PLE%20EXTRA%20I%20URGENT%2021-05-19.pdf"
 pagines: 3
 paraules: 715

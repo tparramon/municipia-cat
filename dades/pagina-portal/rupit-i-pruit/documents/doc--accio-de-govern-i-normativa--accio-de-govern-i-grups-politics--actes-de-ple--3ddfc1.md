@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2021/6b6d4700-fa27-4cc2-a133-377582bd3e5c/ACTA_PLE_ACTA%20PLE%20ORDINARIA%20210107_02032021.PDF"
-data: "2021"
+data: "2021-03-02"
 pdf: "https://media.seu-e.cat/acteca/890190004/2021/6b6d4700-fa27-4cc2-a133-377582bd3e5c/ACTA_PLE_ACTA%20PLE%20ORDINARIA%20210107_02032021.PDF"
 pagines: 30
 paraules: 9337

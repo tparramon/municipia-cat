@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08065"
 titol: "Convocatòria i ordre del dia"
 url: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/actes_del_ple/2026/convocatories/PLE_25062026.pdf"
-data: "2026"
+data: "2026-06-25"
 pdf: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/actes_del_ple/2026/convocatories/PLE_25062026.pdf"
 pagines: 1
 paraules: 420

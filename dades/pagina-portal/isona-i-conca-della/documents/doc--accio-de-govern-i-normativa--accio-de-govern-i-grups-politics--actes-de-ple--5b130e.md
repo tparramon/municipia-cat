@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2018/baf6cfde-63d5-44e6-8682-34beb0eb2422/Acta%20Ple%20extraordinari%20128-07%2014-12-2018.pdf"
-data: "2018"
+data: "2018-12-14"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2018/baf6cfde-63d5-44e6-8682-34beb0eb2422/Acta%20Ple%20extraordinari%20128-07%2014-12-2018.pdf"
 pagines: 8
 paraules: 3187

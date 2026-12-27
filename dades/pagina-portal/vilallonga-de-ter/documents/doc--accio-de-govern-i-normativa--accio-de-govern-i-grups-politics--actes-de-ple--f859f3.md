@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2015/072cac84-60b0-4dd5-8702-42309f78adec/Acta%204%20Ple%2010-06-15.pdf"
-data: "2010-06-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2015/072cac84-60b0-4dd5-8702-42309f78adec/Acta%204%20Ple%2010-06-15.pdf"
 pagines: 1
 paraules: 393

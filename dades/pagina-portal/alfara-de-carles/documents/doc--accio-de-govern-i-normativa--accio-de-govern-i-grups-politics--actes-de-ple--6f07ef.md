@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2013/cd1b3b67-c85a-474a-8b20-f9dc905fa01b/acta%20ordinaria%2026-09-2013.pdf"
-data: "2013"
+data: "2013-09-26"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2013/cd1b3b67-c85a-474a-8b20-f9dc905fa01b/acta%20ordinaria%2026-09-2013.pdf"
 pagines: 27
 paraules: 10142

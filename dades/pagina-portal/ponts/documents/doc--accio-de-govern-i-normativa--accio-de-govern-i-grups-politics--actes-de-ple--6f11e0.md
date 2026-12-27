@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25172"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2517280001/2010/2b4a0bac-7350-4708-9bf3-fd3c31e6c072/PleOrdinari29112010.pdf"
-data: "2010"
+data: "2010-11-29"
 pdf: "https://media.seu-e.cat/acteca/2517280001/2010/2b4a0bac-7350-4708-9bf3-fd3c31e6c072/PleOrdinari29112010.pdf"
 pagines: 4
 paraules: 1669

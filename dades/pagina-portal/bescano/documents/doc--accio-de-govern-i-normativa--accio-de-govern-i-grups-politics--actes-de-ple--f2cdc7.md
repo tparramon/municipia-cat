@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2019/823d86d9-8d29-4e68-b267-28ae9cefe266/PLE%2026-03-2018.pdf"
-data: "2019"
+data: "2018-03-26"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2019/823d86d9-8d29-4e68-b267-28ae9cefe266/PLE%2026-03-2018.pdf"
 pagines: 27
 paraules: 8824

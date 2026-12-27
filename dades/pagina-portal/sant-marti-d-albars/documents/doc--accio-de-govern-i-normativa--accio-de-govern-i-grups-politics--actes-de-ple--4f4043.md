@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822510007/2018/f8c74817-1f0b-4c4e-acfb-ee7a652230db/ACTA_PLE%20EXTRAORDINARI%2003052018.pdf"
-data: "2018"
+data: "2018-05-03"
 pdf: "https://media.seu-e.cat/acteca/822510007/2018/f8c74817-1f0b-4c4e-acfb-ee7a652230db/ACTA_PLE%20EXTRAORDINARI%2003052018.pdf"
 pagines: 2
 paraules: 146

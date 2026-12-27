@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08141"
 titol: "Ple municipal ordinari 2022 nº5 (19/09/22)"
 url: "https://seu-e.cat/documents/13767832/0/Ple+municipal+ordinari+2022+n%C2%BA5+%28+19-09-2022%29.pdf/500fae86-af9f-4605-b057-82b67446a929"
-data: "2022"
+data: "2022-09-19"
 pdf: "https://seu-e.cat/documents/13767832/0/Ple+municipal+ordinari+2022+n%C2%BA5+%28+19-09-2022%29.pdf/500fae86-af9f-4605-b057-82b67446a929"
 pagines: 2
 paraules: 347

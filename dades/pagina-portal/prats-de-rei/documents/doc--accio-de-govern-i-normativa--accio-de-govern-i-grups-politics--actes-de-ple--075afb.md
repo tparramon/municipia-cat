@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817050006/2025/e167b516-d464-4a0a-bdf8-d210c4d03203/ACTA_OLE_2025_5_ACTA%20SESSIO%20ORDINARIA%2006052025.pdf"
-data: "2025"
+data: "2025-05-06"
 pdf: "https://media.seu-e.cat/acteca/817050006/2025/e167b516-d464-4a0a-bdf8-d210c4d03203/ACTA_OLE_2025_5_ACTA%20SESSIO%20ORDINARIA%2006052025.pdf"
 pagines: 34
 paraules: 16185

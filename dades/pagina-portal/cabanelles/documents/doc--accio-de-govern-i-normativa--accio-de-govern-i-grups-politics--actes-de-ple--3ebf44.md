@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2024/8247e964-8c49-4b33-b92d-808e42f0e494/ACTA%20PLE%20ORDINARI%208.2024%2018092024.pdf"
-data: "2024"
+data: "2024-09-18"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2024/8247e964-8c49-4b33-b92d-808e42f0e494/ACTA%20PLE%20ORDINARI%208.2024%2018092024.pdf"
 pagines: 16
 paraules: 6705

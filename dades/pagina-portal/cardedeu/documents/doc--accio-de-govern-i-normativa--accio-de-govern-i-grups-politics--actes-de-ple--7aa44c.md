@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2025/c667ba2a-0885-4054-a207-2ffaacfd0e28/10%20-%20Acta%20n%BA%2010%20-%20Ple%20%2009-10-2025%20extraordin%e0ria%20-%20urgent.pdf"
-data: "2025"
+data: "2025-10-09"
 pdf: "https://media.seu-e.cat/acteca/804620002/2025/c667ba2a-0885-4054-a207-2ffaacfd0e28/10%20-%20Acta%20n%BA%2010%20-%20Ple%20%2009-10-2025%20extraordin%e0ria%20-%20urgent.pdf"
 pagines: 15
 paraules: 5633

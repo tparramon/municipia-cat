@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2021/49fa9ef2-8f69-4765-921a-2da40ccbd00e/ACTA%20PO%2001042021.pdf"
-data: "2021"
+data: "2021-04-01"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2021/49fa9ef2-8f69-4765-921a-2da40ccbd00e/ACTA%20PO%2001042021.pdf"
 pagines: 17
 paraules: 6856

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2018/1653d7dd-164c-4143-88b7-34278827d68c/ACTA%20PO%20NUM.8%20DE%2005-12-18%20EXTRACTE.pdf"
-data: "2005-12-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2018/1653d7dd-164c-4143-88b7-34278827d68c/ACTA%20PO%20NUM.8%20DE%2005-12-18%20EXTRACTE.pdf"
 pagines: 3
 paraules: 901

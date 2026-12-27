@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17120"
 titol: "EXTRACTE ACTA JGL28092021"
 url: "https://www.palau-saverdera.cat/wp-content/uploads/2021/10/EXTRACTE-ACTA-JGL28092021.pdf"
-data: "2021"
+data: "2021-09-28"
 pdf: "https://www.palau-saverdera.cat/wp-content/uploads/2021/10/EXTRACTE-ACTA-JGL28092021.pdf"
 pagines: 5
 paraules: 2234

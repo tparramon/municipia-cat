@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308590004/2015/35dab88f-1e67-49b3-be54-733898d4d498/acta%2021-12-2015.pdf"
-data: "2015"
+data: "2015-12-21"
 pdf: "https://media.seu-e.cat/acteca/4308590004/2015/35dab88f-1e67-49b3-be54-733898d4d498/acta%2021-12-2015.pdf"
 pagines: 13
 paraules: 6274

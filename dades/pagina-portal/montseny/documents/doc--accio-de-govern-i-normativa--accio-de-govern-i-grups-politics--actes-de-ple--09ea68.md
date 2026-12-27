@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2022/7802108b-da1c-46d9-8c8f-be94eba7e864/Acta%20Ple%20Extraordinari%20ESA%2024102022.pdf"
-data: "2022"
+data: "2022-10-24"
 pdf: "https://media.seu-e.cat/acteca/813790004/2022/7802108b-da1c-46d9-8c8f-be94eba7e864/Acta%20Ple%20Extraordinari%20ESA%2024102022.pdf"
 pagines: 9
 paraules: 4320

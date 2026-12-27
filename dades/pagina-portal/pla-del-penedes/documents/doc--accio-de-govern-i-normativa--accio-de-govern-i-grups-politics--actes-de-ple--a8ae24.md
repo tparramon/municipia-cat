@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2025/afea7fa1-936f-4020-9f81-fb27dcababdf/ACTA%20PLE%20ORDINARI%2021-10-2025.pdf"
-data: "2025"
+data: "2025-10-21"
 pdf: "https://media.seu-e.cat/acteca/816400000/2025/afea7fa1-936f-4020-9f81-fb27dcababdf/ACTA%20PLE%20ORDINARI%2021-10-2025.pdf"
 pagines: 192
 paraules: 96148

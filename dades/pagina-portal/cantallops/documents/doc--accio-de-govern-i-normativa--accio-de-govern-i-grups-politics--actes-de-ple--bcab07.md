@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704120002/2010/b99e55ee-3674-40c1-b950-3c495abe199b/PLE%2021%2023-09-10.pdf"
-data: "2023-09-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/1704120002/2010/b99e55ee-3674-40c1-b950-3c495abe199b/PLE%2021%2023-09-10.pdf"
 pagines: 21
 paraules: 7459

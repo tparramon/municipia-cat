@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Modificació de pressupost 07/2026"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/avantprojecte-del-pressupost-municipal-2026/acord_ple-modificacio-de-pressupost-07_2026-credits-extraordinaris-i-suplements-07042026.pdf/view"
-data: "2026"
+data: "2026-04-07"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/avantprojecte-del-pressupost-municipal-2026/acord_ple-modificacio-de-pressupost-07_2026-credits-extraordinaris-i-suplements-07042026.pdf/view"
 pagines: 5
 paraules: 661

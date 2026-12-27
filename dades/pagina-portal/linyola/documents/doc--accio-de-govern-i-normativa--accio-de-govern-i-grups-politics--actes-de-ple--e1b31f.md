@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2019/43e03bd6-3733-4b4c-b502-17e85adefd48/13%20-%20JGL%2010-7-2019%20-%20Sessio%20Constitutiva.pdf"
-data: "2019"
+data: "2019-07-10"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2019/43e03bd6-3733-4b4c-b502-17e85adefd48/13%20-%20JGL%2010-7-2019%20-%20Sessio%20Constitutiva.pdf"
 pagines: 3
 paraules: 1068

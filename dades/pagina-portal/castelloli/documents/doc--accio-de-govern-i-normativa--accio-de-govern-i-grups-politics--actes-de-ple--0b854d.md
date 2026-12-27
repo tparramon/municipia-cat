@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806360009/2021/caeb90ed-7a6d-4ca6-8f65-8537ff636eb8/ACTA%203%2011032021%20ORDINARIA.pdf"
-data: "2021"
+data: "2021-03-11"
 pdf: "https://media.seu-e.cat/acteca/806360009/2021/caeb90ed-7a6d-4ca6-8f65-8537ff636eb8/ACTA%203%2011032021%20ORDINARIA.pdf"
 pagines: 13
 paraules: 306

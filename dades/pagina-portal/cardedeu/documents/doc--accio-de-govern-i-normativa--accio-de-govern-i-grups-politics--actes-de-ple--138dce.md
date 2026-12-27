@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2017/0ac71678-8e33-4aaa-bf62-c30ad05628fd/Acta%20n%BA%203%20-%20Ple%2030-03-2017.pdf"
-data: "2017"
+data: "2017-03-30"
 pdf: "https://media.seu-e.cat/acteca/804620002/2017/0ac71678-8e33-4aaa-bf62-c30ad05628fd/Acta%20n%BA%203%20-%20Ple%2030-03-2017.pdf"
 pagines: 32
 paraules: 16908

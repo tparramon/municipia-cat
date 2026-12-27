@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312510007/2024/09462668-4ebc-4ecb-bca0-c960f6ca0a2a/Acta%208%20Ple%20extraordinari%20i%20urgent%2022-08-2024.pdf"
-data: "2024"
+data: "2024-08-22"
 pdf: "https://media.seu-e.cat/acteca/4312510007/2024/09462668-4ebc-4ecb-bca0-c960f6ca0a2a/Acta%208%20Ple%20extraordinari%20i%20urgent%2022-08-2024.pdf"
 pagines: 46
 paraules: 19667

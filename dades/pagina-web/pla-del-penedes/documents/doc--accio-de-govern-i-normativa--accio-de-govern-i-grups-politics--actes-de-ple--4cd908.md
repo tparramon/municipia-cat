@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Acta Ple Ordinari - 27 de maig de 2025"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_ORDINARI_27-05-2025___1_.pdf"
-data: "2025"
+data: "2025-05-27"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_ORDINARI_27-05-2025___1_.pdf"
 pagines: 15
 paraules: 6223

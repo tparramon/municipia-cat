@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17183"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718330008/2019/81156db7-8dab-4b8a-8c06-d4f8f6e3448b/Acta%20Ple%203%2024042019.pdf"
-data: "2019"
+data: "2019-04-24"
 pdf: "https://media.seu-e.cat/acteca/1718330008/2019/81156db7-8dab-4b8a-8c06-d4f8f6e3448b/Acta%20Ple%203%2024042019.pdf"
 pagines: 9
 paraules: 5457

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2026/720fabea-5618-4d84-bd43-7a5c47607923/ACTA%20NUM%203%20PLE%20EXTRAORDINARI%2028-7-2026.pdf"
-data: "2026"
+data: "2026-07-28"
 pdf: "https://media.seu-e.cat/acteca/809450006/2026/720fabea-5618-4d84-bd43-7a5c47607923/ACTA%20NUM%203%20PLE%20EXTRAORDINARI%2028-7-2026.pdf"
 pagines: 6
 paraules: 2645

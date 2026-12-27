@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2024/1b760f57-4678-4079-95c6-486271e84252/ACTA%20PLE%2015012024.pdf"
-data: "2024"
+data: "2024-01-15"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2024/1b760f57-4678-4079-95c6-486271e84252/ACTA%20PLE%2015012024.pdf"
 pagines: 5
 paraules: 1957

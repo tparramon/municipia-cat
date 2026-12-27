@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta sessió Ple 14 de juny de 2023"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/Ple_2023/ACTA_PLE_2023_6_SESSIO_EXTRAORDINARIA_14062023.PDF"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/Ple_2023/ACTA_PLE_2023_6_SESSIO_EXTRAORDINARIA_14062023.PDF"
 pagines: 2
 paraules: 350

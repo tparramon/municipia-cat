@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17204"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720440003/2025/ded5c703-d1b7-4d12-bb40-494189d7ec3a/ACTAPLE05112025.pdf"
-data: "2025"
+data: "2025-11-05"
 pdf: "https://media.seu-e.cat/acteca/1720440003/2025/ded5c703-d1b7-4d12-bb40-494189d7ec3a/ACTAPLE05112025.pdf"
 pagines: 13
 paraules: 5106

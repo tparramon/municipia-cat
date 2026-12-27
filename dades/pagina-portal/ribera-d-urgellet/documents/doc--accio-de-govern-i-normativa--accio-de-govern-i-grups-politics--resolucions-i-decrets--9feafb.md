@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 60/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+60+1A+OCUPACIO+AMPARO+SANCHEZ+29042026.pdf/cf691a7b-bd61-4fdb-8964-573c0299ae00"
-data: "2026"
+data: "2026-04-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+60+1A+OCUPACIO+AMPARO+SANCHEZ+29042026.pdf/cf691a7b-bd61-4fdb-8964-573c0299ae00"
 pagines: 5
 paraules: 1195

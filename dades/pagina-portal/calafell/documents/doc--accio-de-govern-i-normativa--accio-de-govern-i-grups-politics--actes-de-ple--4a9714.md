@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303790004/2021/f175917f-b764-46e5-bea1-d004c3181d80/ACTA%206%20-%2015-04-2021.pdf"
-data: "2021"
+data: "2021-04-15"
 pdf: "https://media.seu-e.cat/acteca/4303790004/2021/f175917f-b764-46e5-bea1-d004c3181d80/ACTA%206%20-%2015-04-2021.pdf"
 pagines: 151
 paraules: 63042

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17198"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719840003/2015/7a3fc1ac-895c-4ac7-9a1d-1393dae68e4d/ACTA%204-8-2015.pdf"
-data: "2015"
+data: "2015-08-04"
 pdf: "https://media.seu-e.cat/acteca/1719840003/2015/7a3fc1ac-895c-4ac7-9a1d-1393dae68e4d/ACTA%204-8-2015.pdf"
 pagines: 5
 paraules: 2470

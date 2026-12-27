@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43044"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304450006/2024/25f44ba2-7837-4305-b7dd-8eddcd32a2d8/01_ACTA%20DEL%20PLE%202024-0001%20[ACTA_PLE_ordinari_26022024].pdf"
-data: "2024"
+data: "2024-02-26"
 pdf: "https://media.seu-e.cat/acteca/4304450006/2024/25f44ba2-7837-4305-b7dd-8eddcd32a2d8/01_ACTA%20DEL%20PLE%202024-0001%20[ACTA_PLE_ordinari_26022024].pdf"
 pagines: 83
 paraules: 42432

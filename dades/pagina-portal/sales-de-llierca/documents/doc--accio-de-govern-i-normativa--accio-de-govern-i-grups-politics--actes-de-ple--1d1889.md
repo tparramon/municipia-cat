@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2014/62087567-479a-4e40-84d9-94c36dddc763/Ple%2019-06-2014.pdf"
-data: "2014"
+data: "2014-06-19"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2014/62087567-479a-4e40-84d9-94c36dddc763/Ple%2019-06-2014.pdf"
 pagines: 8
 paraules: 2195

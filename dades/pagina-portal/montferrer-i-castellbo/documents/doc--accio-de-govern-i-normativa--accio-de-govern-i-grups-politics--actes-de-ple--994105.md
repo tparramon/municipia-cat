@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25140"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514030008/2025/2f04c9ec-53d3-4cea-bc2b-dff77ac0982d/01.ACTA%20ABRIL%20EXTRAORDINARIA%202024-04-01%20ex.pdf"
-data: "2025"
+data: "2024-04-01"
 pdf: "https://media.seu-e.cat/acteca/2514030008/2025/2f04c9ec-53d3-4cea-bc2b-dff77ac0982d/01.ACTA%20ABRIL%20EXTRAORDINARIA%202024-04-01%20ex.pdf"
 pagines: 3
 paraules: 1006

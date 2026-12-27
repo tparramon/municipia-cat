@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2013/34390278-49d6-4c30-ac93-c66ddf7e23aa/Ple16%202-12-2013%20extraordinari.pdf"
-data: "2013"
+data: "2013-12-02"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2013/34390278-49d6-4c30-ac93-c66ddf7e23aa/Ple16%202-12-2013%20extraordinari.pdf"
 pagines: 6
 paraules: 3415

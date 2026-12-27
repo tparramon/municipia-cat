@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2019/527d7b48-e5c0-4285-a65c-e036011f0236/8.-%20ACTA%20PLE%20EXTRAORDINARI%2012-06-19%20tancament%20actes.pdf"
-data: "2012-06-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2019/527d7b48-e5c0-4285-a65c-e036011f0236/8.-%20ACTA%20PLE%20EXTRAORDINARI%2012-06-19%20tancament%20actes.pdf"
 pagines: 4
 paraules: 485

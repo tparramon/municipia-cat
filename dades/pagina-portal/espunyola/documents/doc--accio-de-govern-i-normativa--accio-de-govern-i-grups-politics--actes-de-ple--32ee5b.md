@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2024/7ab25765-0ae3-4a17-9240-26e3df735d0c/ACTA_PLE_2024_7_ORDINARI%20DE%2030%20DE%20SETEMBRE_19112024.PDF"
-data: "2024"
+data: "2024-11-19"
 pdf: "https://media.seu-e.cat/acteca/807870005/2024/7ab25765-0ae3-4a17-9240-26e3df735d0c/ACTA_PLE_2024_7_ORDINARI%20DE%2030%20DE%20SETEMBRE_19112024.PDF"
 pagines: 15
 paraules: 6207

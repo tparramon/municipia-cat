@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "Ple de data 18 de desembre de 2025 - Ple Ordinari (7)"
 url: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2025/CONVOCATORIA_PLE_18-12-2025.pdf"
-data: "2025"
+data: "2025-12-18"
 pdf: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2025/CONVOCATORIA_PLE_18-12-2025.pdf"
 pagines: 2
 paraules: 450

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814450006/2018/f244a894-f9f6-4495-9039-a37fb815de8a/ACTA%20PLE%20ORDINARI%20%2012-07-2018%20ANONIMITZADA.pdf"
-data: "2018"
+data: "2018-07-12"
 pdf: "https://media.seu-e.cat/acteca/814450006/2018/f244a894-f9f6-4495-9039-a37fb815de8a/ACTA%20PLE%20ORDINARI%20%2012-07-2018%20ANONIMITZADA.pdf"
 pagines: 45
 paraules: 18322

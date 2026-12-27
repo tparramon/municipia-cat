@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2021/33ea1845-dc42-4353-8cf8-8695361d8844/ACTA%20PLE%20EXT_URGENT%2020-01-2021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2021/33ea1845-dc42-4353-8cf8-8695361d8844/ACTA%20PLE%20EXT_URGENT%2020-01-2021.pdf"
 pagines: 2
 paraules: 797

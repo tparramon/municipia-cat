@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple ordinari del 13 d'octubre 2016"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2015/acta_23-11-2015.pdf"
-data: "2016"
+data: "2015-11-23"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2015/acta_23-11-2015.pdf"
 pagines: 12
 paraules: 2217

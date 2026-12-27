@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2011/7cf95877-2a7d-4bf5-a3ec-2d017f3686e2/ACTA%20PLE%20ORDINARI%2028-07-2011.doc"
-data: "2011"
+data: "2011-07-28"
 pdf: "https://media.seu-e.cat/acteca/820160009/2011/7cf95877-2a7d-4bf5-a3ec-2d017f3686e2/ACTA%20PLE%20ORDINARI%2028-07-2011.doc"
 pagines: 1
 paraules: 2370

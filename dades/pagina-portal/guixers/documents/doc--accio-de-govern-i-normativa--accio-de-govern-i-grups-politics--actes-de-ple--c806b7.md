@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511160009/2018/c998a357-3158-4e70-9424-9999b6addd26/ACTA%202%20de%2015-02-2018.docx"
-data: "2018"
+data: "2018-02-15"
 pdf: "https://media.seu-e.cat/acteca/2511160009/2018/c998a357-3158-4e70-9424-9999b6addd26/ACTA%202%20de%2015-02-2018.docx"
 pagines: 1
 paraules: 8477

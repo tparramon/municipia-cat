@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08095"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809580001/2014/736f91e4-aa07-4a57-b2d1-478af0eabe13/ACTA%20SESSI%d3%20EXTRAORD%2003092014.pdf"
-data: "2014"
+data: "2014-09-03"
 pdf: "https://media.seu-e.cat/acteca/809580001/2014/736f91e4-aa07-4a57-b2d1-478af0eabe13/ACTA%20SESSI%d3%20EXTRAORD%2003092014.pdf"
 pagines: 2
 paraules: 390

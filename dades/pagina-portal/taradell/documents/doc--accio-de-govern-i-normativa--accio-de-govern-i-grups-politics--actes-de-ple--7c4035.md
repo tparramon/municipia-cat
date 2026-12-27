@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2016/5580d731-2031-49b3-af19-76935fe3fd18/Ple%2010%202016-10-06.pdf"
-data: "2016"
+data: "2016-10-06"
 pdf: "https://media.seu-e.cat/acteca/827850006/2016/5580d731-2031-49b3-af19-76935fe3fd18/Ple%2010%202016-10-06.pdf"
 pagines: 18
 paraules: 7071

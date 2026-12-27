@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08086"
 titol: "Enllaç"
 url: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/12._Sentencia_362_2021_-_15-12-2021.pdf"
-data: "2021"
+data: "2021-12-15"
 pdf: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/12._Sentencia_362_2021_-_15-12-2021.pdf"
 pagines: 6
 paraules: 2216

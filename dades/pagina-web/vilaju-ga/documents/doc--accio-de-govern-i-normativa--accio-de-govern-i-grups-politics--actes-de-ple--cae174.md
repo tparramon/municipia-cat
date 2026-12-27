@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Acta de la Sessió Extraordinària (21 d'octubre de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/9-acta-pe-21-10-2019-vilajuiga-1153849.pdf"
-data: "2019"
+data: "2019-10-21"
 pdf: "https://docs.hoobaweb.com/2063/9-acta-pe-21-10-2019-vilajuiga-1153849.pdf"
 pagines: 9
 paraules: 2902

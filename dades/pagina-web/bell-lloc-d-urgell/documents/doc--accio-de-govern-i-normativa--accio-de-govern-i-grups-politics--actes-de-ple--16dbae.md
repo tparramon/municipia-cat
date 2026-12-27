@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25048"
 titol: "Acta sessió ordinària 22 d'abril de 2021"
 url: "https://www.bell-lloc.cat/ajuntament/plens/actes/ACTAPLE22042021.pdf"
-data: "2021"
+data: "2021-04-22"
 pdf: "https://www.bell-lloc.cat/ajuntament/plens/actes/ACTAPLE22042021.pdf"
 pagines: 25
 paraules: 12720

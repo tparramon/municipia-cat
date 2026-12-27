@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25074"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507400000/2022/b8fa5d71-4586-458a-9718-409a1eaf9725/3.%20Acta%20Ple%20extraordinari%2007.22%20%2015-11-2022.pdf"
-data: "2022"
+data: "2022-11-15"
 pdf: "https://media.seu-e.cat/acteca/2507400000/2022/b8fa5d71-4586-458a-9718-409a1eaf9725/3.%20Acta%20Ple%20extraordinari%2007.22%20%2015-11-2022.pdf"
 pagines: 19
 paraules: 5917

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 80/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+80+LLIC+OBRES+CARME+BURGUE%C3%91O+28062021.pdf/f5540f80-4cfb-4469-bc28-b787076e4bb3"
-data: "2021"
+data: "2021-06-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+80+LLIC+OBRES+CARME+BURGUE%C3%91O+28062021.pdf/f5540f80-4cfb-4469-bc28-b787076e4bb3"
 pagines: 2
 paraules: 564

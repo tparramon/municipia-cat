@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390390004/2021/4f0f0af3-ce68-4b50-93ab-ab0cf1d0cf0e/11-Ple%2028-12-2021.pdf"
-data: "2021"
+data: "2021-12-28"
 pdf: "https://media.seu-e.cat/acteca/4390390004/2021/4f0f0af3-ce68-4b50-93ab-ab0cf1d0cf0e/11-Ple%2028-12-2021.pdf"
 pagines: 8
 paraules: 3607

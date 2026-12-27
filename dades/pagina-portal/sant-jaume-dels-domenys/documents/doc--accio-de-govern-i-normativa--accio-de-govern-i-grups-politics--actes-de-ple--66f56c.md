@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2025/4012d905-255b-4790-9f66-f6f1095bc8c0/ACTA%20PLE%20OR.%2018-06-2025.pdf"
-data: "2025"
+data: "2025-06-18"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2025/4012d905-255b-4790-9f66-f6f1095bc8c0/ACTA%20PLE%20OR.%2018-06-2025.pdf"
 pagines: 51
 paraules: 28178

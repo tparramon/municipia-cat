@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25113"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511370005/2017/1eb124cd-b650-4d2b-8275-b2a521fd59de/ACTA%2022-11-2017.pdf"
-data: "2017"
+data: "2017-11-22"
 pdf: "https://media.seu-e.cat/acteca/2511370005/2017/1eb124cd-b650-4d2b-8275-b2a521fd59de/ACTA%2022-11-2017.pdf"
 pagines: 6
 paraules: 1863

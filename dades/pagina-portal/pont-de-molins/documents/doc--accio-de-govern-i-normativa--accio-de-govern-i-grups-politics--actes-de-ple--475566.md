@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2023/942f3eca-618f-4190-b4eb-f5d87426e32e/ACTA%20PO%2012012023.pdf"
-data: "2023"
+data: "2023-01-12"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2023/942f3eca-618f-4190-b4eb-f5d87426e32e/ACTA%20PO%2012012023.pdf"
 pagines: 14
 paraules: 5675

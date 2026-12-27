@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2020/4b9f031f-b7ea-4685-8b39-a19e350d0b28/20201029_ACTA%20DEL%20PLE%202020-0005%20[ACTA%20PLE%20-%2019-10-20.pdf"
-data: "2019-10-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2020/4b9f031f-b7ea-4685-8b39-a19e350d0b28/20201029_ACTA%20DEL%20PLE%202020-0005%20[ACTA%20PLE%20-%2019-10-20.pdf"
 pagines: 13
 paraules: 4521

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2022/f68626eb-5827-4b78-a628-67a4a7f0bd37/ACTA%20DE%20JUNTA%20DE%20GOVERN%2007-03-2022.pdf"
-data: "2022"
+data: "2022-03-07"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2022/f68626eb-5827-4b78-a628-67a4a7f0bd37/ACTA%20DE%20JUNTA%20DE%20GOVERN%2007-03-2022.pdf"
 pagines: 27
 paraules: 13001

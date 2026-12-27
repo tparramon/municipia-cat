@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2011/44ff42e4-d8b1-48c5-99de-7d767defbc67/12.-%20ACTA%20Ple%20Extraordinari%20Urgent%2015-09-11.pdf"
-data: "2015-09-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2011/44ff42e4-d8b1-48c5-99de-7d767defbc67/12.-%20ACTA%20Ple%20Extraordinari%20Urgent%2015-09-11.pdf"
 pagines: 3
 paraules: 1120

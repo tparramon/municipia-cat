@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2014/51233e77-04dd-44b5-a2c5-279f42b2029a/5.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%205-05-2014%20VOTACIONS.docx"
-data: "2014"
+data: "2014-05-05"
 pdf: "https://media.seu-e.cat/acteca/803700000/2014/51233e77-04dd-44b5-a2c5-279f42b2029a/5.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%205-05-2014%20VOTACIONS.docx"
 pagines: 1
 paraules: 6443

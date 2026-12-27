@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17075"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707540003/2021/60f4e222-7a91-49cd-9c1a-b42d571f195f/acta%20ple%20ordinari%20garrigas%2009112021.pdf"
-data: "2021"
+data: "2021-11-09"
 pdf: "https://media.seu-e.cat/acteca/1707540003/2021/60f4e222-7a91-49cd-9c1a-b42d571f195f/acta%20ple%20ordinari%20garrigas%2009112021.pdf"
 pagines: 16
 paraules: 6579

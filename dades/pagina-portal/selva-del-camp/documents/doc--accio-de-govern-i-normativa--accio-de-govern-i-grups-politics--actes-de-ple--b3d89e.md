@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2014/8f2d91d7-c402-4b42-94e8-9e90e87a07c4/Ple%202014-04-28%20-%20Extraordinari%20Mesa%20electoral%20Eleccions%20Parlament%20Europeu.pdf"
-data: "2014"
+data: "2014-04-28"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2014/8f2d91d7-c402-4b42-94e8-9e90e87a07c4/Ple%202014-04-28%20-%20Extraordinari%20Mesa%20electoral%20Eleccions%20Parlament%20Europeu.pdf"
 pagines: 9
 paraules: 1869

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08162"
 titol: "Decret alcaldia"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/DEC_ALC_2022_694_MATERIAL-CAMPANYA-INFORMACIO-PAP_28122022-1.pdf"
-data: "2023"
+data: "2022-12-28"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/DEC_ALC_2022_694_MATERIAL-CAMPANYA-INFORMACIO-PAP_28122022-1.pdf"
 pagines: 2
 paraules: 792

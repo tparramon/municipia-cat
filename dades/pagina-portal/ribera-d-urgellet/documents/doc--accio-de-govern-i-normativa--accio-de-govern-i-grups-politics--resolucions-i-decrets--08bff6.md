@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 114/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+114+LLIC+OBRES+XAVIER+TRAVE+11112025.pdf/7196c455-625f-498e-8704-b140f87053c6"
-data: "2025"
+data: "2025-11-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+114+LLIC+OBRES+XAVIER+TRAVE+11112025.pdf/7196c455-625f-498e-8704-b140f87053c6"
 pagines: 6
 paraules: 2601

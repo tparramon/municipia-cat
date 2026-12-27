@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502150006/2021/38c42841-78b9-41cc-8ded-6234cfe46859/Acta%20Ple%2007-10-2021.pdf"
-data: "2021"
+data: "2021-10-07"
 pdf: "https://media.seu-e.cat/acteca/2502150006/2021/38c42841-78b9-41cc-8ded-6234cfe46859/Acta%20Ple%2007-10-2021.pdf"
 pagines: 13
 paraules: 4312

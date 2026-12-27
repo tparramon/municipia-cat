@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2024/a12b2d3b-b199-4cb2-9cba-ac73340ab62b/ACTA%20PLE%2030-09-2024%20NO%20SIGN.pdf"
-data: "2024"
+data: "2024-09-30"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2024/a12b2d3b-b199-4cb2-9cba-ac73340ab62b/ACTA%20PLE%2030-09-2024%20NO%20SIGN.pdf"
 pagines: 4
 paraules: 988

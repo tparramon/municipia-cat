@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2026/f4e524a4-b778-433a-8863-a03d357d836a/2%20-%20Acta%20-%20Ple%20Sessio%20Ordinaria%2026-3-2026.pdf"
-data: "2026"
+data: "2026-03-26"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2026/f4e524a4-b778-433a-8863-a03d357d836a/2%20-%20Acta%20-%20Ple%20Sessio%20Ordinaria%2026-3-2026.pdf"
 pagines: 24
 paraules: 14669

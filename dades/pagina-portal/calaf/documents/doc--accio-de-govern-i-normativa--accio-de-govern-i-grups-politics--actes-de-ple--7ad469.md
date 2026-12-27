@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2019/017aa258-8f02-4af3-a1fd-8e87a8fa71f8/9.%20Acta%20JG%2016-09-19.pdf"
-data: "2016-09-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/803120002/2019/017aa258-8f02-4af3-a1fd-8e87a8fa71f8/9.%20Acta%20JG%2016-09-19.pdf"
 pagines: 18
 paraules: 5648

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 126/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+126+LLIC+OBRES+CLIDOM+SOLAR%2CMARC+RIBA+27082024.pdf/6fb6959b-81e0-40b6-8ca1-7328518743c9"
-data: "2024"
+data: "2024-08-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+126+LLIC+OBRES+CLIDOM+SOLAR%2CMARC+RIBA+27082024.pdf/6fb6959b-81e0-40b6-8ca1-7328518743c9"
 pagines: 6
 paraules: 1559

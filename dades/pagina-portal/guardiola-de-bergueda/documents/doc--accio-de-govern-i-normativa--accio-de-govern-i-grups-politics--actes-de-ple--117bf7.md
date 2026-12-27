@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2024/3733bfbd-a10a-42d4-a0d0-f5c329693b00/20241217_Acta_Acta%20ple_ACTA%20DEL%20PLE%202024-0009%20[ACTA%20PLE%20EXTRAORDINARI%2023-10-2024].pdf"
-data: "2024"
+data: "2024-10-23"
 pdf: "https://media.seu-e.cat/acteca/809960009/2024/3733bfbd-a10a-42d4-a0d0-f5c329693b00/20241217_Acta_Acta%20ple_ACTA%20DEL%20PLE%202024-0009%20[ACTA%20PLE%20EXTRAORDINARI%2023-10-2024].pdf"
 pagines: 5
 paraules: 2675

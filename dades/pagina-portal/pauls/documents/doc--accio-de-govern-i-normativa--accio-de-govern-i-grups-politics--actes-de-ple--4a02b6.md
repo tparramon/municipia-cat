@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43102"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310210007/2013/7bbb2e33-9457-4c37-8b11-92493e2190b9/acta%2026-03-2013.doc"
-data: "2013"
+data: "2013-03-26"
 pdf: "https://media.seu-e.cat/acteca/4310210007/2013/7bbb2e33-9457-4c37-8b11-92493e2190b9/acta%2026-03-2013.doc"
 pagines: 1
 paraules: 207

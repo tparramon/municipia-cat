@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 67/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+67+PAGAMENTS+MAIG+29052026.pdf/b621077d-946e-4e8a-b660-77440bb33db0"
-data: "2026"
+data: "2026-05-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+67+PAGAMENTS+MAIG+29052026.pdf/b621077d-946e-4e8a-b660-77440bb33db0"
 pagines: 3
 paraules: 731

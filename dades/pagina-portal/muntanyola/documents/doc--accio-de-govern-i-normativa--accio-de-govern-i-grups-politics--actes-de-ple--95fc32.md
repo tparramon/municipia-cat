@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08129"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812900000/2022/84e25856-5347-4ab7-8c6a-6eb3bde79194/03%20Acta%20Ple%2011-07-22.pdf"
-data: "2011-07-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/812900000/2022/84e25856-5347-4ab7-8c6a-6eb3bde79194/03%20Acta%20Ple%2011-07-22.pdf"
 pagines: 7
 paraules: 4722

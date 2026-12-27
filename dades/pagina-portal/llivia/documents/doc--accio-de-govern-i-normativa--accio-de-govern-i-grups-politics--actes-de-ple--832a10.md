@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2012/808ff586-0db6-4290-a35e-253ed6e89d61/Esborrany%20acta%20Ple%20dia%2012-07-2012,%20n%fam.%203-2012.pdf"
-data: "2012"
+data: "2012-07-12"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2012/808ff586-0db6-4290-a35e-253ed6e89d61/Esborrany%20acta%20Ple%20dia%2012-07-2012,%20n%fam.%203-2012.pdf"
 pagines: 18
 paraules: 7926

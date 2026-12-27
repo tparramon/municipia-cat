@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08287"
 titol: "Acta ple del 3 de maig de 2023"
 url: "https://www.torrelavit.cat/media/repository/plens_municipals/2023/02-_Acta_PLE_03-05-2023.pdf"
-data: "2023"
+data: "2023-05-03"
 pdf: "https://www.torrelavit.cat/media/repository/plens_municipals/2023/02-_Acta_PLE_03-05-2023.pdf"
 pagines: 3
 paraules: 939

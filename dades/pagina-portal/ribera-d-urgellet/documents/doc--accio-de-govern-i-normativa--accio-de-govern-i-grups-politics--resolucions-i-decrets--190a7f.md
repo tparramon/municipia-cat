@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 83/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+83+APROVACIO+INICIAL+10072023.pdf/3834e6ee-3ca5-4651-9c1e-09342c0f2448"
-data: "2023"
+data: "2023-07-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+83+APROVACIO+INICIAL+10072023.pdf/3834e6ee-3ca5-4651-9c1e-09342c0f2448"
 pagines: 1
 paraules: 329

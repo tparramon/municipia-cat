@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2021/3f140941-df03-4556-b8b1-696e7a5c473a/acta%20ple%20ordinari%2022-6-2021.pdf"
-data: "2021"
+data: "2021-06-22"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2021/3f140941-df03-4556-b8b1-696e7a5c473a/acta%20ple%20ordinari%2022-6-2021.pdf"
 pagines: 7
 paraules: 2307

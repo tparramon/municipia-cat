@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 11/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+11+PERE+LOPEZ+22012021.pdf/9c2876aa-1c90-49cc-9581-8c4f9782eacf"
-data: "2021"
+data: "2021-01-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+11+PERE+LOPEZ+22012021.pdf/9c2876aa-1c90-49cc-9581-8c4f9782eacf"
 pagines: 1
 paraules: 144

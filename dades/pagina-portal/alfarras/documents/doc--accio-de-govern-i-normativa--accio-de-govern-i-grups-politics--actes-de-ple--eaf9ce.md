@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25013"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501380001/2015/d57c0ee6-fb8b-43bb-adf0-6c0c006d0915/Ple%202%20ordinari%2009032015%20Acta.docx"
-data: "2015"
+data: "2015-03-09"
 pdf: "https://media.seu-e.cat/acteca/2501380001/2015/d57c0ee6-fb8b-43bb-adf0-6c0c006d0915/Ple%202%20ordinari%2009032015%20Acta.docx"
 pagines: 1
 paraules: 12948

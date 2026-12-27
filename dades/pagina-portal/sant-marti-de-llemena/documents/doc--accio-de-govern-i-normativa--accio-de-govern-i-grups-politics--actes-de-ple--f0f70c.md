@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17172"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717290004/2013/e887be28-8fa9-4128-b4af-12c54c39aafb/ACTA%20PLE%20ORDINARI%2025-02-13.pdf"
-data: "2025-02-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/1717290004/2013/e887be28-8fa9-4128-b4af-12c54c39aafb/ACTA%20PLE%20ORDINARI%2025-02-13.pdf"
 pagines: 7
 paraules: 2725

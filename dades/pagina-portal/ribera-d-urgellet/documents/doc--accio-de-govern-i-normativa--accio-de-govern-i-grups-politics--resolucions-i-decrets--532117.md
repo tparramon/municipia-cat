@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 138/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+138+MODIFICACIO+CREDIT+5-2026+26102026.pdf/53e0283f-f403-40c2-8e65-610750e11b35"
-data: "2026"
+data: "2026-10-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+138+MODIFICACIO+CREDIT+5-2026+26102026.pdf/53e0283f-f403-40c2-8e65-610750e11b35"
 pagines: 3
 paraules: 458

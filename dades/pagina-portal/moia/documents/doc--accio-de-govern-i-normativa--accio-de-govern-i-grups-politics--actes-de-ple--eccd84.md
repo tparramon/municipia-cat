@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813850006/2013/825e947e-1481-4611-9e26-7ace4427f9f2/10-ACTA%20PLE%20SESSI%d3%2005-09-2013%20EXTRAORDIN%c0RIA.doc"
-data: "2013"
+data: "2013-09-05"
 pdf: "https://media.seu-e.cat/acteca/813850006/2013/825e947e-1481-4611-9e26-7ace4427f9f2/10-ACTA%20PLE%20SESSI%d3%2005-09-2013%20EXTRAORDIN%c0RIA.doc"
 pagines: 1
 paraules: 481

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704640003/2019/4f102a7c-824b-47b5-9aac-0f49f01cde34/ACTA_05022019.pdf"
-data: "2019"
+data: "2019-02-05"
 pdf: "https://media.seu-e.cat/acteca/1704640003/2019/4f102a7c-824b-47b5-9aac-0f49f01cde34/ACTA_05022019.pdf"
 pagines: 30
 paraules: 3875

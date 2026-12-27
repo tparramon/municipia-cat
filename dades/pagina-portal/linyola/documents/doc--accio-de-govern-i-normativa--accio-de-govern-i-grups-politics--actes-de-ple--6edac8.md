@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2018/adfa67ac-21eb-453a-a35b-0482a7f4c6b0/8%20-%20Acta%20Ple%2029-11-2018.pdf"
-data: "2018"
+data: "2018-11-29"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2018/adfa67ac-21eb-453a-a35b-0482a7f4c6b0/8%20-%20Acta%20Ple%2029-11-2018.pdf"
 pagines: 12
 paraules: 5654

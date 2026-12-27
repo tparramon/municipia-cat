@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2021/2584716b-b906-4efc-8abb-59b0b803249e/ACTA%20DEL%20PLE%202021-0009%20[Acta%20Ple%20sessi%f3%20extraordin%e0ria%2025-10-2021].pdf"
-data: "2021"
+data: "2021-10-25"
 pdf: "https://media.seu-e.cat/acteca/803990004/2021/2584716b-b906-4efc-8abb-59b0b803249e/ACTA%20DEL%20PLE%202021-0009%20[Acta%20Ple%20sessi%f3%20extraordin%e0ria%2025-10-2021].pdf"
 pagines: 15
 paraules: 6423

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2019/d46ce514-bef8-40fc-b48d-011968e5eb04/ACTA%20NUM.%2012%20PEX%205-12-2019%20%20TRAMESA.pdf"
-data: "2019"
+data: "2019-12-05"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2019/d46ce514-bef8-40fc-b48d-011968e5eb04/ACTA%20NUM.%2012%20PEX%205-12-2019%20%20TRAMESA.pdf"
 pagines: 4
 paraules: 642

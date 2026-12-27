@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43907"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390760009/2015/3b5bf0ae-4ee3-48a6-9991-66b47ba61f1f/Acta%20Ext.%2028-04-2015.pdf"
-data: "2015"
+data: "2015-04-28"
 pdf: "https://media.seu-e.cat/acteca/4390760009/2015/3b5bf0ae-4ee3-48a6-9991-66b47ba61f1f/Acta%20Ext.%2028-04-2015.pdf"
 pagines: 20
 paraules: 4894

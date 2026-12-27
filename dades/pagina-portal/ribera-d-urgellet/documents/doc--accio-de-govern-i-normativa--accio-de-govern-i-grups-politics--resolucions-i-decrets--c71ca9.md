@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 34/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+34+APROVA+LIQUIDACIO+2024+08042025.pdf/293632a2-be85-41e4-9a77-2519108e1570"
-data: "2025"
+data: "2025-04-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+34+APROVA+LIQUIDACIO+2024+08042025.pdf/293632a2-be85-41e4-9a77-2519108e1570"
 pagines: 13
 paraules: 3069

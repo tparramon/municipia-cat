@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814450006/2019/1cbb50ff-88d8-46d9-a788-0b6be5937e37/ACTA%20PLE%2012-2-2019%20ANONIMITZADA.pdf"
-data: "2019"
+data: "2019-02-12"
 pdf: "https://media.seu-e.cat/acteca/814450006/2019/1cbb50ff-88d8-46d9-a788-0b6be5937e37/ACTA%20PLE%2012-2-2019%20ANONIMITZADA.pdf"
 pagines: 52
 paraules: 20641

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2022/11a288dc-1735-49bb-9fd6-37e4b48b6097/Sessio%202_Ple%20ordinari%2029032022.pdf"
-data: "2022"
+data: "2022-03-29"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2022/11a288dc-1735-49bb-9fd6-37e4b48b6097/Sessio%202_Ple%20ordinari%2029032022.pdf"
 pagines: 44
 paraules: 16309

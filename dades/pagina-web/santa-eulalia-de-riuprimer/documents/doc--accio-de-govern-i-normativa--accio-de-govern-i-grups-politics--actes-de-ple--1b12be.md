@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Acta Ple extraordinari 1 de febrer de 2021"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_EXTRAORDINARI_01022021.pdf"
-data: "2021"
+data: "2021-02-01"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_EXTRAORDINARI_01022021.pdf"
 pagines: 20
 paraules: 10882

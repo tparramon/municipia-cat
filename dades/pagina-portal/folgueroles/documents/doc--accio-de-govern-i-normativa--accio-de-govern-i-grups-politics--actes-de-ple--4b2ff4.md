@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808320002/2018/648e8a41-04ae-4418-ba69-c0e5fe1292d3/1032%200001%202018%20ESBORRANY%20ACTA_PLE%2028022018.pdf"
-data: "2018"
+data: "2018-02-28"
 pdf: "https://media.seu-e.cat/acteca/808320002/2018/648e8a41-04ae-4418-ba69-c0e5fe1292d3/1032%200001%202018%20ESBORRANY%20ACTA_PLE%2028022018.pdf"
 pagines: 20
 paraules: 9531

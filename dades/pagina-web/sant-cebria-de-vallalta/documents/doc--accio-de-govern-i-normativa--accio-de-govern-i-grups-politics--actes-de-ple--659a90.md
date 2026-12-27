@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08203"
 titol: "Acta del Ple extraordinari del 28 d'octubre de 2021"
 url: "https://www.stcebria.cat/media/repository/documents_oficials/actes_del_ple/2021/7._Acta_del_Ple_extraordinari_del_28-10-2021.pdf"
-data: "2021"
+data: "2021-10-28"
 pdf: "https://www.stcebria.cat/media/repository/documents_oficials/actes_del_ple/2021/7._Acta_del_Ple_extraordinari_del_28-10-2021.pdf"
 pagines: 32
 paraules: 14159

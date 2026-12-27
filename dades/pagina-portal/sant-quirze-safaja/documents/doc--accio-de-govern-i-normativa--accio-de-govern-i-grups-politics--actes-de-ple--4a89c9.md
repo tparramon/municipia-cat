@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2026/73d5ed00-2eb0-41e1-a560-6c6c0a642d21/ACTA_PLE%20EXTRA%20URGENT%2026012026.pdf"
-data: "2026"
+data: "2026-01-26"
 pdf: "https://media.seu-e.cat/acteca/823970005/2026/73d5ed00-2eb0-41e1-a560-6c6c0a642d21/ACTA_PLE%20EXTRA%20URGENT%2026012026.pdf"
 pagines: 12
 paraules: 5577

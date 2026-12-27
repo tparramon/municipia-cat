@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317790004/2017/876cba05-0eb1-4565-b1b6-0f00674e4ff1/1-%2001-01-27%20ORDINARIA.pdf"
-data: "2001-01-27"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/4317790004/2017/876cba05-0eb1-4565-b1b6-0f00674e4ff1/1-%2001-01-27%20ORDINARIA.pdf"
 pagines: 11
 paraules: 2851

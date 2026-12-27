@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08176"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817640003/2012/8520e049-2a1a-4eb3-8dfb-f5c4d022da6a/Acta%20del%20Ple%20de%2016-11-2012.pdf"
-data: "2012"
+data: "2012-11-16"
 pdf: "https://media.seu-e.cat/acteca/817640003/2012/8520e049-2a1a-4eb3-8dfb-f5c4d022da6a/Acta%20del%20Ple%20de%2016-11-2012.pdf"
 pagines: 6
 paraules: 2740

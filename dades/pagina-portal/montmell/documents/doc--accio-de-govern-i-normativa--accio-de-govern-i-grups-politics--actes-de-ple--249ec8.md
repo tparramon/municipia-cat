@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309010007/2024/781e50f0-fbd0-4de6-b88d-4ae75b973059/04-ACTA%2015-05-2024%20EXTRAORD.pdf"
-data: "2024"
+data: "2024-05-15"
 pdf: "https://media.seu-e.cat/acteca/4309010007/2024/781e50f0-fbd0-4de6-b88d-4ae75b973059/04-ACTA%2015-05-2024%20EXTRAORD.pdf"
 pagines: 4
 paraules: 1519

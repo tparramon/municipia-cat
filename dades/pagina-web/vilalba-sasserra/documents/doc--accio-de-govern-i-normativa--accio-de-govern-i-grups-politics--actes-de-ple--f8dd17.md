@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "Convocatòria"
 url: "https://www.vilalbasasserra.cat/media/repository/documents_oficials/actes_del_ple/2024/Anunci_13-06-2024.pdf"
-data: "2024"
+data: "2024-06-13"
 pdf: "https://www.vilalbasasserra.cat/media/repository/documents_oficials/actes_del_ple/2024/Anunci_13-06-2024.pdf"
 pagines: 2
 paraules: 272

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2011/65639c84-5ca1-4384-b4b8-3f031c4b73e5/PLE%20EXT%2026-04-2011.PDF"
-data: "2011"
+data: "2011-04-26"
 pdf: "https://media.seu-e.cat/acteca/816400000/2011/65639c84-5ca1-4384-b4b8-3f031c4b73e5/PLE%20EXT%2026-04-2011.PDF"
 pagines: 6
 paraules: 1561

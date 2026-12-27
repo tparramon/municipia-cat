@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2026/1974167d-5291-4790-a0b4-42290a4a6181/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%20PLE%2017-4-2026.pdf"
-data: "2026"
+data: "2026-04-17"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2026/1974167d-5291-4790-a0b4-42290a4a6181/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%20PLE%2017-4-2026.pdf"
 pagines: 7
 paraules: 1636

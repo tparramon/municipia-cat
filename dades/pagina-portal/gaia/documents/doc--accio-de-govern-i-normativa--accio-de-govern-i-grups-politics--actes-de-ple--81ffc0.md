@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809020002/2017/e04ecc85-5a46-4dc5-9677-f11419e89816/Acta%20del%20Ple%20extraordinari%2021032017.pdf"
-data: "2017"
+data: "2017-03-21"
 pdf: "https://media.seu-e.cat/acteca/809020002/2017/e04ecc85-5a46-4dc5-9677-f11419e89816/Acta%20del%20Ple%20extraordinari%2021032017.pdf"
 pagines: 5
 paraules: 1744

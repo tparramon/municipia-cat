@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2018/62cbed56-8242-4160-8ddc-f20d2b264ade/ACTA%2013%20%20%20%2027-12-18%20ex%20i%20urg.pdf"
-data: "2027-12-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2018/62cbed56-8242-4160-8ddc-f20d2b264ade/ACTA%2013%20%20%20%2027-12-18%20ex%20i%20urg.pdf"
 pagines: 5
 paraules: 1664

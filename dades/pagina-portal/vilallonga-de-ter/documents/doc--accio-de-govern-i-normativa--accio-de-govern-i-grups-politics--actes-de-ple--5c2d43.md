@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2023/39a8b8c3-a089-42d5-87c4-3dea78420c0b/ACTA%208%20PLE%20extr.%2020112023.pdf"
-data: "2023"
+data: "2023-11-20"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2023/39a8b8c3-a089-42d5-87c4-3dea78420c0b/ACTA%208%20PLE%20extr.%2020112023.pdf"
 pagines: 11
 paraules: 6113

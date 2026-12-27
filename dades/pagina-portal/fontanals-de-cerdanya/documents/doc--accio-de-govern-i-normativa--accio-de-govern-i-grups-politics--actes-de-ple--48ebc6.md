@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706940003/2023/29fd85d6-86bb-45a7-b48f-646dbeda9f7b/ACTA%2008%20PLE%20ORDINARI%2026092023.pdf"
-data: "2023"
+data: "2023-09-26"
 pdf: "https://media.seu-e.cat/acteca/1706940003/2023/29fd85d6-86bb-45a7-b48f-646dbeda9f7b/ACTA%2008%20PLE%20ORDINARI%2026092023.pdf"
 pagines: 21
 paraules: 6712

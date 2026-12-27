@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2018/de4d6e9a-38a0-482c-9614-de62f0b163fc/Acta%20Ple%20ordinari%209-4-2018.pdf"
-data: "2018"
+data: "2018-04-09"
 pdf: "https://media.seu-e.cat/acteca/810690004/2018/de4d6e9a-38a0-482c-9614-de62f0b163fc/Acta%20Ple%20ordinari%209-4-2018.pdf"
 pagines: 18
 paraules: 7970

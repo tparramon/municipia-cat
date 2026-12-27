@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 55/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+55+LLIC+OBRES+POL+DOMINGO+26032024.pdf/cf5fb9a5-dda4-4435-b189-68f384dc6d8d"
-data: "2024"
+data: "2024-03-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+55+LLIC+OBRES+POL+DOMINGO+26032024.pdf/cf5fb9a5-dda4-4435-b189-68f384dc6d8d"
 pagines: 6
 paraules: 1573

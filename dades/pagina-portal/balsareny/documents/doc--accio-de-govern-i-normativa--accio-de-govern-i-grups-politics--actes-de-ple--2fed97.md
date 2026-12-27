@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2022/f66e4aef-3073-4ba4-889e-9e208b1c00f0/3.%20Acta%2010-3-2022%20anonimitzada.pdf"
-data: "2022"
+data: "2022-03-10"
 pdf: "https://media.seu-e.cat/acteca/801800000/2022/f66e4aef-3073-4ba4-889e-9e208b1c00f0/3.%20Acta%2010-3-2022%20anonimitzada.pdf"
 pagines: 20
 paraules: 8924

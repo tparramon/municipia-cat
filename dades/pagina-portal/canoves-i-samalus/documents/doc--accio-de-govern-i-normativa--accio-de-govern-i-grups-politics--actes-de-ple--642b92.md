@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2016/f6e82ff2-a9dd-464b-9854-49f812b8b0c2/Ple%20n%BA4%201-6-2016.%20Sorteig%20mesas%20eleccions%20generals.docx"
-data: "2016"
+data: "2016-06-01"
 pdf: "https://media.seu-e.cat/acteca/804250006/2016/f6e82ff2-a9dd-464b-9854-49f812b8b0c2/Ple%20n%BA4%201-6-2016.%20Sorteig%20mesas%20eleccions%20generals.docx"
 pagines: 1
 paraules: 654

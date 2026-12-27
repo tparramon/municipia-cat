@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Modificació de pressupost 09/2024"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2024/decret-2024decr000336-modificacio-de-pressupost-09_2024-per-incorporacio-de-romanents-de-credit-26042024.pdf/view"
-data: "2024"
+data: "2024-04-26"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2024/decret-2024decr000336-modificacio-de-pressupost-09_2024-per-incorporacio-de-romanents-de-credit-26042024.pdf/view"
 pagines: 5
 paraules: 667

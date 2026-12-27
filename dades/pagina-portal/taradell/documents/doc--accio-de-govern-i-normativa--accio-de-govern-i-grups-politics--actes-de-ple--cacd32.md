@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2021/4cd0dc4f-ebe5-4de9-a3a9-dffe0caaadbd/Acta%2003%20Ple%2011-02-2021.pdf"
-data: "2021"
+data: "2021-02-11"
 pdf: "https://media.seu-e.cat/acteca/827850006/2021/4cd0dc4f-ebe5-4de9-a3a9-dffe0caaadbd/Acta%2003%20Ple%2011-02-2021.pdf"
 pagines: 21
 paraules: 8286

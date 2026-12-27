@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 42/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+42+APROVA+PLA+PRESSUP+MIG+TERMINI+05032024.pdf/fc9c4240-7aa8-4a48-8cac-96f392be0f4c"
-data: "2024"
+data: "2024-03-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+42+APROVA+PLA+PRESSUP+MIG+TERMINI+05032024.pdf/fc9c4240-7aa8-4a48-8cac-96f392be0f4c"
 pagines: 4
 paraules: 785

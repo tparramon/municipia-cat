@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2016/4e68247b-109e-4759-8b7c-b492544e8e37/ACTA%20PLE%2025-01-2016.pdf"
-data: "2016"
+data: "2016-01-25"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2016/4e68247b-109e-4759-8b7c-b492544e8e37/ACTA%20PLE%2025-01-2016.pdf"
 pagines: 18
 paraules: 9005

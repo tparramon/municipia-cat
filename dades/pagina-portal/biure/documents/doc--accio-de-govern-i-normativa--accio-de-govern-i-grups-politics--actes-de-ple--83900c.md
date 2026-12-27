@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17234"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723480001/2024/826471b9-c27b-46d0-b84b-eec050c1410e/acta%20ple%20extraordinari%20urgent%2002022024.pdf"
-data: "2024"
+data: "2024-02-02"
 pdf: "https://media.seu-e.cat/acteca/1723480001/2024/826471b9-c27b-46d0-b84b-eec050c1410e/acta%20ple%20extraordinari%20urgent%2002022024.pdf"
 pagines: 5
 paraules: 1662

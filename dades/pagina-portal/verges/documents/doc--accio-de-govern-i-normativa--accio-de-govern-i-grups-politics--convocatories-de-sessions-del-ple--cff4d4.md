@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17211"
 titol: "Convocatòria de Ple de 27 de setembre de 2018"
 url: "https://www.seu-e.cat/documents/2279800/9013316/2018-09-27+Convocat%C3%B2ria+Ple.doc/d1c5b00f-d477-4bc2-9cd9-f90ac8e86929"
-data: "2018"
+data: "2018-09-27"
 pdf: "https://www.seu-e.cat/documents/2279800/9013316/2018-09-27+Convocat%C3%B2ria+Ple.doc/d1c5b00f-d477-4bc2-9cd9-f90ac8e86929"
 pagines: 1
 paraules: 218

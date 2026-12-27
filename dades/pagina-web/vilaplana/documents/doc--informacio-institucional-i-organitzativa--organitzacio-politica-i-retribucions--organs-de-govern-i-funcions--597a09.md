@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[29.10.2013] Acta Ple Ordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2013/de596ba8-f509-46c3-8280-216a27d5d9cf/9.-%2029-10-2013%20Ordin%e0ria.pdf"
-data: "2013"
+data: "2013-10-29"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2013/de596ba8-f509-46c3-8280-216a27d5d9cf/9.-%2029-10-2013%20Ordin%e0ria.pdf"
 pagines: 4
 paraules: 1418

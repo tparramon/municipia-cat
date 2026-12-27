@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2012/cac64ddc-a1d8-4cbe-a03f-0530cbaa9383/5.-%20ACTA%2017-12-2012.pdf"
-data: "2012"
+data: "2012-12-17"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2012/cac64ddc-a1d8-4cbe-a03f-0530cbaa9383/5.-%20ACTA%2017-12-2012.pdf"
 pagines: 10
 paraules: 3832

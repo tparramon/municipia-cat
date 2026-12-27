@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704050006/2022/55b298b0-77d5-4ac7-956e-e212b3978d6f/Acta%20de%20ple_25-05-2022.pdf"
-data: "2022"
+data: "2022-05-25"
 pdf: "https://media.seu-e.cat/acteca/1704050006/2022/55b298b0-77d5-4ac7-956e-e212b3978d6f/Acta%20de%20ple_25-05-2022.pdf"
 pagines: 22
 paraules: 9310

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2018/bd7ac1eb-45de-4e73-85df-78c8109e45f7/Acta%20del%20Ple%2012-12-18.pdf"
-data: "2012-12-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/817860009/2018/bd7ac1eb-45de-4e73-85df-78c8109e45f7/Acta%20del%20Ple%2012-12-18.pdf"
 pagines: 4
 paraules: 1298

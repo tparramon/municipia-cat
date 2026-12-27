@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314440003/2018/150f6c62-5c49-435b-bfcd-d713f85648e8/Ple%20%2019-3-2018.pdf"
-data: "2018"
+data: "2018-03-19"
 pdf: "https://media.seu-e.cat/acteca/4314440003/2018/150f6c62-5c49-435b-bfcd-d713f85648e8/Ple%20%2019-3-2018.pdf"
 pagines: 12
 paraules: 8673

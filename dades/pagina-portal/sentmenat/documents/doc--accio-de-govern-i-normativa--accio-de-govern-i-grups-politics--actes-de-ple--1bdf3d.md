@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2012/10d28437-a044-443e-bbdb-6b2d6b3eb898/ACTA%20PLE%20EXT%2020-12-12.pdf"
-data: "2020-12-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/826710007/2012/10d28437-a044-443e-bbdb-6b2d6b3eb898/ACTA%20PLE%20EXT%2020-12-12.pdf"
 pagines: 3
 paraules: 1374

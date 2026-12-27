@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43060"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306070005/2019/1fc616ac-c12a-4cbf-a99d-4a10c37bafd5/20190329_Acta%20JG%2001-11-01-19%20corregida%20i%20OK.pdf"
-data: "2001-11-01"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4306070005/2019/1fc616ac-c12a-4cbf-a99d-4a10c37bafd5/20190329_Acta%20JG%2001-11-01-19%20corregida%20i%20OK.pdf"
 pagines: 41
 paraules: 15224

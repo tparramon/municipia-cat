@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43107"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310740003/2019/b9a7640d-bc15-477f-b69b-67f8324aa51e/Acta%20ple%2025-07-2019.pdf"
-data: "2019"
+data: "2019-07-25"
 pdf: "https://media.seu-e.cat/acteca/4310740003/2019/b9a7640d-bc15-477f-b69b-67f8324aa51e/Acta%20ple%2025-07-2019.pdf"
 pagines: 9
 paraules: 3684

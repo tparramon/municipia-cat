@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2018/5cd41659-a98a-41ef-9229-5fe7da20bce4/01%2022-02-2018%20-sense%20dades%20personals-.pdf"
-data: "2018"
+data: "2018-02-22"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2018/5cd41659-a98a-41ef-9229-5fe7da20bce4/01%2022-02-2018%20-sense%20dades%20personals-.pdf"
 pagines: 18
 paraules: 8280

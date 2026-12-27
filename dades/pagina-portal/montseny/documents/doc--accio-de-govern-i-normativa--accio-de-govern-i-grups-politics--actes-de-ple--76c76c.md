@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2025/31f70905-3bbb-460c-a355-d9d02c9fc833/Acta%20Ple%20Ordinari%2028072025.pdf"
-data: "2025"
+data: "2025-07-28"
 pdf: "https://media.seu-e.cat/acteca/813790004/2025/31f70905-3bbb-460c-a355-d9d02c9fc833/Acta%20Ple%20Ordinari%2028072025.pdf"
 pagines: 25
 paraules: 11347

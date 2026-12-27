@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08110"
 titol: "Document"
 url: "https://seu-e.cat/documents/804755/20288420/11_Sent%C3%A8ncia+4751-2025+de+22-12-2025_ROGASA.pdf/aca56c7f-7cbf-40c6-9370-94d50b167a2b"
-data: "2025"
+data: "2025-12-22"
 pdf: "https://seu-e.cat/documents/804755/20288420/11_Sent%C3%A8ncia+4751-2025+de+22-12-2025_ROGASA.pdf/aca56c7f-7cbf-40c6-9370-94d50b167a2b"
 pagines: 50
 paraules: 22274

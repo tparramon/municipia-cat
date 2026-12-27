@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2024/6ea8234b-ce97-43ec-87eb-c4cb9c1ca539/ACTA%20PLE%20EXTRAORD%2004032024%2023042024.pdf"
-data: "2024"
+data: "2024-03-04"
 pdf: "https://media.seu-e.cat/acteca/802530008/2024/6ea8234b-ce97-43ec-87eb-c4cb9c1ca539/ACTA%20PLE%20EXTRAORD%2004032024%2023042024.pdf"
 pagines: 4
 paraules: 1554

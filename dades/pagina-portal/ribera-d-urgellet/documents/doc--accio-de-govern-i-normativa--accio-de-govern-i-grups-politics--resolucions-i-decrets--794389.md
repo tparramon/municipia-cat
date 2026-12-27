@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 55/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+55+INICI+EXP+22042026.pdf/ff1ae095-8519-4db1-ae1b-a2a3639e45e6"
-data: "2026"
+data: "2026-04-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+55+INICI+EXP+22042026.pdf/ff1ae095-8519-4db1-ae1b-a2a3639e45e6"
 pagines: 2
 paraules: 591

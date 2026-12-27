@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2015/1cef2730-40e6-4db8-83e4-e9087c7add71/ACTA%20Ple%2024-11-2015.pdf"
-data: "2015"
+data: "2015-11-24"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2015/1cef2730-40e6-4db8-83e4-e9087c7add71/ACTA%20Ple%2024-11-2015.pdf"
 pagines: 34
 paraules: 16674

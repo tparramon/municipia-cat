@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Convocatòria del Ple del dia 3 de juny de 2024"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/04_2024_03062024/DEC_CONVOC_PLE_ORDINARI_03062024_27052024.pdf"
-data: "2024"
+data: "2024-06-03"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/04_2024_03062024/DEC_CONVOC_PLE_ORDINARI_03062024_27052024.pdf"
 pagines: 1
 paraules: 360

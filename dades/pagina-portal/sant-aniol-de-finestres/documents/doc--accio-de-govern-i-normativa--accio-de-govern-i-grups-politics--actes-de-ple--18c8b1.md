@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17183"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718330008/2019/0f702418-7c80-479a-a91d-700cc621a51a/Acta%20Ple%20extraord%202%2003042019.pdf"
-data: "2019"
+data: "2019-04-03"
 pdf: "https://media.seu-e.cat/acteca/1718330008/2019/0f702418-7c80-479a-a91d-700cc621a51a/Acta%20Ple%20extraord%202%2003042019.pdf"
 pagines: 7
 paraules: 3965

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308590004/2014/2cf79169-8d41-428d-a180-21b1fb13e90f/acta%20extraordin%e0ria%2025-07-14.doc"
-data: "2025-07-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/4308590004/2014/2cf79169-8d41-428d-a180-21b1fb13e90f/acta%20extraordin%e0ria%2025-07-14.doc"
 pagines: 1
 paraules: 256

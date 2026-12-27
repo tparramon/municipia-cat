@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2020/4d1c20c6-978d-4456-9c13-b0f08af0e701/ACTA_PLE_19102020_SIGNAT.pdf"
-data: "2020"
+data: "2020-10-19"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2020/4d1c20c6-978d-4456-9c13-b0f08af0e701/ACTA_PLE_19102020_SIGNAT.pdf"
 pagines: 11
 paraules: 3002

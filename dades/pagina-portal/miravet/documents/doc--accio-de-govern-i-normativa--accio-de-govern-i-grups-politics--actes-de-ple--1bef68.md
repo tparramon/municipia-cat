@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43084"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308460009/2011/f124b3c4-b4c9-4a87-8ea8-f3add2f4e65c/Acta_Ple_05.2011_08062011_signada.pdf"
-data: "2011"
+data: "2011-06-08"
 pdf: "https://media.seu-e.cat/acteca/4308460009/2011/f124b3c4-b4c9-4a87-8ea8-f3add2f4e65c/Acta_Ple_05.2011_08062011_signada.pdf"
 pagines: 2
 paraules: 377

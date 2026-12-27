@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814450006/2017/8f696f38-4753-462f-b8a5-95bb21f0b01a/ACTA%20PLE%20EXTRAORDINARI%20%2019-07-2017%20anonimitzada.doc"
-data: "2017"
+data: "2017-07-19"
 pdf: "https://media.seu-e.cat/acteca/814450006/2017/8f696f38-4753-462f-b8a5-95bb21f0b01a/ACTA%20PLE%20EXTRAORDINARI%20%2019-07-2017%20anonimitzada.doc"
 pagines: 1
 paraules: 14382

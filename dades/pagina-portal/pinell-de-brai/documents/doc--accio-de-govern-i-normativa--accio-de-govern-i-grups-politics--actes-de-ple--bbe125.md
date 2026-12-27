@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2013/5330be0d-0dc3-4b80-8184-a74e08cacfbe/acta%2015-5-2013-borrador.doc"
-data: "2013"
+data: "2013-05-15"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2013/5330be0d-0dc3-4b80-8184-a74e08cacfbe/acta%2015-5-2013-borrador.doc"
 pagines: 1
 paraules: 9053

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2019/f6b6b097-2cd3-4865-a14f-332e1432d636/ACTA%2017-10-2019%20EXTRA%20I%20URGENT.pdf"
-data: "2019"
+data: "2019-10-17"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2019/f6b6b097-2cd3-4865-a14f-332e1432d636/ACTA%2017-10-2019%20EXTRA%20I%20URGENT.pdf"
 pagines: 4
 paraules: 1730

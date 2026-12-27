@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707730008/2024/4318de42-171d-43c8-b8cf-7f375a34332f/Acta%20Ple%2006052024.pdf"
-data: "2024"
+data: "2024-05-06"
 pdf: "https://media.seu-e.cat/acteca/1707730008/2024/4318de42-171d-43c8-b8cf-7f375a34332f/Acta%20Ple%2006052024.pdf"
 pagines: 9
 paraules: 3483

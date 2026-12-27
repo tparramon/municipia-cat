@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2012/12ae1270-6f1c-4d73-88f0-9c24a9ad1b78/ACTA%20SESSIO%20EXTR.%204-4-2012.doc"
-data: "2012"
+data: "2012-04-04"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2012/12ae1270-6f1c-4d73-88f0-9c24a9ad1b78/ACTA%20SESSIO%20EXTR.%204-4-2012.doc"
 pagines: 1
 paraules: 482

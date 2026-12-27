@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni CatSalut manteniment consultori 2024"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONVENI_CATSALUT_MANTENIMENT-CONSULTORI-MEDIC_2024_23102023.pdf"
-data: "2024"
+data: "2023-10-23"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONVENI_CATSALUT_MANTENIMENT-CONSULTORI-MEDIC_2024_23102023.pdf"
 pagines: 4
 paraules: 1462

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08280"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828020002/2026/6c4c4a57-48bc-488f-8235-cc05b17f8aef/2026_1_PLE%20EXTRAORDINARI_05022026.pdf"
-data: "2026"
+data: "2026-02-05"
 pdf: "https://media.seu-e.cat/acteca/828020002/2026/6c4c4a57-48bc-488f-8235-cc05b17f8aef/2026_1_PLE%20EXTRAORDINARI_05022026.pdf"
 pagines: 11
 paraules: 4748

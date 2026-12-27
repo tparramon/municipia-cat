@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2014/34f04ec9-dad1-40cb-8886-beed9cf39cc9/ACTA%2006%20EXTRA%2022-10-2014.pdf"
-data: "2014"
+data: "2014-10-22"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2014/34f04ec9-dad1-40cb-8886-beed9cf39cc9/ACTA%2006%20EXTRA%2022-10-2014.pdf"
 pagines: 6
 paraules: 2176

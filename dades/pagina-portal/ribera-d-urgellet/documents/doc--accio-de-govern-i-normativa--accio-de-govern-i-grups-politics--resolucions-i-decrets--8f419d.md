@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 104/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+104+PAGAMENT+SETEMBRE+08092023.pdf/3aaa2f72-5d0d-4161-a11f-d5dc6673741f"
-data: "2023"
+data: "2023-09-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+104+PAGAMENT+SETEMBRE+08092023.pdf/3aaa2f72-5d0d-4161-a11f-d5dc6673741f"
 pagines: 1
 paraules: 132

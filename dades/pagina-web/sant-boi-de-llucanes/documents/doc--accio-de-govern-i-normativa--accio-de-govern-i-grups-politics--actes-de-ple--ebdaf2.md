@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinaria del Ple del dia 12 de juliol de 2022"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_04/ACTA_PLE_2022_4_ORDINARI_12072022.pdf"
-data: "2022"
+data: "2022-07-12"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_04/ACTA_PLE_2022_4_ORDINARI_12072022.pdf"
 pagines: 10
 paraules: 4803

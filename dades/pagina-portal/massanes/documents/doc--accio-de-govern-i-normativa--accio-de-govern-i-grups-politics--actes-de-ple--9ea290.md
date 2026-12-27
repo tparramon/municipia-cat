@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710190004/2020/d715ddd5-431b-4b5e-8236-8c51dd5690d4/ACTA%20PLE%20ORDINARI%2030012020.pdf"
-data: "2020"
+data: "2020-01-30"
 pdf: "https://media.seu-e.cat/acteca/1710190004/2020/d715ddd5-431b-4b5e-8236-8c51dd5690d4/ACTA%20PLE%20ORDINARI%2030012020.pdf"
 pagines: 20
 paraules: 8253

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 137/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+137+MODIFICACIO+CREDIT+3-2026+26102026.pdf/7791c9ad-99e0-49fa-95fb-603a38d4e378"
-data: "2026"
+data: "2026-10-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+137+MODIFICACIO+CREDIT+3-2026+26102026.pdf/7791c9ad-99e0-49fa-95fb-603a38d4e378"
 pagines: 2
 paraules: 463

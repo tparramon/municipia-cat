@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2022/e523f36e-ea91-40bc-8011-2d9d88140fcf/Ple%20extrarodinari%20i%20urgent%2021-07-2022.pdf"
-data: "2022"
+data: "2022-07-21"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2022/e523f36e-ea91-40bc-8011-2d9d88140fcf/Ple%20extrarodinari%20i%20urgent%2021-07-2022.pdf"
 pagines: 3
 paraules: 831

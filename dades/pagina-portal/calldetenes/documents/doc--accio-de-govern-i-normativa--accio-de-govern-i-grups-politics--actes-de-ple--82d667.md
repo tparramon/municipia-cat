@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2013/c02d6510-21fe-49e2-9a82-02097c873576/4.-PREACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%208-4-2013.docx"
-data: "2013"
+data: "2013-04-08"
 pdf: "https://media.seu-e.cat/acteca/803700000/2013/c02d6510-21fe-49e2-9a82-02097c873576/4.-PREACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%208-4-2013.docx"
 pagines: 1
 paraules: 5333

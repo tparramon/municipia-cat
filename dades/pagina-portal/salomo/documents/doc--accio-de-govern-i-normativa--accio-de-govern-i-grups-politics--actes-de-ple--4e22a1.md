@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313590004/2018/2c218f17-f7ab-4809-a8b4-4379f498a327/06%20Ordinari%2009-10-2018.pdf"
-data: "2018"
+data: "2018-10-09"
 pdf: "https://media.seu-e.cat/acteca/4313590004/2018/2c218f17-f7ab-4809-a8b4-4379f498a327/06%20Ordinari%2009-10-2018.pdf"
 pagines: 6
 paraules: 2533

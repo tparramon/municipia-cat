@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2012/778cfcd4-7d1c-4cbe-8482-beb103a40afd/Esborrany%20acta%2004%2019-07-2012.pdf"
-data: "2012"
+data: "2012-07-19"
 pdf: "https://media.seu-e.cat/acteca/824600000/2012/778cfcd4-7d1c-4cbe-8482-beb103a40afd/Esborrany%20acta%2004%2019-07-2012.pdf"
 pagines: 7
 paraules: 2353

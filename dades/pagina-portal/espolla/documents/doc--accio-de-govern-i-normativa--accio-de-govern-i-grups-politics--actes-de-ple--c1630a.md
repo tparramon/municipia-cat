@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2018/8ebb7658-07d9-45c5-a556-65095c9ed143/ACTA%20ORDINARIA%203_18%2027072018.pdf"
-data: "2018"
+data: "2018-07-27"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2018/8ebb7658-07d9-45c5-a556-65095c9ed143/ACTA%20ORDINARIA%203_18%2027072018.pdf"
 pagines: 12
 paraules: 670

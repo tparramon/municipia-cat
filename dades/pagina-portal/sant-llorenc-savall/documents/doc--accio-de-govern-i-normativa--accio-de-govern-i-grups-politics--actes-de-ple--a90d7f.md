@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2017/703f85f5-a9a9-4118-b740-d3d5e22a7495/ACTA%20ORDIN%c0RIA%2025-10-2017.pdf"
-data: "2017"
+data: "2017-10-25"
 pdf: "https://media.seu-e.cat/acteca/822330008/2017/703f85f5-a9a9-4118-b740-d3d5e22a7495/ACTA%20ORDIN%c0RIA%2025-10-2017.pdf"
 pagines: 11
 paraules: 5905

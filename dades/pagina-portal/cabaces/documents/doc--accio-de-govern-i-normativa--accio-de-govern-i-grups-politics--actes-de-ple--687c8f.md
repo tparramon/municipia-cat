@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2017/39ad4113-8998-4af0-91d3-f6eaded55822/ACTA%2023-11-2017.pdf"
-data: "2017"
+data: "2017-11-23"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2017/39ad4113-8998-4af0-91d3-f6eaded55822/ACTA%2023-11-2017.pdf"
 pagines: 11
 paraules: 4798

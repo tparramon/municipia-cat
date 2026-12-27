@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 156/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+156+ATORGANT+VENDA+VEHICLE+24112026.pdf/27500fd2-775a-47e6-bf9f-d1bf01336578"
-data: "2026"
+data: "2026-11-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+156+ATORGANT+VENDA+VEHICLE+24112026.pdf/27500fd2-775a-47e6-bf9f-d1bf01336578"
 pagines: 2
 paraules: 561

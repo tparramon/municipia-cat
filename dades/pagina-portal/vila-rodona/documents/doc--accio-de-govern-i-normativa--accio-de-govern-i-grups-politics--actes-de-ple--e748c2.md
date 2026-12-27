@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2018/f33c2bd6-596d-49d3-832a-2c7917d790eb/20180615_ACTA%20DEL%20PLE%202018-0004%20[ACTA%2011-06-2018].pdf"
-data: "2018"
+data: "2018-06-11"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2018/f33c2bd6-596d-49d3-832a-2c7917d790eb/20180615_ACTA%20DEL%20PLE%202018-0004%20[ACTA%2011-06-2018].pdf"
 pagines: 33
 paraules: 13214

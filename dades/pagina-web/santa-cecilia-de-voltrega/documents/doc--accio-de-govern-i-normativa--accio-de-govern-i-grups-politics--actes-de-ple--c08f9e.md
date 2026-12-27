@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Convocatòria del Ple extraordinari del dia 27 de juny de 2023"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2023/05_27062023/DEC_CONVOC_PLE_EXTRA_27062023_27062023.pdf"
-data: "2023"
+data: "2023-06-27"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2023/05_27062023/DEC_CONVOC_PLE_EXTRA_27062023_27062023.pdf"
 pagines: 1
 paraules: 390

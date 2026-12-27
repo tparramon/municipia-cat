@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512880001/2016/73dfa763-2545-4147-96be-2240ebdda282/acta%2023-2-2016.pdf"
-data: "2016"
+data: "2016-02-23"
 pdf: "https://media.seu-e.cat/acteca/2512880001/2016/73dfa763-2545-4147-96be-2240ebdda282/acta%2023-2-2016.pdf"
 pagines: 5
 paraules: 1962

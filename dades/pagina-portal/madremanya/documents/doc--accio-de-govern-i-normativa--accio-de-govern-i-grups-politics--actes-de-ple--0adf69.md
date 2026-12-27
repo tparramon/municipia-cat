@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17097"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709790004/2013/0231c0b6-b31d-4b0d-af2e-45a070af64e7/Ple%202013-11-21.pdf"
-data: "2013"
+data: "2013-11-21"
 pdf: "https://media.seu-e.cat/acteca/1709790004/2013/0231c0b6-b31d-4b0d-af2e-45a070af64e7/Ple%202013-11-21.pdf"
 pagines: 3
 paraules: 1171

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812870005/2010/06e3d5d1-9cd5-44c3-9542-ad6fd141bf7c/09-10-11-02NOVEMBRE-%20ACTASEU02112010%20DEFIFINTIVA.doc"
-data: "2010"
+data: "2010-11-02"
 pdf: "https://media.seu-e.cat/acteca/812870005/2010/06e3d5d1-9cd5-44c3-9542-ad6fd141bf7c/09-10-11-02NOVEMBRE-%20ACTASEU02112010%20DEFIFINTIVA.doc"
 pagines: 1
 paraules: 1168

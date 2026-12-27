@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302650006/2020/2d19f9e3-c471-4741-885a-08d5dda724fe/PLE%20EXTRAORDINARI%2013112020.pdf"
-data: "2020"
+data: "2020-11-13"
 pdf: "https://media.seu-e.cat/acteca/4302650006/2020/2d19f9e3-c471-4741-885a-08d5dda724fe/PLE%20EXTRAORDINARI%2013112020.pdf"
 pagines: 3
 paraules: 787

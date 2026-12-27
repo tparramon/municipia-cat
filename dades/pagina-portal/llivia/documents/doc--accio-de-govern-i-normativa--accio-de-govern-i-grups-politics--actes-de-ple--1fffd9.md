@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2015/02928691-b43a-4b11-88d0-79679369e17f/Esborrany%20acta%20Sessi%f3%20constitutiva%206-2015%2013-06-2015.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2015/02928691-b43a-4b11-88d0-79679369e17f/Esborrany%20acta%20Sessi%f3%20constitutiva%206-2015%2013-06-2015.pdf"
 pagines: 6
 paraules: 2230

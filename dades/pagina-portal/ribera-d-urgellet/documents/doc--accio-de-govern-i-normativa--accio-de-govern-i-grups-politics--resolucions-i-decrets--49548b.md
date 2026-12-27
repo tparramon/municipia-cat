@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 82/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+82+LLIC+OBRES+FERRAN+PELLICER+20062022.pdf/932aac4c-bad5-4ab4-948b-76d1c11f40c1"
-data: "2022"
+data: "2022-06-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+82+LLIC+OBRES+FERRAN+PELLICER+20062022.pdf/932aac4c-bad5-4ab4-948b-76d1c11f40c1"
 pagines: 2
 paraules: 551

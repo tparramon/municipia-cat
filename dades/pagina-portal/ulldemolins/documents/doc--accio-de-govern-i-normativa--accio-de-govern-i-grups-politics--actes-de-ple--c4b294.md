@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2023/992e199c-01dc-4bad-8c5f-058042a406fa/Ple%20ordinari%2022-12-2023.pdf"
-data: "2023"
+data: "2023-12-22"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2023/992e199c-01dc-4bad-8c5f-058042a406fa/Ple%20ordinari%2022-12-2023.pdf"
 pagines: 53
 paraules: 18673

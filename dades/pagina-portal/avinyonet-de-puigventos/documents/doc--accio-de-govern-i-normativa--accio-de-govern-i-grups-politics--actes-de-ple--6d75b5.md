@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701230008/2021/69d69b40-ee6b-4d7f-9d4b-2e64f7878cf3/5.-%20ACTA%2007-07-2021.pdf"
-data: "2021"
+data: "2021-07-07"
 pdf: "https://media.seu-e.cat/acteca/1701230008/2021/69d69b40-ee6b-4d7f-9d4b-2e64f7878cf3/5.-%20ACTA%2007-07-2021.pdf"
 pagines: 48
 paraules: 20805

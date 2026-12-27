@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2019/e8ff3d80-2339-4537-a952-208fe261ca48/8.%20Acta%20Ple%2015-06-2019%20-%20constituci%f3.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2019/e8ff3d80-2339-4537-a952-208fe261ca48/8.%20Acta%20Ple%2015-06-2019%20-%20constituci%f3.pdf"
 pagines: 3
 paraules: 1231

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 163/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+163+BAIXES+PADRO+HABITANTS+INCLUSIO+INDEGUDA+11112024.pdf/c61b0acd-a0a9-49d3-a438-8b2b3a95c5f4"
-data: "2024"
+data: "2024-11-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+163+BAIXES+PADRO+HABITANTS+INCLUSIO+INDEGUDA+11112024.pdf/c61b0acd-a0a9-49d3-a438-8b2b3a95c5f4"
 pagines: 2
 paraules: 364

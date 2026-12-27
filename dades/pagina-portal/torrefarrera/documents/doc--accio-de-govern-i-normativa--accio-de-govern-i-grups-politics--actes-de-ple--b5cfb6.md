@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2018/2996dfba-1050-4c08-9e22-69ebbdb87f08/20180711_ACTA%20DE%20JUNTA%20DE%20GOVERN%202018-0030%20[ACTA%2010-7-2018].pdf"
-data: "2018"
+data: "2018-07-10"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2018/2996dfba-1050-4c08-9e22-69ebbdb87f08/20180711_ACTA%20DE%20JUNTA%20DE%20GOVERN%202018-0030%20[ACTA%2010-7-2018].pdf"
 pagines: 4
 paraules: 838

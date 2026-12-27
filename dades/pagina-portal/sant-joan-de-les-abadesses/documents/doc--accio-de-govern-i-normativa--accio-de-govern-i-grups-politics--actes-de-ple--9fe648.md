@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2014/ccf66c86-a806-438d-b1aa-8889448aff7f/ACTA%20PLE%20DE%2030-05-2014.docx"
-data: "2014"
+data: "2014-05-30"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2014/ccf66c86-a806-438d-b1aa-8889448aff7f/ACTA%20PLE%20DE%2030-05-2014.docx"
 pagines: 1
 paraules: 4264

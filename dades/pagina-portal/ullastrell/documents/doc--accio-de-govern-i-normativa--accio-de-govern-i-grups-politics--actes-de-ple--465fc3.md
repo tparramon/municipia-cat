@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2012/9346365a-56c9-4fd9-9f24-d3963487ce60/acta%20extraordinaria%2015-05-12.pdf"
-data: "2015-05-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/829000000/2012/9346365a-56c9-4fd9-9f24-d3963487ce60/acta%20extraordinaria%2015-05-12.pdf"
 pagines: 4
 paraules: 1519

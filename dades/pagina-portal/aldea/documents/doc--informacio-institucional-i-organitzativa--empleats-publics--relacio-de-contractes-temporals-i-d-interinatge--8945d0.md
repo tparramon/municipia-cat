@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-co
 municipi: "43904"
 titol: "Relació de contractacions temporals 2022"
 url: "https://www.seu-e.cat/documents/28831/13072002/1/46a021b9-c2c8-43cb-914d-9070e9412142"
-data: "2022"
+data: "2002-07-13"
 pdf: "https://www.seu-e.cat/documents/28831/13072002/1/46a021b9-c2c8-43cb-914d-9070e9412142"
 pagines: 3
 paraules: 236

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2025/7a89e826-d67a-4fd7-851d-e8deae265a54/ACTA_PLE_2025_1_ORDINARI%20DE%203%20DE%20FEBRER_04032025.PDF"
-data: "2025"
+data: "2025-03-04"
 pdf: "https://media.seu-e.cat/acteca/807870005/2025/7a89e826-d67a-4fd7-851d-e8deae265a54/ACTA_PLE_2025_1_ORDINARI%20DE%203%20DE%20FEBRER_04032025.PDF"
 pagines: 18
 paraules: 7852

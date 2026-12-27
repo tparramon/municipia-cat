@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514840003/2015/79ada29a-5f2b-437d-85c0-8fd3f1867642/Acta%2028032015.pdf"
-data: "2015"
+data: "2015-03-28"
 pdf: "https://media.seu-e.cat/acteca/2514840003/2015/79ada29a-5f2b-437d-85c0-8fd3f1867642/Acta%2028032015.pdf"
 pagines: 11
 paraules: 5059

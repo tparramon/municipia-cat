@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 115/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+115+AUTORITZA+PAL+PEUSA+21092026.pdf/8ed70aa3-8852-417b-93b3-ea46f011f6ee"
-data: "2026"
+data: "2026-09-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+115+AUTORITZA+PAL+PEUSA+21092026.pdf/8ed70aa3-8852-417b-93b3-ea46f011f6ee"
 pagines: 2
 paraules: 561

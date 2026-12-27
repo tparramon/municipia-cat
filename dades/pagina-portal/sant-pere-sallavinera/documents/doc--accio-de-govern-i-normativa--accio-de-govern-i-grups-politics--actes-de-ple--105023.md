@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08189"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818970005/2024/02534c3e-788a-4f9f-bf69-7cedf9b61167/acta%20ple%2004-24,%20de%2017-04-24%20membres%20mesa%20eleccions%20CATALUNYA.pdf"
-data: "2017-04-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/818970005/2024/02534c3e-788a-4f9f-bf69-7cedf9b61167/acta%20ple%2004-24,%20de%2017-04-24%20membres%20mesa%20eleccions%20CATALUNYA.pdf"
 pagines: 2
 paraules: 616

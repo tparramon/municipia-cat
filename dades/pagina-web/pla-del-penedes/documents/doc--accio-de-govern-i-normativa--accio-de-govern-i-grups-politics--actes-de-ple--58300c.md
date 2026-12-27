@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Acta Ple ordinari del 23 de novembre de 2017"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ple_ordinari_23-11-2018.pdf"
-data: "2017"
+data: "2018-11-23"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ple_ordinari_23-11-2018.pdf"
 pagines: 32
 paraules: 13302

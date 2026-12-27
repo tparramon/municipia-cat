@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315410007/2022/e64f570f-0be0-4be9-8250-fbb1fa8ff6b5/Acta%20Ple%2029-06-2022.pdf"
-data: "2022"
+data: "2022-06-29"
 pdf: "https://media.seu-e.cat/acteca/4315410007/2022/e64f570f-0be0-4be9-8250-fbb1fa8ff6b5/Acta%20Ple%2029-06-2022.pdf"
 pagines: 22
 paraules: 9863

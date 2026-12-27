@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2016/20a170e8-87ce-406a-af7f-9a88fc973899/ACTA%2029-09-2016.pdf"
-data: "2016"
+data: "2016-09-29"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2016/20a170e8-87ce-406a-af7f-9a88fc973899/ACTA%2029-09-2016.pdf"
 pagines: 15
 paraules: 6024

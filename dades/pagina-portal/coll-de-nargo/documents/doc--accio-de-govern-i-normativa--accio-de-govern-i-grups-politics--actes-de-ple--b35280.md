@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507720002/2011/0a81a0fe-7c40-4b7d-b9bc-b5320e5ce76b/4.SESSIO%2026-4-2011.DOC"
-data: "2011"
+data: "2011-04-26"
 pdf: "https://media.seu-e.cat/acteca/2507720002/2011/0a81a0fe-7c40-4b7d-b9bc-b5320e5ce76b/4.SESSIO%2026-4-2011.DOC"
 pagines: 1
 paraules: 243

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808500000/2014/6eed0f9d-272e-4596-a525-9e657a42b188/ACTA%2023-12-2014.pdf"
-data: "2014"
+data: "2014-12-23"
 pdf: "https://media.seu-e.cat/acteca/808500000/2014/6eed0f9d-272e-4596-a525-9e657a42b188/ACTA%2023-12-2014.pdf"
 pagines: 28
 paraules: 11955

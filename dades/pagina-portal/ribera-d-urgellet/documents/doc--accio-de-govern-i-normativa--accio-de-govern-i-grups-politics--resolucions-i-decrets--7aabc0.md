@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 183/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+183+LLIC+OBRES+ANTONI+BARRAL+10122024.pdf/0e212e57-b59f-46f0-b6bb-4d7b2ac2694d"
-data: "2024"
+data: "2024-12-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+183+LLIC+OBRES+ANTONI+BARRAL+10122024.pdf/0e212e57-b59f-46f0-b6bb-4d7b2ac2694d"
 pagines: 6
 paraules: 1574

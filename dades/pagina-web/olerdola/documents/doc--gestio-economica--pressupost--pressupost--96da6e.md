@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Modificació de pressupost 02/2022"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2022/decret-2022decr000067-modificaciode-pressupost-02_2022-per-incorporacio-romanents-16022022.pdf/view"
-data: "2022"
+data: "2022-02-16"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2022/decret-2022decr000067-modificaciode-pressupost-02_2022-per-incorporacio-romanents-16022022.pdf/view"
 pagines: 5
 paraules: 652

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2012/eb9daca2-374b-4117-bddf-cd2769a16791/06.-%20Acta%20Ple%20Extraordinari%2010-08-2012.pdf"
-data: "2012"
+data: "2012-08-10"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2012/eb9daca2-374b-4117-bddf-cd2769a16791/06.-%20Acta%20Ple%20Extraordinari%2010-08-2012.pdf"
 pagines: 2
 paraules: 545

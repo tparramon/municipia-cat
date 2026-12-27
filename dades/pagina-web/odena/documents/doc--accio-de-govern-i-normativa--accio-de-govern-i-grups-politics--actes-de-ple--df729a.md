@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "Anunci de convocatòria de ple ordinari - 5 de març de 2020"
 url: "https://www.odena.cat/media/repository/actes_del_ple/plens_2020/Anunci_de_Convocatoria_del_Sessio_de_Ple_6-02-2020.pdf"
-data: "2020"
+data: "2020-02-06"
 pdf: "https://www.odena.cat/media/repository/actes_del_ple/plens_2020/Anunci_de_Convocatoria_del_Sessio_de_Ple_6-02-2020.pdf"
 pagines: 1
 paraules: 215

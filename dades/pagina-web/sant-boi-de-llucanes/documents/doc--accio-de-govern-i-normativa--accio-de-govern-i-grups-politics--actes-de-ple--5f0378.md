@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Decret d'alcaldia d'avançament del ple del mes de maig"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_03/DEC_ALC_2023_56_AVANCAMENT_PLE_MAIG_19042023.pdf"
-data: "2023"
+data: "2023-04-19"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_03/DEC_ALC_2023_56_AVANCAMENT_PLE_MAIG_19042023.pdf"
 pagines: 1
 paraules: 333

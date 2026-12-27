@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2018/6d469b11-03cb-45a6-9461-da51a53ae75f/Acta%20sesi%f3%20ple%20extraordinario%2023-7-2018.pdf"
-data: "2018"
+data: "2018-07-23"
 pdf: "https://media.seu-e.cat/acteca/803700000/2018/6d469b11-03cb-45a6-9461-da51a53ae75f/Acta%20sesi%f3%20ple%20extraordinario%2023-7-2018.pdf"
 pagines: 11
 paraules: 670

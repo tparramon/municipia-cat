@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2026/41f10a62-20bf-482c-b1c1-ef526c354da0/ACTA%20PE%2004-09-2026.pdf"
-data: "2026"
+data: "2026-09-04"
 pdf: "https://media.seu-e.cat/acteca/816400000/2026/41f10a62-20bf-482c-b1c1-ef526c354da0/ACTA%20PE%2004-09-2026.pdf"
 pagines: 5
 paraules: 2154

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2025/112aa591-fa59-4ec5-8bff-73bcc1df6fac/ACTA%20PL-2025-11%20de%2009-10-25%20ANON.pdf"
-data: "2009-10-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/802290004/2025/112aa591-fa59-4ec5-8bff-73bcc1df6fac/ACTA%20PL-2025-11%20de%2009-10-25%20ANON.pdf"
 pagines: 72
 paraules: 25849

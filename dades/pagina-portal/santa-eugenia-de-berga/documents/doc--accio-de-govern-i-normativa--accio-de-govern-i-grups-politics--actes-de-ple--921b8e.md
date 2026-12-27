@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2025/0f3385a3-ca3f-48c4-8021-9eec6267bc91/ACTA_PLE_2025_2_ORDINARI%20MAR%c7_17032025.PDF"
-data: "2025"
+data: "2025-03-17"
 pdf: "https://media.seu-e.cat/acteca/824600000/2025/0f3385a3-ca3f-48c4-8021-9eec6267bc91/ACTA_PLE_2025_2_ORDINARI%20MAR%c7_17032025.PDF"
 pagines: 50
 paraules: 20297

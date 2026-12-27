@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Decret convocatòria ple ordinari 20 de juliol de 2022"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2022/Decret_Convocatoria_Ple_dia_20-07-2022.pdf"
-data: "2022"
+data: "2022-07-20"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2022/Decret_Convocatoria_Ple_dia_20-07-2022.pdf"
 pagines: 2
 paraules: 867

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516540003/2023/c0c90ae1-b4ff-478c-8cb8-ba3f2e3df3ea/03072023SE_CARTIPAS_SIGNAT.pdf"
-data: "2023"
+data: "2023-07-03"
 pdf: "https://media.seu-e.cat/acteca/2516540003/2023/c0c90ae1-b4ff-478c-8cb8-ba3f2e3df3ea/03072023SE_CARTIPAS_SIGNAT.pdf"
 pagines: 13
 paraules: 4806

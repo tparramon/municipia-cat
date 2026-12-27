@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2022/962560b0-ff67-439e-ba59-e7d73b52ee16/13122022_Ple%20ordinari.pdf"
-data: "2022"
+data: "2022-12-13"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2022/962560b0-ff67-439e-ba59-e7d73b52ee16/13122022_Ple%20ordinari.pdf"
 pagines: 57
 paraules: 24522

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523980001/2018/b57baf5e-593e-4b79-9242-cec6e4404264/5-ACTA%20PLE%2025-09-2018.pdf"
-data: "2018"
+data: "2018-09-25"
 pdf: "https://media.seu-e.cat/acteca/2523980001/2018/b57baf5e-593e-4b79-9242-cec6e4404264/5-ACTA%20PLE%2025-09-2018.pdf"
 pagines: 2
 paraules: 501

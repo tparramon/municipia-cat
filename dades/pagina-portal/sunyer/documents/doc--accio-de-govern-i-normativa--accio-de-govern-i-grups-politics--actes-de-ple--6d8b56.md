@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2018/4b798116-49a2-4ab9-aee9-84fc120b126f/PLE%20ordinari%2025-05-18.pdf"
-data: "2025-05-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2018/4b798116-49a2-4ab9-aee9-84fc120b126f/PLE%20ordinari%2025-05-18.pdf"
 pagines: 9
 paraules: 3531

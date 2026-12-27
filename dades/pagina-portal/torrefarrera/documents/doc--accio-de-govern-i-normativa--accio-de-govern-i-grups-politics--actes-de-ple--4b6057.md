@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2019/b2578a46-cdc4-4dff-acdf-1c2c5ead6cd6/ACTA%20PLE%20EXTRAORDINARI%2015-10-2019.pdf"
-data: "2019"
+data: "2019-10-15"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2019/b2578a46-cdc4-4dff-acdf-1c2c5ead6cd6/ACTA%20PLE%20EXTRAORDINARI%2015-10-2019.pdf"
 pagines: 4
 paraules: 1601

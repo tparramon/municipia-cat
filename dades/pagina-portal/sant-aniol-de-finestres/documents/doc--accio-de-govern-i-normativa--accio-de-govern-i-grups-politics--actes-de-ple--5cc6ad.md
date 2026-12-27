@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17183"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718330008/2017/4f6daca0-b23d-4eac-9ea2-7e7b368b5785/Acta%20Ple%20ext%2023112017.pdf"
-data: "2017"
+data: "2017-11-23"
 pdf: "https://media.seu-e.cat/acteca/1718330008/2017/4f6daca0-b23d-4eac-9ea2-7e7b368b5785/Acta%20Ple%20ext%2023112017.pdf"
 pagines: 3
 paraules: 1099

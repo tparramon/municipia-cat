@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2023/2a41a336-4dde-46ab-9f52-49afc0042d46/20231004_Acta_Acta%20ple_ACTA%20PLE%202023-0009%20[Acta%20Ple%20sessi%f3%20extraordin%e0ria%2026-9-2023].pdf"
-data: "2023"
+data: "2023-09-26"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2023/2a41a336-4dde-46ab-9f52-49afc0042d46/20231004_Acta_Acta%20ple_ACTA%20PLE%202023-0009%20[Acta%20Ple%20sessi%f3%20extraordin%e0ria%2026-9-2023].pdf"
 pagines: 9
 paraules: 2024

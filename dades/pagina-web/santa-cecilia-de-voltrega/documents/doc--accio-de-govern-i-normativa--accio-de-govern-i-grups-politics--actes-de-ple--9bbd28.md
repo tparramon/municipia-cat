@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Acta del Ple del dia 29 d'octubre de 2024"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2024/5_2024_29102024/ACTA_PLE_5_2024_ORDINARIA_29102024.pdf"
-data: "2024"
+data: "2024-10-29"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2024/5_2024_29102024/ACTA_PLE_5_2024_ORDINARIA_29102024.pdf"
 pagines: 26
 paraules: 15696

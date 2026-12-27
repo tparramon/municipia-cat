@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2019/67c58ad6-e826-463a-9149-98f6edbcc71b/1032%200003%202019%20ACTA%20PLE%20EXTRAORDINARI%2003_29042019.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2019/67c58ad6-e826-463a-9149-98f6edbcc71b/1032%200003%202019%20ACTA%20PLE%20EXTRAORDINARI%2003_29042019.pdf"
 pagines: 3
 paraules: 638

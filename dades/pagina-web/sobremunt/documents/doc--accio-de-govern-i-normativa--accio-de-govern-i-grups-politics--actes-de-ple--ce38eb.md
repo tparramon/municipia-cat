@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "Acta Ple 18 de desembre de 2018 Ajuntament de Sobremunt"
 url: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/8._acta_ple_18122018.pdf"
-data: "2018"
+data: "2018-12-18"
 pdf: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/8._acta_ple_18122018.pdf"
 pagines: 4
 paraules: 972

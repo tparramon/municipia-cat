@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2022/665c45bc-14f6-4f10-b203-450212114099/03-PLE%2025-04-2022%20ACTA_signada.pdf"
-data: "2022"
+data: "2022-04-25"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2022/665c45bc-14f6-4f10-b203-450212114099/03-PLE%2025-04-2022%20ACTA_signada.pdf"
 pagines: 7
 paraules: 749

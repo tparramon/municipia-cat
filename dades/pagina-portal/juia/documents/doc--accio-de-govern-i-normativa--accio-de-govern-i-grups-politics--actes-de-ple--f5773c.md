@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17087"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708710007/2016/93c1056d-07dc-4fdf-8653-91df8f338226/3.-ACTA%20PLE%2030-05-2016.pdf"
-data: "2016"
+data: "2016-05-30"
 pdf: "https://media.seu-e.cat/acteca/1708710007/2016/93c1056d-07dc-4fdf-8653-91df8f338226/3.-ACTA%20PLE%2030-05-2016.pdf"
 pagines: 7
 paraules: 1457

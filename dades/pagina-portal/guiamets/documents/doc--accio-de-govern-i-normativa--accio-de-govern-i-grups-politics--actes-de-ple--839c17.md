@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2018/8ff0df14-3ef5-40e2-a8d7-2d7decdc09c5/2%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2011-05-2018.pdf"
-data: "2018"
+data: "2018-05-11"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2018/8ff0df14-3ef5-40e2-a8d7-2d7decdc09c5/2%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2011-05-2018.pdf"
 pagines: 25
 paraules: 6959

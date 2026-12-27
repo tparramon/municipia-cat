@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 50/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+50+LLIC+OBRES+CLARA+CAMPI+19032024.pdf/c838afaa-0f04-4209-8398-bceb0dcba5dd"
-data: "2024"
+data: "2024-03-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+50+LLIC+OBRES+CLARA+CAMPI+19032024.pdf/c838afaa-0f04-4209-8398-bceb0dcba5dd"
 pagines: 7
 paraules: 1850

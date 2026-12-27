@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 19/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+19+LLIC+OBRES+MANEL+PINO+24022026.pdf/6b224c9a-cadd-499e-a893-f127dd012649"
-data: "2026"
+data: "2026-02-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+19+LLIC+OBRES+MANEL+PINO+24022026.pdf/6b224c9a-cadd-499e-a893-f127dd012649"
 pagines: 5
 paraules: 1106

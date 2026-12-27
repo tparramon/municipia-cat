@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "25067"
 titol: "2025/03/10"
 url: "https://seu-e.cat/documents/29339/18666742/JGL+10-03-2025.pdf/8f09d2d7-480c-42b4-8fbe-f7d49e48e5cc"
-data: "2025"
+data: "2025-03-10"
 pdf: "https://seu-e.cat/documents/29339/18666742/JGL+10-03-2025.pdf/8f09d2d7-480c-42b4-8fbe-f7d49e48e5cc"
 pagines: 34
 paraules: 16112

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2021/c7e6c903-c5c3-4840-8f7c-6fdfc1d64220/Acta%20PL-2021-09%20Ple%20extraordinari%2013-10-2021.pdf"
-data: "2021"
+data: "2021-10-13"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2021/c7e6c903-c5c3-4840-8f7c-6fdfc1d64220/Acta%20PL-2021-09%20Ple%20extraordinari%2013-10-2021.pdf"
 pagines: 5
 paraules: 1824

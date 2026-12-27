@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827110007/2018/02113d2a-bd9f-4449-b9ed-7c3a6967f143/8.%20acta%20%20Ple%2024072018.pdf"
-data: "2018"
+data: "2018-07-24"
 pdf: "https://media.seu-e.cat/acteca/827110007/2018/02113d2a-bd9f-4449-b9ed-7c3a6967f143/8.%20acta%20%20Ple%2024072018.pdf"
 pagines: 6
 paraules: 1771

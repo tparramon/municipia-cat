@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822700000/2021/643c26c8-52cd-4fef-8074-d12b7737acc6/06.-%20ACTA%20PLE%2022-07-2021.pdf"
-data: "2021"
+data: "2021-07-22"
 pdf: "https://media.seu-e.cat/acteca/822700000/2021/643c26c8-52cd-4fef-8074-d12b7737acc6/06.-%20ACTA%20PLE%2022-07-2021.pdf"
 pagines: 99
 paraules: 40075

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2023/09b440df-31f2-45c8-bbd2-b1fe9ccf8a61/1-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2027-02-2023.pdf"
-data: "2023"
+data: "2023-02-27"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2023/09b440df-31f2-45c8-bbd2-b1fe9ccf8a61/1-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2027-02-2023.pdf"
 pagines: 5
 paraules: 1060

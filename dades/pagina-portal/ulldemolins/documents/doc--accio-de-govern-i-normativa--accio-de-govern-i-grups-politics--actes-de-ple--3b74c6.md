@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2021/270b0315-241c-48c6-ad8a-326c870a1789/9-Ple%20extraordinari%20i%20urgent%207-10-2021.pdf"
-data: "2021"
+data: "2021-10-07"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2021/270b0315-241c-48c6-ad8a-326c870a1789/9-Ple%20extraordinari%20i%20urgent%207-10-2021.pdf"
 pagines: 22
 paraules: 6844

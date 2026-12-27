@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790320002/2019/2ab2c2e8-fedf-42d0-86cb-70d8a556f720/ACTA%20PLE%20EXTRAORDINARIA%2015062019%205-19%20BIS.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1790320002/2019/2ab2c2e8-fedf-42d0-86cb-70d8a556f720/ACTA%20PLE%20EXTRAORDINARIA%2015062019%205-19%20BIS.pdf"
 pagines: 6
 paraules: 426

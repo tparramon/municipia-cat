@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2020/29a669d4-e8ad-4de7-aff7-9be0536338e4/01.%20ACTA%20ple%20n%fam.%201_ordin%e0ri_2020-05-19_enviat.pdf"
-data: "2020"
+data: "2020-05-19"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2020/29a669d4-e8ad-4de7-aff7-9be0536338e4/01.%20ACTA%20ple%20n%fam.%201_ordin%e0ri_2020-05-19_enviat.pdf"
 pagines: 89
 paraules: 35853

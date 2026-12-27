@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "43003"
 titol: "Acta_Junta_Govern_08-05-2026"
 url: "https://seu-e.cat/documents/1238226/5509627/Acta_Junta_Govern_08-05-2026.pdf/ab317a9a-e662-43ad-be8d-bb8a723c1389"
-data: "2026"
+data: "2026-05-08"
 pdf: "https://seu-e.cat/documents/1238226/5509627/Acta_Junta_Govern_08-05-2026.pdf/ab317a9a-e662-43ad-be8d-bb8a723c1389"
 pagines: 2
 paraules: 488

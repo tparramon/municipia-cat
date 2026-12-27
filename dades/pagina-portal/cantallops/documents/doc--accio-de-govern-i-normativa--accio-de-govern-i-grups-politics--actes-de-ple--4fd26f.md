@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704120002/2012/0d1c61b0-f252-4141-a68f-733673972a3c/9.-%20PLE%20EXTRAORD.%2031-10-2012.PDF"
-data: "2012"
+data: "2012-10-31"
 pdf: "https://media.seu-e.cat/acteca/1704120002/2012/0d1c61b0-f252-4141-a68f-733673972a3c/9.-%20PLE%20EXTRAORD.%2031-10-2012.PDF"
 pagines: 7
 paraules: 2670

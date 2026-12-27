@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2011/aae8598e-7424-475b-b9e7-329ecc10af54/Acta%20extraordinaria%2012-05-2011%20fi%20legislatiura.doc"
-data: "2011"
+data: "2011-05-12"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2011/aae8598e-7424-475b-b9e7-329ecc10af54/Acta%20extraordinaria%2012-05-2011%20fi%20legislatiura.doc"
 pagines: 1
 paraules: 191

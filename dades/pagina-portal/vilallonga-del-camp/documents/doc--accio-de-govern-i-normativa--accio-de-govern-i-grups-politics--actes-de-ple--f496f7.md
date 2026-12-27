@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2011/b5dd6a39-e975-47c5-bd2f-3f2144d267e7/ACTA%20PLE%20EXTR.%2011-8-2011.doc"
-data: "2011"
+data: "2011-08-11"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2011/b5dd6a39-e975-47c5-bd2f-3f2144d267e7/ACTA%20PLE%20EXTR.%2011-8-2011.doc"
 pagines: 1
 paraules: 2446

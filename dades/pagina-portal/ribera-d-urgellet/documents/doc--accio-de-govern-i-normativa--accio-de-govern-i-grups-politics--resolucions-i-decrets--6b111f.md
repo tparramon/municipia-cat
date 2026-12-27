@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 184/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+184+LLIC+OBRES+YOLANDA+RUBIO+10122024.pdf/9539f37f-ecdc-4165-8a8e-081f573c333e"
-data: "2024"
+data: "2024-12-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+184+LLIC+OBRES+YOLANDA+RUBIO+10122024.pdf/9539f37f-ecdc-4165-8a8e-081f573c333e"
 pagines: 5
 paraules: 1341

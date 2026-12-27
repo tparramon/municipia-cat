@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08005"
 titol: "Ple extraordinari de 18 de juny de 2018"
 url: "http://www.ametlla.cat/media/repository/documents/odre_dia_plens/2018/ordre_del_dia_ple_extraordinari_18-6-2018.pdf"
-data: "2018"
+data: "2018-06-18"
 pdf: "http://www.ametlla.cat/media/repository/documents/odre_dia_plens/2018/ordre_del_dia_ple_extraordinari_18-6-2018.pdf"
 pagines: 1
 paraules: 231

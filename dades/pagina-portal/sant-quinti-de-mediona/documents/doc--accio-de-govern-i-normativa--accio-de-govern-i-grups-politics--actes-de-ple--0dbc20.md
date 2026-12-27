@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08236"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823620002/2020/355b2d28-5788-46ee-854c-5b7a05ca254b/5%20ACTA%20PLE%20sessi%f3%20ordin%e0ria%2007-10-2020.pdf"
-data: "2020"
+data: "2020-10-07"
 pdf: "https://media.seu-e.cat/acteca/823620002/2020/355b2d28-5788-46ee-854c-5b7a05ca254b/5%20ACTA%20PLE%20sessi%f3%20ordin%e0ria%2007-10-2020.pdf"
 pagines: 22
 paraules: 13588

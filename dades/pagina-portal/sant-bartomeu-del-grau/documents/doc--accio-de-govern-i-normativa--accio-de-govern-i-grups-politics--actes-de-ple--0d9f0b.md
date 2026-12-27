@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2016/1ecbf08c-0c79-4ff7-bf31-ec7ac26df8b3/1-ACTA%2020-01-16.pdf"
-data: "2020-01-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/819950006/2016/1ecbf08c-0c79-4ff7-bf31-ec7ac26df8b3/1-ACTA%2020-01-16.pdf"
 pagines: 18
 paraules: 7957

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2022/221b1309-388f-461c-83b8-ee45c67400a2/ACTA%20DE%20SESSI%d3%20DEL%20PLE%2002112022.pdf"
-data: "2022"
+data: "2022-11-02"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2022/221b1309-388f-461c-83b8-ee45c67400a2/ACTA%20DE%20SESSI%d3%20DEL%20PLE%2002112022.pdf"
 pagines: 11
 paraules: 3762

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17133"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713340003/2012/90d30248-62bb-4f13-963d-5239e81def27/3-%20Annex_Transcripci%f3%20LITERAL%20ple%2018052012.%20REVISAT%20SECRE.pdf"
-data: "2012"
+data: "2012-05-18"
 pdf: "https://media.seu-e.cat/acteca/1713340003/2012/90d30248-62bb-4f13-963d-5239e81def27/3-%20Annex_Transcripci%f3%20LITERAL%20ple%2018052012.%20REVISAT%20SECRE.pdf"
 pagines: 24
 paraules: 18936

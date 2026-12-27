@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 16/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+16+DAVID+CARO+25022022.pdf/e197e9d6-e6bb-43bf-9275-a59109784997"
-data: "2022"
+data: "2022-02-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+16+DAVID+CARO+25022022.pdf/e197e9d6-e6bb-43bf-9275-a59109784997"
 pagines: 2
 paraules: 556

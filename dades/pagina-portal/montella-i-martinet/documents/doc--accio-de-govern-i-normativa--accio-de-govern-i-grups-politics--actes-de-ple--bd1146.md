@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2020/476e5f30-8f41-4e30-a291-9f774dc0328e/03%2017-12-2020%20Esborrany%20acta%20Ple%20-sense%20dades%20personals-.pdf"
-data: "2020"
+data: "2020-12-17"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2020/476e5f30-8f41-4e30-a291-9f774dc0328e/03%2017-12-2020%20Esborrany%20acta%20Ple%20-sense%20dades%20personals-.pdf"
 pagines: 12
 paraules: 4944

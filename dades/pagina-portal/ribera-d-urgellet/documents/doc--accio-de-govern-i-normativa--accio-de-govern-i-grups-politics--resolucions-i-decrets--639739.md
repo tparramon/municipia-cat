@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 79/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+79+EDISTRIBUCION+13062022.pdf/ca27afd9-ee4c-4781-911d-0fe490e3f4f1"
-data: "2022"
+data: "2022-06-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+79+EDISTRIBUCION+13062022.pdf/ca27afd9-ee4c-4781-911d-0fe490e3f4f1"
 pagines: 2
 paraules: 621

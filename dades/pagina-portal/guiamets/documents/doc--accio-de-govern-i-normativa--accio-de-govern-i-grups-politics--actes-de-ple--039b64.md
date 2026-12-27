@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2025/62e987ae-696a-464d-84f6-c0072a990fc8/4-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2027-05-2025.pdf"
-data: "2025"
+data: "2025-05-27"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2025/62e987ae-696a-464d-84f6-c0072a990fc8/4-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2027-05-2025.pdf"
 pagines: 8
 paraules: 2903

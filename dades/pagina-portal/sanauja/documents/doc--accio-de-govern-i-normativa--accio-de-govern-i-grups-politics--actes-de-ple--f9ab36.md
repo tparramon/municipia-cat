@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25191"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2519190004/2026/865c2ad6-ec1e-4336-ba1e-d76e2eb579a8/ACTA%20DEL%20PLE%2024032026O.pdf"
-data: "2026"
+data: "2026-03-24"
 pdf: "https://media.seu-e.cat/acteca/2519190004/2026/865c2ad6-ec1e-4336-ba1e-d76e2eb579a8/ACTA%20DEL%20PLE%2024032026O.pdf"
 pagines: 13
 paraules: 4253

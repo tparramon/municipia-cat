@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08086"
 titol: "Enllaç"
 url: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/01._Sentencia_219_2020_-_27-10-2020.pdf"
-data: "2020"
+data: "2020-10-27"
 pdf: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/01._Sentencia_219_2020_-_27-10-2020.pdf"
 pagines: 10
 paraules: 3884

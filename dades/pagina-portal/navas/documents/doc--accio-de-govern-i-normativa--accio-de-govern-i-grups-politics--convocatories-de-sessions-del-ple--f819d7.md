@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08141"
 titol: "Ple municipal ordinari 2022 nº4 (18/07/22)"
 url: "https://seu-e.cat/documents/13767832/0/Ple+municipal+ordinari+2022+n%C2%BA4+%2818-07-2022%29.pdf/3278e98d-084f-4e28-ab1c-78a0d14596c0"
-data: "2022"
+data: "2022-07-18"
 pdf: "https://seu-e.cat/documents/13767832/0/Ple+municipal+ordinari+2022+n%C2%BA4+%2818-07-2022%29.pdf/3278e98d-084f-4e28-ab1c-78a0d14596c0"
 pagines: 2
 paraules: 312

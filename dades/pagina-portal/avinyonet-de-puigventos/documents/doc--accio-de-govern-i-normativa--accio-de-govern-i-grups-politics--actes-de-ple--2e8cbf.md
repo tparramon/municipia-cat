@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701230008/2026/097054d7-8126-4af2-9558-2df4292f116d/3.-%20ACTA%2006-05-2026.pdf"
-data: "2026"
+data: "2026-05-06"
 pdf: "https://media.seu-e.cat/acteca/1701230008/2026/097054d7-8126-4af2-9558-2df4292f116d/3.-%20ACTA%2006-05-2026.pdf"
 pagines: 50
 paraules: 22048

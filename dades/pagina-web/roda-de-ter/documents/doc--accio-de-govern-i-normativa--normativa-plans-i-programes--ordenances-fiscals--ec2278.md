@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08183"
 titol: "Ordenances fiscals 2017"
 url: "https://www.rodadeter.cat/media/repository/documents_oficials/normativa_general/ordenances_fiscals/normes_fiscals_2017_17102017.pdf"
-data: "2017"
+data: "2017-10-17"
 pdf: "https://www.rodadeter.cat/media/repository/documents_oficials/normativa_general/ordenances_fiscals/normes_fiscals_2017_17102017.pdf"
 pagines: 119
 paraules: 53555

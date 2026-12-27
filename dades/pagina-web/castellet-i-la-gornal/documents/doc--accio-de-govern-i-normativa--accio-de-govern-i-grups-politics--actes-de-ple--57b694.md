@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "Ple de data 17 d'octubre de 2024 - Ple Ordinari (9)"
 url: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2024/Ban_Ple_ordinari_17102024.pdf"
-data: "2024"
+data: "2024-10-17"
 pdf: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2024/Ban_Ple_ordinari_17102024.pdf"
 pagines: 1
 paraules: 268

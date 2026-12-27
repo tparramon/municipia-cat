@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813980001/2020/4767b04b-30fd-41be-bd8d-8cc195abc1fe/ACTA%20PLE%2025062020.pdf"
-data: "2020"
+data: "2020-06-25"
 pdf: "https://media.seu-e.cat/acteca/813980001/2020/4767b04b-30fd-41be-bd8d-8cc195abc1fe/ACTA%20PLE%2025062020.pdf"
 pagines: 27
 paraules: 10093

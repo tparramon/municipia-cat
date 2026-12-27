@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 01. ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT EXTRAORDINÀRIA DEL DIA 13 DE GENER DE 2021"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/0A1.-Sessio-2021-01-13-Extraordinaria-de-Ple-Municipal-del-13-de-gener-de-20210A.pdf"
-data: "2021"
+data: "2021-01-13"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/0A1.-Sessio-2021-01-13-Extraordinaria-de-Ple-Municipal-del-13-de-gener-de-20210A.pdf"
 pagines: 3
 paraules: 1292

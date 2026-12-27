@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17194"
 titol: "Relació de decrets de l'any 2021"
 url: "http://www.susqueda.cat/media/sites/224/relacio-decrets-2021_31122021.pdf"
-data: "2021"
+data: "2021-12-31"
 pdf: "http://www.susqueda.cat/media/sites/224/relacio-decrets-2021_31122021.pdf"
 pagines: 5
 paraules: 3432

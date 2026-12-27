@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2016/839c6755-07a1-4354-bc35-fed941c4e2ca/Acta%20Ple%2022-09-16.pdf"
-data: "2022-09-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/813790004/2016/839c6755-07a1-4354-bc35-fed941c4e2ca/Acta%20Ple%2022-09-16.pdf"
 pagines: 11
 paraules: 4621

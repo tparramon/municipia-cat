@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "Acta de ple ordinari de 8 de maig de 2025"
 url: "https://www.odena.cat/media/repository/actes_del_ple/plens_2025/20250606_Acta_Acta_ple_ACTA_DEL_PLE_MUNICIPAL_2025-0006__Acta_aprovada_Ple_08-05-2025_.pdf"
-data: "2025"
+data: "2025-05-08"
 pdf: "https://www.odena.cat/media/repository/actes_del_ple/plens_2025/20250606_Acta_Acta_ple_ACTA_DEL_PLE_MUNICIPAL_2025-0006__Acta_aprovada_Ple_08-05-2025_.pdf"
 pagines: 102
 paraules: 42991

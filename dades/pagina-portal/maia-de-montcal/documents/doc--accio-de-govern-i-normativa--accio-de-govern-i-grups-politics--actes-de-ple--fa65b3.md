@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2020/6e88d0a9-1e50-4e25-9f48-f0e319d7b325/04_2020_Acta_Ple_ordinari_data_07072020.pdf"
-data: "2020"
+data: "2020-07-07"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2020/6e88d0a9-1e50-4e25-9f48-f0e319d7b325/04_2020_Acta_Ple_ordinari_data_07072020.pdf"
 pagines: 15
 paraules: 6990

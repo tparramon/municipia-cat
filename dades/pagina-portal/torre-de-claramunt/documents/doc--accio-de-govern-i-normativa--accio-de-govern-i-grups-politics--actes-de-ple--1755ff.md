@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08286"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828610007/2012/6b0a3a7b-84fd-4d92-bcc7-63b672ca4aa5/Ple%2015-IX%20%2010-10-2012.doc"
-data: "2012"
+data: "2012-10-10"
 pdf: "https://media.seu-e.cat/acteca/828610007/2012/6b0a3a7b-84fd-4d92-bcc7-63b672ca4aa5/Ple%2015-IX%20%2010-10-2012.doc"
 pagines: 1
 paraules: 9554

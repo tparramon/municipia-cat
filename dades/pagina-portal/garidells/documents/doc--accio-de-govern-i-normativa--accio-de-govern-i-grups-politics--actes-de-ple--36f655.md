@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43066"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306660009/2017/401acab3-13ab-46f3-b311-1e72ec55a769/ACTA%20PLE%2030-10-2017.pdf"
-data: "2017"
+data: "2017-10-30"
 pdf: "https://media.seu-e.cat/acteca/4306660009/2017/401acab3-13ab-46f3-b311-1e72ec55a769/ACTA%20PLE%2030-10-2017.pdf"
 pagines: 10
 paraules: 3837

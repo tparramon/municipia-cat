@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2024/3bec42d5-3ae3-4a1b-9ac5-c923c104e2c3/ACTA_PLE_2024_4_ORDINARI_15052024.pdf"
-data: "2024"
+data: "2024-05-15"
 pdf: "https://media.seu-e.cat/acteca/820160009/2024/3bec42d5-3ae3-4a1b-9ac5-c923c104e2c3/ACTA_PLE_2024_4_ORDINARI_15052024.pdf"
 pagines: 6
 paraules: 2998

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390390004/2019/0cce30a4-06df-4b18-9af9-7d053a1a3740/08-Ple%2005-07-2019.pdf"
-data: "2019"
+data: "2019-07-05"
 pdf: "https://media.seu-e.cat/acteca/4390390004/2019/0cce30a4-06df-4b18-9af9-7d053a1a3740/08-Ple%2005-07-2019.pdf"
 pagines: 20
 paraules: 9129

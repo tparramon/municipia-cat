@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802660009/2011/6b04b31a-a64b-4475-ae5c-21c3bc0b0f2e/10.-%20PLE%2020-06-2011.pdf"
-data: "2011"
+data: "2011-06-20"
 pdf: "https://media.seu-e.cat/acteca/802660009/2011/6b04b31a-a64b-4475-ae5c-21c3bc0b0f2e/10.-%20PLE%2020-06-2011.pdf"
 pagines: 2
 paraules: 458

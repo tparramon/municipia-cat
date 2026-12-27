@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Convocatòria Ple 14 d'octubre de 2019"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/convocatories_ple/convocatories_2019/notif_regidors_convocatoria_08102019.pdf"
-data: "2019"
+data: "2019-10-08"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/convocatories_ple/convocatories_2019/notif_regidors_convocatoria_08102019.pdf"
 pagines: 1
 paraules: 416

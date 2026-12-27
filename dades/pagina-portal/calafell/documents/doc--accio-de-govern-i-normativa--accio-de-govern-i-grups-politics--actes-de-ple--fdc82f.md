@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303790004/2010/2c1da332-48cb-4111-b4b2-ebae6e233615/ACTA%2016%20DE%2001122010.PDF"
-data: "2010"
+data: "2010-12-01"
 pdf: "https://media.seu-e.cat/acteca/4303790004/2010/2c1da332-48cb-4111-b4b2-ebae6e233615/ACTA%2016%20DE%2001122010.PDF"
 pagines: 20
 paraules: 15198

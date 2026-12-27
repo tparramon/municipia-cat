@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2015/c767c275-b5d9-48a6-bb8d-a796fdddb5e3/ACTA%20PLE%2013%202015%20OCTUBRE%2024112015%2001.pdf"
-data: "2015"
+data: "2015-11-24"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2015/c767c275-b5d9-48a6-bb8d-a796fdddb5e3/ACTA%20PLE%2013%202015%20OCTUBRE%2024112015%2001.pdf"
 pagines: 9
 paraules: 3124

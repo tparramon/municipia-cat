@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2017/7a832348-3268-48e3-b498-e5a22c955682/Esborrany%20Acta%20del%20Ple%2004-2017%20de%2027-04-2017.pdf"
-data: "2017"
+data: "2017-04-27"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2017/7a832348-3268-48e3-b498-e5a22c955682/Esborrany%20Acta%20del%20Ple%2004-2017%20de%2027-04-2017.pdf"
 pagines: 14
 paraules: 6142

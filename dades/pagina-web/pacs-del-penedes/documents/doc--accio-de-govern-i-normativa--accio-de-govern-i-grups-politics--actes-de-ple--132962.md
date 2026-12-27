@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 16 de juliol de 2025 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2025/ACTA/07.AC.16-07-2025.SO.pdf"
-data: "2025"
+data: "2025-07-16"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2025/ACTA/07.AC.16-07-2025.SO.pdf"
 pagines: 40
 paraules: 17767

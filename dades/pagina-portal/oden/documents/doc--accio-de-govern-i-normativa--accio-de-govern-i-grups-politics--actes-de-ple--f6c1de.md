@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514840003/2015/3ce77a72-b5c9-4cf3-a47b-814bb012bbb6/Acta%20aprovaci%f3%20actes%2010062015.pdf"
-data: "2015"
+data: "2015-06-10"
 pdf: "https://media.seu-e.cat/acteca/2514840003/2015/3ce77a72-b5c9-4cf3-a47b-814bb012bbb6/Acta%20aprovaci%f3%20actes%2010062015.pdf"
 pagines: 1
 paraules: 304

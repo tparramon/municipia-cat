@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 10/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+10+ALBA+RAMOS+29012026.pdf/cf3271f0-8b46-481c-b8a9-90045ce36fff"
-data: "2026"
+data: "2026-01-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+10+ALBA+RAMOS+29012026.pdf/cf3271f0-8b46-481c-b8a9-90045ce36fff"
 pagines: 1
 paraules: 276

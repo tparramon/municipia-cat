@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2022/508e9233-dd27-4f0d-b0a7-0f84666b4ebb/Acta%20Ple%20Extroardinari%2018052022.pdf"
-data: "2022"
+data: "2022-05-18"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2022/508e9233-dd27-4f0d-b0a7-0f84666b4ebb/Acta%20Ple%20Extroardinari%2018052022.pdf"
 pagines: 5
 paraules: 1656

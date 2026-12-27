@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple extraordinari del 20 de febrer de 2018"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2018/ple__2018-02-20_0.pdf"
-data: "2018"
+data: "2018-02-20"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2018/ple__2018-02-20_0.pdf"
 pagines: 27
 paraules: 12505

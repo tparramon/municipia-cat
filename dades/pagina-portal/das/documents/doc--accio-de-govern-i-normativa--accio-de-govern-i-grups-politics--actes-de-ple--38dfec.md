@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2021/08ceb82d-fe01-4e68-b425-1fce61039a2b/Acta%20n%BA%206%20-%20Ple%20extraordinari%20-%2009-07-2021.pdf"
-data: "2021"
+data: "2021-07-09"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2021/08ceb82d-fe01-4e68-b425-1fce61039a2b/Acta%20n%BA%206%20-%20Ple%20extraordinari%20-%2009-07-2021.pdf"
 pagines: 2
 paraules: 674

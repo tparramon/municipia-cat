@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713900000/2026/8136844b-cb9b-4792-8c59-f07ca1f98b4f/ACTA%20PLE%2002_2026%20DE%2029012026.pdf"
-data: "2026"
+data: "2026-01-29"
 pdf: "https://media.seu-e.cat/acteca/1713900000/2026/8136844b-cb9b-4792-8c59-f07ca1f98b4f/ACTA%20PLE%2002_2026%20DE%2029012026.pdf"
 pagines: 47
 paraules: 19579

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717070005/2021/a81ec56e-cee1-4b27-a919-892424cec007/acta%20ple%2024-03-2021.pdf"
-data: "2021"
+data: "2021-03-24"
 pdf: "https://media.seu-e.cat/acteca/1717070005/2021/a81ec56e-cee1-4b27-a919-892424cec007/acta%20ple%2024-03-2021.pdf"
 pagines: 48
 paraules: 22616

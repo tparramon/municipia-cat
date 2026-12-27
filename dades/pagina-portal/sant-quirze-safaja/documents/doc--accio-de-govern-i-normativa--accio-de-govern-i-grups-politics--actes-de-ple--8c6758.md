@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2025/88f054cf-95e0-47d8-b002-a50e6dbbebc9/ACTA%20PLE%20EXTRA%20URGENT%2027062025.pdf"
-data: "2025"
+data: "2025-06-27"
 pdf: "https://media.seu-e.cat/acteca/823970005/2025/88f054cf-95e0-47d8-b002-a50e6dbbebc9/ACTA%20PLE%20EXTRA%20URGENT%2027062025.pdf"
 pagines: 5
 paraules: 2359

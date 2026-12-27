@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08100"
 titol: "Execució del pressupost 2n trimestre"
 url: "https://www.gurb.cat/media/repository/documents_oficials/pressupost_municipal/execucio_pressupost/2021/estat_execucio_per_capitols_2t2021_30062021.pdf"
-data: "2021"
+data: "2021-06-30"
 pdf: "https://www.gurb.cat/media/repository/documents_oficials/pressupost_municipal/execucio_pressupost/2021/estat_execucio_per_capitols_2t2021_30062021.pdf"
 pagines: 1
 paraules: 520

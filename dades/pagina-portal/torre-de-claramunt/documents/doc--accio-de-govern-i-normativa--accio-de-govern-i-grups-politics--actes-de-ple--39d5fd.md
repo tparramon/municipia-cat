@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08286"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828610007/2015/adabed1a-29fb-4727-948b-832af46b21e6/Ple%2000-X%2013-06-2015%20%20constituci%f3..doc"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/828610007/2015/adabed1a-29fb-4727-948b-832af46b21e6/Ple%2000-X%2013-06-2015%20%20constituci%f3..doc"
 pagines: 1
 paraules: 2516

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08083"
 titol: "Anunci BOPB designació tinents alcalde mandat 2023-2027"
 url: "https://www.folgueroles.cat/media/repository/ajuntament/organitzacio_ajuntament/ANUNCI_BOPB_DESIGNACIO_TINENTS_ALCALDE_24072023.pdf"
-data: "2023"
+data: "2023-07-24"
 pdf: "https://www.folgueroles.cat/media/repository/ajuntament/organitzacio_ajuntament/ANUNCI_BOPB_DESIGNACIO_TINENTS_ALCALDE_24072023.pdf"
 pagines: 1
 paraules: 347

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714980001/2011/399202c5-99d3-42a4-962e-115f911107ad/acta_26042011.pdf"
-data: "2011"
+data: "2011-04-26"
 pdf: "https://media.seu-e.cat/acteca/1714980001/2011/399202c5-99d3-42a4-962e-115f911107ad/acta_26042011.pdf"
 pagines: 2
 paraules: 310

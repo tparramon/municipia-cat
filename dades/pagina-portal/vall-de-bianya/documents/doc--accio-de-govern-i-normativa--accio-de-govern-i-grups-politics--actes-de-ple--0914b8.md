@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2016/608d5d11-3cc6-4695-93f6-080594edcff3/ACTA%20PLE%20OCTUBRE%2025112016.pdf"
-data: "2016"
+data: "2016-11-25"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2016/608d5d11-3cc6-4695-93f6-080594edcff3/ACTA%20PLE%20OCTUBRE%2025112016.pdf"
 pagines: 16
 paraules: 5841

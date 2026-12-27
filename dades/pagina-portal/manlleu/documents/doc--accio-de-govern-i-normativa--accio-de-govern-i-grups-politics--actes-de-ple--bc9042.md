@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811200000/2012/4d8bd12a-9b2d-4729-af98-9e51b83136dc/ple21022012.pdf"
-data: "2012"
+data: "2012-02-21"
 pdf: "https://media.seu-e.cat/acteca/811200000/2012/4d8bd12a-9b2d-4729-af98-9e51b83136dc/ple21022012.pdf"
 pagines: 37
 paraules: 17450

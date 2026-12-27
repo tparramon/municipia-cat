@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302520002/2019/d2b21716-dd80-4327-8049-816d3391788a/JGL_6_2019_25112019.pdf"
-data: "2019"
+data: "2019-11-25"
 pdf: "https://media.seu-e.cat/acteca/4302520002/2019/d2b21716-dd80-4327-8049-816d3391788a/JGL_6_2019_25112019.pdf"
 pagines: 4
 paraules: 1672

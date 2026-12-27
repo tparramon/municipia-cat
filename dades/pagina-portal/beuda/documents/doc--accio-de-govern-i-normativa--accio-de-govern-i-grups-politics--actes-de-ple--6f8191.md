@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702160009/2025/44c43986-af4d-45e0-90ca-a463f7e4cb35/ACTA%20PLE%20ORDINARIA%20NUM%202025_02%20DE%2010042025.pdf"
-data: "2025"
+data: "2025-04-10"
 pdf: "https://media.seu-e.cat/acteca/1702160009/2025/44c43986-af4d-45e0-90ca-a463f7e4cb35/ACTA%20PLE%20ORDINARIA%20NUM%202025_02%20DE%2010042025.pdf"
 pagines: 135
 paraules: 36819

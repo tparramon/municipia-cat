@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808500000/2024/bc20ac42-db15-41b9-b889-d66e129c13f3/ACTA%20PLE%2016-04-24.pdf"
-data: "2016-04-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/808500000/2024/bc20ac42-db15-41b9-b889-d66e129c13f3/ACTA%20PLE%2016-04-24.pdf"
 pagines: 3
 paraules: 845

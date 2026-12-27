@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2021/fda420b0-ae00-474e-89e6-51e776f143a4/ACTA_PLE%20ORDINARI%20MAR%c7%2004_2021%2025032021.pdf"
-data: "2021"
+data: "2021-03-25"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2021/fda420b0-ae00-474e-89e6-51e776f143a4/ACTA_PLE%20ORDINARI%20MAR%c7%2004_2021%2025032021.pdf"
 pagines: 72
 paraules: 38731

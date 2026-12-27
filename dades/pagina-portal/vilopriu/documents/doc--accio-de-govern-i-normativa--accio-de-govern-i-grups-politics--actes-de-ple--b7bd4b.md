@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2025/78a858d1-b70a-4bc2-9ec8-529b5f868a7f/ACTA%20PLE%2027-01-2025.pdf"
-data: "2025"
+data: "2025-01-27"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2025/78a858d1-b70a-4bc2-9ec8-529b5f868a7f/ACTA%20PLE%2027-01-2025.pdf"
 pagines: 7
 paraules: 1432

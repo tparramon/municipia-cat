@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43019"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301920002/2018/6a6d3bc5-e737-480a-9822-f67c6ebf5ea3/ACTA%20DEL%20PLE%202018-0002%20[Acta%20PLE%2022-03-2018].pdf"
-data: "2018"
+data: "2018-03-22"
 pdf: "https://media.seu-e.cat/acteca/4301920002/2018/6a6d3bc5-e737-480a-9822-f67c6ebf5ea3/ACTA%20DEL%20PLE%202018-0002%20[Acta%20PLE%2022-03-2018].pdf"
 pagines: 39
 paraules: 26577

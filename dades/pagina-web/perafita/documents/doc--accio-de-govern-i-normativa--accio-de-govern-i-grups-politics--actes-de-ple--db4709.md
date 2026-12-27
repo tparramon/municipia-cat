@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "Convocatòria del ple 17 de juliol de 2018"
 url: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2018/2018-07-17_convocatoria.pdf"
-data: "2018"
+data: "2018-07-17"
 pdf: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2018/2018-07-17_convocatoria.pdf"
 pagines: 2
 paraules: 373

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302520002/2017/bad4bbde-a248-4f06-8f83-8c0856c0dcda/1%20Acta%20Ple%20Ordinari%2010-02-2017.pdf"
-data: "2017"
+data: "2017-02-10"
 pdf: "https://media.seu-e.cat/acteca/4302520002/2017/bad4bbde-a248-4f06-8f83-8c0856c0dcda/1%20Acta%20Ple%20Ordinari%2010-02-2017.pdf"
 pagines: 22
 paraules: 10898

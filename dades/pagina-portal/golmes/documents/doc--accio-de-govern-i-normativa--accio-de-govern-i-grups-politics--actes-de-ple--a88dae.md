@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2018/f226bab5-45fd-4a86-b886-cd0030d54588/1032%200007%202018%20ACTA%20PLE%20ORDINARI%2007_27122018.pdf"
-data: "2018"
+data: "2018-12-27"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2018/f226bab5-45fd-4a86-b886-cd0030d54588/1032%200007%202018%20ACTA%20PLE%20ORDINARI%2007_27122018.pdf"
 pagines: 20
 paraules: 8294

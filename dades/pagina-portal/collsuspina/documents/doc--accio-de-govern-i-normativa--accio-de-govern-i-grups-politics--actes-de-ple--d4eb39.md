@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807060009/2015/6df286ce-272f-4a40-9dd6-1e828f7a30c9/ACTA_PLE%20009_2015%20ORD_OCTUBRE%2008102015.pdf"
-data: "2015"
+data: "2015-10-08"
 pdf: "https://media.seu-e.cat/acteca/807060009/2015/6df286ce-272f-4a40-9dd6-1e828f7a30c9/ACTA_PLE%20009_2015%20ORD_OCTUBRE%2008102015.pdf"
 pagines: 6
 paraules: 2150

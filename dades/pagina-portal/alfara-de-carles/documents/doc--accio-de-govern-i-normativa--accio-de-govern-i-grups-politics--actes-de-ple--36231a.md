@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2013/567f215a-4b3a-4275-a6d9-ea2ae6847ffe/acta%20extraordinaria%2017-10-2013.pdf"
-data: "2013"
+data: "2013-10-17"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2013/567f215a-4b3a-4275-a6d9-ea2ae6847ffe/acta%20extraordinaria%2017-10-2013.pdf"
 pagines: 6
 paraules: 2252

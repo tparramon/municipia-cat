@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2020/79fefd37-95e7-419a-999f-c92f745950aa/Acta%20del%20Ple%2019-02-2020_Firmadoc.pdf"
-data: "2020"
+data: "2020-02-19"
 pdf: "https://media.seu-e.cat/acteca/817860009/2020/79fefd37-95e7-419a-999f-c92f745950aa/Acta%20del%20Ple%2019-02-2020_Firmadoc.pdf"
 pagines: 5
 paraules: 2278

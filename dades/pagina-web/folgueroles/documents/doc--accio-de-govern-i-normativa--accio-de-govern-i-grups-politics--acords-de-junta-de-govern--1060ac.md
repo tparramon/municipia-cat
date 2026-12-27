@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08083"
 titol: "Acta de la Junta de Govern Local del 8 d'octubre de 2024"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_de_juntes/2024/ACTA_JGL_08102024_SIGNADA.pdf"
-data: "2024"
+data: "2024-10-08"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_de_juntes/2024/ACTA_JGL_08102024_SIGNADA.pdf"
 pagines: 15
 paraules: 7676

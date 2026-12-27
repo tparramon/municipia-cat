@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08277"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827790004/2026/63273ea5-1c34-48bf-9150-5f96f2d1bb1e/ACTA_PLE_2026_3_Acta%20PLE-25_03_2026-3_09052026.PDF"
-data: "2026"
+data: "2026-05-09"
 pdf: "https://media.seu-e.cat/acteca/827790004/2026/63273ea5-1c34-48bf-9150-5f96f2d1bb1e/ACTA_PLE_2026_3_Acta%20PLE-25_03_2026-3_09052026.PDF"
 pagines: 16
 paraules: 5941

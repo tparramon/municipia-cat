@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2020/71b5e4af-6bcd-400b-b7f2-b4ace47a8ac9/ACTA_PLE%20PEU%2027072020.pdf"
-data: "2020"
+data: "2020-07-27"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2020/71b5e4af-6bcd-400b-b7f2-b4ace47a8ac9/ACTA_PLE%20PEU%2027072020.pdf"
 pagines: 3
 paraules: 213

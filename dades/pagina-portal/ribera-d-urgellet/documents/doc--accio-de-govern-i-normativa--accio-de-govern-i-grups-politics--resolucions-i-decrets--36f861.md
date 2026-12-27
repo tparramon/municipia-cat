@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 70/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+70+TARGETA+JOAQUIN+VALLEJO+03062022.pdf/39e2fb2c-992a-4a26-85d8-e241d9081bab"
-data: "2022"
+data: "2022-06-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+70+TARGETA+JOAQUIN+VALLEJO+03062022.pdf/39e2fb2c-992a-4a26-85d8-e241d9081bab"
 pagines: 1
 paraules: 171

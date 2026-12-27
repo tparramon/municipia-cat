@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2023/ca006a0a-5211-4853-a1ba-bceecb2c03d4/ACTA%20SESSI%d3%20N%daMERO%2012%20DEL%20PLE%20EXTRAORDINARI%2021-12-2023.pdf"
-data: "2023"
+data: "2023-12-21"
 pdf: "https://media.seu-e.cat/acteca/806920002/2023/ca006a0a-5211-4853-a1ba-bceecb2c03d4/ACTA%20SESSI%d3%20N%daMERO%2012%20DEL%20PLE%20EXTRAORDINARI%2021-12-2023.pdf"
 pagines: 14
 paraules: 6258

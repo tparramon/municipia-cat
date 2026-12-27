@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 109/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+109+LLIC+OBRES+JOAN+PUIT+08092026.pdf/bbe7797b-b88e-428a-b51f-0afd004c45a0"
-data: "2026"
+data: "2026-09-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+109+LLIC+OBRES+JOAN+PUIT+08092026.pdf/bbe7797b-b88e-428a-b51f-0afd004c45a0"
 pagines: 5
 paraules: 1531

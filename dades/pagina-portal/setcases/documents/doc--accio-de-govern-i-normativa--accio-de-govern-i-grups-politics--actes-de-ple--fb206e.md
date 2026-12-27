@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2019/87b843c9-e895-43ab-a7d3-6292a6f2a9b9/PLE%20ORDINARI%2003092019.pdf"
-data: "2019"
+data: "2019-09-03"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2019/87b843c9-e895-43ab-a7d3-6292a6f2a9b9/PLE%20ORDINARI%2003092019.pdf"
 pagines: 18
 paraules: 8689

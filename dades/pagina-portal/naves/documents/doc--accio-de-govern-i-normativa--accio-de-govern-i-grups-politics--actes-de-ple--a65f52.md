@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2020/126e3d48-6973-469d-92b2-b3bf491916d5/ACTA%207%20extraordinari%2027-11-2020.pdf"
-data: "2020"
+data: "2020-11-27"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2020/126e3d48-6973-469d-92b2-b3bf491916d5/ACTA%207%20extraordinari%2027-11-2020.pdf"
 pagines: 2
 paraules: 515

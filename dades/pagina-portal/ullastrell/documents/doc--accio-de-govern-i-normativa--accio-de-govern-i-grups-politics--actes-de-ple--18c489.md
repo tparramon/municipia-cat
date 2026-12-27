@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2013/8ed23db2-54ed-4c60-931d-83159c92e821/ACTA%20PLE%20EXTRAORD.%2025-09-13.pdf"
-data: "2025-09-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/829000000/2013/8ed23db2-54ed-4c60-931d-83159c92e821/ACTA%20PLE%20EXTRAORD.%2025-09-13.pdf"
 pagines: 8
 paraules: 2469

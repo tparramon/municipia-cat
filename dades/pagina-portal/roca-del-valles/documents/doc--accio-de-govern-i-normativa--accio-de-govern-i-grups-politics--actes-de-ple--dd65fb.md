@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08181"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818100000/2012/9266d816-597c-4a45-8afc-40c09ff5cf05/Acta%20ple%20ordinari%20del%2031-5-2012.pdf"
-data: "2012"
+data: "2012-05-31"
 pdf: "https://media.seu-e.cat/acteca/818100000/2012/9266d816-597c-4a45-8afc-40c09ff5cf05/Acta%20ple%20ordinari%20del%2031-5-2012.pdf"
 pagines: 76
 paraules: 49447

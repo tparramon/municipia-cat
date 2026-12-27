@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 5 d'octubre de 2021"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/18_ACTA_JGL_05-10-2021.pdf"
-data: "2021"
+data: "2021-10-05"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/18_ACTA_JGL_05-10-2021.pdf"
 pagines: 16
 paraules: 8577

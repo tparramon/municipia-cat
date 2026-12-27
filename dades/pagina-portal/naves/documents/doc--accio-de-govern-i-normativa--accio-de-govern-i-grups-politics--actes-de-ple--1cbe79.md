@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2019/e678c09b-92cb-4e78-b0ab-d99df2c6e399/Acta%208%20ordinaria%20de%2025-09-2019.pdf"
-data: "2019"
+data: "2019-09-25"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2019/e678c09b-92cb-4e78-b0ab-d99df2c6e399/Acta%208%20ordinaria%20de%2025-09-2019.pdf"
 pagines: 7
 paraules: 2054

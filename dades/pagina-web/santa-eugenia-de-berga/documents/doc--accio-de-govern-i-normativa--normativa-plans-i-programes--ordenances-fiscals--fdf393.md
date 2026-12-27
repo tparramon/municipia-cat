@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08246"
 titol: "02 IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
 url: "https://www.santaeugenia.cat/media/repository/Ordenances_fiscals/2026/02_IMPOST_SOBRE_ACTIVITATS_ECONoMIQUES_29122025.PDF"
-data: "2026"
+data: "2025-12-29"
 pdf: "https://www.santaeugenia.cat/media/repository/Ordenances_fiscals/2026/02_IMPOST_SOBRE_ACTIVITATS_ECONoMIQUES_29122025.PDF"
 pagines: 11
 paraules: 4019

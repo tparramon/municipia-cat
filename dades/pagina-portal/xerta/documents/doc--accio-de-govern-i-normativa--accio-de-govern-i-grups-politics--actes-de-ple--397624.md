@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2012/d69f7bfe-551c-438a-a207-7b8a2a0f4443/04.%20Acta%20Ple%20Extraordinari%2026-02-13.pdf"
-data: "2026-02-13"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2012/d69f7bfe-551c-438a-a207-7b8a2a0f4443/04.%20Acta%20Ple%20Extraordinari%2026-02-13.pdf"
 pagines: 3
 paraules: 1155

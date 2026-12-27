@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25151"
 titol: "PROPOSTA MODIFICACIÓ PUNTUAL POUM OLIUS ARTICLES 121, 130, 138, 140 I 141"
 url: "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-poum_esborrany_02-04-2024.pdf/view"
-data: "2024"
+data: "2024-04-02"
 pdf: "https://www.olius.cat/ajuntament/informacio-urbanistica/modificacio-poum_esborrany_02-04-2024.pdf/view"
 pagines: 7
 paraules: 765

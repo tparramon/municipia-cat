@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 149/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+149+CONNEXIONS+MARIA+ANGELS+ARNAU+14122021.pdf/cdbb4872-4b14-4aea-9d18-5dd48bf21845"
-data: "2021"
+data: "2021-12-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+149+CONNEXIONS+MARIA+ANGELS+ARNAU+14122021.pdf/cdbb4872-4b14-4aea-9d18-5dd48bf21845"
 pagines: 1
 paraules: 282

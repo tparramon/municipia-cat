@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 55/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+55+LLIC+OBRES+MARTA+CAMPI+10052022.pdf/7f12656e-008e-4280-ada5-4c0a426b01e6"
-data: "2022"
+data: "2022-05-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+55+LLIC+OBRES+MARTA+CAMPI+10052022.pdf/7f12656e-008e-4280-ada5-4c0a426b01e6"
 pagines: 2
 paraules: 559

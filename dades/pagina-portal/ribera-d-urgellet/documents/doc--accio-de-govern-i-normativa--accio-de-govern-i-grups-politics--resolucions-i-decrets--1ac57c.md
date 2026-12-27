@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 41/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+41+LLIC+OBRES+JOSEP+COROMINA+11042022.pdf/f29513da-5a9a-4d1b-9dd9-663e5b93fba7"
-data: "2022"
+data: "2022-04-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+41+LLIC+OBRES+JOSEP+COROMINA+11042022.pdf/f29513da-5a9a-4d1b-9dd9-663e5b93fba7"
 pagines: 2
 paraules: 557

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2021/725b9ac8-0621-432f-be39-ad0ac07af959/ACTA%20PLE%2006%2008-06-2021_juny_ordinaria.pdf"
-data: "2021"
+data: "2021-06-08"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2021/725b9ac8-0621-432f-be39-ad0ac07af959/ACTA%20PLE%2006%2008-06-2021_juny_ordinaria.pdf"
 pagines: 27
 paraules: 14185

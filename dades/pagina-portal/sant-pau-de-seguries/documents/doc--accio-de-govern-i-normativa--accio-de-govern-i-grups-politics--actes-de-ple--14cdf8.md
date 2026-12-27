@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2018/fe0003b3-6aa7-4ead-b137-157ed6108c66/Actes%20ple%20n%fam.7%2012-11-2018%20STPAU.pdf"
-data: "2018"
+data: "2018-11-12"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2018/fe0003b3-6aa7-4ead-b137-157ed6108c66/Actes%20ple%20n%fam.7%2012-11-2018%20STPAU.pdf"
 pagines: 6
 paraules: 408

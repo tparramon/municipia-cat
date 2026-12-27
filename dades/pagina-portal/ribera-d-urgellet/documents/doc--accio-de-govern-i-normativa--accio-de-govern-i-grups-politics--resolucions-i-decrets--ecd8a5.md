@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 11/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+11+LLIC+OBRES+DOLORS+PATSI+03022025.pdf/34518232-0f6f-4480-938f-7d1cbb154354"
-data: "2025"
+data: "2025-02-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+11+LLIC+OBRES+DOLORS+PATSI+03022025.pdf/34518232-0f6f-4480-938f-7d1cbb154354"
 pagines: 5
 paraules: 1378

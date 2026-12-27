@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2020/1299f495-de50-4f8d-88f3-d22cc10f4e51/Acta%20PLE%206%20extraordinaria%20urgent%20data%2018112020.pdf"
-data: "2020"
+data: "2020-11-18"
 pdf: "https://media.seu-e.cat/acteca/817990004/2020/1299f495-de50-4f8d-88f3-d22cc10f4e51/Acta%20PLE%206%20extraordinaria%20urgent%20data%2018112020.pdf"
 pagines: 6
 paraules: 1455

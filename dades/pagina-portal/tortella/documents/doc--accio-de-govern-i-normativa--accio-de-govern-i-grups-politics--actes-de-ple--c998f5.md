@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17200"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720010007/2020/3ac434b9-7ba7-4de5-b05a-473f1a3eeaa9/ACTA%20PLE%20ORDINARI%2026112020.pdf"
-data: "2020"
+data: "2020-11-26"
 pdf: "https://media.seu-e.cat/acteca/1720010007/2020/3ac434b9-7ba7-4de5-b05a-473f1a3eeaa9/ACTA%20PLE%20ORDINARI%2026112020.pdf"
 pagines: 32
 paraules: 10471

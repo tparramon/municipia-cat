@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2018/b0f47d65-e9f4-4bba-bae4-35b216521c25/PLE%20EMPRESA%20SERVEIS%2024072018.pdf"
-data: "2018"
+data: "2018-07-24"
 pdf: "https://media.seu-e.cat/acteca/808110007/2018/b0f47d65-e9f4-4bba-bae4-35b216521c25/PLE%20EMPRESA%20SERVEIS%2024072018.pdf"
 pagines: 4
 paraules: 262

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 5 de setembre de 2017"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2017/2017-09-05_0.pdf"
-data: "2017"
+data: "2017-09-05"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2017/2017-09-05_0.pdf"
 pagines: 16
 paraules: 5787

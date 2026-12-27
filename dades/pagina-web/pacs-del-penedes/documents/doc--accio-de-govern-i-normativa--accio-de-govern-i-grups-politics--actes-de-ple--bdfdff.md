@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 6 de març de 2024 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2024/ACTA/03.AC.06-03-2024.SO.pdf"
-data: "2024"
+data: "2024-03-06"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2024/ACTA/03.AC.06-03-2024.SO.pdf"
 pagines: 43
 paraules: 19861

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2015/286b6446-1662-4606-9a34-c5ace12f70c3/Ple%20extra.%2019-02-2015.doc"
-data: "2015"
+data: "2015-02-19"
 pdf: "https://media.seu-e.cat/acteca/806920002/2015/286b6446-1662-4606-9a34-c5ace12f70c3/Ple%20extra.%2019-02-2015.doc"
 pagines: 1
 paraules: 2345

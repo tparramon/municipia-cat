@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718640003/2021/1d8cebdd-5581-4a28-92fd-54bb4451747e/ACTA%20DE%20LA%20SESSIO%20DEL%20PLE%2015072021.pdf"
-data: "2021"
+data: "2021-07-15"
 pdf: "https://media.seu-e.cat/acteca/1718640003/2021/1d8cebdd-5581-4a28-92fd-54bb4451747e/ACTA%20DE%20LA%20SESSIO%20DEL%20PLE%2015072021.pdf"
 pagines: 13
 paraules: 5327

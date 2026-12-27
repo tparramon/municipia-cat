@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722880001/2017/cba199cd-c6fd-4fd0-81fb-8a9d135228d8/Acta%20%20Ple%20extraordinari%2024-07-17.docx"
-data: "2024-07-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/1722880001/2017/cba199cd-c6fd-4fd0-81fb-8a9d135228d8/Acta%20%20Ple%20extraordinari%2024-07-17.docx"
 pagines: 1
 paraules: 4004

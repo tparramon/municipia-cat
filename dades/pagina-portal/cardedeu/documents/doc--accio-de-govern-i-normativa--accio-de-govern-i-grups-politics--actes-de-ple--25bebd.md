@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2025/bf3a6e1b-1823-4f08-9578-247198f8963c/12%20-%20Acta%20n%BA%2012%20-%20Ple%2027-11-2025.pdf"
-data: "2025"
+data: "2025-11-27"
 pdf: "https://media.seu-e.cat/acteca/804620002/2025/bf3a6e1b-1823-4f08-9578-247198f8963c/12%20-%20Acta%20n%BA%2012%20-%20Ple%2027-11-2025.pdf"
 pagines: 36
 paraules: 12716

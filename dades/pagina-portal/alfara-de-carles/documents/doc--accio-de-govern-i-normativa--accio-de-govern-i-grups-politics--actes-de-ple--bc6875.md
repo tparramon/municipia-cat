@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2014/f77aa4f0-4142-4488-a614-1eb517039cfd/acta%20extraordianria%2028-04-2014.pdf"
-data: "2014"
+data: "2014-04-28"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2014/f77aa4f0-4142-4488-a614-1eb517039cfd/acta%20extraordianria%2028-04-2014.pdf"
 pagines: 15
 paraules: 5099

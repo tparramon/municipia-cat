@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715820002/2017/e72151eb-c891-4783-bde8-23edb11b157c/Acta%20Sessi%f3%20%2006-07-17.pdf"
-data: "2006-07-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/1715820002/2017/e72151eb-c891-4783-bde8-23edb11b157c/Acta%20Sessi%f3%20%2006-07-17.pdf"
 pagines: 17
 paraules: 6075

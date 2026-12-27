@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2021/db110934-e5f7-49b8-8cbe-19482c74cf68/ACTA%2003-03-2021-Anonimitzada.pdf"
-data: "2021"
+data: "2021-03-03"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2021/db110934-e5f7-49b8-8cbe-19482c74cf68/ACTA%2003-03-2021-Anonimitzada.pdf"
 pagines: 12
 paraules: 3187

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2014/4a84e909-2f23-4f43-a53b-7b0d41c4049a/Esborrany%20Acta%20Ple%20n%fam.%206-2014,%20de%206-11-2014.pdf"
-data: "2014"
+data: "2014-11-06"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2014/4a84e909-2f23-4f43-a53b-7b0d41c4049a/Esborrany%20Acta%20Ple%20n%fam.%206-2014,%20de%206-11-2014.pdf"
 pagines: 16
 paraules: 6341

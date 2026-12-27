@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2011/55106842-4097-461b-8ed2-31a494e3a519/Ple%20extraordinari%2027-10-11.pdf"
-data: "2027-10-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2011/55106842-4097-461b-8ed2-31a494e3a519/Ple%20extraordinari%2027-10-11.pdf"
 pagines: 9
 paraules: 3569

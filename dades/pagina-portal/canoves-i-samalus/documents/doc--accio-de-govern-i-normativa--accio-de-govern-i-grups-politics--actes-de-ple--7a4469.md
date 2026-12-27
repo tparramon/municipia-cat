@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2019/e01201ad-9906-4745-b8d4-32437bacdeeb/N%BA15%20Acta%20Ple%20Ordinari%2028-11-2019.docx"
-data: "2019"
+data: "2019-11-28"
 pdf: "https://media.seu-e.cat/acteca/804250006/2019/e01201ad-9906-4745-b8d4-32437bacdeeb/N%BA15%20Acta%20Ple%20Ordinari%2028-11-2019.docx"
 pagines: 1
 paraules: 23246

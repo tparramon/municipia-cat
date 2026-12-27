@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 56/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+56+LLIC+OBRES+GUILLEM+ENRECH+18062025.pdf/043402ea-da0c-4bb1-836a-3134ae81cc1d"
-data: "2025"
+data: "2025-06-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+56+LLIC+OBRES+GUILLEM+ENRECH+18062025.pdf/043402ea-da0c-4bb1-836a-3134ae81cc1d"
 pagines: 10
 paraules: 1894

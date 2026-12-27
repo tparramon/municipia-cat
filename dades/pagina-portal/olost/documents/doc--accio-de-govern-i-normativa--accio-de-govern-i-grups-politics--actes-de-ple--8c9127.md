@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814960009/2019/20bbc2f3-1d87-447e-835f-a1e2d64205c1/ACTA%20PLE%20EXTRAORDINARI%2023102019.pdf"
-data: "2019"
+data: "2019-10-23"
 pdf: "https://media.seu-e.cat/acteca/814960009/2019/20bbc2f3-1d87-447e-835f-a1e2d64205c1/ACTA%20PLE%20EXTRAORDINARI%2023102019.pdf"
 pagines: 9
 paraules: 3585

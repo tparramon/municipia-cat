@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2012/64673883-13dc-48a2-a038-5dc57f3ccf10/Sessi%f3%2021-05-2012.pdf"
-data: "2012"
+data: "2012-05-21"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2012/64673883-13dc-48a2-a038-5dc57f3ccf10/Sessi%f3%2021-05-2012.pdf"
 pagines: 2
 paraules: 651

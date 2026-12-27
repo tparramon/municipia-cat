@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2023/0f046d36-8fe6-461c-a09d-9e66921f3a78/ACTA%20SESSIO%20EXTRAORDINARIA%203%2024072023.pdf"
-data: "2023"
+data: "2023-07-24"
 pdf: "https://media.seu-e.cat/acteca/822860009/2023/0f046d36-8fe6-461c-a09d-9e66921f3a78/ACTA%20SESSIO%20EXTRAORDINARIA%203%2024072023.pdf"
 pagines: 8
 paraules: 3453

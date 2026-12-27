@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08083"
 titol: "Acta de la Junta de Govern Local del 9 d'abril de 20241"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_de_juntes/2024/ACTA_JGL_09042024_SIGNADA.pdf"
-data: "2024"
+data: "2024-04-09"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_de_juntes/2024/ACTA_JGL_09042024_SIGNADA.pdf"
 pagines: 26
 paraules: 12834

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2013/f487c12b-93f5-4ccc-a53f-e37858b1507f/ACTA27-09-2013.doc"
-data: "2013"
+data: "2013-09-27"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2013/f487c12b-93f5-4ccc-a53f-e37858b1507f/ACTA27-09-2013.doc"
 pagines: 1
 paraules: 721

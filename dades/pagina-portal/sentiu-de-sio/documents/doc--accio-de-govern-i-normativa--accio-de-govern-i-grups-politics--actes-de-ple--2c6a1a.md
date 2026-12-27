@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2021/b2b2c0f4-f1df-4492-b60f-0967cb490276/6.-%20ACTA%20PLE%20EXTRAORDINARI%2021062021.pdf"
-data: "2021"
+data: "2021-06-21"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2021/b2b2c0f4-f1df-4492-b60f-0967cb490276/6.-%20ACTA%20PLE%20EXTRAORDINARI%2021062021.pdf"
 pagines: 6
 paraules: 3440

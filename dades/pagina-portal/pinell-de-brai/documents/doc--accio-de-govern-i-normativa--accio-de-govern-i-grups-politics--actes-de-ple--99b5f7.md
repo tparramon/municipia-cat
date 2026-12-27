@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2012/fa1c9fe3-bb2c-43d0-bd31-9df2fbc6cf53/acta%20definitiva%2024-2-2012.doc"
-data: "2012"
+data: "2012-02-24"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2012/fa1c9fe3-bb2c-43d0-bd31-9df2fbc6cf53/acta%20definitiva%2024-2-2012.doc"
 pagines: 1
 paraules: 1829

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2024/101842c4-3d84-4b47-be7f-f6a568cfba64/ACTA_08_2024_S_ORDINARIA_I_CONVENI_DEP_JUSTICIA_13122024.pdf"
-data: "2024"
+data: "2024-12-13"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2024/101842c4-3d84-4b47-be7f-f6a568cfba64/ACTA_08_2024_S_ORDINARIA_I_CONVENI_DEP_JUSTICIA_13122024.pdf"
 pagines: 103
 paraules: 37700

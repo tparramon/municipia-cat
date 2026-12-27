@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43091"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309180001/2019/428a2b49-4a78-439d-a34e-150704ad57e7/5-2019.06.12%20Acta%20Ple.pdf"
-data: "2019"
+data: "2019-05-07"
 pdf: "https://media.seu-e.cat/acteca/4309180001/2019/428a2b49-4a78-439d-a34e-150704ad57e7/5-2019.06.12%20Acta%20Ple.pdf"
 pagines: 1
 paraules: 188

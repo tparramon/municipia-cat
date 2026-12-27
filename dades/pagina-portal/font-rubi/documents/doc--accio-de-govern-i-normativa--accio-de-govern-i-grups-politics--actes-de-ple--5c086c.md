@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808500000/2016/d9ba6e58-d489-4f88-83cc-48a8991018e4/ACTA%20PLE%2029-11-2016.pdf"
-data: "2016"
+data: "2016-11-29"
 pdf: "https://media.seu-e.cat/acteca/808500000/2016/d9ba6e58-d489-4f88-83cc-48a8991018e4/ACTA%20PLE%2029-11-2016.pdf"
 pagines: 6
 paraules: 2347

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Convocatòria del ple ordinari del dia 22 de juliol de 2026"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/04/CONVOC_PLE_ORDINARI_22072026_15072026.pdf"
-data: "2026"
+data: "2026-07-22"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/04/CONVOC_PLE_ORDINARI_22072026_15072026.pdf"
 pagines: 1
 paraules: 288

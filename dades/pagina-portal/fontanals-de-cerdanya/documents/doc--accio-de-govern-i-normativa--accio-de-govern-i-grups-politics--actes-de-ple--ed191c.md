@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706940003/2025/5cf0e04a-3a34-4f93-8b41-b3e32b36d0c8/ACTA%2003%20PLE%20ORDINARI%2022072025.pdf"
-data: "2025"
+data: "2025-07-22"
 pdf: "https://media.seu-e.cat/acteca/1706940003/2025/5cf0e04a-3a34-4f93-8b41-b3e32b36d0c8/ACTA%2003%20PLE%20ORDINARI%2022072025.pdf"
 pagines: 27
 paraules: 10262

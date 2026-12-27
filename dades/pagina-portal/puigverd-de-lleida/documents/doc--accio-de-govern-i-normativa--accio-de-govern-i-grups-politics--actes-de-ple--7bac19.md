@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25182"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2518260009/2022/5e6c3834-3990-4e53-a040-2ef11da15da8/Acta%20de%20Ple%20Extraordinaria%20Octubre%2010-2022_EACAT%2027-04-2023.pdf"
-data: "2022"
+data: "2023-04-27"
 pdf: "https://media.seu-e.cat/acteca/2518260009/2022/5e6c3834-3990-4e53-a040-2ef11da15da8/Acta%20de%20Ple%20Extraordinaria%20Octubre%2010-2022_EACAT%2027-04-2023.pdf"
 pagines: 88
 paraules: 40955

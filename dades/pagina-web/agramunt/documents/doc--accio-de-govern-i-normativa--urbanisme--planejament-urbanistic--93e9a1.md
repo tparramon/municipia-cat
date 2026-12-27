@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25003"
 titol: "Certificat acord Ple 03.07.2025"
 url: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/aprovacio-inicial-pla-de-millora-urbana-per-possibilitar-lincrement-de-lalcada-de-les-naus-expedient-1909-2024/certificat-acord-ple-03-07-2025.pdf/view"
-data: "2025"
+data: "2025-07-03"
 pdf: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/aprovacio-inicial-pla-de-millora-urbana-per-possibilitar-lincrement-de-lalcada-de-les-naus-expedient-1909-2024/certificat-acord-ple-03-07-2025.pdf/view"
 pagines: 6
 paraules: 675

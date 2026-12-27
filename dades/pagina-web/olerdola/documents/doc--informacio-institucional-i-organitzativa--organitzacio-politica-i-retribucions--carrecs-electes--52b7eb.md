@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08145"
 titol: "GENER 2021 - INDEMNITZACIONS REGIDORS PER ASSISTÈNCIES A ÒRGANS COL·LEGIATS"
 url: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/els-regidors-del-consistori-en-el-mandat-municipal-2015-2019/retribucions-i-bens-patrimonials-dels-carrecs-electes-municipals/retribucions-dels-carrecs-electes/2021decr00052-pagament-indemnitzacions-regidors-gener-01022021.pdf/view"
-data: "2021"
+data: "2021-02-01"
 pdf: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/els-regidors-del-consistori-en-el-mandat-municipal-2015-2019/retribucions-i-bens-patrimonials-dels-carrecs-electes-municipals/retribucions-dels-carrecs-electes/2021decr00052-pagament-indemnitzacions-regidors-gener-01022021.pdf/view"
 pagines: 5
 paraules: 672

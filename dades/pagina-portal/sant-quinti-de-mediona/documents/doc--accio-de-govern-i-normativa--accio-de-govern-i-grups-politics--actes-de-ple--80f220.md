@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08236"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823620002/2019/b5ca6f52-3f34-429e-9a45-a595051dc70e/ACTA%20PLE%206-2-2019.pdf"
-data: "2019"
+data: "2019-02-06"
 pdf: "https://media.seu-e.cat/acteca/823620002/2019/b5ca6f52-3f34-429e-9a45-a595051dc70e/ACTA%20PLE%206-2-2019.pdf"
 pagines: 32
 paraules: 836

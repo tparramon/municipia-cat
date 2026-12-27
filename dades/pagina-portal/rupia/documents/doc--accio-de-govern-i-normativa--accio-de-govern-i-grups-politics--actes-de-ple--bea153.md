@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2021/dadea72e-2e15-4543-ad8f-3ed2029ec5c0/4%20Acta%20Ple%202021-09-10.pdf"
-data: "2021"
+data: "2021-09-10"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2021/dadea72e-2e15-4543-ad8f-3ed2029ec5c0/4%20Acta%20Ple%202021-09-10.pdf"
 pagines: 4
 paraules: 1412

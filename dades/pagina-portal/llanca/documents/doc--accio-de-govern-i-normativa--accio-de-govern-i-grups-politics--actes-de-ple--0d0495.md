@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2021/64fecdfd-5da8-4101-b2d9-5410320a290e/acta%20Ple%20ord.%202021-08%20de%2013-12-21%20APROVADA.pdf"
-data: "2013-12-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2021/64fecdfd-5da8-4101-b2d9-5410320a290e/acta%20Ple%20ord.%202021-08%20de%2013-12-21%20APROVADA.pdf"
 pagines: 32
 paraules: 12453

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08070"
 titol: "Convenis formalitzats 2017 Ajuntament de Collsuspina"
 url: "https://www.collsuspina.cat/media/repository/ajuntament/convenis/convenis_15032018.pdf"
-data: "2017"
+data: "2018-03-15"
 pdf: "https://www.collsuspina.cat/media/repository/ajuntament/convenis/convenis_15032018.pdf"
 pagines: 2
 paraules: 465

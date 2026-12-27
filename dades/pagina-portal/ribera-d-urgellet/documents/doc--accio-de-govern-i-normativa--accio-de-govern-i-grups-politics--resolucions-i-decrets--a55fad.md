@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 140/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+140+PAGAMENTS+NOVEMBRE+24112023.pdf/9a0f0063-17b1-4d82-8e9e-168e700dcf9d"
-data: "2023"
+data: "2023-11-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+140+PAGAMENTS+NOVEMBRE+24112023.pdf/9a0f0063-17b1-4d82-8e9e-168e700dcf9d"
 pagines: 2
 paraules: 451

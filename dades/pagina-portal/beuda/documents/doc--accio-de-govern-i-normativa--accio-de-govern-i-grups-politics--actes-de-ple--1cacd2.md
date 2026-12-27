@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702160009/2024/311c0c26-4ad0-4fd2-a638-736cfc52ae72/ACTA%20SESSIO%20ORD%202024%201%20DEL%2001022024.pdf"
-data: "2024"
+data: "2024-02-01"
 pdf: "https://media.seu-e.cat/acteca/1702160009/2024/311c0c26-4ad0-4fd2-a638-736cfc52ae72/ACTA%20SESSIO%20ORD%202024%201%20DEL%2001022024.pdf"
 pagines: 31
 paraules: 14604

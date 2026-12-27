@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702160009/2024/2a281161-3be1-46e5-8cb5-e14040a4ed8b/ACTA%20EXTRAORDINARIA%209%202024%20DE%2024102024.pdf"
-data: "2024"
+data: "2024-10-24"
 pdf: "https://media.seu-e.cat/acteca/1702160009/2024/2a281161-3be1-46e5-8cb5-e14040a4ed8b/ACTA%20EXTRAORDINARIA%209%202024%20DE%2024102024.pdf"
 pagines: 18
 paraules: 9357

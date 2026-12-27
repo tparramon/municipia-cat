@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2014/b464a10a-34e2-4071-95bf-4f4d50135e09/Acta%20Ple%2020-01-2014.doc"
-data: "2014"
+data: "2014-01-20"
 pdf: "https://media.seu-e.cat/acteca/813790004/2014/b464a10a-34e2-4071-95bf-4f4d50135e09/Acta%20Ple%2020-01-2014.doc"
 pagines: 1
 paraules: 2279

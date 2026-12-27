@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704120002/2014/4ad48ed7-af47-4a5f-bc6a-41295b240bec/PLE%20EXTRAO%2013122014.pdf"
-data: "2014"
+data: "2014-12-13"
 pdf: "https://media.seu-e.cat/acteca/1704120002/2014/4ad48ed7-af47-4a5f-bc6a-41295b240bec/PLE%20EXTRAO%2013122014.pdf"
 pagines: 5
 paraules: 1598

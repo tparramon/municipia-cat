@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2025/9dbf3164-769b-4702-b7d6-2f218fa7f26d/03%20-%20Acta%20n%BA%203%20-%20Ple%2027-02-2025.pdf"
-data: "2025"
+data: "2025-02-27"
 pdf: "https://media.seu-e.cat/acteca/804620002/2025/9dbf3164-769b-4702-b7d6-2f218fa7f26d/03%20-%20Acta%20n%BA%203%20-%20Ple%2027-02-2025.pdf"
 pagines: 109
 paraules: 38845

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Convocatòria del Ple ordinari del dia 2 de maig de 2023"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2023/02_02052023/DEC_CONVOCATORIA_PLE_ORDINARI_02052023_25042023.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2023/02_02052023/DEC_CONVOCATORIA_PLE_ORDINARI_02052023_25042023.pdf"
 pagines: 1
 paraules: 401

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890580001/2026/20665243-0376-4ed4-a7d0-1e9263d8ea08/ACTA%20PLE%20EXTRAORDINARI%20URGENT%20N%daM.%205%20DE%2017-09-2026.pdf"
-data: "2026"
+data: "2026-09-17"
 pdf: "https://media.seu-e.cat/acteca/890580001/2026/20665243-0376-4ed4-a7d0-1e9263d8ea08/ACTA%20PLE%20EXTRAORDINARI%20URGENT%20N%daM.%205%20DE%2017-09-2026.pdf"
 pagines: 4
 paraules: 1466

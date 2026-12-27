@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2018/d6353bcb-5ea7-4dd5-a732-030fd74ec233/01%20ACTA_SESSI%d3%20ORD_06022018.pdf"
-data: "2018"
+data: "2018-02-06"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2018/d6353bcb-5ea7-4dd5-a732-030fd74ec233/01%20ACTA_SESSI%d3%20ORD_06022018.pdf"
 pagines: 16
 paraules: 5535

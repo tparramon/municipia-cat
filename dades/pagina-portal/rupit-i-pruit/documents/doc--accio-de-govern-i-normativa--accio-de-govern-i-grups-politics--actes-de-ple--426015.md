@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2020/b29fc4a9-dff9-4363-afb2-fee8bb015814/ACTA_PLE_ACTA%20PLE%20201029_02112020.PDF"
-data: "2020"
+data: "2020-11-02"
 pdf: "https://media.seu-e.cat/acteca/890190004/2020/b29fc4a9-dff9-4363-afb2-fee8bb015814/ACTA_PLE_ACTA%20PLE%20201029_02112020.PDF"
 pagines: 29
 paraules: 8497

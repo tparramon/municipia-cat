@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2016/a726fbce-1dbd-40b4-8c56-dd74a538d6a9/ACTA%2004%20ORD%2019-10-2016.pdf"
-data: "2016"
+data: "2016-10-19"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2016/a726fbce-1dbd-40b4-8c56-dd74a538d6a9/ACTA%2004%20ORD%2019-10-2016.pdf"
 pagines: 50
 paraules: 21026

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 99/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+99+PERMIS+AVICOLA+MARTA+CAMPI+30072021.pdf/c9985295-13a4-4e23-8d87-41fab7facbaf"
-data: "2021"
+data: "2021-07-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+99+PERMIS+AVICOLA+MARTA+CAMPI+30072021.pdf/c9985295-13a4-4e23-8d87-41fab7facbaf"
 pagines: 1
 paraules: 202

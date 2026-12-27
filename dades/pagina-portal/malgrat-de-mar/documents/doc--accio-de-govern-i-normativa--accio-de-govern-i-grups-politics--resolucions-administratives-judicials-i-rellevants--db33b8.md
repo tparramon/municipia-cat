@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08110"
 titol: "Document"
 url: "https://seu-e.cat/documents/804755/11531210/STC+JUTJAT+CONT+AD+6+BARCELONA+D%271-12-2020/382c28d6-9b37-4737-baa3-9e8b14e44f3d"
-data: "2020"
+data: "2020-12-01"
 pdf: "https://seu-e.cat/documents/804755/11531210/STC+JUTJAT+CONT+AD+6+BARCELONA+D%271-12-2020/382c28d6-9b37-4737-baa3-9e8b14e44f3d"
 pagines: 8
 paraules: 2861

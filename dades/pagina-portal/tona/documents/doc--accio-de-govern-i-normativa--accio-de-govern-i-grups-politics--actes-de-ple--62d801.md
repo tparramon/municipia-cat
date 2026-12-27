@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2016/e9a8b45b-2f9d-411f-9e85-60c81753133a/Acta%20Ple%20extraordinari%2021-12-2016.pdf"
-data: "2016"
+data: "2016-12-21"
 pdf: "https://media.seu-e.cat/acteca/828300000/2016/e9a8b45b-2f9d-411f-9e85-60c81753133a/Acta%20Ple%20extraordinari%2021-12-2016.pdf"
 pagines: 5
 paraules: 1358

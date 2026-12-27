@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2012/cb4383a0-aacf-4a3c-ae6e-d06d630094f5/7-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2031-10-2012.doc"
-data: "2012"
+data: "2012-10-31"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2012/cb4383a0-aacf-4a3c-ae6e-d06d630094f5/7-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2031-10-2012.doc"
 pagines: 1
 paraules: 2422

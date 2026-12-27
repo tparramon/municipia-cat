@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08287"
 titol: "15. TAXA PER LA PRESTACIÓ DE SERVEIS A LA PISCINA MUNICIPAL I A LES INSTAL·LACIONS ESPORTIVES"
 url: "https://www.torrelavit.cat/media/repository/normativa/fiscal/2026/ORDEN_FISCAL_NUMERO_15_TAXA_PISCINA_I_INSTAL_LACIONS_ESPORTIVES_22092025.PDF"
-data: "2026"
+data: "2025-09-22"
 pdf: "https://www.torrelavit.cat/media/repository/normativa/fiscal/2026/ORDEN_FISCAL_NUMERO_15_TAXA_PISCINA_I_INSTAL_LACIONS_ESPORTIVES_22092025.PDF"
 pagines: 7
 paraules: 1761

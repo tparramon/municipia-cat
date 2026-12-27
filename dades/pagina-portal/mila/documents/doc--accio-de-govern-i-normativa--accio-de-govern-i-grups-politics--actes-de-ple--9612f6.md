@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43083"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308310007/2015/f42546d3-73dc-4ebb-9835-e3d20dbd035d/04.ACTA%20%20PLE%20ORDINARI%2005-05-2015.doc"
-data: "2015"
+data: "2015-05-05"
 pdf: "https://media.seu-e.cat/acteca/4308310007/2015/f42546d3-73dc-4ebb-9835-e3d20dbd035d/04.ACTA%20%20PLE%20ORDINARI%2005-05-2015.doc"
 pagines: 1
 paraules: 2201

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43005"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300560009/2014/8eab79d7-4c70-47bc-a9cd-2c42d32eaa88/Acta%20Ple%20%2010-01-14.pdf"
-data: "2010-01-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/4300560009/2014/8eab79d7-4c70-47bc-a9cd-2c42d32eaa88/Acta%20Ple%20%2010-01-14.pdf"
 pagines: 26
 paraules: 11596

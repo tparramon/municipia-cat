@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 48/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+48+REFUSANT+REQUERIMENT+30032023.pdf/402dc0b9-67e8-4a40-86a3-90bd90bd3892"
-data: "2023"
+data: "2023-03-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+48+REFUSANT+REQUERIMENT+30032023.pdf/402dc0b9-67e8-4a40-86a3-90bd90bd3892"
 pagines: 1
 paraules: 225

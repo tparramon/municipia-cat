@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702160009/2026/5a4cce58-70cc-4dab-8342-7129f53b07c2/ACTA%20PLE%20SESSIO%20ORDINARIA%202026_02%20DEL%2005022026.pdf"
-data: "2026"
+data: "2026-02-05"
 pdf: "https://media.seu-e.cat/acteca/1702160009/2026/5a4cce58-70cc-4dab-8342-7129f53b07c2/ACTA%20PLE%20SESSIO%20ORDINARIA%202026_02%20DEL%2005022026.pdf"
 pagines: 14
 paraules: 5917

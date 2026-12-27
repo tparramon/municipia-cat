@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2023/e0bf90e2-d4a2-4a30-aee4-e2bb01c4d1e8/ACTA%20SO%209-10-2023.pdf"
-data: "2023"
+data: "2023-10-09"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2023/e0bf90e2-d4a2-4a30-aee4-e2bb01c4d1e8/ACTA%20SO%209-10-2023.pdf"
 pagines: 56
 paraules: 24941

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818590004/2023/298a4567-732f-46be-93a3-7ffbdf757b41/acta%20definitiva%2027-06-23.pdf"
-data: "2027-06-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/818590004/2023/298a4567-732f-46be-93a3-7ffbdf757b41/acta%20definitiva%2027-06-23.pdf"
 pagines: 1
 paraules: 357

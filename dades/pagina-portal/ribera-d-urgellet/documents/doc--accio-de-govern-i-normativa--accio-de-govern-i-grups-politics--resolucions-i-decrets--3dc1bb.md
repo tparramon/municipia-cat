@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 35/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+35+LLIC+DAVID+FONTECHA+11032021.pdf/e2fa4b7b-6e8a-43a5-97f8-dbde276b4e23"
-data: "2021"
+data: "2021-03-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+35+LLIC+DAVID+FONTECHA+11032021.pdf/e2fa4b7b-6e8a-43a5-97f8-dbde276b4e23"
 pagines: 2
 paraules: 567

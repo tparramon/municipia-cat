@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2015/9ea97e80-c7ec-4efe-8609-39faba499655/Acta%20Ple%20extra.%20de%20l%271-7-2015.pdf"
-data: "2015"
+data: "2015-07-01"
 pdf: "https://media.seu-e.cat/acteca/822330008/2015/9ea97e80-c7ec-4efe-8609-39faba499655/Acta%20Ple%20extra.%20de%20l%271-7-2015.pdf"
 pagines: 36
 paraules: 18038

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2019/1309f2de-9b31-435f-bf83-81b7f683750b/ActaConstitucio_15062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2019/1309f2de-9b31-435f-bf83-81b7f683750b/ActaConstitucio_15062019.pdf"
 pagines: 8
 paraules: 3095

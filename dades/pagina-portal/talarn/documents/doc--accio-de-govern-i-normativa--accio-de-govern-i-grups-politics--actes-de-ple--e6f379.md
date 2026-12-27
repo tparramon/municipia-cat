@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2023/6ea4f61a-bbd9-493b-abba-5a8fee1d2f18/ACTA%20PLE%2003%2022-03-2023_mar%e7_extraordinaria.pdf"
-data: "2023"
+data: "2023-03-22"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2023/6ea4f61a-bbd9-493b-abba-5a8fee1d2f18/ACTA%20PLE%2003%2022-03-2023_mar%e7_extraordinaria.pdf"
 pagines: 17
 paraules: 7458

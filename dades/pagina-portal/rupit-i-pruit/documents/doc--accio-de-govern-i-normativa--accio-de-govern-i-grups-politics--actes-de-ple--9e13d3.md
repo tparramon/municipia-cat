@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2021/5b211521-cbc3-4b65-920d-9af30bb5d0cb/ACTA_PLE_2021_20_210729-ACTA%20DEL%20PLE%20EXTRAORDINARI%20JULIOL_07092021.pdf"
-data: "2021"
+data: "2021-09-07"
 pdf: "https://media.seu-e.cat/acteca/890190004/2021/5b211521-cbc3-4b65-920d-9af30bb5d0cb/ACTA_PLE_2021_20_210729-ACTA%20DEL%20PLE%20EXTRAORDINARI%20JULIOL_07092021.pdf"
 pagines: 8
 paraules: 3041

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2017/9a4b0236-5344-4d88-8228-b01583bfd55a/ACTA_PLE%20ORDINARI%2031012017.doc"
-data: "2017"
+data: "2017-01-31"
 pdf: "https://media.seu-e.cat/acteca/814580001/2017/9a4b0236-5344-4d88-8228-b01583bfd55a/ACTA_PLE%20ORDINARI%2031012017.doc"
 pagines: 1
 paraules: 15744

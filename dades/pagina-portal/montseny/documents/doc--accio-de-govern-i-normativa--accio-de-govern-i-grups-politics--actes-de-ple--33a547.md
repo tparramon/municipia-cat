@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2016/1964ff9a-483f-43fe-8f89-b7e0b6aa7565/PLE%2011-04-16.doc"
-data: "2011-04-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/813790004/2016/1964ff9a-483f-43fe-8f89-b7e0b6aa7565/PLE%2011-04-16.doc"
 pagines: 1
 paraules: 4899

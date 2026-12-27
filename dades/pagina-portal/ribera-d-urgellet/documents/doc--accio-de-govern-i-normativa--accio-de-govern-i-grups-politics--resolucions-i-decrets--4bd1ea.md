@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 154/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+154+DELEGACIO+TINENT+ALCALDE+20122022.pdf/66758af8-b0f1-440c-8b70-5c31d1d21322"
-data: "2022"
+data: "2022-12-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+154+DELEGACIO+TINENT+ALCALDE+20122022.pdf/66758af8-b0f1-440c-8b70-5c31d1d21322"
 pagines: 1
 paraules: 184

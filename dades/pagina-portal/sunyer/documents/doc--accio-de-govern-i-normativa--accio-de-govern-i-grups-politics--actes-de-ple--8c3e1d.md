@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2015/62c885b3-e84a-495a-ab0e-ccd3930776d2/PLE%20ordinari%2020-05-15.pdf"
-data: "2020-05-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2015/62c885b3-e84a-495a-ab0e-ccd3930776d2/PLE%20ordinari%2020-05-15.pdf"
 pagines: 8
 paraules: 2977

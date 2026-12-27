@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 54/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+54+LLIC+OBRES+CARME+RIUS+I+FRANCINA+SANGR%C3%80+26032024.pdf/8ce6a05d-356e-45bb-a89f-cabe20a8abf5"
-data: "2024"
+data: "2024-03-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+54+LLIC+OBRES+CARME+RIUS+I+FRANCINA+SANGR%C3%80+26032024.pdf/8ce6a05d-356e-45bb-a89f-cabe20a8abf5"
 pagines: 5
 paraules: 1309

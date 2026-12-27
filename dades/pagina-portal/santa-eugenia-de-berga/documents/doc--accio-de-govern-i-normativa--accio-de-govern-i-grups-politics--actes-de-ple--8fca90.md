@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2014/7b205354-7960-40cb-8ee6-8a3c54fce8af/Acta%2006%2026-06-2014.pdf"
-data: "2014"
+data: "2014-06-26"
 pdf: "https://media.seu-e.cat/acteca/824600000/2014/7b205354-7960-40cb-8ee6-8a3c54fce8af/Acta%2006%2026-06-2014.pdf"
 pagines: 16
 paraules: 6147

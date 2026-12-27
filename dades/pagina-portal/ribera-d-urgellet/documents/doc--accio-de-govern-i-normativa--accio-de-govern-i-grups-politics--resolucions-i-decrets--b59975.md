@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 14/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+14+SISCO+RIBO+AUTORITZA+LLENYA+09022026.pdf/cab694e0-8603-488d-80eb-dafea22f4096"
-data: "2026"
+data: "2026-02-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+14+SISCO+RIBO+AUTORITZA+LLENYA+09022026.pdf/cab694e0-8603-488d-80eb-dafea22f4096"
 pagines: 1
 paraules: 317

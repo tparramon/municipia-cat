@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2021/7bf62f02-aece-4e17-881d-4e8682b4004f/Acta%204%20ordinaria%20de%2028-12-2021.pdf"
-data: "2021"
+data: "2021-12-28"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2021/7bf62f02-aece-4e17-881d-4e8682b4004f/Acta%204%20ordinaria%20de%2028-12-2021.pdf"
 pagines: 8
 paraules: 2149

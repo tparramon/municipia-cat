@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2017/052863d9-fac5-43f3-9ca9-7975c72d9277/ActaPleExtraordinariUrgent_23102017.pdf"
-data: "2017"
+data: "2017-10-23"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2017/052863d9-fac5-43f3-9ca9-7975c72d9277/ActaPleExtraordinariUrgent_23102017.pdf"
 pagines: 5
 paraules: 1644

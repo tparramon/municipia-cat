@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2015/cda67767-70c4-478a-b888-986a3e9dfc9e/ACTA%20PLE%2027-04-2015.docx"
-data: "2015"
+data: "2015-04-27"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2015/cda67767-70c4-478a-b888-986a3e9dfc9e/ACTA%20PLE%2027-04-2015.docx"
 pagines: 1
 paraules: 227

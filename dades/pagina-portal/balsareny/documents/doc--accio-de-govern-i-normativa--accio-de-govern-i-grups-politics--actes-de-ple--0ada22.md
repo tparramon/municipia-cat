@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2024/f5ffc6bd-4e6b-48ee-9ce1-6876f30cc005/Acta%203-10-2024%20anonimitzada.pdf"
-data: "2024"
+data: "2024-10-03"
 pdf: "https://media.seu-e.cat/acteca/801800000/2024/f5ffc6bd-4e6b-48ee-9ce1-6876f30cc005/Acta%203-10-2024%20anonimitzada.pdf"
 pagines: 265
 paraules: 118234

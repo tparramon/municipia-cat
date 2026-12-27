@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516540003/2021/cf5a5339-6860-4cbe-98c5-e9049a367003/28072021SO.pdf"
-data: "2021"
+data: "2021-07-28"
 pdf: "https://media.seu-e.cat/acteca/2516540003/2021/cf5a5339-6860-4cbe-98c5-e9049a367003/28072021SO.pdf"
 pagines: 57
 paraules: 29712

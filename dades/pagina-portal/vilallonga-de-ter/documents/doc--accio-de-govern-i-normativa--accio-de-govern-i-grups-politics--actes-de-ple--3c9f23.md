@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2024/c931d672-37f6-47af-9bf7-48d99a87be8f/ACTA%206%20-%20Ple%2001-10-2024.pdf"
-data: "2024"
+data: "2024-10-01"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2024/c931d672-37f6-47af-9bf7-48d99a87be8f/ACTA%206%20-%20Ple%2001-10-2024.pdf"
 pagines: 10
 paraules: 6610

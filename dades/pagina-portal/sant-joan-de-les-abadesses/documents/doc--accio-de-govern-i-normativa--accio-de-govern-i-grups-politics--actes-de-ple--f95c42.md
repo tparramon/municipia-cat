@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2020/b861a98a-eae4-448e-9203-a69541620292/ACTA%20PLE%20EXTRAORD%20TELEMATIC%20DE%2009042020.doc"
-data: "2020"
+data: "2020-04-09"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2020/b861a98a-eae4-448e-9203-a69541620292/ACTA%20PLE%20EXTRAORD%20TELEMATIC%20DE%2009042020.doc"
 pagines: 1
 paraules: 29852

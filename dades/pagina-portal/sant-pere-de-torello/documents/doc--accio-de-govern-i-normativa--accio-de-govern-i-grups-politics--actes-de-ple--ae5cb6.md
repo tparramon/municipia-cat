@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2018/44e3f8c3-1e1b-4ac0-9011-76c857dcc942/08-ACTAPLEOCTUBRE%2008102018.doc"
-data: "2018"
+data: "2018-10-08"
 pdf: "https://media.seu-e.cat/acteca/823310007/2018/44e3f8c3-1e1b-4ac0-9011-76c857dcc942/08-ACTAPLEOCTUBRE%2008102018.doc"
 pagines: 1
 paraules: 3599

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-20: 20 de novembre de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-11-20.pdf/eda74399-c7a7-4873-8b18-b6ff6f9b84b4"
-data: "2026"
+data: "2026-11-20"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-11-20.pdf/eda74399-c7a7-4873-8b18-b6ff6f9b84b4"
 pagines: 2
 paraules: 585

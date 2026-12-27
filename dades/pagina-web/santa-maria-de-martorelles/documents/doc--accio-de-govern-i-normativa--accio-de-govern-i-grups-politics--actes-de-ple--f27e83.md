@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08256"
 titol: "Ple Extraordinari del 07 de juny de 2024 Ajuntament de Santa Maria de Martorelles"
 url: "https://www.santamariademartorelles.cat/media/repository/noticies/Plens/2024/Decret_de_Convocatoria_Ple_Extraordinari_07-05-2024.pdf"
-data: "2024"
+data: "2024-05-07"
 pdf: "https://www.santamariademartorelles.cat/media/repository/noticies/Plens/2024/Decret_de_Convocatoria_Ple_Extraordinari_07-05-2024.pdf"
 pagines: 2
 paraules: 181

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507880001/2022/8fccec60-2c35-4e0f-b4b0-4039e4c3aea7/ACTA%20SS%20PLE%20ORDINARI%2016%20juny%202022%20%2029072022%20.pdf"
-data: "2022"
+data: "2022-07-29"
 pdf: "https://media.seu-e.cat/acteca/2507880001/2022/8fccec60-2c35-4e0f-b4b0-4039e4c3aea7/ACTA%20SS%20PLE%20ORDINARI%2016%20juny%202022%20%2029072022%20.pdf"
 pagines: 23
 paraules: 11565

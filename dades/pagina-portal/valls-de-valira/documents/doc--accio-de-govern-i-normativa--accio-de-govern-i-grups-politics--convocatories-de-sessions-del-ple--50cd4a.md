@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25239"
 titol: "CONVOCATÒRIA SETEMBRE/2016"
 url: "https://seu-e.cat/documents/1263196/5762261/CONVOCATORIA+ORDINARIA+PLE+27-09-2016.pdf/aa4ec204-65dc-4ba9-b9a5-c42c6bf94ac1"
-data: "2016"
+data: "2016-09-27"
 pdf: "https://seu-e.cat/documents/1263196/5762261/CONVOCATORIA+ORDINARIA+PLE+27-09-2016.pdf/aa4ec204-65dc-4ba9-b9a5-c42c6bf94ac1"
 pagines: 1
 paraules: 313

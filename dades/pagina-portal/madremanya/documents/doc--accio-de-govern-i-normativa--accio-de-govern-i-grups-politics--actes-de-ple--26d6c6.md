@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17097"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709790004/2011/465f10aa-1c40-4c03-945e-50ed02ab0937/Ple%202011-07-28-eacat.pdf"
-data: "2011"
+data: "2011-07-28"
 pdf: "https://media.seu-e.cat/acteca/1709790004/2011/465f10aa-1c40-4c03-945e-50ed02ab0937/Ple%202011-07-28-eacat.pdf"
 pagines: 16
 paraules: 6028

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 92/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+92+APROVA+MEMORIA+VALORADA+28072023.pdf/510355f0-2b22-4732-a04e-b3f9efc139b3"
-data: "2023"
+data: "2023-07-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+92+APROVA+MEMORIA+VALORADA+28072023.pdf/510355f0-2b22-4732-a04e-b3f9efc139b3"
 pagines: 1
 paraules: 248

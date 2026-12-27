@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17097"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709790004/2012/66009468-8449-43d8-96f3-60135358c2b6/Ple%202012-06-21.pdf"
-data: "2012"
+data: "2012-06-21"
 pdf: "https://media.seu-e.cat/acteca/1709790004/2012/66009468-8449-43d8-96f3-60135358c2b6/Ple%202012-06-21.pdf"
 pagines: 5
 paraules: 2136

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2021/4bf10681-7552-4582-a19f-49a801016da9/ACTA%20SESSIO%20NUMERO%205%20DEL%20PLE%20ORDINARI%2019-07-2021.pdf"
-data: "2021"
+data: "2021-07-19"
 pdf: "https://media.seu-e.cat/acteca/806920002/2021/4bf10681-7552-4582-a19f-49a801016da9/ACTA%20SESSIO%20NUMERO%205%20DEL%20PLE%20ORDINARI%2019-07-2021.pdf"
 pagines: 55
 paraules: 24591

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827260009/2019/d2d3f43f-a31e-4700-bce4-a3b8e424a1f2/ACTA_PLE_2019_3_191021-ACTA%20SESSIO%20ORDINARIA_23122019.PDF"
-data: "2019"
+data: "2019-12-23"
 pdf: "https://media.seu-e.cat/acteca/827260009/2019/d2d3f43f-a31e-4700-bce4-a3b8e424a1f2/ACTA_PLE_2019_3_191021-ACTA%20SESSIO%20ORDINARIA_23122019.PDF"
 pagines: 28
 paraules: 10694

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 36/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+36+JOAN+CERDANYA+11032021.pdf/f22de141-fda4-494e-9a80-ac0b7778f4f7"
-data: "2021"
+data: "2021-03-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+36+JOAN+CERDANYA+11032021.pdf/f22de141-fda4-494e-9a80-ac0b7778f4f7"
 pagines: 2
 paraules: 332

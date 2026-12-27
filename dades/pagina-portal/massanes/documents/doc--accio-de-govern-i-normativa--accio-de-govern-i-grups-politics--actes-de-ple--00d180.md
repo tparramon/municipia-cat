@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710190004/2019/9966f0af-f947-48ed-bb61-ad8b17d92aa5/ACTA%20PLE%20EXTRA%2020122019.pdf"
-data: "2019"
+data: "2019-12-20"
 pdf: "https://media.seu-e.cat/acteca/1710190004/2019/9966f0af-f947-48ed-bb61-ad8b17d92aa5/ACTA%20PLE%20EXTRA%2020122019.pdf"
 pagines: 2
 paraules: 132

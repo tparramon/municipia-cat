@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824180001/2020/805f7d5c-0593-4eab-8b1c-9f6f9af7ceea/ACTA_PLE%203-2020%20ORDINARI%2008062020.pdf"
-data: "2020"
+data: "2020-06-08"
 pdf: "https://media.seu-e.cat/acteca/824180001/2020/805f7d5c-0593-4eab-8b1c-9f6f9af7ceea/ACTA_PLE%203-2020%20ORDINARI%2008062020.pdf"
 pagines: 5
 paraules: 333

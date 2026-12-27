@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702930008/2010/62a36a3b-0143-4a78-9f5e-35302d7f9fa9/94-extra29102010.pdf"
-data: "2010"
+data: "2010-10-29"
 pdf: "https://media.seu-e.cat/acteca/1702930008/2010/62a36a3b-0143-4a78-9f5e-35302d7f9fa9/94-extra29102010.pdf"
 pagines: 2
 paraules: 967

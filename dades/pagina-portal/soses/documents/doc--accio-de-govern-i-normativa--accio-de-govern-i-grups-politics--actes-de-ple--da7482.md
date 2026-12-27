@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2023/2fa37fd9-db44-4d0b-9323-3f85eedce4c8/Acta_Ple_07-2023_extrarodinari_28062023_Meses_ANONIMITZADA.pdf"
-data: "2023"
+data: "2023-06-28"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2023/2fa37fd9-db44-4d0b-9323-3f85eedce4c8/Acta_Ple_07-2023_extrarodinari_28062023_Meses_ANONIMITZADA.pdf"
 pagines: 6
 paraules: 1120

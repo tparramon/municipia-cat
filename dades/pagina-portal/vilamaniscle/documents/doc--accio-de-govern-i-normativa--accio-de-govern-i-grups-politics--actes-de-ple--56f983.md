@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722720002/2019/2628ca4e-caf2-4db9-8b15-bbd3234f65e6/4-2019%20organitzaci%f3%20i%20funcionament.pdf"
-data: "2019"
+data: "2019-04-06"
 pdf: "https://media.seu-e.cat/acteca/1722720002/2019/2628ca4e-caf2-4db9-8b15-bbd3234f65e6/4-2019%20organitzaci%f3%20i%20funcionament.pdf"
 pagines: 3
 paraules: 1110

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2011/2bc575c6-453c-4d0d-ba4a-1ea9984b820a/62.-%20Acta%20Plenari%20Ordinari%2008-2011,%2005-10-11.pdf"
-data: "2005-10-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2011/2bc575c6-453c-4d0d-ba4a-1ea9984b820a/62.-%20Acta%20Plenari%20Ordinari%2008-2011,%2005-10-11.pdf"
 pagines: 26
 paraules: 10995

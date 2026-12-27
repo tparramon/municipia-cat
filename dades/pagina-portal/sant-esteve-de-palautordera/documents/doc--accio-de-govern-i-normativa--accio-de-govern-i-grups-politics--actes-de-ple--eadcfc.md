@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2024/410fd67e-a6ea-4749-8bc4-06554cdd6077/Acta%20Ple%2024-1-2024%20aprovada%20amb%20modificacions%20sessi%f3%20de%20Ple%2020-3-2024.pdf"
-data: "2024"
+data: "2024-01-24"
 pdf: "https://media.seu-e.cat/acteca/820740003/2024/410fd67e-a6ea-4749-8bc4-06554cdd6077/Acta%20Ple%2024-1-2024%20aprovada%20amb%20modificacions%20sessi%f3%20de%20Ple%2020-3-2024.pdf"
 pagines: 15
 paraules: 4852

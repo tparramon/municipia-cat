@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Decret convocatòria Ple extraordinari urgent 26 d'octubre del 2023"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2023/2023_2367_DECRET_CONVOCATORIA_Ple_extraordinari_urgent_26-10-2023.pdf"
-data: "2023"
+data: "2023-10-26"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2023/2023_2367_DECRET_CONVOCATORIA_Ple_extraordinari_urgent_26-10-2023.pdf"
 pagines: 1
 paraules: 427

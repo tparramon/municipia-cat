@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790320002/2019/e8d6fc0e-5afd-4f6d-b248-6198f12d774b/ACTA%20PLE%201-19%20ORD%2013032019.pdf"
-data: "2019"
+data: "2019-03-13"
 pdf: "https://media.seu-e.cat/acteca/1790320002/2019/e8d6fc0e-5afd-4f6d-b248-6198f12d774b/ACTA%20PLE%201-19%20ORD%2013032019.pdf"
 pagines: 13
 paraules: 4596

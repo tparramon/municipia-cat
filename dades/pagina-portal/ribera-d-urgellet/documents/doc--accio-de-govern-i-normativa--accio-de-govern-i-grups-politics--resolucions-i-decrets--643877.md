@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 44/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+44+ADAMO+30032021.pdf/4f3e690a-83b8-4658-a1ab-85a54c36d3f7"
-data: "2021"
+data: "2021-03-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+44+ADAMO+30032021.pdf/4f3e690a-83b8-4658-a1ab-85a54c36d3f7"
 pagines: 2
 paraules: 564

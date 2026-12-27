@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 52/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+52+LLIC+AMBIENTAL+ARIDS+ALT+URGELL+04052022.pdf/9e090633-5843-42b1-ba6d-8a4d5d1eb3eb"
-data: "2022"
+data: "2022-05-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+52+LLIC+AMBIENTAL+ARIDS+ALT+URGELL+04052022.pdf/9e090633-5843-42b1-ba6d-8a4d5d1eb3eb"
 pagines: 3
 paraules: 1339

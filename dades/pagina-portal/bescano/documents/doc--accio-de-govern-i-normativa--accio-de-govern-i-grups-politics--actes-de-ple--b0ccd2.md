@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2014/eb7de952-062d-43f2-9cd6-e1b18032f8c3/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%2022-09-2014.pdf"
-data: "2014"
+data: "2014-09-22"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2014/eb7de952-062d-43f2-9cd6-e1b18032f8c3/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%2022-09-2014.pdf"
 pagines: 6
 paraules: 2738

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43084"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308460009/2012/faa68428-2ba3-4b9c-8627-bb18c526d9a6/Acta_Ple_06_2012_09102012_signat.pdf"
-data: "2012"
+data: "2012-10-09"
 pdf: "https://media.seu-e.cat/acteca/4308460009/2012/faa68428-2ba3-4b9c-8627-bb18c526d9a6/Acta_Ple_06_2012_09102012_signat.pdf"
 pagines: 37
 paraules: 8593

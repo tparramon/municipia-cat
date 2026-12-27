@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2013/0db1dfe1-f103-4b68-89ee-459a0040b017/ACTA%20S.%20EXT.%2028-11-2013.docx"
-data: "2013"
+data: "2013-11-28"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2013/0db1dfe1-f103-4b68-89ee-459a0040b017/ACTA%20S.%20EXT.%2028-11-2013.docx"
 pagines: 1
 paraules: 1342

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08297"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829750006/2018/b2c00ab5-0031-4745-9c05-159b7f2b64b3/acta%20ple%20de%2001-08-2018_DEFINITIVA.docx"
-data: "2018"
+data: "2018-08-01"
 pdf: "https://media.seu-e.cat/acteca/829750006/2018/b2c00ab5-0031-4745-9c05-159b7f2b64b3/acta%20ple%20de%2001-08-2018_DEFINITIVA.docx"
 pagines: 1
 paraules: 1637

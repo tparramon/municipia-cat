@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2020/6af5dc53-3ea4-415d-879d-ab33435641fd/20200204_ACTA%20DEL%20PLE%202020-0002%20[Acta%20Ple%2030-01-2020].pdf"
-data: "2020"
+data: "2020-01-30"
 pdf: "https://media.seu-e.cat/acteca/816660009/2020/6af5dc53-3ea4-415d-879d-ab33435641fd/20200204_ACTA%20DEL%20PLE%202020-0002%20[Acta%20Ple%2030-01-2020].pdf"
 pagines: 14
 paraules: 5371

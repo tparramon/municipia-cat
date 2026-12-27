@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2015/b99c958c-9651-4ee7-a338-ddac175ede96/Acta%20n%fam.11_29102015.pdf"
-data: "2015"
+data: "2015-10-29"
 pdf: "https://media.seu-e.cat/acteca/825890004/2015/b99c958c-9651-4ee7-a338-ddac175ede96/Acta%20n%fam.11_29102015.pdf"
 pagines: 20
 paraules: 12635

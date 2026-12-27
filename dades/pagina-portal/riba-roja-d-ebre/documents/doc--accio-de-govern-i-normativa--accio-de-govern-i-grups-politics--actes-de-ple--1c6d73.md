@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312510007/2023/537837a3-b031-4ca8-a3b3-fe55bc7e6a22/Acta%2010%20Ple%20Ordinari%2028-09-2023.pdf"
-data: "2023"
+data: "2023-09-28"
 pdf: "https://media.seu-e.cat/acteca/4312510007/2023/537837a3-b031-4ca8-a3b3-fe55bc7e6a22/Acta%2010%20Ple%20Ordinari%2028-09-2023.pdf"
 pagines: 90
 paraules: 37371

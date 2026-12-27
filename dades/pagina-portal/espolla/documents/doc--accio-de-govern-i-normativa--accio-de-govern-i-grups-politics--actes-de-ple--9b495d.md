@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2019/242b9c69-93bc-4818-9c3b-3299c9eb7d5d/ACTA%20PLE%20ORDINARI%207_19%2004102019.pdf"
-data: "2019"
+data: "2019-10-04"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2019/242b9c69-93bc-4818-9c3b-3299c9eb7d5d/ACTA%20PLE%20ORDINARI%207_19%2004102019.pdf"
 pagines: 23
 paraules: 1404

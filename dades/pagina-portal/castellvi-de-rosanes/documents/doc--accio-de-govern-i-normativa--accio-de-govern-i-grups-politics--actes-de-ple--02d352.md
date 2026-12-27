@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08066"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806670005/2023/9e2cfd0b-45ec-4537-b8e8-dff1e7097a96/ACTA%20PLE%20ORD%2008_2023%2024072023.pdf"
-data: "2023"
+data: "2023-07-24"
 pdf: "https://media.seu-e.cat/acteca/806670005/2023/9e2cfd0b-45ec-4537-b8e8-dff1e7097a96/ACTA%20PLE%20ORD%2008_2023%2024072023.pdf"
 pagines: 40
 paraules: 19568

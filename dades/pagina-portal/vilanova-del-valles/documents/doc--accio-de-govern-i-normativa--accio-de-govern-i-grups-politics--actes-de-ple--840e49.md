@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08902"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890240003/2021/9ffaf7b7-e475-4fdf-8dc8-e0ddf3edc52d/EXUR20012021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/890240003/2021/9ffaf7b7-e475-4fdf-8dc8-e0ddf3edc52d/EXUR20012021.pdf"
 pagines: 8
 paraules: 1386

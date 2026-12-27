@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316490004/2025/5f9a9496-172a-407c-83fb-2746f7ea6afc/Acta%20ple%20extraordinari%209-7-2025.pdf"
-data: "2025"
+data: "2025-07-09"
 pdf: "https://media.seu-e.cat/acteca/4316490004/2025/5f9a9496-172a-407c-83fb-2746f7ea6afc/Acta%20ple%20extraordinari%209-7-2025.pdf"
 pagines: 5
 paraules: 1919

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2023/f9dc81a2-fcc6-44fa-be99-4e3c4749739b/Acta%20Ple%20Extraordinari%2010072023%20Organitzacio%20Ajuntament.pdf"
-data: "2023"
+data: "2023-07-10"
 pdf: "https://media.seu-e.cat/acteca/813790004/2023/f9dc81a2-fcc6-44fa-be99-4e3c4749739b/Acta%20Ple%20Extraordinari%2010072023%20Organitzacio%20Ajuntament.pdf"
 pagines: 11
 paraules: 4155

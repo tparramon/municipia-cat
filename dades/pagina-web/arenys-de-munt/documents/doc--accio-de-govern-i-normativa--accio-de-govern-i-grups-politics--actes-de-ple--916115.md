@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "Acta"
 url: "https://www.arenysdemunt.cat/media/repository/anys/2021/secretaria/Acta_Ple_18-2-2021.pdf"
-data: "2021"
+data: "2021-02-18"
 pdf: "https://www.arenysdemunt.cat/media/repository/anys/2021/secretaria/Acta_Ple_18-2-2021.pdf"
 pagines: 66
 paraules: 23996

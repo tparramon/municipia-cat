@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08087"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808790004/2013/78be254f-1186-4ce9-a6c4-ff4d04df70f4/ESBORRANY%20DE%20L%27ACTA%2028062013.pdf"
-data: "2013"
+data: "2013-06-28"
 pdf: "https://media.seu-e.cat/acteca/808790004/2013/78be254f-1186-4ce9-a6c4-ff4d04df70f4/ESBORRANY%20DE%20L%27ACTA%2028062013.pdf"
 pagines: 5
 paraules: 2179

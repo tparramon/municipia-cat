@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2015/3b1fc54d-755a-4903-a857-f782ae02ead4/ACTA%20Ple25%2027-04-2015%20extraordinari_taula%20eleccions.pdf"
-data: "2015"
+data: "2015-04-27"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2015/3b1fc54d-755a-4903-a857-f782ae02ead4/ACTA%20Ple25%2027-04-2015%20extraordinari_taula%20eleccions.pdf"
 pagines: 2
 paraules: 874

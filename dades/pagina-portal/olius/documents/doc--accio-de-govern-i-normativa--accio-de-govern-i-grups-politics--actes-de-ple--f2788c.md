@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25151"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515170005/2026/450623a1-18ee-4a81-a7ce-95e7239a387d/ACTA%20PLE%20ORDINARI%209%202026%2029092026.pdf"
-data: "2026"
+data: "2026-09-29"
 pdf: "https://media.seu-e.cat/acteca/2515170005/2026/450623a1-18ee-4a81-a7ce-95e7239a387d/ACTA%20PLE%20ORDINARI%209%202026%2029092026.pdf"
 pagines: 49
 paraules: 13441

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2015/8cf9d7f5-c5c1-46cf-a9a2-1f6b44231326/Acta%202%20de%2028-04-2015.pdf"
-data: "2015"
+data: "2015-04-28"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2015/8cf9d7f5-c5c1-46cf-a9a2-1f6b44231326/Acta%202%20de%2028-04-2015.pdf"
 pagines: 2
 paraules: 352

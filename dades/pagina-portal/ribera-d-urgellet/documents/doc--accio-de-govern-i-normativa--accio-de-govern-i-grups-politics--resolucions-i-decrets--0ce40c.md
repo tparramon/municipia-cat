@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 9/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+9+PAGAMENTS+GENER+17012024.pdf/66adca8c-2b47-4b7d-a3a6-65fbd587e929"
-data: "2024"
+data: "2024-01-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+9+PAGAMENTS+GENER+17012024.pdf/66adca8c-2b47-4b7d-a3a6-65fbd587e929"
 pagines: 4
 paraules: 757

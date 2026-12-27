@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Xarxa TET-Anoia Sud PFI-PTT 2021-2025"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_AJUNTAMENTS-XARXA-TET-ANOIA-SUD-PEL-PFI-PTT-2021-2025_17012023.pdf"
-data: "2021"
+data: "2023-01-17"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_AJUNTAMENTS-XARXA-TET-ANOIA-SUD-PEL-PFI-PTT-2021-2025_17012023.pdf"
 pagines: 4
 paraules: 1653

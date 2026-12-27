@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "ACTA PLE 14052024"
 url: "https://camarles.cat/wp-content/uploads/2024/11/ACTA-PLE_14052024.pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://camarles.cat/wp-content/uploads/2024/11/ACTA-PLE_14052024.pdf"
 pagines: 5
 paraules: 1873

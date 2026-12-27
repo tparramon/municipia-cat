@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2022/16b98b21-65b1-4de3-8bca-3f480d584a56/Ple%20extraord.%2021-12-22%20acta%20i%20annexos.pdf"
-data: "2021-12-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2022/16b98b21-65b1-4de3-8bca-3f480d584a56/Ple%20extraord.%2021-12-22%20acta%20i%20annexos.pdf"
 pagines: 6
 paraules: 2495

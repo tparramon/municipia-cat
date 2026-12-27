@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08162"
 titol: "INF_COMPLIMENT ESTABILITAT PRESSUPOSTARIA PRESSUPOST 2023_18112022"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/02/INF_COMPLIMENT-ESTABILITAT-PRESSUPOSTARIA-PRESSUPOST-2023_18112022.pdf"
-data: "2024"
+data: "2022-11-18"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/02/INF_COMPLIMENT-ESTABILITAT-PRESSUPOSTARIA-PRESSUPOST-2023_18112022.pdf"
 pagines: 10
 paraules: 3891

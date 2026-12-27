@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2012/0fe452ca-f60a-4aa3-b942-da87b4f73f1d/06%20EXTR%2019-11-2012.pdf"
-data: "2012"
+data: "2012-11-19"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2012/0fe452ca-f60a-4aa3-b942-da87b4f73f1d/06%20EXTR%2019-11-2012.pdf"
 pagines: 11
 paraules: 4351

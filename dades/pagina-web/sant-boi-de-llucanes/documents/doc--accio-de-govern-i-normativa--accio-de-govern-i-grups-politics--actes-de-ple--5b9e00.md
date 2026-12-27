@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinària del ple del dia 12 de març de 2025"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2025/02/ACTA_PLE_2025_2_ORDINARI_12032025.pdf"
-data: "2025"
+data: "2025-03-12"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2025/02/ACTA_PLE_2025_2_ORDINARI_12032025.pdf"
 pagines: 10
 paraules: 5030

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2018/f5455d50-ee1f-49a9-a8cc-fe25dd2dd60a/ACTA%20PLE%2021022018.pdf"
-data: "2018"
+data: "2018-02-21"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2018/f5455d50-ee1f-49a9-a8cc-fe25dd2dd60a/ACTA%20PLE%2021022018.pdf"
 pagines: 22
 paraules: 7996

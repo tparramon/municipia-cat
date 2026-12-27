@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703910007/2017/a3b788e6-c101-4ec9-8bf0-2c6bb988ff1d/Acta%20Ple%2024-10-2017-.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/1703910007/2017/a3b788e6-c101-4ec9-8bf0-2c6bb988ff1d/Acta%20Ple%2024-10-2017-.pdf"
 pagines: 34
 paraules: 14232

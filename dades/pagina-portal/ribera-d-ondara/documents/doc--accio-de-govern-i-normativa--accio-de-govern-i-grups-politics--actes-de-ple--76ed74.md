@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2020/87093b91-5434-4c21-bf43-b51da95bb623/ACTA%20NUM.%201-2020%20DE%2019-06-2020%20EXTRACTE.pdf"
-data: "2020"
+data: "2020-06-19"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2020/87093b91-5434-4c21-bf43-b51da95bb623/ACTA%20NUM.%201-2020%20DE%2019-06-2020%20EXTRACTE.pdf"
 pagines: 26
 paraules: 5345

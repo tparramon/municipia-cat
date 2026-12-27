@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 53/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+53+ADJUDICACIO+A+EXKVEM+05062025.pdf/1fa9a067-462b-42ef-a12b-8b5b13e439cb"
-data: "2025"
+data: "2025-06-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+53+ADJUDICACIO+A+EXKVEM+05062025.pdf/1fa9a067-462b-42ef-a12b-8b5b13e439cb"
 pagines: 2
 paraules: 356

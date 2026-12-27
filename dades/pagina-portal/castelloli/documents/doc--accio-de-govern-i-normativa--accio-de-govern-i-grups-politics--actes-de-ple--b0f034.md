@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806360009/2020/7ce0f2d7-6ddd-400f-835f-01d0f399975b/ACTA_PLE%20ORDINARI%2012112020%20SIGNAT.pdf"
-data: "2020"
+data: "2020-11-12"
 pdf: "https://media.seu-e.cat/acteca/806360009/2020/7ce0f2d7-6ddd-400f-835f-01d0f399975b/ACTA_PLE%20ORDINARI%2012112020%20SIGNAT.pdf"
 pagines: 11
 paraules: 4856

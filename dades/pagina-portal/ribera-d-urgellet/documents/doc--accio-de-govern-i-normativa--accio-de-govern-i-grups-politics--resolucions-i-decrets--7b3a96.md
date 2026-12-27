@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 19/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+19+BAIXES+PADRO+02022021.pdf/2b9446e5-b2df-42aa-9a0e-11aa01743cc2"
-data: "2021"
+data: "2021-02-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+19+BAIXES+PADRO+02022021.pdf/2b9446e5-b2df-42aa-9a0e-11aa01743cc2"
 pagines: 1
 paraules: 185

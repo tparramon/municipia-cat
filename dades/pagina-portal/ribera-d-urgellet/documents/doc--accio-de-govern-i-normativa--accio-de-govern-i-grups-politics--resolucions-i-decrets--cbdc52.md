@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 105/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+105+PAGAMENTS+JULIOL+web+27072022.pdf/c1291d40-c29c-494d-9c8c-4c29d333be9d"
-data: "2022"
+data: "2022-07-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+105+PAGAMENTS+JULIOL+web+27072022.pdf/c1291d40-c29c-494d-9c8c-4c29d333be9d"
 pagines: 1
 paraules: 135

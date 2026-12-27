@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712540003/2018/7df34f65-b6c2-44ba-9a80-3348e2ba3122/Acta%20Ple%206%2006-11-2018-%20extraordinaris.pdf"
-data: "2018"
+data: "2018-11-06"
 pdf: "https://media.seu-e.cat/acteca/1712540003/2018/7df34f65-b6c2-44ba-9a80-3348e2ba3122/Acta%20Ple%206%2006-11-2018-%20extraordinaris.pdf"
 pagines: 4
 paraules: 1586

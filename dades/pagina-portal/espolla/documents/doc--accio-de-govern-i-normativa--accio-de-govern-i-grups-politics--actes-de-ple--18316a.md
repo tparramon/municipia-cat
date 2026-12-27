@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2020/c3d74b14-4a38-4e30-a7d0-0cc37ae3a387/ACTA%2003_2020%2017072020.pdf"
-data: "2020"
+data: "2020-07-17"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2020/c3d74b14-4a38-4e30-a7d0-0cc37ae3a387/ACTA%2003_2020%2017072020.pdf"
 pagines: 26
 paraules: 1587

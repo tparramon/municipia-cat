@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2019/f8d4c7d1-3562-4365-8b16-fd3da3062a58/PLE%20EXTRA%20URGENT%2029042019.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://media.seu-e.cat/acteca/823970005/2019/f8d4c7d1-3562-4365-8b16-fd3da3062a58/PLE%20EXTRA%20URGENT%2029042019.pdf"
 pagines: 3
 paraules: 198

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2018/858bb3d2-5278-4653-9591-a7b3fa68b810/Acta%20Ple%2028112018.pdf"
-data: "2018"
+data: "2018-11-28"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2018/858bb3d2-5278-4653-9591-a7b3fa68b810/Acta%20Ple%2028112018.pdf"
 pagines: 5
 paraules: 2258

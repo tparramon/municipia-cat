@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810170005/2017/75c245d8-1fda-4d5b-8eda-6b2e21869403/Extractes%20Ple%2027-07-2017_20170629120012.pdf"
-data: "2017"
+data: "2017-07-27"
 pdf: "https://media.seu-e.cat/acteca/810170005/2017/75c245d8-1fda-4d5b-8eda-6b2e21869403/Extractes%20Ple%2027-07-2017_20170629120012.pdf"
 pagines: 8
 paraules: 2317

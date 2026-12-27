@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2025/47950377-805f-405e-9cf5-8581bd5fa1a3/ACTA%20PLE%20NUM%205%20DEL%2023-10-2025.pdf"
-data: "2025"
+data: "2025-10-23"
 pdf: "https://media.seu-e.cat/acteca/809450006/2025/47950377-805f-405e-9cf5-8581bd5fa1a3/ACTA%20PLE%20NUM%205%20DEL%2023-10-2025.pdf"
 pagines: 14
 paraules: 5167

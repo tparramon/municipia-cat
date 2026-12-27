@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Convocatòria del ple ordinari del dia 18 de setembre de 2024"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2024/2024_06/CONVOC_PLE_ORDINARI_6_2024_18092024_29082024.pdf"
-data: "2024"
+data: "2024-09-18"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2024/2024_06/CONVOC_PLE_ORDINARI_6_2024_18092024_29082024.pdf"
 pagines: 1
 paraules: 278

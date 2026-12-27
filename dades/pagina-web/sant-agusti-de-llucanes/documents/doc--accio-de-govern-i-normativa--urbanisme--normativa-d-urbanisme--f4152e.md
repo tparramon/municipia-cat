@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "08195"
 titol: "Anunci El 9 Nou aprovació provisional PEM catàleg masies"
 url: "https://www.santagustidellucanes.cat/media/repository/Obres_i_urbanisme/Documents/cataleg_masies/pem_aprovacio_abril_2026/8._ANUNCI_APROVACIO_PROVISIONAL_CATALEG_MASIES_EL9NOU_1-6-2026.pdf"
-data: "2026"
+data: "2026-06-01"
 pdf: "https://www.santagustidellucanes.cat/media/repository/Obres_i_urbanisme/Documents/cataleg_masies/pem_aprovacio_abril_2026/8._ANUNCI_APROVACIO_PROVISIONAL_CATALEG_MASIES_EL9NOU_1-6-2026.pdf"
 pagines: 1
 paraules: 1110

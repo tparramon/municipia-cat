@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2024/2c613bd2-9135-44b4-b4b5-f70d72682408/08-PLE%20ORDINARI%2024-09-2024.pdf"
-data: "2024"
+data: "2024-09-24"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2024/2c613bd2-9135-44b4-b4b5-f70d72682408/08-PLE%20ORDINARI%2024-09-2024.pdf"
 pagines: 4
 paraules: 1839

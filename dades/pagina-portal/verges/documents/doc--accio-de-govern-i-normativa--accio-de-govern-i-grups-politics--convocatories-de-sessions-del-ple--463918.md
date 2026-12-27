@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17211"
 titol: "Convocatòria de Ple de 12 d'abril de 2018"
 url: "https://www.seu-e.cat/documents/2279800/9013316/2018-04-12+Convocat%C3%B2ria+Ple.doc/277af698-f130-42a7-9ee0-d85384fc4f3f"
-data: "2018"
+data: "2018-04-12"
 pdf: "https://www.seu-e.cat/documents/2279800/9013316/2018-04-12+Convocat%C3%B2ria+Ple.doc/277af698-f130-42a7-9ee0-d85384fc4f3f"
 pagines: 1
 paraules: 227

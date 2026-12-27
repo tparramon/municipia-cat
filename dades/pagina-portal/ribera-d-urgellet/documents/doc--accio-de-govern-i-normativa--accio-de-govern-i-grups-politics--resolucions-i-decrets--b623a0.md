@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 137/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+137+INICI+EXP+CAMI+CEMENTIRI+PLA+28102021.pdf/ea3d6a74-09dd-4640-846d-d57c7bd937ed"
-data: "2021"
+data: "2021-10-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+137+INICI+EXP+CAMI+CEMENTIRI+PLA+28102021.pdf/ea3d6a74-09dd-4640-846d-d57c7bd937ed"
 pagines: 1
 paraules: 243

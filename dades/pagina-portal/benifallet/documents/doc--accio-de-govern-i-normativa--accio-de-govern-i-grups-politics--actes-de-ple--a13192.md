@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302520002/2023/6ced2cc8-ab08-4651-b3c7-2e9b29e22102/03_Sessio_Plenaria_num_03_2023_02052023_extrord.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/4302520002/2023/6ced2cc8-ab08-4651-b3c7-2e9b29e22102/03_Sessio_Plenaria_num_03_2023_02052023_extrord.pdf"
 pagines: 4
 paraules: 1447

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2012/2e93fccd-81e8-4289-acd0-37faa2bcd748/Ple%2029-11-2012.docx"
-data: "2012"
+data: "2012-11-29"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2012/2e93fccd-81e8-4289-acd0-37faa2bcd748/Ple%2029-11-2012.docx"
 pagines: 1
 paraules: 2806

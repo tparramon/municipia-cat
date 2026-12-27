@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "08181"
 titol: "Certificat aprovació Pla Estratègic Subvencions 2026"
 url: "http://www.laroca.cat/media/repository//subvencions_convocatories/Pla_estrategic/2026/2026-04-20_CERTIFICAT-Pla_Estrategic_Subvencions.pdf"
-data: "2026"
+data: "2026-04-20"
 pdf: "http://www.laroca.cat/media/repository//subvencions_convocatories/Pla_estrategic/2026/2026-04-20_CERTIFICAT-Pla_Estrategic_Subvencions.pdf"
 pagines: 160
 paraules: 64450

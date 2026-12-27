@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2014/cc0ec9e8-f548-41ec-8aff-55e8c919a675/1.-%20ACTA%2006-03-14.pdf"
-data: "2006-03-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2014/cc0ec9e8-f548-41ec-8aff-55e8c919a675/1.-%20ACTA%2006-03-14.pdf"
 pagines: 3
 paraules: 826

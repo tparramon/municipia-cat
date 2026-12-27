@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2022/d389ef5c-dd79-4cbe-adf7-4a176faf472e/ACTA%20SESSIO%20NUMERO%201%20DEL%20PLE%20ORDINARI%2024-01-2022.pdf"
-data: "2022"
+data: "2022-01-24"
 pdf: "https://media.seu-e.cat/acteca/806920002/2022/d389ef5c-dd79-4cbe-adf7-4a176faf472e/ACTA%20SESSIO%20NUMERO%201%20DEL%20PLE%20ORDINARI%2024-01-2022.pdf"
 pagines: 35
 paraules: 16134

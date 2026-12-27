@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 31/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+31+LLUIS+OBIOLS+%2CEXPLOTACIO+AVICOLA+09032026.pdf/3c5deb84-2856-4fb8-b206-65557320896a"
-data: "2026"
+data: "2026-03-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+31+LLUIS+OBIOLS+%2CEXPLOTACIO+AVICOLA+09032026.pdf/3c5deb84-2856-4fb8-b206-65557320896a"
 pagines: 2
 paraules: 407

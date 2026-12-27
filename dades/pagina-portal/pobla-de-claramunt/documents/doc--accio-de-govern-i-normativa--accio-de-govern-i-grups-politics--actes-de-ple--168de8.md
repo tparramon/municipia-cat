@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816530008/2023/8c0d19fe-08db-4128-9d18-f2f297c2a4df/2023_1470%20ACTA%20Ple%20Sessi%f3%20Extraordin%e0ria%2012-07-2023.pdf"
-data: "2023"
+data: "2023-07-12"
 pdf: "https://media.seu-e.cat/acteca/816530008/2023/8c0d19fe-08db-4128-9d18-f2f297c2a4df/2023_1470%20ACTA%20Ple%20Sessi%f3%20Extraordin%e0ria%2012-07-2023.pdf"
 pagines: 15
 paraules: 6517

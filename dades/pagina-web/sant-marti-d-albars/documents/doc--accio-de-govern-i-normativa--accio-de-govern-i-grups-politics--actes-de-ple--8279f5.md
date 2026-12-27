@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 20 de juliol de 2022"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2022/04_2022/DEC_CONVOCATORIA_CEC_I_PLE_20072022_15072022.pdf"
-data: "2022"
+data: "2022-07-20"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2022/04_2022/DEC_CONVOCATORIA_CEC_I_PLE_20072022_15072022.pdf"
 pagines: 1
 paraules: 384

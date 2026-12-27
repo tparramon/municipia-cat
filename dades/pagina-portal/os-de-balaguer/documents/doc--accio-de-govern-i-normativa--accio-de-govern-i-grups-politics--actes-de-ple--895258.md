@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2012/7c449f43-1c36-4a06-8a58-1037f2f5ded8/Ple11%2029-10-2012.pdf"
-data: "2012"
+data: "2012-10-29"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2012/7c449f43-1c36-4a06-8a58-1037f2f5ded8/Ple11%2029-10-2012.pdf"
 pagines: 12
 paraules: 8177

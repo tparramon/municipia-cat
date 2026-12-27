@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17142"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714260009/2012/b79278d4-03cf-4e68-a88d-a348b7c00a0e/02%20Acta%20ple%20extraordinari%20eleccions%20parlament%20catalunya%2025112012.doc"
-data: "2012"
+data: "2012-11-25"
 pdf: "https://media.seu-e.cat/acteca/1714260009/2012/b79278d4-03cf-4e68-a88d-a348b7c00a0e/02%20Acta%20ple%20extraordinari%20eleccions%20parlament%20catalunya%2025112012.doc"
 pagines: 1
 paraules: 1501

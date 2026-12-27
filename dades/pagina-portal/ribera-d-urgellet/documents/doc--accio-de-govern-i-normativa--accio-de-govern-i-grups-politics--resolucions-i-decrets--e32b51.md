@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 1/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+1+PAGAMENTS+GENER+08012026.pdf/797c1ec3-c6f3-436e-98fe-a8dc716277ec"
-data: "2026"
+data: "2026-01-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+1+PAGAMENTS+GENER+08012026.pdf/797c1ec3-c6f3-436e-98fe-a8dc716277ec"
 pagines: 1
 paraules: 165

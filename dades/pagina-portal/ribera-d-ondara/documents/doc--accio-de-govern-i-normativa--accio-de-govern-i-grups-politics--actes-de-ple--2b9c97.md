@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2024/db57ae34-5524-45e6-9a59-8f2c7de22644/ACTA%20PO%20N%daM.%208-2024%20DE%2019-06-2024.pdf"
-data: "2024"
+data: "2024-06-19"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2024/db57ae34-5524-45e6-9a59-8f2c7de22644/ACTA%20PO%20N%daM.%208-2024%20DE%2019-06-2024.pdf"
 pagines: 23
 paraules: 5984

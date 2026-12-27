@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 77/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+77+ADJUDICACIO+DIPOSIT+NOU+ADRALL+03052024.pdf/3a39a6da-139a-4791-9403-3fddb5b07ecc"
-data: "2024"
+data: "2024-05-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+77+ADJUDICACIO+DIPOSIT+NOU+ADRALL+03052024.pdf/3a39a6da-139a-4791-9403-3fddb5b07ecc"
 pagines: 2
 paraules: 496

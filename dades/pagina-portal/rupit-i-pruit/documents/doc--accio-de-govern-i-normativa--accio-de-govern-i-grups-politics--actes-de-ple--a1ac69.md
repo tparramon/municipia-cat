@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2021/96dfe9e7-babc-48e2-a037-eac4dc91907b/ACTA_PLE_ACTA%20SESSIO%20EXTRAORDINARIA%20I%20URGENT%2021%20DE%20GENER%20_25012021.PDF"
-data: "2021"
+data: "2021-01-25"
 pdf: "https://media.seu-e.cat/acteca/890190004/2021/96dfe9e7-babc-48e2-a037-eac4dc91907b/ACTA_PLE_ACTA%20SESSIO%20EXTRAORDINARIA%20I%20URGENT%2021%20DE%20GENER%20_25012021.PDF"
 pagines: 3
 paraules: 640

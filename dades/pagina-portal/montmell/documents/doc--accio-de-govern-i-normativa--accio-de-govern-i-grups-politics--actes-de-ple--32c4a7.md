@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309010007/2015/1964c0f1-9a78-4a55-a2d9-d85dba4dd361/02.ordinaria%209-03-2015.docx"
-data: "2015"
+data: "2015-03-09"
 pdf: "https://media.seu-e.cat/acteca/4309010007/2015/1964c0f1-9a78-4a55-a2d9-d85dba4dd361/02.ordinaria%209-03-2015.docx"
 pagines: 1
 paraules: 2322

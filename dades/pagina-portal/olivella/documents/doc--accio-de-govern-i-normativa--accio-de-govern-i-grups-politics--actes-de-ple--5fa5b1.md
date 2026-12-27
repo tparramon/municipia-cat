@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2018/f8213efd-6431-428f-bd30-2dc96aeb1b5e/Acta%20Ple%2029-05-2018.pdf"
-data: "2018"
+data: "2018-05-29"
 pdf: "https://media.seu-e.cat/acteca/814830008/2018/f8213efd-6431-428f-bd30-2dc96aeb1b5e/Acta%20Ple%2029-05-2018.pdf"
 pagines: 41
 paraules: 18186

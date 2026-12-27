@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2023/456eea1d-9ad5-4d69-9fb6-727b7eb1d647/ACTA%20DEL%20PLE%20DE%2006-11-2023.pdf"
-data: "2023"
+data: "2023-11-06"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2023/456eea1d-9ad5-4d69-9fb6-727b7eb1d647/ACTA%20DEL%20PLE%20DE%2006-11-2023.pdf"
 pagines: 15
 paraules: 7984

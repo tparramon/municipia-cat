@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 92/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+92+DESESTIMACIO+RECURS+11072022.pdf/696dcf61-f90c-428c-916b-cc55ba11c739"
-data: "2022"
+data: "2022-07-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+92+DESESTIMACIO+RECURS+11072022.pdf/696dcf61-f90c-428c-916b-cc55ba11c739"
 pagines: 1
 paraules: 201

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2014/126378e9-1c04-41e1-8d9b-408135cb0ac2/13.%20Acta%20Ple%20Extraordinari%2030-09-2014.pdf"
-data: "2014"
+data: "2014-09-30"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2014/126378e9-1c04-41e1-8d9b-408135cb0ac2/13.%20Acta%20Ple%20Extraordinari%2030-09-2014.pdf"
 pagines: 5
 paraules: 2105

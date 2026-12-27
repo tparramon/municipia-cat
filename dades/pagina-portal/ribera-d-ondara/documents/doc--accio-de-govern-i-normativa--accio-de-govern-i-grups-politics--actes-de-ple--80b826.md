@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2025/3fb87816-6730-4f9e-8efc-7361e9a18ddb/ACTA%20PEX%20N%daM.%201-2025%20DE%2011-02-2025-EXTRACTE.pdf"
-data: "2025"
+data: "2025-02-11"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2025/3fb87816-6730-4f9e-8efc-7361e9a18ddb/ACTA%20PEX%20N%daM.%201-2025%20DE%2011-02-2025-EXTRACTE.pdf"
 pagines: 14
 paraules: 4379

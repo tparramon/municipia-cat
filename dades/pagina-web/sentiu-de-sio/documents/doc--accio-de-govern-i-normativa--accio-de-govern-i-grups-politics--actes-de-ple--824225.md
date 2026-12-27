@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "Acta del Ple Ordinari de 17 de Març de 2026"
 url: "https://www.sentiu.cat/ajuntament/actes-de-plens/3-acta-ple-ordinari-17032026.pdf/view"
-data: "2026"
+data: "2026-03-17"
 pdf: "https://www.sentiu.cat/ajuntament/actes-de-plens/3-acta-ple-ordinari-17032026.pdf/view"
 pagines: 7
 paraules: 874

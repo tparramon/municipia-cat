@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 76/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+76+CONTRACTACIO+23062023.pdf/dedcc17f-a134-43a5-a4f6-561b9ace36fe"
-data: "2023"
+data: "2023-06-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+76+CONTRACTACIO+23062023.pdf/dedcc17f-a134-43a5-a4f6-561b9ace36fe"
 pagines: 1
 paraules: 374

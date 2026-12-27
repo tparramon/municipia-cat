@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25003"
 titol: "Edicte publicació aprovació definitiva POUM - DOGC 11.03.2024"
 url: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/poum/documentacio-administrativa/edicte-publicacio-aprovacio-definitiva-poum-dogc-11-03-2024.pdf/@@download/file"
-data: "2024"
+data: "2024-03-11"
 pdf: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/poum/documentacio-administrativa/edicte-publicacio-aprovacio-definitiva-poum-dogc-11-03-2024.pdf/@@download/file"
 pagines: 269
 paraules: 130354

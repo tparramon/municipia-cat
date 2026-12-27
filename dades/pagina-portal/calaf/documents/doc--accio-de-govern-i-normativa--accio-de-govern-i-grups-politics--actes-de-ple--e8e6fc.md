@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2023/739354b1-bfe4-412a-a450-f8fda4382232/8.%20ACTA%20DEL%20PLE%202023-0008%20[Acta%20ple%20extraordinari%20del%20cartip%e0s%2028-06-2023].pdf"
-data: "2023"
+data: "2023-06-28"
 pdf: "https://media.seu-e.cat/acteca/803120002/2023/739354b1-bfe4-412a-a450-f8fda4382232/8.%20ACTA%20DEL%20PLE%202023-0008%20[Acta%20ple%20extraordinari%20del%20cartip%e0s%2028-06-2023].pdf"
 pagines: 26
 paraules: 10706

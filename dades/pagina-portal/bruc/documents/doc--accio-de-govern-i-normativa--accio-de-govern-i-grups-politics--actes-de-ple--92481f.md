@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2015/4b80211d-1d20-4847-92cf-020c7369af3f/ACTA%20PLE%20SESSIO%20CONSTITUTIVA%2013062015%2001.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/802530008/2015/4b80211d-1d20-4847-92cf-020c7369af3f/ACTA%20PLE%20SESSIO%20CONSTITUTIVA%2013062015%2001.pdf"
 pagines: 6
 paraules: 2584

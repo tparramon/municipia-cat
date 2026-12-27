@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722880001/2017/9348129f-c066-4697-a37a-f68f1bb3ea8b/Acta%20%20Ple%20ordinari%2013-12-2017.docx"
-data: "2017"
+data: "2017-12-13"
 pdf: "https://media.seu-e.cat/acteca/1722880001/2017/9348129f-c066-4697-a37a-f68f1bb3ea8b/Acta%20%20Ple%20ordinari%2013-12-2017.docx"
 pagines: 1
 paraules: 3614

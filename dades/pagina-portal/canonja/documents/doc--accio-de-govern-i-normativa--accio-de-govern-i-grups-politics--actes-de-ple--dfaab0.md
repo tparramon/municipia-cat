@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43907"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390760009/2017/85eebe17-f9a5-4349-9b49-3c33cc4af420/07.-%20ACTA%20PLE%20EXT%2023-11-2017%20ELECCIONS.pdf"
-data: "2017"
+data: "2017-11-23"
 pdf: "https://media.seu-e.cat/acteca/4390760009/2017/85eebe17-f9a5-4349-9b49-3c33cc4af420/07.-%20ACTA%20PLE%20EXT%2023-11-2017%20ELECCIONS.pdf"
 pagines: 15
 paraules: 2754

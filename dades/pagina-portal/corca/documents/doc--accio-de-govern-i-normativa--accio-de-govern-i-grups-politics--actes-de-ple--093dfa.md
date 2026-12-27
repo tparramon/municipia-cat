@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705770005/2013/63fa9823-0949-4c67-b59e-51dd9a497932/Ple%202013-11-28-eacat.pdf"
-data: "2013"
+data: "2013-11-28"
 pdf: "https://media.seu-e.cat/acteca/1705770005/2013/63fa9823-0949-4c67-b59e-51dd9a497932/Ple%202013-11-28-eacat.pdf"
 pagines: 2
 paraules: 749

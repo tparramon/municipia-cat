@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 112/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+112+ADJUDICACIO+A+COMAT+I+VALCO+14092026.pdf/14369de3-ce70-4c68-a851-180ebd8b866a"
-data: "2026"
+data: "2026-09-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+112+ADJUDICACIO+A+COMAT+I+VALCO+14092026.pdf/14369de3-ce70-4c68-a851-180ebd8b866a"
 pagines: 3
 paraules: 729

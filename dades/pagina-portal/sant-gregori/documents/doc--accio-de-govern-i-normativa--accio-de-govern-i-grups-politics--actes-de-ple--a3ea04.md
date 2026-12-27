@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2016/f7d5f7ca-2ef1-4788-9c2b-8445cb1271f2/6%20setembre%2012-9-2016.pdf"
-data: "2016"
+data: "2016-09-12"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2016/f7d5f7ca-2ef1-4788-9c2b-8445cb1271f2/6%20setembre%2012-9-2016.pdf"
 pagines: 31
 paraules: 14675

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2024/6ac7b4b0-5b83-48c9-8d28-b85881c8bfbf/ACTA%20PLE%2025-1-2024.pdf"
-data: "2024"
+data: "2024-01-25"
 pdf: "https://media.seu-e.cat/acteca/822330008/2024/6ac7b4b0-5b83-48c9-8d28-b85881c8bfbf/ACTA%20PLE%2025-1-2024.pdf"
 pagines: 7
 paraules: 2901

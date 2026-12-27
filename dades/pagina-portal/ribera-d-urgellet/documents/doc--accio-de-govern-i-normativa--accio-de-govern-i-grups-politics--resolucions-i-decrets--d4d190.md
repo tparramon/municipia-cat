@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 67/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+67+LLIC+OBRES+MONICA+SANCHEZ+07072025.pdf/028a8d21-e30f-41dc-b866-0cd0289d50e2"
-data: "2025"
+data: "2025-07-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+67+LLIC+OBRES+MONICA+SANCHEZ+07072025.pdf/028a8d21-e30f-41dc-b866-0cd0289d50e2"
 pagines: 5
 paraules: 1175

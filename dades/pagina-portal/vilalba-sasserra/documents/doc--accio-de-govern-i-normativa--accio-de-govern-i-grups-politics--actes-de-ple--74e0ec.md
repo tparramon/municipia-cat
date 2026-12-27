@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2014/f36c8645-5dcb-4249-a57c-821600cb9004/06%20Acta%20ordinaria%20Ple%2015-07-2014.pdf"
-data: "2014"
+data: "2014-07-15"
 pdf: "https://media.seu-e.cat/acteca/830670005/2014/f36c8645-5dcb-4249-a57c-821600cb9004/06%20Acta%20ordinaria%20Ple%2015-07-2014.pdf"
 pagines: 17
 paraules: 6643

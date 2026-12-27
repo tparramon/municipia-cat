@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710190004/2019/e8e9fef9-43fa-44f1-99df-5f024513378f/ACTA%20PLE%20ORDINARI%2031012019.pdf"
-data: "2019"
+data: "2019-01-31"
 pdf: "https://media.seu-e.cat/acteca/1710190004/2019/e8e9fef9-43fa-44f1-99df-5f024513378f/ACTA%20PLE%20ORDINARI%2031012019.pdf"
 pagines: 22
 paraules: 9198

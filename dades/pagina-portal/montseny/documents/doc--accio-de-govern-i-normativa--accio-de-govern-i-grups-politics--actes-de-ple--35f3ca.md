@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2022/b74bb3ef-9ac0-4ea8-85de-8552a97789c0/Acta%20Ple%20Ordinari%2024102022.pdf"
-data: "2022"
+data: "2022-10-24"
 pdf: "https://media.seu-e.cat/acteca/813790004/2022/b74bb3ef-9ac0-4ea8-85de-8552a97789c0/Acta%20Ple%20Ordinari%2024102022.pdf"
 pagines: 67
 paraules: 35729

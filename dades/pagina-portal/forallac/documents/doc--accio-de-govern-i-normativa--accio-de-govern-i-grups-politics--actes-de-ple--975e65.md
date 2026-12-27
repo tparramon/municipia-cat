@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17902"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790260009/2024/329866a0-2a79-4798-90a0-2780fea33a1d/20240809_Acta_Acta%20ple_ACTA%20DEL%20PLE%202024-0003%20[Acta%20Ple%20Ordinari%2025-04-2024].pdf"
-data: "2024"
+data: "2024-04-25"
 pdf: "https://media.seu-e.cat/acteca/1790260009/2024/329866a0-2a79-4798-90a0-2780fea33a1d/20240809_Acta_Acta%20ple_ACTA%20DEL%20PLE%202024-0003%20[Acta%20Ple%20Ordinari%2025-04-2024].pdf"
 pagines: 59
 paraules: 27456

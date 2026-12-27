@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 64/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+64+LLIC+OBRES+ENRIC+SIMON+23052022.pdf/468820d7-f737-4630-a4f5-334e0fdad39f"
-data: "2022"
+data: "2022-05-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+64+LLIC+OBRES+ENRIC+SIMON+23052022.pdf/468820d7-f737-4630-a4f5-334e0fdad39f"
 pagines: 2
 paraules: 555

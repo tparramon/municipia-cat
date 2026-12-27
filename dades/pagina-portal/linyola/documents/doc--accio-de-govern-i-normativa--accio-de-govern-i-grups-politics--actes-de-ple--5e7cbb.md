@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2020/831352fc-c69a-45b6-8443-bf731837109e/3%20-%20PLE%20SO%2028-5-2020.pdf"
-data: "2020"
+data: "2020-05-28"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2020/831352fc-c69a-45b6-8443-bf731837109e/3%20-%20PLE%20SO%2028-5-2020.pdf"
 pagines: 39
 paraules: 26024

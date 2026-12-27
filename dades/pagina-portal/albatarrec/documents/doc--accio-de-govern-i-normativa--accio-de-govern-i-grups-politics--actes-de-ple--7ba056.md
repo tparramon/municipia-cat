@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500770005/2017/d83a37ca-864a-490a-a1d6-9d08b338e413/ACTA%20DEL%20PLE%202017-0005%20[ACTA%20PLE%2012-7-2017].pdf"
-data: "2017"
+data: "2017-07-12"
 pdf: "https://media.seu-e.cat/acteca/2500770005/2017/d83a37ca-864a-490a-a1d6-9d08b338e413/ACTA%20DEL%20PLE%202017-0005%20[ACTA%20PLE%2012-7-2017].pdf"
 pagines: 8
 paraules: 2014

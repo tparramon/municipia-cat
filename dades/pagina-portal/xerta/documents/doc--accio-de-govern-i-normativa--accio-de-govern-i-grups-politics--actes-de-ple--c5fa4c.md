@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2011/34197819-0666-4493-8a7d-aafe2e60be9c/06.%20Acta%20Ple%20Ordinari%2027-04-11.pdf"
-data: "2027-04-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2011/34197819-0666-4493-8a7d-aafe2e60be9c/06.%20Acta%20Ple%20Ordinari%2027-04-11.pdf"
 pagines: 17
 paraules: 6917

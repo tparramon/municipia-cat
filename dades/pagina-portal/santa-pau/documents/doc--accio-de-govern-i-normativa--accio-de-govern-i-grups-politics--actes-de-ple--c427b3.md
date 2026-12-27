@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2012/f38428aa-9b3c-4c85-ae8e-e91021ebbede/05%20ORD%2029-10-2012.pdf"
-data: "2012"
+data: "2012-10-29"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2012/f38428aa-9b3c-4c85-ae8e-e91021ebbede/05%20ORD%2029-10-2012.pdf"
 pagines: 19
 paraules: 8397

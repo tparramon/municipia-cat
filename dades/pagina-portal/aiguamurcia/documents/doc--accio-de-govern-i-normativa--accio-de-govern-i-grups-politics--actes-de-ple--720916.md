@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2011/51508bd0-ee40-4a13-90ee-35a5c15ebc33/ACTA%20PLE%20ORDINARI%2029-9-2011.doc"
-data: "2011"
+data: "2011-09-29"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2011/51508bd0-ee40-4a13-90ee-35a5c15ebc33/ACTA%20PLE%20ORDINARI%2029-9-2011.doc"
 pagines: 1
 paraules: 10557

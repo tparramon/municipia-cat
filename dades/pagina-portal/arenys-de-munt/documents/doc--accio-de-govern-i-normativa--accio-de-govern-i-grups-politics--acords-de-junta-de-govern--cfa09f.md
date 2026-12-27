@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08007"
 titol: "Junta de Govern de 29 de febrer de 2016"
 url: "https://seu-e.cat/documents/2474803/3390323/ACORDS+def+JUNTA+29022016.pdf/e9cf9155-a106-4a79-80c9-1689debfbfa3"
-data: "2016"
+data: "2016-02-29"
 pdf: "https://seu-e.cat/documents/2474803/3390323/ACORDS+def+JUNTA+29022016.pdf/e9cf9155-a106-4a79-80c9-1689debfbfa3"
 pagines: 14
 paraules: 6654

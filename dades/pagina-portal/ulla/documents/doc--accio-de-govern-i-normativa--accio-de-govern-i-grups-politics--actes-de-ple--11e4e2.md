@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17204"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720440003/2017/831b1502-3736-4b60-bc4a-024e05047d13/sessi%f3%2029-11-2017.pdf"
-data: "2017"
+data: "2017-11-29"
 pdf: "https://media.seu-e.cat/acteca/1720440003/2017/831b1502-3736-4b60-bc4a-024e05047d13/sessi%f3%2029-11-2017.pdf"
 pagines: 7
 paraules: 2171

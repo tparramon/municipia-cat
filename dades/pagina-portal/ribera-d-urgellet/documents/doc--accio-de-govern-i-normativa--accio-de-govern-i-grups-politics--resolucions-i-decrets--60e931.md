@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 149/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+149+APROVACIO+PSS+DIPOSIT+PARROQUIA+02102024.pdf/e1f50ff4-85e1-411b-9fe6-72d567e8d63b"
-data: "2024"
+data: "2024-10-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+149+APROVACIO+PSS+DIPOSIT+PARROQUIA+02102024.pdf/e1f50ff4-85e1-411b-9fe6-72d567e8d63b"
 pagines: 3
 paraules: 865

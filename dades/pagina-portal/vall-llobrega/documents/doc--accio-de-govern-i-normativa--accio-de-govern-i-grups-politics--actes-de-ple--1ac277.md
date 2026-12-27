@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17209"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720950006/2021/9723e12d-e29c-4c35-956f-fdc71e645afc/PE%2005-03-21.docx"
-data: "2005-03-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/1720950006/2021/9723e12d-e29c-4c35-956f-fdc71e645afc/PE%2005-03-21.docx"
 pagines: 1
 paraules: 64

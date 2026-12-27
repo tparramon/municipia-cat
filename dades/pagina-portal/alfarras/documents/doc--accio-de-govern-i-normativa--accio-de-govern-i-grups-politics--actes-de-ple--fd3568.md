@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25013"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501380001/2017/a526563b-00a1-4645-93d4-ae09c271b0b3/Acta%2028-8-2017_signat.pdf"
-data: "2017"
+data: "2017-08-28"
 pdf: "https://media.seu-e.cat/acteca/2501380001/2017/a526563b-00a1-4645-93d4-ae09c271b0b3/Acta%2028-8-2017_signat.pdf"
 pagines: 13
 paraules: 7268

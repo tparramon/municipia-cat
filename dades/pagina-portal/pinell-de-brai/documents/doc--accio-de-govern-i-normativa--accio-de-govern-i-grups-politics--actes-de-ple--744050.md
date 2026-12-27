@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2019/56fbe5fb-d385-42e3-9eb5-499f8355ea32/ACTA%20PLE%20ORDINARI%2030-04-2019.doc"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2019/56fbe5fb-d385-42e3-9eb5-499f8355ea32/ACTA%20PLE%20ORDINARI%2030-04-2019.doc"
 pagines: 1
 paraules: 4727

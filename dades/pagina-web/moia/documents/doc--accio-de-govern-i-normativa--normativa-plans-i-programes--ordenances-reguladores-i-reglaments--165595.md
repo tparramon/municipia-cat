@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08138"
 titol: "Ordenança reguladora número 30"
 url: "http://www.moia.cat/web/wp-content/uploads/2022/05/20180727_2018-07-27.-BOPB-Pub.-Nova-Ordenanca-Aigues-Residuals-1.pdf"
-data: "2022"
+data: "2018-07-27"
 pdf: "http://www.moia.cat/web/wp-content/uploads/2022/05/20180727_2018-07-27.-BOPB-Pub.-Nova-Ordenanca-Aigues-Residuals-1.pdf"
 pagines: 36
 paraules: 15214

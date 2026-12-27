@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2014/a9849a20-facf-4f42-8972-2bec84b07c95/09.%20Acta%20Ple%20n%BA%2009%20-%20%2026-06-2014.doc"
-data: "2014"
+data: "2014-06-26"
 pdf: "https://media.seu-e.cat/acteca/804620002/2014/a9849a20-facf-4f42-8972-2bec84b07c95/09.%20Acta%20Ple%20n%BA%2009%20-%20%2026-06-2014.doc"
 pagines: 1
 paraules: 52261

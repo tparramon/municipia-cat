@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08297"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829750006/2014/1a3254f3-3a59-4b04-a1c2-8530c0aad563/acta%20ple%20extraordinari%20i%20urgent%20del%2012-03-14.pdf"
-data: "2012-03-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/829750006/2014/1a3254f3-3a59-4b04-a1c2-8530c0aad563/acta%20ple%20extraordinari%20i%20urgent%20del%2012-03-14.pdf"
 pagines: 5
 paraules: 2310

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2020/7fb98d83-b806-477a-8259-c053f04994a9/ACTA%20DEL%20PLE%202020-0001%20[ACTA%20PLE%20ORDINARI%2011-6-2020].pdf"
-data: "2020"
+data: "2020-06-11"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2020/7fb98d83-b806-477a-8259-c053f04994a9/ACTA%20DEL%20PLE%202020-0001%20[ACTA%20PLE%20ORDINARI%2011-6-2020].pdf"
 pagines: 47
 paraules: 19438

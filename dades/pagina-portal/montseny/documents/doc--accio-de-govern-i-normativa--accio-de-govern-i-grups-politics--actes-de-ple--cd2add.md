@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2024/6859c640-5044-4b10-bca1-91e462d1b02b/Acta%20Ple%2022012024.pdf"
-data: "2024"
+data: "2024-01-22"
 pdf: "https://media.seu-e.cat/acteca/813790004/2024/6859c640-5044-4b10-bca1-91e462d1b02b/Acta%20Ple%2022012024.pdf"
 pagines: 40
 paraules: 20495

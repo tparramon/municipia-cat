@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2025/1ea4d968-812f-4401-a449-db58c089ab3a/ACTA%20PLE%20EXT.%2031-07-2025.pdf"
-data: "2025"
+data: "2025-07-31"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2025/1ea4d968-812f-4401-a449-db58c089ab3a/ACTA%20PLE%20EXT.%2031-07-2025.pdf"
 pagines: 24
 paraules: 11486

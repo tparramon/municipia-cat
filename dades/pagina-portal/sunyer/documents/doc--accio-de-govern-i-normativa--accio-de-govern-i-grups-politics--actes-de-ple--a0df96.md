@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2018/69114c98-aff5-4919-81f9-223ac529d7ba/PLE%20extraord.%2023-03-18.pdf"
-data: "2023-03-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2018/69114c98-aff5-4919-81f9-223ac529d7ba/PLE%20extraord.%2023-03-18.pdf"
 pagines: 2
 paraules: 653

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2020/4a69c9b0-7d2d-45d5-bb7b-503419ac71e7/04-ACTA%20PLE%20MAIG%20E%2025052020.pdf"
-data: "2020"
+data: "2020-05-25"
 pdf: "https://media.seu-e.cat/acteca/823310007/2020/4a69c9b0-7d2d-45d5-bb7b-503419ac71e7/04-ACTA%20PLE%20MAIG%20E%2025052020.pdf"
 pagines: 8
 paraules: 2562

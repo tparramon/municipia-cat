@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43168"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316870005/2026/041e5427-a6d4-43cc-9a36-5f964950c723/Acta%201-2026%2013-02-2026.pdf"
-data: "2026"
+data: "2026-02-13"
 pdf: "https://media.seu-e.cat/acteca/4316870005/2026/041e5427-a6d4-43cc-9a36-5f964950c723/Acta%201-2026%2013-02-2026.pdf"
 pagines: 27
 paraules: 8887

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808500000/2015/56214fb0-3ef0-497b-a312-88a60d670ab2/ACTA%2024-11-2015.pdf"
-data: "2015"
+data: "2015-11-24"
 pdf: "https://media.seu-e.cat/acteca/808500000/2015/56214fb0-3ef0-497b-a312-88a60d670ab2/ACTA%2024-11-2015.pdf"
 pagines: 17
 paraules: 6688

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2019/0cc52d74-1e39-4bba-888d-a0cb13f15a23/20190226_Acta_ACTA%20DEL%20PLE%202019-0003%20[ACTA%2025-02-19].pdf"
-data: "2025-02-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2019/0cc52d74-1e39-4bba-888d-a0cb13f15a23/20190226_Acta_ACTA%20DEL%20PLE%202019-0003%20[ACTA%2025-02-19].pdf"
 pagines: 6
 paraules: 2086

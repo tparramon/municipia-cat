@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 53/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+53+MARGARIDA+HUGUET+04052022.pdf/2e3cac60-f440-4b3d-81b0-fac0ca378b2a"
-data: "2022"
+data: "2022-05-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+53+MARGARIDA+HUGUET+04052022.pdf/2e3cac60-f440-4b3d-81b0-fac0ca378b2a"
 pagines: 2
 paraules: 541

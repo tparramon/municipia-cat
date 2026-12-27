@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2024/82147c81-871b-42c7-8fd7-0449f249602d/ACTA_PLE_2024_8_ORDINARI%2025%20DE%20NOVEMBRE_04032025.PDF"
-data: "2024"
+data: "2025-03-04"
 pdf: "https://media.seu-e.cat/acteca/807870005/2024/82147c81-871b-42c7-8fd7-0449f249602d/ACTA_PLE_2024_8_ORDINARI%2025%20DE%20NOVEMBRE_04032025.PDF"
 pagines: 20
 paraules: 8644

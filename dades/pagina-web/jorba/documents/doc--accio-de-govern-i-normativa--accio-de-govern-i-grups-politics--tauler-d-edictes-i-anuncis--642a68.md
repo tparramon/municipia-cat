@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Projecte"
 url: "https://www.jorba.cat/media/repository/anuncis/2025/PROJECT_PAVIMENTACIO_CAMI_CREU_SANT_PERE_07102025.PDF"
-data: "2025"
+data: "2025-10-07"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2025/PROJECT_PAVIMENTACIO_CAMI_CREU_SANT_PERE_07102025.PDF"
 pagines: 65
 paraules: 20270

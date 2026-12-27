@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08141"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814190004/2019/ad795ff4-3ebf-4239-9004-483b17381d23/ACTA%20DEL%20PLE%202019-0007%20[Acta%20Ple%2022-07-19].pdf"
-data: "2022-07-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/814190004/2019/ad795ff4-3ebf-4239-9004-483b17381d23/ACTA%20DEL%20PLE%202019-0007%20[Acta%20Ple%2022-07-19].pdf"
 pagines: 31
 paraules: 16312

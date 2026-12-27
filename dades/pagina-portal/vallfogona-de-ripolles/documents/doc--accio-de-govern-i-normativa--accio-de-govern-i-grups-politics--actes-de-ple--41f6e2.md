@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717070005/2011/734de61c-529c-477c-b921-708613d96648/7-acta%20ple%20extraordinari%2026-04-11.pdf"
-data: "2026-04-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/1717070005/2011/734de61c-529c-477c-b921-708613d96648/7-acta%20ple%20extraordinari%2026-04-11.pdf"
 pagines: 2
 paraules: 775

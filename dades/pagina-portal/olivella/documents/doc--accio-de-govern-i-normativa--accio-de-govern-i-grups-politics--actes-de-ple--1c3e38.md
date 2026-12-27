@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2015/896e0f41-62b2-4db5-9771-535c19935c09/ACTA%20PLE%20ORD%2027-01-2015%20signada.pdf"
-data: "2015"
+data: "2015-01-27"
 pdf: "https://media.seu-e.cat/acteca/814830008/2015/896e0f41-62b2-4db5-9771-535c19935c09/ACTA%20PLE%20ORD%2027-01-2015%20signada.pdf"
 pagines: 38
 paraules: 19933

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2023/b3e67d08-38c3-440b-a8cb-2386271ef9aa/ACTA%20AP%2004-23%20-%2011-05-23%20extr.pdf"
-data: "2011-05-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2023/b3e67d08-38c3-440b-a8cb-2386271ef9aa/ACTA%20AP%2004-23%20-%2011-05-23%20extr.pdf"
 pagines: 6
 paraules: 2310

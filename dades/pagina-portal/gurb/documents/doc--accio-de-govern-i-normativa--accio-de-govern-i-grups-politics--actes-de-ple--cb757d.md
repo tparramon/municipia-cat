@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2020/7dc45431-a648-4d29-904c-28f9d7fd58c2/ACTA%20DEL%20PLE%20MAIG%2011052020.pdf"
-data: "2020"
+data: "2020-05-11"
 pdf: "https://media.seu-e.cat/acteca/810000000/2020/7dc45431-a648-4d29-904c-28f9d7fd58c2/ACTA%20DEL%20PLE%20MAIG%2011052020.pdf"
 pagines: 14
 paraules: 924

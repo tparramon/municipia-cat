@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703720002/2017/f46f60a7-ef42-4a55-9c18-2d7c4f4dcfa8/Acta%201%20Ple%2024-02-2017%20Campelles.pdf"
-data: "2017"
+data: "2017-02-24"
 pdf: "https://media.seu-e.cat/acteca/1703720002/2017/f46f60a7-ef42-4a55-9c18-2d7c4f4dcfa8/Acta%201%20Ple%2024-02-2017%20Campelles.pdf"
 pagines: 6
 paraules: 3170

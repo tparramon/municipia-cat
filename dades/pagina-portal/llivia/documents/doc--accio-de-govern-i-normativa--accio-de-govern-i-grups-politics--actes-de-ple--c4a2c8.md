@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2015/d5b11fca-a68d-4c8f-b5dd-d906a41a3a8e/Esborrany%20acta%20Ple%20num.%204-2015,%20de%2021-05-2015.pdf"
-data: "2015"
+data: "2015-05-21"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2015/d5b11fca-a68d-4c8f-b5dd-d906a41a3a8e/Esborrany%20acta%20Ple%20num.%204-2015,%20de%2021-05-2015.pdf"
 pagines: 18
 paraules: 8133

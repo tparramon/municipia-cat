@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2020/208abbbb-b680-4988-b664-2034e54f6f09/ACTA%20PLE%20EXTRAORDINARI%2029-06-2020.pdf"
-data: "2020"
+data: "2020-06-29"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2020/208abbbb-b680-4988-b664-2034e54f6f09/ACTA%20PLE%20EXTRAORDINARI%2029-06-2020.pdf"
 pagines: 8
 paraules: 3587

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 12/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+12+PAGAMENTS+FEBRER+web+10022022+.pdf/1a09a28a-a93e-489f-8e51-19109c2d63d6"
-data: "2022"
+data: "2022-02-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+12+PAGAMENTS+FEBRER+web+10022022+.pdf/1a09a28a-a93e-489f-8e51-19109c2d63d6"
 pagines: 1
 paraules: 135

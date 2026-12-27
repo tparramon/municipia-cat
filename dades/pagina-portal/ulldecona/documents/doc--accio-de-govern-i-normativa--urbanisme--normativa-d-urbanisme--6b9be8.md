@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "43156"
 titol: "Text NSU complert"
 url: "http://ulldecona.cat/wp-content/uploads/2017/03/NSU-92-TR-CAT09-02-2017.pdf"
-data: "2017"
+data: "2017-02-09"
 pdf: "http://ulldecona.cat/wp-content/uploads/2017/03/NSU-92-TR-CAT09-02-2017.pdf"
 pagines: 111
 paraules: 40289

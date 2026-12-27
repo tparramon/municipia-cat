@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703910007/2017/0e488b45-5537-4c3f-8aed-236aa836c1fe/Acta%20Ple%2025-07-2017.pdf"
-data: "2017"
+data: "2017-07-25"
 pdf: "https://media.seu-e.cat/acteca/1703910007/2017/0e488b45-5537-4c3f-8aed-236aa836c1fe/Acta%20Ple%2025-07-2017.pdf"
 pagines: 26
 paraules: 12513

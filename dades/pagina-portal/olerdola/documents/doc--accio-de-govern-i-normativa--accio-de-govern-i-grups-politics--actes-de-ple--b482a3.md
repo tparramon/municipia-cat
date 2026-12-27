@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2014/dd9b4c81-5769-4cd5-8a5e-74e6a8a30fcf/Acta%20del%20Ple%2003-03-2014.pdf"
-data: "2014"
+data: "2014-03-03"
 pdf: "https://media.seu-e.cat/acteca/814580001/2014/dd9b4c81-5769-4cd5-8a5e-74e6a8a30fcf/Acta%20del%20Ple%2003-03-2014.pdf"
 pagines: 24
 paraules: 10671

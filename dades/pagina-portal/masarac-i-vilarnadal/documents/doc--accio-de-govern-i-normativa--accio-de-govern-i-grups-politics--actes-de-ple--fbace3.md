@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710020002/2014/ac5c62e0-f831-4134-a87b-a09a308f6814/Acta%202014-06-03%20POUM.pdf"
-data: "2014"
+data: "2014-06-03"
 pdf: "https://media.seu-e.cat/acteca/1710020002/2014/ac5c62e0-f831-4134-a87b-a09a308f6814/Acta%202014-06-03%20POUM.pdf"
 pagines: 2
 paraules: 853

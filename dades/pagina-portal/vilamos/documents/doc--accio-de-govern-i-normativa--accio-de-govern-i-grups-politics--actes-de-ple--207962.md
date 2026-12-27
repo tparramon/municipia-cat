@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25247"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524770005/2020/679d9e35-b0d2-4030-9f3c-44b58d43c333/2020_1_28012020.pdf"
-data: "2020"
+data: "2020-01-28"
 pdf: "https://media.seu-e.cat/acteca/2524770005/2020/679d9e35-b0d2-4030-9f3c-44b58d43c333/2020_1_28012020.pdf"
 pagines: 3
 paraules: 1018

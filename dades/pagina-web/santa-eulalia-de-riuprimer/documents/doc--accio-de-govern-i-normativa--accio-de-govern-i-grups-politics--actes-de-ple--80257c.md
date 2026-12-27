@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple extraordinari 28 de maig de 2025"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2025/ACTA_PLE_EXTRAORDINARI_28-05-2025.pdf"
-data: "2025"
+data: "2025-05-28"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2025/ACTA_PLE_EXTRAORDINARI_28-05-2025.pdf"
 pagines: 5
 paraules: 2118

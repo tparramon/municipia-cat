@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43102"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310210007/2010/1f7e94bb-1d7c-447a-8b74-d1a145b17865/acta%20ple%20extraord.%2009-09-2010.pdf"
-data: "2010"
+data: "2010-09-09"
 pdf: "https://media.seu-e.cat/acteca/4310210007/2010/1f7e94bb-1d7c-447a-8b74-d1a145b17865/acta%20ple%20extraord.%2009-09-2010.pdf"
 pagines: 1
 paraules: 450

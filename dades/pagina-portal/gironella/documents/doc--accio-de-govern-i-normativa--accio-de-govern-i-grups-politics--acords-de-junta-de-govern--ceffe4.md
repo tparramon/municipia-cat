@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08092"
 titol: "Acta Junta de Govern Local 2026-0030"
 url: "https://seu-e.cat/documents/2875785/5056184/ACTA_JGL_0030+%5BJGL+2026-10-06%5D.pdf/f08d71fa-7c29-48ca-97a0-9eb9bff6cdb8"
-data: "2026"
+data: "2026-10-06"
 pdf: "https://seu-e.cat/documents/2875785/5056184/ACTA_JGL_0030+%5BJGL+2026-10-06%5D.pdf/f08d71fa-7c29-48ca-97a0-9eb9bff6cdb8"
 pagines: 30
 paraules: 7835

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2019/79b94c75-fffa-4d91-a6b8-3aca019dfd64/8%20ACTA%20SETEMBRE%2027092019.pdf"
-data: "2019"
+data: "2019-09-27"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2019/79b94c75-fffa-4d91-a6b8-3aca019dfd64/8%20ACTA%20SETEMBRE%2027092019.pdf"
 pagines: 5
 paraules: 1606

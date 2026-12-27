@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2012/32845304-d432-4d49-81b2-3fb89331fb46/Acta%20sessio%20ordinaria%2029-3-2012.pdf"
-data: "2012"
+data: "2012-03-29"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2012/32845304-d432-4d49-81b2-3fb89331fb46/Acta%20sessio%20ordinaria%2029-3-2012.pdf"
 pagines: 44
 paraules: 14602

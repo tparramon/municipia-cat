@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 100/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+100+CONCESSIO+ALFREDO+REFART+16102025.pdf/06d3e7d8-33e7-40ee-828e-0995457fd848"
-data: "2025"
+data: "2025-10-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+100+CONCESSIO+ALFREDO+REFART+16102025.pdf/06d3e7d8-33e7-40ee-828e-0995457fd848"
 pagines: 2
 paraules: 473

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2025/a9bfc409-85e1-497e-9d15-c38c9e6a2f21/5%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2025-9-2025.pdf"
-data: "2025"
+data: "2025-09-25"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2025/a9bfc409-85e1-497e-9d15-c38c9e6a2f21/5%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2025-9-2025.pdf"
 pagines: 15
 paraules: 10581

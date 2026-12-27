@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813980001/2014/050471dd-a684-4395-a52f-8527e77fe449/ESBORRANY%20ACTA%20PLE%207-10-2014.doc"
-data: "2014"
+data: "2014-10-07"
 pdf: "https://media.seu-e.cat/acteca/813980001/2014/050471dd-a684-4395-a52f-8527e77fe449/ESBORRANY%20ACTA%20PLE%207-10-2014.doc"
 pagines: 1
 paraules: 1110

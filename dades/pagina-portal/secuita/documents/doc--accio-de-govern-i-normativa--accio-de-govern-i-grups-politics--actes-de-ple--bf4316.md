@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314440003/2012/1562bb9c-7960-49cd-a235-02f6fef3f8a5/04%20Ple%2026-03-2012.pdf"
-data: "2012"
+data: "2012-03-26"
 pdf: "https://media.seu-e.cat/acteca/4314440003/2012/1562bb9c-7960-49cd-a235-02f6fef3f8a5/04%20Ple%2026-03-2012.pdf"
 pagines: 8
 paraules: 5202

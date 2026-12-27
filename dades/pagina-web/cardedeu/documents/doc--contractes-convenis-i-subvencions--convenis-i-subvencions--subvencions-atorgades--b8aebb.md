@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "08046"
 titol: "acta del Ple"
 url: "https://www.cardedeu.cat/media/repository/transparencia/09_-_Acta_no_9_-_Ple_28-07-2022.pdf"
-data: "2022"
+data: "2022-07-28"
 pdf: "https://www.cardedeu.cat/media/repository/transparencia/09_-_Acta_no_9_-_Ple_28-07-2022.pdf"
 pagines: 222
 paraules: 82848

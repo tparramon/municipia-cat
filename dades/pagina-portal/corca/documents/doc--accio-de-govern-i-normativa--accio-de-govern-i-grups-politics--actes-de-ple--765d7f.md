@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705770005/2012/35cf56ea-9cb6-4922-bd8f-23b52e9636f9/Ple%202012-11-29-eacat.pdf"
-data: "2012"
+data: "2012-11-29"
 pdf: "https://media.seu-e.cat/acteca/1705770005/2012/35cf56ea-9cb6-4922-bd8f-23b52e9636f9/Ple%202012-11-29-eacat.pdf"
 pagines: 5
 paraules: 1898

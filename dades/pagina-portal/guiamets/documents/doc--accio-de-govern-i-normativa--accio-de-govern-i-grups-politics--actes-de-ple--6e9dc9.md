@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2023/c8efa3f7-5793-4cf9-bf66-b4adcaf55380/ACTIO-ACTA%20DEL%20PLE%20ORGANITZACI%d3%2023-06-2023.pdf"
-data: "2023"
+data: "2023-06-23"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2023/c8efa3f7-5793-4cf9-bf66-b4adcaf55380/ACTIO-ACTA%20DEL%20PLE%20ORGANITZACI%d3%2023-06-2023.pdf"
 pagines: 16
 paraules: 6772

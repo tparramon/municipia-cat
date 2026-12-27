@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2017/89fb68a1-b55f-4eee-80e9-62a82b3b0a0d/6.%20ACTA%2024-10-2017%20extraordinaria%20i%20urgent.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2017/89fb68a1-b55f-4eee-80e9-62a82b3b0a0d/6.%20ACTA%2024-10-2017%20extraordinaria%20i%20urgent.pdf"
 pagines: 2
 paraules: 926

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2017/3070aea5-8e1b-45ae-9c82-b3408a60a5d1/4.ACTA%2025-07-2017%20ordinaria.pdf"
-data: "2017"
+data: "2017-07-25"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2017/3070aea5-8e1b-45ae-9c82-b3408a60a5d1/4.ACTA%2025-07-2017%20ordinaria.pdf"
 pagines: 7
 paraules: 2651

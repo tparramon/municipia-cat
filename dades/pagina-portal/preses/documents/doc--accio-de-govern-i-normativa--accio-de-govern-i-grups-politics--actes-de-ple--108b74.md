@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713900000/2021/a4424cbb-cda3-4be9-aefe-2c83cfc634d4/ACTA%20_PLE%2003_2021%20ORD%2017032021.pdf"
-data: "2021"
+data: "2021-03-17"
 pdf: "https://media.seu-e.cat/acteca/1713900000/2021/a4424cbb-cda3-4be9-aefe-2c83cfc634d4/ACTA%20_PLE%2003_2021%20ORD%2017032021.pdf"
 pagines: 60
 paraules: 27042

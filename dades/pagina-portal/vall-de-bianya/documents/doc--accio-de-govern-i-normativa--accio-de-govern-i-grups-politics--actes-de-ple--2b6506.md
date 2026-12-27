@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2015/dde48e99-f6fe-4fd3-bca2-e4529309ddd5/PLE%20EXTRAORDINARI%20NOV%20S%20N%2008012015%2001.pdf"
-data: "2015"
+data: "2015-01-08"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2015/dde48e99-f6fe-4fd3-bca2-e4529309ddd5/PLE%20EXTRAORDINARI%20NOV%20S%20N%2008012015%2001.pdf"
 pagines: 3
 paraules: 782

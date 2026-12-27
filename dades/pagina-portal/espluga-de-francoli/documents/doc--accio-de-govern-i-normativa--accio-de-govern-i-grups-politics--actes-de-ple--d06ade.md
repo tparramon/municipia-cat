@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2017/886cac5c-0009-493e-aab8-464519d9b9b5/Esborrany%20Acta%20del%20Ple%2006-2017%20de%2029-06-2017.pdf"
-data: "2017"
+data: "2017-06-29"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2017/886cac5c-0009-493e-aab8-464519d9b9b5/Esborrany%20Acta%20del%20Ple%2006-2017%20de%2029-06-2017.pdf"
 pagines: 14
 paraules: 6092

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08287"
 titol: "Acta ple del 11 de miag de 2023"
 url: "https://www.torrelavit.cat/media/repository/plens_municipals/2023/03-_Acta_PLE_11-05-2023.pdf"
-data: "2023"
+data: "2023-05-11"
 pdf: "https://www.torrelavit.cat/media/repository/plens_municipals/2023/03-_Acta_PLE_11-05-2023.pdf"
 pagines: 5
 paraules: 1914

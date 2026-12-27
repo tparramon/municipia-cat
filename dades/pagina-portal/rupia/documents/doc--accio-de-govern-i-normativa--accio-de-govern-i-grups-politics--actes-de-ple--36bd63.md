@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2012/37d1efcd-a730-4648-a0c8-9ac6d11f03c2/PLEORDINARI04122012.pdf"
-data: "2012"
+data: "2012-12-04"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2012/37d1efcd-a730-4648-a0c8-9ac6d11f03c2/PLEORDINARI04122012.pdf"
 pagines: 6
 paraules: 1209

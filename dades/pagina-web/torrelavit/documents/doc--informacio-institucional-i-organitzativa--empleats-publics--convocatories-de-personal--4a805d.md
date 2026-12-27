@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "08287"
 titol: "Data entrevista i fase de concurs procés selectiu concurs oposició peó/ona brigada d'obres"
 url: "https://www.torrelavit.cat/media/repository/noticies/2026/personal/brigada/EDI_DATA_ENTREVISTA_I_FASE_OPOSICIO_PROCES_SELECTIU_PEO_PEONA_BRIGADA_D_OBRES_02102026.PDF"
-data: "2026"
+data: "2026-10-02"
 pdf: "https://www.torrelavit.cat/media/repository/noticies/2026/personal/brigada/EDI_DATA_ENTREVISTA_I_FASE_OPOSICIO_PROCES_SELECTIU_PEO_PEONA_BRIGADA_D_OBRES_02102026.PDF"
 pagines: 3
 paraules: 792

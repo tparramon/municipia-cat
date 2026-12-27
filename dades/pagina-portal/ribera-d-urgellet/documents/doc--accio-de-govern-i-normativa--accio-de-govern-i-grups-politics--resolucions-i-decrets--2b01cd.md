@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 153/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+153+COST+EFECTIU+SERVEIS+12112026.pdf/f08fd71a-c42d-49bd-94e9-1886f0f778aa"
-data: "2026"
+data: "2026-11-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+153+COST+EFECTIU+SERVEIS+12112026.pdf/f08fd71a-c42d-49bd-94e9-1886f0f778aa"
 pagines: 4
 paraules: 835

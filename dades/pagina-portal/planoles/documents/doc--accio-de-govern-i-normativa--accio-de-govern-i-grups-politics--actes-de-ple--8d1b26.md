@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2020/2c53aeef-d218-4ff2-80a1-92aa891340d3/2.ACTA_SIGNADA_09-03-2020.pdf"
-data: "2020"
+data: "2020-03-09"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2020/2c53aeef-d218-4ff2-80a1-92aa891340d3/2.ACTA_SIGNADA_09-03-2020.pdf"
 pagines: 20
 paraules: 6999

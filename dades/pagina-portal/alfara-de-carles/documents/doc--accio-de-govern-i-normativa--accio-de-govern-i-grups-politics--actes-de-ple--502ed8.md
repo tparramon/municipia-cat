@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2015/c2a8e71b-c711-475b-8c7f-4298ffa50073/acta%2024-11-2015%20sorteig%20membres%20de%20la%20mesa%202015.pdf"
-data: "2015"
+data: "2015-11-24"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2015/c2a8e71b-c711-475b-8c7f-4298ffa50073/acta%2024-11-2015%20sorteig%20membres%20de%20la%20mesa%202015.pdf"
 pagines: 5
 paraules: 785

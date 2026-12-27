@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17075"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707540003/2019/82bae82b-34b4-4db1-a95b-ed280684e9c7/acta%20ple%20extra%20octubre%2022102019.pdf"
-data: "2019"
+data: "2019-10-22"
 pdf: "https://media.seu-e.cat/acteca/1707540003/2019/82bae82b-34b4-4db1-a95b-ed280684e9c7/acta%20ple%20extra%20octubre%2022102019.pdf"
 pagines: 18
 paraules: 5479

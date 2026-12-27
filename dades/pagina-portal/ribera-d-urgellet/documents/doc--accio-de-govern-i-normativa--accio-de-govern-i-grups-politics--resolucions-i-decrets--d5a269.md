@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 13/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+13+APROVA+ESTUDI+VOLUMETRIC+30012023.pdf/71cb0678-6c5b-48e8-897c-447fc566a7fe"
-data: "2023"
+data: "2023-01-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+13+APROVA+ESTUDI+VOLUMETRIC+30012023.pdf/71cb0678-6c5b-48e8-897c-447fc566a7fe"
 pagines: 1
 paraules: 168

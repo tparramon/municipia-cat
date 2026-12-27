@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17902"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790260009/2024/e83f0d2d-efbe-4fa9-b4eb-a96ca67e2ff3/20240812_Acta_Acta%20ple_ACTA%20DEL%20PLE%202024-0005%20[Acta%20Ple%20-%20sessi%f3%20extraordin%e0ria%2014-05-2024%20-%20MC].pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://media.seu-e.cat/acteca/1790260009/2024/e83f0d2d-efbe-4fa9-b4eb-a96ca67e2ff3/20240812_Acta_Acta%20ple_ACTA%20DEL%20PLE%202024-0005%20[Acta%20Ple%20-%20sessi%f3%20extraordin%e0ria%2014-05-2024%20-%20MC].pdf"
 pagines: 4
 paraules: 1201

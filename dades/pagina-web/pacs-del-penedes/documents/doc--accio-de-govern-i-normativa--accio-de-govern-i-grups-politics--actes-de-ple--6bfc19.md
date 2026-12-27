@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 6 de maig de 2026 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2026/ACTA/05._AC.06-05-2026.SO.pdf"
-data: "2026"
+data: "2026-05-06"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2026/ACTA/05._AC.06-05-2026.SO.pdf"
 pagines: 13
 paraules: 5939

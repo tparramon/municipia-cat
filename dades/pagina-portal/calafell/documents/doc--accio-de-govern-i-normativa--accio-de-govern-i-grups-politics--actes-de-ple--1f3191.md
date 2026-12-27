@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303790004/2013/3083e86f-e045-4e20-b550-4a5836490c15/ACTA%20PLE%2025042013.pdf"
-data: "2013"
+data: "2013-04-25"
 pdf: "https://media.seu-e.cat/acteca/4303790004/2013/3083e86f-e045-4e20-b550-4a5836490c15/ACTA%20PLE%2025042013.pdf"
 pagines: 69
 paraules: 39389

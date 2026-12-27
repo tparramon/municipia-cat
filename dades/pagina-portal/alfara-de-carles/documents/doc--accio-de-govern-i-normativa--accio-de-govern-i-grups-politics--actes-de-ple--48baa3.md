@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2020/2b283ac9-9fcd-4dfe-b761-dc1e2a679c16/5%20Acta%20ple%20ordinari%208-10-2020.pdf"
-data: "2020"
+data: "2020-10-08"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2020/2b283ac9-9fcd-4dfe-b761-dc1e2a679c16/5%20Acta%20ple%20ordinari%208-10-2020.pdf"
 pagines: 19
 paraules: 7832

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302900000/2022/1776754d-4129-4018-a7ea-4c4ae4dc2a67/5.%20Acta%20ple%20extraordinari%20urgent%20%2026-05-2022.pdf"
-data: "2022"
+data: "2022-05-26"
 pdf: "https://media.seu-e.cat/acteca/4302900000/2022/1776754d-4129-4018-a7ea-4c4ae4dc2a67/5.%20Acta%20ple%20extraordinari%20urgent%20%2026-05-2022.pdf"
 pagines: 16
 paraules: 5270

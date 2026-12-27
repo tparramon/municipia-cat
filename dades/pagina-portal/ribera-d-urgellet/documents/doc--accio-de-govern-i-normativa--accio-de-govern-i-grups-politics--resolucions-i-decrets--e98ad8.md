@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 157/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+157+BASES+ESPECIFIQUES+neteja+28122022.pdf/36521839-9164-4584-822d-b7507cfd3853"
-data: "2022"
+data: "2022-12-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+157+BASES+ESPECIFIQUES+neteja+28122022.pdf/36521839-9164-4584-822d-b7507cfd3853"
 pagines: 4
 paraules: 1286

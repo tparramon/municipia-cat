@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43140"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314010007/2010/e862f335-e220-4316-90b5-4b75e303bdd6/2010-1.2.791-ACTA%20SESSI%d3%20EXTRAORDINARI%2016-12-10.pdf"
-data: "2016-12-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/4314010007/2010/e862f335-e220-4316-90b5-4b75e303bdd6/2010-1.2.791-ACTA%20SESSI%d3%20EXTRAORDINARI%2016-12-10.pdf"
 pagines: 8
 paraules: 3191

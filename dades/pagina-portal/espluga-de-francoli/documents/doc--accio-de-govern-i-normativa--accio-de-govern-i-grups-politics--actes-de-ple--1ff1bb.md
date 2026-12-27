@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2016/4d2b585e-b6fb-41ea-b9ea-3f43a78e0f74/Esborrany%20Acta%20del%20Ple%2014-2016%20de%2029-12-2016.pdf"
-data: "2016"
+data: "2016-12-29"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2016/4d2b585e-b6fb-41ea-b9ea-3f43a78e0f74/Esborrany%20Acta%20del%20Ple%2014-2016%20de%2029-12-2016.pdf"
 pagines: 15
 paraules: 6338

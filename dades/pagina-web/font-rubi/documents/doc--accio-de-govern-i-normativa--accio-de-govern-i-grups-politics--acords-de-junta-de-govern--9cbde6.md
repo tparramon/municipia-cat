@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 26 de novembre de 2013"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2013/2013-11-26.pdf"
-data: "2013"
+data: "2013-11-26"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2013/2013-11-26.pdf"
 pagines: 6
 paraules: 2467

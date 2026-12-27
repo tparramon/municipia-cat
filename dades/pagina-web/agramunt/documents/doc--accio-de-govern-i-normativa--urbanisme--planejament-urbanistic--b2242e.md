@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25003"
 titol: "Aprovació definitiva CTU"
 url: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/aprovacio-inicial-pla-de-millora-urbana-per-possibilitar-lincrement-de-lalcada-de-les-naus-expedient-1909-2024/aprovacio-definitiva-ctu_23-07-2025.pdf/view"
-data: "2024"
+data: "2025-07-23"
 pdf: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/aprovacio-inicial-pla-de-millora-urbana-per-possibilitar-lincrement-de-lalcada-de-les-naus-expedient-1909-2024/aprovacio-definitiva-ctu_23-07-2025.pdf/view"
 pagines: 5
 paraules: 662

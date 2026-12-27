@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2022/ecd7b701-314d-4506-9132-20d10a4167f5/9.%20ACTA%20DEL%20PLE%202022-0009%20[Acta%20sessi%f3%20ordin%e0ria%2026-09-2022].pdf"
-data: "2022"
+data: "2022-09-26"
 pdf: "https://media.seu-e.cat/acteca/803120002/2022/ecd7b701-314d-4506-9132-20d10a4167f5/9.%20ACTA%20DEL%20PLE%202022-0009%20[Acta%20sessi%f3%20ordin%e0ria%2026-09-2022].pdf"
 pagines: 27
 paraules: 11871

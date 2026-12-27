@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2011/7ab1da8a-ef4a-4d5a-8c59-4bb45ab2d148/ESBORRANY%20ACTA%20PLE%20EXTRAORDINARI%2020-06-11.doc"
-data: "2020-06-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/809960009/2011/7ab1da8a-ef4a-4d5a-8c59-4bb45ab2d148/ESBORRANY%20ACTA%20PLE%20EXTRAORDINARI%2020-06-11.doc"
 pagines: 1
 paraules: 10005

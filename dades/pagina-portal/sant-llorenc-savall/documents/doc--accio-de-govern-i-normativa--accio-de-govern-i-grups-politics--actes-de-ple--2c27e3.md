@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2023/3158270b-5de3-4cce-8e4f-65c622a89b17/ACTA%20PLE%20ORDINARI%2027-4-2023.pdf"
-data: "2023"
+data: "2023-04-27"
 pdf: "https://media.seu-e.cat/acteca/822330008/2023/3158270b-5de3-4cce-8e4f-65c622a89b17/ACTA%20PLE%20ORDINARI%2027-4-2023.pdf"
 pagines: 4
 paraules: 1609

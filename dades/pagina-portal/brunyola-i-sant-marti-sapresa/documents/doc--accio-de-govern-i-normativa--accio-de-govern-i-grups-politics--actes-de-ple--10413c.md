@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702800000/2019/fc8688b7-e5bd-4f07-b78d-ab93915c2d6d/ACTA_PLE_ORDINARI_27032019snom_.pdf"
-data: "2019"
+data: "2019-03-27"
 pdf: "https://media.seu-e.cat/acteca/1702800000/2019/fc8688b7-e5bd-4f07-b78d-ab93915c2d6d/ACTA_PLE_ORDINARI_27032019snom_.pdf"
 pagines: 80
 paraules: 28533

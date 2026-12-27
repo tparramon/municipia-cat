@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 129/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+129+CANVI+NOM+RAMADERIA+ALEJANDRA+MEYA+07102026.pdf/0fefc358-9e74-4804-a441-ac7a09912efa"
-data: "2026"
+data: "2026-10-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+129+CANVI+NOM+RAMADERIA+ALEJANDRA+MEYA+07102026.pdf/0fefc358-9e74-4804-a441-ac7a09912efa"
 pagines: 3
 paraules: 749

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08162"
 titol: "4t trimestre"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2025/03/CERT_PLE_DONAR-COMPTE-INFORME-INTERV.-PERIODE-MIG-PAGAMENT-A-PROVEIDORS-4RT-TRIM.24_13032025.pdf"
-data: "2025"
+data: "2025-03-13"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2025/03/CERT_PLE_DONAR-COMPTE-INFORME-INTERV.-PERIODE-MIG-PAGAMENT-A-PROVEIDORS-4RT-TRIM.24_13032025.pdf"
 pagines: 2
 paraules: 539

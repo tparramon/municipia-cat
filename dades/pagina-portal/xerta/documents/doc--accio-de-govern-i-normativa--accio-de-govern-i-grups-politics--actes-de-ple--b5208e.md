@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2011/4eeb2815-14b4-4825-b616-c859af816cd5/09.-%20ACTA%20PLE%20Extraordinari%20DISTRIBUCIO%2022-06-11.pdf"
-data: "2022-06-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2011/4eeb2815-14b4-4825-b616-c859af816cd5/09.-%20ACTA%20PLE%20Extraordinari%20DISTRIBUCIO%2022-06-11.pdf"
 pagines: 34
 paraules: 16459

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2022/d953924a-1d75-4b69-b0ad-503ab19063c6/03.%20Ple%2010-03-2022.pdf"
-data: "2022"
+data: "2022-03-10"
 pdf: "https://media.seu-e.cat/acteca/800760009/2022/d953924a-1d75-4b69-b0ad-503ab19063c6/03.%20Ple%2010-03-2022.pdf"
 pagines: 53
 paraules: 20099

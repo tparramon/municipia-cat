@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple de 15 de juliol de 2025 - Ordinari"
 url: "https://www.elpont.cat/media/repository/plens/2025/07_JULIOL/06-25_Convocatoria_ple_15-07-2025.pdf"
-data: "2025"
+data: "2025-07-15"
 pdf: "https://www.elpont.cat/media/repository/plens/2025/07_JULIOL/06-25_Convocatoria_ple_15-07-2025.pdf"
 pagines: 2
 paraules: 478

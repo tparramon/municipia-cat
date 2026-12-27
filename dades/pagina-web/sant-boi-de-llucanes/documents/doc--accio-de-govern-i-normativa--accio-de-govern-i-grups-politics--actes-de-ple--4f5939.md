@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Convocatòria del Ple ordinari del dia 15 de març de 2022"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_02/DEC_ALC_2022_24_ENDARRERIMENT_PLE_MARc_02032022.pdf"
-data: "2022"
+data: "2022-03-02"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_02/DEC_ALC_2022_24_ENDARRERIMENT_PLE_MARc_02032022.pdf"
 pagines: 1
 paraules: 244

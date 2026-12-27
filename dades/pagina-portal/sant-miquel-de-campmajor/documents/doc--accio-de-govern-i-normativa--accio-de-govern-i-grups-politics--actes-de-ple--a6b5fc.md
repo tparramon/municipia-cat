@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2019/259f05d1-f781-42c1-a26e-1aae46d642f6/ACTA%20PLE%2004-07-2019%20NUM%208-2019.pdf"
-data: "2019"
+data: "2019-07-04"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2019/259f05d1-f781-42c1-a26e-1aae46d642f6/ACTA%20PLE%2004-07-2019%20NUM%208-2019.pdf"
 pagines: 14
 paraules: 938

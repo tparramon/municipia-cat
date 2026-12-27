@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2013/1db060ca-8f8b-4424-bd19-ef69d1bd933d/C-ACTA%20ORDIN%c0RIA%2025-9-2013.doc"
-data: "2013"
+data: "2013-09-25"
 pdf: "https://media.seu-e.cat/acteca/822330008/2013/1db060ca-8f8b-4424-bd19-ef69d1bd933d/C-ACTA%20ORDIN%c0RIA%2025-9-2013.doc"
 pagines: 1
 paraules: 3519

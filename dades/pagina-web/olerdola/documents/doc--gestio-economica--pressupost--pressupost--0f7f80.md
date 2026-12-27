@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Modificació de pressupost 01/2021"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2021/modificacio-de-pressupost-01_2021-increment-capitol-1-ple-02022021.pdf/view"
-data: "2021"
+data: "2021-02-02"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2021/modificacio-de-pressupost-01_2021-increment-capitol-1-ple-02022021.pdf/view"
 pagines: 5
 paraules: 660

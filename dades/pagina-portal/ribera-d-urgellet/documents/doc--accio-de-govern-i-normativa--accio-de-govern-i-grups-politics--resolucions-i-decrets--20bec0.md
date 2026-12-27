@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 152/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+152+QUE+LEGALITZIN+27122021.pdf/eab4ddad-3734-4d3b-a2f6-6b1d2b6cddf1"
-data: "2021"
+data: "2021-12-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+152+QUE+LEGALITZIN+27122021.pdf/eab4ddad-3734-4d3b-a2f6-6b1d2b6cddf1"
 pagines: 2
 paraules: 769

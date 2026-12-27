@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302520002/2023/c0ad5b12-6399-47c7-beb7-3eadba080d0d/04_Sessio_num_006_2023_14062023_Fi_Mandat_sgn.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/4302520002/2023/c0ad5b12-6399-47c7-beb7-3eadba080d0d/04_Sessio_num_006_2023_14062023_Fi_Mandat_sgn.pdf"
 pagines: 2
 paraules: 507

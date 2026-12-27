@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2015/61f77f12-47ed-4518-b6e0-4759e2932eef/Acta%205%20%20Ple%2010-06-2015%20Aprovada.pdf"
-data: "2015"
+data: "2015-06-10"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2015/61f77f12-47ed-4518-b6e0-4759e2932eef/Acta%205%20%20Ple%2010-06-2015%20Aprovada.pdf"
 pagines: 1
 paraules: 401

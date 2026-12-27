@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 42/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+42+LLIC+OBRES+JULI+REQUENA+12042022.pdf/afc3202e-b3e6-4501-943e-b1463b387c5f"
-data: "2022"
+data: "2022-04-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+42+LLIC+OBRES+JULI+REQUENA+12042022.pdf/afc3202e-b3e6-4501-943e-b1463b387c5f"
 pagines: 2
 paraules: 570

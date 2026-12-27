@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17172"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717290004/2025/60dcd793-80bf-4320-b5ba-c9322c2af913/Acta_Ple_Ord_13-10-2025.pdf"
-data: "2025"
+data: "2025-10-13"
 pdf: "https://media.seu-e.cat/acteca/1717290004/2025/60dcd793-80bf-4320-b5ba-c9322c2af913/Acta_Ple_Ord_13-10-2025.pdf"
 pagines: 34
 paraules: 10905

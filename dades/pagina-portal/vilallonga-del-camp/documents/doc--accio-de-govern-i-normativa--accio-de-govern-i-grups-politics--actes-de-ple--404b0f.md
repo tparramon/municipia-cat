@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2016/492bf7a5-3dea-488a-86d7-08fb4ceaa976/ACTA%20SESSI%d3%20ORDIN%c0RIA%2031-3-2016.docx"
-data: "2016"
+data: "2016-03-31"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2016/492bf7a5-3dea-488a-86d7-08fb4ceaa976/ACTA%20SESSI%d3%20ORDIN%c0RIA%2031-3-2016.docx"
 pagines: 1
 paraules: 4827

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2011/78b42dfc-dfc4-4e3a-9deb-e431de71fcf6/Ple%20n%BA6%20ext.%208-06-2011%20%faltim%20legislatura%202007-2011.doc"
-data: "2011"
+data: "2011-06-08"
 pdf: "https://media.seu-e.cat/acteca/804250006/2011/78b42dfc-dfc4-4e3a-9deb-e431de71fcf6/Ple%20n%BA6%20ext.%208-06-2011%20%faltim%20legislatura%202007-2011.doc"
 pagines: 1
 paraules: 472

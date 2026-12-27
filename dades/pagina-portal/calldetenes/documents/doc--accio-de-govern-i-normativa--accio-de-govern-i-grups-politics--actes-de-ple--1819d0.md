@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2011/949b96dd-0540-4f0f-b3e5-c1223f912d24/11.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%207-11-2011.docx"
-data: "2011"
+data: "2011-11-07"
 pdf: "https://media.seu-e.cat/acteca/803700000/2011/949b96dd-0540-4f0f-b3e5-c1223f912d24/11.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%207-11-2011.docx"
 pagines: 1
 paraules: 1898

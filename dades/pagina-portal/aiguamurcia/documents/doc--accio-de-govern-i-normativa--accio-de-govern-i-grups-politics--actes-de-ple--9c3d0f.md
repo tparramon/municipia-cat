@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2022/c4fc892b-4e7a-4557-b03a-1dd66c5c1ca3/5%20ACTA%20SO%2012-12-2022.pdf"
-data: "2022"
+data: "2022-12-12"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2022/c4fc892b-4e7a-4557-b03a-1dd66c5c1ca3/5%20ACTA%20SO%2012-12-2022.pdf"
 pagines: 25
 paraules: 12468

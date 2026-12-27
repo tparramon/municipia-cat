@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "43904"
 titol: "4t trimestre 2020"
 url: "https://www.seu-e.cat/documents/28831/10539879/resum+ingressos+i+despeses+a+31-12-2020.pdf/372e600f-b6d8-435e-9be8-5a91db1a2933"
-data: "2020"
+data: "2020-12-31"
 pdf: "https://www.seu-e.cat/documents/28831/10539879/resum+ingressos+i+despeses+a+31-12-2020.pdf/372e600f-b6d8-435e-9be8-5a91db1a2933"
 pagines: 1
 paraules: 524

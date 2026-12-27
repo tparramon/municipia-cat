@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08195"
 titol: "Conveni funcionament EMAL 2026"
 url: "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Convenis/emal_2026/CONV_FUNCIONAMENT_EMAL_CURS_2025-26_ESMENAT_30062026_anonimitzat.pdf"
-data: "2026"
+data: "2026-06-30"
 pdf: "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Convenis/emal_2026/CONV_FUNCIONAMENT_EMAL_CURS_2025-26_ESMENAT_30062026_anonimitzat.pdf"
 pagines: 6
 paraules: 2523

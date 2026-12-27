@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715820002/2018/329025fd-5260-4938-8a79-8331729d6f44/Acta%20Sessi%f3%2004-05-18.pdf"
-data: "2004-05-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/1715820002/2018/329025fd-5260-4938-8a79-8331729d6f44/Acta%20Sessi%f3%2004-05-18.pdf"
 pagines: 16
 paraules: 5963

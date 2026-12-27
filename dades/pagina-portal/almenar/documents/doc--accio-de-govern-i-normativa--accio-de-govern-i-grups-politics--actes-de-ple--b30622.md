@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502150006/2018/0f6d7fe2-eb8d-47d9-bcd3-6e56a135ce2e/PLE%2014-11-2018.pdf"
-data: "2018"
+data: "2018-11-14"
 pdf: "https://media.seu-e.cat/acteca/2502150006/2018/0f6d7fe2-eb8d-47d9-bcd3-6e56a135ce2e/PLE%2014-11-2018.pdf"
 pagines: 7
 paraules: 1922

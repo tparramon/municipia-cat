@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2018/e28f3aa4-b52e-4642-8e4f-65c0a91f23bf/4.ACTA%2024-07-18%20ordinaria.pdf"
-data: "2024-07-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2018/e28f3aa4-b52e-4642-8e4f-65c0a91f23bf/4.ACTA%2024-07-18%20ordinaria.pdf"
 pagines: 11
 paraules: 3901

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810380001/2025/22d974a8-2ef8-44f8-a41d-68a19878d102/ACTA%20PLE%20ORD%2024042025.pdf"
-data: "2025"
+data: "2025-04-24"
 pdf: "https://media.seu-e.cat/acteca/810380001/2025/22d974a8-2ef8-44f8-a41d-68a19878d102/ACTA%20PLE%20ORD%2024042025.pdf"
 pagines: 45
 paraules: 20421

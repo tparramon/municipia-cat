@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705770005/2011/64feaac8-d014-4579-a40b-55fb736b2c9b/Comissi%f3%20Govern%202011-12-01-eacat.pdf"
-data: "2011"
+data: "2011-12-01"
 pdf: "https://media.seu-e.cat/acteca/1705770005/2011/64feaac8-d014-4579-a40b-55fb736b2c9b/Comissi%f3%20Govern%202011-12-01-eacat.pdf"
 pagines: 8
 paraules: 3337

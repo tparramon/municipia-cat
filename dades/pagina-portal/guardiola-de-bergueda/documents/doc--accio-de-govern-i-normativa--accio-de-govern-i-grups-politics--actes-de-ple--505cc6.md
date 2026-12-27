@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2021/554a128f-89b6-4c51-9bae-fc6fe66a6882/20210316_Acta_Acta%20ple_ACTA%20DEL%20PLE%202021-0001%20[ACTA%20PLE%20EXTRAORDINARI%20I%20URGENT%2020-01-2021].pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/809960009/2021/554a128f-89b6-4c51-9bae-fc6fe66a6882/20210316_Acta_Acta%20ple_ACTA%20DEL%20PLE%202021-0001%20[ACTA%20PLE%20EXTRAORDINARI%20I%20URGENT%2020-01-2021].pdf"
 pagines: 2
 paraules: 721

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2024/80095b4d-1652-4c95-b506-98f3fea26e97/3-ACTA_PLE_14-05-2024_Extraordinaria_mesa_eleccions_Europees_Signat.pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2024/80095b4d-1652-4c95-b506-98f3fea26e97/3-ACTA_PLE_14-05-2024_Extraordinaria_mesa_eleccions_Europees_Signat.pdf"
 pagines: 5
 paraules: 1655

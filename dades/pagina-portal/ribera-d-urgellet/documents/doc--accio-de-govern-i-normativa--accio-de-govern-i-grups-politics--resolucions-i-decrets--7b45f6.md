@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 146/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+146+LLIC+OBRES+PONSA+D%27ARFA+19122023.pdf/ff4ad318-aac8-47c5-8fb8-c4b82defce63"
-data: "2023"
+data: "2023-12-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+146+LLIC+OBRES+PONSA+D%27ARFA+19122023.pdf/ff4ad318-aac8-47c5-8fb8-c4b82defce63"
 pagines: 3
 paraules: 809

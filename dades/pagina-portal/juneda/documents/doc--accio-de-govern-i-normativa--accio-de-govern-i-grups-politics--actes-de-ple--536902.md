@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2026/dcde6217-dd93-49ab-a800-35acf654a19c/ACTA_PLE_2026-0003_sessio_ordinaria_18-6-2026.pdf"
-data: "2026"
+data: "2026-06-18"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2026/dcde6217-dd93-49ab-a800-35acf654a19c/ACTA_PLE_2026-0003_sessio_ordinaria_18-6-2026.pdf"
 pagines: 32
 paraules: 10758

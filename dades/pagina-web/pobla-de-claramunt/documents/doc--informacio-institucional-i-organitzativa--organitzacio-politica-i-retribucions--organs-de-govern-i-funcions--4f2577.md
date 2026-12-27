@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Edicte Ple extraordinari del 10 de febrer de 2021"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2021/01_09_002_228_2021_01_EDICTE_Ple_extraordinari_10-02-2021.pdf"
-data: "2021"
+data: "2021-02-10"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2021/01_09_002_228_2021_01_EDICTE_Ple_extraordinari_10-02-2021.pdf"
 pagines: 1
 paraules: 368

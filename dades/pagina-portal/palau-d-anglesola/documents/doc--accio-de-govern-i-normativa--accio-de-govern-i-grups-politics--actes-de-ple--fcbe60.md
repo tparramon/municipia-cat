@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2017/38afcd1f-e88f-4508-a4bc-7c6f8edb4c51/1.-%20Ple%20ordinari%2027-09-17.pdf"
-data: "2027-09-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2017/38afcd1f-e88f-4508-a4bc-7c6f8edb4c51/1.-%20Ple%20ordinari%2027-09-17.pdf"
 pagines: 23
 paraules: 8199

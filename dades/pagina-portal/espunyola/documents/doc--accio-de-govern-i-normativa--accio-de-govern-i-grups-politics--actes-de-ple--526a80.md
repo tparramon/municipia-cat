@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2025/7a94dea8-ffbc-46da-aa18-a847c0120d79/ACTA_PLE_2025_6_ORDINARI%2024%20DE%20NOVEMBRE_09122025.PDF"
-data: "2025"
+data: "2025-12-09"
 pdf: "https://media.seu-e.cat/acteca/807870005/2025/7a94dea8-ffbc-46da-aa18-a847c0120d79/ACTA_PLE_2025_6_ORDINARI%2024%20DE%20NOVEMBRE_09122025.PDF"
 pagines: 11
 paraules: 4181

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43121"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312120002/2015/7cb2928a-e77c-48fc-929c-509f9700ce73/ACTA%20%20SESSI%d3%20ORDINARIA%2023-12-15.pdf"
-data: "2023-12-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/4312120002/2015/7cb2928a-e77c-48fc-929c-509f9700ce73/ACTA%20%20SESSI%d3%20ORDINARIA%2023-12-15.pdf"
 pagines: 6
 paraules: 2325

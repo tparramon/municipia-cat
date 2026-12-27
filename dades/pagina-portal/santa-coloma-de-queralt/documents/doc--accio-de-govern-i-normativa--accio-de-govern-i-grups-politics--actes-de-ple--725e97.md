@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313970005/2010/d1a53cf4-27bb-4315-9c4e-c63d7b324ba3/PLE22%2016-12-2010.pdf"
-data: "2010"
+data: "2010-12-16"
 pdf: "https://media.seu-e.cat/acteca/4313970005/2010/d1a53cf4-27bb-4315-9c4e-c63d7b324ba3/PLE22%2016-12-2010.pdf"
 pagines: 6
 paraules: 1950

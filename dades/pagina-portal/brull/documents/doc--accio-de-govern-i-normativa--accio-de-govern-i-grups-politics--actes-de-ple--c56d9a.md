@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802660009/2013/d34807bb-b19a-4a9b-bbc4-9a0a4a1c4015/2.-%20PLE%204-2-2013.pdf"
-data: "2013"
+data: "2013-02-04"
 pdf: "https://media.seu-e.cat/acteca/802660009/2013/d34807bb-b19a-4a9b-bbc4-9a0a4a1c4015/2.-%20PLE%204-2-2013.pdf"
 pagines: 12
 paraules: 3079

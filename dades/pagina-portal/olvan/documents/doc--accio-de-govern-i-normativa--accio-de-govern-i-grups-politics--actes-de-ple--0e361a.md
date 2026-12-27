@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814450006/2018/6f70b21c-b824-4da8-86fd-003bde0e81f8/ACTA%20PLE%20ORDINARI%20%2027-03-2018%20anonimitzada.doc"
-data: "2018"
+data: "2018-03-27"
 pdf: "https://media.seu-e.cat/acteca/814450006/2018/6f70b21c-b824-4da8-86fd-003bde0e81f8/ACTA%20PLE%20ORDINARI%20%2027-03-2018%20anonimitzada.doc"
 pagines: 1
 paraules: 22247

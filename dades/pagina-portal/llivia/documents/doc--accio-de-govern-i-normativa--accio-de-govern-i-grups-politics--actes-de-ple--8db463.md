@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2016/435125e1-0c9e-4b6e-a9b5-e9c5af822d07/Acta%20sessi%f3%20extraordin%e0ria%20ple%203-2016%20de%2028-07-2016.pdf"
-data: "2016"
+data: "2016-07-28"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2016/435125e1-0c9e-4b6e-a9b5-e9c5af822d07/Acta%20sessi%f3%20extraordin%e0ria%20ple%203-2016%20de%2028-07-2016.pdf"
 pagines: 28
 paraules: 10058

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 85/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+85+LLIC+OBRES+DOLORS+PORTE+13072026+%281%29.pdf/0c06634d-a2a6-4d2c-89f1-936b1d0c61f6"
-data: "2026"
+data: "2026-07-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+85+LLIC+OBRES+DOLORS+PORTE+13072026+%281%29.pdf/0c06634d-a2a6-4d2c-89f1-936b1d0c61f6"
 pagines: 6
 paraules: 1870

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714470005/2011/92d27fb1-3eb7-47a8-ac0f-c7611b65d6bc/PO%2023-03-11.docx"
-data: "2023-03-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/1714470005/2011/92d27fb1-3eb7-47a8-ac0f-c7611b65d6bc/PO%2023-03-11.docx"
 pagines: 1
 paraules: 4198

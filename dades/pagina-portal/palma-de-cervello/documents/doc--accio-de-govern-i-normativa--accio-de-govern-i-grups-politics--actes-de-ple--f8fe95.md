@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890580001/2022/da138bfa-b0b3-4180-b47d-9ed979b2e319/ACTA%20PLE%20SESSI%d3%20ORDINARIA%20PLE%20N%daM.%206.%2004-11-2022.pdf"
-data: "2022"
+data: "2022-11-04"
 pdf: "https://media.seu-e.cat/acteca/890580001/2022/da138bfa-b0b3-4180-b47d-9ed979b2e319/ACTA%20PLE%20SESSI%d3%20ORDINARIA%20PLE%20N%daM.%206.%2004-11-2022.pdf"
 pagines: 31
 paraules: 2473

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43107"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310740003/2023/9a1a91fd-8eb7-4a20-82ca-b4eb9315f2e5/Ple%20extraordinari%20fi%20de%20mandat.%20Aprovaci%f3%20d%27actes.%2014062023.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/4310740003/2023/9a1a91fd-8eb7-4a20-82ca-b4eb9315f2e5/Ple%20extraordinari%20fi%20de%20mandat.%20Aprovaci%f3%20d%27actes.%2014062023.pdf"
 pagines: 2
 paraules: 292

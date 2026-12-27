@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 02. ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 22 DE FEBRER DE 2023"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2023/07/22-02-2023.pdf"
-data: "2023"
+data: "2023-02-22"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2023/07/22-02-2023.pdf"
 pagines: 28
 paraules: 6442

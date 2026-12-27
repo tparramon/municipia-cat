@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 28/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+28+DELEGACIO+CELEBRACIO+09032026.pdf/eec7ab30-4fa9-42c3-bff4-54ed3eef8939"
-data: "2026"
+data: "2026-03-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+28+DELEGACIO+CELEBRACIO+09032026.pdf/eec7ab30-4fa9-42c3-bff4-54ed3eef8939"
 pagines: 2
 paraules: 486

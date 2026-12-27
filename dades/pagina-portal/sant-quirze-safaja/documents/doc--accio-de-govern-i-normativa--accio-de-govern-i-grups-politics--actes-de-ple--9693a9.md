@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2016/5160c289-1ec4-4953-895b-6f4417c81431/ACTA%20PLE%20EXTRA%2028102016%20SIGN.pdf"
-data: "2016"
+data: "2016-10-28"
 pdf: "https://media.seu-e.cat/acteca/823970005/2016/5160c289-1ec4-4953-895b-6f4417c81431/ACTA%20PLE%20EXTRA%2028102016%20SIGN.pdf"
 pagines: 6
 paraules: 352

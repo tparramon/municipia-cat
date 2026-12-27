@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890580001/2017/fdf8d508-dd04-4eec-b395-a1f800f89703/acta%20de%20Ple%20n%fam.%2011%20de%2024-11-2017.pdf"
-data: "2017"
+data: "2017-11-24"
 pdf: "https://media.seu-e.cat/acteca/890580001/2017/fdf8d508-dd04-4eec-b395-a1f800f89703/acta%20de%20Ple%20n%fam.%2011%20de%2024-11-2017.pdf"
 pagines: 6
 paraules: 1524

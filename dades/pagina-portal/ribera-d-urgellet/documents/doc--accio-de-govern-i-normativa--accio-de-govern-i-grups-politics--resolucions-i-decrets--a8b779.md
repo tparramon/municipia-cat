@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 127/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+127+PAGAMENTS+OCTUBRE+04102021.pdf/d10e6778-2106-483c-a312-b79e8e981ae3"
-data: "2021"
+data: "2021-10-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+127+PAGAMENTS+OCTUBRE+04102021.pdf/d10e6778-2106-483c-a312-b79e8e981ae3"
 pagines: 1
 paraules: 214

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2014/a2495fc6-e7d3-4655-bf23-03e9b1e28253/2-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2026-03-2014.pdf"
-data: "2014"
+data: "2014-03-26"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2014/a2495fc6-e7d3-4655-bf23-03e9b1e28253/2-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2026-03-2014.pdf"
 pagines: 7
 paraules: 1760

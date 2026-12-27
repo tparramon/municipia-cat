@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817050006/2025/1e8ba9b8-4f1f-4468-bd52-1421d88a5ea2/ACTA%20EXTRAORDINARI%2013%20DE%2018122026.pdf"
-data: "2025"
+data: "2026-12-18"
 pdf: "https://media.seu-e.cat/acteca/817050006/2025/1e8ba9b8-4f1f-4468-bd52-1421d88a5ea2/ACTA%20EXTRAORDINARI%2013%20DE%2018122026.pdf"
 pagines: 3
 paraules: 1596

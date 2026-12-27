@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2014/c946c0f6-5609-4d3e-ac7a-c207a259afd9/01.-%20Acta%20Ple%20Ordinari%2004-02-14.pdf"
-data: "2004-02-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2014/c946c0f6-5609-4d3e-ac7a-c207a259afd9/01.-%20Acta%20Ple%20Ordinari%2004-02-14.pdf"
 pagines: 17
 paraules: 6661

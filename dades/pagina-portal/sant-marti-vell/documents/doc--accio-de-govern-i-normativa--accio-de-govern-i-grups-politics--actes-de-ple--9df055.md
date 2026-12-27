@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2012/0dec1334-c960-4081-9023-2341601c1ac0/ACTA%20DE%20PLE%2018-06-2012.pdf"
-data: "2012"
+data: "2012-06-18"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2012/0dec1334-c960-4081-9023-2341601c1ac0/ACTA%20DE%20PLE%2018-06-2012.pdf"
 pagines: 28
 paraules: 11404

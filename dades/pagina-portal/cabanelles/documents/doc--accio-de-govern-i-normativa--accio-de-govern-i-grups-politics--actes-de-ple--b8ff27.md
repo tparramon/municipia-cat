@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2024/409548a8-cc04-4a77-8e89-f7aa50201f91/ACTA_PLE%20ACTA%2021062024.pdf"
-data: "2024"
+data: "2024-06-21"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2024/409548a8-cc04-4a77-8e89-f7aa50201f91/ACTA_PLE%20ACTA%2021062024.pdf"
 pagines: 6
 paraules: 2381

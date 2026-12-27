@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2025/27abdf5e-281b-4ced-b3f6-baaf58452e23/ACTA%20PLE%20ORD%209%2019112025.pdf"
-data: "2025"
+data: "2025-11-19"
 pdf: "https://media.seu-e.cat/acteca/802530008/2025/27abdf5e-281b-4ced-b3f6-baaf58452e23/ACTA%20PLE%20ORD%209%2019112025.pdf"
 pagines: 40
 paraules: 15496

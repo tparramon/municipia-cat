@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2015/a9a362a9-0c24-440b-b0f3-6ae5689b8a60/acta%20Ple%202015-01-19.pdf"
-data: "2015"
+data: "2015-01-19"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2015/a9a362a9-0c24-440b-b0f3-6ae5689b8a60/acta%20Ple%202015-01-19.pdf"
 pagines: 64
 paraules: 24827

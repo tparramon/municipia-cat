@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2010/29691351-cf5e-4cae-b251-63097cc77db4/acta%20ple%2002-11-2010%20DELEACIO%20TERRITORIAL%20GOVERN.pdf"
-data: "2010"
+data: "2010-11-02"
 pdf: "https://media.seu-e.cat/acteca/814830008/2010/29691351-cf5e-4cae-b251-63097cc77db4/acta%20ple%2002-11-2010%20DELEACIO%20TERRITORIAL%20GOVERN.pdf"
 pagines: 87
 paraules: 38858

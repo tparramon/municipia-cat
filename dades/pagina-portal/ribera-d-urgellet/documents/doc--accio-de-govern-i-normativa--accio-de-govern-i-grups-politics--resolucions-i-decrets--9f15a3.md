@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 32/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+32+APROVACIO+INICIAL+03032023.pdf/9939509c-d98d-46af-b058-4e84d20354b6"
-data: "2023"
+data: "2023-03-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+32+APROVACIO+INICIAL+03032023.pdf/9939509c-d98d-46af-b058-4e84d20354b6"
 pagines: 1
 paraules: 348

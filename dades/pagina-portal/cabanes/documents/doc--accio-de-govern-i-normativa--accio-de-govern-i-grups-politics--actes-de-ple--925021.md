@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17030"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703070005/2018/fc77264f-4a0d-4c90-ad91-5d541001f7a1/ACTA%20PLE%20ORDINARI%2019042018.pdf"
-data: "2018"
+data: "2018-04-19"
 pdf: "https://media.seu-e.cat/acteca/1703070005/2018/fc77264f-4a0d-4c90-ad91-5d541001f7a1/ACTA%20PLE%20ORDINARI%2019042018.pdf"
 pagines: 27
 paraules: 6526

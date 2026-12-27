@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2022/e8d57340-ac12-4c8a-8804-4e3ac19f3347/ACTA%20PLE%20EXTRA%2023122022.pdf"
-data: "2022"
+data: "2022-12-23"
 pdf: "https://media.seu-e.cat/acteca/823970005/2022/e8d57340-ac12-4c8a-8804-4e3ac19f3347/ACTA%20PLE%20EXTRA%2023122022.pdf"
 pagines: 4
 paraules: 1815

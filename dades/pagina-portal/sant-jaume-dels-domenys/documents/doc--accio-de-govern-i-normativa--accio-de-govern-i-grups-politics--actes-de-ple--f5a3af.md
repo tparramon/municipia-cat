@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2026/60a6a3d2-a00e-4dbf-9cb3-a9f39c5f9337/ACTA%20PLE%20ORD.%2019-03-2026.pdf"
-data: "2026"
+data: "2026-03-19"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2026/60a6a3d2-a00e-4dbf-9cb3-a9f39c5f9337/ACTA%20PLE%20ORD.%2019-03-2026.pdf"
 pagines: 120
 paraules: 45236

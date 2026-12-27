@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2011/47c85ae2-07e2-4aba-85c7-020b833fd9fa/ACTA%205-%2005-07-11%20SESSI%d3%20ORGANITZACI%d3.doc"
-data: "2005-07-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2011/47c85ae2-07e2-4aba-85c7-020b833fd9fa/ACTA%205-%2005-07-11%20SESSI%d3%20ORGANITZACI%d3.doc"
 pagines: 1
 paraules: 9072

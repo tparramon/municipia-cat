@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 104/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+104+BASES+MONITOR+27072022.pdf/383a90a8-8713-4671-84e9-b922e4788164"
-data: "2022"
+data: "2022-07-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+104+BASES+MONITOR+27072022.pdf/383a90a8-8713-4671-84e9-b922e4788164"
 pagines: 5
 paraules: 1931

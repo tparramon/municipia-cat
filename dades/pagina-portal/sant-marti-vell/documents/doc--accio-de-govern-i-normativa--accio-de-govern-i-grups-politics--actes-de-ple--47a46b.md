@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2012/11965293-db01-4d3d-a491-6f7ab8424a29/ACTA%20PLE%2019-03-2012[1].pdf"
-data: "2012"
+data: "2012-03-19"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2012/11965293-db01-4d3d-a491-6f7ab8424a29/ACTA%20PLE%2019-03-2012[1].pdf"
 pagines: 38
 paraules: 14719

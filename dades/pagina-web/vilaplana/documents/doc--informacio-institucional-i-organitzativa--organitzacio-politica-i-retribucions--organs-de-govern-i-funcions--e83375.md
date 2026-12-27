@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[02.04.2014] Acta Ple Extraordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2014/1bb98606-3397-4d57-a446-3d1aa0b1d2fd/3.-%202-04-2014%20Extraordin%e0ria.pdf"
-data: "2014"
+data: "2014-04-02"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2014/1bb98606-3397-4d57-a446-3d1aa0b1d2fd/3.-%202-04-2014%20Extraordin%e0ria.pdf"
 pagines: 6
 paraules: 1950

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707670005/2015/73f75392-7ae0-45cd-a763-73e3714aeca2/Acta%20Ple%2023-12-2015.pdf"
-data: "2015"
+data: "2015-12-23"
 pdf: "https://media.seu-e.cat/acteca/1707670005/2015/73f75392-7ae0-45cd-a763-73e3714aeca2/Acta%20Ple%2023-12-2015.pdf"
 pagines: 3
 paraules: 1132

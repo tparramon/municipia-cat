@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2015/6bbe1b15-5573-436b-979a-3c8ec9e381a4/Acta%201%20Ple%2029012015.pdf"
-data: "2015"
+data: "2015-01-29"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2015/6bbe1b15-5573-436b-979a-3c8ec9e381a4/Acta%201%20Ple%2029012015.pdf"
 pagines: 10
 paraules: 4898

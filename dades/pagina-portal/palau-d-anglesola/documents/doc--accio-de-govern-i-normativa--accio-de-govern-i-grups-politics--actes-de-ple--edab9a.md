@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2018/b78394f5-3193-4761-9b24-a19610a017de/Acta%20Ple%20ordinari%2027-12-2018.pdf"
-data: "2018"
+data: "2018-12-27"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2018/b78394f5-3193-4761-9b24-a19610a017de/Acta%20Ple%20ordinari%2027-12-2018.pdf"
 pagines: 40
 paraules: 11632

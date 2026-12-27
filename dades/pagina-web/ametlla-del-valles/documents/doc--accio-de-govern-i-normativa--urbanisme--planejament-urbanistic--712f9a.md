@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08005"
 titol: "Projecte de reparcel·lació del Pla Parcial número 7, Sector Sant Jordi, del terme municipal de l’Ametlla del Vallès aprovat definitivament el 4 de novembre de 2026"
 url: "https://www.ametlla.cat/media/repository/documents/2026/territori/anonimitzat_PROJECTE_REPARC_PP7_AP_DEFINITIVA_04-11-2026.Signat__1_.pdf"
-data: "2026"
+data: "2026-11-04"
 pdf: "https://www.ametlla.cat/media/repository/documents/2026/territori/anonimitzat_PROJECTE_REPARC_PP7_AP_DEFINITIVA_04-11-2026.Signat__1_.pdf"
 pagines: 55
 paraules: 21414

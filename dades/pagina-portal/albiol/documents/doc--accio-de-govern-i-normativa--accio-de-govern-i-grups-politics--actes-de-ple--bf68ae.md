@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2023/c3d79174-36f9-4641-b668-62218d0a2952/4-ple%20de%2017-6-2023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2023/c3d79174-36f9-4641-b668-62218d0a2952/4-ple%20de%2017-6-2023.pdf"
 pagines: 19
 paraules: 6993

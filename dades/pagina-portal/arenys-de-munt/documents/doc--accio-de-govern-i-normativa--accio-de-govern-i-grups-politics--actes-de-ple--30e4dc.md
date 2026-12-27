@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2023/12d9e6c7-65dc-4a7b-b680-a2c716ab8d5e/03%20Ple%2009-03-2023.pdf"
-data: "2023"
+data: "2023-03-09"
 pdf: "https://media.seu-e.cat/acteca/800760009/2023/12d9e6c7-65dc-4a7b-b680-a2c716ab8d5e/03%20Ple%2009-03-2023.pdf"
 pagines: 46
 paraules: 19155

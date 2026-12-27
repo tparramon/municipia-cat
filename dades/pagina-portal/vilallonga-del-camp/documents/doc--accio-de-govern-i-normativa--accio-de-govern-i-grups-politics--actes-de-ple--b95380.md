@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2016/e9b196aa-3952-4aae-8183-6c994952423d/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2028-6-2016.docx"
-data: "2016"
+data: "2016-06-28"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2016/e9b196aa-3952-4aae-8183-6c994952423d/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2028-6-2016.docx"
 pagines: 1
 paraules: 4367

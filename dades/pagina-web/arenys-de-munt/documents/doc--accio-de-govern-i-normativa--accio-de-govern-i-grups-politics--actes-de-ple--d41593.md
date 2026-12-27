@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "Ordre del dia"
 url: "https://www.arenysdemunt.cat/media/repository/anys/2023/secretaria/Cartell_Ple_extraordinari_30-11-2023.pdf"
-data: "2023"
+data: "2023-11-30"
 pdf: "https://www.arenysdemunt.cat/media/repository/anys/2023/secretaria/Cartell_Ple_extraordinari_30-11-2023.pdf"
 pagines: 1
 paraules: 150

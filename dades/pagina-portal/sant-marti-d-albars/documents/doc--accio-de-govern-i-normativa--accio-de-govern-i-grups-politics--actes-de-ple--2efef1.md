@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822510007/2019/d1e521f1-d386-4adc-bc21-a6d30a178846/ACTA_PLE%20ORDINARI%201-2019%2031012019%2007022019.pdf"
-data: "2019"
+data: "2019-01-31"
 pdf: "https://media.seu-e.cat/acteca/822510007/2019/d1e521f1-d386-4adc-bc21-a6d30a178846/ACTA_PLE%20ORDINARI%201-2019%2031012019%2007022019.pdf"
 pagines: 7
 paraules: 457

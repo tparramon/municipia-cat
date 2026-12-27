@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 34/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+34+SOCIETAT+CA%C3%87ADORS+RIBERA+28022024.pdf/e8e5622b-c699-4937-94b8-3af3b00bbf2c"
-data: "2024"
+data: "2024-02-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+34+SOCIETAT+CA%C3%87ADORS+RIBERA+28022024.pdf/e8e5622b-c699-4937-94b8-3af3b00bbf2c"
 pagines: 2
 paraules: 348

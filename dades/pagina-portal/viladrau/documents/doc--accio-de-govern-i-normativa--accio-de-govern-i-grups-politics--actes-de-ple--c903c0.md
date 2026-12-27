@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2022/df1f9817-a80c-4b6a-bfde-fdf7f586bda1/ACTA_PLE%20PO17012022.pdf"
-data: "2022"
+data: "2022-01-17"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2022/df1f9817-a80c-4b6a-bfde-fdf7f586bda1/ACTA_PLE%20PO17012022.pdf"
 pagines: 57
 paraules: 23398

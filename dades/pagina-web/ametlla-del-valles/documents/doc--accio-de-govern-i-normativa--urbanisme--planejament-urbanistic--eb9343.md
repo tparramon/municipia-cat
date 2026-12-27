@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08005"
 titol: "Projecte de millora del camí de Can Jaumira"
 url: "https://www.ametlla.cat/media/repository/documents/2025/Projecte_de_Millora_del_Cami_de_Can_Jaumira_aprovat_inicialment_PLE_28-04-2025_AP.pdf"
-data: "2025"
+data: "2025-04-28"
 pdf: "https://www.ametlla.cat/media/repository/documents/2025/Projecte_de_Millora_del_Cami_de_Can_Jaumira_aprovat_inicialment_PLE_28-04-2025_AP.pdf"
 pagines: 43
 paraules: 5513

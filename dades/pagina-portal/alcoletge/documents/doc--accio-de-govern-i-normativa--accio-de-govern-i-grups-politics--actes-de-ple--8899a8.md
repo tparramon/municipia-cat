@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501220002/2011/5d34c5b9-db79-4d35-ada8-dfabe289b5e3/acta%20sessi%f3%20ple%2025102011.%20exturgbin.pdf"
-data: "2011"
+data: "2011-10-25"
 pdf: "https://media.seu-e.cat/acteca/2501220002/2011/5d34c5b9-db79-4d35-ada8-dfabe289b5e3/acta%20sessi%f3%20ple%2025102011.%20exturgbin.pdf"
 pagines: 5
 paraules: 2020

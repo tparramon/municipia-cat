@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43121"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312120002/2011/7906f676-cceb-4945-871d-764d15299e61/ACTA%20%20PLE%20DE%20CONSTITUCI%d3%2011-06-2011.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/4312120002/2011/7906f676-cceb-4945-871d-764d15299e61/ACTA%20%20PLE%20DE%20CONSTITUCI%d3%2011-06-2011.pdf"
 pagines: 5
 paraules: 1590

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni CIP-CRIP"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_DEF-ConveniCIP_CRIP_HostaletsPierola_23022024.pdf"
-data: "2024"
+data: "2024-02-23"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_DEF-ConveniCIP_CRIP_HostaletsPierola_23022024.pdf"
 pagines: 6
 paraules: 2152

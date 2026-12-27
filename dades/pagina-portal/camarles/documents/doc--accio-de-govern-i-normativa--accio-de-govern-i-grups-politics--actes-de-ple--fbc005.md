@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390390004/2021/298d8226-0d10-4e56-8958-018eda224265/8-Ple%2007-07-2021.pdf"
-data: "2021"
+data: "2021-07-07"
 pdf: "https://media.seu-e.cat/acteca/4390390004/2021/298d8226-0d10-4e56-8958-018eda224265/8-Ple%2007-07-2021.pdf"
 pagines: 3
 paraules: 779

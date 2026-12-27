@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2025/decbe31d-a787-4282-b7be-f246a17d97cb/ACTA_PLE_2025_5_EXTRAORDINARI%20JULIOL_03092025.PDF"
-data: "2025"
+data: "2025-09-03"
 pdf: "https://media.seu-e.cat/acteca/824600000/2025/decbe31d-a787-4282-b7be-f246a17d97cb/ACTA_PLE_2025_5_EXTRAORDINARI%20JULIOL_03092025.PDF"
 pagines: 5
 paraules: 1552

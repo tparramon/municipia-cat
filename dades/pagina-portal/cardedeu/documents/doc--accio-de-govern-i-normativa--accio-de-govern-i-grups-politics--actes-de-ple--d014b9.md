@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2019/a6a1778e-d60a-4104-a228-137ee8d96fd0/07-Acta%20n%BA%207%20-%20Ple%2003-07-2019%20extraordinari.pdf"
-data: "2019"
+data: "2019-07-03"
 pdf: "https://media.seu-e.cat/acteca/804620002/2019/a6a1778e-d60a-4104-a228-137ee8d96fd0/07-Acta%20n%BA%207%20-%20Ple%2003-07-2019%20extraordinari.pdf"
 pagines: 29
 paraules: 11390

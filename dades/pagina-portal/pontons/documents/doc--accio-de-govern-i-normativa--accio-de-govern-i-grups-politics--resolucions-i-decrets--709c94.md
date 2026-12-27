@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08168"
 titol: "relació de decrets Alcaldia del nº 20/2022 al nº 32/2022"
 url: "https://seu-e.cat/documents/2942637/0/relaci%C3%B3+decrets+ple+29-06-2022.pdf/447cf7ba-a23a-420e-87fc-1a55db949cc3"
-data: "2022"
+data: "2022-06-29"
 pdf: "https://seu-e.cat/documents/2942637/0/relaci%C3%B3+decrets+ple+29-06-2022.pdf/447cf7ba-a23a-420e-87fc-1a55db949cc3"
 pagines: 1
 paraules: 172

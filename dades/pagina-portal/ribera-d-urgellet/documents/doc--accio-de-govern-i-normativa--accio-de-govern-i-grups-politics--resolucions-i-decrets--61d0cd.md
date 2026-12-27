@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 124/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+124+ECOGES+1A+OCUPA+LLOC+14B+05102026.pdf/0d051f0a-ce37-46b2-b5b5-fdae2f9f5d23"
-data: "2026"
+data: "2026-10-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+124+ECOGES+1A+OCUPA+LLOC+14B+05102026.pdf/0d051f0a-ce37-46b2-b5b5-fdae2f9f5d23"
 pagines: 5
 paraules: 1164

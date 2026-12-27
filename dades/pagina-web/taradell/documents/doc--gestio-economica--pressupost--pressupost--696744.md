@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08278"
 titol: "Informe d'avaluació del compliment de l'objectiu d'estabilitat de la liquidació del pressupost 2021"
 url: "https://www.taradell.cat/documents/informe-davaluacio-del-compliment-de-lobjectiu-destabilitat-de-la-liquidacio-del-pressupost-2021-13122022-162026.pdf"
-data: "2021"
+data: "2022-12-13"
 pdf: "https://www.taradell.cat/documents/informe-davaluacio-del-compliment-de-lobjectiu-destabilitat-de-la-liquidacio-del-pressupost-2021-13122022-162026.pdf"
 pagines: 5
 paraules: 1465

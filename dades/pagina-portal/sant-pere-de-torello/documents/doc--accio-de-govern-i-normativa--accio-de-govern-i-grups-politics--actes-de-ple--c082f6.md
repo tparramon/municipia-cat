@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2022/8862158a-b4e8-48e2-84f4-4b69e27300ae/acta%20ple%2031012022.pdf"
-data: "2022"
+data: "2022-01-31"
 pdf: "https://media.seu-e.cat/acteca/823310007/2022/8862158a-b4e8-48e2-84f4-4b69e27300ae/acta%20ple%2031012022.pdf"
 pagines: 13
 paraules: 6231

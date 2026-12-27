@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2024/729161ef-4632-482c-8f65-613bdabf785b/ACTA%20PLE%20PO08072024%20-%204%20-.pdf"
-data: "2024"
+data: "2024-07-08"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2024/729161ef-4632-482c-8f65-613bdabf785b/ACTA%20PLE%20PO08072024%20-%204%20-.pdf"
 pagines: 33
 paraules: 14098

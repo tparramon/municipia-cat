@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2016/ac4ba5cc-9a26-4afb-a2af-939b50b70c20/Ple%2023-05-2016.doc"
-data: "2016"
+data: "2016-05-23"
 pdf: "https://media.seu-e.cat/acteca/806920002/2016/ac4ba5cc-9a26-4afb-a2af-939b50b70c20/Ple%2023-05-2016.doc"
 pagines: 1
 paraules: 14521

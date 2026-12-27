@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "Acta Ple extraordinari"
 url: "https://www.savall.cat/media/repository/documents_oficials/JGL_I_PLENS_2022-2026/PLE_EXTRAORDINARI_14-12-2023.pdf"
-data: "2026"
+data: "2023-12-14"
 pdf: "https://www.savall.cat/media/repository/documents_oficials/JGL_I_PLENS_2022-2026/PLE_EXTRAORDINARI_14-12-2023.pdf"
 pagines: 5
 paraules: 2018

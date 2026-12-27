@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2018/b90d4f94-97d8-4c33-902b-68031d694e32/notif%20acta%20ple%2031-05-2018%20-%20copia.doc"
-data: "2018"
+data: "2018-05-31"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2018/b90d4f94-97d8-4c33-902b-68031d694e32/notif%20acta%20ple%2031-05-2018%20-%20copia.doc"
 pagines: 1
 paraules: 7643

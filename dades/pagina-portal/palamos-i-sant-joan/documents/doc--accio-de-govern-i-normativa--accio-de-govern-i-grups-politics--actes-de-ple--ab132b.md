@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17118"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711810007/2017/e3d3d20a-e5f8-4dc0-b606-d857c862c5cb/Acta%20Ple%2009-05-2017_S.pdf"
-data: "2017"
+data: "2017-05-09"
 pdf: "https://media.seu-e.cat/acteca/1711810007/2017/e3d3d20a-e5f8-4dc0-b606-d857c862c5cb/Acta%20Ple%2009-05-2017_S.pdf"
 pagines: 16
 paraules: 4895

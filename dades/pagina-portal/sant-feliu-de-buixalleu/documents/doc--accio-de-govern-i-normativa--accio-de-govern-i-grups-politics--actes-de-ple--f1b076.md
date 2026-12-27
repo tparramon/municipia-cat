@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17159"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715950006/2026/0fa96a4c-250f-412f-b2c6-98d7cf95be6e/Acta_ple_municipal_4_29062026.pdf"
-data: "2026"
+data: "2026-06-29"
 pdf: "https://media.seu-e.cat/acteca/1715950006/2026/0fa96a4c-250f-412f-b2c6-98d7cf95be6e/Acta_ple_municipal_4_29062026.pdf"
 pagines: 77
 paraules: 33462

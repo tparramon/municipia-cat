@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2021/4785067f-7439-4d59-ad0f-0a0a9fe4c654/ACTA%20PLE%20ORDINARI%2008-02-21.pdf"
-data: "2008-02-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2021/4785067f-7439-4d59-ad0f-0a0a9fe4c654/ACTA%20PLE%20ORDINARI%2008-02-21.pdf"
 pagines: 108
 paraules: 39504

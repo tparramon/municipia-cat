@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 05. ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 27 DE MAIG DE 2020"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/5.-Sessio-2020-05-27-Ordinaria-de-Ple-Municipal-del-27-de-maig-de-2020.pdf"
-data: "2020"
+data: "2020-05-27"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/5.-Sessio-2020-05-27-Ordinaria-de-Ple-Municipal-del-27-de-maig-de-2020.pdf"
 pagines: 22
 paraules: 734

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 143/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+143+DESESTIMANT+RECLAMACIO+RAMONA+BACH+29102026.pdf/b472bac0-bc5e-49ce-a60b-5e070af79caa"
-data: "2026"
+data: "2026-10-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+143+DESESTIMANT+RECLAMACIO+RAMONA+BACH+29102026.pdf/b472bac0-bc5e-49ce-a60b-5e070af79caa"
 pagines: 3
 paraules: 1018

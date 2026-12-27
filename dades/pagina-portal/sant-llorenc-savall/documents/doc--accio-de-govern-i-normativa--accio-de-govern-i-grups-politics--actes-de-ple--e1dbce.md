@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2015/5db3ccc9-12f3-4243-aa13-440e86e1594e/ACTA%20sessi%f3%20Constituci%f3%20Ple%20del%2013-6-2015..doc"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/822330008/2015/5db3ccc9-12f3-4243-aa13-440e86e1594e/ACTA%20sessi%f3%20Constituci%f3%20Ple%20del%2013-6-2015..doc"
 pagines: 1
 paraules: 2553

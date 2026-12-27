@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2014/27fa8306-e900-453c-a04c-abbdb3f434d9/Acta%20PO%2017-04-2014.pdf"
-data: "2014"
+data: "2014-04-17"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2014/27fa8306-e900-453c-a04c-abbdb3f434d9/Acta%20PO%2017-04-2014.pdf"
 pagines: 47
 paraules: 16486

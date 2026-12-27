@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2018/a5411c89-0847-417d-827e-4a34bea6fc23/ACTA%20PLE%20418%20DE%20DATA%2030072018.pdf"
-data: "2018"
+data: "2018-07-30"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2018/a5411c89-0847-417d-827e-4a34bea6fc23/ACTA%20PLE%20418%20DE%20DATA%2030072018.pdf"
 pagines: 12
 paraules: 4924

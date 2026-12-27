@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2022/31b827b6-712b-47c3-9e56-765c47821de8/ACTA%20PLE%20EXTRAORDINARI%2025112022%20SAS.pdf"
-data: "2022"
+data: "2022-11-25"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2022/31b827b6-712b-47c3-9e56-765c47821de8/ACTA%20PLE%20EXTRAORDINARI%2025112022%20SAS.pdf"
 pagines: 30
 paraules: 8071

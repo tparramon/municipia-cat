@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 74/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+74+LLIC+OBRES+TEIX+13062023.pdf/785242ed-3d01-4968-965c-845a183d9f0c"
-data: "2023"
+data: "2023-06-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+74+LLIC+OBRES+TEIX+13062023.pdf/785242ed-3d01-4968-965c-845a183d9f0c"
 pagines: 2
 paraules: 620

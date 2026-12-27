@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 36/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+36+LLIC+OBRES+CTTI+04042022.pdf/c233909a-5b56-472c-95d4-132662f9c974"
-data: "2022"
+data: "2022-04-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+36+LLIC+OBRES+CTTI+04042022.pdf/c233909a-5b56-472c-95d4-132662f9c974"
 pagines: 2
 paraules: 626

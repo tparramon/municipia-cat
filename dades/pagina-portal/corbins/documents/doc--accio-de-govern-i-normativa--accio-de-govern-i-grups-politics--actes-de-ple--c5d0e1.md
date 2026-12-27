@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507880001/2023/6d148df8-ceae-4c83-8543-a5160e813ac9/ACTA%20SS%20PLE%20EXTRAORDINARI%2028%20SETEMBRE%2003112023.pdf"
-data: "2023"
+data: "2023-11-03"
 pdf: "https://media.seu-e.cat/acteca/2507880001/2023/6d148df8-ceae-4c83-8543-a5160e813ac9/ACTA%20SS%20PLE%20EXTRAORDINARI%2028%20SETEMBRE%2003112023.pdf"
 pagines: 17
 paraules: 7731

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2020/132f919e-40d0-4e36-85c8-b769bcedbccb/PLE%20EXTRAORDINARI%2024012020.pdf"
-data: "2020"
+data: "2020-01-24"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2020/132f919e-40d0-4e36-85c8-b769bcedbccb/PLE%20EXTRAORDINARI%2024012020.pdf"
 pagines: 11
 paraules: 4718

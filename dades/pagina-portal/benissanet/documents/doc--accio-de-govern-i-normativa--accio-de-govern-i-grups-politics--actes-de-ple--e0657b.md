@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302650006/2020/b142727c-9157-411c-91fd-7ef722aedec4/PLE%20ORDINARI%2027112020.pdf"
-data: "2020"
+data: "2020-11-27"
 pdf: "https://media.seu-e.cat/acteca/4302650006/2020/b142727c-9157-411c-91fd-7ef722aedec4/PLE%20ORDINARI%2027112020.pdf"
 pagines: 10
 paraules: 3476

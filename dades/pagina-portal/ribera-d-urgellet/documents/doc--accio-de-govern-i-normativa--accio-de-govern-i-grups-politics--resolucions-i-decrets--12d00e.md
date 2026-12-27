@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 29/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+29+LLIC+OBRES+MERITXELL+BARO+09032026.pdf/734ce7fb-96cd-431e-9bbc-1bc0720b8e9c"
-data: "2026"
+data: "2026-03-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+29+LLIC+OBRES+MERITXELL+BARO+09032026.pdf/734ce7fb-96cd-431e-9bbc-1bc0720b8e9c"
 pagines: 6
 paraules: 1728

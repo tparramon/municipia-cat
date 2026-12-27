@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2013/e60e76d5-1073-48ee-b00d-dac96d188990/Acta%20num.%205%20Ple%20ordinari%2025-07-13.pdf"
-data: "2025-07-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/810690004/2013/e60e76d5-1073-48ee-b00d-dac96d188990/Acta%20num.%205%20Ple%20ordinari%2025-07-13.pdf"
 pagines: 55
 paraules: 29453

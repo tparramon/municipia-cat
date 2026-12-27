@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17195"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719590004/2022/3f5c273e-b5c6-4e97-8898-dcc993d49906/ACTA%20JUNTA%20GOVERN%2027-09-2022.pdf"
-data: "2022"
+data: "2022-09-27"
 pdf: "https://media.seu-e.cat/acteca/1719590004/2022/3f5c273e-b5c6-4e97-8898-dcc993d49906/ACTA%20JUNTA%20GOVERN%2027-09-2022.pdf"
 pagines: 13
 paraules: 6189

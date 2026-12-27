@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2022/f56855a7-b138-4033-a009-0825bf9ed3ec/20220718%20ACTA%20PLE%2013-7-2022%20SDP%20signada.pdf"
-data: "2022"
+data: "2022-07-13"
 pdf: "https://media.seu-e.cat/acteca/821350006/2022/f56855a7-b138-4033-a009-0825bf9ed3ec/20220718%20ACTA%20PLE%2013-7-2022%20SDP%20signada.pdf"
 pagines: 24
 paraules: 10034

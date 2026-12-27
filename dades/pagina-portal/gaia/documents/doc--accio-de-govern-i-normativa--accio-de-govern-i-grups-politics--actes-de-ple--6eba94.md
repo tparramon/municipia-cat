@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809020002/2017/72636bca-d2c7-4b97-9068-8191ccd06f55/Acta%20sessi%f3%20extraordinaria%20urgent%2024102017.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/809020002/2017/72636bca-d2c7-4b97-9068-8191ccd06f55/Acta%20sessi%f3%20extraordinaria%20urgent%2024102017.pdf"
 pagines: 7
 paraules: 2666

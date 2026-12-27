@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08162"
 titol: "1r trimestre"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/02/CERT_PLE_DONAR-COMPTE-INFORME-INTERVENCIO-COMPLIMENT-OBLIGACIONS-TRIMESTRALS-MEH-1ER.T.2023_04052023.pdf"
-data: "2024"
+data: "2023-05-04"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/02/CERT_PLE_DONAR-COMPTE-INFORME-INTERVENCIO-COMPLIMENT-OBLIGACIONS-TRIMESTRALS-MEH-1ER.T.2023_04052023.pdf"
 pagines: 2
 paraules: 478

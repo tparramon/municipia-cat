@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2021/a5950476-a017-46d8-9c51-28dc6e42f560/Acta%2010%20Ple%2021-10-2021.pdf"
-data: "2021"
+data: "2021-10-21"
 pdf: "https://media.seu-e.cat/acteca/827850006/2021/a5950476-a017-46d8-9c51-28dc6e42f560/Acta%2010%20Ple%2021-10-2021.pdf"
 pagines: 103
 paraules: 41506

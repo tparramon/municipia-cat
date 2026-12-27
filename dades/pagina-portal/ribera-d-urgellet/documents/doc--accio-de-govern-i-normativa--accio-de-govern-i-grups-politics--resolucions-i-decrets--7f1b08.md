@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 26/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+26+ADJUDICACI%C3%93+16032022.pdf/d77f21d8-ac20-44ba-8d78-eafe2454473e"
-data: "2022"
+data: "2022-03-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+26+ADJUDICACI%C3%93+16032022.pdf/d77f21d8-ac20-44ba-8d78-eafe2454473e"
 pagines: 2
 paraules: 330

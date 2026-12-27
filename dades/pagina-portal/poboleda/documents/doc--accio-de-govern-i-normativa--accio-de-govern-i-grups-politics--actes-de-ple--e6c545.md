@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2026/ef89cce7-9b4a-4a3e-8d2a-381fee1dec1a/Acta%2019052026%20extraordinari%20urgent.pdf"
-data: "2026"
+data: "2026-05-19"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2026/ef89cce7-9b4a-4a3e-8d2a-381fee1dec1a/Acta%2019052026%20extraordinari%20urgent.pdf"
 pagines: 3
 paraules: 1013

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25911"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591180001/2016/059f62fe-4d77-469f-aaa4-38f7afa83af7/acta%2027-06-2016.doc"
-data: "2016"
+data: "2016-06-27"
 pdf: "https://media.seu-e.cat/acteca/2591180001/2016/059f62fe-4d77-469f-aaa4-38f7afa83af7/acta%2027-06-2016.doc"
 pagines: 1
 paraules: 1245

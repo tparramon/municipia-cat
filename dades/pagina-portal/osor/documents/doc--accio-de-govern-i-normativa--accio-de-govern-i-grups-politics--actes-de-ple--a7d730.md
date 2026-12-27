@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2022/d5249d00-84f0-402d-871e-db290fcd579a/Acta%2004-2022%2028-03-2022.pdf"
-data: "2022"
+data: "2022-03-28"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2022/d5249d00-84f0-402d-871e-db290fcd579a/Acta%2004-2022%2028-03-2022.pdf"
 pagines: 66
 paraules: 23384

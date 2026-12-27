@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Acta Ple extraordinari del 10 de febrer de 2021"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2021/01_09_002_228_2021_03_ACTA_PLE_EXTRAORDINARI_10-02-2021_ad.pdf"
-data: "2021"
+data: "2021-02-10"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2021/01_09_002_228_2021_03_ACTA_PLE_EXTRAORDINARI_10-02-2021_ad.pdf"
 pagines: 10
 paraules: 3259

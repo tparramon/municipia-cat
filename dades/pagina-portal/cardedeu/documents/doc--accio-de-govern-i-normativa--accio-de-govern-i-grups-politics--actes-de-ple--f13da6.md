@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2023/d27b20ae-4d8f-4f16-a46d-d95c3fc254d3/12-%20Acta%20n%BA%2012%20-%20Ple%2014-11-2023%20extraordinari.pdf"
-data: "2023"
+data: "2023-11-14"
 pdf: "https://media.seu-e.cat/acteca/804620002/2023/d27b20ae-4d8f-4f16-a46d-d95c3fc254d3/12-%20Acta%20n%BA%2012%20-%20Ple%2014-11-2023%20extraordinari.pdf"
 pagines: 30
 paraules: 9275

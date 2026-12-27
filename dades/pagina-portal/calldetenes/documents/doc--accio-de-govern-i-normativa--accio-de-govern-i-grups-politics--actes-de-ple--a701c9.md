@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2018/63b99545-f668-40da-82b4-976449974137/Acta%20sesi%f3n%20pleno%20ordin%e0rio%202-7-2018.pdf"
-data: "2018"
+data: "2018-07-02"
 pdf: "https://media.seu-e.cat/acteca/803700000/2018/63b99545-f668-40da-82b4-976449974137/Acta%20sesi%f3n%20pleno%20ordin%e0rio%202-7-2018.pdf"
 pagines: 12
 paraules: 714

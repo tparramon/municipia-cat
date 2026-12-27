@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2011/c9d218f3-298a-4d12-b4be-a561053f057d/ACTA%20sessio%20Ex.%2011-7-2011.doc"
-data: "2011"
+data: "2011-07-11"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2011/c9d218f3-298a-4d12-b4be-a561053f057d/ACTA%20sessio%20Ex.%2011-7-2011.doc"
 pagines: 1
 paraules: 944

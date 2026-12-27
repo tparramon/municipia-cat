@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2018/1eb5212f-b22d-4559-a4ff-5211fdeeba33/PROP%20ESORRANY%20ACTA%20ACORD%20PLE%2024%20ORDINARI%2029102018_signat_signat.pdf"
-data: "2018"
+data: "2018-10-29"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2018/1eb5212f-b22d-4559-a4ff-5211fdeeba33/PROP%20ESORRANY%20ACTA%20ACORD%20PLE%2024%20ORDINARI%2029102018_signat_signat.pdf"
 pagines: 5
 paraules: 3819

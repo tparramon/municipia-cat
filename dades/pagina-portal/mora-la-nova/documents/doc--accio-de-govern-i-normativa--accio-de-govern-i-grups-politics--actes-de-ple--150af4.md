@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309440003/2018/359d2838-3c65-4879-94b8-b071ff6596fc/1%20PLE%20ORD%2023-01-2018.pdf"
-data: "2018"
+data: "2018-01-23"
 pdf: "https://media.seu-e.cat/acteca/4309440003/2018/359d2838-3c65-4879-94b8-b071ff6596fc/1%20PLE%20ORD%2023-01-2018.pdf"
 pagines: 32
 paraules: 13320

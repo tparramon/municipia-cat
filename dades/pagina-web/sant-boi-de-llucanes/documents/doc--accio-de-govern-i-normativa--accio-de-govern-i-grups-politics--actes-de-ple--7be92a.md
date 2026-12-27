@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "acta del Ple ordinari del dia 15 de març de 2022"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_02/ACTA_PLE_2022_2_ORDINARI_15032022.pdf"
-data: "2022"
+data: "2022-03-15"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_02/ACTA_PLE_2022_2_ORDINARI_15032022.pdf"
 pagines: 19
 paraules: 7109

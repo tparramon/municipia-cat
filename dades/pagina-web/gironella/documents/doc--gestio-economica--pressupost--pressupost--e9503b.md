@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08092"
 titol: "FAC 2016 12 29"
 url: "https://gironella.cat/wp-content/uploads/2024/03/FAC_2016-12-29.pdf"
-data: "2024"
+data: "2016-12-29"
 pdf: "https://gironella.cat/wp-content/uploads/2024/03/FAC_2016-12-29.pdf"
 pagines: 10
 paraules: 5488

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2016/1dfc2b0a-9a63-4a87-ad90-c1406987bf44/PLE09%2030-05-2016%20extraordinari%20MESES%20ELECCIONS.pdf"
-data: "2016"
+data: "2016-05-30"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2016/1dfc2b0a-9a63-4a87-ad90-c1406987bf44/PLE09%2030-05-2016%20extraordinari%20MESES%20ELECCIONS.pdf"
 pagines: 5
 paraules: 2503

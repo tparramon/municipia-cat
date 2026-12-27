@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08007"
 titol: "MODIFICACIÓ ORDENANÇA PRESTACIONS PATRIMONIALS PÚBLIQUES NO TRIBUTÀRIES DEL SERVEI ABASTAMENT AIGUA POTABLE I CLAVEGUERAM PEL QUE FA A LES TARIFES DE LA URBANITZACIÓ COLLSACREU - 2026"
 url: "https://www.arenysdemunt.cat/media/repository/transparencia/Ordenances/Ordenances_2026/10._Publicacio_BOPB_30-04-2026_aprov._inicial_mod._ordenanca_subm._aigua_-_Collsacreu.pdf"
-data: "2026"
+data: "2026-04-30"
 pdf: "https://www.arenysdemunt.cat/media/repository/transparencia/Ordenances/Ordenances_2026/10._Publicacio_BOPB_30-04-2026_aprov._inicial_mod._ordenanca_subm._aigua_-_Collsacreu.pdf"
 pagines: 1
 paraules: 280

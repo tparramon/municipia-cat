@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2021/63779e4b-ae03-467e-8162-acc185cc63df/ACTA%20PLE%20EXTRAORDINARI%2009022021.pdf"
-data: "2021"
+data: "2021-02-09"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2021/63779e4b-ae03-467e-8162-acc185cc63df/ACTA%20PLE%20EXTRAORDINARI%2009022021.pdf"
 pagines: 12
 paraules: 4799

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-14: 31 de juliol de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-07-31.pdf/4909cd8d-3c3c-4b54-a944-379241525dca"
-data: "2026"
+data: "2026-07-31"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-07-31.pdf/4909cd8d-3c3c-4b54-a944-379241525dca"
 pagines: 1
 paraules: 390

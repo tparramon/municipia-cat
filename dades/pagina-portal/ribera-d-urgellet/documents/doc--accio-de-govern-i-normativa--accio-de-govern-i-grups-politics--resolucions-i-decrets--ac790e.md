@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 22/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+22+INICI+EXPEDIENT+20022023.pdf/3ff3f43a-537b-4538-beb3-6adda8c44658"
-data: "2023"
+data: "2023-02-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+22+INICI+EXPEDIENT+20022023.pdf/3ff3f43a-537b-4538-beb3-6adda8c44658"
 pagines: 1
 paraules: 184

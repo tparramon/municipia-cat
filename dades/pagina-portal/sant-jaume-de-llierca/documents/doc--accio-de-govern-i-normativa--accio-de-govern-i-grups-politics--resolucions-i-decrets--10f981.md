@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "17165"
 titol: "Resolucions i decrets de l'alcaldia 2022"
 url: "https://seu-e.cat/documents/3145881/9325885/Decrets+2022-1-1.xlsx/ad968c00-f2ac-4879-9ee3-58c0dfc776c6"
-data: "2022"
+data: "2022-01-01"
 pdf: "https://seu-e.cat/documents/3145881/9325885/Decrets+2022-1-1.xlsx/ad968c00-f2ac-4879-9ee3-58c0dfc776c6"
 pagines: 1
 paraules: 3143

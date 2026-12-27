@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2011/13ff6b60-e141-4e43-93ba-70b0c0747876/Acta%2027-04-2011.pdf"
-data: "2011"
+data: "2011-04-27"
 pdf: "https://media.seu-e.cat/acteca/814580001/2011/13ff6b60-e141-4e43-93ba-70b0c0747876/Acta%2027-04-2011.pdf"
 pagines: 27
 paraules: 8908

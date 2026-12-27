@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43124"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312480001/2023/df166451-ab41-4741-8222-6845630fc6f9/ACTA%20PLE%205-2023%2002-05-2023.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/4312480001/2023/df166451-ab41-4741-8222-6845630fc6f9/ACTA%20PLE%205-2023%2002-05-2023.pdf"
 pagines: 4
 paraules: 1011

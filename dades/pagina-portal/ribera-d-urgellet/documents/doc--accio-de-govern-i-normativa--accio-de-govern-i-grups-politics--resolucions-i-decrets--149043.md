@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 124/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+124+ADJUDICACIO+EXKVEM+26112025.pdf/e7384895-f79c-4f7f-80de-46d2f5d912dc"
-data: "2025"
+data: "2025-11-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+124+ADJUDICACIO+EXKVEM+26112025.pdf/e7384895-f79c-4f7f-80de-46d2f5d912dc"
 pagines: 2
 paraules: 445

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2017/90d53702-dad6-475c-ab88-b1224780c89d/ACTA%20PLE%207%20EXTRAORDINARIA%20DATA%2029112017.pdf"
-data: "2017"
+data: "2017-11-29"
 pdf: "https://media.seu-e.cat/acteca/817990004/2017/90d53702-dad6-475c-ab88-b1224780c89d/ACTA%20PLE%207%20EXTRAORDINARIA%20DATA%2029112017.pdf"
 pagines: 17
 paraules: 958

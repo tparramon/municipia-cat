@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2013/32230a3f-aebd-4403-a0f1-44e8453fcc72/79.-%20%20Acta%20plenari%20extraordinari%20urgent%2005-2013,%2020-06-2013.pdf"
-data: "2013"
+data: "2013-06-20"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2013/32230a3f-aebd-4403-a0f1-44e8453fcc72/79.-%20%20Acta%20plenari%20extraordinari%20urgent%2005-2013,%2020-06-2013.pdf"
 pagines: 5
 paraules: 1582

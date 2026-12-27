@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2022/a5290c78-07db-47fc-a96d-85b76a087e06/ACTA%20PLE%20DE%2026012022.pdf"
-data: "2022"
+data: "2022-01-26"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2022/a5290c78-07db-47fc-a96d-85b76a087e06/ACTA%20PLE%20DE%2026012022.pdf"
 pagines: 54
 paraules: 26948

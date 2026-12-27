@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Acta de la Junta de Govern local del dia 30 de setembre de 2026"
 url: "https://www.ametlla.cat/media/repository/jgl/2026/SETEMBRE/20261007_ACTA_DE_JUNTA_DE_GOVERN_2026-0032__ACTA_JGL_30-09-2026_.pdf"
-data: "2026"
+data: "2026-09-30"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2026/SETEMBRE/20261007_ACTA_DE_JUNTA_DE_GOVERN_2026-0032__ACTA_JGL_30-09-2026_.pdf"
 pagines: 41
 paraules: 19457

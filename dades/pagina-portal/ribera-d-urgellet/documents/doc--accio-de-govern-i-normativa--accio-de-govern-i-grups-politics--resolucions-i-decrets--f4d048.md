@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 28/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+28+LLIC+OBRES+CHRISTIAN+BOUWER+21032022.pdf/e2383317-ddcc-4872-988d-0d03a9267bac"
-data: "2022"
+data: "2022-03-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+28+LLIC+OBRES+CHRISTIAN+BOUWER+21032022.pdf/e2383317-ddcc-4872-988d-0d03a9267bac"
 pagines: 2
 paraules: 576

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43138"
 titol: "[15.05.2024] Acta Ple Extraordinària - Ajuntament de Santa Bàrbara"
 url: "https://media.seu-e.cat/acteca/4313840003/2024/469e24b4-0227-4961-a53e-1e551438f7a8/2024-05-15%20PLE%20EXTRAORDINARI-.pdf"
-data: "2024"
+data: "2024-05-15"
 pdf: "https://media.seu-e.cat/acteca/4313840003/2024/469e24b4-0227-4961-a53e-1e551438f7a8/2024-05-15%20PLE%20EXTRAORDINARI-.pdf"
 pagines: 45
 paraules: 20245

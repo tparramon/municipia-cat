@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2025/f68819c5-adfb-4892-9baa-c5e81d865523/ACTA%20PLE%20EXTRAORDINARI%2005_23102025.pdf"
-data: "2025"
+data: "2025-10-23"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2025/f68819c5-adfb-4892-9baa-c5e81d865523/ACTA%20PLE%20EXTRAORDINARI%2005_23102025.pdf"
 pagines: 9
 paraules: 2816

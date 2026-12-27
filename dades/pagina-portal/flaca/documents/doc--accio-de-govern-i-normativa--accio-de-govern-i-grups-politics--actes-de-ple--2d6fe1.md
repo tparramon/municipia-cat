@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2026/19c69220-3642-451e-bf11-e862b9b0f86a/03-PLE%20EXTRA%2012-03-2026.pdf"
-data: "2026"
+data: "2026-03-12"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2026/19c69220-3642-451e-bf11-e862b9b0f86a/03-PLE%20EXTRA%2012-03-2026.pdf"
 pagines: 3
 paraules: 888

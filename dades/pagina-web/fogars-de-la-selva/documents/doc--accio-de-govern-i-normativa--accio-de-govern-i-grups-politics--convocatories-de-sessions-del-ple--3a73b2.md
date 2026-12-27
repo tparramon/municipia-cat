@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08082"
 titol: "Ordre del dia Ple 27 de març de 2026"
 url: "https://www.fogarsdelaselva.cat/media/repository/agenda/OD_27032026.pdf"
-data: "2026"
+data: "2026-03-27"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/agenda/OD_27032026.pdf"
 pagines: 1
 paraules: 166

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Convocatòria del Ple ordinari del dia 15 d'abril de 2024"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2024/2_2024_15042024/DEC_CONVOCATORIA_PLE_ORDINARI_15042024_09042024.pdf"
-data: "2024"
+data: "2024-04-15"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2024/2_2024_15042024/DEC_CONVOCATORIA_PLE_ORDINARI_15042024_09042024.pdf"
 pagines: 1
 paraules: 388

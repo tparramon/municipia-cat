@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701230008/2015/1136fd94-d3fc-45c2-be3a-6a500849ab5a/SEXT%2010-06-15%20%faltima%20acta.doc"
-data: "2010-06-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1701230008/2015/1136fd94-d3fc-45c2-be3a-6a500849ab5a/SEXT%2010-06-15%20%faltima%20acta.doc"
 pagines: 1
 paraules: 230

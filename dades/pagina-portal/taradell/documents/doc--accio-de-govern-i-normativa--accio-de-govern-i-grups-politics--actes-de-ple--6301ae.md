@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2012/7b6ba953-3b87-47c6-84ee-bd4b8c0952ce/Acta%20Ple-05%20%202012-04-30%20extra%20i%20urgent.pdf"
-data: "2012"
+data: "2012-04-30"
 pdf: "https://media.seu-e.cat/acteca/827850006/2012/7b6ba953-3b87-47c6-84ee-bd4b8c0952ce/Acta%20Ple-05%20%202012-04-30%20extra%20i%20urgent.pdf"
 pagines: 7
 paraules: 1902

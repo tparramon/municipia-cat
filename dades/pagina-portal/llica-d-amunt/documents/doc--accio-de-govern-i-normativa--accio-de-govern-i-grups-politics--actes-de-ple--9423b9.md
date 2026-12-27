@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08107"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810750006/2011/63777a06-e7be-4489-97d1-ea7be01c676d/Ple%2031-3-2011.pdf"
-data: "2011"
+data: "2011-03-31"
 pdf: "https://media.seu-e.cat/acteca/810750006/2011/63777a06-e7be-4489-97d1-ea7be01c676d/Ple%2031-3-2011.pdf"
 pagines: 22
 paraules: 10455

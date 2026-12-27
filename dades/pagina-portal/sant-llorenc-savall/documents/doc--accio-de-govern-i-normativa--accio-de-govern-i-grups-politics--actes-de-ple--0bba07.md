@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2015/5cbb4f77-d05e-4919-8be5-883b51880bd6/Acta%20Ple%20sessi%f3%20ordin%e0ria%2025-02-2015..doc"
-data: "2015"
+data: "2015-02-25"
 pdf: "https://media.seu-e.cat/acteca/822330008/2015/5cbb4f77-d05e-4919-8be5-883b51880bd6/Acta%20Ple%20sessi%f3%20ordin%e0ria%2025-02-2015..doc"
 pagines: 1
 paraules: 5938

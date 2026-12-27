@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2017/6e63ebb9-c940-4984-8c0f-a488cf952352/ACTA%20SESSI%d3%20EXTRAORDINARIA%2013-3-2017.doc"
-data: "2017"
+data: "2017-03-13"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2017/6e63ebb9-c940-4984-8c0f-a488cf952352/ACTA%20SESSI%d3%20EXTRAORDINARIA%2013-3-2017.doc"
 pagines: 1
 paraules: 1927

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2021/71229822-0ef0-4309-94d9-523e0aa2450e/ACTA%20PLE%20EXTRAORDINARI%2010-02-2021.pdf"
-data: "2021"
+data: "2021-02-10"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2021/71229822-0ef0-4309-94d9-523e0aa2450e/ACTA%20PLE%20EXTRAORDINARI%2010-02-2021.pdf"
 pagines: 17
 paraules: 8727

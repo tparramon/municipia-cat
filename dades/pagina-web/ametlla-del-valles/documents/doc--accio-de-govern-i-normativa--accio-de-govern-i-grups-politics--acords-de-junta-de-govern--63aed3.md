@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 13 de juliol de 2020"
 url: "https://www.ametlla.cat/media/repository/jgl/2020/JULIOL/JGL_06072020.pdf"
-data: "2020"
+data: "2020-07-06"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2020/JULIOL/JGL_06072020.pdf"
 pagines: 1
 paraules: 425

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2021/eac62f75-d946-453f-ba6e-377d981908d8/ActaPleExtr%2020-01-2021.doc"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2021/eac62f75-d946-453f-ba6e-377d981908d8/ActaPleExtr%2020-01-2021.doc"
 pagines: 1
 paraules: 694

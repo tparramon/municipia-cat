@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25013"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501380001/2016/9a237d78-1d0a-4d0c-8d88-d2160a76fae1/Acta%2031-5-2016.pdf_signat.pdf"
-data: "2016"
+data: "2016-05-31"
 pdf: "https://media.seu-e.cat/acteca/2501380001/2016/9a237d78-1d0a-4d0c-8d88-d2160a76fae1/Acta%2031-5-2016.pdf_signat.pdf"
 pagines: 30
 paraules: 13580

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2023/d9796e95-a5a5-4a03-993c-0c134933f566/ACTA%20PLE%2004%2020-04-2023_abril_ordinaria.pdf"
-data: "2023"
+data: "2023-04-20"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2023/d9796e95-a5a5-4a03-993c-0c134933f566/ACTA%20PLE%2004%2020-04-2023_abril_ordinaria.pdf"
 pagines: 33
 paraules: 15762

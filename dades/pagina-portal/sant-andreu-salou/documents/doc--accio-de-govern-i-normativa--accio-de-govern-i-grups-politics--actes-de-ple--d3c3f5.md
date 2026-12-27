@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2019/0825dd32-9533-499e-9577-541affc763c8/ACTA%20SIGNADA%2012062019.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2019/0825dd32-9533-499e-9577-541affc763c8/ACTA%20SIGNADA%2012062019.pdf"
 pagines: 2
 paraules: 429

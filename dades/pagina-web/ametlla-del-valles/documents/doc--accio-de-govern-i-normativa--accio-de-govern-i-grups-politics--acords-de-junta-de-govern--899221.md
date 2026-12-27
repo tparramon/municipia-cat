@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 11 de juliol 2022"
 url: "https://www.ametlla.cat/media/repository/jgl/2022/JULIOL/ACORDS_ADOPTATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_11-7-2022.pdf"
-data: "2022"
+data: "2022-07-11"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2022/JULIOL/ACORDS_ADOPTATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_11-7-2022.pdf"
 pagines: 1
 paraules: 378

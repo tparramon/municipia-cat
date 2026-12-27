@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703910007/2017/27902ab8-590c-48a6-9d73-c4a58d652a2a/ACTA%20DEL%20PLE%202017-0004%20[Acta%20Ple%2030-05-2017].pdf"
-data: "2017"
+data: "2017-05-30"
 pdf: "https://media.seu-e.cat/acteca/1703910007/2017/27902ab8-590c-48a6-9d73-c4a58d652a2a/ACTA%20DEL%20PLE%202017-0004%20[Acta%20Ple%2030-05-2017].pdf"
 pagines: 23
 paraules: 8947

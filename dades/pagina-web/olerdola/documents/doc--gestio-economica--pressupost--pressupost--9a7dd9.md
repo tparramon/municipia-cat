@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Estat execució tercer trimestre 2019"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/lexecucio-dels-pressupostos-municipals/estat-d-execucio-dels-pressupostos-municipals-any-2019/estat-execucio-pressupost-3t-2019-10102019.pdf/view"
-data: "2019"
+data: "2019-10-10"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/lexecucio-dels-pressupostos-municipals/estat-d-execucio-dels-pressupostos-municipals-any-2019/estat-execucio-pressupost-3t-2019-10102019.pdf/view"
 pagines: 5
 paraules: 648

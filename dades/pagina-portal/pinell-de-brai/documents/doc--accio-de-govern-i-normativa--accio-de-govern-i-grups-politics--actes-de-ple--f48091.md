@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2014/7feccdd0-0dc4-456b-98ea-17aa7be92526/per%20notificar%20acta%2026-11-2014.docx"
-data: "2014"
+data: "2014-11-26"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2014/7feccdd0-0dc4-456b-98ea-17aa7be92526/per%20notificar%20acta%2026-11-2014.docx"
 pagines: 1
 paraules: 5929

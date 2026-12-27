@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "25175"
 titol: "SUBVENCIO DIPUTACIO DE LLEIDA PLA ECONOMIC PER A ENS LOCALS EN L'AMBIT DE LA SALUT ANUALITAT 2024"
 url: "https://pratssansor.ddl.net/ajuntament/subvencions/20250102_bop-249-30-12-2024-aprov-definitiva-pla_tmas0001_tmas0001_01ad02cf-79d6-4feb-adbc-c3ff62e962b6.pdf/view"
-data: "2024"
+data: "2024-12-30"
 pdf: "https://pratssansor.ddl.net/ajuntament/subvencions/20250102_bop-249-30-12-2024-aprov-definitiva-pla_tmas0001_tmas0001_01ad02cf-79d6-4feb-adbc-c3ff62e962b6.pdf/view"
 pagines: 5
 paraules: 710

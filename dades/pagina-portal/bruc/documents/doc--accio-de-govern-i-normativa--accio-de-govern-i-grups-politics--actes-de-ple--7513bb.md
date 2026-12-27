@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2013/38eee27a-9e00-4f80-ad2f-f6cf774b8898/ACTA%2027042013.pdf"
-data: "2013"
+data: "2013-04-27"
 pdf: "https://media.seu-e.cat/acteca/802530008/2013/38eee27a-9e00-4f80-ad2f-f6cf774b8898/ACTA%2027042013.pdf"
 pagines: 3
 paraules: 1651

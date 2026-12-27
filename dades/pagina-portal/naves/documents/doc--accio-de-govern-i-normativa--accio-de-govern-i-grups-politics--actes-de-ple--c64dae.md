@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2023/3e2fb116-1dec-4ac6-bbf8-dd4fceafab52/ACTA%209-23%20DEL%20PLE%20ORDINARI%2021-12-2023.pdf"
-data: "2023"
+data: "2023-12-21"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2023/3e2fb116-1dec-4ac6-bbf8-dd4fceafab52/ACTA%209-23%20DEL%20PLE%20ORDINARI%2021-12-2023.pdf"
 pagines: 8
 paraules: 2630

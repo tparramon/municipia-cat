@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824180001/2025/ba73201b-6108-46f4-9900-3f1e7a5c8274/ACTA_PLE%203_2025%20ORDINARI%2030062025.pdf"
-data: "2025"
+data: "2025-06-30"
 pdf: "https://media.seu-e.cat/acteca/824180001/2025/ba73201b-6108-46f4-9900-3f1e7a5c8274/ACTA_PLE%203_2025%20ORDINARI%2030062025.pdf"
 pagines: 70
 paraules: 41595

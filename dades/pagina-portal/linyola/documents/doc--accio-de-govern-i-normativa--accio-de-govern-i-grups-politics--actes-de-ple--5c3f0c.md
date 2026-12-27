@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2019/3de201be-f9a5-4430-bb7f-bcfc9af7c407/2%20-%20PLE%20SE%2028-2-2019.pdf"
-data: "2019"
+data: "2019-02-28"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2019/3de201be-f9a5-4430-bb7f-bcfc9af7c407/2%20-%20PLE%20SE%2028-2-2019.pdf"
 pagines: 5
 paraules: 2039

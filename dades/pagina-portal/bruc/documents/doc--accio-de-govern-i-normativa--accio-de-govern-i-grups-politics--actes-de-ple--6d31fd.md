@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2026/8962cb23-a213-45df-96a6-490bddfda27c/ACTA%20DEL%20PLE%20ORD%207%2016092026_s.pdf"
-data: "2026"
+data: "2026-09-16"
 pdf: "https://media.seu-e.cat/acteca/802530008/2026/8962cb23-a213-45df-96a6-490bddfda27c/ACTA%20DEL%20PLE%20ORD%207%2016092026_s.pdf"
 pagines: 104
 paraules: 45191

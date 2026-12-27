@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 14/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+14+PAGAMENTS+FEBRER+13022025.pdf/f5a1cf75-e22d-4a83-a50c-8b6cc19b6f9e"
-data: "2025"
+data: "2025-02-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+14+PAGAMENTS+FEBRER+13022025.pdf/f5a1cf75-e22d-4a83-a50c-8b6cc19b6f9e"
 pagines: 2
 paraules: 434

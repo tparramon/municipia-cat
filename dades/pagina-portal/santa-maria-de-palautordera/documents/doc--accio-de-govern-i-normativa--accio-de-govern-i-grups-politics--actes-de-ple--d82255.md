@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08259"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825920002/2019/9a105d52-9b59-4a6c-b2ee-b9f72c2980f4/Ple_2019-05-30.pdf"
-data: "2019"
+data: "2019-05-30"
 pdf: "https://media.seu-e.cat/acteca/825920002/2019/9a105d52-9b59-4a6c-b2ee-b9f72c2980f4/Ple_2019-05-30.pdf"
 pagines: 2
 paraules: 134

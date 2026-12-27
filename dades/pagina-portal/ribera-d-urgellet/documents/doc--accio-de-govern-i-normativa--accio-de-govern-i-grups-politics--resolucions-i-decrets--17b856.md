@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 123/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+124+EXPLOTA+AVICOLA+JULIAN+CALVET+23102023.pdf/487e355e-5a21-4634-8416-509df64b716c"
-data: "2023"
+data: "2023-10-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+124+EXPLOTA+AVICOLA+JULIAN+CALVET+23102023.pdf/487e355e-5a21-4634-8416-509df64b716c"
 pagines: 1
 paraules: 206

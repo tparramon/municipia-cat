@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08256"
 titol: "Decret de Convocatòria Ple Ordinari del 13 de novembre de 2025"
 url: "https://www.santamariademartorelles.cat/media/repository/noticies/Plens/2025/Decret_de_Convocatoria_Ple_Ordinari_13-11-2025.pdf"
-data: "2025"
+data: "2025-11-13"
 pdf: "https://www.santamariademartorelles.cat/media/repository/noticies/Plens/2025/Decret_de_Convocatoria_Ple_Ordinari_13-11-2025.pdf"
 pagines: 2
 paraules: 231

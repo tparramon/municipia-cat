@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2020/ba475be5-1182-4865-b2b1-e9b02d37143a/ACTA%20PLE%2028092020.pdf"
-data: "2020"
+data: "2020-09-28"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2020/ba475be5-1182-4865-b2b1-e9b02d37143a/ACTA%20PLE%2028092020.pdf"
 pagines: 13
 paraules: 5882

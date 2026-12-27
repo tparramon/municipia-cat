@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502150006/2023/3951a953-d7ef-4a64-83ae-c79e3595c8d7/Acta%20Ple%2025-09-23.pdf"
-data: "2025-09-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/2502150006/2023/3951a953-d7ef-4a64-83ae-c79e3595c8d7/Acta%20Ple%2025-09-23.pdf"
 pagines: 12
 paraules: 3729

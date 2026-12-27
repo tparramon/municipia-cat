@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 31/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+31+ADJUDICACIO+A+CASSA+DIP%C3%92SIT+PLA+26022024.pdf/93a0bd21-f083-4037-8a34-57077b254b06"
-data: "2024"
+data: "2024-02-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+31+ADJUDICACIO+A+CASSA+DIP%C3%92SIT+PLA+26022024.pdf/93a0bd21-f083-4037-8a34-57077b254b06"
 pagines: 1
 paraules: 216

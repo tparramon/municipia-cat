@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308100000/2016/b667d8e1-c94c-440c-bf10-5bf6340cb4d3/Acta%2030052016.pdf"
-data: "2016"
+data: "2016-05-30"
 pdf: "https://media.seu-e.cat/acteca/4308100000/2016/b667d8e1-c94c-440c-bf10-5bf6340cb4d3/Acta%2030052016.pdf"
 pagines: 3
 paraules: 443

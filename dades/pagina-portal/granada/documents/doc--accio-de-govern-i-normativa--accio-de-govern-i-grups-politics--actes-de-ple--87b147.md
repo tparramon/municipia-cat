@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2023/126d1a87-527a-4c8c-bd6c-0339afff9300/ACTA%20PLE%20NUM%2011%20DEL%2027-12-2023.pdf"
-data: "2023"
+data: "2023-12-27"
 pdf: "https://media.seu-e.cat/acteca/809450006/2023/126d1a87-527a-4c8c-bd6c-0339afff9300/ACTA%20PLE%20NUM%2011%20DEL%2027-12-2023.pdf"
 pagines: 17
 paraules: 8145

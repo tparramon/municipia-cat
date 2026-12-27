@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2019/54a2cf7f-0a9a-4ba8-85be-b45e2d8d3d4e/01%2008%20004%20062%202019%20ACTA%20CONSELL%20COORDINACIO%2028102019%20signat.pdf"
-data: "2019"
+data: "2019-10-28"
 pdf: "https://media.seu-e.cat/acteca/822860009/2019/54a2cf7f-0a9a-4ba8-85be-b45e2d8d3d4e/01%2008%20004%20062%202019%20ACTA%20CONSELL%20COORDINACIO%2028102019%20signat.pdf"
 pagines: 2
 paraules: 475

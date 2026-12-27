@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2025/5014df23-6687-4e43-86a5-3f6f7087593d/03%2020-10-2025%20-Sense%20dades%20personals-.pdf"
-data: "2025"
+data: "2025-10-20"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2025/5014df23-6687-4e43-86a5-3f6f7087593d/03%2020-10-2025%20-Sense%20dades%20personals-.pdf"
 pagines: 18
 paraules: 8831

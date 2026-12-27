@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810380001/2023/9bed0a4a-05cf-45ef-bc49-954e05c98c32/ACTA_PLE%20ORD%2018102023.pdf"
-data: "2023"
+data: "2023-10-18"
 pdf: "https://media.seu-e.cat/acteca/810380001/2023/9bed0a4a-05cf-45ef-bc49-954e05c98c32/ACTA_PLE%20ORD%2018102023.pdf"
 pagines: 14
 paraules: 8453

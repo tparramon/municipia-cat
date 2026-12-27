@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 61/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+61+PAGAMENTS+ABRIL+20052022+.pdf/ea18aac1-8b91-43cd-b4a3-d0b6d6b51b2d"
-data: "2022"
+data: "2022-05-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+61+PAGAMENTS+ABRIL+20052022+.pdf/ea18aac1-8b91-43cd-b4a3-d0b6d6b51b2d"
 pagines: 2
 paraules: 526

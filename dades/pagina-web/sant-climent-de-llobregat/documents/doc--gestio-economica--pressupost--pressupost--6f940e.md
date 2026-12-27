@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08204"
 titol: "Publicació BOPB aprovació definitiva pressupost 2024"
 url: "https://www.santclimentdellobregat.cat/media/repository/pressupost/2024/20240130_Publicacio_aprovacio_definitiva-_BOPB_30-01-2023.pdf"
-data: "2024"
+data: "2023-01-30"
 pdf: "https://www.santclimentdellobregat.cat/media/repository/pressupost/2024/20240130_Publicacio_aprovacio_definitiva-_BOPB_30-01-2023.pdf"
 pagines: 3
 paraules: 597

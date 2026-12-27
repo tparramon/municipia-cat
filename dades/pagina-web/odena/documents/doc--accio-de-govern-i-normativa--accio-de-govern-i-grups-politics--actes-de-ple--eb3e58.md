@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "Acta sessió ordinària 4 de juny de 2026"
 url: "https://www.odena.cat/media/repository/actes_del_ple/plens_2026/ACTA_DEL_PLE_MUNICIPAL_2026-0005__Acta_aprovada_Ple_04-06-2026_.pdf"
-data: "2026"
+data: "2026-06-04"
 pdf: "https://www.odena.cat/media/repository/actes_del_ple/plens_2026/ACTA_DEL_PLE_MUNICIPAL_2026-0005__Acta_aprovada_Ple_04-06-2026_.pdf"
 pagines: 90
 paraules: 36236

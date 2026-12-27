@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "Ple 15 de març de 2022 - Ordinari"
 url: "https://www.perafita.cat/media/repository/CONVOC_PLE_ORDINARI_DIA_15_DE_MARc_10032022.pdf"
-data: "2022"
+data: "2022-03-10"
 pdf: "https://www.perafita.cat/media/repository/CONVOC_PLE_ORDINARI_DIA_15_DE_MARc_10032022.pdf"
 pagines: 2
 paraules: 356

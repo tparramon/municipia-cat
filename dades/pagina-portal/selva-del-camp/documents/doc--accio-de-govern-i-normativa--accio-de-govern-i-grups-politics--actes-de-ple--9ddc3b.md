@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2016/841d3e33-9248-476b-ba09-ab82e30727cf/04%20-%20Acta%20sessi%f3%20del%20Ple%2026-07-2016.pdf"
-data: "2016"
+data: "2016-07-26"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2016/841d3e33-9248-476b-ba09-ab82e30727cf/04%20-%20Acta%20sessi%f3%20del%20Ple%2026-07-2016.pdf"
 pagines: 29
 paraules: 11723

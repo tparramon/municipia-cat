@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 10 de novembre de 2020 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2020/Acta/07._AC-10-11-2020_SO.pdf"
-data: "2020"
+data: "2020-11-10"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2020/Acta/07._AC-10-11-2020_SO.pdf"
 pagines: 14
 paraules: 4351

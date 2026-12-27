@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 92/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+92++BAIXA+RAFAEL+ANDRES+26072021.pdf/0bb3e8df-aa73-42e7-a77f-afa4ccf1e1ae"
-data: "2021"
+data: "2021-07-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+92++BAIXA+RAFAEL+ANDRES+26072021.pdf/0bb3e8df-aa73-42e7-a77f-afa4ccf1e1ae"
 pagines: 1
 paraules: 104

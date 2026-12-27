@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43053"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305370005/2013/513ceb9f-2908-4ddc-8d8d-7b1f89472fa1/ACTA%20PLE%2018-09-13.pdf"
-data: "2018-09-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/4305370005/2013/513ceb9f-2908-4ddc-8d8d-7b1f89472fa1/ACTA%20PLE%2018-09-13.pdf"
 pagines: 3
 paraules: 903

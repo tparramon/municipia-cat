@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2022/9ce05b30-0b4b-4789-8972-070c72c6a330/1-22%20ACTA%20SESSI%d3%20PLE%20DEL%2016-05-2022.pdf"
-data: "2022"
+data: "2022-05-16"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2022/9ce05b30-0b4b-4789-8972-070c72c6a330/1-22%20ACTA%20SESSI%d3%20PLE%20DEL%2016-05-2022.pdf"
 pagines: 27
 paraules: 11714

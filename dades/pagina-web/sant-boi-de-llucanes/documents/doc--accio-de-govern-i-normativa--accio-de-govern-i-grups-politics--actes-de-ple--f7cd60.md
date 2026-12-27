@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Convocatòria del ple ordinari del dia 21 de maig de 2025"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2025/03/CONVOC_PLE_ORDINARI_21052025_15052025.pdf"
-data: "2025"
+data: "2025-05-21"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2025/03/CONVOC_PLE_ORDINARI_21052025_15052025.pdf"
 pagines: 1
 paraules: 363

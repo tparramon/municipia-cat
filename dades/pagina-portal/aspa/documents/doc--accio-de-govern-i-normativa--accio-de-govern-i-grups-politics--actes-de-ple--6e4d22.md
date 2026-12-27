@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25036"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503650006/2012/2a77b046-233a-4c01-b896-15faff7a097c/ACTA%20PLE%20EXTRAORDINARI%20DIA%2019-10-2012.pdf"
-data: "2012"
+data: "2012-10-19"
 pdf: "https://media.seu-e.cat/acteca/2503650006/2012/2a77b046-233a-4c01-b896-15faff7a097c/ACTA%20PLE%20EXTRAORDINARI%20DIA%2019-10-2012.pdf"
 pagines: 15
 paraules: 5317

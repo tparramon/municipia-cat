@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2025/dea7d4be-ee9a-4057-ad0f-54e2b6d22e81/ACTA_PLE_2025_1_Ple%20extraordinari%20i%20urgent_08-01-2025_sig.pdf"
-data: "2025"
+data: "2025-01-08"
 pdf: "https://media.seu-e.cat/acteca/817860009/2025/dea7d4be-ee9a-4057-ad0f-54e2b6d22e81/ACTA_PLE_2025_1_Ple%20extraordinari%20i%20urgent_08-01-2025_sig.pdf"
 pagines: 3
 paraules: 713

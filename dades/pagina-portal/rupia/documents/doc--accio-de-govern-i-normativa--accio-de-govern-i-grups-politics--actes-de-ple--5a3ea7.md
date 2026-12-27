@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2021/d67521b7-b312-4ac6-b2d0-73a9a2b11545/6%20Acta%20Ple%202021-10-22%20Extraordinari.pdf"
-data: "2021"
+data: "2021-10-22"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2021/d67521b7-b312-4ac6-b2d0-73a9a2b11545/6%20Acta%20Ple%202021-10-22%20Extraordinari.pdf"
 pagines: 4
 paraules: 1299

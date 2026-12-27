@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2017/33e9b417-bef1-41e8-9ec3-5c33fea8df44/ACTA%20SESSIO%20ORD%2024072017.pdf"
-data: "2017"
+data: "2017-07-24"
 pdf: "https://media.seu-e.cat/acteca/822860009/2017/33e9b417-bef1-41e8-9ec3-5c33fea8df44/ACTA%20SESSIO%20ORD%2024072017.pdf"
 pagines: 6
 paraules: 2274

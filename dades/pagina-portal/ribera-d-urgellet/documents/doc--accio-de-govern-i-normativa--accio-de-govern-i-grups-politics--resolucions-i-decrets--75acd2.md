@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 19/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+19+CONNEXIONS+AMPARO+SANCHEZ+07022024.pdf/cc88ec37-3451-46c4-842c-0f5ab6dd27a4"
-data: "2024"
+data: "2024-02-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+19+CONNEXIONS+AMPARO+SANCHEZ+07022024.pdf/cc88ec37-3451-46c4-842c-0f5ab6dd27a4"
 pagines: 2
 paraules: 537

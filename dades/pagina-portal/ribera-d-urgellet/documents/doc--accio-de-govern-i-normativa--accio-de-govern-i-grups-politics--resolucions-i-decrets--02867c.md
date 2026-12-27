@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 121/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+121+LLIC+OBRES+PERE+MAJORAL+16102023.pdf/9db2aa4a-6f1e-44ec-97cf-5a1ff906ef0a"
-data: "2023"
+data: "2023-10-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+121+LLIC+OBRES+PERE+MAJORAL+16102023.pdf/9db2aa4a-6f1e-44ec-97cf-5a1ff906ef0a"
 pagines: 6
 paraules: 1817

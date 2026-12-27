@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "08004"
 titol: "CERTIFICAT PLE - Informe 36_2023 Seguiment recomanacions Informes Compte General corporacions locals exercici 2004-2021"
 url: "https://www.alpens.cat/media/repository/documents_oficials/Informes_Sindicatura_Comptes_Catalunya/CERT_PLE_INFORME_36_2023_SINDICATURA_COMPTES_SEGUIMENT_RECOMANACIONS_INFORMES_COMPTE_GENERAL_CORPORACIONS_LOCALS_2004-2021_10032024.pdf"
-data: "2004"
+data: "2024-03-10"
 pdf: "https://www.alpens.cat/media/repository/documents_oficials/Informes_Sindicatura_Comptes_Catalunya/CERT_PLE_INFORME_36_2023_SINDICATURA_COMPTES_SEGUIMENT_RECOMANACIONS_INFORMES_COMPTE_GENERAL_CORPORACIONS_LOCALS_2004-2021_10032024.pdf"
 pagines: 1
 paraules: 343

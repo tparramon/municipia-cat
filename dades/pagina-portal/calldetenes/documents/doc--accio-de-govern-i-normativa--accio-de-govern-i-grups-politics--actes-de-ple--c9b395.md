@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2014/e441022c-dc10-4485-a4aa-a2dd216e431b/11.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%203-11-2014-INTERVENCIONS.docx"
-data: "2014"
+data: "2014-11-03"
 pdf: "https://media.seu-e.cat/acteca/803700000/2014/e441022c-dc10-4485-a4aa-a2dd216e431b/11.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%203-11-2014-INTERVENCIONS.docx"
 pagines: 1
 paraules: 8136

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17209"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720950006/2021/43d76f43-8b3c-4154-838b-ea899cec8ab5/ACTGE%20PLE%20EXTRAORDINARIA%2010062021%20modificada.pdf"
-data: "2021"
+data: "2021-06-10"
 pdf: "https://media.seu-e.cat/acteca/1720950006/2021/43d76f43-8b3c-4154-838b-ea899cec8ab5/ACTGE%20PLE%20EXTRAORDINARIA%2010062021%20modificada.pdf"
 pagines: 29
 paraules: 14445

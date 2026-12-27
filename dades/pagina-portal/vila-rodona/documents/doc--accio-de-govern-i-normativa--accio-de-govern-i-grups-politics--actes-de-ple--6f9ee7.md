@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2019/56e9156a-8981-4e59-a048-8f7fe0a78b5e/20190705_ACTA%20DEL%20PLE%202019-0006%20[ACTA%2012-06-19].pdf"
-data: "2012-06-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2019/56e9156a-8981-4e59-a048-8f7fe0a78b5e/20190705_ACTA%20DEL%20PLE%202019-0006%20[ACTA%2012-06-19].pdf"
 pagines: 1
 paraules: 411

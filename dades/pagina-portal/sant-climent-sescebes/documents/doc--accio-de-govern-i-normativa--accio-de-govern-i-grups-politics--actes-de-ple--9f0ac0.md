@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715820002/2013/3524c41d-e155-40aa-af05-4e47a9918c1f/Acta%202013-01-25.pdf"
-data: "2013"
+data: "2013-01-25"
 pdf: "https://media.seu-e.cat/acteca/1715820002/2013/3524c41d-e155-40aa-af05-4e47a9918c1f/Acta%202013-01-25.pdf"
 pagines: 5
 paraules: 2813

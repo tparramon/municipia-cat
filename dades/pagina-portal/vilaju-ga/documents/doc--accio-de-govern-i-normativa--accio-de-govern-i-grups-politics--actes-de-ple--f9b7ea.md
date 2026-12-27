@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2013/a1cbe1db-4005-4bc7-bc3e-8ea04aa9644b/Acta%20PE%2019-11-2013.pdf"
-data: "2013"
+data: "2013-11-19"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2013/a1cbe1db-4005-4bc7-bc3e-8ea04aa9644b/Acta%20PE%2019-11-2013.pdf"
 pagines: 7
 paraules: 2011

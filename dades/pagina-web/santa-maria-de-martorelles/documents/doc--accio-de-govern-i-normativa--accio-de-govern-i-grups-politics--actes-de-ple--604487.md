@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08256"
 titol: "Decret de convocatòria Ple Ordinari del 31 de juliol de 2025"
 url: "https://www.santamariademartorelles.cat/media/repository/noticies/Plens/2025/Decret_de_Convocatoria_Ple_Ordinari_31-07-2025.pdf"
-data: "2025"
+data: "2025-07-31"
 pdf: "https://www.santamariademartorelles.cat/media/repository/noticies/Plens/2025/Decret_de_Convocatoria_Ple_Ordinari_31-07-2025.pdf"
 pagines: 2
 paraules: 349

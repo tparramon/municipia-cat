@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "A2 Modificació de les ordenances fiscals reguladores dels tributs municipals per l'exercici 2027"
 url: "https://www.bruc.cat/media/repository/plens/2026/11042026/20261030_Uns_altres_1_PROP_APROV_PROV_OOFF_1_2027.pdf"
-data: "2027"
+data: "2026-04-11"
 pdf: "https://www.bruc.cat/media/repository/plens/2026/11042026/20261030_Uns_altres_1_PROP_APROV_PROV_OOFF_1_2027.pdf"
 pagines: 42
 paraules: 18729

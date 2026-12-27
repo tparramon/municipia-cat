@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple de 21 de gener de 2025 - Ordinari"
 url: "https://www.elpont.cat/media/repository/plens/2025/01_GENER/01-25_Convocatoria_ple_21-01-2025.pdf"
-data: "2025"
+data: "2025-01-21"
 pdf: "https://www.elpont.cat/media/repository/plens/2025/01_GENER/01-25_Convocatoria_ple_21-01-2025.pdf"
 pagines: 2
 paraules: 412

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2020/650bee7b-a304-42a0-a1fc-ada7de574ec0/07-ACTA%20PLE%20AGOST%2003082020.pdf"
-data: "2020"
+data: "2020-08-03"
 pdf: "https://media.seu-e.cat/acteca/823310007/2020/650bee7b-a304-42a0-a1fc-ada7de574ec0/07-ACTA%20PLE%20AGOST%2003082020.pdf"
 pagines: 42
 paraules: 17670

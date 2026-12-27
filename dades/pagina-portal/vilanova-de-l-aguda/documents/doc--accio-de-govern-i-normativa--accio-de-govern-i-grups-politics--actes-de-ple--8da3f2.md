@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25249"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524960009/2021/46aa68a0-0aa9-4e45-9830-370e87f4cbcd/ACTA%20N%daM.%203.2021%20PE_20072021.pdf"
-data: "2021"
+data: "2021-07-20"
 pdf: "https://media.seu-e.cat/acteca/2524960009/2021/46aa68a0-0aa9-4e45-9830-370e87f4cbcd/ACTA%20N%daM.%203.2021%20PE_20072021.pdf"
 pagines: 5
 paraules: 1704

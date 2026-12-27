@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2011/7badb7a7-ddac-4c7c-894a-4b348fd612e0/PLE%20EXTRAORDI.%2024-10-2011.doc"
-data: "2011"
+data: "2011-10-24"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2011/7badb7a7-ddac-4c7c-894a-4b348fd612e0/PLE%20EXTRAORDI.%2024-10-2011.doc"
 pagines: 1
 paraules: 7317

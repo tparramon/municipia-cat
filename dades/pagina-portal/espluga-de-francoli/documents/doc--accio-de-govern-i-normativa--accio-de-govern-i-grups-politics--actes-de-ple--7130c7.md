@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2019/5c9d002d-d0d4-46fe-9712-c5085b07aaa2/Acta%20PLE%2018-07-2019.pdf"
-data: "2019"
+data: "2019-07-18"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2019/5c9d002d-d0d4-46fe-9712-c5085b07aaa2/Acta%20PLE%2018-07-2019.pdf"
 pagines: 32
 paraules: 12227

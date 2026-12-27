@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni TIF línia MG52"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_SIGNAT-TIF-ANTICIPADA-2023-LINIA-MG52-PRGC-PANP-DONA-I-TRANS_19102023.pdf"
-data: "2024"
+data: "2023-10-19"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_SIGNAT-TIF-ANTICIPADA-2023-LINIA-MG52-PRGC-PANP-DONA-I-TRANS_19102023.pdf"
 pagines: 11
 paraules: 8524

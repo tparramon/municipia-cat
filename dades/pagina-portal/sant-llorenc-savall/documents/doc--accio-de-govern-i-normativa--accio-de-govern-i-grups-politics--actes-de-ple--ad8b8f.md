@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2021/d355083f-dd39-49b5-a316-df241facc488/ACTA%20PLE%20MUNICIPAL%20EXTRAORDINARI%20DEL%2030-6-2021.pdf"
-data: "2021"
+data: "2021-06-30"
 pdf: "https://media.seu-e.cat/acteca/822330008/2021/d355083f-dd39-49b5-a316-df241facc488/ACTA%20PLE%20MUNICIPAL%20EXTRAORDINARI%20DEL%2030-6-2021.pdf"
 pagines: 6
 paraules: 2130

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702930008/2019/aaa9eb16-7037-41c8-8cd0-55f45e921da2/01%20Acta%20sessio%20ORD%20Ple%2001.2019%2006022019.pdf"
-data: "2019"
+data: "2019-02-06"
 pdf: "https://media.seu-e.cat/acteca/1702930008/2019/aaa9eb16-7037-41c8-8cd0-55f45e921da2/01%20Acta%20sessio%20ORD%20Ple%2001.2019%2006022019.pdf"
 pagines: 12
 paraules: 791

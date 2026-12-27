@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2017/6d7aa096-4a6e-441e-8386-c6228e6230af/ACTA%20ORDIN%c0RIA%2029-03-2017.pdf"
-data: "2017"
+data: "2017-03-29"
 pdf: "https://media.seu-e.cat/acteca/822330008/2017/6d7aa096-4a6e-441e-8386-c6228e6230af/ACTA%20ORDIN%c0RIA%2029-03-2017.pdf"
 pagines: 18
 paraules: 9694

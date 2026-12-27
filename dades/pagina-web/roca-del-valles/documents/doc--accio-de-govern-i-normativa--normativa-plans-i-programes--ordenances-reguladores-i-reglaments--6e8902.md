@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08181"
 titol: "Ordenança activitats de serveis i el seu exercici"
 url: "http://www.laroca.cat/media/repository/ordenances_fiscals/2010-05-20_Ordenanca_activitats_i_llicencies.pdf"
-data: "2010"
+data: "2010-05-20"
 pdf: "http://www.laroca.cat/media/repository/ordenances_fiscals/2010-05-20_Ordenanca_activitats_i_llicencies.pdf"
 pagines: 22
 paraules: 10103

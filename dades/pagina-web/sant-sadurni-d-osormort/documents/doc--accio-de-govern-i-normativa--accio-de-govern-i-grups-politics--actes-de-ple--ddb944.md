@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Convocatòria del Ple del dia 3 de febrer de 2025"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2025/01_2025/DEC_CONVOCATORIA_PLE_ORDINARI_03022025_27012025.pdf"
-data: "2025"
+data: "2025-02-03"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2025/01_2025/DEC_CONVOCATORIA_PLE_ORDINARI_03022025_27012025.pdf"
 pagines: 1
 paraules: 340

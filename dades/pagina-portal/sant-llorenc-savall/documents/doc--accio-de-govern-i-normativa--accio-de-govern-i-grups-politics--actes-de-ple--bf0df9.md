@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2014/7e1dc072-7d5d-43e6-a112-f402709f5580/ACTA%20ORDIN%c0RIA%20PLE%20del%2026-11-2014..doc"
-data: "2014"
+data: "2014-11-26"
 pdf: "https://media.seu-e.cat/acteca/822330008/2014/7e1dc072-7d5d-43e6-a112-f402709f5580/ACTA%20ORDIN%c0RIA%20PLE%20del%2026-11-2014..doc"
 pagines: 1
 paraules: 5702

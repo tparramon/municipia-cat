@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2506420002/2011/89492e7a-49ea-4d89-8ad0-b137ee265421/Acta%209%20ORDIN%c0RIA%2005-10-2011.doc"
-data: "2011"
+data: "2011-10-05"
 pdf: "https://media.seu-e.cat/acteca/2506420002/2011/89492e7a-49ea-4d89-8ad0-b137ee265421/Acta%209%20ORDIN%c0RIA%2005-10-2011.doc"
 pagines: 1
 paraules: 4410

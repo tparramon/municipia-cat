@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2013/8a441edc-f9c7-4bf7-9b31-9fc4f0530038/3.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%204-3-2013-AMB%20INTERVENCIONS.docx"
-data: "2013"
+data: "2013-03-04"
 pdf: "https://media.seu-e.cat/acteca/803700000/2013/8a441edc-f9c7-4bf7-9b31-9fc4f0530038/3.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%204-3-2013-AMB%20INTERVENCIONS.docx"
 pagines: 1
 paraules: 14587

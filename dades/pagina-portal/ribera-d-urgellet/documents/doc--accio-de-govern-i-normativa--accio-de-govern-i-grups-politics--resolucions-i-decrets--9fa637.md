@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 58/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+58+LLIC+OBRES+DANIEL+TUCA+27042026.pdf/2fec5d1d-7f30-48e6-b90e-4abfb39adf45"
-data: "2026"
+data: "2026-04-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+58+LLIC+OBRES+DANIEL+TUCA+27042026.pdf/2fec5d1d-7f30-48e6-b90e-4abfb39adf45"
 pagines: 5
 paraules: 1404

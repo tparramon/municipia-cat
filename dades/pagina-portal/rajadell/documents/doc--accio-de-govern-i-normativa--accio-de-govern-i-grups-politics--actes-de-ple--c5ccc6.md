@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2024/32d72577-5dde-41d9-b499-fcb3da5674ce/ACTA_PLE_2024_2_Ple%20extraordinari%20i%20urgent%2028-02-2024.pdf"
-data: "2024"
+data: "2024-02-28"
 pdf: "https://media.seu-e.cat/acteca/817860009/2024/32d72577-5dde-41d9-b499-fcb3da5674ce/ACTA_PLE_2024_2_Ple%20extraordinari%20i%20urgent%2028-02-2024.pdf"
 pagines: 5
 paraules: 1212

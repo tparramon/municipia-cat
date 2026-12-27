@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2024/4e24a03a-664c-436b-9c7b-b8ed67960490/Acta%20Ple%20extraordinari%20urgent%2027-12-2024.pdf"
-data: "2024"
+data: "2024-12-27"
 pdf: "https://media.seu-e.cat/acteca/810690004/2024/4e24a03a-664c-436b-9c7b-b8ed67960490/Acta%20Ple%20extraordinari%20urgent%2027-12-2024.pdf"
 pagines: 19
 paraules: 7312

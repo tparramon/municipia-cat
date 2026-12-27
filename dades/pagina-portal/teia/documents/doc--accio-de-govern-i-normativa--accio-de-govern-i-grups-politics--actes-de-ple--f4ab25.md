@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08281"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828190004/2015/dd57847f-ec46-4473-bc7c-0ebcfc86fba7/ple%2014%20-%202015-12-22.pdf"
-data: "2015"
+data: "2015-12-22"
 pdf: "https://media.seu-e.cat/acteca/828190004/2015/dd57847f-ec46-4473-bc7c-0ebcfc86fba7/ple%2014%20-%202015-12-22.pdf"
 pagines: 28
 paraules: 10611

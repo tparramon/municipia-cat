@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301730008/2015/a527ef80-51d0-4ed1-8f27-7cf6985f7550/Acta%20ple%20extra%2029-04-2015.pdf"
-data: "2015"
+data: "2015-04-29"
 pdf: "https://media.seu-e.cat/acteca/4301730008/2015/a527ef80-51d0-4ed1-8f27-7cf6985f7550/Acta%20ple%20extra%2029-04-2015.pdf"
 pagines: 2
 paraules: 465

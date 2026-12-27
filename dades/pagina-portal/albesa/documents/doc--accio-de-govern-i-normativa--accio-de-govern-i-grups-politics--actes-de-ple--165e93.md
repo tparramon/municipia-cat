@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2020/e30f1262-aa54-489c-8c93-2170f4d9366c/07%20ACTA%20PLE%2004-11-2020%20EXTRAORDINARIA.pdf"
-data: "2020"
+data: "2020-11-04"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2020/e30f1262-aa54-489c-8c93-2170f4d9366c/07%20ACTA%20PLE%2004-11-2020%20EXTRAORDINARIA.pdf"
 pagines: 8
 paraules: 3798

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17086"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708650006/2025/fccfb4e5-7653-4e6a-b295-e235835725cc/ACTA_PLE%20ACTA%2012032025%20EXTRAORDINARIA.pdf"
-data: "2025"
+data: "2025-03-12"
 pdf: "https://media.seu-e.cat/acteca/1708650006/2025/fccfb4e5-7653-4e6a-b295-e235835725cc/ACTA_PLE%20ACTA%2012032025%20EXTRAORDINARIA.pdf"
 pagines: 10
 paraules: 3182

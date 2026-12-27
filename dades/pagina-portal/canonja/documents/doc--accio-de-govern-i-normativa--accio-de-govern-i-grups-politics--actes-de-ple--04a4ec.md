@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43907"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390760009/2018/eb330f56-6b21-40f9-969e-3d498210e324/03.-%20ACTA%20ple%20ordinari%206-6-2018.pdf"
-data: "2018"
+data: "2018-06-06"
 pdf: "https://media.seu-e.cat/acteca/4390760009/2018/eb330f56-6b21-40f9-969e-3d498210e324/03.-%20ACTA%20ple%20ordinari%206-6-2018.pdf"
 pagines: 30
 paraules: 14282

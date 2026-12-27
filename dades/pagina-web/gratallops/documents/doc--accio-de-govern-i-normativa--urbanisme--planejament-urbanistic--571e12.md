@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43069"
 titol: "modificacio_puntual_1_poum_gratallops_aprovacio_inicial_ple_27-09-2018"
 url: "https://gratallops.altanet.org/sites/gratallops/files/recursos/modificacio_puntual_1_poum_gratallops_aprovacio_inicial_ple_27-09-2018.pdf"
-data: "2018"
+data: "2018-09-27"
 pdf: "https://gratallops.altanet.org/sites/gratallops/files/recursos/modificacio_puntual_1_poum_gratallops_aprovacio_inicial_ple_27-09-2018.pdf"
 pagines: 23
 paraules: 8853

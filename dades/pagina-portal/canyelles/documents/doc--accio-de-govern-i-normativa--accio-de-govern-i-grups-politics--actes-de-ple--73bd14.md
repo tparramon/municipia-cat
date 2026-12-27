@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08043"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804310007/2019/f516e773-df80-4f98-84dc-34944d0a9da4/9-2019%20-%20Extraordinari.pdf"
-data: "2019"
+data: "2019-09-04"
 pdf: "https://media.seu-e.cat/acteca/804310007/2019/f516e773-df80-4f98-84dc-34944d0a9da4/9-2019%20-%20Extraordinari.pdf"
 pagines: 33
 paraules: 19957

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta sessió extraordinària 22 d'octubre de 2019"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2019/actes/acta_ple_2019_9_sessio_extraordinaria_22_octubre_de_2019_23102019.pdf"
-data: "2019"
+data: "2019-10-23"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2019/actes/acta_ple_2019_9_sessio_extraordinaria_22_octubre_de_2019_23102019.pdf"
 pagines: 2
 paraules: 484

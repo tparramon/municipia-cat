@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2015/32c5840e-ff71-4224-b1df-942d98293300/ACTA%20PLE%20DE%2002-10-15.docx"
-data: "2002-10-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2015/32c5840e-ff71-4224-b1df-942d98293300/ACTA%20PLE%20DE%2002-10-15.docx"
 pagines: 1
 paraules: 10335

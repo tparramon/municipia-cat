@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple de 18 de novembre de 2025 - Ordinari"
 url: "https://www.elpont.cat/media/repository/plens/2025/11_NOVEMBRE/09-25_Convocatoria_ple_18-11-2025.pdf"
-data: "2025"
+data: "2025-11-18"
 pdf: "https://www.elpont.cat/media/repository/plens/2025/11_NOVEMBRE/09-25_Convocatoria_ple_18-11-2025.pdf"
 pagines: 1
 paraules: 290

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17183"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718330008/2020/f9026750-df3b-4b6d-8824-cc7a54bad73a/Acta%20Ple%20Extraordinari%2014092020.pdf"
-data: "2020"
+data: "2020-09-14"
 pdf: "https://media.seu-e.cat/acteca/1718330008/2020/f9026750-df3b-4b6d-8824-cc7a54bad73a/Acta%20Ple%20Extraordinari%2014092020.pdf"
 pagines: 2
 paraules: 307

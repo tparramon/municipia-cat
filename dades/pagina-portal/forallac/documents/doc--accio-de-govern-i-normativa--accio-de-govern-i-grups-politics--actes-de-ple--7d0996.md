@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17902"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790260009/2024/59a80700-774d-454a-b11c-631dee677b64/20240812_Uns%20altres_ACTA%20DEL%20PLE%202024-0004%20[ACTA%20DEL%20PLE%20-%20sessi%f3%20extraordin%e0ria%2014-05-2024%20sorteig%20membres%20Meses%20electorals].doc"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://media.seu-e.cat/acteca/1790260009/2024/59a80700-774d-454a-b11c-631dee677b64/20240812_Uns%20altres_ACTA%20DEL%20PLE%202024-0004%20[ACTA%20DEL%20PLE%20-%20sessi%f3%20extraordin%e0ria%2014-05-2024%20sorteig%20membres%20Meses%20electorals].doc"
 pagines: 1
 paraules: 463

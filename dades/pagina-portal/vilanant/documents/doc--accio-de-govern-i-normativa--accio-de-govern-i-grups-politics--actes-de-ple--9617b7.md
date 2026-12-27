@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722880001/2017/9edaa056-175c-445e-9b4b-3ecd3f12e764/Acta%20%20Ple%20extraordinari%20i%20urgent%2022-11-17.docx"
-data: "2022-11-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/1722880001/2017/9edaa056-175c-445e-9b4b-3ecd3f12e764/Acta%20%20Ple%20extraordinari%20i%20urgent%2022-11-17.docx"
 pagines: 1
 paraules: 707

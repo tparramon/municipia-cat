@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08280"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828020002/2025/c0291235-a6aa-4c55-bcbb-43479cd1fbde/2025_2_PLE%20ORDINARI_20032025.pdf"
-data: "2025"
+data: "2025-03-20"
 pdf: "https://media.seu-e.cat/acteca/828020002/2025/c0291235-a6aa-4c55-bcbb-43479cd1fbde/2025_2_PLE%20ORDINARI_20032025.pdf"
 pagines: 5
 paraules: 1999

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 2/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+2+LLIC+OBRES+PEUSA+08012024.pdf/6a8ad264-f483-4021-92c1-5c4cb966ec56"
-data: "2024"
+data: "2024-01-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+2+LLIC+OBRES+PEUSA+08012024.pdf/6a8ad264-f483-4021-92c1-5c4cb966ec56"
 pagines: 5
 paraules: 1369

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2019/7db53785-c6d3-4176-aaaa-0de6b12614e4/ACTA%20PEXUR%20NUM.%204-2019%20DE%2024-05-2019%20EXTRACTE.pdf"
-data: "2019"
+data: "2019-05-24"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2019/7db53785-c6d3-4176-aaaa-0de6b12614e4/ACTA%20PEXUR%20NUM.%204-2019%20DE%2024-05-2019%20EXTRACTE.pdf"
 pagines: 2
 paraules: 371

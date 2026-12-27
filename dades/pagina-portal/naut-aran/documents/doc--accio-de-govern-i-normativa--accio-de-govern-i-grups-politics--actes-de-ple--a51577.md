@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502540003/2026/d4ef91c8-ee02-4ab4-8e1d-b9d0894cb7e0/Acta%20Ple%20Naut%20Aran%2018-06-26.pdf"
-data: "2018-06-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/2502540003/2026/d4ef91c8-ee02-4ab4-8e1d-b9d0894cb7e0/Acta%20Ple%20Naut%20Aran%2018-06-26.pdf"
 pagines: 37
 paraules: 17416

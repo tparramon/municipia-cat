@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309600000/2023/04e5a4db-1446-4b2f-b0fc-7f93c7ea8a79/27062023_Ple%20organitzacio.pdf"
-data: "2023"
+data: "2023-06-27"
 pdf: "https://media.seu-e.cat/acteca/4309600000/2023/04e5a4db-1446-4b2f-b0fc-7f93c7ea8a79/27062023_Ple%20organitzacio.pdf"
 pagines: 17
 paraules: 7692

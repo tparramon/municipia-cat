@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2014/061d8f28-4876-402c-b7d4-376e38aadfa9/acta%20ordinaria%2027-3-2014.pdf"
-data: "2014"
+data: "2014-03-27"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2014/061d8f28-4876-402c-b7d4-376e38aadfa9/acta%20ordinaria%2027-3-2014.pdf"
 pagines: 23
 paraules: 9085

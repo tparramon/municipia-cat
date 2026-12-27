@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311530008/2019/e3ea87ef-1c6f-4530-bf39-3f4106d43b51/6.-_ACTA_DE_LA_SESSI%d3_12-06-2019.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/4311530008/2019/e3ea87ef-1c6f-4530-bf39-3f4106d43b51/6.-_ACTA_DE_LA_SESSI%d3_12-06-2019.pdf"
 pagines: 1
 paraules: 277

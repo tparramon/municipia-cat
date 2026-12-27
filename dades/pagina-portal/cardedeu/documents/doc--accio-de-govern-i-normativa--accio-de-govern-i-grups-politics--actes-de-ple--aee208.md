@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2013/63c8101e-f10d-4466-978e-a7d1d4b7454a/02-Acta%20Ple%20n%BA%2002%20-%20ordinari%2021-03-2013.doc"
-data: "2013"
+data: "2013-03-21"
 pdf: "https://media.seu-e.cat/acteca/804620002/2013/63c8101e-f10d-4466-978e-a7d1d4b7454a/02-Acta%20Ple%20n%BA%2002%20-%20ordinari%2021-03-2013.doc"
 pagines: 1
 paraules: 43372

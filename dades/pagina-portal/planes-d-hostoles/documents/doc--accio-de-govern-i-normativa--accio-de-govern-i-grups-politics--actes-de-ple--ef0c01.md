@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17133"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713340003/2017/25dcfa9f-8247-43ec-9948-246294e7f91f/6-ACTA%2024102017%20ple%20extraordinari%20MOCIONS.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/1713340003/2017/25dcfa9f-8247-43ec-9948-246294e7f91f/6-ACTA%2024102017%20ple%20extraordinari%20MOCIONS.pdf"
 pagines: 6
 paraules: 2455

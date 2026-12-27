@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2020/4d6d37d5-120c-4089-9f86-fa0ae1e81339/ACTA_PLE%20ORDINARI%2008_2020%2012112020.pdf"
-data: "2020"
+data: "2020-11-12"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2020/4d6d37d5-120c-4089-9f86-fa0ae1e81339/ACTA_PLE%20ORDINARI%2008_2020%2012112020.pdf"
 pagines: 4
 paraules: 268

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703530008/2010/c7c6e522-a20f-457a-862d-b55bd8038644/Acta%2007-2010%20Sessi%f3%20ordin%e0ria%20Ple%206-10-2010.doc"
-data: "2010"
+data: "2010-10-06"
 pdf: "https://media.seu-e.cat/acteca/1703530008/2010/c7c6e522-a20f-457a-862d-b55bd8038644/Acta%2007-2010%20Sessi%f3%20ordin%e0ria%20Ple%206-10-2010.doc"
 pagines: 1
 paraules: 2206

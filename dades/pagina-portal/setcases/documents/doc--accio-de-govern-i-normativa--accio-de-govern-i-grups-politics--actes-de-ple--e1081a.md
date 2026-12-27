@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2013/fba507f3-789d-42a2-8ee4-8b3da0466c07/Acta%2042013%20de%2025072013.pdf"
-data: "2013"
+data: "2013-07-25"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2013/fba507f3-789d-42a2-8ee4-8b3da0466c07/Acta%2042013%20de%2025072013.pdf"
 pagines: 11
 paraules: 4221

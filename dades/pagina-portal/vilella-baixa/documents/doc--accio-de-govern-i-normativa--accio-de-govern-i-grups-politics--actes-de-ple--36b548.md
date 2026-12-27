@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317470005/2025/b8f80e84-5867-420d-a558-4cb7a663c665/extraordinaria%2016-12-2025.pdf"
-data: "2025"
+data: "2025-12-16"
 pdf: "https://media.seu-e.cat/acteca/4317470005/2025/b8f80e84-5867-420d-a558-4cb7a663c665/extraordinaria%2016-12-2025.pdf"
 pagines: 6
 paraules: 2168

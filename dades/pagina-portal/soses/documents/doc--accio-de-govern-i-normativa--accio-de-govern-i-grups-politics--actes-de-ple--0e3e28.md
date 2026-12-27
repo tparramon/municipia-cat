@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2021/4a5df920-25e7-4669-960c-8b2478ad5368/3-%20Acta%20ple%20O%20num%203-2021_25032021.pdf"
-data: "2021"
+data: "2021-03-25"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2021/4a5df920-25e7-4669-960c-8b2478ad5368/3-%20Acta%20ple%20O%20num%203-2021_25032021.pdf"
 pagines: 63
 paraules: 26446

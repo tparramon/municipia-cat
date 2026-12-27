@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08042"
 titol: "Convocatòria"
 url: "https://www.canovesisamalus.cat/media/repository/Convocatoria_Consell_del_Poble_de_Samalus_14-7-2025.pdf"
-data: "2025"
+data: "2025-07-14"
 pdf: "https://www.canovesisamalus.cat/media/repository/Convocatoria_Consell_del_Poble_de_Samalus_14-7-2025.pdf"
 pagines: 1
 paraules: 164

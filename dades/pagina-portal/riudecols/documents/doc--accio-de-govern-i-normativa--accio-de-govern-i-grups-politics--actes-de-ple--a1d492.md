@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312860009/2013/00828f6f-410a-4306-a747-982a42037898/acta%20ple%209-04-2013.pdf"
-data: "2013"
+data: "2013-04-09"
 pdf: "https://media.seu-e.cat/acteca/4312860009/2013/00828f6f-410a-4306-a747-982a42037898/acta%20ple%209-04-2013.pdf"
 pagines: 22
 paraules: 10450

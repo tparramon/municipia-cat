@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 83/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+83+APROVA+BASES+I+CONTRATACIO+15052024.pdf/1aca4bad-0f39-420e-9914-409369d7e453"
-data: "2024"
+data: "2024-05-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+83+APROVA+BASES+I+CONTRATACIO+15052024.pdf/1aca4bad-0f39-420e-9914-409369d7e453"
 pagines: 1
 paraules: 211

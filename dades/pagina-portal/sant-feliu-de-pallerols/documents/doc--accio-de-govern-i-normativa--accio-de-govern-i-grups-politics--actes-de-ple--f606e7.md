@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17161"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716160009/2026/69084d1e-c87f-4ea1-a301-4ae72c9c7a7d/ordinaria26032026.pdf"
-data: "2026"
+data: "2026-03-26"
 pdf: "https://media.seu-e.cat/acteca/1716160009/2026/69084d1e-c87f-4ea1-a301-4ae72c9c7a7d/ordinaria26032026.pdf"
 pagines: 14
 paraules: 5650

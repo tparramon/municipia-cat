@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 41/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+41+LLIC+OBRES+LURDES+PORTA+23032026.pdf/90458d77-4562-4d79-bcc6-9b05c255a4b6"
-data: "2026"
+data: "2026-03-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+41+LLIC+OBRES+LURDES+PORTA+23032026.pdf/90458d77-4562-4d79-bcc6-9b05c255a4b6"
 pagines: 6
 paraules: 1740

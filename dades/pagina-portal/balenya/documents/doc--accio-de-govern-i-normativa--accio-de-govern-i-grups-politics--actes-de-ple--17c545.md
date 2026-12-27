@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801740003/2017/2d7abd4d-2a07-4554-9242-073794d8362f/PLE%2008%2023112017.pdf"
-data: "2017"
+data: "2017-11-23"
 pdf: "https://media.seu-e.cat/acteca/801740003/2017/2d7abd4d-2a07-4554-9242-073794d8362f/PLE%2008%2023112017.pdf"
 pagines: 4
 paraules: 224

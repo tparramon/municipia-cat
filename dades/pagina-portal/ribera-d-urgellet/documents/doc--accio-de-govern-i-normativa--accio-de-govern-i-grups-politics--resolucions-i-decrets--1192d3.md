@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 98/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+98+PAGAMENTS++JULIOL+web+28072021.pdf/1051e962-f151-486e-bf4b-d3b74d037a42"
-data: "2021"
+data: "2021-07-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+98+PAGAMENTS++JULIOL+web+28072021.pdf/1051e962-f151-486e-bf4b-d3b74d037a42"
 pagines: 1
 paraules: 132

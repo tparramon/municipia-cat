@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 94/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+94+AIDA+CORBALAN+11072022.pdf/2fcde451-71d5-446f-a548-91a216ddfb82"
-data: "2022"
+data: "2022-07-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+94+AIDA+CORBALAN+11072022.pdf/2fcde451-71d5-446f-a548-91a216ddfb82"
 pagines: 1
 paraules: 205

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2017/4f6ec960-3a52-4579-bde7-e63c4546e829/ACTA%2003_17%20EXTRA_URGENT%2009032017.pdf"
-data: "2017"
+data: "2017-03-09"
 pdf: "https://media.seu-e.cat/acteca/825890004/2017/4f6ec960-3a52-4579-bde7-e63c4546e829/ACTA%2003_17%20EXTRA_URGENT%2009032017.pdf"
 pagines: 5
 paraules: 2079

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08204"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820420002/2020/2e90b403-1f4b-4d23-a405-9bc89c39e96f/ACTA%20DEL%20PLE%202020-0001%20[Acta%20Ple%20Ordinari%20n%fam.%201-2020%20de%20data%20%2030-1-2020].pdf"
-data: "2020"
+data: "2020-01-30"
 pdf: "https://media.seu-e.cat/acteca/820420002/2020/2e90b403-1f4b-4d23-a405-9bc89c39e96f/ACTA%20DEL%20PLE%202020-0001%20[Acta%20Ple%20Ordinari%20n%fam.%201-2020%20de%20data%20%2030-1-2020].pdf"
 pagines: 18
 paraules: 4720

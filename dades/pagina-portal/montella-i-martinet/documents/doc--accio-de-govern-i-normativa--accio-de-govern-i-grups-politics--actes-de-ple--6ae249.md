@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2023/3243e995-942e-4585-ba13-5bdb363a6540/05%2023-06-2023%20-Mesa%20electoral%20Generals-.pdf"
-data: "2023"
+data: "2023-06-23"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2023/3243e995-942e-4585-ba13-5bdb363a6540/05%2023-06-2023%20-Mesa%20electoral%20Generals-.pdf"
 pagines: 2
 paraules: 454

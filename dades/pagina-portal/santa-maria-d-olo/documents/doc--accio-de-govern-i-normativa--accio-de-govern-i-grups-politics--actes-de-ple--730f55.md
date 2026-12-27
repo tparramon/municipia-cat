@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2017/4646d564-818a-4aba-96a4-46ca8ecaf338/ACTA%2004_17%20ORDINARI%2027042017.pdf"
-data: "2017"
+data: "2017-04-27"
 pdf: "https://media.seu-e.cat/acteca/825890004/2017/4646d564-818a-4aba-96a4-46ca8ecaf338/ACTA%2004_17%20ORDINARI%2027042017.pdf"
 pagines: 36
 paraules: 15252

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2023/82ff92e0-b80e-4b82-848d-b6d26e7aa351/Acta%20n%BA5%20-%2014-06-2023%20-%20tancament%20legislatura.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2023/82ff92e0-b80e-4b82-848d-b6d26e7aa351/Acta%20n%BA5%20-%2014-06-2023%20-%20tancament%20legislatura.pdf"
 pagines: 1
 paraules: 288

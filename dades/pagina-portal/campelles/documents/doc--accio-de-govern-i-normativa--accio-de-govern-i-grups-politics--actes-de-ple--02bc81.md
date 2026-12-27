@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703720002/2015/36757c67-6400-4ec8-84b9-a55a504be572/Ple%20extraordinari%2023-1-2015.pdf"
-data: "2015"
+data: "2015-01-23"
 pdf: "https://media.seu-e.cat/acteca/1703720002/2015/36757c67-6400-4ec8-84b9-a55a504be572/Ple%20extraordinari%2023-1-2015.pdf"
 pagines: 2
 paraules: 1014

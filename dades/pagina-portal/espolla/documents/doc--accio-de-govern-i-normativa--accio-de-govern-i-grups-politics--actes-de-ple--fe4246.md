@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2017/45988bfc-cb98-4d8b-9115-4512185f2460/ACTA_PLE%20EXTRA%20URGENT%2024102017.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2017/45988bfc-cb98-4d8b-9115-4512185f2460/ACTA_PLE%20EXTRA%20URGENT%2024102017.pdf"
 pagines: 3
 paraules: 174

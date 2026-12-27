@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2019/79a9676e-2b1d-43ea-af47-4a972eb619b8/8.-19%20ACTA%20SESSI%d3%20PLE%20DE%2003-09-2019.pdf"
-data: "2019"
+data: "2019-09-03"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2019/79a9676e-2b1d-43ea-af47-4a972eb619b8/8.-19%20ACTA%20SESSI%d3%20PLE%20DE%2003-09-2019.pdf"
 pagines: 31
 paraules: 13512

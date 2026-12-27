@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43084"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308460009/2011/111e59f1-52f2-46b2-8da4-2138fa423f4c/PLE%2003.2011_26042011_signat.pdf"
-data: "2011"
+data: "2011-04-26"
 pdf: "https://media.seu-e.cat/acteca/4308460009/2011/111e59f1-52f2-46b2-8da4-2138fa423f4c/PLE%2003.2011_26042011_signat.pdf"
 pagines: 3
 paraules: 729

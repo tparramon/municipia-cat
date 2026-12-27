@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43147"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314760009/2017/a729e64c-ae20-44bd-9000-fb8ab992802a/22112017eleccions.pdf"
-data: "2017"
+data: "2017-11-22"
 pdf: "https://media.seu-e.cat/acteca/4314760009/2017/a729e64c-ae20-44bd-9000-fb8ab992802a/22112017eleccions.pdf"
 pagines: 4
 paraules: 389

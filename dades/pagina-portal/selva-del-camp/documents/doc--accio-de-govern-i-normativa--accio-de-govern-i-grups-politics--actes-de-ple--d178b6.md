@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2026/a98000be-5357-4ebf-8fcf-d7b8eb6314ac/2-ACTA_PLE_16-04-2024_ordinaria_ss.pdf"
-data: "2026"
+data: "2024-04-16"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2026/a98000be-5357-4ebf-8fcf-d7b8eb6314ac/2-ACTA_PLE_16-04-2024_ordinaria_ss.pdf"
 pagines: 45
 paraules: 18122

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790320002/2018/77b22a1a-16e3-46b5-bf49-a39b1c2d4f63/PLE%20ORD%2013062018%203-18.pdf"
-data: "2018"
+data: "2018-06-13"
 pdf: "https://media.seu-e.cat/acteca/1790320002/2018/77b22a1a-16e3-46b5-bf49-a39b1c2d4f63/PLE%20ORD%2013062018%203-18.pdf"
 pagines: 13
 paraules: 4360

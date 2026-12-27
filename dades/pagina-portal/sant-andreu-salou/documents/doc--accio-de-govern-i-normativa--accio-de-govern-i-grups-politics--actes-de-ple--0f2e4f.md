@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2021/39c3b7f3-3f9a-4f50-8210-1d605dce4d27/acta%20ple%20extraordinari%20i%20urgent%20sas%2004052021.pdf"
-data: "2021"
+data: "2021-05-04"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2021/39c3b7f3-3f9a-4f50-8210-1d605dce4d27/acta%20ple%20extraordinari%20i%20urgent%20sas%2004052021.pdf"
 pagines: 22
 paraules: 7937

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43009"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300940003/2011/5558fcb9-135f-45f1-9898-8055ea5b3239/5-%20acta%20ple%2018-5-2011.doc"
-data: "2011"
+data: "2011-05-18"
 pdf: "https://media.seu-e.cat/acteca/4300940003/2011/5558fcb9-135f-45f1-9898-8055ea5b3239/5-%20acta%20ple%2018-5-2011.doc"
 pagines: 1
 paraules: 2706

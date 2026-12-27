@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 68/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+68+TARGETA+APARCAMENT+JUAN+C.+DONAIRE+09072025.pdf/083b6c88-b3ec-4d51-b4f2-7cf36dd1634c"
-data: "2025"
+data: "2025-07-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+68+TARGETA+APARCAMENT+JUAN+C.+DONAIRE+09072025.pdf/083b6c88-b3ec-4d51-b4f2-7cf36dd1634c"
 pagines: 1
 paraules: 195

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 59/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+59+LLIC+OBRES+CARMEN+DURO+27042026.pdf/0e028c8f-37af-4951-bb9d-bcef2eb0f301"
-data: "2026"
+data: "2026-04-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+59+LLIC+OBRES+CARMEN+DURO+27042026.pdf/0e028c8f-37af-4951-bb9d-bcef2eb0f301"
 pagines: 5
 paraules: 1250

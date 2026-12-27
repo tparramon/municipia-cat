@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2019/655adaab-fa77-440e-b55d-9866e6791f13/ACTA%20PLE%2023052019.pdf"
-data: "2019"
+data: "2019-05-23"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2019/655adaab-fa77-440e-b55d-9866e6791f13/ACTA%20PLE%2023052019.pdf"
 pagines: 3
 paraules: 819

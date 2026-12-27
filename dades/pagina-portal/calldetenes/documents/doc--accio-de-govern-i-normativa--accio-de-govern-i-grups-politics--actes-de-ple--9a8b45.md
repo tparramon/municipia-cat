@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2013/8bffb1bd-48e3-4368-9a4b-ab57071d58ff/6.-ACTA%20DE%20SESSIO%20EXTRAORDINARIA%20DEL%20PLE%2010-05-2013.docx"
-data: "2013"
+data: "2013-05-10"
 pdf: "https://media.seu-e.cat/acteca/803700000/2013/8bffb1bd-48e3-4368-9a4b-ab57071d58ff/6.-ACTA%20DE%20SESSIO%20EXTRAORDINARIA%20DEL%20PLE%2010-05-2013.docx"
 pagines: 1
 paraules: 5628

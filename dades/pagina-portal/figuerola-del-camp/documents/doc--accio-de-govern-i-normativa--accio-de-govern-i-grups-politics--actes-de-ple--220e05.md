@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43059"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305930008/2013/d665e286-5197-4945-8534-c9598bf26e1a/Acta%2005-2013%2024-05-2013.pdf"
-data: "2013"
+data: "2013-05-24"
 pdf: "https://media.seu-e.cat/acteca/4305930008/2013/d665e286-5197-4945-8534-c9598bf26e1a/Acta%2005-2013%2024-05-2013.pdf"
 pagines: 8
 paraules: 3148

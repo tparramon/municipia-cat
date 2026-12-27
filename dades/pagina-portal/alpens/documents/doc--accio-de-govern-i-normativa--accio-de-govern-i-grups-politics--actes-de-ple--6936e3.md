@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800440003/2020/b0f39dc8-6d1b-46ce-97b9-687be04aa083/ACTA%20PLE%2004-2020_21092020.pdf"
-data: "2020"
+data: "2020-09-21"
 pdf: "https://media.seu-e.cat/acteca/800440003/2020/b0f39dc8-6d1b-46ce-97b9-687be04aa083/ACTA%20PLE%2004-2020_21092020.pdf"
 pagines: 20
 paraules: 9616

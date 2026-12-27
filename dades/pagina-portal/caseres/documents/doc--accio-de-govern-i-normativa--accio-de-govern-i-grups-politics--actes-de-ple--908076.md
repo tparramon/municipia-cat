@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304190004/2017/f4355b67-3ce7-44d8-983e-a234ce7447a3/ACTA_PLE_ORD_5%2027-09-17-1signat.pdf"
-data: "2027-09-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/4304190004/2017/f4355b67-3ce7-44d8-983e-a234ce7447a3/ACTA_PLE_ORD_5%2027-09-17-1signat.pdf"
 pagines: 21
 paraules: 8449

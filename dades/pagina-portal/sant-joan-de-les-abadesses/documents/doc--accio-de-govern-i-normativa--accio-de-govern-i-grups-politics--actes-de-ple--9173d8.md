@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2017/315aea3d-5deb-45e8-a12e-ae9576aaee5d/ACTA%20PLE%20DE%2027-02-2017%20SIGNADA.pdf"
-data: "2017"
+data: "2017-02-27"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2017/315aea3d-5deb-45e8-a12e-ae9576aaee5d/ACTA%20PLE%20DE%2027-02-2017%20SIGNADA.pdf"
 pagines: 4
 paraules: 149

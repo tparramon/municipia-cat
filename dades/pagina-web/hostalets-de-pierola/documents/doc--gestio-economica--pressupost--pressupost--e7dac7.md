@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08162"
 titol: "CERT_PLE_DONAR COMPTE INFORME AVALUACIO ESTABILITAT PRESSUPOSTARIA – LIQUIDACIO 2022_24052023"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/02/CERT_PLE_DONAR-COMPTE-INFORME-AVALUACIO-ESTABILITAT-PRESSUPOSTARIA-LIQUIDACIO-2022_24052023-1.pdf"
-data: "2024"
+data: "2023-05-24"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/02/CERT_PLE_DONAR-COMPTE-INFORME-AVALUACIO-ESTABILITAT-PRESSUPOSTARIA-LIQUIDACIO-2022_24052023-1.pdf"
 pagines: 10
 paraules: 4789

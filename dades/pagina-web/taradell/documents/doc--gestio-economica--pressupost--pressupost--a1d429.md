@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08278"
 titol: "Informe d'avaluació del compliment de l'objectiu d'estabilitat de la liquidació del pressupost 2023"
 url: "https://www.taradell.cat/documents/informe-davaluacio-del-compliment-de-lobjectiu-destabilitat-de-la-liquidacio-del-pressupost-2023-11022025-162517.pdf"
-data: "2023"
+data: "2025-02-11"
 pdf: "https://www.taradell.cat/documents/informe-davaluacio-del-compliment-de-lobjectiu-destabilitat-de-la-liquidacio-del-pressupost-2023-11022025-162517.pdf"
 pagines: 4
 paraules: 1491

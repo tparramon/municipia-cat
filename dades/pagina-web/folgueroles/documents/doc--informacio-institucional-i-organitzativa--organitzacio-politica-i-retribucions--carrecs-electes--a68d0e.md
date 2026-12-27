@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08083"
 titol: "Anunci BOPB règim de dedicacions, retribucions i indemnitzacions acalde i regidors mandat 2023-2027"
 url: "https://www.folgueroles.cat/media/repository/ajuntament/organitzacio_ajuntament/ANUNCI_BOPB_REGIM_DEDICACIONS_RETRIBUCIONS_I_INDEMNITZACIONS_ALCALDE_I_REGIDORS_25072023.pdf"
-data: "2023"
+data: "2023-07-25"
 pdf: "https://www.folgueroles.cat/media/repository/ajuntament/organitzacio_ajuntament/ANUNCI_BOPB_REGIM_DEDICACIONS_RETRIBUCIONS_I_INDEMNITZACIONS_ALCALDE_I_REGIDORS_25072023.pdf"
 pagines: 2
 paraules: 549

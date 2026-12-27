@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 44/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+44+ADHESIO+PLA+CORRESPONSABLES+26032026.pdf/58c9656c-6f64-42b0-b9f2-eba9b63f5938"
-data: "2026"
+data: "2026-03-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+44+ADHESIO+PLA+CORRESPONSABLES+26032026.pdf/58c9656c-6f64-42b0-b9f2-eba9b63f5938"
 pagines: 7
 paraules: 2047

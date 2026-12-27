@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 186/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+186+BAIXA+INCLUSIO+INDEGUDA+PADRO+HABITANTS+11122024.pdf/c5561345-787a-41b8-af78-b6b5ed7cc548"
-data: "2024"
+data: "2024-12-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+186+BAIXA+INCLUSIO+INDEGUDA+PADRO+HABITANTS+11122024.pdf/c5561345-787a-41b8-af78-b6b5ed7cc548"
 pagines: 3
 paraules: 569

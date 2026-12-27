@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 8/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+8+ASSABENTAT+CAL+GALABERT+SCP+29012025.pdf/1843127b-c5f1-4842-912e-8f67b91fa09d"
-data: "2025"
+data: "2025-01-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+8+ASSABENTAT+CAL+GALABERT+SCP+29012025.pdf/1843127b-c5f1-4842-912e-8f67b91fa09d"
 pagines: 5
 paraules: 816

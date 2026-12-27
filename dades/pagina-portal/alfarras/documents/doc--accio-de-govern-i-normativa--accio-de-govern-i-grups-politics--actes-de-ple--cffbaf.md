@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25013"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501380001/2017/78afa2b1-422b-4cda-a272-5229c97ae31a/Acta%204-5-2017_signat.pdf"
-data: "2017"
+data: "2017-05-04"
 pdf: "https://media.seu-e.cat/acteca/2501380001/2017/78afa2b1-422b-4cda-a272-5229c97ae31a/Acta%204-5-2017_signat.pdf"
 pagines: 31
 paraules: 19901

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 36/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+36+ACORD+ACM-ENDESA+13032026.pdf/431ce912-66ea-48ee-8a32-ad5162203864"
-data: "2026"
+data: "2026-03-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+36+ACORD+ACM-ENDESA+13032026.pdf/431ce912-66ea-48ee-8a32-ad5162203864"
 pagines: 5
 paraules: 1957

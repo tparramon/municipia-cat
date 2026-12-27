@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2019/9abcfb67-e73e-4e02-bc59-4232036d4f27/Acta%20Ple%20Ordinari%2030042019.pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2019/9abcfb67-e73e-4e02-bc59-4232036d4f27/Acta%20Ple%20Ordinari%2030042019.pdf"
 pagines: 14
 paraules: 5773

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Acta del Ple del 6 d'abril de 2022"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2022/02_2022/ACTA_PLE_2_2022_ORDINARI_06042022.pdf"
-data: "2022"
+data: "2022-04-06"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2022/02_2022/ACTA_PLE_2_2022_ORDINARI_06042022.pdf"
 pagines: 13
 paraules: 7144

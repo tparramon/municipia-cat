@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890580001/2016/d155f208-59cc-4626-bf99-a963cbb86b26/ACTA%20PLE%20EXTRAORDINARI%20-%20%20NUM.%209%20-%2004-11-17-.pdf"
-data: "2004-11-17"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/890580001/2016/d155f208-59cc-4626-bf99-a963cbb86b26/ACTA%20PLE%20EXTRAORDINARI%20-%20%20NUM.%209%20-%2004-11-17-.pdf"
 pagines: 2
 paraules: 736

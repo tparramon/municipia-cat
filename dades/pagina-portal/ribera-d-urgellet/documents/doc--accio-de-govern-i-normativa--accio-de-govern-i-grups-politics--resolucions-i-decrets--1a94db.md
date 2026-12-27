@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 52/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+52+PAGAMENTS+MAR%C3%87+25032024.pdf/196ad799-b0fd-4a02-aa31-1a4adb5df8c5"
-data: "2024"
+data: "2024-03-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+52+PAGAMENTS+MAR%C3%87+25032024.pdf/196ad799-b0fd-4a02-aa31-1a4adb5df8c5"
 pagines: 2
 paraules: 338

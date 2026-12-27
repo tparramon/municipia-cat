@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2022/0c2456e9-bdc7-4cb9-9e24-e0ff4d3085d3/3-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2011-04-2022.pdf"
-data: "2022"
+data: "2022-04-11"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2022/0c2456e9-bdc7-4cb9-9e24-e0ff4d3085d3/3-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2011-04-2022.pdf"
 pagines: 4
 paraules: 1597

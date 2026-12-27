@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni SAIAR 2023"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_SAIAR-2023-ELS-HOSTALETS-DE-PIEROLA_14122023.pdf"
-data: "2023"
+data: "2023-12-14"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_SAIAR-2023-ELS-HOSTALETS-DE-PIEROLA_14122023.pdf"
 pagines: 36
 paraules: 14431

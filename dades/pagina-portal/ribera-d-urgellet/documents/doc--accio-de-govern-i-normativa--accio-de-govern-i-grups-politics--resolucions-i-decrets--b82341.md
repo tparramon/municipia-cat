@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 57/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+57+LLIC+OBRES+MARIA+TORRENT+27042026.pdf/4b01dafe-ba06-41b9-83c0-eb76d6a30197"
-data: "2026"
+data: "2026-04-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+57+LLIC+OBRES+MARIA+TORRENT+27042026.pdf/4b01dafe-ba06-41b9-83c0-eb76d6a30197"
 pagines: 6
 paraules: 1415

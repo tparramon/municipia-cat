@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513510007/2025/d724074c-bc56-4b37-a1a1-5d6ffe8da3d7/20250609_Acta_ACTA%20DEL%20PLE%2028-04-2025.pdf"
-data: "2025"
+data: "2025-04-28"
 pdf: "https://media.seu-e.cat/acteca/2513510007/2025/d724074c-bc56-4b37-a1a1-5d6ffe8da3d7/20250609_Acta_ACTA%20DEL%20PLE%2028-04-2025.pdf"
 pagines: 7
 paraules: 2925

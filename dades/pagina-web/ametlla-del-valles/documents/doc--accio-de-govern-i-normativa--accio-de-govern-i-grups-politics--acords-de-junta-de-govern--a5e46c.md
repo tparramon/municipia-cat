@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 10 de desembre de 2019"
 url: "https://www.ametlla.cat/media/repository/jgl/2019/propostes_aprovades_a_la_junta_de_govern_local_de_data_10-12-2019.pdf"
-data: "2019"
+data: "2019-12-10"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2019/propostes_aprovades_a_la_junta_de_govern_local_de_data_10-12-2019.pdf"
 pagines: 2
 paraules: 499

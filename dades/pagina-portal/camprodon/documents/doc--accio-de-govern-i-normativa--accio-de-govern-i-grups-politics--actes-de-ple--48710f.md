@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703910007/2017/0a7aef90-db67-46e8-96b7-1a069f2ef08e/Acta%20Ple%2028-06-2017extraordin%e0ria.pdf"
-data: "2017"
+data: "2017-06-28"
 pdf: "https://media.seu-e.cat/acteca/1703910007/2017/0a7aef90-db67-46e8-96b7-1a069f2ef08e/Acta%20Ple%2028-06-2017extraordin%e0ria.pdf"
 pagines: 3
 paraules: 752

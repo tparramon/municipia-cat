@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
 municipi: "43904"
 titol: "Publicitat 2026"
 url: "https://seu-e.cat/documents/28831/20497540/publicitat+a+10-11-2026.pdf/27c39271-7cf8-4f30-8897-805bef22b8b1"
-data: "2026"
+data: "2026-11-10"
 pdf: "https://seu-e.cat/documents/28831/20497540/publicitat+a+10-11-2026.pdf/27c39271-7cf8-4f30-8897-805bef22b8b1"
 pagines: 6
 paraules: 1685

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2015/fc527d7a-1c63-402c-8bdf-aa2d5a8bf745/Acta%20Ple%2024112015.pdf"
-data: "2015"
+data: "2015-11-24"
 pdf: "https://media.seu-e.cat/acteca/808110007/2015/fc527d7a-1c63-402c-8bdf-aa2d5a8bf745/Acta%20Ple%2024112015.pdf"
 pagines: 7
 paraules: 3131

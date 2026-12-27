@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08152"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/815210007/2026/48ff275d-d951-47ba-9a5f-9d6f4a8e1ca6/ACTA%20PLE%20ORDINARI%2005032026_2026_10.pdf"
-data: "2026"
+data: "2026-03-05"
 pdf: "https://media.seu-e.cat/acteca/815210007/2026/48ff275d-d951-47ba-9a5f-9d6f4a8e1ca6/ACTA%20PLE%20ORDINARI%2005032026_2026_10.pdf"
 pagines: 51
 paraules: 31565

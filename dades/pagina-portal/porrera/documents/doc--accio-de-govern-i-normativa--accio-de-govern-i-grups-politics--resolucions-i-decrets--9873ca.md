@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43114"
 titol: "Decrets_13-12-2016"
 url: "https://seu-e.cat/documents/1475051/7294976/Decrets_13-12-2016/e72f5228-e72a-453c-8c03-fc642e631fe0"
-data: "2016"
+data: "2016-12-13"
 pdf: "https://seu-e.cat/documents/1475051/7294976/Decrets_13-12-2016/e72f5228-e72a-453c-8c03-fc642e631fe0"
 pagines: 1
 paraules: 418

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2020/d5aa301a-d863-4165-9f7d-65dc173aa36f/20200617_Acta_Acta%20ple_ACTA%20DEL%20PLE%202020-0001%20[ACTA%20PLE%20EXTRAORDINARI%2027-05-2020].pdf"
-data: "2020"
+data: "2020-05-27"
 pdf: "https://media.seu-e.cat/acteca/809960009/2020/d5aa301a-d863-4165-9f7d-65dc173aa36f/20200617_Acta_Acta%20ple_ACTA%20DEL%20PLE%202020-0001%20[ACTA%20PLE%20EXTRAORDINARI%2027-05-2020].pdf"
 pagines: 3
 paraules: 1829

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Anunci"
 url: "https://www.jorba.cat/media/repository/documents_oficials/2026/ANUNCI_USOS_PROVISIONALS_SOLERES_SUPORT_PISTES_PADEL_29122025-1.PDF"
-data: "2026"
+data: "2025-12-29"
 pdf: "https://www.jorba.cat/media/repository/documents_oficials/2026/ANUNCI_USOS_PROVISIONALS_SOLERES_SUPORT_PISTES_PADEL_29122025-1.PDF"
 pagines: 2
 paraules: 370

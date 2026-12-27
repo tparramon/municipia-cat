@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2016/7156391a-63fc-4bc4-bab9-d7ddbcb7ea1e/Acta%202%20Ple%2031-03-2016%20Les%20Llosses.pdf"
-data: "2016"
+data: "2016-03-31"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2016/7156391a-63fc-4bc4-bab9-d7ddbcb7ea1e/Acta%202%20Ple%2031-03-2016%20Les%20Llosses.pdf"
 pagines: 19
 paraules: 8657

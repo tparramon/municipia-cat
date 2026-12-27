@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 41/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+41+RETIRADA+LAND+ROVER+20032023.pdf/e221eb18-ac7a-4308-8a31-73161ebf598b"
-data: "2023"
+data: "2023-03-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+41+RETIRADA+LAND+ROVER+20032023.pdf/e221eb18-ac7a-4308-8a31-73161ebf598b"
 pagines: 1
 paraules: 219

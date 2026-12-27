@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2020/ad259688-a996-46a8-a11a-883034be730e/Acta%20sessio%20ordinaria%2021102020%20signada.pdf"
-data: "2020"
+data: "2020-10-21"
 pdf: "https://media.seu-e.cat/acteca/802530008/2020/ad259688-a996-46a8-a11a-883034be730e/Acta%20sessio%20ordinaria%2021102020%20signada.pdf"
 pagines: 67
 paraules: 27082

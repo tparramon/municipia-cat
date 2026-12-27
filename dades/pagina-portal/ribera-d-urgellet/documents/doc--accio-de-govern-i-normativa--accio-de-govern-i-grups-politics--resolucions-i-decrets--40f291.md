@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 56/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+56+INCORPORA+ROMANENT+20042023.pdf/5c16e0c0-3328-448a-992f-42c376387b78"
-data: "2023"
+data: "2023-04-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+56+INCORPORA+ROMANENT+20042023.pdf/5c16e0c0-3328-448a-992f-42c376387b78"
 pagines: 2
 paraules: 306

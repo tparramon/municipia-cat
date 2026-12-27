@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25030"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503060009/2020/599c386d-6c50-4831-8a61-689b1b6895de/04%2013-10-2020%20-Sense%20dades%20personals-.pdf"
-data: "2020"
+data: "2020-10-13"
 pdf: "https://media.seu-e.cat/acteca/2503060009/2020/599c386d-6c50-4831-8a61-689b1b6895de/04%2013-10-2020%20-Sense%20dades%20personals-.pdf"
 pagines: 12
 paraules: 5109

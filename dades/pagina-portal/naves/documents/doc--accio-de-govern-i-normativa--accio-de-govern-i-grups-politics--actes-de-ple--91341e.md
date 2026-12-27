@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2024/6ba91f25-357d-477d-837e-acd111d5f3db/ACTA%204-24%20DEL%20PLE%20ORDINARI%20DEL%2028-06-2024.pdf"
-data: "2024"
+data: "2024-06-28"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2024/6ba91f25-357d-477d-837e-acd111d5f3db/ACTA%204-24%20DEL%20PLE%20ORDINARI%20DEL%2028-06-2024.pdf"
 pagines: 8
 paraules: 4644

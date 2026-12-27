@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-4: 20 de febrer de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-02-20.pdf/dbd4017b-0491-483d-a7c1-a83121e86278"
-data: "2026"
+data: "2026-02-20"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-02-20.pdf/dbd4017b-0491-483d-a7c1-a83121e86278"
 pagines: 1
 paraules: 321

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811670005/2018/e46435aa-4c29-4e56-bf3c-37d840ae865e/1032%200002%202018%20ACTA_PLE%20MAIG%202_18%2028_05%2008052018.pdf_signat.pdf_signat.pdf"
-data: "2018"
+data: "2018-05-08"
 pdf: "https://media.seu-e.cat/acteca/811670005/2018/e46435aa-4c29-4e56-bf3c-37d840ae865e/1032%200002%202018%20ACTA_PLE%20MAIG%202_18%2028_05%2008052018.pdf_signat.pdf_signat.pdf"
 pagines: 8
 paraules: 2689

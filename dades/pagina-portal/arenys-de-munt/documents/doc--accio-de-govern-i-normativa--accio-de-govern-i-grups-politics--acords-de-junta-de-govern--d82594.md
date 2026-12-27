@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08007"
 titol: "Junta de Govern de 22 de febrer de 2016"
 url: "https://seu-e.cat/documents/2474803/3390323/ACORDS+JUNTA+22022016.pdf/64ef922b-6ef4-45bc-8cea-a0d44979c2fb"
-data: "2016"
+data: "2016-02-22"
 pdf: "https://seu-e.cat/documents/2474803/3390323/ACORDS+JUNTA+22022016.pdf/64ef922b-6ef4-45bc-8cea-a0d44979c2fb"
 pagines: 51
 paraules: 29437

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2022/f9cd67e2-1f76-4c21-91a8-d7161e205ff4/acta_ajunt_extra_28042022.pdf"
-data: "2022"
+data: "2022-04-28"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2022/f9cd67e2-1f76-4c21-91a8-d7161e205ff4/acta_ajunt_extra_28042022.pdf"
 pagines: 12
 paraules: 3926

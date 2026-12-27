@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2025/cd0368e3-ed5a-45c3-a3d6-c1b7d8ab3827/Acta%2016122025%20ordinari.pdf"
-data: "2025"
+data: "2025-12-16"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2025/cd0368e3-ed5a-45c3-a3d6-c1b7d8ab3827/Acta%2016122025%20ordinari.pdf"
 pagines: 53
 paraules: 21968

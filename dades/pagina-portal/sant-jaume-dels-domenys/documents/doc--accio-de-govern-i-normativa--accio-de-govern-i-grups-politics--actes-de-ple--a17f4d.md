@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2018/d3cc347f-20bb-44f8-8d20-530ff94b517e/ACTA%20DEL%20PLE%20EXTRAORDINARI%2023-11-2018.pdf"
-data: "2018"
+data: "2018-11-23"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2018/d3cc347f-20bb-44f8-8d20-530ff94b517e/ACTA%20DEL%20PLE%20EXTRAORDINARI%2023-11-2018.pdf"
 pagines: 11
 paraules: 6118

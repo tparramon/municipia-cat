@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809240003/2013/5903f174-dd06-464b-b36b-84dd49b9f07d/ACTA%20PLE%202013-02-05.pdf"
-data: "2013"
+data: "2013-02-05"
 pdf: "https://media.seu-e.cat/acteca/809240003/2013/5903f174-dd06-464b-b36b-84dd49b9f07d/ACTA%20PLE%202013-02-05.pdf"
 pagines: 16
 paraules: 5435

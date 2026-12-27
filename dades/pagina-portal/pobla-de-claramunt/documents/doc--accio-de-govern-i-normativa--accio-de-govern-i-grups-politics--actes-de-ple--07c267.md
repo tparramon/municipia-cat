@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816530008/2022/730ff878-4ec5-4328-a8b7-fcbbf83d8fdb/2022_1108%2003%20ACTA%20Ple%20ordinari%2020-07-2022_2023_1.pdf"
-data: "2022"
+data: "2022-07-20"
 pdf: "https://media.seu-e.cat/acteca/816530008/2022/730ff878-4ec5-4328-a8b7-fcbbf83d8fdb/2022_1108%2003%20ACTA%20Ple%20ordinari%2020-07-2022_2023_1.pdf"
 pagines: 22
 paraules: 9134

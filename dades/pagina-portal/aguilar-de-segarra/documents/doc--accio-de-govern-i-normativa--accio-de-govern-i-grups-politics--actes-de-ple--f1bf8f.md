@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2023/855f26c2-908a-4249-ad86-4fe6aac1d480/ACTA_PLE_2023_10_EXTRAORDINARI%20DEL%20DIA%203%20DE%20JULIOL%20DE%202023_03072023.pdf"
-data: "2023"
+data: "2023-07-03"
 pdf: "https://media.seu-e.cat/acteca/800230008/2023/855f26c2-908a-4249-ad86-4fe6aac1d480/ACTA_PLE_2023_10_EXTRAORDINARI%20DEL%20DIA%203%20DE%20JULIOL%20DE%202023_03072023.pdf"
 pagines: 8
 paraules: 2502

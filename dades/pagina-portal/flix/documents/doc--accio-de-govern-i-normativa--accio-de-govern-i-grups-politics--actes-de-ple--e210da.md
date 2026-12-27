@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43060"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306070005/2020/d0ad1a34-acce-4f98-a758-d8f02adebc33/Acta%20Ple%2027-08-2020.pdf"
-data: "2020"
+data: "2020-08-27"
 pdf: "https://media.seu-e.cat/acteca/4306070005/2020/d0ad1a34-acce-4f98-a758-d8f02adebc33/Acta%20Ple%2027-08-2020.pdf"
 pagines: 25
 paraules: 11641

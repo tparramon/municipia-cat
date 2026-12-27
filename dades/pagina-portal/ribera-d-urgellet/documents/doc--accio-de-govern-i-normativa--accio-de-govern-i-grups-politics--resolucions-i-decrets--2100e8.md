@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 107/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+107+TARGETA+APARCAMENT+RAMONA+BACH+07092026.pdf/fd0220a6-c557-40ac-b3c5-6bccca3a2614"
-data: "2026"
+data: "2026-09-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+107+TARGETA+APARCAMENT+RAMONA+BACH+07092026.pdf/fd0220a6-c557-40ac-b3c5-6bccca3a2614"
 pagines: 1
 paraules: 216

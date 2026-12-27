@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2015/bc055d32-b4fe-4c1f-887d-5bbcf018c964/Ple%2008%202015-06-13%20extra%20constitutiu.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/827850006/2015/bc055d32-b4fe-4c1f-887d-5bbcf018c964/Ple%2008%202015-06-13%20extra%20constitutiu.pdf"
 pagines: 10
 paraules: 3985

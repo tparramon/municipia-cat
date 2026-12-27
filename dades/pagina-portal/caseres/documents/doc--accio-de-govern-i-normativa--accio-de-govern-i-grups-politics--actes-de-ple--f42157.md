@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304190004/2011/58bcff98-1654-4686-9e52-87241f8dc5ed/Acta%20Ple%2025-10-2011.pdf_signat.pdf"
-data: "2011"
+data: "2011-10-25"
 pdf: "https://media.seu-e.cat/acteca/4304190004/2011/58bcff98-1654-4686-9e52-87241f8dc5ed/Acta%20Ple%2025-10-2011.pdf_signat.pdf"
 pagines: 3
 paraules: 984

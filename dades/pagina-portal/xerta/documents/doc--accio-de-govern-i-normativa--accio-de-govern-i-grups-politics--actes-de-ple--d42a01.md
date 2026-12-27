@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2026/de5e225e-1daa-4e3c-ac02-89404f311171/Acta_Sessio_15_ple_extrordinari_02-11-2026.pdf"
-data: "2026"
+data: "2026-11-02"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2026/de5e225e-1daa-4e3c-ac02-89404f311171/Acta_Sessio_15_ple_extrordinari_02-11-2026.pdf"
 pagines: 5
 paraules: 1512

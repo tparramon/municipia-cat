@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2024/98b60f7d-38b3-4ba1-8f10-af6de7e8831f/Acta%204-4-2024%20anonimitzada.pdf"
-data: "2024"
+data: "2024-04-04"
 pdf: "https://media.seu-e.cat/acteca/801800000/2024/98b60f7d-38b3-4ba1-8f10-af6de7e8831f/Acta%204-4-2024%20anonimitzada.pdf"
 pagines: 147
 paraules: 57358

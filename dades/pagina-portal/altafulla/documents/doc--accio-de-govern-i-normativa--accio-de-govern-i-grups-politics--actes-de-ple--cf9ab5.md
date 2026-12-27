@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301200000/2022/ce8b24f0-f8ec-4383-80c0-289b3a0a1be5/Acta%20Ple%20Ext%202022-02-03.pdf"
-data: "2022"
+data: "2022-02-03"
 pdf: "https://media.seu-e.cat/acteca/4301200000/2022/ce8b24f0-f8ec-4383-80c0-289b3a0a1be5/Acta%20Ple%20Ext%202022-02-03.pdf"
 pagines: 3
 paraules: 1004

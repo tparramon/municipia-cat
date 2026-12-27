@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2017/b4e8fea5-d171-4242-98f1-be53bf4bb22a/2.-%20Acta%20ple%20ordinari%2016-3-2017.pdf"
-data: "2017"
+data: "2017-03-16"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2017/b4e8fea5-d171-4242-98f1-be53bf4bb22a/2.-%20Acta%20ple%20ordinari%2016-3-2017.pdf"
 pagines: 36
 paraules: 14702

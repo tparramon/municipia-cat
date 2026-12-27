@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715820002/2017/4452080d-e60b-4ea8-826f-9c6628311da6/Acta%20Sessi%f3%20%2022-11-17.pdf"
-data: "2022-11-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/1715820002/2017/4452080d-e60b-4ea8-826f-9c6628311da6/Acta%20Sessi%f3%20%2022-11-17.pdf"
 pagines: 11
 paraules: 3484

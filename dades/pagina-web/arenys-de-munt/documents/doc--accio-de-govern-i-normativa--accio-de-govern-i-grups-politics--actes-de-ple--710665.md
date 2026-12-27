@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "Acta"
 url: "https://www.arenysdemunt.cat/media/repository/anys/2026/secretaria/09_Ple_23-09-2026_extr._i_urgent.pdf"
-data: "2026"
+data: "2026-09-23"
 pdf: "https://www.arenysdemunt.cat/media/repository/anys/2026/secretaria/09_Ple_23-09-2026_extr._i_urgent.pdf"
 pagines: 18
 paraules: 7896

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2018/efefa4ed-baf0-493e-803b-962a51ca9564/9-ACTA%2026-11-18%20urgent.pdf"
-data: "2026-11-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2018/efefa4ed-baf0-493e-803b-962a51ca9564/9-ACTA%2026-11-18%20urgent.pdf"
 pagines: 19
 paraules: 1225

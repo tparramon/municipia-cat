@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516540003/2019/312353ef-2c9a-44c1-826a-ddd14f9bb184/16102019SEU_21-45_ESMENADA.pdf"
-data: "2019"
+data: "2019-10-16"
 pdf: "https://media.seu-e.cat/acteca/2516540003/2019/312353ef-2c9a-44c1-826a-ddd14f9bb184/16102019SEU_21-45_ESMENADA.pdf"
 pagines: 5
 paraules: 2003

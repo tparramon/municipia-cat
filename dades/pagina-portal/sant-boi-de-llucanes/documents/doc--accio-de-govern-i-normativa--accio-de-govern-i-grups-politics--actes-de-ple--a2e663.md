@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2021/74ca1e3b-0a00-414f-9cd7-3ae23d92dc0a/ACTA_PLE_2021_4_EXTRAORDINARI_18052021.doc"
-data: "2021"
+data: "2021-05-18"
 pdf: "https://media.seu-e.cat/acteca/820160009/2021/74ca1e3b-0a00-414f-9cd7-3ae23d92dc0a/ACTA_PLE_2021_4_EXTRAORDINARI_18052021.doc"
 pagines: 1
 paraules: 1671

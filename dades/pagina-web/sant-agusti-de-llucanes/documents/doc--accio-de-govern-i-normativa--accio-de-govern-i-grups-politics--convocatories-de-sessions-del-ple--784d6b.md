@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08195"
 titol: "Convocatòria Comissió Especial de Comptes 2024"
 url: "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Convocatories/CONVOC_COMISSIO_ESPECIAL_DE_COMPTES_2024_13052025.PDF"
-data: "2024"
+data: "2025-05-13"
 pdf: "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Convocatories/CONVOC_COMISSIO_ESPECIAL_DE_COMPTES_2024_13052025.PDF"
 pagines: 1
 paraules: 256

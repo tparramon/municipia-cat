@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304190004/2017/c5cd281e-2abd-43fb-8756-7b97df5aa287/ACTA%20PLE%20%206%2025-10-17%20DEF%20signat.pdf"
-data: "2025-10-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/4304190004/2017/c5cd281e-2abd-43fb-8756-7b97df5aa287/ACTA%20PLE%20%206%2025-10-17%20DEF%20signat.pdf"
 pagines: 4
 paraules: 1394

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2016/7e8a756c-7d62-4a7f-a429-a19b1d982db3/3-ACTA%2024-05-16.pdf"
-data: "2024-05-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/819950006/2016/7e8a756c-7d62-4a7f-a429-a19b1d982db3/3-ACTA%2024-05-16.pdf"
 pagines: 6
 paraules: 1972

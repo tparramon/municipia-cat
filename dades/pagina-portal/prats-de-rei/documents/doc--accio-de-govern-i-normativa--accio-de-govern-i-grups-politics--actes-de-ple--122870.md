@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817050006/2023/3bba44b6-b7ab-4eb0-9ea9-f856bef6e60b/ACTA%202023_14%20ORDINARIA%2003102023.pdf"
-data: "2023"
+data: "2023-10-03"
 pdf: "https://media.seu-e.cat/acteca/817050006/2023/3bba44b6-b7ab-4eb0-9ea9-f856bef6e60b/ACTA%202023_14%20ORDINARIA%2003102023.pdf"
 pagines: 15
 paraules: 6049

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25036"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503650006/2013/0f7216bb-adae-4360-8807-80b40d7124b8/ACTA%20PLE%20ORDINARI%20DIA%2013-09-2013.pdf"
-data: "2013"
+data: "2013-09-13"
 pdf: "https://media.seu-e.cat/acteca/2503650006/2013/0f7216bb-adae-4360-8807-80b40d7124b8/ACTA%20PLE%20ORDINARI%20DIA%2013-09-2013.pdf"
 pagines: 4
 paraules: 1174

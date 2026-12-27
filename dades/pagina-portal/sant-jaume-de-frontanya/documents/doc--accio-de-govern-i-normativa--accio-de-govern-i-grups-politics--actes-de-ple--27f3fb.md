@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08216"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821660009/2017/cf9d3a8c-3d78-4737-879e-0566dabd86ee/06-2017-ACTA%20PLE%20EXTRAORDINARI%2010-11-2017.pdf"
-data: "2017"
+data: "2017-11-10"
 pdf: "https://media.seu-e.cat/acteca/821660009/2017/cf9d3a8c-3d78-4737-879e-0566dabd86ee/06-2017-ACTA%20PLE%20EXTRAORDINARI%2010-11-2017.pdf"
 pagines: 2
 paraules: 523

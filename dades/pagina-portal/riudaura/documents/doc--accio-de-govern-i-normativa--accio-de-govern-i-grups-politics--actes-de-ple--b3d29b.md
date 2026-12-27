@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714980001/2010/2506daf7-6f38-47d5-9815-6858c9058b3b/acta13102010.pdf"
-data: "2010"
+data: "2010-10-13"
 pdf: "https://media.seu-e.cat/acteca/1714980001/2010/2506daf7-6f38-47d5-9815-6858c9058b3b/acta13102010.pdf"
 pagines: 3
 paraules: 545

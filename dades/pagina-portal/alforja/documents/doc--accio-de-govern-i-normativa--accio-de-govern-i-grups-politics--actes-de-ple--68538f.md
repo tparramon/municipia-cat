@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43009"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300940003/2015/7a22009d-e583-48f6-8099-c18f796f2b05/ACTA%20N%daMERO%209.%20Ple%2002-09-2015.doc"
-data: "2015"
+data: "2015-09-02"
 pdf: "https://media.seu-e.cat/acteca/4300940003/2015/7a22009d-e583-48f6-8099-c18f796f2b05/ACTA%20N%daMERO%209.%20Ple%2002-09-2015.doc"
 pagines: 1
 paraules: 1583

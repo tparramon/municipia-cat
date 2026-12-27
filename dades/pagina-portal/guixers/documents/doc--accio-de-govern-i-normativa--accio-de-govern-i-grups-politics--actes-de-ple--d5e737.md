@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511160009/2011/8ed7f639-cf9e-4083-9124-27ae18d2b3bb/Acta%207%20-%20de%20constituci%f3%2011-06-2011.doc"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/2511160009/2011/8ed7f639-cf9e-4083-9124-27ae18d2b3bb/Acta%207%20-%20de%20constituci%f3%2011-06-2011.doc"
 pagines: 1
 paraules: 806

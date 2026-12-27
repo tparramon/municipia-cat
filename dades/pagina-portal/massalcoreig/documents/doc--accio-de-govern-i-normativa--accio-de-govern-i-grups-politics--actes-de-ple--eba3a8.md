@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2026/fde06a08-a0ee-457d-818f-b089f6713d8d/2026-1%20Acta%20del%20Ple%202025-0001,%2010-03-2026.pdf"
-data: "2026"
+data: "2026-03-10"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2026/fde06a08-a0ee-457d-818f-b089f6713d8d/2026-1%20Acta%20del%20Ple%202025-0001,%2010-03-2026.pdf"
 pagines: 24
 paraules: 8536

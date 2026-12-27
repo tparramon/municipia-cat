@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17206"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720600000/2024/a43b5cb5-8a1b-4b32-bcde-b102f09717c6/2024-07%20sessi%f3%20ple%20de%2012-12-2024.pdf"
-data: "2024"
+data: "2024-12-12"
 pdf: "https://media.seu-e.cat/acteca/1720600000/2024/a43b5cb5-8a1b-4b32-bcde-b102f09717c6/2024-07%20sessi%f3%20ple%20de%2012-12-2024.pdf"
 pagines: 44
 paraules: 21067

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 24/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+24+LLIC+OBRES+TELEFONICA+19022024.pdf/c0a428e8-d187-4180-b076-e188fb5d1364"
-data: "2024"
+data: "2024-02-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+24+LLIC+OBRES+TELEFONICA+19022024.pdf/c0a428e8-d187-4180-b076-e188fb5d1364"
 pagines: 5
 paraules: 1386

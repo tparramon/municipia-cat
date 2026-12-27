@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2023/adb2eb34-53f2-4bf7-b2a8-2c3f772fa804/ACTA%20DEL%20PLE%202023-0004%20[ACTA%20PLE%2027-04-23].pdf"
-data: "2027-04-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/826710007/2023/adb2eb34-53f2-4bf7-b2a8-2c3f772fa804/ACTA%20DEL%20PLE%202023-0004%20[ACTA%20PLE%2027-04-23].pdf"
 pagines: 13
 paraules: 5425

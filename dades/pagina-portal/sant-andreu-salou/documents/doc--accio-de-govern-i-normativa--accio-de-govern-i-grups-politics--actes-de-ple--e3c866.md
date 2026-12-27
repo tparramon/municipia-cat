@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2020/32d18f4a-9bc9-4108-bd11-631a3f7b716f/ACTA%20PLE%2031072020.pdf"
-data: "2020"
+data: "2020-07-31"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2020/32d18f4a-9bc9-4108-bd11-631a3f7b716f/ACTA%20PLE%2031072020.pdf"
 pagines: 34
 paraules: 11898

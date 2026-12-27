@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807060009/2017/7c5908df-1415-4953-b514-bf0a2b418b79/ACTA_PLE%20007%202017%20ORD_JULIOL%2024072017.pdf"
-data: "2017"
+data: "2017-07-24"
 pdf: "https://media.seu-e.cat/acteca/807060009/2017/7c5908df-1415-4953-b514-bf0a2b418b79/ACTA_PLE%20007%202017%20ORD_JULIOL%2024072017.pdf"
 pagines: 8
 paraules: 3568

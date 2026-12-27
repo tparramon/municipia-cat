@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 77/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+77+EDISTRIBUCION+13062022.pdf/16465e9b-1b45-448b-bfb2-8766261b94a9"
-data: "2022"
+data: "2022-06-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+77+EDISTRIBUCION+13062022.pdf/16465e9b-1b45-448b-bfb2-8766261b94a9"
 pagines: 2
 paraules: 591

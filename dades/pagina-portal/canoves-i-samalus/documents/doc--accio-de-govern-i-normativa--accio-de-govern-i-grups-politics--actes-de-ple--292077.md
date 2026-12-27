@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2016/af09a6b6-9160-4672-ac9c-ff86193b0cd5/Ple%20Ord.%2028-01-2016.docx"
-data: "2016"
+data: "2016-01-28"
 pdf: "https://media.seu-e.cat/acteca/804250006/2016/af09a6b6-9160-4672-ac9c-ff86193b0cd5/Ple%20Ord.%2028-01-2016.docx"
 pagines: 1
 paraules: 7529

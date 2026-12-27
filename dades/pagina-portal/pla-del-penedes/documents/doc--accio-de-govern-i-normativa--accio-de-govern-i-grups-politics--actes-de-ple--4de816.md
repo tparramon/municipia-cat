@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2014/155ae28b-db53-4f02-9285-2a32edbb5dad/JGL%2020-02-2014.pdf"
-data: "2014"
+data: "2014-02-20"
 pdf: "https://media.seu-e.cat/acteca/816400000/2014/155ae28b-db53-4f02-9285-2a32edbb5dad/JGL%2020-02-2014.pdf"
 pagines: 14
 paraules: 5077

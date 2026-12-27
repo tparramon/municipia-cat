@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acta-3"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2014/acta_3__17-2-2014.pdf"
-data: "2014"
+data: "2014-02-17"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2014/acta_3__17-2-2014.pdf"
 pagines: 13
 paraules: 4700

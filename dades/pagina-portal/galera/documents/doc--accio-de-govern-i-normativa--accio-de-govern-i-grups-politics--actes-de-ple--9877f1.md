@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306350006/2019/db44560b-d155-416a-b70a-fdc68a6b303c/ActaPle15062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/4306350006/2019/db44560b-d155-416a-b70a-fdc68a6b303c/ActaPle15062019.pdf"
 pagines: 16
 paraules: 6625

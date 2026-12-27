@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 30/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+30+ENRIC+CORTINA+25032025.pdf/a5b41faf-43fb-48f8-b7ed-6623b7b199d2"
-data: "2025"
+data: "2025-03-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+30+ENRIC+CORTINA+25032025.pdf/a5b41faf-43fb-48f8-b7ed-6623b7b199d2"
 pagines: 2
 paraules: 391

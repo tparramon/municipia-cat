@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806730008/2011/4397d090-c620-4d24-962e-614f0a476889/Ple%202011-10-27.doc"
-data: "2011"
+data: "2011-10-27"
 pdf: "https://media.seu-e.cat/acteca/806730008/2011/4397d090-c620-4d24-962e-614f0a476889/Ple%202011-10-27.doc"
 pagines: 1
 paraules: 13977

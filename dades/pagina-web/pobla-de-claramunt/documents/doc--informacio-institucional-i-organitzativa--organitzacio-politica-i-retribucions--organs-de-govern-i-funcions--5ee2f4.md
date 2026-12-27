@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Fitxer PDF Decret ConvocatoÌ€ria Ple ExtraordinaÌ€ri 3 de desembre de 2025"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2025/2025_2295_Decret_Convocato%CC%80ria_PLE_Extraordina%CC%80ri_03-12-2025.pdf"
-data: "2025"
+data: "2025-12-03"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2025/2025_2295_Decret_Convocato%CC%80ria_PLE_Extraordina%CC%80ri_03-12-2025.pdf"
 pagines: 2
 paraules: 890

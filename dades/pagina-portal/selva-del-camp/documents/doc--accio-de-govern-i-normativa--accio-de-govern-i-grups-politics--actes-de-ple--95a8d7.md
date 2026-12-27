@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2017/295b670c-10e5-4b02-af25-c6fe445f2e11/Acta%20PLE%2028-12-2017-ok.pdf"
-data: "2017"
+data: "2017-12-28"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2017/295b670c-10e5-4b02-af25-c6fe445f2e11/Acta%20PLE%2028-12-2017-ok.pdf"
 pagines: 35
 paraules: 15671

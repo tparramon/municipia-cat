@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2019/31294fc2-2202-44b8-8649-171da0d33d85/11%20ACTA%20DESEMBRE%2017122019.pdf"
-data: "2019"
+data: "2019-12-17"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2019/31294fc2-2202-44b8-8649-171da0d33d85/11%20ACTA%20DESEMBRE%2017122019.pdf"
 pagines: 4
 paraules: 1542

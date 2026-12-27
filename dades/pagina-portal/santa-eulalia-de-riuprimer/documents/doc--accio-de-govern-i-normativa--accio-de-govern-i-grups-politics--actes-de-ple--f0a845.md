@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824760009/2024/4f21829f-4d47-4000-a7fb-13a946ed367e/Acta%20ple%20ordinari%2016-12-2024.pdf"
-data: "2024"
+data: "2024-12-16"
 pdf: "https://media.seu-e.cat/acteca/824760009/2024/4f21829f-4d47-4000-a7fb-13a946ed367e/Acta%20ple%20ordinari%2016-12-2024.pdf"
 pagines: 24
 paraules: 13131

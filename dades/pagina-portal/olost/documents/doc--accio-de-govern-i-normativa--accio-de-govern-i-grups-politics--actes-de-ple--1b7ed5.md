@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814960009/2012/37a5616c-766b-471c-9c69-a0cd1d7a8b1c/plo11122012.pdf"
-data: "2012"
+data: "2012-12-11"
 pdf: "https://media.seu-e.cat/acteca/814960009/2012/37a5616c-766b-471c-9c69-a0cd1d7a8b1c/plo11122012.pdf"
 pagines: 27
 paraules: 11497

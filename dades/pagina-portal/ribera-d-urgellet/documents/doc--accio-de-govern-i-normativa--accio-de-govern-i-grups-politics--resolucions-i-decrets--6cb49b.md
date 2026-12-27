@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 43/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+43+LLIC+DAVID+CARO+30032021.pdf/4c2363c7-b1d3-430f-8376-7ba214e82ead"
-data: "2021"
+data: "2021-03-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+43+LLIC+DAVID+CARO+30032021.pdf/4c2363c7-b1d3-430f-8376-7ba214e82ead"
 pagines: 2
 paraules: 575

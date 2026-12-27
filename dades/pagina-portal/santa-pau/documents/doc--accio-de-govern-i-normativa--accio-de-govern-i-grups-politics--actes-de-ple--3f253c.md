@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2013/64aec411-39a4-4fc0-abf5-710b18869970/04%20ORD%2005-11-2013.pdf"
-data: "2013"
+data: "2013-11-05"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2013/64aec411-39a4-4fc0-abf5-710b18869970/04%20ORD%2005-11-2013.pdf"
 pagines: 11
 paraules: 3369

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43150"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315080001/2013/395afcab-0c7c-447d-8174-85caed5048f9/15%20-%20Ple%2026-09-2013.pdf"
-data: "2013"
+data: "2013-09-26"
 pdf: "https://media.seu-e.cat/acteca/4315080001/2013/395afcab-0c7c-447d-8174-85caed5048f9/15%20-%20Ple%2026-09-2013.pdf"
 pagines: 15
 paraules: 9927

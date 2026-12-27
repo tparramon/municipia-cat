@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25003"
 titol: "Aprovació inicial Ajuntament Ple 27.11.2025"
 url: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/modificacio-del-text-refos-del-pla-dordenacio-urbanistica-municipal-poum-per-regular-la-densitat-de-la-zona-del-centre-historic-clau-1a-i-de-la-zona-ravals-clau-1b-exp-num-2160-2025/certificat_acord_ple_aprovacio_inicial_27-11-2025.pdf/view"
-data: "2025"
+data: "2025-11-27"
 pdf: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/modificacio-del-text-refos-del-pla-dordenacio-urbanistica-municipal-poum-per-regular-la-densitat-de-la-zona-del-centre-historic-clau-1a-i-de-la-zona-ravals-clau-1b-exp-num-2160-2025/certificat_acord_ple_aprovacio_inicial_27-11-2025.pdf/view"
 pagines: 6
 paraules: 692

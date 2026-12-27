@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta de la Comissió de Govern del dia 1 d'octubre de 2019"
 url: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2019/10-acta-cg-01-10-2019-web.pdf"
-data: "2019"
+data: "2019-10-01"
 pdf: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2019/10-acta-cg-01-10-2019-web.pdf"
 pagines: 5
 paraules: 2014

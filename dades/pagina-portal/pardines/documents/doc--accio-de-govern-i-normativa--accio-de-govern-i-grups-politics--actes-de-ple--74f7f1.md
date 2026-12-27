@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712540003/2018/e1a4496d-1b40-4153-8c3f-1a101ccf3b27/Acta%20Ple%205%2018-09-2018%20-%20ordinaria.pdf"
-data: "2018"
+data: "2018-09-18"
 pdf: "https://media.seu-e.cat/acteca/1712540003/2018/e1a4496d-1b40-4153-8c3f-1a101ccf3b27/Acta%20Ple%205%2018-09-2018%20-%20ordinaria.pdf"
 pagines: 14
 paraules: 6588

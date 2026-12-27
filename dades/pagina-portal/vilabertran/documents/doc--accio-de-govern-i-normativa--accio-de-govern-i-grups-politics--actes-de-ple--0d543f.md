@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2023/9db0868e-cf8f-48f0-9e95-2321be7b1d85/ACTA%20PLE%2002052023.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2023/9db0868e-cf8f-48f0-9e95-2321be7b1d85/ACTA%20PLE%2002052023.pdf"
 pagines: 2
 paraules: 485

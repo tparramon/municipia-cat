@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2022/c3f206e9-068c-4eb2-b304-19a532f36e0d/02%20PLE%20ORDINARI%20%2022-03-2022.pdf"
-data: "2022"
+data: "2022-03-22"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2022/c3f206e9-068c-4eb2-b304-19a532f36e0d/02%20PLE%20ORDINARI%20%2022-03-2022.pdf"
 pagines: 21
 paraules: 9198

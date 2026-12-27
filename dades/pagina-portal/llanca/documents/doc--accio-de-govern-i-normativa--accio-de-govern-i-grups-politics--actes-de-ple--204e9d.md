@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2022/7ff1b7dc-68f9-4ada-8553-1fa24602dce5/Acta%20Ple%20ord.22-08%20de%2012-12-2022%20diligenciada.pdf"
-data: "2022"
+data: "2022-12-12"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2022/7ff1b7dc-68f9-4ada-8553-1fa24602dce5/Acta%20Ple%20ord.22-08%20de%2012-12-2022%20diligenciada.pdf"
 pagines: 36
 paraules: 13217

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2018/93fdaaf2-b24d-402d-8266-f1fda5f0b475/Acta%20Ple%2020-12-2018%20FIRMADA.pdf"
-data: "2018"
+data: "2018-12-20"
 pdf: "https://media.seu-e.cat/acteca/813790004/2018/93fdaaf2-b24d-402d-8266-f1fda5f0b475/Acta%20Ple%2020-12-2018%20FIRMADA.pdf"
 pagines: 4
 paraules: 276

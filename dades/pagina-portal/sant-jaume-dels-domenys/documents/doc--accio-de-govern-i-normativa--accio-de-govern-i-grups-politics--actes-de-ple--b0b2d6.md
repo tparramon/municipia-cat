@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2024/eaa1f420-b84e-48f3-9585-d78ac7f21a0f/ACTA%20JGL%2004-09-2024%20EX..pdf"
-data: "2024"
+data: "2024-09-04"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2024/eaa1f420-b84e-48f3-9585-d78ac7f21a0f/ACTA%20JGL%2004-09-2024%20EX..pdf"
 pagines: 17
 paraules: 7387

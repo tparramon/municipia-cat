@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 77/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+77+DESESTIMANT+DENUNCIA+26062023.pdf/7073a64c-03ca-4c73-a86b-342ba45de99d"
-data: "2023"
+data: "2023-06-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+77+DESESTIMANT+DENUNCIA+26062023.pdf/7073a64c-03ca-4c73-a86b-342ba45de99d"
 pagines: 1
 paraules: 175

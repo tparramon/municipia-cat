@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2012/2631d91f-4909-4272-93fc-df2e2bfb137f/ACTA30-03-2012.doc"
-data: "2012"
+data: "2012-03-30"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2012/2631d91f-4909-4272-93fc-df2e2bfb137f/ACTA30-03-2012.doc"
 pagines: 1
 paraules: 2140

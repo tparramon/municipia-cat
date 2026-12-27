@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 27/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+27+LLIC+OBRES+ROSA+MARIA+FAUS+27022023.pdf/2b73d0bc-d990-49a8-967a-41c385043e3d"
-data: "2023"
+data: "2023-02-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+27+LLIC+OBRES+ROSA+MARIA+FAUS+27022023.pdf/2b73d0bc-d990-49a8-967a-41c385043e3d"
 pagines: 2
 paraules: 562

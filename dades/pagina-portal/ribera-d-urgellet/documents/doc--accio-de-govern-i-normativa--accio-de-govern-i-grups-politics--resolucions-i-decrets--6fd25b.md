@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 104/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+104+AUTORITZA+CLUB+CICLISTA+ARFA+16082021.pdf/96c5c1eb-4bb3-4a0c-81c4-21cc61823a4d"
-data: "2021"
+data: "2021-08-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+104+AUTORITZA+CLUB+CICLISTA+ARFA+16082021.pdf/96c5c1eb-4bb3-4a0c-81c4-21cc61823a4d"
 pagines: 1
 paraules: 174

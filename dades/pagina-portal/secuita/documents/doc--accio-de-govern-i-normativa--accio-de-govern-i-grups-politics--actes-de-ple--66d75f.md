@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314440003/2017/7bfecf6f-df9b-4b81-9bd9-c720655ff6b1/15%20%20Ple%20%2018-9-2017%20bo.pdf"
-data: "2017"
+data: "2017-09-18"
 pdf: "https://media.seu-e.cat/acteca/4314440003/2017/7bfecf6f-df9b-4b81-9bd9-c720655ff6b1/15%20%20Ple%20%2018-9-2017%20bo.pdf"
 pagines: 15
 paraules: 7808

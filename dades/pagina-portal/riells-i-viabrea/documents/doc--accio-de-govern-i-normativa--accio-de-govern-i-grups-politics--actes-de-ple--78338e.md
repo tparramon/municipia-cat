@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2023/1eafe9b9-2037-46bb-9dd6-35d977491bc2/ACTA%20PLE%2024112023.pdf"
-data: "2023"
+data: "2023-11-24"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2023/1eafe9b9-2037-46bb-9dd6-35d977491bc2/ACTA%20PLE%2024112023.pdf"
 pagines: 51
 paraules: 19001

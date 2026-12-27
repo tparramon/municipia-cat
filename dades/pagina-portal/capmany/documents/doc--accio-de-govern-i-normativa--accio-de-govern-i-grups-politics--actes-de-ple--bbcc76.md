@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2017/9cfde5ab-e89b-4d49-ae65-f3fac0996fe7/ACTA%20PLE%20AGOST%2031082017.pdf"
-data: "2017"
+data: "2017-08-31"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2017/9cfde5ab-e89b-4d49-ae65-f3fac0996fe7/ACTA%20PLE%20AGOST%2031082017.pdf"
 pagines: 9
 paraules: 314

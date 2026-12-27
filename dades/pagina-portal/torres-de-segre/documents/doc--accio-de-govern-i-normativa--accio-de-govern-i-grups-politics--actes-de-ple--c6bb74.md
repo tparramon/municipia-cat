@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2021/a5e94166-07fc-4e3d-8ab2-489de5c097f4/Acta%20PL-2021-08%20JG-TE%2013-10-2021.pdf"
-data: "2021"
+data: "2021-10-13"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2021/a5e94166-07fc-4e3d-8ab2-489de5c097f4/Acta%20PL-2021-08%20JG-TE%2013-10-2021.pdf"
 pagines: 4
 paraules: 1491

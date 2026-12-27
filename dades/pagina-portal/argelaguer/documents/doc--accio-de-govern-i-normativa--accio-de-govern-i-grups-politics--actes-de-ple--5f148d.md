@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2012/63e33e0f-69ce-43f7-b18c-c45afc8515d3/Ple%2020-01-2012.doc"
-data: "2012"
+data: "2012-01-20"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2012/63e33e0f-69ce-43f7-b18c-c45afc8515d3/Ple%2020-01-2012.doc"
 pagines: 1
 paraules: 3204

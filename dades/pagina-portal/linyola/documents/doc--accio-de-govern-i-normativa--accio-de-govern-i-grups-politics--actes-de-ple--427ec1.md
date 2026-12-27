@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2026/48d2aa46-b6b8-49a7-b60b-5a73faf24f5f/3%20-%20%20Acta%20-%20Ple%20Sessio%20Extraordinaria%2030-4-2026.pdf"
-data: "2026"
+data: "2026-04-30"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2026/48d2aa46-b6b8-49a7-b60b-5a73faf24f5f/3%20-%20%20Acta%20-%20Ple%20Sessio%20Extraordinaria%2030-4-2026.pdf"
 pagines: 5
 paraules: 2701

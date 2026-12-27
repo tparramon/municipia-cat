@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302130008/2011/cf6da0b3-4274-4b44-ac90-b61f7858b61e/EXTRACTE%20PLE%20DEL%2014-09-2011.pdf"
-data: "2011"
+data: "2011-09-14"
 pdf: "https://media.seu-e.cat/acteca/4302130008/2011/cf6da0b3-4274-4b44-ac90-b61f7858b61e/EXTRACTE%20PLE%20DEL%2014-09-2011.pdf"
 pagines: 1
 paraules: 601

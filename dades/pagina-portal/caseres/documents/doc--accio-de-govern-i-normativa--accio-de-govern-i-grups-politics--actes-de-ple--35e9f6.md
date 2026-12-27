@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304190004/2012/def682a9-c665-4945-ae32-ba0e394fd699/Acta%20Ple%2028-02-2012.pdf"
-data: "2012"
+data: "2012-02-28"
 pdf: "https://media.seu-e.cat/acteca/4304190004/2012/def682a9-c665-4945-ae32-ba0e394fd699/Acta%20Ple%2028-02-2012.pdf"
 pagines: 3
 paraules: 1237

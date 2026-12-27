@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2020/f9a19ad7-d27e-4634-acd1-8e4f99e1fd0b/ACTA%20PLE%205_20102020.pdf"
-data: "2020"
+data: "2020-10-20"
 pdf: "https://media.seu-e.cat/acteca/814580001/2020/f9a19ad7-d27e-4634-acd1-8e4f99e1fd0b/ACTA%20PLE%205_20102020.pdf"
 pagines: 127
 paraules: 55092

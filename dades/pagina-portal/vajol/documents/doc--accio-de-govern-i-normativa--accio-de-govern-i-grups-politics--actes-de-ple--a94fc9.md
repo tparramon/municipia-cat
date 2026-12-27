@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17014"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701440003/2019/06a031b4-85bd-4d8b-afd6-3efc01a01fe7/Acta%20Ple%202%20%2029032017.pdf"
-data: "2019"
+data: "2017-03-29"
 pdf: "https://media.seu-e.cat/acteca/1701440003/2019/06a031b4-85bd-4d8b-afd6-3efc01a01fe7/Acta%20Ple%202%20%2029032017.pdf"
 pagines: 6
 paraules: 2062

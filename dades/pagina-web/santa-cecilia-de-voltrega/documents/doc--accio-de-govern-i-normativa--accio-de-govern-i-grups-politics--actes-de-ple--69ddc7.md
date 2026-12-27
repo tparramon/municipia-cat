@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Convocatòria del ple del dia 25 d'octubre de 2022"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2022/2022_04/DEC_CONVOCATORIA_PLE_25102022_18102022.pdf"
-data: "2022"
+data: "2022-10-25"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2022/2022_04/DEC_CONVOCATORIA_PLE_25102022_18102022.pdf"
 pagines: 1
 paraules: 413

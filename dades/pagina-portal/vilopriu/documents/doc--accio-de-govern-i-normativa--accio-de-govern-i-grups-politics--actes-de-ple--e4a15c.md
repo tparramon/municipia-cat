@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2015/ae729dd5-2148-40c9-b6be-142161b39d80/Sessi%f3%2023-02-2015.pdf"
-data: "2015"
+data: "2015-02-23"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2015/ae729dd5-2148-40c9-b6be-142161b39d80/Sessi%f3%2023-02-2015.pdf"
 pagines: 2
 paraules: 561

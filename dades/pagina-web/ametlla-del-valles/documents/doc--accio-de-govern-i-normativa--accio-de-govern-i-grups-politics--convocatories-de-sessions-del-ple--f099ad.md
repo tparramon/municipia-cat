@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08005"
 titol: "Convocatòria Ple ordinari de 28 de novembre de 2022"
 url: "https://www.ametlla.cat/media/repository/plens/ordres_dia_plens/2022/ORDRE_DEL_DIA_PLE_28-11-2022.pdf"
-data: "2022"
+data: "2022-11-28"
 pdf: "https://www.ametlla.cat/media/repository/plens/ordres_dia_plens/2022/ORDRE_DEL_DIA_PLE_28-11-2022.pdf"
 pagines: 2
 paraules: 394

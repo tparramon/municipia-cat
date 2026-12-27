@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711940003/2022/e7cbab36-a242-430a-85c0-86859e5f672a/Acta%20de%20Ple%2029032022.pdf"
-data: "2022"
+data: "2022-03-29"
 pdf: "https://media.seu-e.cat/acteca/1711940003/2022/e7cbab36-a242-430a-85c0-86859e5f672a/Acta%20de%20Ple%2029032022.pdf"
 pagines: 50
 paraules: 17375

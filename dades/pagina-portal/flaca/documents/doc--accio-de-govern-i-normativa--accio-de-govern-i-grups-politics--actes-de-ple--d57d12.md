@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2022/3a5cb795-42a8-4ade-a114-325c939ca10d/12-JGLO%2028-06-2022%20SUSPESA.pdf"
-data: "2022"
+data: "2022-06-28"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2022/3a5cb795-42a8-4ade-a114-325c939ca10d/12-JGLO%2028-06-2022%20SUSPESA.pdf"
 pagines: 1
 paraules: 109

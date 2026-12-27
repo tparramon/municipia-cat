@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43904"
 titol: "Sentència núm. 1682/2025 que resol Recurs Apel·lació núm. 372/2025"
 url: "https://seu-e.cat/documents/28831/18564959/Sentencia+14-05-2025.pdf/088abcd6-42fd-49a1-8782-a962eec89218"
-data: "2025"
+data: "2025-05-14"
 pdf: "https://seu-e.cat/documents/28831/18564959/Sentencia+14-05-2025.pdf/088abcd6-42fd-49a1-8782-a962eec89218"
 pagines: 21
 paraules: 11246

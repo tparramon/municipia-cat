@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315670005/2015/e30b25f1-545f-46dd-8581-3c74f00c8e6d/14_Acta23112015.pdf"
-data: "2015"
+data: "2015-11-23"
 pdf: "https://media.seu-e.cat/acteca/4315670005/2015/e30b25f1-545f-46dd-8581-3c74f00c8e6d/14_Acta23112015.pdf"
 pagines: 5
 paraules: 1167

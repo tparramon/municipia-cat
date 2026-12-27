@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824230008/2017/c9f84f52-ec0b-42cb-bab7-e7e55a6fd77d/ESBORANY%20ACTA%20PLE%2026102017.doc"
-data: "2017"
+data: "2017-10-26"
 pdf: "https://media.seu-e.cat/acteca/824230008/2017/c9f84f52-ec0b-42cb-bab7-e7e55a6fd77d/ESBORANY%20ACTA%20PLE%2026102017.doc"
 pagines: 1
 paraules: 13706

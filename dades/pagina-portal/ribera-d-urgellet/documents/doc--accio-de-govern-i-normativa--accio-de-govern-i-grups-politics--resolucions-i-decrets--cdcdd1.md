@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 152/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+152+MIGUEL+A.+GONZALEZ+11102024.pdf/67738fe9-92c0-47f6-95e9-ce1f048ed96b"
-data: "2024"
+data: "2024-10-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+152+MIGUEL+A.+GONZALEZ+11102024.pdf/67738fe9-92c0-47f6-95e9-ce1f048ed96b"
 pagines: 2
 paraules: 368
