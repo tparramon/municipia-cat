@@ -109,21 +109,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 1124,
+  "total": 1126,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 1124,
-  "documents_text": 895,
+  "documents": 1126,
+  "documents_text": 897,
   "sense_text": 2,
   "errors": 43,
-  "paraules": 5181626,
+  "paraules": 5332913,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 12205
+  "pagines_pdf": 12746
  },
  "documents": [
   {
@@ -25633,8 +25633,50 @@
    "avisos": "Document gran (716 pàgines, plànols o imatges): 128 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c129a6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--eb1d99",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08007",
+   "titol": "Documentació gràfica",
+   "url": "https://www.arenysdemunt.cat/media/repository/anys/2021/urbanisme/Centre_Civic/Projecte_d_adequacio_i_reforma_Centre_Civic_Can_Mallol_de_la_Torre__documentacio_grafica_.pdf",
+   "data": "2021",
+   "pdf": "https://www.arenysdemunt.cat/media/repository/anys/2021/urbanisme/Centre_Civic/Projecte_d_adequacio_i_reforma_Centre_Civic_Can_Mallol_de_la_Torre__documentacio_grafica_.pdf",
+   "dins_de": "https://www.arenysdemunt.cat/arees/obres-publiques-i-planejament-urbanistic/centre-civic-can-mallol-de-la-torre",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 20417,
+   "pagines": 67,
+   "extraccio": "mixt",
+   "sha256": "53eeba8863d1f04e9ae3e6de9c39b196cb6f2298dbf377fa22f6baead496143c",
+   "format": "pdf",
+   "avisos": "64 de 67 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--eb1d99.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2d03fc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08007",
+   "titol": "Document principal",
+   "url": "https://www.arenysdemunt.cat/media/repository/anys/2021/urbanisme/Centre_Civic/Projecte_d_adequacio_i_reforma_Centre_Civic_Can_Mallol_de_la_Torre__document_principal_.pdf",
+   "data": "2021",
+   "pdf": "https://www.arenysdemunt.cat/media/repository/anys/2021/urbanisme/Centre_Civic/Projecte_d_adequacio_i_reforma_Centre_Civic_Can_Mallol_de_la_Torre__document_principal_.pdf",
+   "dins_de": "https://www.arenysdemunt.cat/arees/obres-publiques-i-planejament-urbanistic/centre-civic-can-mallol-de-la-torre",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 130870,
+   "pagines": 474,
+   "extraccio": "mixt",
+   "sha256": "5d49e47ae49f643649b311556a705c4fa82695dc139fc9dcfbb549169886b98d",
+   "format": "pdf",
+   "avisos": "122 de 474 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2d03fc.md"
   }
  ],
- "pendents": 34,
+ "pendents": 32,
  "en_curs": true
 }

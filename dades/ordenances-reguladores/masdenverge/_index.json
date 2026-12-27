@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/masdenverge/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 66,
   "amb_text": 65,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 188,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-5eef6f",
@@ -616,10 +618,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1532371"
   },
   {
-   "id": "OR-2014-cfaf05",
+   "id": "OR-2014-837e26",
    "titol": "Mapa de capacitat acústica",
    "data": "2014-02-22",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2014/02/20140222/BOPT_20140222_000_000.pdf&d981a69b441aa4cd5965c00e26e75b551f3a81c99873e0af84e0d4ab1faf74e3",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2014/02/20140222/BOPT_20140222_000_000.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -627,7 +629,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2014/02/20140222/BOPT_20140222_000_000.pdf&d981a69b441aa4cd5965c00e26e75b551f3a81c99873e0af84e0d4ab1faf74e3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2014/02/20140222/BOPT_20140222_000_000.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2014/02/20140222/BOPT_20140222_000_000.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

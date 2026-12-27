@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/masdenverge/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 23,
-  "publicacions": 5,
-  "publicacions_text": 5,
-  "amb_text": 5
+  "pagines": 27,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
@@ -133,9 +133,6 @@
      ],
      "TX-ESPORTS": [
       "15"
-     ],
-     "TX-AUTOTAXI": [
-      "8"
      ]
     },
     "exercici": 2025,
@@ -291,6 +288,60 @@
     },
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre taxes (5, 7, 9, 15 i 28)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b42f40",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre taxes (5, 7, 9, 15 i 28) (BOPT 0)",
+   "data": "2026-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367888",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367888",
+   "fitxer": "documents/OF-2026-b42f40.md",
+   "pagines": 4,
+   "paraules": 1341,
+   "sha256": "30933742a64f2e69",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22383296",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-TAULES": [
+      "28"
+     ],
+     "TX-ESPORTS": [
+      "15"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "5 ordenances fiscals sobre taxes (5, 7, 9, 15 i 28)",
     "butlleti": {
