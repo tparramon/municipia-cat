@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 527,
-  "amb_text": 448,
+  "total": 528,
+  "amb_text": 449,
   "sense_document": 35,
   "sense_text": 0,
   "pendent_ocr": 35,
   "errors": 9,
-  "pagines": 2577,
+  "pagines": 2584,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-431eb3",
@@ -10564,6 +10564,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/130392",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2012-d8d31f",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2012-03-23",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012005956.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012005956.pdf",
+   "fitxer": "documents/CP-2012-d8d31f.md",
+   "pagines": 7,
+   "paraules": 4254,
+   "sha256": "f415d18011142127",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/130392",
    "revisat_obsolet": null
