@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/alio/govern-obert-i-transparencia/gestio-economic
 data: "2026-11-05"
 font_ens: "https://www.hacienda.gob.es"
 pagines: 1
-paraules: 331
+paraules: 484
 extraccio: "html"
 motor: "6"
 ---
@@ -58,3 +58,17 @@ Pla econòmic financer (PEF) 2025-2026, aprovat pel Ple del 30/04/2025, i el seu
 - [Informe de seguiment del PEF, exercici 2025](https://www.seu-e.cat/documents/487805/16793879/20261028_Informe_seguiment_PEF_2025/e153f134-bf53-4f96-991d-7e59b66995a5) (Ple del 28/10/2026)
 
 - [Descarrega Compliment objectiu estabilitat 2016_Ajuntament Alio.pdf](https://seu-e.cat/documents/487805/16793869/Compliment+objectiu+estabilitat+2016_Ajuntament+Alio.pdf/0929fbcd-ff7e-46b3-97ec-706b44347371)
+
+| ANY | COMPLIMENT_OBJECTIUS | IMPORT_BALANC_NO_FINANCER | REMISSIO_INFORMACIO | DATA_REMISSIO |
+| --- | --- | --- | --- | --- |
+| 2024 | Compleix | 49479.03 | Sí | 2025-03-20T00:00:00 |
+| 2023 | Capacitat de finançament | 139142.92 | Sí | 2024-07-09T00:00:00 |
+| 2022 | Necessitat de finançament | -55275.04 | Sí | 2023-06-06T00:00:00 |
+| 2021 | Necessitat de finançament | -3919.0 | Sí | 2022-04-22T00:00:00 |
+| 2020 | Capacitat de finançament | 62731.66 | Sí | 2021-03-16T00:00:00 |
+| 2019 | No compleix | -92793.35 | Sí | 2020-04-27T00:00:00 |
+| 2018 | Compleix | 92859.79 | Sí | 2019-05-21T00:00:00 |
+| 2017 | Compleix | 39398.79 | Sí | 2018-06-25T00:00:00 |
+| 2016 | Compleix | 102502.86 | Sí | 2017-03-14T00:00:00 |
+| 2015 | Compleix | 141332.95 | Sí | 2016-04-15T00:00:00 |
+| 2025 | No compleix | -146532.06 | Sí | 2026-03-25T00:00:00 |

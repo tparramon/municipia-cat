@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 28,
-  "amb_text": 14,
+  "total": 29,
+  "amb_text": 15,
   "sense_document": 5,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 9,
-  "pagines": 18,
+  "pagines": 19,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CS-2026-1e2ecb",
@@ -548,6 +548,25 @@
    "url": "https://cido.diba.cat/subvencions/8004968",
    "pdf": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=825434&type=01&language=ca_ES",
    "fitxer": "documents/CS-2018-1dd1a3.md",
+   "pagines": 1,
+   "paraules": 368,
+   "sha256": "bd0e5eb5f8db0de7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2018-a2c672",
+   "titol": "Premi Fundació el Castellot de Bolvir - Oriol Mercadal",
+   "data": "2018-08-16",
+   "url": "https://cido.diba.cat/subvencions/8004965",
+   "pdf": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=825434&type=01&language=ca_ES",
+   "fitxer": "documents/CS-2018-a2c672.md",
    "pagines": 1,
    "paraules": 368,
    "sha256": "bd0e5eb5f8db0de7",

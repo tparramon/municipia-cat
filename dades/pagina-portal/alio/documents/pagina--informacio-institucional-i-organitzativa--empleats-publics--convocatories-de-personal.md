@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "43010"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/alio/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-12"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 1308
+paraules: 1557
 extraccio: "html"
 motor: "6"
 ---
@@ -55,3 +55,20 @@ motor: "6"
 | Certificat d'exposició pública |  |  |  | BORSA DE TREBALL PERSONAL DE NETEJA I PEO D'OFICIS VARIS | [Certificat exposició pública neteja signat.pdf](https://seu-e.cat/documents/487805/10257541/Certificat+exposici%C3%B3+p%C3%BAblica+neteja+signat.pdf/3951ef60-efc7-49eb-94fb-7fb1c7b63329) [Certificat exposició pública peó signat.pdf](https://seu-e.cat/documents/487805/10257541/Certificat+exposici%C3%B3+p%C3%BAblica+pe%C3%B3+signat.pdf/e1683c7c-5131-427d-9470-85d470ca12d3) |  |  |  |  |  |  |  |  |  |  |
 | Aprovació de la llista provisional d'admesos i exclosos per la borsa de peó d'oficis varis. |  | 28-01-2020 | 07-02-2020 |  | [00F50705CEFE449B82E251AA211742D1.pdf](https://seu-e.cat/documents/487805/0/00F50705CEFE449B82E251AA211742D1.pdf/8fbdd55e-6ff3-43c8-be33-01557939ad6d) |  |  |  |  |  |  | 25-02-2020 | AJUNTAMENT D'ALIO |  |  |
 | Aprovació inicial de la llista d'admesos i exclosos a la borsa de personal de neteja |  | 28-01-2020 | 07-02-2020 |  | [ADMESOS_EXCLOSOS_NETEJA_2020.pdf](https://seu-e.cat/documents/487805/0/C885C6D5E73B4BDA969518DFA902F384.pdf/121c4d1f-4025-470c-9386-912a312600a2) |  |  |  |  |  |  | 25-02-2020 | AJUNTAMENT D'ALIÓ |  |  |
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| Borsa de treball de places d'Operari de serveis múltiples | 2026-05-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21539836) | 2026-05-27T00:00:00 | 2026-05-12T00:00:00 |
+| Borsa de treball de places d'Operari de Serveis múltiples | 2026-04-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21222058) | 2026-04-21T00:00:00 | 2026-03-31T00:00:00 |
+| Borsa de treball de places d'Operari de Serveis múltiples | 2025-05-01T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18954849) | 2025-05-01T00:00:00 | 2025-03-12T00:00:00 |
+| Borsa de treball de places de Personal de neteja | 2024-12-03T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18092198) | 2024-12-03T00:00:00 | 2024-10-04T00:00:00 |
+| 2 places de Personal de neteja | 2024-09-24T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13376230) | 2024-09-24T00:00:00 | 2023-01-20T00:00:00 |
+| 1 plaça d'Administratiu | 2023-10-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13376222) | 2023-10-20T00:00:00 | 2023-01-27T00:00:00 |
+| 1 plaça d'Agutzil | 2023-09-28T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13376226) | 2023-09-28T00:00:00 | 2023-01-20T00:00:00 |
+| 1 plaça d'Administratiu | 2021-11-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12461647) | 2021-11-05T00:00:00 |  |
+| 1 plaça d'Operari de serveis | 2021-11-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12461650) | 2021-11-05T00:00:00 |  |
+| 2 places d'Operari de neteja | 2021-11-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12461653) | 2021-11-05T00:00:00 |  |
+| Borsa de treball de places de Jardiner | 2020-11-12T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10887390) | 2020-11-12T00:00:00 | 2020-12-03T00:00:00 |
+| Borsa de treball de places de Peó d'oficis varis | 2019-12-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9504916) | 2019-12-17T00:00:00 | 2020-01-03T00:00:00 |
+| Borsa de treball de places de Netejador | 2019-12-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9504933) | 2019-12-17T00:00:00 | 2020-01-03T00:00:00 |
+| 1 plaça de Peó d'oficis varis | 2015-03-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6015257) | 2015-03-16T00:00:00 | 2015-04-07T00:00:00 |

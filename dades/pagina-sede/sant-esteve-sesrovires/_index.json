@@ -1960,21 +1960,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 586,
+  "total": 588,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 586,
-  "documents_text": 544,
+  "documents": 588,
+  "documents_text": 546,
   "sense_text": 5,
   "errors": 5,
-  "paraules": 10459228,
+  "paraules": 10467749,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 20850
+  "pagines_pdf": 20870
  },
  "documents": [
   {
@@ -13295,9 +13295,49 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e62ffe.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9c2c9b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08208",
+   "titol": "Aprovació definitiva del Projecte modificat obres urbanització Can Margarit",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/050ccc38-979d-4d59-ad25-9a2eaafab052",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a6ced272-6ddd-4b77-89dd-a65e0ff6d33a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5046,
+   "pagines": 12,
+   "extraccio": "mixt",
+   "sha256": "cd01e3f4386db7004186c7bcafdfd3f02d9f93ead12d216eb5e7aa47ba4ee9c5",
+   "format": "pdf",
+   "avisos": "11 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9c2c9b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0b7117",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08208",
+   "titol": "ANNEX I (prescripcions)",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/8c7f1729-4dc9-4e34-b474-e08d224a8c98",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a6ced272-6ddd-4b77-89dd-a65e0ff6d33a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3475,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "b47668eb580c1c9bbfdf304c9cd761e77922e1745b402c37fc443dd13b5d6fe9",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0b7117.md"
   }
  ],
- "pendents": 2671,
+ "pendents": 2669,
  "avisos": [
   "sant-esteve-sesrovires: 2644 dels 2704 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]

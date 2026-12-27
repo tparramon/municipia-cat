@@ -1,0 +1,30 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3443b9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "08071"
+titol: "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 6 ordenances fiscals sobre impostos, 13 sobre taxes, l'Ordenança general de gestió, inspecció i recaptació i l'Ordenança general dels preus públics municipals (BOPB 0)"
+url: "http://bop.diba.cat/anunci/4013741"
+data: "2026-11-10"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/4013741"
+fitxa: "https://cido.diba.cat/normativa_local/22466630"
+pagines: 2
+paraules: 889
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<!-- Start of picture text -->
+DOCUMENT IDENTIFICADORS<br>EDICTE, BAN (TD08-012):  EDI_EDICTE 9 ORDENANCES FISCALS AMB DATA<br>_08112026<br>ALTRES DADES El document ha estat signat per :SIGNATURES ESTAT SIGNAT<br>Codi per a validació:  IUV85-C2QCA-0XJP3 1.- Alcalde - President de l'Ajuntament de Copons. Signat 09/11/2026 11:24 09/11/2026 11:24<br>Data d'emissió:  9 de Novembre de 2026 a les 11:49:23<br>Pàgina 1 de 2<br>EDICTE<br>Assumpte:  Aprovació provisional de les ordenances fiscals per a l’exercici 2027<br>Expedient:  373/1907520/2026<br>El Ple de l’Ajuntament de Copons, en sessió extraordinària de 3 de novembre de 2026, va aprovar<br>provisionalment el text íntegre de les ordenances fiscals per a l’exercici 2027, que incorpora les<br>modificacions i les noves ordenances aprovades definitivament durant l’exercici 2026 i la modificació de<br>l’Ordenança fiscal núm. 17, general reguladora dels preus públics municipals, i que comprèn les<br>ordenances següents:<br>Ordenança fiscal núm. 0. General de gestió, liquidació, inspecció i recaptació dels ingressos de dret<br>públic municipals<br>Ordenança fiscal núm. 1. Impost sobre béns immobles<br>Ordenança fiscal núm. 2. Impost sobre activitats econòmiques<br>Ordenança fiscal núm. 3. Impost sobre vehicles de tracció mecànica<br>Ordenança fiscal núm. 4. Impost sobre l’increment de valor dels terrenys de naturalesa urbana<br>Ordenança fiscal núm. 5. Impost sobre construccions, instal·lacions i obres (ICIO)<br>Ordenança fiscal núm. 6. Taxa per ocupacions del subsòl, sòl i volada de la via pública<br>Ordenança fiscal núm. 7. Taxa per aprofitament especial del domini públic local a favor d’empreses<br>explotadores de serveis de subministraments d’interès general<br>Ordenança fiscal núm. 8. Taxa per l’expedició de documents administratius<br>Ordenança fiscal núm. 9. Taxa per llicències o la comprovació d’activitats comunicades en matèria<br>d’urbanisme<br>Ordenança fiscal núm. 10. Taxes per la prestació del servei de gestió de residus municipals<br>Ordenança fiscal núm. 11. Taxa per la prestació de serveis en la piscina municipal<br>Ordenança fiscal núm. 12. Taxa per prestació de serveis de cementiris<br>Ordenança fiscal núm. 13. Taxa per la prestació dels serveis d’intervenció administrativa en<br>l’activitat dels ciutadans i les empreses<br>Ordenança fiscal núm. 14. Taxa per l’ocupació de terrenys d’ús públic amb mercaderies, materials<br>de construcció, runes, tanques, puntals, estíntols, bastides i altres instal·lacions anàlogues<br>Ordenança fiscal núm. 15. Taxa per parades, barraques, casetes de venda, espectacles o atraccions<br>situats en terrenys d’ús públic i indústries del carrer i ambulants i rodatge cinematogràfic<br>Ordenança fiscal núm. 16. Taxa per la utilització de les instal·lacions i recursos municipals<br>Ordenança fiscal núm. 17. Ordenança general reguladora dels preus públics municipals<br>Ordenança fiscal núm. 18. Taxa de copagament de la prestació del servei de teleassistència<br>Ordenança fiscal núm. 19. Taxa de casaments civils<br>D’acord amb l’article 17 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de<br>la Llei reguladora de les hisendes locals, l’acord provisional s’exposa al públic per un termini de trenta dies<br>hàbils, a comptar de l’endemà de la publicació d’aquest edicte al Butlletí Oficial de la Província de<br>Barcelona, durant el qual les persones interessades a què es refereix l’article 18 del Text refós poden<br>examinar l’expedient i presentar les reclamacions que considerin oportunes.<br>L’expedient es pot consultar a les dependències municipals i a la seu electrònica de l’Ajuntament de<br>Copons.<br>Si durant aquest termini no es presenten reclamacions, l’acord provisional esdevindrà definitiu sense<br>necessitat d’un nou acord, i es publicarà el text íntegre de les ordenances al Butlletí Oficial de la Província<br>de Barcelona. Les ordenances s’aplicaran a partir de l’1 de gener de 2027, un cop publicat el seu text<br>íntegre.<br>Ajuntament de Copons /Àngel Guimerà,8 – 08289 Copons (Barcelona) T.938 090 000<br>www.copons.cat NIF P-0807000-E<br>1<br>Aquesta és una còpia impresa del document electrònic (Ref.: 42734690 IUV85-C2QCA-0XJP3 FBD54ADE7B90747197866C1AB1A6721AA572F417) generada amb l'aplicació informàtica Firmadoc. El documento está SIGNAT. Mitjançant el codi de verificació pot comprovar la validesa de la signatura electrònica dels documents signats en l'adreça web: https://accede.diba.cat/verificador.jsp?codigo_entidad=copons<br><!-- End of picture text -->
+
+<!-- pàgina 2 -->
+
+<!-- Start of picture text -->
+DOCUMENT IDENTIFICADORS<br>EDICTE, BAN (TD08-012):  EDI_EDICTE 9 ORDENANCES FISCALS AMB DATA<br>_08112026<br>ALTRES DADES El document ha estat signat per :SIGNATURES ESTAT SIGNAT<br>Codi per a validació:  IUV85-C2QCA-0XJP3 1.- Alcalde - President de l'Ajuntament de Copons. Signat 09/11/2026 11:24 09/11/2026 11:24<br>Data d'emissió:  9 de Novembre de 2026 a les 11:49:23<br>Pàgina 2 de 2<br>Copons, 9 de novembre de 2026.<br>L’alcalde-president, Alex Prehn Faura<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Ajuntament de Copons /Àngel Guimerà,8 – 08289 Copons (Barcelona) T.938 090 000<br>www.copons.cat NIF P-0807000-E<br>2<br><!-- End of picture text -->
+
