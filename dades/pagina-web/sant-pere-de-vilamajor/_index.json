@@ -125,21 +125,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 105,
+  "total": 107,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 105,
-  "documents_text": 102,
+  "documents": 107,
+  "documents_text": 104,
   "sense_text": 1,
   "errors": 1,
-  "paraules": 2054416,
+  "paraules": 2140596,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 5565
+  "pagines_pdf": 5947
  },
  "documents": [
   {
@@ -2566,8 +2566,50 @@
    "avisos": "54 de 92 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--cc3486.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--5fdf05",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+   "ine": "08234",
+   "titol": "Modificació de la fitxa S10 del Pla Especial de Masies - Catàleg de Masies de Sant Pere de Vilamajor - Can Suari",
+   "url": "https://www.vilamajor.cat/media/repository/Urbanisme/Can_Suari_PEM/Modificacio_fitxa_S10_-_Can_Suari_-_PEM.pdf",
+   "data": null,
+   "pdf": "https://www.vilamajor.cat/media/repository/Urbanisme/Can_Suari_PEM/Modificacio_fitxa_S10_-_Can_Suari_-_PEM.pdf",
+   "dins_de": "https://www.vilamajor.cat/ajuntament/anuncis-edictes/modificacio-de-la-fitxa-can-suari-s10-del-pla-especial-de-masies",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2145,
+   "pagines": 81,
+   "extraccio": "text-natiu",
+   "sha256": "ad9b4b8189f795999e077f99a3fc77dfd06efad4811258029cc25be8a24dbcda",
+   "format": "pdf",
+   "avisos": "Document gran (81 pàgines, plànols o imatges): 48 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--5fdf05.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--03b32c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+   "ine": "08234",
+   "titol": "Enllaç al document.",
+   "url": "https://www.vilamajor.cat/media/repository/Urbanisme/Projecte_enllumenat_Can_Vila_Can_Derrocada/Projecte_tecnic_de_renovacio_de_les_instal.lacions_de_l_enllumenat_public_exterior_dels_barris_de_Can_Derrocada_i_Can_Vila.pdf",
+   "data": null,
+   "pdf": "https://www.vilamajor.cat/media/repository/Urbanisme/Projecte_enllumenat_Can_Vila_Can_Derrocada/Projecte_tecnic_de_renovacio_de_les_instal.lacions_de_l_enllumenat_public_exterior_dels_barris_de_Can_Derrocada_i_Can_Vila.pdf",
+   "dins_de": "https://www.vilamajor.cat/ajuntament/anuncis-edictes/renovacio-enllumenat-public-can-vila-can-derrocada",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 84035,
+   "pagines": 301,
+   "extraccio": "text-natiu",
+   "sha256": "e10eb6a21dd135a13f4ea88fe0f9a9797b4f8370c491754ecfba1f0b94e5172f",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 2 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--03b32c.md"
   }
  ],
- "pendents": 38,
+ "pendents": 36,
  "en_curs": true
 }
