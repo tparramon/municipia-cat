@@ -2079,3 +2079,37 @@ Què canvia:
 - **Proves**: `tests/estat-municipi.test.js` cobreix `dataDeTitol`,
   `dataDeConvocatoria`, el forat (amb Balenyà) i que una convocatòria no
   compta com a sessió.
+
+## 81. El BOP de Girona es baixa per un mirall propi, no per la IP de casa
+
+Els 57.000 errors de `ssl4.ddgi.cat` no eren una caiguda del servei. El 16/12 a
+les 20:10 UTC el BOP de la Diputació de Girona va començar a tancar la connexió
+amb `connection refused` —després de 1.500 peticions en un dia des de la mateixa
+IP— i el tallacircuits ho va convertir en 57.000 documents perduts: 39.000 a
+`pagina-portal`, 23.000 a `pressupost`, 11.000 a `calendaris-padrons` i la resta
+repartits. Des d'una altra xarxa el mateix PDF respon 200.
+
+La sortida no és reintentar més fort ni esperar que torni: és **demanar-ho des
+d'una altra xarxa, amb compte i amb un sol amfitrió**. El mirall és un Worker
+propi (`municipia-mirall`, a `municipia-cat-ops/mirall/`) amb tres límits:
+
+1. **Un sol amfitrió permès** (`AMFITRIONS`). Afegir-ne un és una decisió.
+2. **Testimoni obligatori** (`x-mirall`): no és un proxy obert.
+3. **Ritme baix**: el repàs va amb dues peticions alhora i pausa per amfitrió,
+   perquè el que va fer saltar el tall va ser el volum.
+
+L'URL que es desa al corpus continua sent l'oficial de l'origen; el mirall
+només canvia a qui es demana. El semàfor, el registre i el tallacircuits també
+continuen sent del host de l'origen, però un host que surt pel mirall **no** es
+queda bloquejat per la via directa: el bloqueig és persistent i, sense això, el
+mirall no s'arribava a provar mai (va passar en la primera tongada).
+
+Wayback no serveix per a això (0 de 25 mostres), i `dibaaps.diba.cat` és un
+altre cas: el host respon, però els URLs de 2004–2011 donen 404 d'IIS perquè
+l'arxiu ha canviat de lloc. Allò no es recupera amb cap mirall.
+
+De passada, l'auditoria del conjunt (`scripts/audita-corpus.py` a ops) ha
+trobat 1.100 entrades repetides en 36 municipis: el dataset de vegades porta la
+mateixa fila dos cops (Artes 08010 té el calendari de padrons tres vegades) i
+l'índex la desava tres vegades. Ara es deduplica per id abans de processar i en
+escriure l'índex.
