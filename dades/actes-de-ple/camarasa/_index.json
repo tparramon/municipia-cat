@@ -4,7 +4,7 @@
   "nom": "Camarasa",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.camarasa.cat",
+  "web": "https://www.camarasa.cat",
   "slug_portal": "camarasa"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/camarasa/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 192,
   "amb_text": 192,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 1949,
-  "ocr": 52
+  "ocr": 52,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-c9e0de",
@@ -46,12 +48,12 @@
    "fitxa": null
   },
   {
-   "id": "AP-2026-545d75",
+   "id": "AP-2026-a358e5",
    "titol": "Acta del Ple ordinària del 24 de setembre de 2026",
    "data": "2026-09-24",
-   "url": "https://media.seu-e.cat/acteca/2506210007/2026/f4779efd-1e89-413b-8d87-a3146a74b6c2/ACTA_PLE_AJUNT_0005_2026_SDP.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2506210007/2026/f4779efd-1e89-413b-8d87-a3146a74b6c2/ACTA_PLE_AJUNT_0005_2026_SDP.pdf",
-   "fitxer": "documents/AP-2026-545d75.md",
+   "url": "https://media.seu-e.cat/acteca/2506210007/2026/41d346dc-7553-44ee-94a3-758c66e8311a/ACTA_PLE_AJUNT_0005_2026_SDP.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2506210007/2026/41d346dc-7553-44ee-94a3-758c66e8311a/ACTA_PLE_AJUNT_0005_2026_SDP.pdf",
+   "fitxer": "documents/AP-2026-a358e5.md",
    "pagines": 4,
    "paraules": 2248,
    "sha256": "65897850d6e61e4f",
@@ -65,12 +67,12 @@
    "fitxa": null
   },
   {
-   "id": "AP-2026-a358e5",
+   "id": "AP-2026-545d75",
    "titol": "Acta del Ple ordinària del 24 de setembre de 2026",
    "data": "2026-09-24",
-   "url": "https://media.seu-e.cat/acteca/2506210007/2026/41d346dc-7553-44ee-94a3-758c66e8311a/ACTA_PLE_AJUNT_0005_2026_SDP.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2506210007/2026/41d346dc-7553-44ee-94a3-758c66e8311a/ACTA_PLE_AJUNT_0005_2026_SDP.pdf",
-   "fitxer": "documents/AP-2026-a358e5.md",
+   "url": "https://media.seu-e.cat/acteca/2506210007/2026/f4779efd-1e89-413b-8d87-a3146a74b6c2/ACTA_PLE_AJUNT_0005_2026_SDP.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2506210007/2026/f4779efd-1e89-413b-8d87-a3146a74b6c2/ACTA_PLE_AJUNT_0005_2026_SDP.pdf",
+   "fitxer": "documents/AP-2026-545d75.md",
    "pagines": 4,
    "paraules": 2248,
    "sha256": "65897850d6e61e4f",

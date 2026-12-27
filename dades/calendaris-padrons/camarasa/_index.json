@@ -4,7 +4,7 @@
   "nom": "Camarasa",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.camarasa.cat",
+  "web": "https://www.camarasa.cat",
   "slug_portal": "camarasa"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/camarasa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 175,
   "amb_text": 175,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 419,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-84d5d0",
@@ -2098,25 +2100,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/404754"
   },
   {
-   "id": "CF-2012-367616",
-   "titol": "Calendari i padrons fiscals per a l'any 2012 — Exposició al públic (BOPL 110)",
-   "data": "2012-08-09",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/08/20120809/BOPL_20120809_019_019.pdf&b8134fcb1ea46853b1d81bce7d9b7a010f88fc88cdc46f55362db64e29fd2efc",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2012_08_20120809_BOPL_20120809_019_019.pdf",
-   "fitxer": "documents/CF-2012-367616.md",
-   "pagines": 1,
-   "paraules": 1055,
-   "sha256": "f1cda5a6bb161772",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/404754"
-  },
-  {
    "id": "CF-2012-3f5a86",
    "titol": "Calendari i padrons fiscals per a l'any 2012 — Exposició al públic (BOPL 110)",
    "data": "2012-08-09",
@@ -2132,6 +2115,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/404754"
+  },
+  {
+   "id": "CF-2012-367616",
+   "titol": "Calendari i padrons fiscals per a l'any 2012 — Exposició al públic (BOPL 110)",
+   "data": "2012-08-09",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/08/20120809/BOPL_20120809_019_019.pdf&b8134fcb1ea46853b1d81bce7d9b7a010f88fc88cdc46f55362db64e29fd2efc",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2012_08_20120809_BOPL_20120809_019_019.pdf",
+   "fitxer": "documents/CF-2012-367616.md",
+   "pagines": 1,
+   "paraules": 1055,
+   "sha256": "f1cda5a6bb161772",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/404754"
   },
@@ -2326,25 +2328,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/355253"
   },
   {
-   "id": "CF-2010-c1d848",
-   "titol": "Calendari i padrons fiscals per a l'any 2010 — Exposició al públic (BOPL 109)",
-   "data": "2010-08-07",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/08/20100807/BOPL_20100807_035_035.pdf&8106307dfe7b7b63b76c2a8d16c71a9f35b91e3b4bb1610d2cddc9572dde2aaa",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2010_08_20100807_BOPL_20100807_035_035.pdf",
-   "fitxer": "documents/CF-2010-c1d848.md",
-   "pagines": 1,
-   "paraules": 1160,
-   "sha256": "0719ea233a23c15b",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/355253"
-  },
-  {
    "id": "CF-2010-e48b5c",
    "titol": "Calendari i padrons fiscals per a l'any 2010 — Exposició al públic (BOPL 109)",
    "data": "2010-08-07",
@@ -2360,6 +2343,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/355253"
+  },
+  {
+   "id": "CF-2010-c1d848",
+   "titol": "Calendari i padrons fiscals per a l'any 2010 — Exposició al públic (BOPL 109)",
+   "data": "2010-08-07",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/08/20100807/BOPL_20100807_035_035.pdf&8106307dfe7b7b63b76c2a8d16c71a9f35b91e3b4bb1610d2cddc9572dde2aaa",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2010_08_20100807_BOPL_20100807_035_035.pdf",
+   "fitxer": "documents/CF-2010-c1d848.md",
+   "pagines": 1,
+   "paraules": 1160,
+   "sha256": "0719ea233a23c15b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/355253"
   },

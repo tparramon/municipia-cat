@@ -4,34 +4,422 @@
   "nom": "Bonastre",
   "comarca": "Baix Penedès",
   "provincia": "Tarragona",
-  "web": "http://www.bonastre.altanet.org",
+  "web": "https://bonastre.altanet.org",
   "slug_portal": "bonastre"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "plens",
-  "origen": "taules"
+  "origen": "actes+taules"
  },
- "revisat": "2026-12-14",
+ "revisat": "2026-12-27",
  "resum": {
-  "sessions": 38,
-  "amb_documents": 35,
-  "documents": 46,
+  "sessions": 131,
+  "amb_documents": 128,
+  "documents": 144,
   "amb_ordre_del_dia": 2,
   "sense_data": 0,
   "data_no_plausible": 0,
   "anys": {
+   "2026": 7,
+   "2025": 7,
+   "2024": 5,
    "2022": 2,
    "2021": 5,
-   "2019": 3,
-   "2018": 8,
-   "2017": 9,
-   "2016": 9,
-   "2015": 2
+   "2020": 2,
+   "2019": 13,
+   "2018": 16,
+   "2017": 18,
+   "2016": 16,
+   "2015": 12,
+   "2014": 7,
+   "2013": 4,
+   "2012": 7,
+   "2011": 8,
+   "2010": 2
   }
  },
  "avisos": [],
  "sessions": [
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-09-23",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 23 de setembre de 2026",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2026/882e3f31-6b9d-430e-ae87-a8121832d854/ACTA%2023_09_24.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0b5b23",
+     "paraules": 10343
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-09-23--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-07-20",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 20 de juliol de 2026",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2026/209e211c-50ec-4826-87de-d5eb309692aa/ACTA_20_07_2026.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--38e9c0",
+     "paraules": 12662
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-07-20--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-07-13",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 13 de juliol de 2026",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2026/9ec5b072-579a-4556-bf5a-d88ccf960813/ACTA_13_07_2026.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c9d7d5",
+     "paraules": 4376
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-07-13--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-06-29",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 29 de juny de 2026",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2026/dffaccee-373c-4fd5-b233-ab18838cd3ed/ACTA_29_06_2026.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1c3aa2",
+     "paraules": 29247
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-06-29--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-04-20",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 20 de abril de 2026",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2026/92caf161-4ba8-49e3-b2bd-45e5ddb58117/ACTA_20_04_2026.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ae6239",
+     "paraules": 9640
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-04-20--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-03-23",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 23 de març de 2026",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2026/6a7889d7-35c8-49d2-88ee-4a08f82b4e5d/ACTA_23_03_2026.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b00a32",
+     "paraules": 21139
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-03-23--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-01-19",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 19 de gener de 2026",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2026/87420322-8aa9-443d-9d63-65330c7d2e98/ACTA_19_01_2026.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--db0ec6",
+     "paraules": 25628
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-01-19--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-12-12",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 12 de desembre de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2025/7722c723-d0b4-41cd-9f6a-9c0ee21d2afd/ACTA_12_12_2025.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7f6863",
+     "paraules": 4799
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-12-12--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-10-20",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 20 de octubre de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2025/fc43c688-9185-4556-a143-e8abd47b875a/ACTA_20_10_2025.pdf",
+     "id": "AP-2025-8fa2e2"
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-10-20--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-07-21",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 21 de juliol de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2025/9f46ebba-0859-46ee-9cca-bc35224d9ea4/ACTA_21_07_2025.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a7eaf4",
+     "paraules": 9662
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-07-21--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-06-30",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 30 de juny de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2025/1fd6f8eb-1133-46fd-b723-d5b938f98e27/ACTA_30_06_2025.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b1b474",
+     "paraules": 22531
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-06-30--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-04-28",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 28 de abril de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2025/d000d21d-6589-4aef-a777-21a54c9125a0/ACTA_28_04_2025.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0521e0",
+     "paraules": 8327
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-04-28--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-02-24",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 24 de febrer de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2025/618d97ee-3ae8-4abe-9fd2-cbaa9f642f2d/ACTA_24_02_2025.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c1156d",
+     "paraules": 8950
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-02-24--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2025-01-20",
+   "any": "2025",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 20 de gener de 2025",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2025/5499e4fd-b116-48c0-b9d9-32dfde7581e9/ACTA_20_01_2025.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--af18bf",
+     "paraules": 6878
+    }
+   ],
+   "origen": "actes",
+   "id": "2025-01-20--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-12-23",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 23 de desembre de 2024",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2024/6c4230ac-20c6-4750-b87e-71d548fe4058/ACTA%2023_12_24.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d9f72b",
+     "paraules": 50155
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-12-23--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-10-21",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 21 de octubre de 2024",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2024/8f2614e8-1206-47b8-8f1f-4dbd03f8361b/ACTA%2021_10_24.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d95567",
+     "paraules": 22110
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-10-21--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-07-15",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 15 de juliol de 2024",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2024/5c2243bb-013b-40fe-b534-33f70a210e1f/ACTA%2015_07_24.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--54342a",
+     "paraules": 9860
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-07-15--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-05-15",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 15 de maig de 2024",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2024/fb3f6767-492f-4647-aba9-5a8cbe649283/Acta%2015_05_24.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cc7d72",
+     "paraules": 5903
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-05-15--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2024-04-15",
+   "any": "2024",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 15 de abril de 2024",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2024/bfad5f6d-99d5-47f1-a19b-e5ee9c5e6f6e/Acta_15_04_24.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ec1696",
+     "paraules": 8336
+    }
+   ],
+   "origen": "actes",
+   "id": "2024-04-15--ple"
+  },
   {
    "organ": "Ple",
    "numero": null,
@@ -221,6 +609,199 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2020-03-13",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 13 de març de 2020",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2020/f3772725-a1ef-4bdd-a482-3adc75551a1b/20200630_ACTA%20DEL%20PLE%202020-0001%20[Acta%20Sessi%f3%20Extraordin%e0ria%20Ple%2013%20de%20mar%e7%202020].pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--61b9de",
+     "paraules": 3814
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-03-13--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2020-01-20",
+   "any": "2020",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 20 de gener de 2020",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2020/8bacd677-742e-4175-941a-ca413b6c747c/20200630_ACTA%20DEL%20PLE%202020-0002%20[Acta%20Sessi%f3%20Ple%20Ordinari%2020%20de%20gener%202020].pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--428402",
+     "paraules": 5062
+    }
+   ],
+   "origen": "actes",
+   "id": "2020-01-20--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-12-16",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 16 de desembre de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2019/db717f41-4dff-4753-8538-9ad61f7eace0/20200512_ACTA%20DEL%20PLE%202019-0007%20[11-Acta%20Sessi%f3%20Ple%2016%20de%20desembre%202019].pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e27b61",
+     "paraules": 5320
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-12-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-10-21",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 21 de octubre de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2019/89c3465d-51bd-428d-8cb9-9328060b03d2/20200508_ACTA%20DEL%20PLE%202019-0006%20[10-Acta%20Sessi%f3%20Ple%20ordinari%2021%20d%27octubre].pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5c8c11",
+     "paraules": 18393
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-10-21--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-10-16",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 16 de octubre de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2019/2514e30d-7aa8-441e-9a15-26a02408539d/20200506_ACTA%20DEL%20PLE%202019-0005%20[09-Acta%20Sessi%f3%20Ple%2016%20d%27octubre%202019]%20(1).pdf",
+     "id": "AP-2019-a2df56"
+    },
+    {
+     "titol": "Acta del Ple extraordinària del 16 de octubre de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2019/cee4ec25-168f-491a-b8e5-e9db37221a8e/20200506_ACTA%20DEL%20PLE%202019-0005%20[09-Acta%20Sessi%f3%20Ple%2016%20d%27octubre%202019]%20(1).pdf",
+     "id": "AP-2019-9bf937"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-10-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-08-28",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 28 de agost de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2019/369c59be-5343-477b-a09b-7e5467a0c769/20191028_ACTA%20DEL%20PLE%202019-0001%20[Acta%20Sessi%f3%20Extraordinaria%20Ple%2028%20agost%202019].pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5f8e85",
+     "paraules": 2806
+    },
+    {
+     "titol": "Acta del Ple extraordinària del 28 de agost de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2019/e7d333b1-7ffc-453e-a8f4-964329d5ec45/20191028_ACTA%20DEL%20PLE%202019-0001%20[Acta%20Sessi%f3%20Extraordinaria%20Ple%2028%20agost%202019].pdf",
+     "id": "AP-2019-80c28e"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-08-28--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-07-29",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 29 de juliol de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2019/830900ca-c114-4d14-9953-052f84ba8af5/20191028_ACTA%20DEL%20PLE%202019-0002%20[Acta%20sessi%f3%20ple%20extraordinari%2029%20de%20juliol%20del%202019]%20(1).pdf",
+     "id": "AP-2019-05cf23"
+    },
+    {
+     "titol": "Acta del Ple extraordinària del 29 de juliol de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2019/4a751610-2ead-4793-bbc9-1dd9cf29146d/20191028_ACTA%20DEL%20PLE%202019-0002%20[Acta%20sessi%f3%20ple%20extraordinari%2029%20de%20juliol%20del%202019]%20(1).pdf",
+     "id": "AP-2019-2a6fd4"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-07-29--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-07-17",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 17 de juliol de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2019/bd274a3a-ad88-470b-87d4-a07f7f77d237/20191028_ACTA%20DEL%20PLE%202019-0003%20[Acta%20Sessi%f3%20ple%20extraordinari%2017%20juliol%202019].pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f6c1c6",
+     "paraules": 6657
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-07-17--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-06-15",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 15 de juny de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2019/7a1c940b-c49e-4729-9ff8-7b75f25effc5/20191028_ACTA%20DEL%20PLE%202019-0004%20[ACTA%20CONSTITUCIO%20BONASTRE].pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--962d96",
+     "paraules": 2079
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-06-15--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "03/2019",
    "data": "2019-04-29",
    "any": "2019",
@@ -243,6 +824,26 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2019-04-29--ple--03-2019"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-04-29",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 29 de abril de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2019/8eecbe56-69a6-436d-8a4b-d1c093a8db97/ACTA%20PLE%2003_2019%20DE%2029_04_2019_DEFINITIVA_signada.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ebe127",
+     "paraules": 836
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-04-29--ple"
   },
   {
    "organ": "Ple",
@@ -271,6 +872,26 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2019-04-01",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 1 de abril de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2019/96c1b310-ea21-4e0b-8bf0-844f73e32a12/ACTA%20PLE%2002_2019%20DE%2001_04_2019_DEFINITIVA_signada.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--25a846",
+     "paraules": 4725
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-04-01--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "01/2019",
    "data": "2019-02-18",
    "any": "2019",
@@ -293,6 +914,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2019-02-18--ple--01-2019"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2019-02-18",
+   "any": "2019",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 18 de febrer de 2019",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2019/9b9b4143-a94f-4809-ac0c-315d0d3433a8/ACTA%20PLE%2001_2019%20DE%2018_02_19_DEFINITIVA_Signada.pdf",
+     "id": "AP-2019-95818d"
+    }
+   ],
+   "origen": "actes",
+   "id": "2019-02-18--ple"
   },
   {
    "organ": "Ple",
@@ -321,6 +961,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2018-12-17",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 17 de desembre de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2018/a9e5ea36-4838-4cf7-ba74-81f3a4182e8e/ACTA%20PLE%2008_2018%20DE%2017_12_18_DEFINITIVA-signada.pdf",
+     "id": "AP-2018-2a4fb1"
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-12-17--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "07/2018",
    "data": "2018-11-28",
    "any": "2018",
@@ -343,6 +1002,26 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2018-11-28--ple--07-2018"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2018-11-28",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 28 de novembre de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2018/efe0c5ce-6afc-4bce-a2cf-011c1f1fd350/181128%20-%20acta%20sessi%f3%2018_07%20de%2028_11_18.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e32ce5",
+     "paraules": 2468
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-11-28--ple"
   },
   {
    "organ": "Ple",
@@ -371,6 +1050,26 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2018-11-14",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 14 de novembre de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2018/761b7902-4965-46ae-b141-d973a6e78896/181114%20-%20Acta%20sessi%f3%2018_06%20de%2014_11_18.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--589c4a",
+     "paraules": 3540
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-11-14--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "05/2018",
    "data": "2018-10-08",
    "any": "2018",
@@ -393,6 +1092,26 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2018-10-08--ple--05-2018"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2018-10-08",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 8 de octubre de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2018/bd1ed80b-9a7e-476d-83ac-e0a9178d6573/ACTA%20PLE%2005_2018%20DE%2008_10_2018_DEFINITIVA.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a44c3c",
+     "paraules": 8607
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-10-08--ple"
   },
   {
    "organ": "Ple",
@@ -421,6 +1140,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2018-08-14",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 14 de agost de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2018/16e10321-dc0f-4c2b-9ed5-f59e6fd4ee99/2018_04%20ACTA%20PLE%2020180814%20APROVADA%20I%20SIGNADA.pdf",
+     "id": "AP-2018-c0c955"
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-08-14--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "03/2018",
    "data": "2018-07-03",
    "any": "2018",
@@ -443,6 +1181,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2018-07-03--ple--03-2018"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2018-07-03",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 3 de juliol de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2018/eb4caa23-8ffe-4f84-a211-795d72863ceb/2018_03%20ACTA%20PLE%2020180703%20APROVADA%20I%20SIGNADA.pdf",
+     "id": "AP-2018-235477"
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-07-03--ple"
   },
   {
    "organ": "Ple",
@@ -471,6 +1228,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2018-04-16",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 16 de abril de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2018/3e63826e-727f-42ce-8571-4d7124b4cb75/2018_02%20ACTA%20PLE%2020180416%20APROVADA%20I%20SIGNADA.pdf",
+     "id": "AP-2018-cc9b43"
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-04-16--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "01/2018",
    "data": "2018-03-19",
    "any": "2018",
@@ -493,6 +1269,25 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2018-03-19--ple--01-2018"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2018-03-19",
+   "any": "2018",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 19 de març de 2018",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2018/314a8708-dfdb-4dd0-97d9-d0eb9b24d7ef/2018_01%20ACTA%20PLE%2020180319%20APROVADA%20I%20SIGNADA.pdf",
+     "id": "AP-2018-1f7eb7"
+    }
+   ],
+   "origen": "actes",
+   "id": "2018-03-19--ple"
   },
   {
    "organ": "Ple",
@@ -529,6 +1324,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2017-12-18",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 18 de desembre de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2017/89ae2ab3-e5c5-4f8d-9c50-83e4afc91944/2017_09%20ACTA%20PLE%2020171218%20APROVADA%20I%20SIGNADA.pdf",
+     "id": "AP-2017-8d9831"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-12-18--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "08/2017",
    "data": "2017-11-22",
    "any": "2017",
@@ -559,6 +1373,26 @@
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
    "origen": "taules",
    "id": "2017-11-22--ple--08-2017"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-11-22",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 22 de novembre de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2017/74cda60a-0762-4fab-b010-2734e18e5d09/Acta%20PLE%2017_11_22.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--353143",
+     "paraules": 1494
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-11-22--ple"
   },
   {
    "organ": "Ple",
@@ -595,6 +1429,26 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2017-10-24",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "urgent",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple urgent del 24 de octubre de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2017/b08d0321-e0ff-4f58-8bd0-dcf23d3e0121/Acta%20PLE%2017_10_24.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--256693",
+     "paraules": 1020
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-10-24--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "06/2017",
    "data": "2017-10-09",
    "any": "2017",
@@ -625,6 +1479,26 @@
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
    "origen": "taules",
    "id": "2017-10-09--ple--06-2017"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-10-09",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 9 de octubre de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2017/07484476-7630-4850-b85b-e7bc228863db/Acta%20PLE%2017_10_09.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5fcb1d",
+     "paraules": 8279
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-10-09--ple"
   },
   {
    "organ": "Ple",
@@ -661,6 +1535,26 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2017-09-25",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 25 de setembre de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2017/7d03c922-58fe-4160-ae5b-0079dc861275/Acta%20PLE%2017_09_25.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--23020d",
+     "paraules": 5063
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-09-25--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "04/2017",
    "data": "2017-07-19",
    "any": "2017",
@@ -691,6 +1585,25 @@
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
    "origen": "taules",
    "id": "2017-07-19--ple--04-2017"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-07-19",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 19 de juliol de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2017/e056f959-37cc-4b87-96ff-23aa5849b7f9/02-2016_04%2020062016%20ACTA%20PLE.pdf",
+     "id": "AP-2017-c419a0"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-07-19--ple"
   },
   {
    "organ": "Ple",
@@ -727,6 +1640,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2017-06-26",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 26 de juny de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2017/6fdcb302-bcbf-40f9-9c38-377f1b4737b1/2017_03%2026062017%20ACTA%20PLE%20JUNY.rar",
+     "id": "AP-2017-7091eb"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-06-26--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "02/2017",
    "data": "2017-03-06",
    "any": "2017",
@@ -760,6 +1692,26 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2017-03-06",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 6 de març de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2017/3061b225-e89f-4c70-8e48-358712b09680/Acta%20PLE%2006_03_06%20esborrany.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--43dd16",
+     "paraules": 4998
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-03-06--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "01/2017",
    "data": "2017-02-13",
    "any": "2017",
@@ -790,6 +1742,25 @@
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
    "origen": "taules",
    "id": "2017-02-13--ple--01-2017"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2017-02-13",
+   "any": "2017",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 13 de febrer de 2017",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2017/6a3cadef-c9cb-46e0-9727-05b236b09300/2017_01%2013022017%20ACTA%20PLE.pdf",
+     "id": "AP-2017-aa1ae3"
+    }
+   ],
+   "origen": "actes",
+   "id": "2017-02-13--ple"
   },
   {
    "organ": "Ple",
@@ -838,6 +1809,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2016-12-19",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 19 de desembre de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2016/4b5e2330-efc2-44b2-8a6c-04004eb37306/2016_07%2019122016%20ACTA%20PLE.pdf",
+     "id": "AP-2016-2cc854"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-12-19--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "06/2016",
    "data": "2016-10-05",
    "any": "2016",
@@ -862,6 +1852,31 @@
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
    "origen": "taules",
    "id": "2016-10-05--ple--06-2016"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-10-05",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 5 de octubre de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2016/442a0d00-527e-4e8f-b16d-c38ab205811b/MIN.0616%20Acta%20PLE%2016_10_05.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3c1e6b",
+     "paraules": 15723
+    },
+    {
+     "titol": "Acta del Ple extraordinària del 5 de octubre de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2016/34fc68c2-f7f4-4d1a-bea9-11ee4e7bc256/MIN.0616%20Acta%20PLE%2016_10_05.pdf",
+     "id": "AP-2016-1157ef"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-10-05--ple"
   },
   {
    "organ": "Ple",
@@ -898,6 +1913,25 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2016-09-19",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 19 de setembre de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2016/804d01d3-0329-40d1-baff-d2803bb86a47/03-2016_05%2019092016%20ACTA%20PLE.pdf",
+     "id": "AP-2016-483ed9"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-09-19--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "04/2016",
    "data": "2016-06-20",
    "any": "2016",
@@ -922,6 +1956,25 @@
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
    "origen": "taules",
    "id": "2016-06-20--ple--04-2016"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-06-20",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 20 de juny de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2016/89311ed2-2ca5-41de-92b6-715ddc89c9d0/2016_04%2020062016%20ACTA%20PLE.pdf",
+     "id": "AP-2016-1f1625"
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-06-20--ple"
   },
   {
    "organ": "Ple",
@@ -958,6 +2011,26 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2016-05-30",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 30 de maig de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2016/9953bb86-b577-43c8-9810-1752e79e5ede/MIN.0316.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7ef508",
+     "paraules": 487
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-05-30--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "02/2016",
    "data": "2016-03-21",
    "any": "2016",
@@ -982,6 +2055,26 @@
    "taula": "_101_INSTANCE_ZjcVdVU8h7kN_dataTable",
    "origen": "taules",
    "id": "2016-03-21--ple--02-2016"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2016-03-21",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 21 de març de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2016/e4b3f47c-0fd5-4edc-83a6-2b125630c887/MIN.0216.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fbd02f",
+     "paraules": 3681
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-03-21--ple"
   },
   {
    "organ": "Ple",
@@ -1012,6 +2105,26 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2016-02-22",
+   "any": "2016",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 22 de febrer de 2016",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2016/d878ede8-ec4c-420f-bc98-35f79896edca/MIN%200116.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--670b39",
+     "paraules": 3769
+    }
+   ],
+   "origen": "actes",
+   "id": "2016-02-22--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "01/2016",
    "data": "2016-02-20",
    "any": "2016",
@@ -1027,6 +2140,26 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2016-02-20--ple--01-2016"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2015-12-21",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 21 de desembre de 2015",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2015/5aa1df1f-ad37-444f-8b1c-eaa0ce2ae2d8/MIN%201015.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c11e97",
+     "paraules": 6026
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-12-21--ple"
   },
   {
    "organ": "Ple",
@@ -1057,6 +2190,185 @@
   },
   {
    "organ": "Ple",
+   "numero": null,
+   "data": "2015-11-23",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 23 de novembre de 2015",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2015/8d7c4044-be2b-4e0c-8067-c484c24ab8bb/MIN.915.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c2831b",
+     "paraules": 6805
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-11-23--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2015-09-21",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 21 de setembre de 2015",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2015/ffc18bc4-8bbc-4a7f-bc57-fe8a3f77a385/MIN.815.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3bdadf",
+     "paraules": 4979
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-09-21--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2015-09-02",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 2 de setembre de 2015",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2015/c4a477e8-0727-40e6-a5cf-cb2742fb23fc/MINUTA72015.pdf",
+     "id": "AP-2015-4565df"
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-09-02--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2015-07-13",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 13 de juliol de 2015",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2015/87260d57-3123-46b5-9612-acf65129aed0/MIN.615.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5e201d",
+     "paraules": 4945
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-07-13--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2015-06-13",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 13 de juny de 2015",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2015/ae7f1e79-636b-4fe1-a2be-e8f6eb2313c9/CONSTITUCIO%20AJUNTAMENT-2015..doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bf9b10",
+     "paraules": 1375
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-06-13--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2015-06-10",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 10 de juny de 2015",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2015/0489a208-be95-479c-ad75-d6e40712cd12/MIN.415.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--44ddde",
+     "paraules": 317
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-06-10--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2015-04-27",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 27 de abril de 2015",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2015/7c2b49ca-a4f5-4b93-8ecd-09927bb192b5/MIN.315.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--31f376",
+     "paraules": 2278
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-04-27--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2015-03-16",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de març de 2015",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2015/8dbc18e7-9dca-4aa3-a567-71a08da5f22c/MIN.215.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--62d1ec",
+     "paraules": 5548
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-03-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2015-01-22",
+   "any": "2015",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 22 de gener de 2015",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2015/996e3f27-4ba2-4134-8183-902edb8d21bb/MIN.115.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e67e28",
+     "paraules": 7940
+    }
+   ],
+   "origen": "actes",
+   "id": "2015-01-22--ple"
+  },
+  {
+   "organ": "Ple",
    "numero": "02/2016",
    "data": "2015",
    "any": "2015",
@@ -1072,6 +2384,571 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "2015--ple--02-2016"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2014-12-15",
+   "any": "2014",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 15 de desembre de 2014",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2014/11fa6575-001a-48f1-b907-6b4a658da3d1/MIN.714.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f26eb7",
+     "paraules": 13651
+    }
+   ],
+   "origen": "actes",
+   "id": "2014-12-15--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2014-09-22",
+   "any": "2014",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 22 de setembre de 2014",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2014/1d6679e2-6912-40c7-99fd-f59e2c01436e/MIN.614.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--99a74f",
+     "paraules": 1319
+    }
+   ],
+   "origen": "actes",
+   "id": "2014-09-22--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2014-09-15",
+   "any": "2014",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 15 de setembre de 2014",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2014/c3c7c5a2-88b7-48a7-b7f1-58b720718b1f/MIN.514.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bb41a8",
+     "paraules": 3466
+    }
+   ],
+   "origen": "actes",
+   "id": "2014-09-15--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2014-08-01",
+   "any": "2014",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 1 de agost de 2014",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2014/21b9082c-a80b-4242-ae71-4e66190c5708/MIN.414.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fdcc39",
+     "paraules": 664
+    }
+   ],
+   "origen": "actes",
+   "id": "2014-08-01--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2014-06-16",
+   "any": "2014",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de juny de 2014",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2014/f728a399-1956-4e70-aeff-3e74f2b7f464/MIN.314.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--78374f",
+     "paraules": 5675
+    }
+   ],
+   "origen": "actes",
+   "id": "2014-06-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2014-04-28",
+   "any": "2014",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 28 de abril de 2014",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2014/821fadd2-5434-4db2-a81d-d455ad950ec1/MIN.214.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c6a173",
+     "paraules": 2845
+    }
+   ],
+   "origen": "actes",
+   "id": "2014-04-28--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2014-03-17",
+   "any": "2014",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 17 de març de 2014",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2014/abfdc4e6-2394-4316-a2ed-e23437fe135d/MIN.114.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--aeb942",
+     "paraules": 6980
+    }
+   ],
+   "origen": "actes",
+   "id": "2014-03-17--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2013-12-16",
+   "any": "2013",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de desembre de 2013",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2013/ec9d12f2-dee3-42e5-a4bf-d7003c5838f5/MIN.413.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cec75a",
+     "paraules": 5502
+    }
+   ],
+   "origen": "actes",
+   "id": "2013-12-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2013-09-16",
+   "any": "2013",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 16 de setembre de 2013",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2013/1c60876d-f8bc-4b10-970e-63b9b61197a6/MIN.313.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b0f9f1",
+     "paraules": 4675
+    }
+   ],
+   "origen": "actes",
+   "id": "2013-09-16--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2013-06-17",
+   "any": "2013",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 17 de juny de 2013",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2013/4d5ba1a0-9fd5-439b-b843-15f6d453a086/MIN.213.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--68a021",
+     "paraules": 5260
+    }
+   ],
+   "origen": "actes",
+   "id": "2013-06-17--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2013-03-18",
+   "any": "2013",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 18 de març de 2013",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2013/860c0545-e4ff-4405-93d0-4c24ccccc696/MIN.113.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4d0c3c",
+     "paraules": 16130
+    }
+   ],
+   "origen": "actes",
+   "id": "2013-03-18--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2012-12-17",
+   "any": "2012",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 17 de desembre de 2012",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2012/9cb92bde-477e-416a-8079-7bda6c4ef14b/MIN.712.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--04ba54",
+     "paraules": 1967
+    }
+   ],
+   "origen": "actes",
+   "id": "2012-12-17--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2012-10-29",
+   "any": "2012",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 29 de octubre de 2012",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2012/a7c8d904-5b64-4dfd-a974-222dc9990418/MIN.612.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d81c7e",
+     "paraules": 1971
+    }
+   ],
+   "origen": "actes",
+   "id": "2012-10-29--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2012-09-17",
+   "any": "2012",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 17 de setembre de 2012",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2012/131b3706-64ff-457a-96fa-071111310fb8/MIN.512.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--894813",
+     "paraules": 3205
+    }
+   ],
+   "origen": "actes",
+   "id": "2012-09-17--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2012-06-18",
+   "any": "2012",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 18 de juny de 2012",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2012/75d978aa-8312-4b72-a350-7bbf811ac386/MIN.412.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1d6386",
+     "paraules": 2219
+    }
+   ],
+   "origen": "actes",
+   "id": "2012-06-18--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2012-05-14",
+   "any": "2012",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 14 de maig de 2012",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2012/def52275-b85f-402f-b633-88cc5efa3758/MIN.312.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5838e1",
+     "paraules": 1582
+    }
+   ],
+   "origen": "actes",
+   "id": "2012-05-14--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2012-03-26",
+   "any": "2012",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 26 de març de 2012",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2012/afa62f29-c062-4559-8129-814c787941d9/MIN.212.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7a9a76",
+     "paraules": 7040
+    }
+   ],
+   "origen": "actes",
+   "id": "2012-03-26--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2012-02-06",
+   "any": "2012",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 6 de febrer de 2012",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2012/c423a6f8-ea45-4cd8-9bbe-50f486102994/MIN.112.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c9687a",
+     "paraules": 6466
+    }
+   ],
+   "origen": "actes",
+   "id": "2012-02-06--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-12-19",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 19 de desembre de 2011",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2011/e6d9c8c1-06cc-4be2-9eab-b2c0a7503d05/MIN.811.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--48ce76",
+     "paraules": 3250
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-12-19--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-10-24",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 24 de octubre de 2011",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2011/cf01d3f4-ecfc-4c47-81a2-67e80c39b817/MIN.711.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5ae16b",
+     "paraules": 948
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-10-24--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-09-19",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 19 de setembre de 2011",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2011/77accdce-90f3-4680-a3ac-c92dfceaee34/MIN.611.doc",
+     "id": "AP-2011-ab14f6"
+    },
+    {
+     "titol": "Acta del Ple ordinària del 19 de setembre de 2011",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2011/9fbf2bf5-f6f2-43c0-b766-55e885b413ea/MIN.611.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cf056c",
+     "paraules": 5641
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-09-19--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-07-11",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 11 de juliol de 2011",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2011/e2af4697-3309-464a-b612-0eb7827e78c8/MIN.511.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e299d5",
+     "paraules": 3793
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-07-11--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-06-11",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 11 de juny de 2011",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2011/7245420d-a632-4645-82b7-062103e03cbb/MIN.%20411.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d3c943",
+     "paraules": 846
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-06-11--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-06-08",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 8 de juny de 2011",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2011/4260df94-ecf3-4619-a0e3-5cf2133cbfd2/MIN.%20311.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8d92ff",
+     "paraules": 386
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-06-08--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-04-27",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 27 de abril de 2011",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2011/09d423ce-9f63-44f0-ab8a-c72057e1b429/MIN.211.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--973d1e",
+     "paraules": 1748
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-04-27--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2011-03-14",
+   "any": "2011",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 14 de març de 2011",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2011/63fc0e56-c602-420f-8d09-29b2a056df0f/MIN.111.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d0f27c",
+     "paraules": 9056
+    }
+   ],
+   "origen": "actes",
+   "id": "2011-03-14--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2010-12-22",
+   "any": "2010",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 22 de desembre de 2010",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2010/a80fbf53-d9fb-434a-b26f-5c17d7083210/MIN.710.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--623e80",
+     "paraules": 2186
+    }
+   ],
+   "origen": "actes",
+   "id": "2010-12-22--ple"
+  },
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2010-11-03",
+   "any": "2010",
+   "hora": null,
+   "lloc": null,
+   "tipus": "extraordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple extraordinària del 3 de novembre de 2010",
+     "url": "https://media.seu-e.cat/acteca/4303040003/2010/a464bd09-0848-44ae-9c1a-c293d39e9b6e/MIN.610.doc",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c75058",
+     "paraules": 2883
+    }
+   ],
+   "origen": "actes",
+   "id": "2010-11-03--ple"
   }
  ]
 }

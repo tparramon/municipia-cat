@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "08306"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/vilalbasasserra/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
-data: "2026-12-13"
+data: "2026-12-23"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 212
+paraules: 474
 extraccio: "html"
 motor: "6"
 ---
@@ -28,3 +28,7 @@ El coll de trentapasses, a una altura al voltant dels 200 m. a l’indret de la 
 Vilalba Sasserra està a 46 km de Barcelona i a 18 km de Granollers.
 
 [Llocs d'interès del municipi](https://www.vilalbasasserra.cat/el-municipi/llocs-dinteres)
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pl. Vila, 1 | Vilalba Sasserra | 93-8410383 | 938411535 | P0830700A | Vallès Oriental | 8104190004 | Barcelona | 8000840003 | N | 2025 | 794 | 2 | 591 |  | Municipis | 08455 |  | N | VR | 200 | H | Vilalba Sasserra | vilalba@vilalbasasserra.cat | vilalba@vilalbasasserra.cat | [enllaç](http://www.vilalbasasserra.cat) | Granollers | Arenys de Mar | vilalbencs | Vilalba Sasserra | Barcelona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=0830670005) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=453464.1447&lat=4611385.5234) | [enllaç](https://goo.gl/maps/3TWe3WqwgQ1uUwrq6) |  | Benvolgut Alcalde President | 2026-09-04 | Ajuntament de Vilalba Sasserra | Ajuntament de Vilalba Sasserra | L01083067 |

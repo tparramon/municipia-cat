@@ -4,7 +4,7 @@
   "nom": "Tornabous",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://tornabous.cat",
+  "web": "https://www.tornabous.cat",
   "slug_portal": "tornabous"
  },
  "font": {
@@ -14,18 +14,58 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/tornabous/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 153,
-  "amb_text": 153,
+  "total": 155,
+  "amb_text": 155,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 182,
-  "ocr": 1
+  "pagines": 184,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "PR-2026-d25891",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació — Relació de llocs de treball (BOPL 245)",
+   "data": "2026-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/245/2026245010751.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/245/2026245010751.pdf",
+   "fitxer": "documents/PR-2026-d25891.md",
+   "pagines": 1,
+   "paraules": 196,
+   "sha256": "c677c42dc6b7f03d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20870207"
+  },
+  {
+   "id": "PR-2026-4e3f3c",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 6/26 (BOPL 245)",
+   "data": "2026-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/245/2026245010750.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/245/2026245010750.pdf",
+   "fitxer": "documents/PR-2026-4e3f3c.md",
+   "pagines": 1,
+   "paraules": 187,
+   "sha256": "f2d29c910d4fdaf7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20870207"
+  },
   {
    "id": "PR-2026-f3331d",
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 5/26 (BOPL 238)",

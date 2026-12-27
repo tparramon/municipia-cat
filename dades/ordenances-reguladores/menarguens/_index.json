@@ -4,7 +4,7 @@
   "nom": "Menàrguens",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.menarguens.cat",
+  "web": "https://www.menarguens.cat",
   "slug_portal": "menarguens"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/menarguens/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 51,
   "amb_text": 50,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 137,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-815cb0",
@@ -863,10 +865,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/262729"
   },
   {
-   "id": "OR-2007-bd042c",
+   "id": "OR-2007-8a1ba3",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació inicial (BOPL 132)",
    "data": "2007-09-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070915/BOPL_20070915_051_051.pdf&fe252f9a641bd4d80428c588f83b7f950c787b19d43306937091c261ff59dce8",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070915/BOPL_20070915_051_051.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -874,7 +876,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070915/BOPL_20070915_051_051.pdf&fe252f9a641bd4d80428c588f83b7f950c787b19d43306937091c261ff59dce8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070915/BOPL_20070915_051_051.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070915/BOPL_20070915_051_051.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

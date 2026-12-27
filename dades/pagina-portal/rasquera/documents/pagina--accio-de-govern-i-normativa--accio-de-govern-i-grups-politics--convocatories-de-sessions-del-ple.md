@@ -6,14 +6,15 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43121"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/rasquera/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
-data: "2026-12-11"
+data: "2026-12-23"
 pagines: 1
-paraules: 2598
+paraules: 2619
 extraccio: "html"
 motor: "6"
 ---
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| PLE | PLE 10/2026 | 23-12-2026 | 20.00 H | SALA DE SESSIONS | Ordinària |  | [PLE 10-2026.pdf](https://seu-e.cat/documents/372456/10841062/PLE+10-2026.pdf/1b374ff6-6432-4ac7-aa14-56d92bee7c16) |
 | PLE | 9/2026 | 04-12-2026 | 13.30 H | SALA DE SESSIONS | Extraordinària |  | [PLE EXTRAORDINARI PLE 9-2026](https://seu-e.cat/documents/372456/10841062/PLE+EXTRAORDINARI+PLE+9-2026/93c5b90a-7407-43be-85f7-2a49e96206d0) |
 | PLE | PLE 8/2026 | 03-11-2026 | 13.30 H | CENTRE CÍVIC-OFICINES D'ATENCIÓ AL PÚBLIC | Extraordinària |  | [PLE EXTRAORDINARI 8-2026](https://seu-e.cat/documents/372456/10841062/PLE+EXTRAORDINARI+8-2026/3c994090-2c8f-4242-a515-ee035092ba82) |
 | PLE | PLE 7/2026 | 29-09-2026 | 20.00 H | SALA DE SESSIONS | Ordinària |  | [PLE ORDINARI 7-2026](https://seu-e.cat/documents/372456/10841062/PLE+ORDINARI+7-2026/45ae09e3-69be-4cc4-a93a-ec2823c0e6e5) |

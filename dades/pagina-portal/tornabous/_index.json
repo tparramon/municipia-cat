@@ -4,24 +4,24 @@
   "nom": "Tornabous",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://tornabous.cat",
+  "web": "https://www.tornabous.cat",
   "slug_portal": "tornabous"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 139,
   "pagines": 135,
   "pagines_text": 11,
   "documents": 4,
-  "documents_text": 3,
+  "documents_text": 4,
   "sense_text": 124,
-  "errors": 1,
-  "paraules": 5028,
+  "errors": 0,
+  "paraules": 5132,
   "actualitzat": "2026-12-16",
   "seccions_amb_data": 11,
   "seccions_antigues": 6,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3d436c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "25225",
-   "titol": "Convocatoria extraordinaria.pdf",
-   "url": "https://seu-e.cat/documents/909995/0/Convocatoria+extraordinaria.pdf/55dcf4d2-80d2-4f78-8b47-5f48b6bf7595",
-   "data": "2019-06-27",
-   "pdf": "https://seu-e.cat/documents/909995/0/Convocatoria+extraordinaria.pdf/55dcf4d2-80d2-4f78-8b47-5f48b6bf7595",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "paraules": 249,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "6cc21279c4cc35bcc30e0e4c65ca36c91b815edd95388e5e2b24256df23e2535",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3d436c.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d7d4c9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -2235,11 +2217,33 @@
    "titol": "Càrrecs electes Tornabous",
    "url": "https://seu-e.cat/documents/909995/0/C%C3%A0rrecs+electes+Tornabous.xlsx/56b10309-2a15-45bd-aa49-ccdecce4b23c",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/909995/0/C%C3%A0rrecs+electes+Tornabous.xlsx/56b10309-2a15-45bd-aa49-ccdecce4b23c",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/909995/0/C%C3%A0rrecs+electes+Tornabous.xlsx/56b10309-2a15-45bd-aa49-ccdecce4b23c (https://seu-e.cat/documents/909995/0/C%C3%A0rrecs+electes+Tornabous.xlsx/56b10309-2a15-45bd-aa49-ccdecce4b23c: ZIP que no sabem llegir a https://seu-e.cat/documents/909995/0/C%C3%A0rrecs+electes+Tornabous.xlsx/56b10309-2a15-45bd-aa)"
+   "paraules": 104,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "20370688d7fb24512db4a60871e4b2a5f393e66b09456c2de080906d54c34705",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--23aafb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3d436c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "25225",
+   "titol": "Convocatoria extraordinaria.pdf",
+   "url": "https://seu-e.cat/documents/909995/0/Convocatoria+extraordinaria.pdf/55dcf4d2-80d2-4f78-8b47-5f48b6bf7595",
+   "data": "2019-06-27",
+   "pdf": "https://seu-e.cat/documents/909995/0/Convocatoria+extraordinaria.pdf/55dcf4d2-80d2-4f78-8b47-5f48b6bf7595",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "paraules": 249,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6cc21279c4cc35bcc30e0e4c65ca36c91b815edd95388e5e2b24256df23e2535",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3d436c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--102578",
@@ -2260,5 +2264,5 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--102578.md"
   }
  ],
- "pendents": 1
+ "pendents": 0
 }

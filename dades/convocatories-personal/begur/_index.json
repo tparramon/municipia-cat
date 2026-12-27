@@ -1104,7 +1104,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://isac.begur.cat/arxiu.jsp?p1=ANUNCI%20BASES%20BRIGADA%20MUNICIPAL.pdf&p2=16265 (http://isac.begur.cat/arxiu.jsp?p1=ANUNCI%20BASES%20BRIGADA%20MUNICIPAL.pdf&p2=16265: isac.begur.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir http://isac.begur.cat/arxiu.jsp?p1=ANUNCI%20BASES%20BRIGADA%20MUNICIPAL.pdf&p2=16265 (http://isac.begur.cat/arxiu.jsp?p1=ANUNCI%20BASES%20BRIGADA%20MUNICIPAL.pdf&p2=16265: <urlopen error [Errno 8] nodename nor servname provided, or not known>)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

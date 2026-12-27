@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "17040"
 titol: "Organismes dels que forma part"
 url: "https://seu-e.cat/ca/web/canetdadri/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
-data: "2026-11-17"
+data: "2026-12-18"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 252
+paraules: 398
 extraccio: "html"
 motor: "6"
 ---
@@ -44,3 +44,10 @@ El Ple d'aquest Ajuntament, en sessió extraordinària del 27 de juny de 2023, v
 - Titular: al Sr. Enric Subils Quera, Alcalde i encarregat de la regidoria de Medi Ambient.
 
 - Substitut: al Sr. Albert Badosa Noguer, regidor de Patrimoni i Equipaments municipals; Protecció Civil.
+
+| NOM_ENS_ON_PARTICIPA | TIPUS_ENS_ON_PARTICIPA | TIPUS_RELACIO | TIPUS_RELACIO_CURT | CODI_TIPUS_RELACIO | CODI_ENS_ON_PARTICIPA | CODI_ENS_PARE | NOM_ENS_PARE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consorci Localret | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812140003 | 1704050006 | Ajuntament de Canet d'Adri |
+| Consorci de Benestar Social Gironès-Salt | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9825160009 | 1704050006 | Ajuntament de Canet d'Adri |
+| Consorci del Ter | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9814030008 | 1704050006 | Ajuntament de Canet d'Adri |
+| Mancomunitat de la Vall de Llémena | Mancomunitats | Municipi participa en mancomunitat | participa en mancomunitat: | 4 | 9012900000 | 1704050006 | Ajuntament de Canet d'Adri |

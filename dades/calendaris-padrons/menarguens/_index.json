@@ -4,7 +4,7 @@
   "nom": "Menàrguens",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.menarguens.cat",
+  "web": "https://www.menarguens.cat",
   "slug_portal": "menarguens"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/menarguens/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 240,
   "amb_text": 238,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 500,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-333a0b",
@@ -3998,10 +4000,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/254910"
   },
   {
-   "id": "CF-2007-1c9c91",
+   "id": "CF-2007-dd13ec",
    "titol": "Calendari i padrons fiscals per a l'any 2006",
    "data": "2007-01-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070113/BOPL_20070113_023_023.pdf&64d5583a325bc5617aa5af130ae131765a0681a2b5ed0f19e6085e279be17f3e",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070113/BOPL_20070113_023_023.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4009,7 +4011,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070113/BOPL_20070113_023_023.pdf&64d5583a325bc5617aa5af130ae131765a0681a2b5ed0f19e6085e279be17f3e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070113/BOPL_20070113_023_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070113/BOPL_20070113_023_023.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -4549,10 +4551,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/110104"
   },
   {
-   "id": "CF-2004-df0dba",
+   "id": "CF-2004-16a9c7",
    "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic (BOPL 35)",
    "data": "2004-03-10",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/03/20040310/BOPL_20040310_033_033.pdf&3645f589fbf47f16832b6072351006774a802d92416bb85c349303deb0979058",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/03/20040310/BOPL_20040310_033_033.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4560,7 +4562,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/03/20040310/BOPL_20040310_033_033.pdf&3645f589fbf47f16832b6072351006774a802d92416bb85c349303deb0979058 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/03/20040310/BOPL_20040310_033_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/03/20040310/BOPL_20040310_033_033.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

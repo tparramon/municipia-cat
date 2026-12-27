@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "17040"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/canetdadri/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
-data: "2026-12-13"
+data: "2026-12-23"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 168
+paraules: 442
 extraccio: "html"
 motor: "6"
 ---
@@ -44,3 +44,7 @@ Dades pràctiques:
 - Codi Postal: 17199
 
 - Alcalde: Enric Subils Quera (IpC-AM)
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Av. Rocacorba, 21 | Canet d'Adri | 972428280 |  | P1704400I | Gironès | 8102060009 | Girona | 8001760009 | N | 2025 | 744 | 2 | 447 |  | Municipis | 17199 | De dilluns a divendres, de 9 a 14 h i dijous, de 17 a 19 h | N | GN | 217 | H | Canet d'Adri | ajuntament@canet-adri.cat | ajuntament@canet-adri.cat | [enllaç](http://www.canet-adri.cat) | Girona | Girona | canetencs | Canet d'Adri | Girona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=1704050006) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=478235.5026&lat=4653512.4008) | [enllaç](https://goo.gl/maps/baCxYr99ieM4fWjN9) |  | Benvolgut Alcalde President | 2023-11-16 | Ajuntament de Canet d'Adri | Ajuntament de Canet d'Adri | L01170405 |
