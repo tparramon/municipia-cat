@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "25230",
+  "nom": "Torregrossa",
+  "comarca": "Pla d'Urgell",
+  "provincia": "Lleida",
+  "web": "https://www.torregrossa.cat",
+  "slug_portal": "torregrossa"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/torregrossa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "ET-2001-73d451",
+   "titol": "Estatuts d'Obres i Urbanisme Torregrossa, SL",
+   "data": "2001-03-27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/03/20010327/BOPL_20010327_034_037.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/03/20010327/BOPL_20010327_034_037.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/03/20010327/BOPL_20010327_034_037.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "ET-2001-de6a56",
+   "titol": "Estatuts d'Obres i Urbanisme Torregrossa, SL — Aprovació inicial (BOPL 16)",
+   "data": "2001-02-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/02/20010206/BOPL_20010206_036_036.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/02/20010206/BOPL_20010206_036_036.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/02/20010206/BOPL_20010206_036_036.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

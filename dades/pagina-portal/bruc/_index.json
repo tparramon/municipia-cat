@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 1116,
   "pagines": 135,
   "pagines_text": 54,
   "documents": 981,
-  "documents_text": 576,
+  "documents_text": 641,
   "sense_text": 81,
-  "errors": 398,
-  "paraules": 4427187,
+  "errors": 332,
+  "paraules": 4550195,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 51,
   "seccions_antigues": 0,
   "actualitzat_propi": "2026-07-21",
   "seccions_propies_amb_data": 18,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 8709
+  "pagines_pdf": 8810
  },
  "documents": [
   {
@@ -5258,11 +5258,15 @@
    "titol": "Decrets",
    "url": "https://seu-e.cat/documents/2133933/0/Decrets/25501976-8d9b-4ebb-a37b-bb244959b694",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/2133933/0/Decrets/25501976-8d9b-4ebb-a37b-bb244959b694",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2133933/0/Decrets/25501976-8d9b-4ebb-a37b-bb244959b694 (https://seu-e.cat/documents/2133933/0/Decrets/25501976-8d9b-4ebb-a37b-bb244959b694: ZIP que no sabem llegir a https://seu-e.cat/documents/2133933/0/Decrets/25501976-8d9b-4ebb-a37b-bb244959b694)"
+   "paraules": 78435,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "9fb2f1b5955b9427e8dd27632a6687d208518c0c90fc8dc941e190ae7125cacf",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5fffad.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b4943d",
@@ -5596,12 +5600,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de residus comercials de la taxa per la prestació del servei de gestió de residus municipals (BOPB 0)",
    "url": "http://bop.diba.cat/anuncio/3658100",
    "data": "2024-07-25",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3658100",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16513914",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://bop.diba.cat/anuncio/3658100"
+   "paraules": 1008,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8562065bb2573a1f3da4ef48681869dfc99b65f43415527f3612c5c37d75dfce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--934a90.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e78876",
@@ -6048,12 +6056,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques, quota nacional / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
    "url": "https://bop.diba.cat/temp/06_022020006797.pdf",
    "data": "2020-06-08",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/temp/06_022020006797.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9767235",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/temp/06_022020006797.pdf (https://bop.diba.cat/temp/06_022020006797.pdf: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 728,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "756320d32c6962ef997e6a003da8371db5dcaaab37bf6eb52eb01c6ae6694f0f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--901117.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0260af",
@@ -11581,12 +11593,16 @@
    "titol": "Ordenança municipal de l'edificació i paisatge urbà — Aprovació inicial (BOPB 0)",
    "url": "http://bop.diba.cat/anuncio/3211419",
    "data": "2022-04-06",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3211419",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/11744862",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://bop.diba.cat/anuncio/3211419"
+   "paraules": 270,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2978a9a130618d3e35221f8a7b3d0348e638a1c2f7ea78c26b677a65f4860b65",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d98e47.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0828d6",
@@ -12891,15 +12907,19 @@
    "titol": "enllaç",
    "url": "https://bop.diba.cat/anunci/3222974/aprovacio-definitiva-de-l-ordenanca-municipal-reguladora-de-les-subvencions-ajuntament-del-bruc",
    "data": null,
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3222974",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8ab2bd",
    "seccions": [
     "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
     "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
    ],
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 14126,
+   "pagines": 30,
+   "extraccio": "text-natiu",
+   "sha256": "e26c75c1ef659c74829165896ca5b4456ef59a94802f1d226ae43f015e14173a",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8ab2bd)."
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--4ce8a5",
@@ -12909,15 +12929,19 @@
    "titol": "enllaç",
    "url": "http://bop.diba.cat/anunci/3221252/aprovacio-definitiva-de-la-modificacio-de-les-bases-generals-reguladores-de-les-subvencions-per-a-entitats-sense-anim-de-lucre-versio-en-castella-ajuntament-del-bruc",
    "data": null,
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3221252",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
    "seccions": [
     "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
     "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
    ],
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 5531,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "510c365464494c3b415dfd196bfc79ebd66474cdd99811e1ec2945dc3d796c15",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--4ce8a5.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--04b674",
@@ -13035,7 +13059,7 @@
    "titol": "Pressupost i plantilla per a l'any 2027 — Aprovació inicial (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/4025412",
    "data": "2026-12-07",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4025412",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13043,9 +13067,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/22619994",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 209,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2ba409b05eae34acfce9560941b4acb96b68c847be9771d7869c3022625d3b8e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7df0ec.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--607006",
@@ -13055,7 +13083,7 @@
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3880118",
    "data": "2025-12-29",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880118",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13063,9 +13091,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/20863458",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 681,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "27a86e3e420ee304abf1ea09f13afc2bdb972afb2ed97083fe67a68dbe2157b8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--607006.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3b304f",
@@ -13075,7 +13107,7 @@
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3895848",
    "data": "2026-02-13",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3895848",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13083,9 +13115,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/20863458",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 946,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6918d30d0fb74b7eab2c216c7e0030afb388b0f4f784449b8f6930a6b9b268a1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3b304f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--82621c",
@@ -13095,7 +13131,7 @@
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació — Bases d'execució (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3949011",
    "data": "2026-06-01",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3949011",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13103,9 +13139,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/20863458",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 203,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bcae676510d8432c6ab4cca75e58b5e3e1bea8013532cdd2c9e9ef16dfcfbf07",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--82621c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dc8ee6",
@@ -13115,7 +13155,7 @@
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 9/26 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3961380",
    "data": "2026-06-30",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3961380",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13123,9 +13163,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/20863458",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 194,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0a202832b775698770f2e0377f18f479d5e639a23f50b7e23c788cd700d7ee6c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--dc8ee6.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3ba96a",
@@ -13135,7 +13179,7 @@
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 6/26 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3983057",
    "data": "2026-08-18",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3983057",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13143,9 +13187,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/20863458",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 184,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7b315880e529ce7c10dc74dd251fd75b00bca1172b0e45161c438e084bd0947a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3ba96a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--88f58c",
@@ -13155,7 +13203,7 @@
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació — Plantilla (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/4018898",
    "data": "2026-11-27",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4018898",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13163,9 +13211,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/20863458",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 197,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "020168c10deb13e6a4a04791f3d7791081a60d20aa7c33b8e88ea6320dbfdaba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--88f58c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f3e651",
@@ -13175,7 +13227,7 @@
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3736418",
    "data": "2025-02-27",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3736418",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13183,9 +13235,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/19002765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 342,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9aa5db0855bf0897dd490665bd5cee85a9425051d1143e5af4c77ef21ee32703",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f3e651.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1ff8c9",
@@ -13195,7 +13251,7 @@
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 2/25 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3736395",
    "data": "2025-02-28",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3736395",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13203,9 +13259,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/19002765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 433,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0fd015b58c81690fb87a734eb4026cc6631f840172b9dba314315f00dfe201b8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1ff8c9.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e49841",
@@ -13215,7 +13275,7 @@
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 7/25 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3774190",
    "data": "2025-05-30",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3774190",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13223,9 +13283,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/19002765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 249,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3b1968edb12173c976e59c7d0c9a193fd4401e9cdc8dbe518da81f17c176075a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e49841.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--adc70c",
@@ -13235,7 +13299,7 @@
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 20/25 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3880864",
    "data": "2025-12-29",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880864",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13243,9 +13307,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/19002765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 177,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "41e3696f1e84247b2f66c570a0eba47e780d1014a5cdbae8842edcbe3e5da0a4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--adc70c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c373b0",
@@ -13255,7 +13323,7 @@
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 21/25 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3880659",
    "data": "2025-12-29",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880659",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13263,9 +13331,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/19002765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 238,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "770008295654700b49600025ca93d018ee15c365f6fcaf6b43a5a49535e700b8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c373b0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7634e4",
@@ -13275,7 +13347,7 @@
    "titol": "Pressupost i plantilla per a l'any 2025 — Informació pública del compte general (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3965303",
    "data": "2026-07-03",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3965303",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13283,9 +13355,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/19002765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 162,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8f760075a218140e3df07be047e22bcc1c8fda0e56c13bf8bbb849234e992e94",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7634e4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--45ad4c",
@@ -13295,7 +13371,7 @@
    "titol": "Regulació de control intern — Exposició al públic — Règim de fiscalització i intervenció limitada prèvia (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3947968",
    "data": "2026-06-01",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3947968",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13303,9 +13379,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/21675863",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 4809,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "eade958f2ce2fbb18edb12206a369929c84c60bf5c1e0e6f9467618be58f1c2f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--45ad4c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fbf524",
@@ -13315,7 +13395,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3561684",
    "data": "2023-12-11",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3561684",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13323,9 +13403,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/16510995",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 641,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "f8bf92c7ad85bd35571220c5c8d7f67235e72f9c550d9f1264c2e1e7fb02b166",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--fbf524.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b16f19",
@@ -13335,7 +13419,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 2/24 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3594863",
    "data": "2024-03-13",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3594863",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13343,9 +13427,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/16510995",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 281,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "39078b57b31688ed9890821dfc49a9ce14d0b0e86a80a297c8f17198c6adebca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b16f19.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--807bbe",
@@ -13365,7 +13453,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16510995",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245202005.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245202005.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245202005.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245202005.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ac6669",
@@ -13375,7 +13463,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació — Fixtes de llocs de treball (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3664219",
    "data": "2024-08-07",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3664219",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13383,9 +13471,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/16510995",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 456,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c655ad1ec7b6fff6010c5a3d38b3dee85cf2f71e1adb2bd81b120018b305b9ec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ac6669.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--2600ea",
@@ -13414,7 +13506,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva de modificació pressupostària — Plantilla (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3664240",
    "data": "2024-08-09",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3664240",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13422,9 +13514,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/16510995",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 381,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9160df28b751438bf53d736c6f7e28d8df7451813e3e751ff4fb6f952cb055f0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1cb4d4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--731fe1",
@@ -13434,7 +13530,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Informació pública del compte general (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3785505",
    "data": "2025-06-20",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3785505",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13442,9 +13538,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/16510995",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 162,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1ee15f5ef68ef48d3dae5c9f722c61f41f1dfeffbba55f79439d21259ffc4008",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--731fe1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c771ee",
@@ -13454,7 +13554,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva — Increment retributiu (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3386493",
    "data": "2023-02-03",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3386493",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13462,9 +13562,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 170,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "76ce8ec901bd705eb2e8f2e60109dcc9fa5854673128f845159f89bb6ea56cd2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c771ee.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--854d27",
@@ -13474,7 +13578,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 2/23 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3395161",
    "data": "2023-02-23",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3395161",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13482,9 +13586,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 295,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "013110c76b13771c33d86b539f72722250755f648799b75277019e6a6d8104e5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--854d27.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--95adee",
@@ -13494,7 +13602,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 3/23 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3398066",
    "data": "2023-03-02",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3398066",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13502,9 +13610,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 270,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f4ff00df67885ebb62872803c08bb3c0db81d7a3140378f86fe862f412e3650a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--95adee.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bfe91d",
@@ -13514,7 +13626,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 9/23 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3413504",
    "data": "2023-04-03",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3413504",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13522,9 +13634,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 252,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "53248bc343e3050b64f691be5b568c29b017ce614cfffdf7e273fa4c5dbe0397",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bfe91d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--154fdc",
@@ -13534,7 +13650,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 1/23 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3432306",
    "data": "2023-05-09",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3432306",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13542,9 +13658,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 247,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e2f94ee3e8e9388ed00f912b1b4d7a50e371f9a9724df149a041f9c9b5497740",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--154fdc.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a30a2a",
@@ -13554,7 +13674,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 14/23 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3437318",
    "data": "2023-05-17",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3437318",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13562,9 +13682,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 456,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "220cbeea9389706956b9b5c3d01fdade8384e741d9cc35400a077108a30862be",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a30a2a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5e68cc",
@@ -13574,7 +13698,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 6/23 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3437227",
    "data": "2023-05-17",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3437227",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13582,9 +13706,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 245,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9ccf42f5ca8fabb03adef77f5c81a26446d18ce7b2ad1d9df867fc82eb7c295e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5e68cc.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bafa66",
@@ -13594,7 +13722,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 1/23 (V) (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3444431",
    "data": "2023-05-25",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3444431",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13602,9 +13730,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 254,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ef1ba991d77ed9ca694c5fd7342acc25d1001faa01e91c14b926f801b8668a23",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bafa66.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2ad45e",
@@ -13614,7 +13746,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 1/23 (IV) (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3444430",
    "data": "2023-05-25",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3444430",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13622,9 +13754,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 251,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "33604a5ffac8af463ee6179c9a69000269c34ded0edb5870493b437b226d0f0a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2ad45e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2ab582",
@@ -13634,7 +13770,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 35/23, 37/23 i 38/23 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3451025",
    "data": "2023-05-26",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3451025",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13642,9 +13778,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 698,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "0eac04fa5ff34a19b7ea1880f79089b6253b0234e179d1e87257ca74f64e5ee2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2ab582.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--cb75d7",
@@ -13654,7 +13794,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 15/23 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3447457",
    "data": "2023-05-26",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3447457",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13662,9 +13802,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 243,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5728d76d9bd9027998e1d0618b811e8748425cf163edc355472db0b9ef960af4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--cb75d7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a3934d",
@@ -13674,7 +13818,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 12/23 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3445607",
    "data": "2023-05-26",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3445607",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13682,9 +13826,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 242,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "76d546103d6aa6f32854b2acff8ccaca7d937865d8f62bb21f4629b90ff520b5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a3934d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a6dac5",
@@ -13694,7 +13842,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva — Increment retributiu (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3545199",
    "data": "2023-10-27",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3545199",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13702,9 +13850,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 171,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d7feee982369211b5f480478344243c84b60aec9674b27705b33adbee6a37784",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a6dac5.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ad6996",
@@ -13714,7 +13866,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 25/23 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3546946",
    "data": "2023-11-08",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3546946",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13722,9 +13874,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 303,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7a0e8ebcde7719af11f2f48da3f7ffd255973dd9547c8cbe3fab28d66b88df96",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ad6996.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0dbc9e",
@@ -13734,7 +13890,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 1/23 -AMPLVII (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3546733",
    "data": "2023-11-08",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3546733",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13742,9 +13898,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 268,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8b7c27bca2d7c78885d65718b68c4d86b764df2c4f76dc19e204a31781b128ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0dbc9e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--91c89c",
@@ -13754,7 +13914,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Informació pública del compte general (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3634544",
    "data": "2024-05-31",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3634544",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13762,9 +13922,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14827418",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 158,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f66c13a3529a051e2515a4b851a6b0ff55e82e975a3ddd5242cf1860295eb4a0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--91c89c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2fccbe",
@@ -13774,7 +13938,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva — Increment retributiu (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3182118",
    "data": "2022-02-07",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3182118",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13782,9 +13946,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 169,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cf7350a7bf6470c064e7ab2d6f50c748475cee833edd950301c9c54b51bdd26c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2fccbe.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d220e2",
@@ -13794,7 +13962,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 5/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3209033",
    "data": "2022-03-28",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3209033",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13802,9 +13970,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 286,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1d5ca012d8d7e66b8f3fe308ddcd7bf19b16c0f10be22e68f538e39ae573970e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d220e2.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e9329e",
@@ -13814,7 +13986,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 9/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3226635",
    "data": "2022-05-02",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3226635",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13822,9 +13994,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 248,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a10dccb48b00b5153129bf1d568aca3fc68f1289ceb3b9b1da95d491d1ac33d3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e9329e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9c003d",
@@ -13834,7 +14010,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 7/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3226634",
    "data": "2022-05-02",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3226634",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13842,9 +14018,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 245,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f0219af215eccfa541fa1ae0d8fb15d1096b479b6b06b2d23b8542657d68b532",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9c003d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--222538",
@@ -13854,7 +14034,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 8/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3226505",
    "data": "2022-05-02",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3226505",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13862,9 +14042,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 263,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "29736d2949612b5f362b410bd656f2c9ea699fa10d9e908a9ab1b555bbbdd725",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--222538.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b2ba58",
@@ -13874,7 +14058,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 4/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3226504",
    "data": "2022-05-02",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3226504",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13882,9 +14066,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 371,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "34c5dfa8bfabaef0852d9b949f975e75620db3c06f97ef94455085fddb88b702",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b2ba58.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--635685",
@@ -13894,7 +14082,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 10/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3240643",
    "data": "2022-05-26",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3240643",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13902,9 +14090,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 266,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "eca6840ca92eac7fdfa0b25a0442ced156542c4b9d46070bbde1a1e1cf731553",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--635685.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--faf39a",
@@ -13914,7 +14106,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 11/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3242447",
    "data": "2022-05-26",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3242447",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13922,9 +14114,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 260,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b7b1f0a01020b27c81f77cb3b8872c19887f51da9ba80193f48247c86b01b7e0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--faf39a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--368889",
@@ -13934,7 +14130,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 13/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3258532",
    "data": "2022-06-21",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3258532",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13942,9 +14138,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 296,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6b7d327db95e7e0ad4813bb4143c4ed6e0949c17e7e188f331d547fa3f3e910f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--368889.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4637e7",
@@ -13954,7 +14154,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 14/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3259041",
    "data": "2022-06-22",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3259041",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13962,9 +14162,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 249,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d823e42df9c3475ad0e1ae27988be6b432cbc6565b4a198943b83fbafebc194c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4637e7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--40e339",
@@ -13974,7 +14178,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 16/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3269558",
    "data": "2022-07-14",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3269558",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13982,9 +14186,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 253,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "517c99b4001eeddae66c104ea2b068ea520bcf212fb37018d131c4b60a193674",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--40e339.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f04558",
@@ -13994,7 +14202,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 17/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3269543",
    "data": "2022-07-14",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3269543",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14002,9 +14210,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 259,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "77175b6d43325241be87313cbc3980f091c96b5cb8ba901446ed0d0e89ee948b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f04558.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2b81a9",
@@ -14014,7 +14226,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 12/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3269542",
    "data": "2022-07-14",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3269542",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14022,9 +14234,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 248,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "74eaba6499a14185db88d5f1b3f62566608f158f26f7ff1f1dcc06b27c23d866",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2b81a9.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f77fb7",
@@ -14044,7 +14260,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "ValueError: Cap document a https://bop.diba.cat/anunci/3272543/"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--456da5",
@@ -14064,7 +14280,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "ValueError: Cap document a https://bop.diba.cat/anunci/3272544/"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f151e2",
@@ -14084,7 +14300,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "ValueError: Cap document a https://bop.diba.cat/anunci/3272570/"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9201ef",
@@ -14104,7 +14320,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "ValueError: Cap document a https://bop.diba.cat/anunci/3272542/"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4bf9b9",
@@ -14114,7 +14330,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 27/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3285849",
    "data": "2022-08-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3285849",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14122,9 +14338,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 274,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d21fafbb2fe6f37603d42d044afbc292da042533f9021c5580f6f0f7d6bc0fa3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4bf9b9.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--38cda0",
@@ -14134,7 +14354,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 24/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3285828",
    "data": "2022-08-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3285828",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14142,9 +14362,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 305,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "776344772ee749198ede9ac37accf8aba2f31928fd83817fb2c55b0738c870ff",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--38cda0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--63303d",
@@ -14154,7 +14378,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 26/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3285848",
    "data": "2022-08-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3285848",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14162,9 +14386,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 285,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "88e632fce3ca13c1c1d9a9aff3b1a7baf593442668c4511f857bbb796f7b22c5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--63303d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5bfb87",
@@ -14174,7 +14402,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 23/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3285845",
    "data": "2022-08-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3285845",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14182,9 +14410,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 260,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "425ec537ca26acbdc6329ff2aa10a59f3580532be71c8d589a34d8cd4bf9531b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5bfb87.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--53a524",
@@ -14194,7 +14426,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 25/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3285851",
    "data": "2022-08-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3285851",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14202,9 +14434,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 255,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3ed9f5573c9f35bf0458ea320d56e88512806d6246e282c5524755f2037e6e72",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--53a524.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6760ad",
@@ -14214,7 +14450,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 28/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3307000",
    "data": "2022-09-28",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3307000",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14222,9 +14458,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 294,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "80a4824fa14d0eac1adb669de8487a724096bade54957ede396936ff064ff323",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6760ad.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3c09fc",
@@ -14244,7 +14484,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "ValueError: Cap document a https://bop.diba.cat/anunci/3310253/"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ee9978",
@@ -14264,7 +14504,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "ValueError: Cap document a https://bop.diba.cat/anunci/3310254/"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3e2ef3",
@@ -14284,7 +14524,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "ValueError: Cap document a https://bop.diba.cat/anunci/3310256/"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--478fc2",
@@ -14304,7 +14544,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "ValueError: Cap document a https://bop.diba.cat/anunci/3310252/"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--161008",
@@ -14324,7 +14564,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "ValueError: Cap document a https://bop.diba.cat/anunci/3310255/"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--93cbe4",
@@ -14334,7 +14574,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació — Plantilla (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3312255",
    "data": "2022-10-05",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3312255",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14342,9 +14582,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 292,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "525edf4e73c62767f755ed2edba46ff50fbdd998ec4151dfb7c829ba4fd20874",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--93cbe4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--68667c",
@@ -14354,7 +14598,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 33/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3326318",
    "data": "2022-10-28",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3326318",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14362,9 +14606,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 847,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "4adef3cca0d85c2b1754be98110db661a47f0d23034fb7525c6ae2a4fd808371",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--68667c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--346d19",
@@ -14374,7 +14622,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 35/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3326320",
    "data": "2022-10-28",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3326320",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14382,9 +14630,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 283,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "99523fa48352d0564f5ed52c0d0b0c32ee079bea0c2b1c6afe4c0af69d3c5883",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--346d19.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d36f41",
@@ -14394,7 +14646,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 34/22 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3326319",
    "data": "2022-10-28",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3326319",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14402,9 +14654,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 373,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e09ad2b23b7286f89a1e9a894c7e4e9636922d17a25b3b900f054f5f55cc2d27",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d36f41.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--897e86",
@@ -14414,7 +14670,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 19/22 - Ampliació (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3334752",
    "data": "2022-11-14",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3334752",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14422,9 +14678,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 253,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ac18ec7e842eb154ca325341cf02539baf015dc8db3d23e920df846ff1c78ffb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--897e86.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8bfe95",
@@ -14434,7 +14694,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva — Increment retributiu (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3339856",
    "data": "2022-11-28",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3339856",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14442,9 +14702,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12869203",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 308,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9f65fd5c6cc20abda6d310fb43372159ee737a8ad5ff2b39a8710177f7ee24eb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8bfe95.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6a28bd",
@@ -22941,5 +23205,6 @@
    "fitxer": "documents/doc--serveis-i-tramits--estat-dels-serveis--incidencies-de-serveis--b5653a.md"
   }
  ],
- "pendents": 398
+ "pendents": 316,
+ "en_curs": true
 }
