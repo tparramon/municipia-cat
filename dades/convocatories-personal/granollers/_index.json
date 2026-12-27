@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 1174,
-  "amb_text": 1110,
+  "total": 1179,
+  "amb_text": 1115,
   "sense_document": 2,
   "sense_text": 2,
   "pendent_ocr": 0,
   "errors": 60,
-  "pagines": 7326,
+  "pagines": 7390,
   "ocr": 16,
-  "pendents": 152
+  "pendents": 147
  },
- "pendents": 152,
+ "pendents": 147,
  "documents": [
   {
    "id": "CP-2026-552c11",
@@ -18709,6 +18709,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CP-2020-e0e65f",
+   "titol": "1 plaça de Tècnic mitjà de biblioteca",
+   "data": "2020-12-21",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&12/022020020238.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&12/022020020238.pdf&1",
+   "fitxer": "documents/CP-2020-e0e65f.md",
+   "pagines": 2,
+   "paraules": 446,
+   "sha256": "906e19d55dbb429b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11059691",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CP-2020-ab2987",
    "titol": "1 plaça de Veterinari — Llista d'admesos i exclosos. Tribunal (TA 0)",
    "data": "2020-12-17",
@@ -19326,6 +19346,26 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/9987369",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2020-965334",
+   "titol": "1 plaça de Veterinari — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2020-10-28",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020016208.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020016208.pdf&1",
+   "fitxer": "documents/CP-2020-965334.md",
+   "pagines": 19,
+   "paraules": 8659,
+   "sha256": "ca6b9701344caa21",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8532518",
    "revisat_obsolet": null
   },
   {
@@ -19949,6 +19989,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CP-2020-9c90a9",
+   "titol": "1 plaça d'Economista — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2020-06-11",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&06/022020007471.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&06/022020007471.pdf&1",
+   "fitxer": "documents/CP-2020-9c90a9.md",
+   "pagines": 22,
+   "paraules": 10560,
+   "sha256": "ad76e49678fbc75e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10050641",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CP-2020-11e30c",
    "titol": "Borsa de treball de places de Vetllador de centres docents municipals — Bases específiques. Convocatòria (BOPB 0)",
    "data": "2020-06-02",
@@ -20129,6 +20189,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CP-2020-844008",
+   "titol": "1 plaça de Tècnic superior de sistemes d'informació — Correcció d'errades — Anunci 18/03/2020 (BOPB 0)",
+   "data": "2020-04-21",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&04/022020004976.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&04/022020004976.pdf&1",
+   "fitxer": "documents/CP-2020-844008.md",
+   "pagines": 2,
+   "paraules": 553,
+   "sha256": "63f209d33bc76875",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8344113",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CP-2020-6ab811",
    "titol": "Borsa de treball de places de Tècnic mitjà",
    "data": "2020-04-17",
@@ -20146,6 +20226,26 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/9306073",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2020-7063c8",
+   "titol": "2 places d'Arquitecte — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2020-04-03",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&04/022020004610.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&04/022020004610.pdf&1",
+   "fitxer": "documents/CP-2020-7063c8.md",
+   "pagines": 19,
+   "paraules": 9342,
+   "sha256": "06af22fa8da25c76",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9987369",
    "revisat_obsolet": null
   },
   {

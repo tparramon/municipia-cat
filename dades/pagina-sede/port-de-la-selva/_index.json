@@ -1276,21 +1276,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 1262,
+  "total": 1264,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 1262,
-  "documents_text": 1166,
+  "documents": 1264,
+  "documents_text": 1168,
   "sense_text": 34,
   "errors": 22,
-  "paraules": 8948095,
+  "paraules": 8957292,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 23501
+  "pagines_pdf": 23521
  },
  "documents": [
   {
@@ -26162,10 +26162,48 @@
    "avisos": "Document gran (1043 pàgines, plànols o imatges): 126 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dc25f8.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8a7767",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17140",
+   "titol": "Conveni de cessió en ús no exclusiu de l&#039;església parroquial del Port de la Selva",
+   "url": "https://elportdelaselva.eadministracio.cat/preview-document/c9b0db19-75ed-4226-b36d-2c40eb341a96",
+   "data": null,
+   "dins_de": "https://elportdelaselva.eadministracio.cat/transparency/0ba5bf27-70a7-4d9c-a435-115eb97fa22e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1100,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b91a8a7252b3c87e6d0ae48658d73713e6668a7176309e958505d11015d77fbf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8a7767.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cd01f7",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17140",
+   "titol": "Conveni de Cooperació entre el Consell Comarcal de l&#039;Alt Empordà i els Ajuntaments participants, per a la realització del Programa Treball i Formació 2022, línies MG52, PRGC i PANP, del Servei d&#039;Ocupació de Catalunya",
+   "url": "https://elportdelaselva.eadministracio.cat/preview-document/84824a62-a4c2-48d2-8e32-be032c84d715",
+   "data": null,
+   "dins_de": "https://elportdelaselva.eadministracio.cat/transparency/528424fc-91c4-4aca-b768-2f2376e778a4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8097,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "f5ad761adb3c9ba5caa0b05b2e894a032d41579cfe54aad79c3c0660f5cfae2e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cd01f7.md"
   }
  ],
- "pendents": 167,
+ "pendents": 165,
  "avisos": [
-  "port-de-la-selva: 166 dels 226 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "port-de-la-selva: 163 dels 223 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }

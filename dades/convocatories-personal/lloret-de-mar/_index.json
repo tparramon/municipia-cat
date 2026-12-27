@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 569,
-  "amb_text": 361,
-  "sense_document": 208,
+  "total": 574,
+  "amb_text": 362,
+  "sense_document": 212,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1591,
+  "pagines": 1595,
   "ocr": 21,
-  "pendents": 215
+  "pendents": 210
  },
- "pendents": 215,
+ "pendents": 210,
  "documents": [
   {
    "id": "CP-2026-9d0090",
@@ -9389,6 +9389,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CP-2020-530e46",
+   "titol": "4 places d'Educador per a la llar d'infants — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPG 131)",
+   "data": "2020-07-09",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/131/202013104643.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/131/202013104643.pdf",
+   "fitxer": "documents/CP-2020-530e46.md",
+   "pagines": 4,
+   "paraules": 1171,
+   "sha256": "7e846946799a407f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9748670",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CP-2020-2b2919",
    "titol": "4 places d'Educador per a la llar d'infants — Tribunal (TA 0)",
    "data": "2020-06-30",
@@ -9509,6 +9529,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CP-2020-3fd8a7",
+   "titol": "Borsa de treball de places de Vigilant de platges",
+   "data": "2020-06-17",
+   "url": "https://seu.lloret.cat/documentPublic/download/2753",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
    "id": "CP-2020-2ae8a6",
    "titol": "3 places d'Administratiu — Modificació — Nombre de places (DOGC 8147)",
    "data": "2020-06-04",
@@ -9546,6 +9586,26 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/9748721",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2020-edb2f0",
+   "titol": "Borsa de treball de places de Vigilant de platges — Anunci de referència — Aixecament de la suspensió i esmena de les bases (TA 0)",
+   "data": "2020-05-21",
+   "url": "https://seu.lloret.cat/documentPublic/download/2705",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
    "revisat_obsolet": null
   },
   {
@@ -9629,6 +9689,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CP-2020-318176",
+   "titol": "Borsa de treball de places de Vigilant de platges — Suspensió (TA 0)",
+   "data": "2020-03-25",
+   "url": "https://seu.lloret.cat/ofertaPublicaCategoriaPublic/listPublicacionsAmbCategoria?categoria.id=177",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
    "id": "CP-2020-216286",
    "titol": "1 plaça d'Arquitecte tècnic — Convocatòria (BOE 82)",
    "data": "2020-03-25",
@@ -9686,6 +9766,26 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/9748670",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2020-f88502",
+   "titol": "Borsa de treball de places de Vigilant de platges — Bases específiques. Convocatòria (TA 0)",
+   "data": "2020-03-13",
+   "url": "https://seu.lloret.cat/documentPublic/download/2660",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
    "revisat_obsolet": null
   },
   {

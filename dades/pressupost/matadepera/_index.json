@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 330,
-  "amb_text": 305,
+  "total": 331,
+  "amb_text": 306,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 23,
-  "pagines": 530,
+  "pagines": 535,
   "ocr": 0,
-  "pendents": 109
+  "pendents": 108
  },
- "pendents": 109,
+ "pendents": 108,
  "documents": [
   {
    "id": "PR-2026-489e37",
@@ -6624,6 +6624,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/370215",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2010-c260d3",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació definitiva (BOPB 0)",
+   "data": "2010-12-29",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010037621.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010037621.pdf",
+   "fitxer": "documents/PR-2010-c260d3.md",
+   "pagines": 5,
+   "paraules": 1975,
+   "sha256": "9ba8c8643d9d282f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/370215",
    "revisat_obsolet": null

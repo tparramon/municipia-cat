@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 379,
-  "amb_text": 339,
+  "total": 380,
+  "amb_text": 340,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 10,
   "errors": 23,
-  "pagines": 2008,
+  "pagines": 2016,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-b8de1b",
@@ -7604,6 +7604,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6081494",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2015-db1fe4",
+   "titol": "2 places d'Auxiliar administratiu (PFO) — Bases específiques. Convocatòria (DOGC 6878)",
+   "data": "2015-05-25",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=694482&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=694482&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2015-db1fe4.md",
+   "pagines": 8,
+   "paraules": 2979,
+   "sha256": "04f4179ddf8db107",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6081494",
    "revisat_obsolet": null
