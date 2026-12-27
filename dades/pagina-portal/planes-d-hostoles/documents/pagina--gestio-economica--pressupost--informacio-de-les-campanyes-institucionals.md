@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/g
 data: "2026-01-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 380
+paraules: 378
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Les campanyes institucionals de l’ajuntament de Les Planes d’Hostoles s’emmarquen en els diferents contractes amb mitjans de comunicació en els quals es publiciten les diferents activitats que es realitzen al municipi i que l’ajuntament organitza o col·labora.
 
@@ -113,4 +113,4 @@ Contracte amb Ràdio Olot
 
 - Documentació: [Contracte Ràdio Olot](https://www.seu-e.cat/documents/1455031/8674649/Conveni+R%C3%80DIO+OLOT/41efb584-fc24-4e7e-bd1e-73a6f55a7bc4)
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)
+-

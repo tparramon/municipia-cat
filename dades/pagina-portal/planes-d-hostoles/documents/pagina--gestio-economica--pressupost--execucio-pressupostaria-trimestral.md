@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/g
 data: "2026-10-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 396
+paraules: 393
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Execució trimestral pressupost 2026 a dates:
 
@@ -84,5 +84,3 @@ Execució trimestral pressupost 2020 a dates:
 [Execució pressupostaria tercer trimestre 2020 a 30/09/2020](https://www.seu-e.cat/documents/1455031/13003917/3T+2020/3ee9f1d9-43a7-4acd-8e8c-2898530d7493)
 
 [Execució pressupostaria quart trimestre 2020 a 31/12/2020](https://www.seu-e.cat/documents/1455031/13003917/4T+2020/569932de-12ff-4979-b15f-6b5ba871b911)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)

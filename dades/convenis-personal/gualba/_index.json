@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/gualba/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 1,
   "amb_text": 1,
@@ -23,16 +23,18 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 4,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "CV-2024-b1f93b",
+   "id": "CV-2024-d6c715",
    "titol": "Ajuntament de Gualba, empleats públics",
    "data": "2024-12-24",
-   "url": "https://cido.diba.cat/convenis_collectius/18636779",
+   "url": "http://bop.diba.cat/anunci/3712660",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3712660",
-   "fitxer": "documents/CV-2024-b1f93b.md",
+   "fitxer": "documents/CV-2024-d6c715.md",
    "pagines": 4,
    "paraules": 2213,
    "sha256": "903b9bbda916e87c",
@@ -43,7 +45,7 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18636779"
   }
  ]
 }

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/a
 data: "2026-09-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 410
+paraules: 409
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Any 2026
 
@@ -36,6 +36,8 @@ Any 2025
 - 250424 Ple ordinari – No es van presentar mocions
 
 - 250226 Ple ordinari – No es van presentar mocions
+
+Any 2024
 
 - 241220 Ple ordinari – No es van presentar mocions
 
@@ -102,5 +104,3 @@ Any 2021
 - 210413 PLE URGENT – No es van presentar mocions
 
 - 210413 PLE URGENT – No es van presentar mocions
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)

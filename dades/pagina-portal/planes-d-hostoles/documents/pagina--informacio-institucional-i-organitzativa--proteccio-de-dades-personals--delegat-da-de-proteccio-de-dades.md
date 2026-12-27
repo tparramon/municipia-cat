@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/i
 data: "2026-10-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 162
+paraules: 165
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Responsable del tractament:
 
@@ -27,7 +27,7 @@ Delegat de protecció de dades:
 
 - Unitat encarregada: Servei d'Assistència i Cooperació als Municipis
 
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cdbdbfa2b9a8aeaea4a2a9a8a9aca9a8be8da9a9aaa4e3aeacb9)
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e9999b869d8c8a8a80868d8c8d888d8c9aa98d8d8e80c78a889d)
 
 - Telèfon: 972 18 52 05
 
@@ -41,6 +41,8 @@ Funcions del delegat de protecció de dades:
 
 - Assessorar respecte de l'avaluació d'impacte relativa a la protecció de dades.
 
+- Cooperar amb l'autoritat de control.
+
 - Actuar com a punt de contacte per a qüestions relatives al tractament.
 
 Enllaços d'interès:
@@ -50,5 +52,3 @@ Enllaços d'interès:
 - [Registre de les activitats de tractament de dades personals](https://www.seu-e.cat/ca/web/santjaumedellierca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals).
 
 - [Autoritat Catalana de Protecció de Dades (APDCAT)](https://apdcat.gencat.cat/ca/inici/).
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)

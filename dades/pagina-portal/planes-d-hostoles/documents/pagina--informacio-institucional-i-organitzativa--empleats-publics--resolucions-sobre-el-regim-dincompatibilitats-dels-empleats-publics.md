@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/i
 data: "2026-10-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 51
+paraules: 48
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment, no hi ha cap autorització de compatibilitat vigent concedida al personal de l’Ajuntament de Les Planes d'Hostoles per exercir una altra activitat pública o privada.
 
 Per aquest motiu, no hi ha resolucions d’aquest tipus a publicar en aquest apartat. Si en el futur se n’aproven, s’hi incorporaran.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)

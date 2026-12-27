@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/c
 data: "2026-09-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 81
+paraules: 78
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Resolucions
 
@@ -38,5 +38,3 @@ Resolucions
 - [Any 2017 ](https://www.seu-e.cat/documents/1455031/8705078/2017+subvencions/9c907ab4-c23a-4f5c-985c-fdff72859246)
 
 - [Any 2016 ](https://www.seu-e.cat/documents/1455031/8705078/2016+subvencions/597aeecf-c973-4cdf-a139-2d1d44820d4c)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)

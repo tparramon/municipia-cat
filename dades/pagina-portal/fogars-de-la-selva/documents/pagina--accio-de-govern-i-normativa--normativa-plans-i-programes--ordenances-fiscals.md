@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/fogarsdelaselva/govern-obert-i-transparencia/acci
 data: "2026-11-19"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 283
+paraules: 343
 extraccio: "html"
 motor: "6"
 ---
@@ -60,3 +60,9 @@ motor: "6"
 - [Descarrega 21. TAXA PRESTACIO SERVEIS MANTENIMENT FRANGES](https://seu-e.cat/documents/7923109/15432380/21.+TAXA+PRESTACIO+SERVEIS+MANTENIMENT+FRANGES/ab2e80a8-0778-4ed2-bb13-78bf0044e244)
 
 - [Descarrega 22. TAXA PER L’APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL A FAVOR D’EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D’INTERÈS GENERAL](https://seu-e.cat/documents/7923109/18517371/22.+TAXA+PER+L%E2%80%99APROFITAMENT+ESPECIAL+DEL+DOMINI+P%C3%9ABLIC+LOCAL+A+FAVOR+D%E2%80%99EMPRESES+EXPLOTADORES+DE+SERVEIS+DE+SUBMINISTRAMENTS+D%E2%80%99INTER%C3%88S+GENERAL/28464747-d380-436f-889c-ec35146a550d)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22285722) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20381912) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-06-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18383713) | True |

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/p
 data: "2026-09-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 90
+paraules: 87
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Quin és l'horari d'atenció al públic?
 
@@ -30,5 +30,3 @@ Com puc presentar una instància?
 Presencialment a l'ajuntament
 
 via on-line a través d'aquest [link](https://tramits.seu.cat/ABSIS/EAD/webspublicacion/eMiservicio/catala/VisorITs/C2FFC14F6BA849C28517F9729353E7D8.asp?codent=330&FIL_WTXIDTRAM=06C1841D3A944532B529D6BAE4B1BC0B&INF_WTXNOMTAB=F00000000&INF_WTXCHKTEL=S&INF_WTXIDSERT=F00000000&INF_WTXNOMTRA=Inst%E0ncia%20gen%E8rica)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)

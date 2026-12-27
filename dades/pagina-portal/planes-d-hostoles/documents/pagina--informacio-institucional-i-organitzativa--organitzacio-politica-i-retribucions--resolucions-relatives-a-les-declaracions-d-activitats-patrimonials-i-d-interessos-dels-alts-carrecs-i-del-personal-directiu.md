@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/i
 data: "2026-09-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 217
+paraules: 214
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Mandat 2023-2027
 
@@ -56,5 +56,3 @@ GRUP NO ADSCRIT (1 càrrec)
 - [MONTSERRAT MOLAS XARLES (Ind.)](https://www.seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals?p_p_id=gruppolitic_WAR_aoctransparenciaorganitzaciopoliticaportlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&p_p_col_id=column-2&p_p_col_count=3&_gruppolitic_WAR_aoctransparenciaorganitzaciopoliticaportlet_carrecId=13206&_gruppolitic_WAR_aoctransparenciaorganitzaciopoliticaportlet_cmd=getDeclaracioActivitatsBytes&_gruppolitic_WAR_aoctransparenciaorganitzaciopoliticaportlet_mvcPath=%2Fhtml%2Fgruppolitic%2FshowCarrec.jsp)
 
 Regidora a l'oposició
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)
