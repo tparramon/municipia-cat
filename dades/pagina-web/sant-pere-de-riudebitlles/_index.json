@@ -1,0 +1,1531 @@
+{
+ "municipi": {
+  "ine": "08232",
+  "nom": "Sant Pere de Riudebitlles",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "https://www.santperederiudebitlles.cat",
+  "slug_portal": "santperederiudebitlles"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/urbanisme-poum"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "url": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/seleccio-de-personal"
+   },
+   {
+    "seccio": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+    "url": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/periode-mitja-de-pagament-pmp"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santperederiudebitlles.cat/ajuntament/8-consistori/consell-del-poble"
+   }
+  ]
+ },
+ "revisat": "2026-12-27",
+ "motor": "6",
+ "resum": {
+  "total": 48,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 48,
+  "documents_text": 47,
+  "sense_text": 1,
+  "errors": 0,
+  "paraules": 104761,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 270
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--547bff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.1_Impost sobre béns immobles",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.1_Impost_sobre_bens_immobles.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.1_Impost_sobre_bens_immobles.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8066,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "b23013b10fb4489cb2a84f6e1ca893ac1b35054bdd9fe8f83b228f806cdeafea",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--547bff.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "OF_n.1_Impost sobre béns immobles"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4911e8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.2_Impost sobre activitats econòmiques",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.2_Impost_sobre_activitats_economiques.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.2_Impost_sobre_activitats_economiques.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4536,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "e11e9554415db3097b4c93c1bfe2e100267341789eab39e17f9434550a12ef7e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4911e8.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "OF_n.2_Impost sobre activitats econòmiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--de1db1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.3_Impost sobre vehicles de tracció mecànica",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.3_Impost_sobre_vehicles_de_traccio_mecanica.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.3_Impost_sobre_vehicles_de_traccio_mecanica.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3413,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "56f5e823e89f466f35a28b8f9bbb85a8d31f5ab784aa639b60eb899d1724e405",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--de1db1.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "OF_n.3_Impost sobre vehicles de tracció mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--686bfc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.4_Impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.4_Impost_sobre_l_increment_de_valor_dels_terrenys_de_naturalesa_urbana.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.4_Impost_sobre_l_increment_de_valor_dels_terrenys_de_naturalesa_urbana.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6487,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "5a0e38b0e642d447ea5ca4a8ff71fe274061d881eb853f5e00d7d841191b1e6b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--686bfc.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "OF_n.4_Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9f32a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.5_Impost sobre construccions instal·lacions i obres",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.5_Impost_sobre_construccions__instal.lacions_i_obres.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.5_Impost_sobre_construccions__instal.lacions_i_obres.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3862,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "4f34b295c2c2c801da34add8cc561001c6de2c19798362bfcf59d901b2a3115e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9f32a.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "OF_n.5_Impost sobre construccions instal·lacions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c3b273",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.6_Taxa per ocupacions del subsòl el sòl i la volada de la via pública",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_6_ocupacions_subsol_sol_i_volada_via_publica.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_6_ocupacions_subsol_sol_i_volada_via_publica.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1625,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4177dfa0d836cf38db0b5d68decc40ad4274e377c31c22964d9f96c125556f00",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c3b273.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "6"
+     ]
+    },
+    "detall": "OF_n.6_Taxa per ocupacions del subsòl el sòl i la volada de la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dad290",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.7_Taxa per aprofitament especial del domini públic local a favor d'empreses explotadors de serveis de subministraments d'interès general",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_7_aprofitament_domini_public_empreses_subministraments_interes_general.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_7_aprofitament_domini_public_empreses_subministraments_interes_general.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2275,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "14e5381e56a600e76d9521f3ee9174ab699d175429111567af087ea83c4fc54c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dad290.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "detall": "OF_n.7_Taxa per aprofitament especial del domini públic local a favor d'empreses explotadors de serveis de subministraments d'interès general"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--deaabc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.0_Ordenança general de gestió inspecció i recaptació dels ingressos de dret públic municipals",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.0_Ordenanca_general_de_gestio_inspeccio_i_recaptacio_dels_ingressos_de_dret_public_municipals.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.0_Ordenanca_general_de_gestio_inspeccio_i_recaptacio_dels_ingressos_de_dret_public_municipals.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 17852,
+   "pagines": 40,
+   "extraccio": "text-natiu",
+   "sha256": "e0f113910dcdbff624f15e5de577155a6beab66624a09f5cc969bb7062195376",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--deaabc.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "OF_n.0_Ordenança general de gestió inspecció i recaptació dels ingressos de dret públic municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b3f140",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.10_Taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a un aparcament de càrrega i descàrrega de mercaderies",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_10_entrades_de_vehicles.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_10_entrades_de_vehicles.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1490,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "deba6426918ffda1ff2faa7b7374c35906e22afc1d1deddfe59236040dddea7e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b3f140.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "10"
+     ]
+    },
+    "detall": "OF_n.10_Taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a un aparcament de càrrega i descàrrega de mercaderies"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f8872",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.8_Ordenança municipal reguladora del procediment d'obres subjectes a règim de comunicació prèvia en modalitat simplificada",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_8_procediment_obres_regim_de_comunicacio_previa.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_8_procediment_obres_regim_de_comunicacio_previa.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2863,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "d64cbc887d5b6db1604bff0d31f327d3bd4a84659f1f099d1e220155e8bd9534",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f8872.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "OF_n.8_Ordenança municipal reguladora del procediment d'obres subjectes a règim de comunicació prèvia en modalitat simplificada"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f98e15",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.11_Taxa per l'ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.11_Taxa_per_l_ocupacio_de_terrenys_d_us_public_amb_taules_i_cadires_amb_finalitat_lucrativa.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.11_Taxa_per_l_ocupacio_de_terrenys_d_us_public_amb_taules_i_cadires_amb_finalitat_lucrativa.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1114,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "05f5946258c5ac50aa784ed054e8f05bfe7de9c4f27627bdaa3c00da28ebb0b9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f98e15.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "11"
+     ]
+    },
+    "detall": "OF_n.11_Taxa per l'ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5c3eb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.12_Taxa per la instal·lació de quioscos a la via pública",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_12_instal.lacio_quioscos_via_publica.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_12_instal.lacio_quioscos_via_publica.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1263,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "481d89f6763c857c22d6d7f27892b51b66c387dbb880c52182b1c7f061c65870",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5c3eb.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "12"
+     ]
+    },
+    "detall": "OF_n.12_Taxa per la instal·lació de quioscos a la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--76e28d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.13_Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_13_parades__barraques__espectacles_o_atraccions.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_13_parades__barraques__espectacles_o_atraccions.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1270,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "910c65652e48cbf1bfec78b34fd62eb49bf522fe927973e5ca98a6e99529305d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--76e28d.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "13"
+     ]
+    },
+    "detall": "OF_n.13_Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c41156",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.16_Taxa per expedició de documents administratius",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.16_Taxa_per_expedicio_de_documents_administratius.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.16_Taxa_per_expedicio_de_documents_administratius.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1875,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "5d7acc183b87369aa0bb08f45c5de0270562583c9dd910bb97ac619160df46b7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c41156.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "16"
+     ]
+    },
+    "detall": "OF_n.16_Taxa per expedició de documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f667ff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.18_Taxa per la llicència d'autotaxi i altres vehicles de lloguer",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_18_autotaxi_i_vehicles_lloguer.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_18_autotaxi_i_vehicles_lloguer.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 940,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "1bcf2460fba0b3e0bd212e76e5d79a8d90765a55576dcf463c9a2d343817d170",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f667ff.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "18"
+     ]
+    },
+    "detall": "OF_n.18_Taxa per la llicència d'autotaxi i altres vehicles de lloguer"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--74ce92",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.20_Taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.20_Taxa_per_llicencies_o_la_comprovacio_d_actes_o_actuacions_comunicades_en_materia_d_urbanisme.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.20_Taxa_per_llicencies_o_la_comprovacio_d_actes_o_actuacions_comunicades_en_materia_d_urbanisme.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2301,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "a59ba51687b810a37e72541aed2250d6f7c456d53da4d907078e072550eca4f3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--74ce92.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
+    "detall": "OF_n.20_Taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71d561",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.21_Taxa per prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.21_Taxa_per_la_prestacio_de_serveis_d%E2%80%99intervencio_administrativa_en_l%E2%80%99activitat_dels_ciutadans_i_les_empreses.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.21_Taxa_per_la_prestacio_de_serveis_d%E2%80%99intervencio_administrativa_en_l%E2%80%99activitat_dels_ciutadans_i_les_empreses.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1525,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6b9bcc7a75d9085aba8c3df9de462f79309f113a9f451f14208226af0f1ecbc5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71d561.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "21"
+     ]
+    },
+    "detall": "OF_n.21_Taxa per prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2486ae",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.25_Taxa per la prestació del servei d'escola bressol",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.25_Taxa_per_la_prestacio_del_servei_d_escola_bressol.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.25_Taxa_per_la_prestacio_del_servei_d_escola_bressol.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1406,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ca6c9dd2cf3e059c70acd00a207cd8d2ebf60f700b09e5be2f9b1e0c82b00d77",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2486ae.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "25"
+     ]
+    },
+    "detall": "OF_n.25_Taxa per la prestació del servei d'escola bressol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--883309",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.26_Taxa per la prestació de serveis a la piscina i l'ús d'instal·lacions esportives",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.26_Taxa_per_la_prestacio_dels_serveis_en_la_piscina_municipal_i_l_us_d_instal.lacions_esportives.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.26_Taxa_per_la_prestacio_dels_serveis_en_la_piscina_municipal_i_l_us_d_instal.lacions_esportives.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1403,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4389262fe1d9234d608e503f0f437f911e7b6bde201c7290dbd986a8de2bdac3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--883309.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "26"
+     ]
+    },
+    "detall": "OF_n.26_Taxa per la prestació de serveis a la piscina i l'ús d'instal·lacions esportives"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2963bc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.27_Taxa per prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.27_Taxa_per_prestacio_de_serveis_en_cementiris_locals__conduccio_de_cadavers_i_altres_serveis_funebres_de_caracter_local.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.27_Taxa_per_prestacio_de_serveis_en_cementiris_locals__conduccio_de_cadavers_i_altres_serveis_funebres_de_caracter_local.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1471,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c7ffc17af5d7021d10307605c0039df300167392d789e11fd557aa7dbb117047",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2963bc.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "27"
+     ]
+    },
+    "detall": "OF_n.27_Taxa per prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d945a4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.29_Taxa per recollida, tractament i eliminació d'escombraries i altres residus sòlids i urbans i utilització de la deixalleria municipal",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.29_Taxa_per_recollida__tractament_i_eliminacio_d_escombraries_i_per_utilitzacio_de_la_deixalleria_municipal.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.29_Taxa_per_recollida__tractament_i_eliminacio_d_escombraries_i_per_utilitzacio_de_la_deixalleria_municipal.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2374,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "3f5b1ccccfe71ab312c346f156567674699a0be4cd2bbb2f21cfc1fddfdfb0a1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d945a4.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "29"
+     ]
+    },
+    "detall": "OF_n.29_Taxa per recollida, tractament i eliminació d'escombraries i altres residus sòlids i urbans i utilització de la deixalleria municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9ebe6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.28_Taxa per la prestació del servei de clavegueram",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_28_clavegueram.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_28_clavegueram.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1592,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ad15926eb85b454c165b5e825965002bbe26fc5e6e05cc68053fc8345dbebb8f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9ebe6.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "28"
+     ]
+    },
+    "detall": "OF_n.28_Taxa per la prestació del servei de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--719188",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.30_Taxa pel subministrament d'aigua",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.30_Taxa_pel_subministrament_d_aigua.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.30_Taxa_pel_subministrament_d_aigua.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1270,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "1b529d6fcd9869bfa6ac9752d0d2dd9eab8cced09d84dffe0bb1e161c677455c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--719188.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "30"
+     ]
+    },
+    "detall": "OF_n.30_Taxa pel subministrament d'aigua"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6e945c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.32_Taxa per la prestació dels serveis d'ensenyaments especials en establiments municipals",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_32_serveis_d_ensenyaments_especials.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_32_serveis_d_ensenyaments_especials.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1154,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "34f48c5f5d490095b6a4005c67819ca9a522dfd8fed56d69fdb5474162b66e6a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6e945c.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "32"
+     ]
+    },
+    "detall": "OF_n.32_Taxa per la prestació dels serveis d'ensenyaments especials en establiments municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b3546b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.33_Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_33_retirada_de_vehicles_abandonats.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_33_retirada_de_vehicles_abandonats.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 557,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "0bc8c1b1a0c198e06ffc8cba4018bafeedc5e316ef11b70db2bbf2f4101936ce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b3546b.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "33"
+     ]
+    },
+    "detall": "OF_n.33_Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--257fe2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.38_Preu públic per a la prestació del servei d'atenció domiciliària",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_38_atencio_domiciliaria.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_38_atencio_domiciliaria.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1900,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "94005fd98d48d7789efa4eebf974889d634c312277579203128ec51f12881947",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--257fe2.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "OF_n.38_Preu públic per a la prestació del servei d'atenció domiciliària"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d7a0ad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.35_Ordenança fiscal general reguladora de contribucions especials",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.35_Ordenanca_general_reguladora_de_contribucions_especials.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.35_Ordenanca_general_reguladora_de_contribucions_especials.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3561,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "a7d4df70dcb5226f33fb462fd6bad21cef93c21569a882eeccf709b8fd49a0bb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d7a0ad.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "35"
+     ]
+    },
+    "detall": "OF_n.35_Ordenança fiscal general reguladora de contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c8c8a0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.39_Taxa per aprofitaments especials a favor d'empreses explotadors de subministraments que afecten a la generalitat del veïnat",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_39_aprofitaments_especials_empreses_explotadores_de_subministraments_.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_39_aprofitaments_especials_empreses_explotadores_de_subministraments_.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1096,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8f2488dac422dcc9e8189f03791619b615ee4509ec213605c4ec7750acf5930f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c8c8a0.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "39"
+     ]
+    },
+    "detall": "OF_n.39_Taxa per aprofitaments especials a favor d'empreses explotadors de subministraments que afecten a la generalitat del veïnat"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e78b3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.40_Taxa per aprofitament del domini públic a favor d'empreses o entitats que utilitzen el domini públic",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_40_aprofitament_domini_public.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_40_aprofitament_domini_public.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1139,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "2fad052becdd6b59b64f72de4b720b050206767798c61be6819ebcbc91f57053",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e78b3.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "40"
+     ]
+    },
+    "detall": "OF_n.40_Taxa per aprofitament del domini públic a favor d'empreses o entitats que utilitzen el domini públic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b20ee9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.41_Taxa pels serveis de l'emissora de ràdio municipal",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_41_emissora_radio_municipal.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_41_emissora_radio_municipal.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1060,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "063cb2d57d3da6e33f2ef3b97925ef933ba4e462bf7dd8ef8288259c3b7f4b00",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b20ee9.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "41"
+     ]
+    },
+    "detall": "OF_n.41_Taxa pels serveis de l'emissora de ràdio municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--631a2f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.42_Taxa per la prestació del servei d'àpats domiciliaris",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.42_Taxa_per_la_prestacio_del_servei_d_apats_domiciliaris.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.42_Taxa_per_la_prestacio_del_servei_d_apats_domiciliaris.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1355,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "9491d9fdf62c2a75b45ff12746d975a2d6e5e25228cbe8192406e23219f80257",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--631a2f.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "42"
+     ]
+    },
+    "detall": "OF_n.42_Taxa per la prestació del servei d'àpats domiciliaris"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6f07ec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.43_Taxa per la inserció d'anuncis a programes de festes",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_43_insercio_anuncis_a_programes.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/of_43_insercio_anuncis_a_programes.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 390,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "cf46e90c975124ed71db6e262324ca07513af6b86efac16997a31dbdf8cf159e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6f07ec.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "43"
+     ]
+    },
+    "detall": "OF_n.43_Taxa per la inserció d'anuncis a programes de festes"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--240937",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.44_Taxa per la prestació de serveis culturals i festius",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.44_Taxa_per_la_prestacio_de_serveis_culturals_i_festius.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.44_Taxa_per_la_prestacio_de_serveis_culturals_i_festius.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 787,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9dace07e9c37ecf954fa1fe11e49352532188b62f3a41bf76acda1d64a99a723",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--240937.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "44"
+     ]
+    },
+    "detall": "OF_n.44_Taxa per la prestació de serveis culturals i festius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3e57c6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.45_Taxa per l'aprofitament especial amb motiu de la celebració de casaments civils a l'ajuntament",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.45_Taxa_per_l_aprofitament_especial_amb_motiu_de_la_celebracio_de_casaments_civils_a_l_ajuntament.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.45_Taxa_per_l_aprofitament_especial_amb_motiu_de_la_celebracio_de_casaments_civils_a_l_ajuntament.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 465,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "4aa091ed4b003c5da30aa6c106474fab57c011a4a316e6658609f2190cbfc0b9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3e57c6.md",
+   "classificacio": {
+    "codis": [
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "45"
+     ]
+    },
+    "detall": "OF_n.45_Taxa per l'aprofitament especial amb motiu de la celebració de casaments civils a l'ajuntament"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dbe117",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08232",
+   "titol": "OF_n.46_Preu públic adquisició comandaments per activar pilones mòbils",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.46_Preu_public_adquisicio_comandaments_per_activar_pilones_mobils.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_fiscal/ordenances_fiscals/OF_n.46_Preu_public_adquisicio_comandaments_per_activar_pilones_mobils.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 522,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7ef30681ac85c9d343725555581875d59e42a87ed879c50a44d7435e7370fa71",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dbe117.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "46"
+     ]
+    },
+    "detall": "OF_n.46_Preu públic adquisició comandaments per activar pilones mòbils"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--68241a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08232",
+   "titol": "Mapa de capacitat acustica",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/Documents_i_projectes/Mapa_de_capacitat_acustica.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/Documents_i_projectes/Mapa_de_capacitat_acustica.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/urbanisme-poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f0b4d549b4dc99ac5b359fc4a98fa708215362801dda1f0855e5c7d7ea9a4d80",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b39aad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08232",
+   "titol": "Carta de colors del Penedès",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_urbanistica/Carta_de_colors_del_Penedes_bases_cromatiques.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_urbanistica/Carta_de_colors_del_Penedes_bases_cromatiques.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/urbanisme-poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 274,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "b232e6006ce2ffb00c383c0fb9b911dca4d0ecf965cc6d7f7717478c06a7a707",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b39aad.md"
+  },
+  {
+   "id": "doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--555f1d",
+   "classe": "document",
+   "seccio": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+   "ine": "08232",
+   "titol": "2020_1r trimestre",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2020_1T.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2020_1T.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/periode-mitja-de-pagament-pmp",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 60,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0f242ce108b9535a8754daadd67dffa0ae8c70df3d08f65a7a372260dd84789b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--555f1d.md"
+  },
+  {
+   "id": "doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--d10dc4",
+   "classe": "document",
+   "seccio": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+   "ine": "08232",
+   "titol": "2020_2n trimestre",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2020_2T.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2020_2T.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/periode-mitja-de-pagament-pmp",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 60,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1de7e6bbdd4abd4bcb4140c0941eb4070900101bcacbf0297eef8fc4f441db4b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--d10dc4.md"
+  },
+  {
+   "id": "doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--ca6f13",
+   "classe": "document",
+   "seccio": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+   "ine": "08232",
+   "titol": "2020_ 3r trimestre",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2020_3T.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2020_3T.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/periode-mitja-de-pagament-pmp",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 60,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e59ea376e30d055cd14f0f05b599d153a7f1c8b6cd2de9c81c91f7537f449ebb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--ca6f13.md"
+  },
+  {
+   "id": "doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--889024",
+   "classe": "document",
+   "seccio": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+   "ine": "08232",
+   "titol": "2021_1t trimestre",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2021_1T.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2021_1T.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/periode-mitja-de-pagament-pmp",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 60,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "992b94fdb64a33fea4014e7aceb4ba2f1690bc20fc0365280cea954d24e9d8c6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--889024.md"
+  },
+  {
+   "id": "doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--384696",
+   "classe": "document",
+   "seccio": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+   "ine": "08232",
+   "titol": "2021_2n trimestre",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2021_2T.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2021_2T.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/periode-mitja-de-pagament-pmp",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 60,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1e38e1c699ec170a30fcb1faa520ceff1c9563d8803052a7eb950fc07b09b566",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--384696.md"
+  },
+  {
+   "id": "doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--4337b5",
+   "classe": "document",
+   "seccio": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+   "ine": "08232",
+   "titol": "2021_3r trimestre",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2021_3T.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2021_3T.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/periode-mitja-de-pagament-pmp",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 60,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6aab993f479dc32ea94c2093f3394d039e71e802d552579fb71be8950154bf04",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--4337b5.md"
+  },
+  {
+   "id": "doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--96b572",
+   "classe": "document",
+   "seccio": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+   "ine": "08232",
+   "titol": "2021_4t trimestre",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2021_4T.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2021_4T.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/periode-mitja-de-pagament-pmp",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 60,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c9dc454b26bf7b05216f69e43bd26149401d82bf3931a0e851bad0a6984fb017",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--96b572.md"
+  },
+  {
+   "id": "doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--7d2639",
+   "classe": "document",
+   "seccio": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+   "ine": "08232",
+   "titol": "2022_1t trimestre",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2022_1T.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/PMP/PMP_2022_1T.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/periode-mitja-de-pagament-pmp",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 60,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "643d96e230b1daa4254e6c13370e792636c6d65a10d36c90e8bb1d82a149fca9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--7d2639.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--c8aade",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "08232",
+   "titol": "Reglament del Consell del poble",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_no_fiscal/reglament_consell_de_poble.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_no_fiscal/reglament_consell_de_poble.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/8-consistori/consell-del-poble",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1186,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4881233166a4acde14bbb3d4c004ad2744a56af328dec04bf8087112ce5b6e89",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--c8aade.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--3d0fe1",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "08232",
+   "titol": "Reglament de participació ciutadana",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_no_fiscal/reglament_de_participacio_ciutadana.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/documents_oficials/normativa_no_fiscal/reglament_de_participacio_ciutadana.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/8-consistori/consell-del-poble",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6081,
+   "pagines": 19,
+   "extraccio": "mixt",
+   "sha256": "cba63ceb39c234a415542535b76533f911cd5f1001f7f7f4cc6c9a25bded3ed5",
+   "format": "pdf",
+   "avisos": "1 de 19 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--3d0fe1.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--be4e91",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08232",
+   "titol": "Bases específiques concurs oposició per a una plaça de Tècnic/a Auxiliar de Biblioteca",
+   "url": "https://www.santperederiudebitlles.cat/media/repository/RRHH/01-BOP_anunci_Bases_19062026.pdf",
+   "data": null,
+   "pdf": "https://www.santperederiudebitlles.cat/media/repository/RRHH/01-BOP_anunci_Bases_19062026.pdf",
+   "dins_de": "https://www.santperederiudebitlles.cat/ajuntament/informacio-oficial/seleccio-de-personal/processos-oberts/1-placa-de-tecnica-auxiliar-de-biblioteca.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 10481,
+   "pagines": 20,
+   "extraccio": "ocr",
+   "sha256": "ad0ba16e857921eb18430c9e81ca045658a5e13a062091d4f909d93675ae5afb",
+   "format": "pdf",
+   "avisos": "20 de 20 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--be4e91.md"
+  }
+ ],
+ "pendents": 0
+}

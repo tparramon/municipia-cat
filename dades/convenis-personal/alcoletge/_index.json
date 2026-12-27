@@ -14,25 +14,27 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/alcoletge/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 1,
-  "amb_text": 1,
+  "total": 2,
+  "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 38,
-  "ocr": 0
+  "pagines": 62,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "CV-2024-4d284b",
+   "id": "CV-2024-778446",
    "titol": "Ajuntament d'Alcoletge, empleats públics",
    "data": "2024-12-09",
-   "url": "https://cido.diba.cat/convenis_collectius/18379",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/236/2024236010014.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/236/2024236010014.pdf",
-   "fitxer": "documents/CV-2024-4d284b.md",
+   "fitxer": "documents/CV-2024-778446.md",
    "pagines": 38,
    "paraules": 12924,
    "sha256": "4d277dfa33603e7d",
@@ -43,7 +45,26 @@
    "finestra": null,
    "pagines_text": 38,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18379"
+  },
+  {
+   "id": "CV-2013-eb263a",
+   "titol": "Ajuntament d'Alcoletge, empleats públics — Acord o pacte — 31/07/2012 - 31/12/2015 (BOPL 111)",
+   "data": "2013-06-25",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2013_111_4230",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2013_111_4230",
+   "fitxer": "documents/CV-2013-eb263a.md",
+   "pagines": 24,
+   "paraules": 11565,
+   "sha256": "c2952f5ef6abd299",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18379"
   }
  ]
 }
