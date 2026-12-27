@@ -1,0 +1,529 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--9833f8"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43028"
+titol: "Pla anual 2021"
+url: "https://bisbalpenedes.eadministracio.cat/preview-document/8285149b-67ad-4500-95cc-531e92c8523c"
+pdf: "https://bisbalpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoewRlZtw9dSniqdNTFBuqglTNoJv2wTSPQg5EUVBmYCHzRrUbb48_4EbdyAsKrLv2xBcahb6P1Bdm4H3A-xDMw0kJIedb7dkbTdEB-eQgmgy-pxRvVGsxJNf2XgDKygdf2o-e4zIBBpQBP6G68WNxc.pdf"
+pagines: 16
+paraules: 5995
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+**Expedient núm.:** 1932/2020 **Tipus de document:** Pla anual de control financer exercici 2021 **Procediment:** Organització i disposicions comunes de control intern **Assumpte.** Control intern. Pla anual 2021 
+
+## **<u>PLA ANUAL DE CONTROL FINANCER EXERCICI 2021</u>** 
+
+## **<u>ÍNDEX</u>** 
+
+## **I. Introducció** 
+
+**II. Objectius** 
+
+**A.** Marco general 
+
+**B.** Objectius específics 
+
+**III. Abast** 
+
+**A** . Respecte del control permanent obligatori 
+
+**B.** Respecte del control permanent seleccionable 
+
+**C.** Respecte de l'Auditoria Pública 
+
+**D.** Respecte del control sobre entitats col·laboradores i beneficiaris de subvencions i ajudes 
+
+## **IV. Actuacions de control financer** 
+
+**A** . Actuacions de control permanent obligatòries Avaluació del compliment de la normativa en matèria de morositat Auditoria de sistemes del registre comptable de factures Verificació d'obligacions derivades de despeses realitzades o béns i serveis rebuts pels quals no s'ha produït la seva imputació pressupostària 
+
+**B** . Actuacions de control permanent seleccionades 
+
+- Obligacions o despeses sotmeses a fiscalització i intervenció limitada prèvia de requisits bàsics - Ingressos la fiscalització dels quals ha estat substituïda per la presa de raó en comptabilitat. 
+
+- Altres actuacions de control financer seleccionables 
+
+**C** . Actuacions d'Auditoria 
+
+- Auditoria de Comptes 
+
+- Auditoria de compliment 
+
+- Auditoria operativa 
+
+**D.** Actuacions de control sobre entitats col·laboradores i beneficiaris de subvencions i ajudes públiques
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+**V. Control de les mesures correctores proposades** 
+
+**A.** Informes resums anuals 
+
+**B.** Pla d'acció 
+
+**VI. Metodologia de les actuacions de control financer** 
+
+**A.** Col·laboració en les actuacions de control 
+
+**VII. Consideracions finals**
+
+<!-- pàgina 3 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+## **I. INTRODUCCIÓ** 
+
+Aquesta intervenció a l'empara del que es disposa en l'article 31.1 del Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern en les entitats del sector públic local, exerceix el control intern de la gestió econòmic financera de l'Entitat amb plena autonomia respecte de les entitats la gestió de les quals controla i realitza. 
+
+Respecte al marc normatiu en el qual s'emmarca el present Pla, cal esmentar, en primer lloc, el Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern en les entitats del sector públic local l'aprovació del qual va venir a complir amb el mandat legal impost per Llei 27/2013, de 27 de desembre, de racionalització i sostenibilitat de l'administració local de desenvolupament reglamentari dels articles 213 i 218 del text refós de la Llei reguladora de les hisendes locals, aprovat per Reial decret legislatiu 2/2004, de 5 de març. 
+
+L'article 29.4 del RD 424/2017, estableix, a més, que en l'exercici del control financer seran d'aplicació les normes de control financer i auditoria pública vigents a cada moment per al sector públic estatal, com: 
+
+a) La Resolució de 30 de juliol de 2015, de la Intervenció general de l'administració de l'Estat, per la qual es dicten instruccions per a l'exercici del control financer permanent. 
+
+b) La Resolució de 30 de juliol de 2015, de la Intervenció general de l'administració de l'Estat, per la qual es dicten instruccions per a l'exercici de l'auditoria pública. 
+
+c) La Resolució d'1 de setembre de 1998, de la Intervenció general de l'administració de l'Estat, per la qual s'ordena la publicació de la Resolució que aprova les Normes d'auditoria del sector Públic. 
+
+d) La Resolució de 25 d'octubre de 2019, de la Intervenció general de l'Administració de l'Estat, per la qual s'aprova l'adaptació de les Normes d'Auditoria del sector Públic a les Normes Internacionals d'auditoria 
+
+e) La Instrucció de l'oficina nacional d'auditoria 2/2018, que desenvolupa l'estructura i el contingut de l'informe global de control financer permanent. 
+
+Altres Circulars, Resolucions, Instruccions o Notes tècniques aprovades per la Intervenció general de l'administració de l'Estat, en desenvolupament del control financer i l'auditoria pública 
+
+Per poder relacionar els objectius i identificar els esdeveniments de fonts internes (infraestructures, personal, tecnologia) o externes (econòmics, socials, polítics) que afecten la implantació de sistemes de control en aquesta Entitat, s'ha procedit a realitzar una anàlisi prèvia dels riscos i àrees més vulnerables on es fa necessari instaurar sistemes de control. 
+
+El present Pla s'elabora, per tant, sobre la base d'una anàlisi de riscos consistent amb els objectius que es pretenen aconseguir, les prioritats establertes per a cada exercici i els mitjans disponibles.
+
+<!-- pàgina 4 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+Per dur a terme l'avaluació preliminar d'aquests riscos s'haurà tingut en compte el nivell d'exposició al mateix; la probabilitat d'ocurrència i la magnitud del seu impacte. Per a això, l'Entitat comptarà amb un mapa de riscos capaç d'identificar aquests segons els nivells de criticitat servint com a carta de navegació per conèixer i definir possibles estratègies i prioritats en la gestió d'aquests de forma més eficient amb els mitjans disponibles. 
+
+És pel que, les accions de control d'aquesta Entitat, contingudes en el present document, s'estableixen a través de polítiques i procediments que contribueixen a garantir que es mitiguin aquests riscos. En aquest procés de planificació es relacionen tant els objectius que es persegueixen per la corporació i els derivats d'obligacions legals, com els mitjans amb els quals compta aquesta. 
+
+## **II. OBJECTIUS** 
+
+## **A. Marc general** 
+
+El control financer a què es refereix el Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern en les entitats del Sector Públic Local té per objecte verificar el funcionament dels serveis del sector públic local en l'aspecte econòmic financer per comprovar el compliment de la normativa i directrius que els regeixen i, en general, que la seva gestió s'ajusta als principis de bona gestió financera, comprovant que la gestió dels recursos públics es troba orientada per l'eficàcia, l'eficiència, l'economia, la qualitat i la transparència, i pels principis d'estabilitat pressupostària i sostenibilitat financera en l'ús dels recursos públics locals. 
+
+El control financer es durà a terme a través de les modalitats de control permanent i l'auditoria pública, incloent-se en ambdues el control d'eficàcia referit en l'article 213 del text refós de la Llei Reguladora de les Hisendes Locals. 
+
+Ambdues modalitats de control financer es recullen en el Títol III del Reial decret 424/2017, de 28 d'abril, si bé, pel que fa a l'exercici del control permanent, tal com ha manifestat la IGAE en alguns informes, l'abast d'aquest pot sistematitzar-se en: 
+
+Actuacions de control permanent **no planificable** , sent aquell que no és objecte de desenvolupament en el present Pla per tractar-se d'actuacions que, en tot cas, vénen marcades per imperatiu legal i no queden a l'arbitri de l'òrgan de control 
+
+Actuacions de control permanent **planificable** que s'identifiquen amb aquelles, objecte de planificació a través del present Pla i que poden ser, al seu torn: **no seleccionables** -és a dir, obligatòries, doncs deriven d'exigències legals- o, **seleccionades** i desenvolupades en aquest Pla per corregir les àrees més vulnerables detectades sobre la base d'una anàlisi de riscos. 
+
+En qualsevol dels seus vessants, el **control permanent** té per objecte: 
+
+**a) La comprovació** de forma contínua que el funcionament de l'activitat economicofinancera del sector públic local s'ajusta a l'ordenament jurídic i als principis generals de bona gestió financera.
+
+<!-- pàgina 5 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+**b) La millora** de la gestió en el seu aspecte econòmic, financer, patrimonial, pressupostari, comptable, organitzatiu, procedimental. 
+
+Per la seva banda, **l’auditoria pública** persegueix la verificació, realitzada amb posterioritat i efectuada de forma sistemàtica, de l'activitat economicofinancera de les entitats auditades, mitjançant l'aplicació dels procediments de revisió selectius continguts en les normes d'auditoria i instruccions que dicti la Intervenció General de l'Administració de l'Estat. 
+
+## **B. Objectius específics** 
+
+D'acord amb els objectius generals establerts per la norma, l'anàlisi de riscos dut a terme ha permès focalitzar els treballs a les àrees considerades prioritàries, permetent una assignació eficient dels recursos ( tot i que ha quedat palès que no es disposa de personal i s’haurà de contractar externament part dels treballs) amb els quals compta l'Entitat a aquests sectors de risc. 
+
+Per tant, els objectius específics que persegueix el present Pla són: 
+
+a) Verificar l’adequada i correcta obtenció, justificació, gestió i aplicació de les subvencions per part de les persones o entitats beneficiàries quant a les activitats o operacions subvencionades. 
+
+b) La publicació a la BDNS  i al portal de transparència de la informació que es requereix. 
+
+c) la correcta execució i control per part de l’òrgan gestor dels contractes de concessions administratives que gestionen serveis públics. 
+
+d) La correcta aplicació de la normativa en matèria de contractació pública. 
+
+e) Adequació a la normativa del procediment de gratificacions i hores extres al personal municipal i regularització de la seva contractació. 
+
+f) El correcte seguiment del procediment i comptabilització de les operacions relacionades amb la gestió del patrimoni municipal. 
+
+## **III. ABAST** 
+
+L'abast del control financer ho estableix la interventora al moment de planificar els treballs de control i es refereix a les àrees i procediments subjectes a revisió, amb subjecció a les Normes d'auditoria del sector públic 
+
+D'acord amb l'article 29.2 del RD424/2017 el control permanent s'exercirà sobre l'Entitat Local i els organismes públics en els quals es realitzi la funció interventora, per la qual cosa, pel que fa al present Pla s'estableix que l'abast del control permanent s'estendrà a: 
+
+##  La pròpia Entitat Local. 
+
+El present model assegurarà, amb mitjans propis o externs, el control efectiu
+
+<!-- pàgina 6 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+d'almenys, el vuitanta per cent mitjançant l'aplicació de la modalitat de control financer. 
+
+## **A. Respecte del control permanent obligatori** 
+
+Per al complet control de l'activitat econòmic financera de l'Entitat, aquest Pla anual inclou els següents controls, que per imperatiu legal són obligatoris: 
+
+## **a) Avaluació del compliment de la normativa en matèria de morositat.** 
+
+S'inclou l'obligació prevista en l'article 12.2 de la Llei 25/2013, de 27 de desembre, d'impuls de la factura electrònica i creació del registre comptable de factures en el sector públic, de realitzar un informe d'avaluació del compliment de la normativa en matèria de morositat per comprovar que l'entitat compleix tant el període legal de pagament com el període mitjà de pagament a proveïdors. 
+
+Per a això, la intervenció, de conformitat amb el que es disposa en l'article 12.1 de la Llei 25/2013, de 27 de desembre, d'impuls de la factura electrònica i creació del registre comptable de factures en el sector públic, tindrà accés a la informació comptable i del registre comptable de factures. 
+
+## **b) Auditoria de sistemes del registre comptable de factures.** 
+
+S'inclou l'obligació imposada per l'article 12.3 de la Llei 25/2013, de 27 de desembre, d'impuls de la factura electrònica i creació del registre comptable de factures en el sector públic, de realitzar una auditoria de sistemes anual per comprovar que els registres comptables de factures compleixen amb les condicions previstes en aquesta norma. Per a això, de conformitat amb el que es disposa en l'article 12.1 d'aquesta llei, la intervenció tindrà accés a la informació comptable i del registre comptable de factures. 
+
+## **c) Verificació de l'existència d'obligacions derivades de despeses realitzades o béns i serveis rebuts pels quals no s'ha produït la seva imputació pressupostària.** 
+
+S'inclou l'obligació imposada per la D.A. 3a de la de la Llei 9/2013, de 20 de desembre, de control del deute comercial, de realitzar els treballs de control precisos per, mitjançant tècniques d'auditoria, verificar l'existència d'obligacions reportades no registrades en el compte 413, solament sobre entitats no subjectes a auditoria de comptes. 
+
+## **B. Respecte del control permanent seleccionable** 
+
+En exercici del control financer i sobre la base de l'anàlisi de riscos realitzat per aquesta Intervenció amb data 11 de juny de 2021 i d'acord amb els objectius marcats en virtut d'aquest, aquest Pla anual inclou els següents controls addicionals, que, no venint imposats per una obligació legal, es fan necessaris per al complet control de l'activitat economicofinancera d'aquesta Entitat:
+
+<!-- pàgina 7 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+## **a) Obligacions o despeses sotmeses a fiscalització i intervenció limitada prèvia de requisits bàsics.** 
+
+D'acord amb l'article 13.4 del RD 424/2017, les despeses fiscalitzades en règim de requisits bàsics hauran de ser objecte de control permanent i posterior que permetrà obtenir un control complet de la legalitat del procediment del qual ha nascut l'obligació. 
+
+En exercici d'aquesta tasca i d'acord amb les actuacions previstes en el Pla anual de control financer, la intervenció podrà verificar que les obligacions o les despeses sotmesos a la fiscalització i intervenció limitada prèvia de l'exercici pressupostari s'han tramitat de conformitat amb la normativa i procediments aplicables. 
+
+## **b) Ingressos la fiscalització dels quals ha estat substituïda per la presa de raó en comptabilitat.** 
+
+Tal com recull l'article 9 del Reial decret 424/2017, de 28 d'abril, sempre que ho hagi acordat el Ple la fiscalització prèvia dels drets i ingressos de la tresoreria de l'entitat local i la dels seus organismes autònoms es podrà substituir pel control inherent a la presa de raó en comptabilitat i el control posterior, en el marc de les actuacions del control financer que es planifiquin en el Pla anual de control financer sobre la base d'una anàlisi de riscos. 
+
+En exercici d'aquesta tasca i d'acord amb les actuacions previstes en el Pla anual de control financer, la intervenció podrà verificar que els drets o els ingressos sotmesos a presa de raó en comptabilitat en l'exercici pressupostari s'han tramitat de conformitat amb la normativa i procediments aplicables. 
+
+## **C. Respecte de l'Auditoria Pública** 
+
+L'auditoria pública engloba les següents modalitats: 
+
+1. La **auditoria de comptes** : no s’aplicarà a cap entitat 
+
+2. La **auditoria de compliment:** no  s'aplicarà a cap entitat 
+
+3. La **auditoria operativa:** no s'aplicarà a cap entitat 
+
+## **D. Respecte del control sobre entitats col·laboradores i beneficiaris de subvencions i ajudes** 
+
+S'inclou en aquest Pla l'obligació imposada per la Llei 38/2003, de 17 de novembre, general de subvencions, l'article 3.5 del Reial decret 424/2017, de 28 d'abril pel qual es regula el règim jurídic del control intern del sector públic local i l'article 4.1.b.1 del Reial decret 128/2018, de 16 de març, pel qual es regula el règim jurídic dels funcionaris de l'administració local amb habilitació de caràcter nacional, de realitzar complementàriament als controls formals dels gestors de subvencions, el control financer sobre les activitats o les operacions subvencionades i els comptes justificatius dels beneficiaris de subvencions.
+
+<!-- pàgina 8 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+El control financer de subvencions i ajudes concedides finançades amb càrrec al pressupost de l'entitat s'exercirà sobre els beneficiaris i si escau, sobre les entitats col·laboradores per raó de les subvencions que poden concedir. 
+
+## **IV. ACTUACIONS DE CONTROL FINANCER** 
+
+Pel que fa als treballs de control permanent es realitzaran de forma continuada i inclouran les següents actuacions: 
+
+a) Verificació del compliment de la normativa i procediments aplicables als aspectes de la gestió econòmica als quals no s'estén la funció interventora. 
+
+b) Seguiment de l'execució pressupostària i verificació del compliment dels objectius assignats. 
+
+c) Comprovació de la planificació, gestió i situació de la tresoreria. 
+
+d) Altres actuacions previstes en les normes pressupostàries i reguladores de la gestió econòmica del sector públic local atribuïdes a l'òrgan interventor. 
+
+e) Anàlisi de les operacions i procediments, a fi de proporcionar una valoració de la seva racionalitat economicofinancera i la seva adequació als principis de bona gestió, a fi de detectar les seves possibles deficiències i proposar les recomanacions amb vista a la correcció d'aquelles. 
+
+f) A l’Ajuntament, verificar, mitjançant tècniques d'auditoria, que les dades i la informació amb transcendència econòmica proporcionats pels òrgans gestors com a suport de la informació comptable, reflecteixen raonablement el resultat les operacions derivades de la seva activitat economicofinancera. 
+
+Les actuacions a realitzar podran consistir, entre unes altres, en: 
+
+1. L'examen de registres comptables, comptes, estats financers o estats de seguiment elaborats per l'òrgan gestor. 
+
+2. L'examen d'operacions individualitzades i concretes. 
+
+3. La comprovació d'aspectes parcials i concrets d'un conjunt d'actes. 
+
+4. La verificació material de l'efectiva i de la conformitat de la realització d'obres, serveis, subministraments i despeses. 
+
+5. L'anàlisi dels sistemes i procediments de gestió. 
+
+6. La revisió dels sistemes informàtics de gestió que siguin precisos. 
+
+7. Altres comprovacions en atenció a les característiques especials de les activitats economicofinanceres realitzades per l'òrgan gestor i als objectius que es persegueixin. 
+
+## **A. Actuacions de control permanent obligatòries**
+
+<!-- pàgina 9 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+En el conjunt de l'Entitat Local es realitzaran les següents actuacions de **control financer permanent** que deriven d'una obligació legal: 
+
+## **A.1 Avaluació del compliment de la normativa en matèria de morositat** 
+
+Els treballs de control per comprovar que l'entitat compleix tant el període legal de pagament com el període mitjà de pagament, seran els següents: 
+
+a) Verificar el compliment dels terminis establerts en la normativa sobre morositat. 
+
+b) Verificar el compliment de les obligacions de remissió de la informació al Ministeri d’hisenda en els terminis establerts per la normativa. 
+
+## **A.2 Auditoria de sistemes anual dels registres comptables de factures:** 
+
+La finalitat principal se centra a verificar que els corresponents registres comptables de factures compleixen amb les condicions de funcionament previstes en la Llei 25/2013 i la seva normativa de desenvolupament, per a això es duran a terme les següents accions: 
+
+1.Analitzar els processos de recepció de factures electròniques, la seva anotació en el corresponent registre comptable de factures i la seva corresponent tramitació en funció de si són acceptades o rebutjades. 
+
+2.Analitzar les causes i les actuacions de l'òrgan competent en matèria de comptabilitat en relació amb les factures respecte als quals hagin transcorregut més de tres mesos des que van ser anotades sense haver-se efectuat el reconeixement de l'obligació. 
+
+3.Analitzar els temps mitjans d'inscripció de factures en els registres comptables de factures, així com la possible retenció en les diferents fases del procés de factures. 
+
+4.Verificar la correcta implementació dels controls de gestió en les aplicacions informàtiques implicades. 
+
+5.Revisió de la gestió de la seguretat en aspectes relacionats amb la confidencialitat, autenticitat, integritat, traçabilitat i disponibilitat de les dades i serveis de gestió. 
+
+Els treballs de control per, mitjançant auditoria de sistemes anual dels registres comptables de factures, verificar que es compleix amb les condicions previstes en la Llei 25/2013, de 27 de desembre, d'impuls de la factura electrònica i la seva normativa de desenvolupament, seran els següents: 
+
+## **Sobre les factures en paper:** 
+
+Que totes les factures són electròniques (article 4 de la Llei 25/2013 i l'aplicació dels criteris desenvolupats en la circular 1/2015, de 19 de gener, de la IGAE, sobre obligatorietat de la factura electrònica a partir del 15 de gener de 2015) 
+
+## **Sobre l'anotació de les factures en el registre comptable de factures (RCF):**
+
+<!-- pàgina 10 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+- Que totes les factures remeses pels Punts d'entrada de factures electròniques, punt general d’entrada de les factures electròniques (PGEFe), són posades a disposició o remeses automàticament al RCF i, en rebre-la, s'anota, generant un codi d'identificació d'aquesta factura que és comunicat immediatament als PGEFe. 
+
+- Que l'òrgan administratiu destinatari de la factura és responsable del seu arxiu i custòdia, encara que pot optar per utilitzar al PGEFe com a mitjà d'arxiu i custòdia. 
+
+## **Sobre validacions del contingut de les factures:** 
+
+-Que els sistemes d'informació comptable en els quals està el RCF ajusten les seves regles de validació a les contingudes en l'annex II de l'Ordre HAP/1650/2015. 
+
+## **Sobre la tramitació de les factures:** 
+
+- Que les factures anotades en el RCF que no han estat rebutjades, s'han remès als òrgans competents per a la seva tramitació i actuacions de reconeixement de l'obligació. 
+
+- Que s'ha procedit a verificar la informació respecte a les propostes d'anul·lació i subministrament d'informació sobre l'estat de les factures. 
+
+## **Sobre les obligacions dels òrgans competents en matèries de comptabilitat i control:** 
+
+Que l'òrgan responsable de la comptabilitat, ha efectuat requeriments periòdics d'actuació respecte a les factures pendents de reconeixement d'obligació, havent-se elaborat i enviat als òrgans de control, els informes pertinents en matèria de morositat. 
+
+## **Sobre la revisió de seguretat:** 
+
+Que es compleixen els requisits de disponibilitat, confidencialitat, integritat i seguretat del registre comptable de factures. 
+
+## **A.3 Verificació de l'existència d'obligacions derivades de despeses realitzades o béns i serveis rebuts pels quals no s'ha produït la seva imputació pressupostària.** 
+
+Els treballs de control precisos per, mitjançant tècniques d'auditoria, verificar l'existència d'obligacions reportades no registrades en el compte 413, sobre entitats no subjectes a auditoria de comptes de conformitat amb la D.A. 3a de la de la Llei 9/2013, de 20 de desembre, de control del deute comercial, seran els següents: 
+
+- Semestralment s’emetrà un informe en què es posarà de manifest el saldo del compte 413 «Creditors per despeses pendents d’aplicar» i es justificarà la no aplicació a pressupost de cada anotació. 
+
+- Que es compleixi l’enviament de dades al Ministeri d’hisenda, d’acord PGCAL
+
+<!-- pàgina 11 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+## **B. Actuacions de control permanent seleccionades** 
+
+En el conjunt de l'entitat local es realitzaran les següents actuacions de control permanent seleccionades sobre la base d'una anàlisi de riscos i sobre els següents organismes/entitats/àrees dependents: 
+
+## **B.1 Contractació menor i altres despeses menors** 
+
+Es comprovarà que les fases de la despesa no subjectes a fiscalització prèvia, s’adeqüen a la normativa de contractació menor i a l’establert a les Bases d’execució del pressupost; també es valorarà la racionalitat econòmica financera de les contractacions efectuades i el seu ajust als principis de bona gestió. 
+
+Per dur a terme aquesta acció es selecciona una mostra dels expedients tancats en l’exercici amb la temporalitat quadrimestral iniciats en l'exercici 2020 
+
+## **B.2. Nòmina de personal** 
+
+Es revisaran quatre nòmines aprovades i pagades dins del 2020 a partir d’una mostra aleatòria, comprovant tots aquells aspectes que no van ser objecte de revisió en la fiscalització prèvia limitada. 
+
+## **B.3. Contractació de personal** 
+
+Seran objecte de revisió aquells contractes de personal realitzats dins l’exercici pressupostari 2020 a partir d’una mostra aleatòria classificant-los per contractes a funcionaris, a laborals i a plans d’ocupació. 
+
+Igualment es comprovarà la correcta aplicació de la normativa que afecta als contractes de caràcter excepcional que s’hagin acordat dins l’exercici 2020, verificant els aspectes que justifiquen la seva excepcionalitat i terminis. 
+
+## **B.4 Gratificacions i hores extres** 
+
+Es revisaran els procediments d’atorgament de gratificacions i hores extraordinàries al personal municipal, verificant aquells aspectes regulats en la normativa tan interna com externa, de l’exercici 2020. 
+
+## **B.5. Bestretes de Caixa fixa i pagaments a justificar** 
+
+Es verificarà que el procediment de justificació i reposició dels fons de les bestretes i pagaments a justificar s’adequa a la normativa. A partir de mostrejos es verificaran els justificants dels comptes justificatius de les bestretes reposades durant l’exercici. 
+
+Quan els pagaments a justificar, es verificaran que es compleixin els requisits establerts normativament. 
+
+## **B.6 Obligacions o despeses sotmeses a fiscalització i intervenció limitada prèvia de requisits bàsics.**
+
+<!-- pàgina 12 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+D'acord amb l'article 13.4 del Reial decret 424/2017, de 28 d'abril, es verificarà que les obligacions o les despeses de l'exercici pressupostari sotmesos a fiscalització i intervenció limitada prèvia s'han tramitat de conformitat amb la normativa i procediments aplicables. 
+
+Aquest control financer s'exercirà en la seva modalitat de control permanent, verificantse el compliment de la normativa i procediments aplicables als aspectes de la gestió econòmica, d'acord amb allò que s'ha fixat en l'article 32.1.a del RD 424/2017. 
+
+Tal com s’ha indicat actualment no es disposa de personal a intervenció per poder dur altres comprovacions, per aquest motiu només es portarà a terme la següent: 
+
+L'examen dels registres comptables de factures, per import i proveïdor. 
+
+## **B.7 Ingressos la fiscalització dels quals ha estat substituïda per la presa de raó en comptabilitat.** 
+
+Tal com recull l'article 9 del Reial decret 424/2017, de 28 d'abril, sempre que ho hagi acordat el Ple la fiscalització prèvia dels drets i ingressos de la tresoreria de l'entitat local i la dels seus organismes autònoms es podrà substituir pel control inherent a la presa de raó en comptabilitat i el control posterior, en el marc de les actuacions del control financer que es planifiquin en el Pla anual de control financer sobre la base d'una anàlisi de riscos. 
+
+Aquest control financer s'exercirà en la seva modalitat de control permanent, verificantse el compliment de la normativa i procediments aplicables als aspectes de la gestió econòmica, d'acord amb allò que s'ha fixat en l'article 32.1.a del RD 424/2017. 
+
+Aquesta actuació es posposa al Pla de l’exercici 2022, preveient que es podrà disposa de més personal. 
+
+## **B.8 Concessions administratives de serveis públics** 
+
+Es comprovarà la correcta execució i control per part de l’òrgan gestor dels contractes de concessions administratives que gestionen serveis públics, concretament: 
+
+-Recollida de residus 
+
+-Transport urbà -Servei d’aigua 
+
+Aquesta actuació es posposa a incloure-la al Pla anual de l’exercici 2022, comptant que es podrà disposa de més personal o bé es podrà contractar externament. 
+
+## **B.9 Gestió i comptabilització del patrimoni municipal** 
+
+Aquesta actuació es desenvoluparà en més d’un exercici. Durant l’exercici 2021 es procedirà a la regulació del inventari de béns del patrimoni municipal del sòl i dels vehicles. 
+
+Es verificarà la correcta aplicació de la normativa que li és d’aplicació i la seva posterior comptabilització.
+
+<!-- pàgina 13 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+## **C. Actuacions d'Auditoria** 
+
+Les actuacions d'auditoria pública estaran sotmeses a les Normes d'auditoria del sector públic i a les normes tècniques que les desenvolupin. 
+
+No es realitzarà cap actuació. 
+
+## **D. Control sobre entitats col·laboradores i beneficiaris de subvencions i ajudes** 
+
+El control financer de subvencions i ajudes públiques igualment té caràcter obligatori, no obstant això, el receptor del control no és l'entitat local sinó un tercer: els beneficiaris de subvencions i ajudes i, en el seu cas, les entitats col·laboradores que les atorguen. 
+
+Aquest control es durà a terme verificant la correcta aplicació i compliment de les obligacions inherents a la subvenció o ajuda, així com l'adequada justificació d'aquesta pel beneficiari, de conformitat amb la normativa general de subvencions, normes pròpies de l'entitat qui atorga, així com les normes concretes exigides per la norma particular de la subvenció objecte de control financer. 
+
+Els treballs de control per complir l'objectiu del control financer de subvencions seran la comprovació, segons sigui procedent, de l'adequació a les normes aplicables respecte del procediment de concessió, gestió i justificació, així com la correcta verificació de la seva aplicació, pel beneficiari dels fons percebuts en funció de la destinació i les finalitats perseguides. Això és, segons allò que s'ha fixat en l'article 44.2 de la Llei General de Subvencions: 
+
+- Garantir l'adequada i correcta obtenció de la subvenció per part del beneficiari, així com el compliment de les obligacions en la gestió i aplicació de la subvenció. 
+
+- L'adequada i correcta justificació de la subvenció per part de beneficiaris i entitats col·laboradores. 
+
+- La realitat i la regularitat de les operacions que, d'acord amb la justificació presentada per beneficiaris i entitats col·laboradores, han estat finançades amb la subvenció. 
+
+- El correcte finançament de les activitats subvencionades, això és, l'import de la subvenció en cap cas podrà ser de tal quantia que, aïlladament o en concurrència amb altres subvencions, ajudes, ingressos o altres recursos superi el cost de l'activitat subvencionada. 
+
+L'existència de fets, circumstàncies o situacions no declarades a l'Administració per beneficiaris i entitats col·laboradores i que poguessin afectar el finançament de les activitats subvencionades, utilització, obtenció o justificació de la subvenció. 
+
+En aquest pla es prioritzen respecte del control financer de les subvencions les
+
+<!-- pàgina 14 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+següents accions: 
+
+1. La realització de l'informe sobre el seguiment dels expedients de reintegrament i sancionadors derivats del seguiment del control financer previst en la Llei 38/2003, de 17 de novembre, general de subvencions. 
+
+2. Revisió del procediment de concessió i gestió aplicades per l'Àrea o Servei atorgant per veure si s'adeqüen a les normes específiques d'aplicació. 
+
+3. Revisió de l'aplicació i justificació de la subvenció, realitzada pel beneficiari. 
+
+4. Subvencions atorgades durant l’exercici 2020 
+
+5. Per dur a terme aquesta acció es selecciona una mostra mínima de 5 expedients de concessió en total, 1 de concurrència competitiva i 4 concessió directa / nominativa de les subvencions tramitades durant l’exercici. 
+
+6. PLANIFICACIÓ: Informe anual 
+
+|**Revisió de**|**procediments de concessió igestió.**|
+|---|---|
+||Adequada publicitat|
+|Publicitat de les bases i<br>convocatòria|Contingut de les bases d'acord amb el règim jurídic<br>S'assenyalen aspectes essencials (objecte, requisits,<br>termini…)|
+||S'admet en termini|
+|Revisió de sol·licituds|S'admeten solament les que compleixen les condicions<br>imposades<br>Registre dela sol·licitudrebuda|
+||Conforme a criteris aprovats|
+|Avaluació de les sol·licituds|Prelació de sol·licituds<br>Constància avaluació|
+||Conforme a l'ordre establert|
+|Concessió de subvenció|Amb la documentació requerida per l'òrgan competent<br>Esrealitza alsol·licitant queha acceptatla proposada|
+|Seguiment de l'execució del<br>projecte|Informi d'idoneïtat<br>Control de realització de l'activitat conforme al termini<br>marcat|
+|Justificació|En forma i termini|
+|Liquidació|Conforme al resultat de lajustificaciópresentada|
+
+<!-- pàgina 15 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+|**Revisió de l'aplicació ijustificació de la subvenciópel beneficiari**|
+|---|
+|Verificar que s'ha executat l'activitat o el projecte subvencionat en la forma i termini<br>exigit|
+|Verificar compliment de la normativa aplicable|
+|Verificar compliment de les obligacions exigidespel beneficiari|
+|Verificarque les despeses s'han aplicat a les finalitatsprevistes|
+|Verificar adequat finançament|
+
+
+Aquesta actuació es realitzarà amb personal extern per contractació externa mitjançant adhesió a la central de compres de l’Associació catalana de municipis (ACM) 
+
+## **V. CONTROL DE LES MESURES CORRECTORES PROPOSADES** 
+
+La intervenció ha d'establir els mecanismes adequats que permetin un seguiment tant de les mesures correctores o, en el seu cas, ajustos comptables proposats en els informes definitius, com de les actuacions adoptades per l'òrgan gestor i recollides en les al·legacions presentades a l'informe provisional. 
+
+En concret al llarg de l'exercici se sotmetran a un seguiment especial les mesures correctores que siguin implementades com a conseqüència dels següents controls financers realitzats durant aquest exercici: 
+
+## **A. Informes resums anuals** 
+
+D'acord amb allò que s'ha fixat en l'article 37 i 38 del Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern en les entitats del sector públic local, s'haurà d'elaborar amb caràcter anual i en ocasió de l'aprovació del compte general, l'informe resum dels resultats del control intern assenyalat en l'article 213 del Text refós de la llei reguladora de les hisendes locals, perquè en prengui coneixement i efectes oportuns, comprensiu dels resultats més significatius de l'execució d'aquest i de les febleses posades de manifest en aquest. 
+
+L'informe resum serà remès al Ple, a través de la Presidenta de la Corporació, i a la intervenció general de l'administració de l'Estat en el curs del primer quadrimestre de cada any i contindrà els resultats més significatius derivats de les de les actuacions de control financer i de funció interventora realitzades en l'exercici anterior. 
+
+## **B. Pla d'Acció** 
+
+En el termini màxim de 3 mesos des de la remissió de l'informe resum al Ple la Presidenta de la Corporació formalitzarà un pla d'acció que determini les mesures a adoptar per esmenar les febleses, deficiències, errors i incompliments. 
+
+El pla d'acció serà remès a l'òrgan interventor de l'entitat local, que valorarà la seva adequació per solucionar les deficiències assenyalades i en el seu cas els resultats obtinguts, i informarà al Ple sobre la situació de la correcció de les febleses posades de manifest en l'exercici del control intern. En la remissió anual a la intervenció general
+
+<!-- pàgina 16 -->
+
+# **Ajuntament de la Bisbal del Penedès** 
+
+de l'administració de l'Estat de l'informe resum dels resultats del control intern s'informarà, així mateix, sobre la correcció de les febleses posades de manifest. 
+
+## **VI. METODOLOGIA DE LES ACTUACIONS DE CONTROL FINANCER** 
+
+## **A. Col·laboració en les actuacions de control** 
+
+L'execució del Pla anual es durà a terme pel personal de la intervenció d'aquesta entitat, amb la col·laboració mitjançant els oportuns convenis o contractes, d'altres òrgans públics o empreses privades d'auditoria, d'acord amb l'especificat en cadascun dels punts d'actuacions del present Pla. 
+
+Correspon a la interventora de l'entitat (o personi en qui aquest delegui) realitzar la distribució dels controls previstos dels diferents equips d'auditoria i als auditors integrants d'aquest. S'elabora un calendari per a la seva materialització i s'informarà a la interventora en tot moment en els processos en els quals no sigui part. 
+
+L'òrgan interventor comunicarà a l'òrgan gestor l'inici d'aquelles actuacions de control permanent que requereixin la seva col·laboració. 
+
+En l'exercici de les actuacions de control financer, la intervenció, podrà sol·licitar directament de qui correspongui els assessoraments jurídics i tècnics que consideri necessaris, de conformitat amb el que es disposa en la normativa pressupostària i de control. 
+
+D'acord amb el Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern en les entitats del sector públic local, l'òrgan interventor haurà d'habilitar els mitjans necessaris i suficients per comptar amb un model de control eficaç. A aquests efectes i davant l'absència de mitjans tècnics es contempla la contractació externa d’empreses que puguin realitzar la verificació de certs extrems del compliment, sota la coordinació de la intervenció. Per a això, s'haurà de procedir a licitar els contractes pertinents, mitjançant el procediment corresponent i amb l'antelació suficient que permeti el compliment del Pla establert. 
+
+## **VII. CONSIDERACIONS FINALS** 
+
+Aquest Pla estableix la distribució de les actuacions a realitzar entre personal de la mateixa Intervenció i la contractació externa d’empreses d’auditoria i tenint en compte el límit temporal imposat per l’article 37 del RD 424/2017, el qual estableix que els resultats del present Pla hauran d’estar elaborats i lliurats abans del 30 d’abril. Si per qualsevol causa o esdeveniment sobrevingut o imprevist la intervenció no pogués assumir les actuacions a revisar, es podrà ampliar l’objecte del contractació externa o posposar alguna actuació. 
+
+D’aquest Pla se’n dona compte al Ple municipal per al seu coneixement, segons l’article 31.3 del RD 424/2017
+

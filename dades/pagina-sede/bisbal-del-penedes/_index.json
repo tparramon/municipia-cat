@@ -1308,21 +1308,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 237,
+  "total": 284,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 237,
-  "documents_text": 230,
+  "documents": 284,
+  "documents_text": 277,
   "sense_text": 1,
   "errors": 4,
-  "paraules": 1124521,
+  "paraules": 1381931,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2348
+  "pagines_pdf": 3004
  },
  "documents": [
   {
@@ -5958,9 +5958,1246 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9bf628.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9830db",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43028",
+   "titol": "Presa de coneixement al Ple dels Decrets d’Alcaldia de 11_03_2026 a 08_06_2026",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/d6da0f1b-5384-43f7-9908-1903fe45ce32",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/155a7723-a1df-4df4-904f-b244e0bf3ece/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 12071,
+   "pagines": 25,
+   "extraccio": "text-natiu",
+   "sha256": "fa0218a20cb833a3ccc9305f0105dd132727922679bd7dcc78b7e1940d7b46c8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9830db.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39f83b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Ordenança fiscal núm. 1 reguladora de l&#039;Impost sobre béns immobles",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/5e1c2946-f9d2-43e0-b73b-495ae68b39f6",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/46396466-9860-4158-ba1e-d099e5ada390/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5880,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "64af733e0fe07d40526d30fefcede61ff2fc27c9b6fd856d2e6cf19a53f11894",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39f83b.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 1 reguladora de l'Impost sobre béns immobles"
+   }
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d7b376",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43028",
+   "titol": "Presa de coneixement al Ple dels Decrets d’Alcaldia de 10_06_2026 a 14_09_2026",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/a0ad5a41-4ce1-4590-b494-a59db7523897",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/155a7723-a1df-4df4-904f-b244e0bf3ece/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 12092,
+   "pagines": 24,
+   "extraccio": "text-natiu",
+   "sha256": "0f81fdfa1cb5f914f52a71df1ea09784cb6491b6462ea4b422a7593b86467f8f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d7b376.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d88c2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Ordenança fiscal núm. 2 reguladora de l&#039;Impost sobre vehicles de tracció mecànica",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/92caedd6-dfe1-44a2-80bb-ecb35e242bdb",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/46396466-9860-4158-ba1e-d099e5ada390/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3361,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "4503047e7346a026d0aa75513d7b85461fb1bf1b413ba3ba6f5685b7d05d5ce2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d88c2.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 2 reguladora de l'Impost sobre vehicles de tracció mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f7001",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Ordenança fiscal núm. 3 reguladora de l&#039;Impost sobre activitats econòmiques",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/2b15ab05-f3e8-4a69-9c83-e9f64eab2bfc",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/46396466-9860-4158-ba1e-d099e5ada390/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4605,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "b3351f2feb99ae1defc5cf8bcbb95288590b2dab248a6c1905da3d92e90d2d4b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f7001.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "3"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 3 reguladora de l'Impost sobre activitats econòmiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2329a1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Ordenança fiscal núm. 4 reguladora de l&#039;Impost de construccions, instal·lacions i obres",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/24a88002-d918-45ad-9ecb-6e2be49d6f0e",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/46396466-9860-4158-ba1e-d099e5ada390/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4254,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "95d44266b9e4ee820e20b0d375b0faba07fab679b99be8ff92aa48cecd480fff",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2329a1.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 4 reguladora de l'Impost de construccions, instal·lacions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0022fe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Ordenança fiscal núm. 7 reguladora de la taxa d&#039;expedició de documents",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/c6115ddb-6801-4f2b-8ba4-0093cde6f646",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/46396466-9860-4158-ba1e-d099e5ada390/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1047,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "846d11d7a50d700c94e7252603a67303fd3a3baa1aea56a0f35219cffdf58a80",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0022fe.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 7 reguladora de la taxa d'expedició de documents"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--638cfc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Ordenanca fiscal núm. 9 Taxa per tramitació i l&#039;atorgament de la llicència ambiental",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/9f141e52-ad21-491f-aaab-f8b712af869d",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/46396466-9860-4158-ba1e-d099e5ada390/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 950,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0fe8842f3661522458e40b655b4bddffb219f5c5d939f143ce8ec797476a2ffc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--638cfc.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
+    "detall": "Ordenanca fiscal núm. 9 Taxa per tramitació i l'atorgament de la llicència ambiental"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--33599b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Ordenança fiscal núm. 5 impost sobre l increment de valor dels terrenys de naturalesa urbana",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/bd8d92ed-6b21-4439-abf6-52c0f7da6140",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/46396466-9860-4158-ba1e-d099e5ada390/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5906,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "5462cc02456ce05539983bd294298c2b568190a5bbd3e3fca9e9883bc743a49f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--33599b.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 5 impost sobre l increment de valor dels terrenys de naturalesa urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29cfce",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Ordenança fiscal núm. 16 reguladora de la taxa del servei de transport col lectiu de viatgers",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/849ec03f-8fd3-426b-8ad6-039719811319",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/46396466-9860-4158-ba1e-d099e5ada390/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 754,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8c511b5b2b3e026bd051ad94e37c0377917987edb49872aed4af3dde8e49fdfb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29cfce.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "16"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 16 reguladora de la taxa del servei de transport col lectiu de viatgers"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--537e32",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Ordenança fiscal num. 13 14 15 Ocupacio del sol vol subsol de la via publica",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/1ffee904-69e0-4c92-8148-29cd7cae59bd",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/46396466-9860-4158-ba1e-d099e5ada390/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1695,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4c8facdb52faec554435565ed01396444b780aa507b99a01fc37d5c093a64e9a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--537e32.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "13"
+     ]
+    },
+    "detall": "Ordenança fiscal num. 13 14 15 Ocupacio del sol vol subsol de la via publica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--daf973",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Ordenanca fiscal núm.17 reguladora del preu public del servei de la piscina municipal",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/9019b9d4-22bf-4438-a9b8-ebf890d1e4e1",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/46396466-9860-4158-ba1e-d099e5ada390/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 735,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "965e2f56e882b477dfa9dc1569a09a63f04685690140c84da5c250ce3492ce82",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--daf973.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Ordenanca fiscal núm.17 reguladora del preu public del servei de la piscina municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b52caa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Ordenanca fiscal núm.18 reguladora de la taxa per la prestacio del servei de llar d infants",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/247e2d18-e662-416c-a6ec-ae71cbaf409e",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/46396466-9860-4158-ba1e-d099e5ada390/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1393,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "5377b995d42995fd89e661ec07dd87bdbf8fb176b20ee09a7224024d88bf3690",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b52caa.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "18"
+     ]
+    },
+    "detall": "Ordenanca fiscal núm.18 reguladora de la taxa per la prestacio del servei de llar d infants"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--65dcbc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Ordenanca fiscal núm.19 reguladora de la taxa per la retirada de vehicles abandonats o estacionats a la via publica",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/e14ea21a-85ed-44e7-b266-85f26160fa64",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/46396466-9860-4158-ba1e-d099e5ada390/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1884,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "92c44750716a7e168eb203fe611fb7632895539290011b0f565d349346fc0355",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--65dcbc.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "19"
+     ]
+    },
+    "detall": "Ordenanca fiscal núm.19 reguladora de la taxa per la retirada de vehicles abandonats o estacionats a la via publica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--34de9a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Ordenanca fiscal núm.20 reguladora del preu public de l escola de musica",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/290e31f7-318c-4894-9c7a-e8ecd937e043",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/46396466-9860-4158-ba1e-d099e5ada390/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1135,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "62f7f100740ea4187d47fa1964694a0d48974b36bae96214f4bb18d55e95203a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--34de9a.md",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Ordenanca fiscal núm.20 reguladora del preu public de l escola de musica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--74c666",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Modificació de l’ordenança fiscal Núm. 12, reguladora de la taxa de recollida de residus domèstics i comercials per a l&#039;any 2026",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/d34aff85-c8e3-47de-b65a-c0db0d410f36",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/e7890ab0-5ea4-4680-8813-d04f40045b83/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 816,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1d47c45c3ba8110a8eeb5ebebfd4a0006d7b7ea3064e483f75f46a6df193b101",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--74c666.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Modificació de l’ordenança fiscal Núm. 12, reguladora de la taxa de recollida de residus domèstics i comercials per a l'any 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bcd1de",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Ordenança fiscal núm. 23 reguladora de la taxa per l&#039;atorgament de llicències urbanístiques",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/173ccb7c-2ef9-4e98-bd25-1459d9787411",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/46396466-9860-4158-ba1e-d099e5ada390/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3816,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "5dc680563136785217d171ed86b8c3c2df1857f5ebbfe733d1bc7c257031e919",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bcd1de.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "23"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 23 reguladora de la taxa per l'atorgament de llicències urbanístiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--16b5c7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "20251230_ Anunci BOPT aprovació definitiva modificació de l&#039;ordenança fiscal núm.12. Taxa recollida de residus domèstics i comercials",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/16559e22-6eaf-4282-8094-7d32023fb19a",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/e7890ab0-5ea4-4680-8813-d04f40045b83/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4959,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "2ceb1d56b532e2b075c068a6d40e8668b875bc72ef099a0dbda7ce3c0441fb60",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--16b5c7.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "20251230_ Anunci BOPT aprovació definitiva modificació de l'ordenança fiscal núm.12. Taxa recollida de residus domèstics i comercials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--323596",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Informe proposta del servei",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/892dd3ac-9279-4b3d-b419-4ceb0a98e429",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/41918612-3c48-4f29-9b77-61de17ec7f8b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 486,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3bd8545a2924b2e81e59d58e4ca96331937a090a02cce99362b0525d0f00c837",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--323596.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "detall": "Informe proposta del servei"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--49df0f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Certificat acord ple 04112025_ aprovació provisional",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/2c5b9dbb-4a67-4139-8d16-589966e95f06",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/e7890ab0-5ea4-4680-8813-d04f40045b83/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5961,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "a987cb5f680c71f3caf3f401711d89deb34220f196e9820945f4fe077ad89379",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--49df0f.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "fase": "inicial",
+    "detall": "Certificat acord ple 04112025_ aprovació provisional"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7f8a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Informe memoria economica",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/1aed43ca-9b3d-4d30-9d07-2ab40e81c128",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/41918612-3c48-4f29-9b77-61de17ec7f8b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3014,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "1cf3c017c617740a59b5d407376bf01c80797ac1bc002ddac59bdad0499d3d5a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7f8a2.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "detall": "Informe memoria economica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af069c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Text refòs ordenança núm 12 Reguladora de la Taxa recollida de residus domèstics i comercials . Modificació",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/e2bae9ae-d473-46fa-b7d9-6ccec0b9d50b",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/41918612-3c48-4f29-9b77-61de17ec7f8b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6286,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "07804cfb4b5b168ac792e1732b7656c5029abda4733245a97341088b8b42b5c6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af069c.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Text refòs ordenança núm 12 Reguladora de la Taxa recollida de residus domèstics i comercials . Modificació"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--70c4a0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "Text refòs ordenança núm 12 Reguladora de la Taxa recollida de residus domèstics i comercials - Proposta del text que es sotmet a l’aprovació provisional del Ple",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/fa83959c-7c97-40a3-9d4e-162c182bc1eb",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/41918612-3c48-4f29-9b77-61de17ec7f8b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6037,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "51c3c9f3a6f2101320f61d8ae5357b49d84ab7f510e546d5ffac06e0fff87a92",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--70c4a0.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "fase": "inicial"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bae70a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "LLIBRE INFORMES 2026-0218 [Informe secretaria_modificacio taxa residus_expedient 2019_2026]",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/e89511de-baa2-4b9a-b7da-d0e6e41efa2f",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/41918612-3c48-4f29-9b77-61de17ec7f8b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2360,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "2e66a172af992db97e5eaf8cfcb3ebf740a19ae9afe6722ab3f29415c2fbdb39",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bae70a.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "LLIBRE INFORMES 2026-0218 [Informe secretaria_modificacio taxa residus_expedient 2019_2026]"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--022dc1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "20261104_BOPT CVE 2026-10301 - Modificació de l&#039;Ordenança fiscal reguladora de la taxa del servei de recollida de residus domèstics i comercials, exercici 2027. Aprovació provisional.",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/ccf4d665-9e57-44f9-9d0c-9c1fd24e30bb",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/41918612-3c48-4f29-9b77-61de17ec7f8b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 601,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "96973d2e6ed537b1c561908f5d184e239b66d3bd0eb57070c771b4fc206d3e95",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--022dc1.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--53aa08",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43028",
+   "titol": "20261216 - ANUNCI BOPT_CVE 2026-11612 - Aprovació inicial DUPROCIM",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/11a28f73-9d64-4b2f-829c-89557fdac981",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/da6c4324-5d15-4404-82bd-fa1ad4b3b2b3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 503,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "862e35b0ffac97342ecde600bc97477236d8c472502276c9c987cd30f50ec224",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--53aa08.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2230f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43028",
+   "titol": "INFORME D INTERVENCIO 2026-0370 [Informe de control permanent previ]",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/bb299914-649e-4b82-a83b-445418229381",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/41918612-3c48-4f29-9b77-61de17ec7f8b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1415,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0b42ed490876bb18a5a21b9097eef72dc3843329e939b237d5e326ecc9feaf9e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2230f.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2026,
+    "detall": "INFORME D INTERVENCIO 2026-0370 [Informe de control permanent previ]"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--23a3f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43028",
+   "titol": "Duprocim Bisbal del Penedes V4_publica_sig",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/393d24c9-cc34-43fa-bba9-007392481f70",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/da6c4324-5d15-4404-82bd-fa1ad4b3b2b3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 35741,
+   "pagines": 136,
+   "extraccio": "text-natiu",
+   "sha256": "866aed93828f33b6e178a0d8d4e4b1efdc0952e0d98ca32206248e9cef3833e1",
+   "format": "pdf",
+   "avisos": "Document gran (136 pàgines, plànols o imatges): 8 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--23a3f3.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--9833f8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Pla anual 2021",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/8285149b-67ad-4500-95cc-531e92c8523c",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/18c6c992-dab2-417c-b126-d13ee805864c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5995,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "358bf618a07d783d715b3532306d5b3dfcf42277cc5ee735f2ded18236877a16",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--9833f8.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--cfb3ea",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Pla anual 2022",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/e41eaaf0-08ab-4575-b452-ead06c3521eb",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/18c6c992-dab2-417c-b126-d13ee805864c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6814,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "06b0c8c3cab2bf4d7f29cea7f50d68343cdfb2dbc2d7dc2b5cb7606ccfc81868",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--cfb3ea.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--e137b2",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Pla anual de control intern 2023",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/1711a59b-a173-469b-9de7-732cd8b70a7e",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/18c6c992-dab2-417c-b126-d13ee805864c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6973,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "000afaf1c010791758b00d382678f7b29455cd3837335c53d873b3e316e696dc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e137b2.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--cfecd6",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Pla anual de control intern 2024",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/3c9b0c11-47ba-47c7-a131-5694f604f1a6",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/18c6c992-dab2-417c-b126-d13ee805864c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7143,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "f8598fc76719eeb9a78faa901dd1d4c4f355f7ecd9cc5299531ce0c1dc35b914",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--cfecd6.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--3c6ca4",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Pla anual de control financer 2025",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/bdb689d5-59af-43df-935d-d9a3f3c5dcf6",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/18c6c992-dab2-417c-b126-d13ee805864c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7164,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "2ebe90a96c4a9aa597940049766ff47f338cb315f3e1e1d8d01efcc33b7622e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3c6ca4.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--69bee8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Pla de control financer 2026",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/5b1954e3-cf78-4289-9bae-92ae84c2104c",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/18c6c992-dab2-417c-b126-d13ee805864c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8033,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "357ca2ae24c56dd36c1969851ff3ee8e37b47aebc17b3ce2271816e12ecbf038",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--69bee8.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--db6549",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Informe resum anual sobre el control intern 2019",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/4c488843-5a89-4dab-a4c7-e5eafd66eaf8",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/f47f2736-ab54-4b4b-95a3-2a3aac694604/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5655,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "b430b802b709ac6dd768a5d002c8bb8d9686e7c43db079f13332622951531954",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--db6549.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--6c24ab",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Informe resum anual sobre el control intern 2020",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/a815067a-fa5e-4570-b13e-d2c4cd693fd4",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/f47f2736-ab54-4b4b-95a3-2a3aac694604/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9779,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "0cdb0c681042cc2768ce8a926955b0753ea474cb54c562d9bc427993c16ce574",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6c24ab.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--3a3b2e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "informe resum de control intern exercici 2022",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/728b7c65-2abf-4aa3-acb2-865f63f1fc16",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/f47f2736-ab54-4b4b-95a3-2a3aac694604/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 13078,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "ec83cd8e7906ee355af3cb2c0eda8c02287f4437ef023fdd328da06fb31b9829",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3a3b2e.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--939f8d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Informe resum pla anual 2021",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/ebb06304-98e3-473f-81a3-9aef434c73cc",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/f47f2736-ab54-4b4b-95a3-2a3aac694604/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 12678,
+   "pagines": 27,
+   "extraccio": "mixt",
+   "sha256": "c97914c949210e29672b7d2284c9aac65b297f20b8612203e9b853f9e1799c62",
+   "format": "pdf",
+   "avisos": "2 de 27 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--939f8d.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--010b7b",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "INFORME D INTERVENCIO 2024-0087.Informe resum control intern exercici 2023.",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/46420aa4-5c3d-4c07-8230-b38f0e4ab4d4",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/f47f2736-ab54-4b4b-95a3-2a3aac694604/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9093,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "55a64bcc2cabba5d11f3bde54216971f040c6ab172cd7da8f01b49bcdaa32d76",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--010b7b.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--04a9a9",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Informe resum control intern exercici 2024",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/c84b034c-4ab9-492a-9b44-04d6eb6c3b7d",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/f47f2736-ab54-4b4b-95a3-2a3aac694604/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8528,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "bddd9a3811759fbe5ee03d267df44991cf8ce209bacf707da7779d61646c4166",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--04a9a9.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--1b8eab",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Pla d&#039;acció 2020",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/daf34ffb-276b-430d-83b3-1387edb6a26c",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/3260f7a0-2e77-49b1-a918-ff1db0d3a7ae/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3233,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "9ebae2d459b56a9168116c092207d4aa33faaa8de7788475eb31ab5d8cebba2d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1b8eab.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--f252c3",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Pla d&#039;acció basat en l&#039;informe resum del control intern de l&#039;exercici 2021",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/41867594-8dff-41c5-b40d-43e985f3d056",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/3260f7a0-2e77-49b1-a918-ff1db0d3a7ae/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3268,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "34134b032cfca8b05e2bbcef90b52138f0421a4289a66c2f084807788cebb36d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f252c3.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--bdf5aa",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Certificat presa de coneixement - informe resum control intern exercici 2025",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/340de826-5f5f-4f7b-bf85-a111a2d48aa3",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/f47f2736-ab54-4b4b-95a3-2a3aac694604/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9829,
+   "pagines": 24,
+   "extraccio": "text-natiu",
+   "sha256": "fea25709084c6ee305d98545b89c645404913cea086aaf7e34ca5a2d5c1f04d8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--bdf5aa.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--e2e0e7",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Pla d&#039;acció bassat amb l&#039;infomre resum de control intern exercici 2022",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/9ff42e85-7f70-4681-8103-c7dbba29940c",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/3260f7a0-2e77-49b1-a918-ff1db0d3a7ae/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3328,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "6193ba6dcdd18e531fcebeca34fc56e77865b2dc8aa72f0d4547fd799f185bdf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e2e0e7.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--c2275d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Pla d&#039;acció basat amb l&#039;informe resum 2023",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/867ae82d-ff11-4100-b1c4-75e17c4677a5",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/3260f7a0-2e77-49b1-a918-ff1db0d3a7ae/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2300,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "4d657fadb6f54bdb8d50b8ddbc254677e4af6cacef18cfdc1d0c573e379dc5b1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c2275d.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--200379",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Pla acció basat en informe resum 2024",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/ac98c6f5-58bf-4f55-a564-8b07802b57b1",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/3260f7a0-2e77-49b1-a918-ff1db0d3a7ae/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2290,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "319dd8f4f18c507a30a891f234d5656d5d7ab78a43828e3bebc722ed193b1d9b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--200379.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--1328ef",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43028",
+   "titol": "Certificat presa de coneixement - informe Pla acció basat en informe resum 2025",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/5a8d2207-30e5-4de4-8391-ba40ac90b8de",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/3260f7a0-2e77-49b1-a918-ff1db0d3a7ae/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2472,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "e11b0dfefdb4aba4411b548c877a1c7fcfedc5c1341f52bc1e58ff5b8817232a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1328ef.md"
   }
  ],
- "pendents": 2569,
+ "pendents": 2522,
  "avisos": [
   "bisbal-del-penedes: 2521 dels 2581 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
