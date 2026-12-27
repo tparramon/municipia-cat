@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/figaro-montmany/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "amb_text": 3,
@@ -22,17 +22,19 @@
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 66,
-  "ocr": 0
+  "pagines": 48,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "CV-2023-40c58c",
+   "id": "CV-2023-d851ab",
    "titol": "Ajuntament de Figaró-Montmany, empleats públics",
    "data": "2023-05-25",
-   "url": "https://cido.diba.cat/convenis_collectius/15487057",
+   "url": "http://bop.diba.cat/anunci/3450655",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3450655",
-   "fitxer": "documents/CV-2023-40c58c.md",
+   "fitxer": "documents/CV-2023-d851ab.md",
    "pagines": 27,
    "paraules": 17247,
    "sha256": "d8f4b2285f1d200a",
@@ -43,15 +45,34 @@
    "finestra": null,
    "pagines_text": 27,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/convenis_collectius/15487057"
   },
   {
-   "id": "CV-2020-cc1f70",
+   "id": "CV-2020-d9404d",
    "titol": "Ajuntament de Figaró-Montmany, personal laboral",
    "data": "2020-03-16",
-   "url": "https://cido.diba.cat/convenis_collectius/16911",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/062011002790.pdf&812b90706ccd7530e219d6c935b9004c79d9b6ba3d6115a92975f76895f7290d",
-   "fitxer": "documents/CV-2020-cc1f70.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&03/022020003861.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&03/022020003861.pdf&1",
+   "fitxer": "documents/CV-2020-d9404d.md",
+   "pagines": 1,
+   "paraules": 277,
+   "sha256": "145d076281a32835",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/16911"
+  },
+  {
+   "id": "CV-2011-c62d3c",
+   "titol": "Ajuntament de Figaró-Montmany, personal laboral — Acord o pacte — 01/01/2011 - 31/12/2013 (BOPB 0)",
+   "data": "2011-09-16",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/062011002790.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/062011002790.pdf",
+   "fitxer": "documents/CV-2011-c62d3c.md",
    "pagines": 20,
    "paraules": 11286,
    "sha256": "e26b57b316a2219f",
@@ -62,26 +83,7 @@
    "finestra": null,
    "pagines_text": 20,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CV-2020-aa9043",
-   "titol": "Ajuntament de Figaró-Montmany, personal funcionari",
-   "data": "2020-03-16",
-   "url": "https://cido.diba.cat/convenis_collectius/16920",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/062011002829.pdf&4702e8b77882ec61c483d34a4d47d06cee8e20c2d7cf93eb193ab3127a11e511",
-   "fitxer": "documents/CV-2020-aa9043.md",
-   "pagines": 19,
-   "paraules": 11163,
-   "sha256": "aa7d1f289e70bebb",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 19,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/convenis_collectius/16911"
   }
  ]
 }

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/cercs/govern-obert-i-transparencia/informacio-ins
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 184
+paraules: 214
 extraccio: "html"
 motor: "6"
 ---
@@ -28,3 +28,7 @@ L'Ajuntament de Cercs està en procés d'elaboració d'un "Codi de conducta dels
 - L’ajustament de la gestió i l’aplicació dels recursos públics a la legalitat pressupostària i a les finalitats per a les quals s’han concebut.
 
 - El retiment de comptes i la responsabilitat per les actuacions pròpies i dels òrgans que dirigeixen.
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi de conducta de l'Ajuntament | 2022-12-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14401314) |  |

@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43119"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/puigpelat/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-14"
+data: "2026-12-27"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 227
+paraules: 556
 extraccio: "html"
 motor: "6"
 ---
@@ -27,3 +27,26 @@ motor: "6"
 | 03 Reglament de funcionament del registre electrònic de l'Ajuntament de Puigpelat | 13-07-2013 | [https://www.seu-e.cat/documents/29030/4980916/03+RM+sobre+el+funcionament+del+registre+electr%C3%B2nic.pdf/13230630-d97b-4ee6-9fd9-7bbd211cfcf1](https://www.seu-e.cat/documents/29030/4980916/03+RM+sobre+el+funcionament+del+registre+electr%C3%B2nic.pdf/13230630-d97b-4ee6-9fd9-7bbd211cfcf1) |
 | 02 Reglament municipal sobre la creació i funcionament de la seu electrònica de l'Ajuntament de Puigpelat | 24-03-2014 | [https://www.seu-e.cat/documents/29030/4980916/02+RM+sobre+la+creaci%C3%B3+i+el+funcionament+de+la+seu+electr%C3%B2nica+de+l.pdf/0ffa93ed-5291-4c28-94b4-57d73e5c2d4d](https://www.seu-e.cat/documents/29030/4980916/02+RM+sobre+la+creaci%C3%B3+i+el+funcionament+de+la+seu+electr%C3%B2nica+de+l.pdf/0ffa93ed-5291-4c28-94b4-57d73e5c2d4d) |
 | 01 Ordenança municipal reguladora de la creació de fitxers que contenen dades de caràcter personal | 16-06-2015 | [https://www.seu-e.cat/documents/29030/4980916/01+RM+sobre+la+creaci%C3%B3+de+fitxers+que+contenen+dades+de+car%C3%A0cter+personal.pdf/31a31134-1cc5-448c-9db5-18384edaa3ed](https://www.seu-e.cat/documents/29030/4980916/01+RM+sobre+la+creaci%C3%B3+de+fitxers+que+contenen+dades+de+car%C3%A0cter+personal.pdf/31a31134-1cc5-448c-9db5-18384edaa3ed) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Directori de competències corporatives de l'Ajuntament | 2024-09-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18055564) | True |
+| Planejament urbanístic | 2024-07-26T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7326573) | True |
+| Instrument de planificació plurianual | 2023-12-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16497597) | True |
+| Reglament d'utilització de les instal·lacions esportives municipals | 2021-10-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11627497) | True |
+| Ordenança reguladora del servei públic del punt de llibres | 2021-10-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12052751) | True |
+| Mapa de capacitat acústica | 2019-07-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/354756) | True |
+| Ordenança de convivència ciutadana i del bon ús dels espais públics | 2017-07-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6620389) | True |
+| Reglament de la llar d'infants municipal Els Petits | 2017-02-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/2499) | True |
+| Dades de caràcter personal: reglamentació i fitxers | 2015-06-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/369920) | True |
+| Pla de protecció civil | 2014-10-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/375768) | True |
+| Reglament de creació i funcionament de la seu electrònica | 2014-03-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/443223) | True |
+| Reglament de funcionament del Registre electrònic | 2013-07-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/431001) | True |
+| Reglament d'ús del casal municipal | 2012-11-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/414833) | True |
+| Ordenança municipal del servei públic de sanejament d'aigües | 2012-08-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/414281) | True |
+| Ordenança reguladora de l'Administració electrònica | 2011-11-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/392060) | True |
+| Ordenança municipal reguladora de l'aplicació de fems, purins i fangs de depuració | 2007-03-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/226420) | True |
+| Reglament del servei de taxis del municipi | 2007-03-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/232454) | True |
+| Normes reguladores del funcionament del Registre municipal de parelles de fet | 2005-06-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/140095) | True |
+| Pla especial del catàleg de les masies i edificacions en sòl rústic | 2004-07-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/116216) | True |
+| Ordenança especial reguladora de la neteja i tancament de terrenys i solars al municipi | 2004-07-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/108795) | True |

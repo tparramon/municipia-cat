@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17190"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/serinya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 216
+paraules: 262
 extraccio: "html"
 motor: "6"
 ---
@@ -40,3 +40,8 @@ motor: "6"
 - [Descarrega Ordenança fiscal 15 Taxa per la prestació del servei de cementiri municipal](https://seu-e.cat/documents/2084285/12322595/Ordenan%C3%A7a+fiscal+15+Taxa+per+la+prestaci%C3%B3+del+servei+de+cementiri+municipal/29c3ba4d-8cdd-4c69-8d96-698e52140d1e)
 
 - [Descarrega Ordenanca fiscal 16 Establiment i ordenació del preu públic per la prestació del servei de recàrrega de vehicles elèctrics en estacions municipals](https://seu-e.cat/documents/2084285/0/Ordenanca+fiscal+16+Establiment+i+ordenaci%C3%B3+del+preu+p%C3%BAblic+per+la+prestaci%C3%B3+del+servei+de+rec%C3%A0rrega+de+vehicles+el%C3%A8ctrics+en+estacions+municipals/7e0de31c-3842-49c0-abe6-aa2a4225d368)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-02-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20584236) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18332840) | True |

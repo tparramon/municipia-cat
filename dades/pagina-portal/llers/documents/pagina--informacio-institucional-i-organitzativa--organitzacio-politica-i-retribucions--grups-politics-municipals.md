@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/llers/govern-obert-i-transparencia/informacio-ins
 data: "2026-05-20"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 62
+paraules: 122
 extraccio: "html"
 motor: "6"
 ---
@@ -42,3 +42,9 @@ Integrat per:
 4.- Joan Antoja Mas
 
 Portaveu: Eva Ungé Fortiana
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2026-08-26T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15726093) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2022-05-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9086274) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2018-06-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6131633) | False |

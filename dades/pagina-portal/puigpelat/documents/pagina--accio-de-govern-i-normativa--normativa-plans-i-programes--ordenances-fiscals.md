@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43119"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/puigpelat/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 288
+paraules: 334
 extraccio: "html"
 motor: "6"
 ---
@@ -54,3 +54,8 @@ Cliqueu damunt del títol de l'ordenança per descarregar-vos-la.
 [Ordenança fiscal reguladora de la Taxa pel subministrament d'aigua a la urbanització de Ruanes de Puigpelat](https://seu-e.cat/documents/29030/4561498/18+Ordenan%C3%A7a+reguladora+de+la+taxa+pel+subministrament+d%27aigua+a+la+Urbanitzaci%C3%B3+de+Ruanes+de+Puigpelat.pdf/57c076cd-dd15-4c94-a432-fcafe8c1756f)
 
 [Ordenança fiscal reguladora de la taxa per la utilització privativa o aprofitament especial del domini públic local per empreses subministradores o entitats explotadores de serveis de subministrament](https://seu-e.cat/documents/29030/13006014/19+Ordenan%C3%A7a+fiscal+reguladora+de+la+taxa+per+la+utilitzaci%C3%B3+privativa+o+aprofitament+especial+del+domini+p%C3%BAblic+local+per+empreses+de+serveis.pdf/2b41d455-16d0-42dd-80b2-6d53912cc4fc)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-11-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20616028) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-02-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18390921) | True |

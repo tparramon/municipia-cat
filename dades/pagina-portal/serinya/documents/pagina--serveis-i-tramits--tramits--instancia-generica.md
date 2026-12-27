@@ -6,20 +6,18 @@ seccio: "serveis-i-tramits/tramits/instancia-generica"
 municipi: "17190"
 titol: "Instància genèrica"
 url: "https://seu-e.cat/ca/web/serinya/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica"
-data: "2026-02-27"
+data: "2026-12-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 161
+paraules: 150
 extraccio: "html"
 motor: "6"
 ---
-Primer us heu de donar d'alta al telèfon mòbil mitjançant el portal (només en cas de que no disposeu de certificat digital):
-
-[https://idcatmobil.seu.cat](https://idcatmobil.seu.cat)
-
 Per a poder presentar una instància genèrica per mitjans telemàtics us heu de dirigir a:
 
 [https://seu-e.cat/ca/web/serinya/tramits-i-gestions/-/tramits/tramit/14001013](https://seu-e.cat/ca/web/serinya/tramits-i-gestions/-/tramits/tramit/14001013)
+
+Models d'instàncies per a iniciar la tramitació d'expedients amb l'Ajuntament de Serinyà
 
 - [Descarrega Autoritzacio empadronament a tercers](https://seu-e.cat/documents/2084285/0/Autoritzacio+empadronament+a+tercers/674aa45b-fe8a-419f-9cfb-01913121a3c7)
 

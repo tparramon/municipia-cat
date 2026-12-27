@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "08268",
+  "nom": "Cercs",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.cercs.cat",
+  "slug_portal": "cercs"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/cercs/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 4,
+  "amb_text": 3,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "ET-2021-dd7c64",
+   "titol": "Estatuts del Patronato Local de Vivienda de Serchs, S. L.",
+   "data": "2021-01-26",
+   "url": "https://bop.diba.cat/anunci/959111/",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "ET-2020-d8db10",
+   "titol": "Estatuts del Patronato Local de Vivienda de Serchs, S. L. — Anunci de referència (DOGC 8159)",
+   "data": "2020-06-22",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=875894&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=875894&type=01&language=ca_ES",
+   "fitxer": "documents/ET-2020-d8db10.md",
+   "pagines": 1,
+   "paraules": 156,
+   "sha256": "1dfe65b98aebc7f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8174612"
+  },
+  {
+   "id": "ET-2020-046ed7",
+   "titol": "Estatuts del Patronato Local de Vivienda de Serchs, S. L. — Aprovació definitiva de modificació — Article 2 (BOPB 0)",
+   "data": "2020-06-09",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&06/022020007116.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&06/022020007116.pdf&1",
+   "fitxer": "documents/ET-2020-046ed7.md",
+   "pagines": 1,
+   "paraules": 557,
+   "sha256": "c6c60ab904496bc9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8174612"
+  },
+  {
+   "id": "ET-2018-a45179",
+   "titol": "Estatuts del Patronato Local de Vivienda de Serchs, S. L. — Aprovació inicial de modificació — Article 2 (BOPB 0)",
+   "data": "2018-10-18",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018020159.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018020159.pdf&1",
+   "fitxer": "documents/ET-2018-a45179.md",
+   "pagines": 1,
+   "paraules": 540,
+   "sha256": "5890513748c4023a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8174612"
+  }
+ ]
+}

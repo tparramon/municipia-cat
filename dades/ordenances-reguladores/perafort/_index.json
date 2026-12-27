@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/perafort/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 71,
   "amb_text": 69,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 301,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-b08b1d",
@@ -1357,10 +1359,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/302643"
   },
   {
-   "id": "OR-2006-ebf2f2",
+   "id": "OR-2006-aa0b42",
    "titol": "Reglament regulador del Registre municipal de parelles de fet",
    "data": "2006-06-18",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/06/20060618/BOPT_20060618_022_022.pdf&d899e24ef2853f6770654125606bb7bd82a46a8be99b0b475cd159a3e5d2a3fc",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/06/20060618/BOPT_20060618_022_022.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1368,7 +1370,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/06/20060618/BOPT_20060618_022_022.pdf&d899e24ef2853f6770654125606bb7bd82a46a8be99b0b475cd159a3e5d2a3fc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/06/20060618/BOPT_20060618_022_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/06/20060618/BOPT_20060618_022_022.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

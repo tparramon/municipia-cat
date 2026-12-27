@@ -6,14 +6,16 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "43119"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/puigpelat/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
-data: "2026-12-10"
+data: "2026-12-22"
 pagines: 1
-paraules: 4703
+paraules: 4725
 extraccio: "html"
 motor: "6"
 ---
 | Data acord | Tipus | Enllaç acta | Codi acta |
 | --- | --- | --- | --- |
+| 15-12-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/webdav/puigpelat/document_library/JGL%202026-42) | JGL 2026-42 |
+| 09-12-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/29030/0/JGL+2026-41/db9238ac-1229-4461-9f33-4ea24b31e19e) | JGL 2026-41 |
 | 01-12-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/29030/0/JGL+2026-40/ddd331cf-0f48-4a78-b11f-862d56781436) | JGL 2026-40 |
 | 24-11-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/29030/0/JGL+2026-39/7c89521c-dd8d-4e4b-a151-21e4f9ed5e40) | JGL 2026-38 |
 | 17-11-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/29030/0/JGL+38-2026/a58dc024-5de7-4666-ad2d-67c02c3e0deb) | JGL 2026-38 |

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08268"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/cercs/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
-data: "2025-04-03"
+data: "2026-12-17"
 font_ens: "Propi ens"
 pagines: 1
 paraules: 697

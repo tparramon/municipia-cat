@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/puigpelat/govern-obert-i-transparencia/informacio
 data: "2026-07-07"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 1086
+paraules: 1880
 extraccio: "html"
 motor: "6"
 ---
@@ -212,3 +212,50 @@ BASES DEL PROCÉS DE SELECCIÓ, MITJANÇANT CONCURS OPOSICIÓ, TORN LLIURE, PER 
 [02/06/2026 Llista definitiva de persones admeses i excloses](https://seu-e.cat/documents/18174459/0/ANUNCI+PERSONES+ADMESES+DINAMITZADOR-A+SOCIAL+02062026.pdf/e7286f6e-62a0-448f-94b0-57960c3029b1)
 
 [11/06/2026 Resultat del procés selectiu](https://seu-e.cat/documents/29030/0/Anunci+proc%C3%A9s+dinamitzador-a+social+04-06-26/ceff5f2f-a9d9-45d6-ab4b-7030fe82cbe5)
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| Borsa de treball de places de Personal de neteja de dependències municipals i anàlogues | 2026-07-07T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21414327) | 2026-07-07T00:00:00 | 2026-05-14T00:00:00 |
+| Borsa de treball de places de Dinamitzador social | 2026-06-11T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21455896) | 2026-06-11T00:00:00 | 2026-05-21T00:00:00 |
+| Borsa de treball de places d'Educador de la Llar d'infants | 2026-05-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20704696) | 2026-05-06T00:00:00 | 2026-01-02T00:00:00 |
+| Borsa de treball de places de Dinamitzador social | 2026-04-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20936562) | 2026-04-20T00:00:00 | 2026-02-16T00:00:00 |
+| Borsa de treball de places de Peó de brigada | 2026-03-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20704716) | 2026-03-02T00:00:00 | 2026-01-02T00:00:00 |
+| Borsa de treball de places de Personal de neteja | 2026-02-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21062984) | 2026-02-16T00:00:00 | 2026-03-10T00:00:00 |
+| Borsa de treball de places d'Administratiu | 2025-11-12T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19508659) | 2025-11-12T00:00:00 | 2025-08-05T00:00:00 |
+| 1 plaça de Secretari de classe tercera | 2025-07-31T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19726950) | 2025-07-31T00:00:00 | 2025-07-16T00:00:00 |
+| Borsa de treball de places de Taquiller de la piscina municipal | 2025-06-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19430139) | 2025-06-20T00:00:00 | 2025-05-27T00:00:00 |
+| 1 plaça de Secretari d'intervenció | 2025-06-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19377686) | 2025-06-18T00:00:00 | 2025-05-25T00:00:00 |
+| 1 plaça de Peó de brigada | 2025-01-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13407939) | 2025-01-02T00:00:00 | 2023-01-24T00:00:00 |
+| 1 plaça d'Oficial 2a de brigada | 2024-12-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13407935) | 2024-12-05T00:00:00 | 2023-01-24T00:00:00 |
+| 1 plaça de Tècnic de llar d'infants | 2024-11-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13407984) | 2024-11-21T00:00:00 | 2023-01-24T00:00:00 |
+| 1 plaça de Peó de brigada | 2024-11-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13408020) | 2024-11-20T00:00:00 | 2023-01-24T00:00:00 |
+| Borsa de treball de places de Peó de brigada | 2024-10-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17915483) | 2024-10-04T00:00:00 | 2024-08-12T00:00:00 |
+| 1 plaça d'Administratiu | 2024-09-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16559973) | 2024-09-05T00:00:00 | 2024-07-04T00:00:00 |
+| 1 plaça d'Administratiu | 2024-07-24T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13407912) | 2024-07-24T00:00:00 | 2023-01-24T00:00:00 |
+| Borsa de treball de places de Secretari interventor (ampliació) | 2024-03-11T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16559846) | 2024-03-11T00:00:00 | 2024-01-04T00:00:00 |
+| 1 plaça de Tècnic mitjà de gestió | 2024-01-31T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16559963) | 2024-01-31T00:00:00 |  |
+| 1 plaça de Mestre de llar d'infants | 2024-01-31T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16560045) | 2024-01-31T00:00:00 |  |
+| 1 plaça d'Educador de llar d'infants | 2024-01-31T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16560119) | 2024-01-31T00:00:00 |  |
+| 1 plaça de Dinamitzador juvenil | 2024-01-31T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16560135) | 2024-01-31T00:00:00 |  |
+| Borsa de treball de places de Secretari interventor | 2023-12-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16136887) | 2023-12-14T00:00:00 | 2023-11-13T00:00:00 |
+| 1 plaça de Tècnic de llar d'infants | 2023-06-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13407931) | 2023-06-06T00:00:00 | 2023-01-24T00:00:00 |
+| 1 plaça de Conserge | 2023-06-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13407947) | 2023-06-06T00:00:00 | 2023-01-24T00:00:00 |
+| 1 plaça d'Arquitecte | 2023-03-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14363194) | 2023-03-16T00:00:00 | 2023-01-13T00:00:00 |
+| Borsa de treball de places d'Auxiliar administratiu | 2023-02-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13878039) | 2023-02-06T00:00:00 | 2022-10-10T00:00:00 |
+| Borsa de treball de places de Personal de Neteja | 2022-12-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13878028) | 2022-12-05T00:00:00 | 2022-09-14T00:00:00 |
+| 1 plaça de Tècnic mitjà d'administració general | 2022-11-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13780710) | 2022-11-10T00:00:00 | 2022-09-09T00:00:00 |
+| Borsa de treball de places d'Educador de llar d'infants | 2022-08-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12902289) | 2022-08-05T00:00:00 | 2022-02-28T00:00:00 |
+| Borsa de treball de places de Vigilant / taquiller de piscina | 2022-06-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13340304) | 2022-06-10T00:00:00 | 2022-05-30T00:00:00 |
+| 1 plaça de Tècnic mitjà d'administració general | 2022-05-26T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12836442) | 2022-05-26T00:00:00 | 2022-03-09T00:00:00 |
+| 1 plaça de Secretari interventor | 2022-05-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12867530) | 2022-05-05T00:00:00 | 2022-03-15T00:00:00 |
+| 1 plaça de Tècnic especialista de serveis municipals | 2022-05-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12867614) | 2022-05-05T00:00:00 | 2022-03-15T00:00:00 |
+| Borsa de treball de places de Peó de la brigada | 2022-03-28T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12696021) | 2022-03-28T00:00:00 | 2022-01-25T00:00:00 |
+| 1 plaça de Tècnic auxiliar dinamitzador juvenil | 2021-07-26T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/11690546) | 2021-07-26T00:00:00 | 2021-06-15T00:00:00 |
+| Borsa de treball de places d'Agutzil/vigilant | 2019-02-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7875004) | 2019-02-15T00:00:00 | 2018-07-16T00:00:00 |
+| Borsa de treball de places d'Administratiu | 2019-01-31T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7875007) | 2019-01-31T00:00:00 | 2018-07-16T00:00:00 |
+| Borsa de treball de places de Tècnic mitjà d'administració general | 2018-06-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7875011) | 2018-06-18T00:00:00 | 2018-07-16T00:00:00 |
+| Borsa de treball de places de Mestre de la llar d'infants | 2017-12-07T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7426223) | 2017-12-07T00:00:00 | 2017-12-27T00:00:00 |
+| Borsa de treball de places d'Educador de llar d'infants | 2017-02-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6833941) | 2017-02-09T00:00:00 | 2017-03-02T00:00:00 |
+| Borsa de treball de places d'Auxiliar de llar d'infants | 2017-02-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6833961) | 2017-02-09T00:00:00 | 2017-03-02T00:00:00 |
+| Borsa de treball de places de Peó de la brigada municipal | 2016-11-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6665275) | 2016-11-14T00:00:00 | 2016-12-05T00:00:00 |
+| Borsa de treball de places de Peó de la brigada municipal | 2016-09-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6517141) | 2016-09-16T00:00:00 | 2016-09-15T00:00:00 |

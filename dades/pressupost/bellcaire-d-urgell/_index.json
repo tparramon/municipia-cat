@@ -4,7 +4,7 @@
   "nom": "Bellcaire d'Urgell",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://bellcairedurgell.cat",
+  "web": "https://www.bellcairedurgell.cat",
   "slug_portal": "bellcairedurgell"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/bellcairedurgell/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 160,
   "amb_text": 160,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 193,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-75fdab",
@@ -673,15 +675,15 @@
    "fitxa": "https://cido.diba.cat/normativa_local/15212819"
   },
   {
-   "id": "PR-2023-9a48fe",
-   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 3/22 (BOPL 172)",
+   "id": "PR-2023-882e3b",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Informació pública del compte general (BOPL 172)",
    "data": "2023-09-04",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/172/202317207484.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/172/202317207484.pdf",
-   "fitxer": "documents/PR-2023-9a48fe.md",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/172/202317207485.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/172/202317207485.pdf",
+   "fitxer": "documents/PR-2023-882e3b.md",
    "pagines": 1,
-   "paraules": 443,
-   "sha256": "9025f975fcfc4ebc",
+   "paraules": 207,
+   "sha256": "1ab1d9b86fa33a4a",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
@@ -692,15 +694,15 @@
    "fitxa": "https://cido.diba.cat/normativa_local/13171898"
   },
   {
-   "id": "PR-2023-b8ec79",
+   "id": "PR-2023-608fb9",
    "titol": "Pressupost i plantilla per a l'any 2022",
    "data": "2023-09-04",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/172/202317207485.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/172/202317207485.pdf",
-   "fitxer": "documents/PR-2023-b8ec79.md",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/172/202317207484.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/172/202317207484.pdf",
+   "fitxer": "documents/PR-2023-608fb9.md",
    "pagines": 1,
-   "paraules": 207,
-   "sha256": "1ab1d9b86fa33a4a",
+   "paraules": 443,
+   "sha256": "9025f975fcfc4ebc",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
