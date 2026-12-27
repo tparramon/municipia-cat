@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/santperederiudebitlles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-26",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 180,
-  "amb_text": 49,
-  "sense_document": 5,
+  "amb_text": 86,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
-  "errors": 123,
-  "pagines": 196,
+  "errors": 91,
+  "pagines": 290,
   "ocr": 0,
   "pendents": 0
  },
@@ -40,12 +40,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-50531b",
@@ -59,12 +60,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-cecaa7",
@@ -78,12 +80,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-3d98d8",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22035193"
+   "fitxa": "https://cido.diba.cat/oposicions/22035193",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-7af12d",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22035193"
+   "fitxa": "https://cido.diba.cat/oposicions/22035193",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-825d24",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 20,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22035193"
+   "fitxa": "https://cido.diba.cat/oposicions/22035193",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-cc1f72",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19435159"
+   "fitxa": "https://cido.diba.cat/oposicions/19435159",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-39492f",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15281471"
+   "fitxa": "https://cido.diba.cat/oposicions/15281471",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-313442",
@@ -192,12 +200,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-1a92d2",
@@ -211,12 +220,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-0b0961",
@@ -230,12 +240,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-4f2c54",
@@ -249,12 +260,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-ecde31",
@@ -268,12 +280,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-f5dd13",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19435159"
+   "fitxa": "https://cido.diba.cat/oposicions/19435159",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-a47c6d",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15110764"
+   "fitxa": "https://cido.diba.cat/oposicions/15110764",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-17436c",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15110764"
+   "fitxa": "https://cido.diba.cat/oposicions/15110764",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-84919c",
@@ -344,12 +360,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-3f257e",
@@ -363,12 +380,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-d2fd96",
@@ -382,12 +400,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-5d3307",
@@ -406,7 +425,8 @@
    "finestra": null,
    "pagines_text": 16,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19435159"
+   "fitxa": "https://cido.diba.cat/oposicions/19435159",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-a2e4bf",
@@ -425,7 +445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19880282"
+   "fitxa": "https://cido.diba.cat/oposicions/19880282",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-31837c",
@@ -439,12 +460,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-0daf74",
@@ -463,26 +485,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15281471"
+   "fitxa": "https://cido.diba.cat/oposicions/15281471",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-168ef2",
    "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "data": "2025-05-22",
    "url": "http://bop.diba.cat/anunci/3770627",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3770627",
+   "fitxer": "documents/RP-2025-168ef2.md",
+   "pagines": 15,
+   "paraules": 7807,
+   "sha256": "671f2558e65d975d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 15,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/15281471",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-42f55a",
@@ -501,45 +525,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19435159"
+   "fitxa": "https://cido.diba.cat/oposicions/19435159",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-a3ed1c",
    "titol": "1 plaça de Tècnic mitjà de gestió de Serveis interns — Oferta pública (BOPB 0)",
    "data": "2025-05-14",
    "url": "http://bop.diba.cat/anunci/3766117",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3766117",
+   "fitxer": "documents/RP-2025-a3ed1c.md",
+   "pagines": 1,
+   "paraules": 272,
+   "sha256": "6d181291767bf3c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/19435159",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-df658d",
    "titol": "1 plaça d'Auxiliar Tècnic Cultura",
    "data": "2025-05-14",
    "url": "http://bop.diba.cat/anunci/3766116",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3766116",
+   "fitxer": "documents/RP-2025-df658d.md",
+   "pagines": 1,
+   "paraules": 235,
+   "sha256": "9059ec4ec587cb2c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509198",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-b38f22",
@@ -553,12 +580,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-881603",
@@ -572,12 +600,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-0a790b",
@@ -591,12 +620,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-c6f4d1",
@@ -610,354 +640,373 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "RP-2024-6d0430",
-   "titol": "4 places de Netejador d'edificis — Resolució de la convocatòria — Nomenament (BOPB 0)",
-   "data": "2024-11-07",
-   "url": "http://bop.diba.cat/anunci/3691803",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-4e8ccb",
    "titol": "4 places de Netejador d'edificis — Resolució de la convocatòria — Nomenament (BOPB 0)",
    "data": "2024-11-07",
    "url": "http://bop.diba.cat/anunci/3691806",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691806",
+   "fitxer": "documents/RP-2024-4e8ccb.md",
+   "pagines": 1,
+   "paraules": 222,
+   "sha256": "781dec4f8c388dde",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509261",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2024-6d0430",
+   "titol": "4 places de Netejador d'edificis — Resolució de la convocatòria — Nomenament (BOPB 0)",
+   "data": "2024-11-07",
+   "url": "http://bop.diba.cat/anunci/3691803",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691803",
+   "fitxer": "documents/RP-2024-6d0430.md",
+   "pagines": 1,
+   "paraules": 221,
+   "sha256": "d774f2b1e9f9d909",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13509261",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-436991",
    "titol": "4 places de Netejador d'edificis — Resolució de la convocatòria — Nomenament (BOPB 0)",
    "data": "2024-11-07",
    "url": "http://bop.diba.cat/anunci/3691791",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691791",
+   "fitxer": "documents/RP-2024-436991.md",
+   "pagines": 1,
+   "paraules": 221,
+   "sha256": "f282eb49c43780a8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509261",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-ff2c86",
    "titol": "4 places de Netejador d'edificis",
    "data": "2024-11-07",
    "url": "http://bop.diba.cat/anunci/3691789",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691789",
+   "fitxer": "documents/RP-2024-ff2c86.md",
+   "pagines": 1,
+   "paraules": 222,
+   "sha256": "a4939dfa7516c4c2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509261",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-89f19b",
    "titol": "4 places de Netejador d'edificis — Resolució de la convocatòria (BOPB 0)",
    "data": "2024-10-09",
    "url": "http://bop.diba.cat/anunci/3679992",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3679992",
+   "fitxer": "documents/RP-2024-89f19b.md",
+   "pagines": 1,
+   "paraules": 409,
+   "sha256": "628d811862307888",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "RP-2024-45eab5",
-   "titol": "3 places d'Educador Llar d'infants — Resolució de la convocatòria — Nomenament (BOPB 0)",
-   "data": "2024-10-09",
-   "url": "http://bop.diba.cat/anunci/3679987",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509261",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-5ac88e",
    "titol": "3 places d'Educador Llar d'infants — Resolució de la convocatòria — Nomenament (BOPB 0)",
    "data": "2024-10-09",
    "url": "http://bop.diba.cat/anunci/3679986",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3679986",
+   "fitxer": "documents/RP-2024-5ac88e.md",
+   "pagines": 1,
+   "paraules": 232,
+   "sha256": "0d2c3f1b860ea8ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509183",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2024-45eab5",
+   "titol": "3 places d'Educador Llar d'infants — Resolució de la convocatòria — Nomenament (BOPB 0)",
+   "data": "2024-10-09",
+   "url": "http://bop.diba.cat/anunci/3679987",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3679987",
+   "fitxer": "documents/RP-2024-45eab5.md",
+   "pagines": 1,
+   "paraules": 232,
+   "sha256": "3317716581da149d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13509183",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-444565",
    "titol": "3 places d'Educador Llar d'infants",
    "data": "2024-10-09",
    "url": "http://bop.diba.cat/anunci/3679988",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3679988",
+   "fitxer": "documents/RP-2024-444565.md",
+   "pagines": 1,
+   "paraules": 232,
+   "sha256": "0dc6ae496254602f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509183",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-9933cf",
    "titol": "3 places d'Auxiliar Administratiu — Resolució de la convocatòria — Nomenament (BOPB 0)",
    "data": "2024-10-09",
    "url": "http://bop.diba.cat/anunci/3679984",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3679984",
+   "fitxer": "documents/RP-2024-9933cf.md",
+   "pagines": 1,
+   "paraules": 235,
+   "sha256": "8ed812747d8ee38d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509102",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-53238c",
    "titol": "3 places d'Auxiliar Administratiu — Resolució de la convocatòria (BOPB 0)",
    "data": "2024-10-09",
    "url": "http://bop.diba.cat/anunci/3679969",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3679969",
+   "fitxer": "documents/RP-2024-53238c.md",
+   "pagines": 1,
+   "paraules": 464,
+   "sha256": "018d37821dcf8c02",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509102",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-ae8d4c",
    "titol": "3 places d'Auxiliar Administratiu",
    "data": "2024-10-09",
    "url": "http://bop.diba.cat/anunci/3679979",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3679979",
+   "fitxer": "documents/RP-2024-ae8d4c.md",
+   "pagines": 1,
+   "paraules": 232,
+   "sha256": "001649988be98a9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509102",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-495e64",
    "titol": "3 places d'Auxiliar Administratiu — Resolució de la convocatòria — Nomenament (BOPB 0)",
    "data": "2024-10-01",
    "url": "http://bop.diba.cat/anunci/3677026",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3677026",
+   "fitxer": "documents/RP-2024-495e64.md",
+   "pagines": 1,
+   "paraules": 233,
+   "sha256": "bad18b66b8f1c5fb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509102",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-1d32b7",
    "titol": "1 plaça d'Auxiliar Tècnic Cultura — Resolució de la convocatòria (BOPB 0)",
    "data": "2024-09-25",
    "url": "http://bop.diba.cat/anunci/3674508",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3674508",
+   "fitxer": "documents/RP-2024-1d32b7.md",
+   "pagines": 1,
+   "paraules": 372,
+   "sha256": "17f4a22ec24ca737",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509198",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-4e58b1",
    "titol": "3 places d'Auxiliar Administratiu — Resolució de la convocatòria — Nomenament (BOPB 0)",
    "data": "2024-09-18",
    "url": "http://bop.diba.cat/anunci/3673187",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3673187",
+   "fitxer": "documents/RP-2024-4e58b1.md",
+   "pagines": 1,
+   "paraules": 234,
+   "sha256": "01d6b3e9105b678f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509102",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-7ad08b",
    "titol": "3 places d'Educador Llar d'infants — Resolució de la convocatòria — Nomenament i constitució de la borsa de treball (BOPB 0)",
    "data": "2024-08-26",
    "url": "http://bop.diba.cat/anunci/3668626",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3668626",
+   "fitxer": "documents/RP-2024-7ad08b.md",
+   "pagines": 2,
+   "paraules": 512,
+   "sha256": "dd8579fe2fe7bc63",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509183",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-8d06ec",
    "titol": "1 plaça de Director Llar d'infants El Patufet — Resolució de la convocatòria — Constitució de la borsa de treball (BOPB 0)",
    "data": "2024-08-26",
    "url": "http://bop.diba.cat/anunci/3668625",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3668625",
+   "fitxer": "documents/RP-2024-8d06ec.md",
+   "pagines": 1,
+   "paraules": 416,
+   "sha256": "36f354301c8e3f65",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509163",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-0dc36b",
    "titol": "1 plaça de Director Llar d'infants El Patufet",
    "data": "2024-08-26",
    "url": "http://bop.diba.cat/anunci/3668613",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3668613",
+   "fitxer": "documents/RP-2024-0dc36b.md",
+   "pagines": 1,
+   "paraules": 244,
+   "sha256": "0696dabcf2b1fcb1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509163",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-68e271",
    "titol": "1 plaça de Peó de la brigada municipal. Pla Local d'Ocupació 2024",
    "data": "2024-08-22",
    "url": "http://bop.diba.cat/anunci/3668136",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3668136",
+   "fitxer": "documents/RP-2024-68e271.md",
+   "pagines": 1,
+   "paraules": 268,
+   "sha256": "6fec29eb101ee4ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/17471481",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-bb1cbd",
@@ -970,13 +1019,14 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-241b92",
@@ -990,12 +1040,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-a9f733",
@@ -1009,12 +1060,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-f48ca4",
@@ -1033,7 +1085,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15110764"
+   "fitxa": "https://cido.diba.cat/oposicions/15110764",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-37c1e8",
@@ -1052,7 +1105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15110756"
+   "fitxa": "https://cido.diba.cat/oposicions/15110756",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-a0d68e",
@@ -1066,12 +1120,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-91033a",
@@ -1085,12 +1140,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-38607f",
@@ -1104,12 +1160,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-630da2",
@@ -1123,12 +1180,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-7870a1",
@@ -1142,50 +1200,53 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-8226cf",
    "titol": "1 plaça de Peó de la brigada d'obres i serveis — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "data": "2024-05-21",
    "url": "http://bop.diba.cat/anunci/3626859",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3626859",
+   "fitxer": "documents/RP-2024-8226cf.md",
+   "pagines": 13,
+   "paraules": 8361,
+   "sha256": "3fec970e37752a69",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/15110764",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-64857c",
    "titol": "1 plaça d'Oficial 1a paleta de la brigada d'obres i serveis — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "data": "2024-05-21",
    "url": "http://bop.diba.cat/anunci/3626847",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3626847",
+   "fitxer": "documents/RP-2024-64857c.md",
+   "pagines": 14,
+   "paraules": 8713,
+   "sha256": "20ee02709473b5fe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 14,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/19880282",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-4b1e11",
@@ -1204,7 +1265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509150"
+   "fitxa": "https://cido.diba.cat/oposicions/13509150",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-f00254",
@@ -1218,12 +1280,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-016d6d",
@@ -1237,12 +1300,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-21b88c",
@@ -1256,12 +1320,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-2891dd",
@@ -1275,12 +1340,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-398320",
@@ -1294,12 +1360,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-b489c4",
@@ -1313,12 +1380,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-6d4e67",
@@ -1332,12 +1400,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-7f2a41",
@@ -1356,7 +1425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509261"
+   "fitxa": "https://cido.diba.cat/oposicions/13509261",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-5fe53c",
@@ -1375,7 +1445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509183"
+   "fitxa": "https://cido.diba.cat/oposicions/13509183",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-6661df",
@@ -1394,7 +1465,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509102"
+   "fitxa": "https://cido.diba.cat/oposicions/13509102",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-f40977",
@@ -1413,7 +1485,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509163"
+   "fitxa": "https://cido.diba.cat/oposicions/13509163",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-74dea7",
@@ -1432,7 +1505,8 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509163"
+   "fitxa": "https://cido.diba.cat/oposicions/13509163",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-053556",
@@ -1451,7 +1525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509198"
+   "fitxa": "https://cido.diba.cat/oposicions/13509198",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-322f17",
@@ -1465,202 +1540,213 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-5f5da6",
    "titol": "3 places de Peó",
    "data": "2024-02-16",
    "url": "http://bop.diba.cat/anunci/3587011",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3587011",
+   "fitxer": "documents/RP-2024-5f5da6.md",
+   "pagines": 1,
+   "paraules": 304,
+   "sha256": "1158adc646666e6b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "RP-2024-10db08",
-   "titol": "1 plaça de Vigilant — Resolució de la convocatòria (BOPB 0)",
-   "data": "2024-02-16",
-   "url": "http://bop.diba.cat/anunci/3587013",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509244",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-1690dd",
    "titol": "1 plaça de Vigilant — Resolució de la convocatòria (BOPB 0)",
    "data": "2024-02-16",
    "url": "http://bop.diba.cat/anunci/3587010",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3587010",
+   "fitxer": "documents/RP-2024-1690dd.md",
+   "pagines": 2,
+   "paraules": 673,
+   "sha256": "7881a64b5192d1b5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509150",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2024-10db08",
+   "titol": "1 plaça de Vigilant — Resolució de la convocatòria (BOPB 0)",
+   "data": "2024-02-16",
+   "url": "http://bop.diba.cat/anunci/3587013",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3587013",
+   "fitxer": "documents/RP-2024-10db08.md",
+   "pagines": 1,
+   "paraules": 190,
+   "sha256": "2ab67ae540802d4c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13509150",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-77e8a0",
    "titol": "3 places de Peó — Resolució de la convocatòria (BOPB 0)",
    "data": "2024-02-12",
    "url": "http://bop.diba.cat/anunci/3584654",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3584654",
+   "fitxer": "documents/RP-2024-77e8a0.md",
+   "pagines": 1,
+   "paraules": 162,
+   "sha256": "5ba6cb2dd8c7a71d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "RP-2024-48964a",
-   "titol": "3 places de Peó — Resolució de la convocatòria (BOPB 0)",
-   "data": "2024-02-12",
-   "url": "http://bop.diba.cat/anunci/3584665",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509244",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-700842",
    "titol": "3 places de Peó — Resolució de la convocatòria (BOPB 0)",
    "data": "2024-02-12",
    "url": "http://bop.diba.cat/anunci/3584664",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3584664",
+   "fitxer": "documents/RP-2024-700842.md",
+   "pagines": 1,
+   "paraules": 162,
+   "sha256": "b608481f7092acd9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509244",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2024-48964a",
+   "titol": "3 places de Peó — Resolució de la convocatòria (BOPB 0)",
+   "data": "2024-02-12",
+   "url": "http://bop.diba.cat/anunci/3584665",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3584665",
+   "fitxer": "documents/RP-2024-48964a.md",
+   "pagines": 1,
+   "paraules": 161,
+   "sha256": "963c56d8920f5ad7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13509244",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-9f43d8",
    "titol": "3 places de Conserge d'instal·lacions municipals — Resolució de la convocatòria (BOPB 0)",
    "data": "2024-02-12",
    "url": "http://bop.diba.cat/anunci/3584651",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3584651",
+   "fitxer": "documents/RP-2024-9f43d8.md",
+   "pagines": 1,
+   "paraules": 162,
+   "sha256": "ef332be17b3456c6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509213",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-09ccc8",
    "titol": "3 places de Conserge d'instal·lacions municipals — Resolució de la convocatòria (BOPB 0)",
    "data": "2024-02-12",
    "url": "http://bop.diba.cat/anunci/3584649",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3584649",
+   "fitxer": "documents/RP-2024-09ccc8.md",
+   "pagines": 1,
+   "paraules": 162,
+   "sha256": "a08270f710c9115d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509213",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-9e9a2d",
    "titol": "3 places de Conserge d'instal·lacions municipals",
    "data": "2024-02-12",
    "url": "http://bop.diba.cat/anunci/3584652",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3584652",
+   "fitxer": "documents/RP-2024-9e9a2d.md",
+   "pagines": 1,
+   "paraules": 164,
+   "sha256": "7b6688b63d0b2d45",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509213",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-9e721f",
    "titol": "1 plaça d'Oficial d'obres",
    "data": "2024-02-12",
    "url": "http://bop.diba.cat/anunci/3584653",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3584653",
+   "fitxer": "documents/RP-2024-9e721f.md",
+   "pagines": 1,
+   "paraules": 166,
+   "sha256": "35a9a9e1fbc471d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509228",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-382fd9",
@@ -1673,13 +1759,14 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-76b4a0",
@@ -1693,12 +1780,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-e25ea7",
@@ -1712,12 +1800,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-e85967",
@@ -1731,12 +1820,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-979bea",
@@ -1750,12 +1840,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-871c47",
@@ -1769,12 +1860,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-d9f206",
@@ -1788,12 +1880,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-b3df0e",
@@ -1807,12 +1900,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-0115ec",
@@ -1826,12 +1920,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-e2cda9",
@@ -1845,12 +1940,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-5e9cf2",
@@ -1864,12 +1960,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-d4fb51",
@@ -1883,12 +1980,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-f53684",
@@ -1902,12 +2000,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-40b083",
@@ -1921,12 +2020,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-484657",
@@ -1940,12 +2040,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-8de429",
@@ -1959,12 +2060,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-29f7eb",
@@ -1978,12 +2080,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-ebe5d8",
@@ -1997,12 +2100,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-e90ed6",
@@ -2021,7 +2125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509213"
+   "fitxa": "https://cido.diba.cat/oposicions/13509213",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-ae86b3",
@@ -2040,7 +2145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509228"
+   "fitxa": "https://cido.diba.cat/oposicions/13509228",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-06d4ad",
@@ -2059,7 +2165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509244"
+   "fitxa": "https://cido.diba.cat/oposicions/13509244",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-a9c402",
@@ -2073,12 +2180,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-30f2ca",
@@ -2097,7 +2205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509150"
+   "fitxa": "https://cido.diba.cat/oposicions/13509150",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-f4233b",
@@ -2111,12 +2220,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-5f2081",
@@ -2130,12 +2240,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-ebde29",
@@ -2149,12 +2260,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-2fde7c",
@@ -2168,12 +2280,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-1b270b",
@@ -2187,12 +2300,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-7d88c8",
@@ -2206,12 +2320,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-853a5c",
@@ -2225,12 +2340,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-b2ac92",
@@ -2244,12 +2360,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-cb0027",
@@ -2268,26 +2385,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15281471"
+   "fitxa": "https://cido.diba.cat/oposicions/15281471",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-0af5ba",
    "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPB 0)",
    "data": "2023-04-20",
    "url": "http://bop.diba.cat/anunci/3423147",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3423147",
+   "fitxer": "documents/RP-2023-0af5ba.md",
+   "pagines": 1,
+   "paraules": 278,
+   "sha256": "e0cda221d6f53148",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/15281471",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-be39a4",
@@ -2306,7 +2425,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15199174"
+   "fitxa": "https://cido.diba.cat/oposicions/15199174",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-b65c10",
@@ -2325,7 +2445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15199174"
+   "fitxa": "https://cido.diba.cat/oposicions/15199174",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-cc14d4",
@@ -2339,31 +2460,33 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-d84d05",
    "titol": "1 plaça de Peó de la brigada d'obres i serveis — Oferta pública (BOPB 0)",
    "data": "2023-03-20",
    "url": "http://bop.diba.cat/anunci/3409660",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3409660",
+   "fitxer": "documents/RP-2023-d84d05.md",
+   "pagines": 2,
+   "paraules": 564,
+   "sha256": "834d892a7b47cc78",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/15110764",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-b38c1b",
@@ -2382,26 +2505,28 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509163"
+   "fitxa": "https://cido.diba.cat/oposicions/13509163",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-334bd9",
    "titol": "1 plaça d'Auxiliar Tècnic Cultura — Bases específiques. Convocatòria (BOPB 0)",
    "data": "2022-12-22",
    "url": "http://bop.diba.cat/anunci/3356587",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3356587",
+   "fitxer": "documents/RP-2022-334bd9.md",
+   "pagines": 16,
+   "paraules": 7638,
+   "sha256": "6a765849c24f2386",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 16,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13509198",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-ec0ea2",
@@ -2415,12 +2540,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-2efd4f",
@@ -2439,7 +2565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509198"
+   "fitxa": "https://cido.diba.cat/oposicions/13509198",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-0317e8",
@@ -2458,7 +2585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10671740"
+   "fitxa": "https://cido.diba.cat/oposicions/10671740",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-03935b",
@@ -2477,7 +2605,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10671740"
+   "fitxa": "https://cido.diba.cat/oposicions/10671740",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-ac4a96",
@@ -2496,7 +2625,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509198"
+   "fitxa": "https://cido.diba.cat/oposicions/13509198",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-9dc9b4",
@@ -2515,7 +2645,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13509198"
+   "fitxa": "https://cido.diba.cat/oposicions/13509198",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-5ab845",
@@ -2529,12 +2660,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-a73d23",
@@ -2548,12 +2680,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-1e9a76",
@@ -2567,12 +2700,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-91ee25",
@@ -2586,12 +2720,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-8365e0",
@@ -2605,12 +2740,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-f045d4",
@@ -2624,12 +2760,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-ded23e",
@@ -2643,12 +2780,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-cc156e",
@@ -2662,12 +2800,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-f87f53",
@@ -2681,12 +2820,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-76bf91",
@@ -2705,7 +2845,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10671740"
+   "fitxa": "https://cido.diba.cat/oposicions/10671740",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-4a4dce",
@@ -2719,12 +2860,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-816579",
@@ -2738,12 +2880,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-9f4ad1",
@@ -2762,7 +2905,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12837062"
+   "fitxa": "https://cido.diba.cat/oposicions/12837062",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-d5af65",
@@ -2781,7 +2925,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12837074"
+   "fitxa": "https://cido.diba.cat/oposicions/12837074",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-a58563",
@@ -2795,12 +2940,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-233a1e",
@@ -2814,12 +2960,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-ce0d62",
@@ -2838,7 +2985,8 @@
    "finestra": null,
    "pagines_text": 19,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10671740"
+   "fitxa": "https://cido.diba.cat/oposicions/10671740",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-7f6628",
@@ -2857,7 +3005,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10671752"
+   "fitxa": "https://cido.diba.cat/oposicions/10671752",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-9e9403",
@@ -2871,12 +3020,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-847c67",
@@ -2890,12 +3040,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-50175c",
@@ -2909,12 +3060,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-13f8ef",
@@ -2928,12 +3080,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-80a95c",
@@ -2947,12 +3100,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-b2da5b",
@@ -2966,12 +3120,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-7d8982",
@@ -2985,12 +3140,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-fced5e",
@@ -3004,12 +3160,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-14ecb1",
@@ -3023,12 +3180,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-632c1f",
@@ -3047,7 +3205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11628725"
+   "fitxa": "https://cido.diba.cat/oposicions/11628725",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-74cda0",
@@ -3061,12 +3220,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-d02bb6",
@@ -3085,26 +3245,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10671752"
+   "fitxa": "https://cido.diba.cat/oposicions/10671752",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-ad90d7",
    "titol": "3 places d'Auxiliar administratiu — Modificació — Entrevista personal (BOPB 0)",
    "data": "2021-02-26",
    "url": "http://bop.diba.cat/anunci/3007837",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3007837",
+   "fitxer": "documents/RP-2021-ad90d7.md",
+   "pagines": 1,
+   "paraules": 376,
+   "sha256": "c91c9a517dbbdff5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/10671752",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-c66158",
@@ -3118,12 +3280,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-d2f9a1",
@@ -3142,7 +3305,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10671752"
+   "fitxa": "https://cido.diba.cat/oposicions/10671752",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-00ddd3",
@@ -3161,7 +3325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10671752"
+   "fitxa": "https://cido.diba.cat/oposicions/10671752",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-33776b",
@@ -3180,7 +3345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10671752"
+   "fitxa": "https://cido.diba.cat/oposicions/10671752",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2020-cfaceb",
@@ -3199,7 +3365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10671740"
+   "fitxa": "https://cido.diba.cat/oposicions/10671740",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2020-0d7bd1",
@@ -3218,7 +3385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10671740"
+   "fitxa": "https://cido.diba.cat/oposicions/10671740",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2020-0ecb0a",
@@ -3232,12 +3400,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-589640",
@@ -3251,12 +3420,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-0b8c42",
@@ -3269,13 +3439,14 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-3a094a",
@@ -3294,7 +3465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8961721"
+   "fitxa": "https://cido.diba.cat/oposicions/8961721",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-786e7e",
@@ -3313,7 +3485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8961721"
+   "fitxa": "https://cido.diba.cat/oposicions/8961721",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-7778a1",
@@ -3326,13 +3499,14 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2018-ca97ad",
@@ -3346,12 +3520,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2018-e7ba93",
@@ -3370,7 +3545,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/7893887"
+   "fitxa": "https://cido.diba.cat/oposicions/7893887",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2018-f2283b",
@@ -3389,7 +3565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/7893887"
+   "fitxa": "https://cido.diba.cat/oposicions/7893887",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2018-d94387",
@@ -3408,7 +3585,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/7893887"
+   "fitxa": "https://cido.diba.cat/oposicions/7893887",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2018-6edb89",
@@ -3422,12 +3600,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "seuelectronica.santperederiudebitlles.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "seuelectronica.santperederiudebitlles.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2018-832e2d",
@@ -3446,7 +3625,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/7893887"
+   "fitxa": "https://cido.diba.cat/oposicions/7893887",
+   "revisat_obsolet": null
   }
  ]
 }
