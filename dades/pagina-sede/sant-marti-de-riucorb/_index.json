@@ -4,7 +4,7 @@
   "nom": "Sant Martí de Riucorb",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://www.santmartiriucorb.cat",
+  "web": "https://www.santmartiriucorb.cat",
   "slug_portal": "santmartideriucorb"
  },
  "font": {
@@ -21,7 +21,7 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 2,
@@ -42,25 +42,6 @@
  },
  "documents": [
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c3b22a",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25902",
-   "titol": "edicte aprovació padrons 1r periode 2024",
-   "url": "https://santmartideriucorb.eadministracio.cat/preview-document/91342ac4-3562-4700-ba06-3323af2a970f",
-   "data": null,
-   "dins_de": "https://santmartideriucorb.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 322,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "324cb18ddfa837ac3bce03d3edcd4b5c71a4bc5c85cae0993c03c74bb9986cce",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c3b22a.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b0632b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -78,6 +59,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b0632b.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c3b22a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25902",
+   "titol": "edicte aprovació padrons 1r periode 2024",
+   "url": "https://santmartideriucorb.eadministracio.cat/preview-document/91342ac4-3562-4700-ba06-3323af2a970f",
+   "data": null,
+   "dins_de": "https://santmartideriucorb.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 322,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "324cb18ddfa837ac3bce03d3edcd4b5c71a4bc5c85cae0993c03c74bb9986cce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c3b22a.md"
   }
  ],
  "pendents": 0

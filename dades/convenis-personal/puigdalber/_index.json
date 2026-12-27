@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "08174",
+  "nom": "Puigdàlber",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "https://www.puigdalber.cat",
+  "slug_portal": "puigdalber"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/puigdalber/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 2,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2011-9342c3",
+   "titol": "Ajuntament de Puigdàlber, empleats públics",
+   "data": "2011-07-05",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&07/062011002495.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&07/062011002495.pdf",
+   "fitxer": "documents/CV-2011-9342c3.md",
+   "pagines": 2,
+   "paraules": 1101,
+   "sha256": "c80f03f891856616",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/15663"
+  },
+  {
+   "id": "CV-2010-34e0f1",
+   "titol": "Ajuntament de Puigdàlber, empleats públics — Acord o pacte — 01/01/2009 - 31/12/2011 (BOPB 95)",
+   "data": "2010-04-21",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100421/BOPB_20100421_021_029.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100421/BOPB_20100421_021_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100421/BOPB_20100421_021_029.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

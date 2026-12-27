@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43152"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/torredelespanyol/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 98
+paraules: 144
 extraccio: "html"
 motor: "6"
 ---
@@ -22,3 +22,8 @@ Tota la informació sobre la gestió tributària pot consultar-se a la [Base Ges
 Consulta el text consolidat de les ordenances fiscals per a cada exercici en el que s'inclouen les diferents modificacions, tipus impositius i bonificacions:
 
 - [Descarrega Text Consolidat - Ordenances Fiscals 2021.pdf](https://seu-e.cat/documents/681360/4818130/Text+Consolidat+-+Ordenances+Fiscals+2021.pdf/c93a877c-10d7-41e7-9ae5-c7b9e260b0af)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2025-12-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20616086) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-09-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18347507) | True |

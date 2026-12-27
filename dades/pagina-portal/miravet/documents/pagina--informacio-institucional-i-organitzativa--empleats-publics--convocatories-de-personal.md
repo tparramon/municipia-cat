@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "43084"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/miravet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-12"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 977
+paraules: 1198
 extraccio: "html"
 motor: "6"
 ---
@@ -32,3 +32,17 @@ motor: "6"
 | Resultat de baremació procés selectiu borsa de treball peó/ona municipal |  |  |  |  | [Resultat de baremacio proces selectiu borsa de treball peo municipal](https://seu-e.cat/documents/28743/7718346/Resultat+de+baremacio+proces+selectiu+borsa+de+treball+peo+municipal/8b2a92c5-53c8-49cb-b5e8-2ed1bd306bb2) | SISTEMA DE CONCURS DE MÈRITS | PEÓ |  |  |  |  |  |  |  |  |
 | BORSA DE TREBALL PEÓ DE SERVEIS MÚLTIPLES |  |  |  |  | [ADMESOS I EXCLOSOS LLISTAT DEFINITIU. BORSA DE TREBALL PEÓ 2022](https://seu-e.cat/documents/28743/7718346/ADMESOS+I+EXCLOSOS+LLISTAT+DEFINITIU.+BORSA+DE+TREBALL+PE%C3%93+2022/c3c74d9b-60e6-402c-834e-08017b578577) | CONCURS DE MÈRITS |  |  |  |  | LLISTAT ADMESOS I EXCLOSOS DEFINITIU | 20-05-2022 | AJUNTAMENT DE MIRAVET |  |  |
 | BORSA DE TREBALL PEÓ SERVEIS MÚLTIPLES 2022 |  |  |  | 4308460009-2022-0000222 | [CONVOCATÒRIA PEÓ SERVEIS MULTIPLES 2022](https://seu-e.cat/documents/28743/7718346/CONVOCAT%C3%92RIA+PE%C3%93+SERVEIS+MULTIPLES+2022/7db49c10-09f2-496d-b1e4-4ca925833e22) | CONCURS DE MÈRITS | PERSONAL LABORAL | AP | SEGONS BASES |  | LLISTAT PROVISIONAL ADMESOS I EXCLOSOS | 19-05-2022 | AJUNTAMENT DE MIRAVET |  |  |
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| Borsa de treball de places de Peó de serveis múltiples | 2026-03-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21247121) | 2026-03-19T00:00:00 | 2026-03-18T00:00:00 |
+| 1 plaça d'Auxiliar tècnic | 2026-02-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19669471) | 2026-02-20T00:00:00 | 2025-11-21T00:00:00 |
+| 1 plaça de Peó | 2025-10-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16523303) | 2025-10-02T00:00:00 | 2025-07-09T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2024-12-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12723860) | 2024-12-18T00:00:00 | 2024-09-09T00:00:00 |
+| 1 plaça de Peó - Brigada d'obres i serveis | 2024-10-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12723863) | 2024-10-21T00:00:00 | 2024-09-05T00:00:00 |
+| Borsa de treball de places de Peó de serveis múltiples | 2024-08-30T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13238303) | 2024-08-30T00:00:00 | 2022-05-03T00:00:00 |
+| Borsa de treball de places de Peó de serveis múltiples (ampliació) | 2024-06-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17576256) | 2024-06-25T00:00:00 | 2024-06-13T00:00:00 |
+| 1 plaça de Tècnic en dinamització socioeconòmica, Programa de Garantia Juvenil | 2019-10-22T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9331430) | 2019-10-22T00:00:00 | 2019-10-24T00:00:00 |
+| 1 plaça de Peó de manteniment, Programa de Garantia Juvenil | 2019-10-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9310205) | 2019-10-15T00:00:00 | 2019-10-17T00:00:00 |
+| 1 plaça de Tècnic en dinamització sòcio-econòmica (PFO) | 2018-10-08T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8151140) | 2018-10-08T00:00:00 | 2018-10-15T00:00:00 |
+| 1 plaça d'Auxiliar administratiu, Programa de Garantia Juvenil | 2017-11-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7395888) | 2017-11-21T00:00:00 | 2017-11-23T00:00:00 |

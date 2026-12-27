@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/torredelespanyol/govern-obert-i-transparencia/con
 data: "2021-04-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 277
+paraules: 539
 extraccio: "html"
 motor: "6"
 ---
@@ -56,3 +56,8 @@ Consulta i/o descarrega doncs, tant el llistat de contractes menors com les dade
 - [Descarrega Llistat de contractes menors - 1 semestre 2017.pdf](https://seu-e.cat/documents/681360/11650899/Llistat+de+contractes+menors+-+1+semestre+2017.pdf/adae4ca9-d159-4cda-ade7-e15aac1c118e)
 
 - [Descarrega 01_RELACIO_CONTRACTES _GENER-ABRIL_2016.pdf](https://seu-e.cat/documents/681360/11650910/01_RELACIO_CONTRACTES+_GENER-ABRIL_2016.pdf/436e1367-782a-4473-8712-c61b659f79d7)
+
+| SITUACIO_CONTRACTUAL | EXERCICI | SUBJECTE_AMBIT | ID_AGRUPACIO_ORGANISME | AGRUPACIO_ORGANISME | ID_ORGANISME_CONTRACTANT | ORGANISME_CONTRACTANT | CODI_EXPEDIENT | PROCEDIMENT_ADJUDICACIO | TIPUS_CONTRACTE | DESCRIPCIO_EXPEDIENT | NUMERO_LOT | CODI_CPV | ADJUDICATARI | IMPORT_ADJUDICACIO | DATA_ADJUDICACIO | CONTRACTE | LOT_DESERT | DIES_DURADA | MESOS_DURADA | ANYS_DURADA | NUMERO_PRORROGA | DATA_INICI_PRORROGA | DATA_FI_PRORROGA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| menor | 2021 | Entitats de l'Administració Local | 4315200000 | Ajuntament de la Torre de l'Espanyol | 4315200000 | Ajuntament de la Torre de l'Espanyol | 4315200000-2021-0000098 | Menor | 1. OBRES | Projecte d'obres d'enderroc de restes d'habitatge C/ Nou, 6 i adequació rampa accessible des del C/ Nou de Baix | 1 | 45220000-5 | GERMANS GIRONES, SCP | 24757.82 | 2021-10-14 | Projecte d'obres d'enderroc de restes d'habitatge C/ Nou, 6 i adequació rampa accessible des del C/ Nou de Baix | No | 0 | 2 | 0 |  |  |  |
+| menor | 2021 | Entitats de l'Administració Local | 4315200000 | Ajuntament de la Torre de l'Espanyol | 4315200000 | Ajuntament de la Torre de l'Espanyol | 4315200000-2021-0000255 | Menor | 5. SERVEIS | Poda arbrat municpi | 1 | 77341000-2 | RIBES VERDES SLU | 5425.00 | 2021-11-18 | Poda arbrat municpi | No | 0 | 1 | 0 |  |  |  |

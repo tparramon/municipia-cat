@@ -20,7 +20,7 @@
    "exercici": 2024
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 127,
-  "publicacions": 16,
-  "publicacions_text": 16,
-  "amb_text": 16
+  "pagines": 137,
+  "publicacions": 17,
+  "publicacions_text": 17,
+  "amb_text": 17
  },
  "exercicis": [
   2025,
@@ -254,6 +254,47 @@
     },
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d18b84",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos (BOPB 0)",
+   "data": "2026-12-23",
+   "url": "http://bop.diba.cat/anunci/4030827",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4030827",
+   "fitxer": "documents/OF-2026-d18b84.md",
+   "pagines": 35,
+   "paraules": 4842,
+   "sha256": "cfa2dafb47801236",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (35 pàgines). S'ha transcrit el que fa referència a Sant Quirze Safaja (pàg. 12–13, 18–19, 24–25, 31–32, 34–35); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "12–13, 18–19, 24–25, 31–32, 34–35",
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22428541",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "4 ordenances fiscals sobre impostos",
     "butlleti": {

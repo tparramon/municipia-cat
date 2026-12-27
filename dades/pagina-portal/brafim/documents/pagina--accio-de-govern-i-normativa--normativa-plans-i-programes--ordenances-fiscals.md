@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43034"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/brafim/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 236
+paraules: 296
 extraccio: "html"
 motor: "6"
 ---
@@ -46,3 +46,9 @@ Ordenances fiscals:
 - [Descarrega Impost sobre vehicles tracció mecànica](https://seu-e.cat/documents/1147946/20439798/Impost+sobre+vehicles+tracci%C3%B3+mec%C3%A0nica/b7fd1c11-e113-45f2-bbe4-59ffe3608e0c)
 
 - [Descarrega Ordenança fiscal reguladora de la taxa per la utilització privativa o l'aprofitament especial d'instal·lacions i béns municipals](https://seu-e.cat/documents/1147946/21896859/Ordenan%C3%A7a+fiscal+reguladora+de+la+taxa+per+la+utilitzaci%C3%B3+privativa+o+l%27aprofitament+especial+d%27instal%C2%B7lacions+i+b%C3%A9ns+municipals/f653e79d-2e78-4c8a-ba5c-0cc82f09f90a)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22322447) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-12-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20525417) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-04-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18524459) | True |

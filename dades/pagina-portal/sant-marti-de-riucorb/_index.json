@@ -4,24 +4,24 @@
   "nom": "Sant Martí de Riucorb",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://www.santmartiriucorb.cat",
+  "web": "https://www.santmartiriucorb.cat",
   "slug_portal": "santmartideriucorb"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 137,
   "pagines": 135,
   "pagines_text": 7,
   "documents": 2,
-  "documents_text": 1,
+  "documents_text": 2,
   "sense_text": 128,
-  "errors": 1,
-  "paraules": 6257,
+  "errors": 0,
+  "paraules": 6463,
   "actualitzat": "2020-05-12",
   "seccions_amb_data": 7,
   "seccions_antigues": 4,
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--fcef75",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
+   "ine": "25902",
+   "titol": "Càrrecs electes Sant Marti Riucorb",
+   "url": "https://seu-e.cat/documents/1682709/9887028/C%C3%A0rrecs+electes+Sant+Marti+Riucorb.xlsx/6783e06c-d54e-448c-b94e-0e098a1563d3",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1682709/9887028/C%C3%A0rrecs+electes+Sant+Marti+Riucorb.xlsx/6783e06c-d54e-448c-b94e-0e098a1563d3",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
+   "paraules": 206,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "7025f7c1b83eedc1873efb840428feec9caa41238b34db9bb2361d32bd47816b",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--fcef75.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--4f0b7a",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
@@ -2208,21 +2226,7 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--4f0b7a.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--fcef75",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
-   "ine": "25902",
-   "titol": "Càrrecs electes Sant Marti Riucorb",
-   "url": "https://seu-e.cat/documents/1682709/9887028/C%C3%A0rrecs+electes+Sant+Marti+Riucorb.xlsx/6783e06c-d54e-448c-b94e-0e098a1563d3",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1682709/9887028/C%C3%A0rrecs+electes+Sant+Marti+Riucorb.xlsx/6783e06c-d54e-448c-b94e-0e098a1563d3 (https://seu-e.cat/documents/1682709/9887028/C%C3%A0rrecs+electes+Sant+Marti+Riucorb.xlsx/6783e06c-d54e-448c-b94e-0e098a1563d3: ZIP que no sabem llegir a https://seu-e.cat/documents/1682709/9887028/C%C3%A0rrecs+electes+Sant+Marti+Riucorb.xlsx/6783e)"
   }
  ],
- "pendents": 1
+ "pendents": 0
 }
