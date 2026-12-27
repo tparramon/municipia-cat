@@ -1,0 +1,136 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--91b8f7"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "43145"
+titol: "Vials no urbans"
+url: "https://seu-e.cat/documents/6688641/6833806/Vials+no+urbans/313a2aba-e951-453e-827e-9827fe31c4fa"
+pdf: "https://seu-e.cat/documents/6688641/6833806/Vials+no+urbans/313a2aba-e951-453e-827e-9827fe31c4fa"
+pagines: 3
+paraules: 480
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+## **Ajuntament de La Selva del Camp** 
+
+# **INVENTARI MUNICIPAL DE BÉNS** 
+
+
+|**Epígraf**||
+|---|---|
+|**116 -Vials no urbans**||
+|**Bé**|**Descripció del bé**|
+|00001|CAMÍ DE MAS RIPOLL|
+|00002|CAMÍ D'ALBIOL A LA SELVA<br>|
+|00003|CAMÍ DE LA DRECERA|
+|00004|CAMÍ DEL TORRENT DE LA POLS|
+|00005|CAMÍ NOU DEL GARRAMELL|
+|00006|CAMÍ DE VILAMUNT<br>|
+|00007|CAMÍ D'EN GRAU|
+|00008|CAMÍ DEL TORRENT DE L'AGRÀS|
+|00009|CAMÍ DEL TOSSAL|
+|00010|CAMÍ DE VEÏNS<br>|
+|00011|CAMÍ DE LA PEDRERA|
+|00012|CAMÍ DEL MAS D'EN VALLS|
+|00013|CAMÍ DE LA TRAMPA<br>|
+|00014|CAMÍ DEL CALVARI|
+|00015|CAMÍ|
+|00016|CAMÍ DE LES OBAGUES|
+|00017|CAMÍ|
+|00018|CAMÍ D'ALCOVER|
+|00019|CAMÍ|
+|00020|CAMÍ DE MAS DE MALLOFRÉ<br>|
+|00021|CAMÍ DE LA SELVA A VILALLONGA DEL CAMP<br>|
+|00022|CAMÍ|
+|00023|CAMÍ DEL BURGUET|
+|00024|CAMÍ DE VEÏNS DE BERTRAN|
+|00025|CAMÍ DEL TERME DE LA FONT|
+|00026|CAMÍ|
+|00027|CAMÍ DE LA MONTOLIVA|
+|00028|CAMÍ TRAVESSER<br>|
+|00029|CAMÍ DE LES ALIGUERES|
+|00030|CAMÍ|
+|00031|CAMI DE PERAFITA|
+|00032|CAMÍ DE LES BERENGUERES|
+|00033|CAMÍ|
+|00034|CAMÍ DE L'HORTA|
+|00035|CAMÍ|
+|00036|CAMÍ|
+|00037|CAMÍ DEL PRAT|
+|00038|CAMÍ DE LA SERRA<br>|
+|00039|CAMÍ DE LA BASA|
+|00040|CAMÍ DEL BURGA|
+
+
+Plaça Major, 4 - Telèfon 977 84 40 07 - Fax 977 84 47 14 - **43470 LA SELVA DEL CAMP** http://www.laselvadelcamp.cat
+
+<!-- pàgina 2 -->
+
+## **Ajuntament de La Selva del Camp** 
+
+# **INVENTARI MUNICIPAL DE BÉNS** 
+
+
+|00041|CAMÍ DE LA FERRADURA|
+|---|---|
+|00042|CAMÍ|
+|00043|CAMÍ|
+|00044|CAMÍ DE XAMONERA|
+|00045|CAMI VELL DE REUS|
+|00046|CAMÍ DE PROPIETATS<br>|
+|00047|CAMÍ RASA|
+|00048|CAMÍ RASA|
+|00049|CAMÍ DELS COMUNS|
+|00050|CAMÍ D'ALMOSTER AL MAS DE BESORA|
+|00051|CAMÍ DEL REC|
+|00052|CAMÍ|
+|00053|CAMÍ|
+|00054|CAMÍ DE LA CREU|
+|00055|CAMÍ VELL D'ALMOSTER|
+|00056|CAMÍ D'ALMOSTER|
+|00057|CAMÍ|
+|00058|CAMI DE LA COMA|
+|00059|CAMÍ|
+|00060|CAMÍ|
+|00061|CAMÍ|
+|00062|CAMÍ|
+|00063|CAMÍ|
+|00064|CAMÍ|
+|00065|CAMÍ VELL DE SANT PERE|
+|00066|CAMÍ DE LA BASSA DEL POBLE|
+|00067|CAMÍ DELS BANYADORS|
+|00068|CAMÍ DE LES DEVESES|
+|00069|CAMÍ DE L'ORDIET|
+|00070|CAMÍ MAS ALIMBAU|
+|00071|CAMÍ DE VEÏNS|
+|00072|CAMÍ DE VEÏNS DE LA COMA|
+|00073|CAMÍ DE LA TERRENA|
+|00074|CAMI DE LA FONT DE LES MONJES|
+|00075|CAMI DEL FORN|
+|00076|CAMÍ DE LA PORTA DE FERRO|
+|00077|CAMÍ DE L'ABELLÓ|
+|00078|CAMÍ DE SANT PERE NOU|
+|00079|CAMÍ TERROIG|
+|00080|CAMÍ DE LA FONT DE SANT JOAN|
+|00081|CAMÍ REAL|
+|00082|CAMÍ|
+|00083|CAMÍ FERRADURA|
+|00084|CAMÍ|
+
+
+Plaça Major, 4 - Telèfon 977 84 40 07 - Fax 977 84 47 14 - **43470 LA SELVA DEL CAMP** http://www.laselvadelcamp.cat
+
+<!-- pàgina 3 -->
+
+## **Ajuntament de La Selva del Camp** 
+
+# **INVENTARI MUNICIPAL DE BÉNS** 
+
+
+(01-01-2015) 
+
+Plaça Major, 4 - Telèfon 977 84 40 07 - Fax 977 84 47 14 - **43470 LA SELVA DEL CAMP** http://www.laselvadelcamp.cat
+

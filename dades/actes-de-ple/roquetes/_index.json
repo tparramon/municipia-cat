@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 80,
-  "amb_text": 74,
+  "total": 81,
+  "amb_text": 75,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 6,
   "errors": 0,
-  "pagines": 4261,
+  "pagines": 4338,
   "ocr": 0,
-  "pendents": 180
+  "pendents": 179
  },
- "pendents": 180,
+ "pendents": 179,
  "documents": [
   {
    "id": "AP-2026-5c1bc1",
@@ -1545,6 +1545,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 34,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2022-a03280",
+   "titol": "Acta del Ple urgent del 10 de març de 2022",
+   "data": "2022-03-10",
+   "url": "https://media.seu-e.cat/acteca/4313310007/2022/26723387-cee1-4465-b97b-c697ff8577b9/8_10_03_2022_Extraordinari%20i%20urgent.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4313310007/2022/26723387-cee1-4465-b97b-c697ff8577b9/8_10_03_2022_Extraordinari%20i%20urgent.pdf",
+   "fitxer": "documents/AP-2022-a03280.md",
+   "pagines": 77,
+   "paraules": 27992,
+   "sha256": "2d6e2ec71dde4ac7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 77,
    "motor": "3",
    "fitxa": null
   }
