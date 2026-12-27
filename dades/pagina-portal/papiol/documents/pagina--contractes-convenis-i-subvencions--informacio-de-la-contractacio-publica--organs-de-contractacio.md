@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 294
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 [Reial decret legislatiu 3/2011, de 14 de novembre, pel qual s'aprova el text refós de la Llei de contractes del sector públic](http://portaljuridic.gencat.cat/ca/pjur_ocults/pjur_resultats_fitxa/?action=fitxa&documentId=627000&language=ca_ES&textWords=llei%2520contractes%25203%2F2011&mode=single)
 

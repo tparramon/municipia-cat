@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 54
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Disposeu dels informes de la diagnosi econòmica i financera que fa la Diputació de Barcelona de l'Ajuntament del Papiol
 

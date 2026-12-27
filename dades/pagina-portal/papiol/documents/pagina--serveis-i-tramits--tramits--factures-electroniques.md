@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 267
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 En aplicació de la Llei 25/2013, de 27 de desembre els proveïdors de l'Ajuntament del Papiol han de presentar les seves factures en format electrònic. El format a utilitzar és el format [facturae](http://www.facturae.gob.es/paginas/Index.aspx). Amb la utilització d'aquest format, l'emissor de la factura s'estalvia les tasques d'impressió i enviament, i el receptor les tasques d'entrada manual de la informació de la factura als seus sistemes.
 
@@ -47,7 +47,7 @@ Per accedir a la plataforma de lliurament de factures feu clic [aquí](https://e
 
 Normativa relacionada:
 
-[Llei 25/2013, de 27 de desembre, d'impuls de la factura electrònica i creació del registre comptable de factures en el sector públic ](https://seu-e.cat/cdn-cgi/l/email-protection#7a120e0e0a4055550d0d0d5418151f541f0955180f09191b08551b190e540a120a45131e4738353f573b57484a4b49574b494d4848)
+[Llei 25/2013, de 27 de desembre, d'impuls de la factura electrònica i creació del registre comptable de factures en el sector públic ](https://seu-e.cat/cdn-cgi/l/email-protection#aac2dededa908585dddddd84c8c5cf84cfd985c8dfd9c9cbd885cbc9de84dac2da95c3ce97e8e5ef87eb87989a9b99879b999d9898)
 
 [Llei 11/2007, de 22 de juny, d'accés electrònic dels ciutadans als serveis públics ](http://www.boe.es/buscar/act.php?id=BOE-A-2007-12352)
 

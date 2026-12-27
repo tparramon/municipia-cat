@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elspallaresos/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 2,
   "exercicis": [
@@ -650,42 +650,6 @@
    }
   },
   {
-   "id": "OF-2025-25fced",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics (BOPT 0)",
-   "data": "2025-07-09",
-   "url": "https://www.dipta.cat/bopt/web/anunci/347943",
-   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/347943",
-   "fitxer": "documents/OF-2025-25fced.md",
-   "pagines": 13,
-   "paraules": 3560,
-   "sha256": "470810055ff3bf02",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 13,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18374295",
-   "classificacio": {
-    "codis": [
-     "PP-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "exercici": 2025,
-    "fase": "definitiva",
-    "modificacio": true,
-    "detall": "Preus públics",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
-   }
-  },
-  {
    "id": "OF-2025-9f625c",
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 9, taxa per la utilització privativa o per l'aprofitament especial del domini públic (BOPT 0)",
    "data": "2025-07-09",
@@ -761,6 +725,42 @@
     "fase": "inicial",
     "modificacio": true,
     "detall": "OF núm. 17, taxa per la prestació de serveis a la piscina municipal, instal·lacions esportives i altres locals de propietat",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-25fced",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics (BOPT 0)",
+   "data": "2025-07-09",
+   "url": "https://www.dipta.cat/bopt/web/anunci/347943",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/347943",
+   "fitxer": "documents/OF-2025-25fced.md",
+   "pagines": 13,
+   "paraules": 3560,
+   "sha256": "470810055ff3bf02",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18374295",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics",
     "butlleti": {
      "nom": "BOPT",
      "num": 0

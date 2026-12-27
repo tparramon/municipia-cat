@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 66
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El calendari de conservació i accés és un instrument que recull, de manera essencial, els dictàmens referents als terminis de conservació, transferència de la documentació a l'arxiu, i règim d'accés a cada sèrie documental.
 

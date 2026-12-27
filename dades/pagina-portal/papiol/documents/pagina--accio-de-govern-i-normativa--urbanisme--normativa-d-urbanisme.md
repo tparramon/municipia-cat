@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 37
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El planejament urbanístic és la disciplina de planificació de l'ús del sol que abasta aspectes de la construcció i de les activitats socials dels municipis i comunitats.
 

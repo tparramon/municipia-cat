@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 450
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 A la instància han de constar les dades personals de qui la presenta, nom i cognoms, número d’identificació, adreça, telèfon, explicació dels fets, indicació de què és el que es sol·licita, indicació dels documents adjunts si n’hi hagués, data i signatura, i al presentar-la, un cop validada i amb tots els requisits necessaris en cada cas, cal que sigui registrada obtenint-ne una còpia de la mateixa amb el segell conforme ha estat presentada, com a comprovant de la sol·licitud feta.
 

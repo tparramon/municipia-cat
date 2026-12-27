@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 143
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 La notificació electrònica és aquella que es practica per mitjans electrònics sempre que la persona interessada hagi expressat el seu consentiment per a qualsevol dels procediments administratius tramitats a l’Ajuntament.
 

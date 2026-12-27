@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/cabrerademar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 8,
   "amb_text": 7,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 13,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "ET-2024-ab76a6",
@@ -160,10 +162,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/74075"
   },
   {
-   "id": "ET-1997-ec7077",
+   "id": "ET-1997-e9cba5",
    "titol": "Estatuts del Patronat Municipal d'Esports",
    "data": "1997-12-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971206/BOPB_19971206_038_040.pdf&8de97d40f55fbb7c0880842e967c751461725fc33a3518c2971587cad41a98be",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971206/BOPB_19971206_038_040.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -171,7 +173,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971206/BOPB_19971206_038_040.pdf&8de97d40f55fbb7c0880842e967c751461725fc33a3518c2971587cad41a98be (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971206/BOPB_19971206_038_040.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971206/BOPB_19971206_038_040.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

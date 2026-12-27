@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 26
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 L'Arxiu Municipal de l'Ajuntament del Papiol no ha dut a terme cap avaluacio i tria de la documentació des que es va organitzar l'arxiu l'any 1997,
