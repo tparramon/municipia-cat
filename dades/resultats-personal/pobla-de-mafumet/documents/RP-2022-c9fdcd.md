@@ -1,0 +1,61 @@
+---
+id: "RP-2022-c9fdcd"
+tipus: "resultats-personal"
+municipi: "43109"
+titol: "4 places d'Auxiliar de serveis — Convocatòria (DOGC 8822)"
+data: "2022-12-29"
+font:
+  url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=947191&type=01&language=ca_ES"
+  pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=947191&type=01&language=ca_ES"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "b2df9ca57963db9d"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/13398470"
+---
+
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 8822 - 29.12.2022 
+
+CVE-DOGC-A-22355221-2022 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE LA POBLA DE MAFUMET** 
+
+**ANUNCI pel qual es fa pública l'aprovació de les bases i convocatòria per a la selecció de quatre places d'auxiliar de serveis (AP), amb caràcter de personal laboral, en el marc del procés d'estabilització de l'ocupació temporal (OPO E 2022/12).** 
+
+Per Decret d'Alcaldia núm. 2022-1808, de data 12 de desembre de 2022, s'han aprovat les bases i la convocatòria per cobrir quatre places d'auxiliar de serveis (AP), en règim de personal laboral, mitjançant el sistema de concurs-oposició, torn lliure, en el marc del procés d'estabilització de l'ocupació temporal (OPO E 2022/12). 
+
+El text íntegre de les Bases Reguladores i la convocatòria ha estat publicat al Butlletí Oficial de la Província de Tarragona núm. CVE 2022-11460 de data 20 de desembre de 2022. 
+
+Les sol·licituds per participar en el procés de provisió de la plaça s'han de presentar en el model normalitzat disponible a l'efecte en la Seu electrònica en el tràmit habilitat (https://poblamafumet.eadministracio.cat/) o bé en el Registre d'entrada de l'Ajuntament de la Pobla de Mafumet, c/ Jacint Verdaguer, núm. 6, en horari d'atenció al públic, de dilluns a divendres de 10 a 14 hores. 
+
+Així mateix, les sol·licituds es podran presentar en qualsevol de les formes previstes a l'article 16.4 de la Llei 39/2015, d'1 d'octubre, del procediment administratiu comú de les administracions públiques. 
+
+El termini per a presentar les sol·licituds s'obre l'endemà de la publicació d'aquest anunci i finalitza als vint dies hàbils comptats a partir de l'endemà de la darrera publicació de l'extracte de la convocatòria al Diari Oficial de la Generalitat de Catalunya o en el Butlletí Oficial de l'Estat. 
+
+Els anuncis successius de l'esmentada convocatòria, es publicaran al tauler d'anuncis de la seu electrònica de l'Ajuntament de la Pobla de Mafumet. 
+
+La Pobla de Mafumet, 20 de desembre de 2022 
+
+Josep González Escoda 
+
+Secretari interventor 
+
+(22.355.221) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
