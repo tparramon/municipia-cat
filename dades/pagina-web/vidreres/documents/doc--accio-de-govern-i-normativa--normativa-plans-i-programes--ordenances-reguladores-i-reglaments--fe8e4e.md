@@ -1,0 +1,40 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fe8e4e"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "17213"
+titol: "HORARI +25 ANYS CURS 2026-2027"
+url: "https://vidreres.cat/wp-content/uploads/2026/07/HORARI-25-ANYS-CURS-2026-2027.pdf"
+data: "2026-07-16"
+pdf: "https://vidreres.cat/wp-content/uploads/2026/07/HORARI-25-ANYS-CURS-2026-2027.pdf"
+pagines: 1
+paraules: 161
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **CURS DE PREPARACIÓ PER A LES PROVES D’ACCÉS A LA UNIVERSITAT** 
+
+
+# **PER A MAJORS DE 25 ANYS** 
+
+# **Curs 2026-2027** 
+
+|**Horari**|**Dill**|**uns**|**Dimarts**||**Dim**|**ecres**||**Dijous**|
+|---|---|---|---|---|---|---|---|---|
+|De 18 a 18.30 h|||||||||
+|De 18.30 a 19 h<br>De 19 a 19.30 h<br>De 19.30 a 20 h|**Biologia**|**Economia**|**Anglès**|**Economia**|**Biologia**|**Història**|**Matemàtiques**|**Castellà**|
+|De 20 a 20.30 h|||||||||
+|De 20.30 a 21 h|||**Comentari**|||||**Català**|
+|De 21 a 21.30 h|**Química**|<br>**Geografia**|**de text**|**Estadística**|**Química**|**Geografia**|||
+|De 21.30 a 22 h|||||||||
+
+
+- <mark>Totes les classes es realitzen a l’edifici del CFA de Vidreres “Can Xiberta”, c/ Orient, 18 (972851328)</mark> 
+
+- <mark>Per concertar tutories, adreceu-vos a: jaume.torroella@vidreres.cat o trucant al telèfon 670067738 (mòbil) o del centre (tardes)  o al Centre Cívic 972850067 (matins)</mark> 
+
+- Segueix-nos al Facebook: https://www.facebook.com/EscolaAdultsVidreres i a Instagram <u>@cfavidreres</u>
+

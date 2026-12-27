@@ -1,0 +1,263 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0d876e"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "17181"
+titol: "2026-09 Setembre"
+url: "https://santacristina.cat/wp-content/uploads/2026-09-Setembre.pdf"
+data: "2026-08-25"
+pdf: "https://santacristina.cat/wp-content/uploads/2026-09-Setembre.pdf"
+pagines: 6
+paraules: 2643
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# l’gdA 
+
+l’agendA **Setembre** de Santa **2026** Cristina d’Aro 
+
+l’gdA 
+
+l’agendA de Santa Cristina d’Aro 
+
+
+Per més informació i/o descarregarvos l’gdA: Ajuntament de Santa Cristina d’Aro https://santacristina.cat/el-municipi/activitats.html  Ballada de sardanes durant la Festa Tel. 972 83 70 10 Major de Romanyà – Any 2025
+
+<!-- pàgina 2 -->
+
+Empordà amb la col·laboració de l’Ajuntament de Santa Cristina d’Aro 
+
+Distància total: 10,53 Km. Tipus de recorregut: Circular Dificultat: nivell 4 /5– Per persones que caminen amb regularitat Punt de sortida: Coll de Can Llach Altitud mínima 146 m Altitud màxima 404 m Preu: 3,00€ majors de 12 anys. Tiquets: 
+
+### **l’gdA** 
+
+**<mark>Dimarts 8</mark> INICI SERVEI DE CANGURATGE** 
+
+**_DONA’T TEMPS_** del curs escolar 2026-27 De dilluns a divendres de 16 a 18 h A l’Escola Pedralta Cal inscriure’s prèviament a <u>https://donattemps.cat/</u> Organitza Consell Comarcal del Baix Empordà amb la col·laboració de l’Ajuntament de Santa Cristina d’Aro 
+
+#### Setembre 2026 
+
+<u>https://entradas.codetickets.com/e ntradas/id/36196/santa-cristinaaro-turisme/online</u> **FESTA MAJOR DE ROMANYÀ SOLEMNE OFICI** Hora: A les 12.00h Lloc: A l’església de Sant Martí de Romanyà **½ AUDICIÓ DE SARDANES** Hora: A la sortida de missa Lloc: Plaça de l’església de Sant Martí de Romanyà A càrrec de la cobla _La Principal de Banyoles_ En acabar, s’oferirà un **APERITIU** per tothom **CONCERT YOKO SUZUKI – piano** Lloc: Església de Sant Martí de Romanyà Hora: A les 19.00 h Organitza: Associació de veïns Romanyà de la Selva Aforament limitat. Cal reserva prèvia al tel. 619 537 418 Taquilla inversa (mínim 10 euros). S’oferirà refrigeri 
+
+###### **ACTIVITATS GENERALS** 
+
+**INICI DE CURS DE L’ESCOLA DE GENERALS MÚSICA** **<mark>Dimecres 3</mark>** Dimarts i dijous, a partir de les 15 **DONACIÓ VOLUNTÀRIA DE SANG** hores Més informació: Cal portar un document identificatiu <u>https://emmguixolsvalldaro.cat/</u> oficial i no venir en dejú **Escola Municipal de Música** Apunteu-vos a C/ de la Plataneda, 1, 17246 Santa <u>https://www.bancsang.net/ca/dona</u> Cristina d’Aro (Espai Ridaura) - 972 <u>cions/que-vols-donar/</u> 05 78 57 - Lloc: Espai Ridaura Hora: De 17 a 21h <u>info@emmguixolsvalldaro.cat</u> **Codi de Centre:** 17009862 
+
+###### **<mark>Diumenge 6</mark>** 
+
+<u>Coneix-nos!</u> 
+
+**VISITA GUIADA: Un matí d’il·lusió** Viu l'experiència de la màgia dins del museu més gran del món dedicat a l'il·lusionisme. Activitat familiar a càrrec de l'il·lusionista Xevi amb més de 60 anys de trajectòria que li ha permès realitzar actuacions per tot el món captivant milers d'espectadors. Hora de trobada: 11h *cal ser-hi 10 minuts abans Lloc: Gran Museu de la Màgia - Col·lecció Xevi Grup reduït a 25 persones Activitat Gratuïta. Inscripció obligatòria: <u>https://entradas.codetickets.com/e ntradas/id/34273/santa-cristinaaro-turisme/online</u> 
+
+**<mark>Divendres 11</mark> DIADA DE CATALUNYA** Lloc: Plaça Mn. Baldiri Reixac A les 12.30h – **Parlament de les autoritats** A les 12.50 h - **Pilar** de la colla castellera _Minyons de Santa Cristina_ A les 13.00 h - **½ audició de sardanes** a càrrec de la cobla _Ciutat de Girona_ i aperitiu per a tothom 
+
+###### **<mark>Dilluns 14</mark>** 
+
+**INICI INSCRIPCIONS Taller gestió de l’ansietat** El taller es realitzarà des del 7 d’octubre al 18 de novembre, els dimecres d’11 a 12.30h Inscripcions a: <u>igualtat@santacristina.cat o al 637</u> 889 203 
+
+**<mark>Dissabte 12</mark> FESTA MAJOR DE ROMANYÀ SOPAR POPULAR** Hora: A partir de les 20.00 h Lloc: Plaça de l’església de Romanyà Obert a tothom + Informació al tel.  629 491 539 
+
++ Informació al tel.  629 491 539 **<mark>Dimecres 16</mark> BALL amb DJ INSCRIPCIONS cursos de català** Lloc: Plaça de l’església de Romanyà (Nivell bàsic 1, 2 i 3 i conversa en Organitza: Associació de veïns català) Romanyà de la Selva D’11 a 12.30 h a l’edifici social de l’Ajuntament **<mark>Diumenge 13</mark>** Més informació: **RUTA GUIADA DE SENDERISME –** <u>igualtat@santacristina.cat o al</u> **Gavarres - Font Josepa** 637889203 
+
+###### **<mark>Dilluns 7</mark> SERVEI DE CANGURATGE Pinxo 7 de setembre** 
+
+**<mark>Diumenge 13</mark> RUTA GUIADA DE SENDERISME – Gavarres - Font Josepa** Hora de sortida: 08.30 h Temps total 3 h 45 m. Desnivell acumulat: 269 m 
+
+De 8 a 14h al Pavelló Municipal d’Esports Dirigit a infants de 3 a 12 anys Places limitades. Organitza Consell Comarcal del Baix 
+
+###### **<mark>Dijous 17</mark> INSCRIPCIONS** 
+
+
+Per més informació i/o descarregarvos l’gdA: <u>https://santacristina.cat/agenda.htm l</u> Tel. 972 83 70 10 
+
+
+l’agendA de Santa Cristina l’gdA d’Aro 
+
+Ajuntament de Santa Cristina d’Aro
+
+<!-- pàgina 3 -->
+
+<u>aro-turisme/online</u> 
+
+**cursos de català (N** ivell bàsic 1, 2 i 3 i conversa en català) D’11 a 12.30 h a l’edifici social de l’Ajuntament Més informació: <u>igualtat@santacristina.cat</u> o al 637889203 
+
+Inscripcions a: <u>igualtat@santacristina.cat o al 637</u> 889 203 
+
+i conversa en català) **<mark>Dijous 24</mark>** D’11 a 12.30 h a l’edifici social de **HORA DEL CONTE per a infants** l’Ajuntament **amb Necessitats Educatives** Més informació: **Especials: Lectoguau** (Amb gos de <u>igualtat@santacristina.cat</u> o al suport) 637889203 Per infants de primària **<mark>Divendres 18</mark>** Lloc:  Pati de la biblioteca **CLUB DE LECTURA:** **_Perfectament_** Hora: 17.30 h **_Imperfecta_ de Carla Gràcia** Places limitades, Cal inscripció Amb la presència de l’autora prèvia a l’app/Web municipal Activitat gratuïta i oberta a tothom. Activitat gratuïta Lloc: Pati de la biblioteca **<mark>Divendres 25</mark>** Hora: 18.30 h **ESPECTACLE DE DANSA** S’oferirà servei de canguratge per **CONTEMPORÀNIA: La sabata que** infants de 3 a 12 anys. **surt del pas.** Disponible el llibre a la biblioteca Inspirat en el conte “Les sabates 
+
+###### **<mark>Cada dissabte</mark> MERCAT SETMANAL** 
+
+Lloc: Plaça del Mercat Hora: De 8.00 a 14.00 h **VISITES ALS DIORAMES DE SOLIUS** Lloc: Monestir Cistercenc de Solius Visites per a grups reduïts. Horari: De 11.00 a 13.00 h i de 15.00 a 17.00 h Cal reserva prèvia al tel. 972 83 70 84 
+
+**<mark>Divendres 25</mark> ESPECTACLE DE DANSA CONTEMPORÀNIA: La sabata que surt del pas.** Inspirat en el conte “Les sabates vermelles” de Hans Christian Andersen. Al finalitzar, debat sobre la temàtica de la pertinença, l'exclusió i la construcció d'identitat. Creació i interpretació: Claudia Auzinge. Activitat gratuïta i oberta a tothom. Lloc: Espai Ridaura Hora: A les 18.30h 
+
+**<mark>Tot el mes</mark> VISITES GUIADES al gran museu de la màgia, col·lecció Xevi** Visites concertades. Cal reserva <u>prèvia al telèfon: 607 23 79 11</u> 
+
+**<mark>Dissabte 19</mark> PÍNDOLES FORMATIVES Cicle de xerrades i ponències amb experts a la biblioteca:** 
+
+**HORARI DE L’OFICINA DE TURISME** De dilluns a diumenge de 10.00 a 14.00 h 
+
+**_Religions i supersticions a l’antic Egipte_** amb el Dr. Xavier Martínez (Egiptòleg) Hora: 11.00 h Lloc:  Biblioteca Municipal Entrada lliure i gratuïta Cal inscripció prèvia a l’APP municipal o a la web de l’ajuntament **VERMUT LITERARI** **_-_ Descobrint Mercè Rodoreda – Em vaig enamorar d’un personatge!** Hora: 12.00 h Lloc:  Plaça de l’Església de Romanyà Descripció: Mentre feia les primeres temptatives d’escriure Mirall trencat, Mercè Rodoreda va escriure a raig La plaça del Diamant i explicava que va costar-li molt abandonar el personatge de la Natàlia, la Colometa, perquè se n’havia enamorat. En aquest vermut literari parlarem de les relacions entre l’autora i els seus personatges i acompanyarem les nostres reflexions d’un bon vermut, alimentarem el cos i l’ànima! Públic: Juvenil i Adult Preu: 3,00€ majors de 12 anys. Tiquets: <u>https://entradas.codetickets.com/e ntradas/id/34259/santa-cristina-</u> 
+
+**ACTIVITATS RECURRENTS DE L’ÀREA D’ESPORTS** 
+
+**SHAMBADA** Horari: Dilluns i dijous de 19.00 a 20.00 h al gimnàs de l’ Escola Pedralta **HIPOPRESSIUS NIVELL AVANÇAT** Horari: Dilluns i dijous de 20.10 a 20.40 h  al gimnàs de l’Escola Pedralta Dijous de 9.15 a 9.45 h al Pavelló Municipal d’Esports **GYMNO-IOGA** 
+
+**<mark>Diumenge 27</mark> RUTA GUIADA DE SENDERISME – Puig de les Cols i Pedralta** Hora de sortida: 08.30 h Temps total 4 h 30 m Desnivell acumulat: 480 m Distància total: 10,5 Km. Tipus de recorregut: Circular Dificultat: nivell 4 /5– Per persones que caminen amb regularitat Punt de sortida: Aparcament de Can Llaurador Altitud mínima 59 m Altitud màxima 428 m Preu: 3,00€ majors de 12 anys. Tiquets: <u>https://entradas.codetickets.com/e ntradas/id/36198/santa-cristinaaro-turisme/online</u> 
+
+Horari: Dilluns i dimecres de 21.00 a 22.00 h al Pavelló Municipal d’Esports **HIPOPRESSIUS NIVELL INICIAL** Horari: Dijous de 8.30 a 9.00 h al Pavelló Municipal d’Esports Inscripcions a <u>https://formacio.santacristina.cat/</u> 
+
+**<mark>Dimecres 30</mark>** 
+
+**Inici ESPAI FAMILIAR** Cada dimecres de 16 a 18 h A l’escola Bressol El Guirigall Dirigit a famílies embarassades o amb infants nascuts a partir del gener del 2025 
+
+
+l’agendA de Santa Cristina l’gdA d’Aro 
+
+Ajuntament de Santa Cristina d’Aro
+
+<!-- pàgina 4 -->
+
+###### **ALTRES ACTIVITATS PERIÒDIQUES I PUNTUALS DE LES ENTITATS I ASSOCIACIONS DEL MUNICIPI** 
+
+###### **<mark>ASSOCIACIÓ DE DONES PER LA IGUALTAT ERMESSENDA DE SANTA CRISTINA D'ARO</mark>** 
+
+Tel. 667 980 085 / <u>associacioermessenda@gmail.com</u> **ACTIVITATS RECURRENTS** 
+
+###### <u>Dilluns</u> 
+
+**Ioga Terapèutic** De 9.30 a 10.30 h Pati Biblioteca <u>Dimarts:</u> **Senderisme o marxa nòrdica** : De 20.00 a 21.30 h, trobada darrere l’aparcament de Can Xerta <u>Dimecres:</u> **Encants** :  Recepció objectes de 9.00 a 11.30 h. Deixalleria **Sardanes:** De 20.00 a 21.30h.  Plaça Mn. Baldiri Reixac <u>Dijous:</u> **Ioga Terapèutic:** De 9.30 a 10.30 h. Pati Biblioteca 
+
+###### **<mark>INFORMACIÓ D’INTERÈS D’ENTITATS DEL MUNICIPI CLUB BÀSQUET CRISTINENC</mark>** 
+
+**<mark>Inici dels entrenaments</mark>** <mark>el dia 31 d’agost + info al pavelló d’esports i a</mark> <u><mark>cbcristinenc@gmail.com</mark></u> 
+
+###### **<mark>CLUB PATI CRISTINENC</mark>** 
+
+**<mark>Inici dels entrenaments</mark>** <mark>amb el nou curs escolar</mark> 
+
+<mark>+ info al pavelló d’esports i a</mark> <u><mark>cpcristinenc@hotmail.com</mark></u> <mark>/ Tel. 606 70 91 30</mark> 
+
+**<mark>CLUB ESPORTIU CRISTINENC Inici dels entrenaments</mark>** <mark>el dia 15 d’agost + info al pavelló d’esports i a</mark> <u><mark>cecristinenc1982@gmail.com</mark></u> 
+
+###### **<mark>CLUB ATLÈTIC SANTA CRISTINA</mark>** 
+
+**<mark>Inici dels entrenaments</mark>** <mark>amb el nou curs escolar + info al pavelló d’esports</mark> 
+
+###### **<mark>ASSOCIACIÓ ESPORTIVA MATXACUCA</mark>** 
+
+Obertura de les instal·lacions amb el nou curs escolar <mark>+ info al pavelló d’esports i a</mark> <u><mark>secretaria.matxacuca@gmail.com</mark></u> 
+
+###### **<mark>CLUB CICLISTA ATARAXIA</mark>** 
+
+Facebook/ MinyonsdeSantaCristina Tik Tok MinyonsdeSC 
+
+###### **<mark>LIRICAT</mark>** 
+
+<mark>La teva associació musical a Santa Cristina</mark> 
+
+**<mark>Diess:</mark>** <mark>Dilluns Inici de curs amb el nou curs escolar el mes de setembre Lloc: Espai Ridaura + info @somliricat</mark> 
+
+###### **<mark>ASSOCIACIÓ ETC DE TEATRE I CINEMA</mark>** 
+
+**<mark>Dies:</mark>** <mark>Dimecres Inici de curs amb el nou curs escolar el mes de setembre Lloc: Espai Ridaura</mark> 
+
+<mark>+ info al pavelló d’esports i a</mark> <u><mark>fexpocu@hotmail.com</mark></u> <mark>/ Tel. 649 45 88 97</mark> 
+
+###### **<mark>CLUB TENNIS TAULA SANTA CRISTINA</mark>** 
+
+Entrenaments i obertura de les instal·lacions amb el nou curs 
+
+escolar 
+
+<mark>+ info al pavelló d’esports i a</mark> <u><mark>kikotorres2@hotmail.com</mark></u> <mark>/ Tel. 649</mark> 
+
+<mark>62 99 80</mark> 
+
+###### **<mark>COLLA CASTELLERA MINYONS DE SANTA CRISTINA</mark>** 
+
+###### **Assaigs:** 
+
+Dimecres de 19.15h a 21:30h Divendres de 20: 00 a 22:00h <u>www.minyonsdesantacristina.cat</u> 
+
+Pont de la Font del Rei, 1, 17246 anta Cristina d'Aro, Girona Instagram @MinyonsdeSC Twitter X @MinyonsdeSC 
+
+Per més informació i/o descarregarl’agendA vos l’gdA: de Santa Ajuntament de Santa Cristina d’Aro <u>https://santacristina.cat/agenda.html</u> Cristina Tel. 972 83 70 10 l’gdA d’Aro
+
+<!-- pàgina 5 -->
+
+## l’gdA 
+
+Aquest Setembre destaquem... **FESTES I ACTES POPULARS Divendres 11 de setembre** 
+
+###### **DIADA DE CATALUNYA** 
+
+El dia 11 de setembre se celebraran els actes commemoratius de la Diada Nacional de Catalunya. 
+
+Els actes de la Diada tindran lloc a la plaça Mn. Baldiri Reixac. 
+
+A les 12.30h, el tradicional parlament de les autoritats, que precedirà un pilar de la colla castellera _Minyons de Santa Cristina._ 
+
+Per acabar gaudirem de ½ audició de sardanes amb la cobla Ciutat de Girona 
+
+En acabar, la organització oferirà un aperitiu per tothom. 
+
+###### **<u>PROGRAMACIÓ</u>** 
+
+**Lloc: Plaça Mn. Baldiri Reixac A les 12.30 h: Parlament de les autoritats A les 12.50 h: Pilar de la colla castellera Minyons de Santa Cristina** 
+
+**A les 13.00 h: ½ audició de sardanes a càrrec de la cobla Ciutat de Girona En acabar: Aperitiu per tothom** 
+
+##### **Dies 12 i 13 de setembre** 
+
+###### **FESTA MAJOR DE ROMANYÀ** 
+
+El veïnat de Romanyà celebra la seva Festa Major coincidint amb el segon diumenge de setembre. 
+
+La programació començarà el dissabte 12 al vespre, a la plaça de l’església de Romanyà amb una sèrie d’activitats que organitza l'Associació de veïns del Disseminat de Romanyà de la Selva. 
+
+A partir de les 20.00 h: Sopar popular (Obert a tothom, cadascú ha de portar menjar i begudes. El menjar s'oferirà en taules d'accés lliure per tal que tothom pugui tastar les diferents receptes. + informació al tel. 629 491 539 
+
+Per acabar la jornada, hi haurà ball amb Disco Mòbil. 
+
+Aquesta activitat està organitzada per l’Associació de veïns del Disseminat de Romanyà de la Selva. 
+
+Diumenge 13, les activitats començaran a les 08.30h amb la Ruta Guiada de Senderisme _Gavarres – Font Josepa,_ un recorregut de 10,5 km de llargada per les Gavarres on visitarem un bosquet de bambú, diversos miradors i Font Josepa. 
+
+Venda de tiquets a l’enllaç: <u>https://entradas.codetickets.com/entradas/id/3 6196/santa-cristina-aro-turisme/online</u> 
+
+A les 12.00h se celebrarà un ofici solemne a l’església de Sant Martí de Romanyà. 
+
+l’agendA de Santa Cristina l’gdA d’Aro 
+
+
+En acabar, la cobla _La Principal_ 
+
+
+Ajuntament de Santa Cristina d’Aro
+
+<!-- pàgina 6 -->
+
+_de Banyoles_ ens oferirà 1/2 audició de sardanes. 
+
+En acabar l’audició la organització oferirà un aperitiu per a tothom 
+
+A les 19.00 h, a l’església de Sant Martí se celebrarà un concert de piano a càrrec de Yoko Suzuki. 
+
+El concert està organitzat per l’Associació de veïns Romanyà de la Selva Aforament limitat. Reserves al tel. 619 537 418 Taquilla inversa (Mínim 10 euros). S’oferirà refrigeri 
+
+Us hi esperem! 
+
+###### **<u>PROGRAMACIÓ Dissabte 12</u>** 
+
+**A partir de les 20.00 h: Sopar popular En acabar: Ball amb DJ** **<u>Diumenge 13</u> A les 8.30 h: Ruta guiada de senderisme – Gavarres - Font Josepa A les 12.00 h: Solemne Ofici A la sortida: ½ audició de sardanes a càrrec de la cobla** **_La Principal de Banyoles_ En acabar: Aperitiu per tothom A les 19.00 h: concert de Yoko Suzuki - piano** 
+
++ informació a www.santacristina.cat 
+
+**Els horaris dels actes poden patir variacions. Consulteu la informació actualitzada a** **<u>www.santacristina.cat</u> i a les nostres xarxes socials** 
+
+l’agendA Ajuntament de de Santa Santa Cristina d’Aro Cristina l’gdA d’Aro
+
