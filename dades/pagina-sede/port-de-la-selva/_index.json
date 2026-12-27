@@ -1276,21 +1276,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 1268,
+  "total": 1271,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 1268,
-  "documents_text": 1172,
+  "documents": 1271,
+  "documents_text": 1175,
   "sense_text": 34,
   "errors": 22,
-  "paraules": 8970544,
+  "paraules": 8976136,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 23564
+  "pagines_pdf": 23577
  },
  "documents": [
   {
@@ -26272,10 +26272,57 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--917bf6.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--13357a",
+   "classe": "document",
+   "tipus": "pagina-sede",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17140",
+   "titol": "20210324_Conveni_ElPortdelaSelva",
+   "url": "https://elportdelaselva.eadministracio.cat/preview-document/2199f0da-61e3-487a-92a2-6edf3a8edf74",
+   "pagines": 9,
+   "paraules": 3818,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--13357a.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1a0984",
+   "classe": "document",
+   "tipus": "pagina-sede",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17140",
+   "titol": "20210126_Resolució_Decret d&#039;Alcaldia_ Decret de Presidència _DECRET 2021-0034 [Resolució d&#039;Alcaldia - aprovació pacte d alcaldes energia i clima",
+   "url": "https://elportdelaselva.eadministracio.cat/preview-document/ea34bc05-e930-419a-b79e-d9269f2c341c",
+   "pagines": 2,
+   "paraules": 727,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1a0984.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--538ed2",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17140",
+   "titol": "Conveni de col·laboració entre l&#039;Ajuntament del Port de la Selva i el Club Esportiu Aligots",
+   "url": "https://elportdelaselva.eadministracio.cat/preview-document/dbf6e62c-a11a-4c2f-a7fb-8a578bf1d74c",
+   "data": null,
+   "dins_de": "https://elportdelaselva.eadministracio.cat/transparency/aa162785-0ce5-4c02-9674-1944c08d1d4e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1047,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "bdc76ac45a6452f7cac0af767f8d993142965ec9da5ea3d207f0ca5219a4cbe2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--538ed2.md"
   }
  ],
- "pendents": 161,
+ "pendents": 158,
  "avisos": [
-  "port-de-la-selva: 158 dels 218 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "port-de-la-selva: 157 dels 217 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }

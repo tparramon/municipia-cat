@@ -1,0 +1,256 @@
+{
+ "municipi": {
+  "ine": "08191",
+  "nom": "Sallent",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "https://www.sallent.cat",
+  "slug_portal": "sallent"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "url": "https://www.sallent.cat/ajuntament/consistori/decrets-i-resolucions"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.sallent.cat/tinformem/gestio-economica-i-patrimoni/pressupostos"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.sallent.cat/tinformem/normativa/174-ordenances-fiscals"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.sallent.cat/tinformem/gestio-economica-i-patrimoni/execucio-pressupostaria-trimestral"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+    "url": "https://www.sallent.cat/tinformem/normativa/resolucions-judicials"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.sallent.cat/govern-obert/239-participacio-ciutadana/reglaments-de-participacio"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.sallent.cat/tinformem/subvencions/subvencions-rehabilitacio-dhabitatges"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.sallent.cat/tinformem/subvencions/subvencions-publica-concurrencia-entitats"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.sallent.cat/tinformem/gestio-economica-i-patrimoni/compliment-objectius-estabilitat-pressupostaria"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+    "url": "https://www.sallent.cat/tinformem/subvencions/subvencions-directes-convenis-entitats"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.sallent.cat/tinformem/subvencions/subvencions-pel-foment-de-la-contractacio-laboral"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.sallent.cat/tinformem/subvencions/subvencions-per-impulsar-lemprenedoria"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "url": "https://www.sallent.cat/ajuntament/personal-de-lajuntament/empleats-publics"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.sallent.cat/tinformem/subvencions/subvencions-programa-arranjament-habitatges"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.sallent.cat/ajuntament/organs-de-govern/ple-municipal"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.sallent.cat/tinformem/subvencions/pla-estrategic-de-subvencions"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.sallent.cat/tinformem/subvencions"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sallent.cat/ajuntament"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sallent.cat/ajuntament/consistori/organismes-dependents-o-vinculats/consell-escolar-municipal"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sallent.cat/ajuntament/consistori/organismes-dependents-o-vinculats/consell-de-medi-ambient-i-sostenibilitat"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sallent.cat/ajuntament/consistori/organismes-dependents-o-vinculats/1608-consell-municipal-desports"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sallent.cat/ajuntament/consistori/regidories-organitzacio-municipal/accio-verda"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sallent.cat/ajuntament/consistori/organismes-dependents-o-vinculats/consell-de-participacio-de-centre-de-la-residencia-sant-bernat"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sallent.cat/ajuntament/consistori/regidories-organitzacio-municipal/area-de-cicles-de-la-vida-infancia-adolescencia-joventut-i-gent-gran"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sallent.cat/ajuntament/consistori/regidories-organitzacio-municipal/accio-social-serveis-i-politiques-socials"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sallent.cat/ajuntament/consistori/mocions-presentades"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sallent.cat/ajuntament/consistori/organismes-dependents-o-vinculats"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+    "url": "https://www.sallent.cat/ajuntament/editorials-dels-grups-municipals/erc-sallent"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+    "url": "https://www.sallent.cat/ajuntament/editorials-dels-grups-municipals/fem-poble"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+    "url": "https://www.sallent.cat/ajuntament/editorials-dels-grups-municipals/junts-per-sallent-cabrianes-i-cornet"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sallent.cat/ajuntament/consistori/codi-de-conducta-dels-alts-carrecs"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sallent.cat/ajuntament/consistori/pla-de-mesures-antifrau"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sallent.cat/ajuntament/consistori/organitzacio-politica"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sallent.cat/ajuntament/consistori/resultats-electorals"
+   }
+  ]
+ },
+ "revisat": "2026-12-27",
+ "motor": "6",
+ "resum": {
+  "total": 4,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 4,
+  "documents_text": 4,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 207082,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 618
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d7fe51",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08191",
+   "titol": "Consulta els documents dels decrets de gener de 2026",
+   "url": "https://www.sallent.cat/documents/19868395/21654526/1-+Llibre+decrets+gener.pdf/bc182f87-3f79-4c28-acf8-41a162b7ce70",
+   "data": "2026",
+   "pdf": "https://www.sallent.cat/documents/19868395/21654526/1-+Llibre+decrets+gener.pdf/bc182f87-3f79-4c28-acf8-41a162b7ce70",
+   "dins_de": "https://www.sallent.cat/ajuntament/consistori/decrets-i-resolucions",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 31027,
+   "pagines": 107,
+   "extraccio": "text-natiu",
+   "sha256": "a9c342247afc5d82e19bc26870900181ab0143377a17a62aa5cec2b812ddc6d9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d7fe51.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--078650",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08191",
+   "titol": "1a4ec4e1 a969 4f94 aeab d0f7322828f3",
+   "url": "https://www.sallent.cat/documents/19868395/21654526/2-+Llibre+decrets+febrer.pdf/1a4ec4e1-a969-4f94-aeab-d0f7322828f3",
+   "data": null,
+   "pdf": "https://www.sallent.cat/documents/19868395/21654526/2-+Llibre+decrets+febrer.pdf/1a4ec4e1-a969-4f94-aeab-d0f7322828f3",
+   "dins_de": "https://www.sallent.cat/ajuntament/consistori/decrets-i-resolucions",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 67010,
+   "pagines": 187,
+   "extraccio": "text-natiu",
+   "sha256": "c2c5e6f81a4972cd92e5afe01a7e8c8726688a84aab19b6fc2a1b82c7d2518bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--078650.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--55a238",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08191",
+   "titol": "Consulta els documents dels decrets de febrer de 2026",
+   "url": "https://www.sallent.cat/documents/864309/20912013/2-+Llibre+decrets+febrer.pdf/8bccf7be-41d6-4174-b4d0-52e77954c9a2",
+   "data": "2026",
+   "pdf": "https://www.sallent.cat/documents/864309/20912013/2-+Llibre+decrets+febrer.pdf/8bccf7be-41d6-4174-b4d0-52e77954c9a2",
+   "dins_de": "https://www.sallent.cat/ajuntament/consistori/decrets-i-resolucions",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 67866,
+   "pagines": 187,
+   "extraccio": "text-natiu",
+   "sha256": "9aafa5bd4c12277272b7e86c4011922e17fade08de93a9717616ecbfb8c48e37",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--55a238.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--da1a77",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08191",
+   "titol": "Consulta els documents dels decrets de març de 2026",
+   "url": "https://www.sallent.cat/documents/19868395/21654526/3-+Llibre+decrets+mar%C3%A7.pdf/4f6788a8-3334-4980-9362-da97ce2af093",
+   "data": "2026",
+   "pdf": "https://www.sallent.cat/documents/19868395/21654526/3-+Llibre+decrets+mar%C3%A7.pdf/4f6788a8-3334-4980-9362-da97ce2af093",
+   "dins_de": "https://www.sallent.cat/ajuntament/consistori/decrets-i-resolucions",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 41179,
+   "pagines": 137,
+   "extraccio": "text-natiu",
+   "sha256": "99729bbec680c78fca02709c6c37e6e0cfac25588e9ac0c34019d09ec238e28e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--da1a77.md"
+  }
+ ],
+ "pendents": 487,
+ "en_curs": true
+}
