@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 721,
   "pagines": 135,
   "pagines_text": 41,
   "documents": 586,
-  "documents_text": 473,
+  "documents_text": 498,
   "sense_text": 94,
-  "errors": 95,
-  "paraules": 2430335,
+  "errors": 70,
+  "paraules": 2497807,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 36,
   "seccions_antigues": 6,
   "actualitzat_propi": "2025-12-18",
   "seccions_propies_amb_data": 4,
   "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 5108
+  "pagines_pdf": 5323
  },
  "documents": [
   {
@@ -3365,12 +3365,16 @@
    "titol": "Pla de protecció civil — Aprovació definitiva — Pla de prevenció d'incendis forestals (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=636706",
    "data": "2026-07-01",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/ade24b5c-53ea-4287-b202-7ddaeceed3d7/info?ens=4311350006",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/11809370",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=636706"
+   "paraules": 35943,
+   "pagines": 130,
+   "extraccio": "text-natiu",
+   "sha256": "d84c1f5d445801fece1097aca6ba279812da177038679381e91d75d9f727a642",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--581304.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7e5255",
@@ -5095,16 +5099,20 @@
    "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (TA 0)",
    "url": "http://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=567719",
    "data": "2025-05-27",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/67bf2b8e-a8fb-4031-a36b-a0b56c70b02e/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18669215",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=567719"
+   "paraules": 12012,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "1341627c84724c4eec12e262a5e38180e81fc1a756f5cb0629c9cf3f3f76f4b2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--82c792.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4202f",
@@ -5329,16 +5337,20 @@
    "titol": "Borsa de treball de places d'Agutzil — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=644553",
    "data": "2026-08-20",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/657c4974-fc8f-40df-bae1-26f6d01d489c/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21309288",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=644553"
+   "paraules": 222,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0f652754a945e40123024e7073c4e3a20c9973ad69efa5240cee16d39c89f290",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eea6e6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58d14c",
@@ -5427,16 +5439,20 @@
    "titol": "Borsa de treball de places d'Agutzil — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=634937",
    "data": "2026-06-19",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/4150e8fd-d647-4b2d-be25-33b860a3209f/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21309288",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=634937"
+   "paraules": 1113,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "37d185e8523374757937b9f025636498989503bfa5701f569b2ccda7effc7e22",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--670eba.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e908a7",
@@ -5543,16 +5559,20 @@
    "titol": "Borsa de treball de places d'Agutzil — Llista d'admesos i exclosos. Tribunal (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=629274",
    "data": "2026-05-25",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/961c933b-850d-442b-983c-ca55eb9861bd/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21309288",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=629274"
+   "paraules": 650,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "84fd57860cb0e77de672345f6aec748a2a86e1010ee03f3dc781ca7050a0b72f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--dfcf77.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a32ee7",
@@ -6414,7 +6434,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/70745",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/05/20030516/BOPT_20030516_026_026.pdf&ab7339000cf86d9cfa86dcb8360fbb51ab5e4fd98f79ae1520c88c774627ed5c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/05/20030516/BOPT_20030516_026_026.pdf&ab7339000cf86d9cfa86dcb8360fbb51ab5e4fd98f79ae1520c88c774627ed5c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/05/20030516/BOPT_20030516_026_026.pdf&ab7339000cf86d9cfa86dcb8360fbb51ab5e4fd98f79ae1520c88c774627ed5c: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1414f8",
@@ -6505,7 +6525,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/70745",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020920/BOPT_20020920_011_011.pdf&143e3cfe9366b0c09755e3b244c1d163f624ed0a0069c8efd4e82ea2c48506f4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020920/BOPT_20020920_011_011.pdf&143e3cfe9366b0c09755e3b244c1d163f624ed0a0069c8efd4e82ea2c48506f4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020920/BOPT_20020920_011_011.pdf&143e3cfe9366b0c09755e3b244c1d163f624ed0a0069c8efd4e82ea2c48506f4: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--86804c",
@@ -6597,7 +6617,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/70745",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020318/BOPT_20020318_014_015.pdf&400af928f2f3878a84980febb8650c01642f1c1f2d38016d2cde00f50e18f710 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020318/BOPT_20020318_014_015.pdf&400af928f2f3878a84980febb8650c01642f1c1f2d38016d2cde00f50e18f710 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020318/BOPT_20020318_014_015.pdf&400af928f2f3878a84980febb8650c01642f1c1f2d38016d2cde00f50e18f710: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e05994",
@@ -6685,7 +6705,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/70745",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/02/20020202/BOPT_20020202_016_016.pdf&22a880061dea2f14ee72e85a02f6772ca37aba639934a3069ed0da5a2924fab2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/02/20020202/BOPT_20020202_016_016.pdf&22a880061dea2f14ee72e85a02f6772ca37aba639934a3069ed0da5a2924fab2 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/02/20020202/BOPT_20020202_016_016.pdf&22a880061dea2f14ee72e85a02f6772ca37aba639934a3069ed0da5a2924fab2: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a527c7",
@@ -6777,7 +6797,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/64709",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/04/20040423/BOPT_20040423_033_033.pdf&ccbc77111fd2b47e063d29197306a68b8297f2d915577fc76552803abc2586aa (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/04/20040423/BOPT_20040423_033_033.pdf&ccbc77111fd2b47e063d29197306a68b8297f2d915577fc76552803abc2586aa (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/04/20040423/BOPT_20040423_033_033.pdf&ccbc77111fd2b47e063d29197306a68b8297f2d915577fc76552803abc2586aa: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce4902",
@@ -6871,7 +6891,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/64709",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/11/20031115/BOPT_20031115_029_029.pdf&a13bd149dbac7c5dc4224137df17a40cee82df276e6df34aa6e19f6cbdcfba46 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/11/20031115/BOPT_20031115_029_029.pdf&a13bd149dbac7c5dc4224137df17a40cee82df276e6df34aa6e19f6cbdcfba46 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/11/20031115/BOPT_20031115_029_029.pdf&a13bd149dbac7c5dc4224137df17a40cee82df276e6df34aa6e19f6cbdcfba46: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c903c",
@@ -6967,7 +6987,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/64709",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030312/BOPT_20030312_024_024.pdf&54224c52a0468a06d7cbfa4867c4e96c5b6a18ac4935c358d4253b7906857bdf (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030312/BOPT_20030312_024_024.pdf&54224c52a0468a06d7cbfa4867c4e96c5b6a18ac4935c358d4253b7906857bdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030312/BOPT_20030312_024_024.pdf&54224c52a0468a06d7cbfa4867c4e96c5b6a18ac4935c358d4253b7906857bdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--a18bf4",
@@ -7042,7 +7062,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/64709",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/02/20030211/DOGC_20030211_126_126.pdf&18dbcadf13311d3e3b92a248234992f705d792299849aad959648793a4b61413 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/02/20030211/DOGC_20030211_126_126.pdf&18dbcadf13311d3e3b92a248234992f705d792299849aad959648793a4b61413 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/02/20030211/DOGC_20030211_126_126.pdf&18dbcadf13311d3e3b92a248234992f705d792299849aad959648793a4b61413: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--723870",
@@ -7117,7 +7137,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/64709",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/02/20030207/BOPT_20030207_007_007.pdf&d8e1f7c785cfaeb16559f8e91a6cb8b2df1b492058fa5d966315f4a7f0cd7e44 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/02/20030207/BOPT_20030207_007_007.pdf&d8e1f7c785cfaeb16559f8e91a6cb8b2df1b492058fa5d966315f4a7f0cd7e44 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/02/20030207/BOPT_20030207_007_007.pdf&d8e1f7c785cfaeb16559f8e91a6cb8b2df1b492058fa5d966315f4a7f0cd7e44: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--a0f236",
@@ -7193,7 +7213,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109842",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051010/BOPT_20051010_014_014.pdf&a72366455f49044bbf41cdf63aa449114240aff258202fbf547bd6c934ea57d5 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051010/BOPT_20051010_014_014.pdf&a72366455f49044bbf41cdf63aa449114240aff258202fbf547bd6c934ea57d5 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051010/BOPT_20051010_014_014.pdf&a72366455f49044bbf41cdf63aa449114240aff258202fbf547bd6c934ea57d5: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--243448",
@@ -7270,7 +7290,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109842",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/11/20041102/BOPT_20041102_018_019.pdf&8e99fb30d15f834eb7cfb0b7b3ca9a2d9722092296912f35ea6d9fdcbb1c8f6c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/11/20041102/BOPT_20041102_018_019.pdf&8e99fb30d15f834eb7cfb0b7b3ca9a2d9722092296912f35ea6d9fdcbb1c8f6c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/11/20041102/BOPT_20041102_018_019.pdf&8e99fb30d15f834eb7cfb0b7b3ca9a2d9722092296912f35ea6d9fdcbb1c8f6c: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1d33fc",
@@ -7346,7 +7366,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109842",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/06/20040611/DOGC_20040611_063_064.pdf&60a0788e69e0f03c4d03e49030d4749f7e0ba4601b59f5541413da32128a1c01 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/06/20040611/DOGC_20040611_063_064.pdf&60a0788e69e0f03c4d03e49030d4749f7e0ba4601b59f5541413da32128a1c01 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/06/20040611/DOGC_20040611_063_064.pdf&60a0788e69e0f03c4d03e49030d4749f7e0ba4601b59f5541413da32128a1c01: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e5da2c",
@@ -7441,7 +7461,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109842",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/06/20040610/BOPT_20040610_039_039.pdf&8e1c4b4fe9df29cb8bf876948f1752f76bae7934b410d9dc3f4cb886ee609f1d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/06/20040610/BOPT_20040610_039_039.pdf&8e1c4b4fe9df29cb8bf876948f1752f76bae7934b410d9dc3f4cb886ee609f1d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/06/20040610/BOPT_20040610_039_039.pdf&8e1c4b4fe9df29cb8bf876948f1752f76bae7934b410d9dc3f4cb886ee609f1d: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--46d843",
@@ -7517,7 +7537,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109842",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/04/20040422/BOPT_20040422_046_047.pdf&6022fa7bbe0d7984e9b174ef7ed4140cadc2cd5eea45ac052c9cb6b4d0bc9ac9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/04/20040422/BOPT_20040422_046_047.pdf&6022fa7bbe0d7984e9b174ef7ed4140cadc2cd5eea45ac052c9cb6b4d0bc9ac9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/04/20040422/BOPT_20040422_046_047.pdf&6022fa7bbe0d7984e9b174ef7ed4140cadc2cd5eea45ac052c9cb6b4d0bc9ac9: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--936ac3",
@@ -7594,7 +7614,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109842",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/04/20040420/DOGC_20040420_167_167.pdf&349fe6f8d848bccf9980da5fb95eaa94453fd2df7cdbd671b45bedf48c086737 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/04/20040420/DOGC_20040420_167_167.pdf&349fe6f8d848bccf9980da5fb95eaa94453fd2df7cdbd671b45bedf48c086737 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/04/20040420/DOGC_20040420_167_167.pdf&349fe6f8d848bccf9980da5fb95eaa94453fd2df7cdbd671b45bedf48c086737: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--964223",
@@ -7670,7 +7690,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109842",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/04/20040417/BOPT_20040417_017_017.pdf&3a51bf58a4fcce2a926824ad20b22c9731e70164f5d42a25756d8d74eb4e16f7 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/04/20040417/BOPT_20040417_017_017.pdf&3a51bf58a4fcce2a926824ad20b22c9731e70164f5d42a25756d8d74eb4e16f7 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/04/20040417/BOPT_20040417_017_017.pdf&3a51bf58a4fcce2a926824ad20b22c9731e70164f5d42a25756d8d74eb4e16f7: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--feaa93",
@@ -7747,7 +7767,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/149365",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/09/20060901/BOPT_20060901_011_011.pdf&76e1f40c1ce73b026927b8d0ddbcf08ec726f9e150c02831cc8f8ad113e0fdd6 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/09/20060901/BOPT_20060901_011_011.pdf&76e1f40c1ce73b026927b8d0ddbcf08ec726f9e150c02831cc8f8ad113e0fdd6 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/09/20060901/BOPT_20060901_011_011.pdf&76e1f40c1ce73b026927b8d0ddbcf08ec726f9e150c02831cc8f8ad113e0fdd6: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d7884e",
@@ -7824,7 +7844,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/149365",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051017/BOPT_20051017_017_018.pdf&b56e1806bc2e2fa148ea4e4679444eae61b12f808bc81148da722fe4707b6acc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051017/BOPT_20051017_017_018.pdf&b56e1806bc2e2fa148ea4e4679444eae61b12f808bc81148da722fe4707b6acc (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051017/BOPT_20051017_017_018.pdf&b56e1806bc2e2fa148ea4e4679444eae61b12f808bc81148da722fe4707b6acc: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--35a147",
@@ -7900,7 +7920,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/149365",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/05/20050513/DOGC_20050513_256_256.pdf&06a9d9887b139a882971253a3b2e1d68fb12c2690aaf2e7209d04bddeecf729a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/05/20050513/DOGC_20050513_256_256.pdf&06a9d9887b139a882971253a3b2e1d68fb12c2690aaf2e7209d04bddeecf729a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/05/20050513/DOGC_20050513_256_256.pdf&06a9d9887b139a882971253a3b2e1d68fb12c2690aaf2e7209d04bddeecf729a: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8d9335",
@@ -7976,7 +7996,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/149365",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/05/20050511/BOPT_20050511_019_019.pdf&6030ca19103d4f7138d072cb44376c922f20932da24e91c93fa7a32be7fd7fca (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/05/20050511/BOPT_20050511_019_019.pdf&6030ca19103d4f7138d072cb44376c922f20932da24e91c93fa7a32be7fd7fca (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/05/20050511/BOPT_20050511_019_019.pdf&6030ca19103d4f7138d072cb44376c922f20932da24e91c93fa7a32be7fd7fca: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ef2f5d",
@@ -8053,7 +8073,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/149365",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/01/20050125/BOPT_20050125_013_013.pdf&8c5cd7d871a84f35c79e7acef096cd9e1d11a77e3ffbdb4e2ee727bf28216126 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/01/20050125/BOPT_20050125_013_013.pdf&8c5cd7d871a84f35c79e7acef096cd9e1d11a77e3ffbdb4e2ee727bf28216126 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/01/20050125/BOPT_20050125_013_013.pdf&8c5cd7d871a84f35c79e7acef096cd9e1d11a77e3ffbdb4e2ee727bf28216126: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--763cb1",
@@ -8129,7 +8149,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/258512",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/06/20070615/BOPT_20070615_023_023.pdf&92bf6ca02a1fe94af3fb16e6b93886f117114612224ad3df75cfa6c2d99ef5c5 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/06/20070615/BOPT_20070615_023_023.pdf&92bf6ca02a1fe94af3fb16e6b93886f117114612224ad3df75cfa6c2d99ef5c5 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/06/20070615/BOPT_20070615_023_023.pdf&92bf6ca02a1fe94af3fb16e6b93886f117114612224ad3df75cfa6c2d99ef5c5: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ae723d",
@@ -8206,7 +8226,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/258512",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/08/20060825/BOPT_20060825_017_017.pdf&db6d3ef7eb50ad6db8d29bd78df5f1eab51020034822a1c97d8b8e2527819c15 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/08/20060825/BOPT_20060825_017_017.pdf&db6d3ef7eb50ad6db8d29bd78df5f1eab51020034822a1c97d8b8e2527819c15 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/08/20060825/BOPT_20060825_017_017.pdf&db6d3ef7eb50ad6db8d29bd78df5f1eab51020034822a1c97d8b8e2527819c15: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--781fad",
@@ -8288,7 +8308,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/258512",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/07/20060708/BOPT_20060708_039_039.pdf&7b3e30599a2471a213cb86b9d42f9430b9612897c9ce29021bde1c169d2d08e6 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/07/20060708/BOPT_20060708_039_039.pdf&7b3e30599a2471a213cb86b9d42f9430b9612897c9ce29021bde1c169d2d08e6 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/07/20060708/BOPT_20060708_039_039.pdf&7b3e30599a2471a213cb86b9d42f9430b9612897c9ce29021bde1c169d2d08e6: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a5b366",
@@ -8351,7 +8371,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/258512",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/04/20060426/BOPT_20060426_021_021.pdf&f7df3a0071c06372895411c82974e8d3da59f0032a74347acbc9256b842bfacc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/04/20060426/BOPT_20060426_021_021.pdf&f7df3a0071c06372895411c82974e8d3da59f0032a74347acbc9256b842bfacc (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/04/20060426/BOPT_20060426_021_021.pdf&f7df3a0071c06372895411c82974e8d3da59f0032a74347acbc9256b842bfacc: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b6a17c",
@@ -8414,7 +8434,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/258512",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/02/20060223/BOPT_20060223_027_027.pdf&62e59112e956bf01bae640ddae3d6c1de3ca1af30f405628532075c3132db1e9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/02/20060223/BOPT_20060223_027_027.pdf&62e59112e956bf01bae640ddae3d6c1de3ca1af30f405628532075c3132db1e9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/02/20060223/BOPT_20060223_027_027.pdf&62e59112e956bf01bae640ddae3d6c1de3ca1af30f405628532075c3132db1e9: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b74837",
@@ -8495,7 +8515,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/247438",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/10/20081002/BOPT_20081002_030_031.pdf&e0a35bc01aaa03e98f953b12db99a72071af3da8b51b6acd5c8165387d4fb704 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/10/20081002/BOPT_20081002_030_031.pdf&e0a35bc01aaa03e98f953b12db99a72071af3da8b51b6acd5c8165387d4fb704 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/10/20081002/BOPT_20081002_030_031.pdf&e0a35bc01aaa03e98f953b12db99a72071af3da8b51b6acd5c8165387d4fb704: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6007fa",
@@ -8558,7 +8578,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/247438",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/11/20071102/BOPG_20071102_013_013.pdf&99a154d6ac0cf05eb14cf0169e373e05ff0611cb7dd4fda288c5d37730ae00a4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/11/20071102/BOPG_20071102_013_013.pdf&99a154d6ac0cf05eb14cf0169e373e05ff0611cb7dd4fda288c5d37730ae00a4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/11/20071102/BOPG_20071102_013_013.pdf&99a154d6ac0cf05eb14cf0169e373e05ff0611cb7dd4fda288c5d37730ae00a4: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--380a56",
@@ -8640,7 +8660,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/247438",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/10/20071022/BOPT_20071022_013_013.pdf&577acabc82f7f22d573e6a515b0ae741d3fac2d2ec68ce974281d67cad70c023 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/10/20071022/BOPT_20071022_013_013.pdf&577acabc82f7f22d573e6a515b0ae741d3fac2d2ec68ce974281d67cad70c023 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/10/20071022/BOPT_20071022_013_013.pdf&577acabc82f7f22d573e6a515b0ae741d3fac2d2ec68ce974281d67cad70c023: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7c8764",
@@ -8721,7 +8741,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/247438",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/05/20070528/BOPT_20070528_013_013.pdf&999f462aad690e68dda67669332c3ce06bc51176395540585dc01c9a0cdee91e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/05/20070528/BOPT_20070528_013_013.pdf&999f462aad690e68dda67669332c3ce06bc51176395540585dc01c9a0cdee91e (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/05/20070528/BOPT_20070528_013_013.pdf&999f462aad690e68dda67669332c3ce06bc51176395540585dc01c9a0cdee91e: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f49b21",
@@ -8802,7 +8822,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/247438",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070321/BOPT_20070321_027_028.pdf&9d70db8bba4c8bf30194312277c356ef011593fabf3d62c3670c22e411a429e7 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070321/BOPT_20070321_027_028.pdf&9d70db8bba4c8bf30194312277c356ef011593fabf3d62c3670c22e411a429e7 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070321/BOPT_20070321_027_028.pdf&9d70db8bba4c8bf30194312277c356ef011593fabf3d62c3670c22e411a429e7: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a2bf2a",
@@ -8883,7 +8903,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/247438",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/01/20070118/BOPT_20070118_012_012.pdf&74dfa078a4ca4120ca482cc7b350d9cf31d8494e01d3f223a6663b95459e7661 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/01/20070118/BOPT_20070118_012_012.pdf&74dfa078a4ca4120ca482cc7b350d9cf31d8494e01d3f223a6663b95459e7661 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/01/20070118/BOPT_20070118_012_012.pdf&74dfa078a4ca4120ca482cc7b350d9cf31d8494e01d3f223a6663b95459e7661: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--017032",
@@ -8964,7 +8984,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/301121",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/12/20091228/T900_20091228_022_022.pdf&be57ef2fd5bffd78abd691fb0b68ed8660ab59bda797079617d139a7282480e2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/12/20091228/T900_20091228_022_022.pdf&be57ef2fd5bffd78abd691fb0b68ed8660ab59bda797079617d139a7282480e2 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/12/20091228/T900_20091228_022_022.pdf&be57ef2fd5bffd78abd691fb0b68ed8660ab59bda797079617d139a7282480e2: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--04823b",
@@ -9045,7 +9065,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/301121",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081227/BOPT_20081227_018_018.pdf&fbd630f8471f997266ed3feffc2497523d514d9956008e16e60beaa9ec4f1b46 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081227/BOPT_20081227_018_018.pdf&fbd630f8471f997266ed3feffc2497523d514d9956008e16e60beaa9ec4f1b46 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081227/BOPT_20081227_018_018.pdf&fbd630f8471f997266ed3feffc2497523d514d9956008e16e60beaa9ec4f1b46: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4493c2",
@@ -9126,7 +9146,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/301121",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/11/20081127/BOPT_20081127_020_020.pdf&199cde6663df476904f9e5434e324972599c618564623638534629435dbb06ab (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/11/20081127/BOPT_20081127_020_020.pdf&199cde6663df476904f9e5434e324972599c618564623638534629435dbb06ab (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/11/20081127/BOPT_20081127_020_020.pdf&199cde6663df476904f9e5434e324972599c618564623638534629435dbb06ab: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--defa54",
@@ -9207,7 +9227,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/301121",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/09/20080905/BOPT_20080905_011_012.pdf&8a8cec5eed7f2853d95f91fd66fbe03522b692c89bf20f4feeab2fc2a3831031 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/09/20080905/BOPT_20080905_011_012.pdf&8a8cec5eed7f2853d95f91fd66fbe03522b692c89bf20f4feeab2fc2a3831031 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/09/20080905/BOPT_20080905_011_012.pdf&8a8cec5eed7f2853d95f91fd66fbe03522b692c89bf20f4feeab2fc2a3831031: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--292b15",
@@ -9288,7 +9308,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/301121",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/07/20080731/BOPT_20080731_040_040.pdf&12aae5c3297ed17cb085d8a2a4fc3fe4e3ef7433c50efaaba78163bb825634b7 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/07/20080731/BOPT_20080731_040_040.pdf&12aae5c3297ed17cb085d8a2a4fc3fe4e3ef7433c50efaaba78163bb825634b7 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/07/20080731/BOPT_20080731_040_040.pdf&12aae5c3297ed17cb085d8a2a4fc3fe4e3ef7433c50efaaba78163bb825634b7: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5d0391",
@@ -9369,7 +9389,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/301121",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/05/20080519/BOPT_20080519_016_016.pdf&a4b0f024361d1f6c2eab13caacd18fe48f8c827ebb60fc59750435bd1da68787 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/05/20080519/BOPT_20080519_016_016.pdf&a4b0f024361d1f6c2eab13caacd18fe48f8c827ebb60fc59750435bd1da68787 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/05/20080519/BOPT_20080519_016_016.pdf&a4b0f024361d1f6c2eab13caacd18fe48f8c827ebb60fc59750435bd1da68787: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--734f2b",
@@ -9450,7 +9470,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/301121",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/04/20080411/BOPT_20080411_025_025.pdf&70feda7f20fcc17ecd2e1084e5106ba44c8a67f97f35234037af38aac811edbe (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/04/20080411/BOPT_20080411_025_025.pdf&70feda7f20fcc17ecd2e1084e5106ba44c8a67f97f35234037af38aac811edbe (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/04/20080411/BOPT_20080411_025_025.pdf&70feda7f20fcc17ecd2e1084e5106ba44c8a67f97f35234037af38aac811edbe: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--61bcfe",
@@ -9531,7 +9551,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326729",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100803/BOPT_20100803_012_012.pdf&70d44cfd0388aefe7921153acfc5319dbe72285c4962d630c277dead5884ec80 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100803/BOPT_20100803_012_012.pdf&70d44cfd0388aefe7921153acfc5319dbe72285c4962d630c277dead5884ec80 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100803/BOPT_20100803_012_012.pdf&70d44cfd0388aefe7921153acfc5319dbe72285c4962d630c277dead5884ec80: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f837c1",
@@ -9612,7 +9632,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326729",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/01/20100114/BOPT_20100114_042_043.pdf&9aede709943201c73180fae7b0e55e98e29614b7d1bd5edb99da9581dfbce8df (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/01/20100114/BOPT_20100114_042_043.pdf&9aede709943201c73180fae7b0e55e98e29614b7d1bd5edb99da9581dfbce8df (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/01/20100114/BOPT_20100114_042_043.pdf&9aede709943201c73180fae7b0e55e98e29614b7d1bd5edb99da9581dfbce8df: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1b3c19",
@@ -9693,7 +9713,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326729",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/12/20091209/BOPT_20091209_010_010.pdf&5bb26dca0a9d2934ddca62b7bd04eeeba1d48e323ac968f3a3ae811305c53034 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/12/20091209/BOPT_20091209_010_010.pdf&5bb26dca0a9d2934ddca62b7bd04eeeba1d48e323ac968f3a3ae811305c53034 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/12/20091209/BOPT_20091209_010_010.pdf&5bb26dca0a9d2934ddca62b7bd04eeeba1d48e323ac968f3a3ae811305c53034: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d73498",
@@ -9774,7 +9794,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326729",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/10/20091009/BOPT_20091009_014_014.pdf&0e3f31f52ed3cb65d22acc2575aa70c0c58b200542b951994f6cbd21b0e5b505 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/10/20091009/BOPT_20091009_014_014.pdf&0e3f31f52ed3cb65d22acc2575aa70c0c58b200542b951994f6cbd21b0e5b505 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/10/20091009/BOPT_20091009_014_014.pdf&0e3f31f52ed3cb65d22acc2575aa70c0c58b200542b951994f6cbd21b0e5b505: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--10bb8b",
@@ -9837,7 +9857,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326729",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/09/20090914/BOPT_20090914_013_013.pdf&568f310b8aa1bcd01161ab82418270e6e4a1a5b7cf6531e51d3312e9064acdc3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/09/20090914/BOPT_20090914_013_013.pdf&568f310b8aa1bcd01161ab82418270e6e4a1a5b7cf6531e51d3312e9064acdc3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/09/20090914/BOPT_20090914_013_013.pdf&568f310b8aa1bcd01161ab82418270e6e4a1a5b7cf6531e51d3312e9064acdc3: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b24c0c",
@@ -9918,7 +9938,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326729",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/03/20090311/BOPT_20090311_015_016.pdf&1fc7b16520899b27d507b8aa5b21463e5db53d83530c519f971dbaf6776da67f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/03/20090311/BOPT_20090311_015_016.pdf&1fc7b16520899b27d507b8aa5b21463e5db53d83530c519f971dbaf6776da67f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/03/20090311/BOPT_20090311_015_016.pdf&1fc7b16520899b27d507b8aa5b21463e5db53d83530c519f971dbaf6776da67f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8b96ad",
@@ -9999,7 +10019,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326729",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/02/20090209/BOPT_20090209_019_019.pdf&4d7f9de8c4c6237c87fae0f054698e9e8f548cdbff5ae3a4fc20f4119b19e6af (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/02/20090209/BOPT_20090209_019_019.pdf&4d7f9de8c4c6237c87fae0f054698e9e8f548cdbff5ae3a4fc20f4119b19e6af (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/02/20090209/BOPT_20090209_019_019.pdf&4d7f9de8c4c6237c87fae0f054698e9e8f548cdbff5ae3a4fc20f4119b19e6af: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8caaf2",
@@ -10080,7 +10100,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/352755",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110714/BOPT_20110714_022_022.pdf&d23f62fb29cca16f754e590595ece22d9aedc9f9167e209e079b5d142c42fbe2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110714/BOPT_20110714_022_022.pdf&d23f62fb29cca16f754e590595ece22d9aedc9f9167e209e079b5d142c42fbe2 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110714/BOPT_20110714_022_022.pdf&d23f62fb29cca16f754e590595ece22d9aedc9f9167e209e079b5d142c42fbe2: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0ff36c",
@@ -10161,7 +10181,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/352755",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101229/BOPT_20101229_033_034.pdf&152e9593038421c5d69f56e3c7b9b65c361a89eb42b2d5af517b3daef6075025 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101229/BOPT_20101229_033_034.pdf&152e9593038421c5d69f56e3c7b9b65c361a89eb42b2d5af517b3daef6075025 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101229/BOPT_20101229_033_034.pdf&152e9593038421c5d69f56e3c7b9b65c361a89eb42b2d5af517b3daef6075025: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8c0d4a",
@@ -10243,7 +10263,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/352755",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101201/BOPT_20101201_021_021.pdf&e15c5b789353057e69d604ef0e1929eaae26abf3ff18cb44d82ddba7ecb9f94f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101201/BOPT_20101201_021_021.pdf&e15c5b789353057e69d604ef0e1929eaae26abf3ff18cb44d82ddba7ecb9f94f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101201/BOPT_20101201_021_021.pdf&e15c5b789353057e69d604ef0e1929eaae26abf3ff18cb44d82ddba7ecb9f94f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c55b4a",
@@ -10324,7 +10344,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/352755",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/10/20101007/BOPT_20101007_017_017.pdf&c53f2e1d50f00941d11c4feb45391ee254b71f852f8227a00cb192936c909988 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/10/20101007/BOPT_20101007_017_017.pdf&c53f2e1d50f00941d11c4feb45391ee254b71f852f8227a00cb192936c909988 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/10/20101007/BOPT_20101007_017_017.pdf&c53f2e1d50f00941d11c4feb45391ee254b71f852f8227a00cb192936c909988: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e7552a",
@@ -10405,7 +10425,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/352755",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/07/20100723/BOPT_20100723_032_032.pdf&6a042985df0fa24a0bafa6d47fb6d7d6e823eec8ffd9498e79d010392cc6e061 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/07/20100723/BOPT_20100723_032_032.pdf&6a042985df0fa24a0bafa6d47fb6d7d6e823eec8ffd9498e79d010392cc6e061 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/07/20100723/BOPT_20100723_032_032.pdf&6a042985df0fa24a0bafa6d47fb6d7d6e823eec8ffd9498e79d010392cc6e061: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--db2f3d",
@@ -10486,7 +10506,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/352755",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/04/20100413/BOPT_20100413_044_044.pdf&5cdff54b76227c0c66bcc85e437a873dcb2be1e700668a24c3e30a3917fd2260 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/04/20100413/BOPT_20100413_044_044.pdf&5cdff54b76227c0c66bcc85e437a873dcb2be1e700668a24c3e30a3917fd2260 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/04/20100413/BOPT_20100413_044_044.pdf&5cdff54b76227c0c66bcc85e437a873dcb2be1e700668a24c3e30a3917fd2260: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9fba65",
@@ -10585,7 +10605,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/352755",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/03/20100305/BOPT_20100305_027_027.pdf&33e6240fd545f03c03136059b98bca2ea9faa2abe52f7b104433f073ddd51f01 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/03/20100305/BOPT_20100305_027_027.pdf&33e6240fd545f03c03136059b98bca2ea9faa2abe52f7b104433f073ddd51f01 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/03/20100305/BOPT_20100305_027_027.pdf&33e6240fd545f03c03136059b98bca2ea9faa2abe52f7b104433f073ddd51f01: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5c22ed",
@@ -10733,7 +10753,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/378773",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111231/BOPT_20111231_047_047.pdf&a65e54e2dac7bd539a29ae9a2c973d033cdaa31aac7cfee6ae730c8ba7014072 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111231/BOPT_20111231_047_047.pdf&a65e54e2dac7bd539a29ae9a2c973d033cdaa31aac7cfee6ae730c8ba7014072 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111231/BOPT_20111231_047_047.pdf&a65e54e2dac7bd539a29ae9a2c973d033cdaa31aac7cfee6ae730c8ba7014072: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2378bc",
@@ -10814,7 +10834,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/378773",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111108/BOPT_20111108_013_014.pdf&9d086a6889ac33c5ceaab9d31f95b043f3544fee185eae86ce76ac7777355d9d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111108/BOPT_20111108_013_014.pdf&9d086a6889ac33c5ceaab9d31f95b043f3544fee185eae86ce76ac7777355d9d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111108/BOPT_20111108_013_014.pdf&9d086a6889ac33c5ceaab9d31f95b043f3544fee185eae86ce76ac7777355d9d: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b0a657",
@@ -10895,7 +10915,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/378773",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111010/BOPT_20111010_011_011.pdf&c1ba31ca4c9435270743e3d265c52ea527dfa22c4864ca1b21d6a1920fb07cd9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111010/BOPT_20111010_011_011.pdf&c1ba31ca4c9435270743e3d265c52ea527dfa22c4864ca1b21d6a1920fb07cd9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111010/BOPT_20111010_011_011.pdf&c1ba31ca4c9435270743e3d265c52ea527dfa22c4864ca1b21d6a1920fb07cd9: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f38967",
@@ -10994,7 +11014,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/378773",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/05/20110510/BOPT_20110510_027_027.pdf&249e554b99c0b3594f2f10de5bf7281cda6a03b3de652898b27bfcc0f79e62e9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/05/20110510/BOPT_20110510_027_027.pdf&249e554b99c0b3594f2f10de5bf7281cda6a03b3de652898b27bfcc0f79e62e9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/05/20110510/BOPT_20110510_027_027.pdf&249e554b99c0b3594f2f10de5bf7281cda6a03b3de652898b27bfcc0f79e62e9: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8d5e45",
@@ -11057,7 +11077,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/378773",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/04/20110406/BOPT_20110406_058_058.pdf&b704ae4bb75212f6b43b5bf5bf0b0025144c81fff882956faacde34a789e5426 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/04/20110406/BOPT_20110406_058_058.pdf&b704ae4bb75212f6b43b5bf5bf0b0025144c81fff882956faacde34a789e5426 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/04/20110406/BOPT_20110406_058_058.pdf&b704ae4bb75212f6b43b5bf5bf0b0025144c81fff882956faacde34a789e5426: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b68794",
@@ -11120,7 +11140,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/378773",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/03/20110330/BOPT_20110330_066_066.pdf&af8be7bdb12cc4780397e5220ba0534617be97babbc0c13266e16134a7c43526 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/03/20110330/BOPT_20110330_066_066.pdf&af8be7bdb12cc4780397e5220ba0534617be97babbc0c13266e16134a7c43526 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/03/20110330/BOPT_20110330_066_066.pdf&af8be7bdb12cc4780397e5220ba0534617be97babbc0c13266e16134a7c43526: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d2b07b",
@@ -11183,7 +11203,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/378773",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/03/20110308/BOPT_20110308_033_033.pdf&63393b329707094618801b770a04d7d3a9af83a0128306c9749d6a3ecc694c38 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/03/20110308/BOPT_20110308_033_033.pdf&63393b329707094618801b770a04d7d3a9af83a0128306c9749d6a3ecc694c38 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/03/20110308/BOPT_20110308_033_033.pdf&63393b329707094618801b770a04d7d3a9af83a0128306c9749d6a3ecc694c38: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c4c67c",
@@ -11447,7 +11467,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/401583",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120510/BOPT_20120510_019_019.pdf&e79d3da17f961e045a204206c6489b9ace52985f75b71c31969accc3b96cac9e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120510/BOPT_20120510_019_019.pdf&e79d3da17f961e045a204206c6489b9ace52985f75b71c31969accc3b96cac9e (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120510/BOPT_20120510_019_019.pdf&e79d3da17f961e045a204206c6489b9ace52985f75b71c31969accc3b96cac9e: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0868aa",
@@ -11510,7 +11530,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/401583",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120414/BOPT_20120414_008_008.pdf&21a375862019e5b9db45bcfd3e5d6d339dfa21227accf099782c09104fb7f93d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120414/BOPT_20120414_008_008.pdf&21a375862019e5b9db45bcfd3e5d6d339dfa21227accf099782c09104fb7f93d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120414/BOPT_20120414_008_008.pdf&21a375862019e5b9db45bcfd3e5d6d339dfa21227accf099782c09104fb7f93d: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e56a03",
@@ -11573,7 +11593,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/401583",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/02/20120225/BOPT_20120225_012_012.pdf&5ea96621569952ba04232605ce44dcfa6ce8144c39b35c5ace30d53567643abb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/02/20120225/BOPT_20120225_012_012.pdf&5ea96621569952ba04232605ce44dcfa6ce8144c39b35c5ace30d53567643abb (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/02/20120225/BOPT_20120225_012_012.pdf&5ea96621569952ba04232605ce44dcfa6ce8144c39b35c5ace30d53567643abb: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d13496",
@@ -13021,16 +13041,20 @@
    "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=588478",
    "data": "2025-09-30",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/ddf2f748-d650-4650-8b19-af8ad1f4e4c0/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18669215",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=588478"
+   "paraules": 1314,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "7a112516ec3935c6baec965b4f8dc7fe51854cb217c0afeb25570239c0ed718a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1e7f4b.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8ac5c2",
@@ -13063,16 +13087,20 @@
    "titol": "1 plaça d'Administratiu — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=604933",
    "data": "2025-12-22",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/54541aee-6f9d-4e41-a3e2-21e29ad4ca36/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18669215",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=604933"
+   "paraules": 1613,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "216fc1255c547c1651019522425c6eddf7391695609db23f7188e18c3bb05945",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6ef116.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--453e0c",
@@ -13082,16 +13110,20 @@
    "titol": "1 plaça d'Administratiu — Resolució de la convocatòria — Borsa (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=607931",
    "data": "2026-01-20",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/06eccec5-8d79-4374-8a59-d7a5f3b3e6a7/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18669215",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=607931"
+   "paraules": 201,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "82c6f4136a900f1cf54cbf1182931887bd303bdf640727582dcd92c8bc3e7c43",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--453e0c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--acafa8",
@@ -13147,16 +13179,20 @@
    "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "http://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=556343",
    "data": "2025-03-27",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/fc5dbb46-b264-46e8-a04d-100b52bd0162/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18926013",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=556343"
+   "paraules": 1116,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "fbcfa452e741cc042dde1695381008b16288635fc4c71d5e3a07391e19004d5a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fe1057.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bbee64",
@@ -13166,16 +13202,20 @@
    "titol": "Borsa de treball de places d'Administratiu — Modificació — Data de la prova (TA 0)",
    "url": "http://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=557333",
    "data": "2025-04-01",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/c9b7078f-b1a7-47fd-97b4-88be80da0106/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18926013",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://tauler.seu-e.cat/detall?idEns=4311350006&idEdicte=557333"
+   "paraules": 695,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "bddb04187de079e8e68e3a01776d5df74eb61123e46e06ed9d1ddb991bb21407",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bbee64.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aa1bc1",
@@ -13323,16 +13363,20 @@
    "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=445728&idens=4311350006",
    "data": "2023-08-01",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/95845f00-5f12-4f31-943b-23740021223e/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13366101",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=445728&idens=4311350006"
+   "paraules": 1442,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "e0ff431d480d3743914469a48f405982843580ed189d9143944b62f46c3418e7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--844f56.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5f31c8",
@@ -13342,16 +13386,20 @@
    "titol": "1 plaça d'Auxiliar administratiu — Resultats (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=458806&idens=4311350006",
    "data": "2023-10-24",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/c174810b-388c-463c-ac22-47d3518803f9/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13366101",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=458806&idens=4311350006"
+   "paraules": 237,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bfec908ca34fea02f30142e42fda5dc3642dc1dff290b322cdd4232079d98805",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5f31c8.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--18b7ac",
@@ -13361,16 +13409,20 @@
    "titol": "1 plaça d'Auxiliar administratiu — Deserta (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=520948&idens=4311350006",
    "data": "2024-09-25",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/a4b1ff29-8b08-49bc-86b0-6cf10a891c4b/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13366101",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=520948&idens=4311350006"
+   "paraules": 842,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "2d6cebb359f4bcea8a398951d1b3ba5f893c915fb31a7742df5697813ff0bfec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--18b7ac.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ac6a6d",
@@ -13449,16 +13501,20 @@
    "titol": "1 plaça d'Agutzil — Modificació — Tribunal (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=496961&idens=4311350006",
    "data": "2024-05-09",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/293df1c5-5957-44e7-9161-cbb4611cb342/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13366120",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=496961&idens=4311350006"
+   "paraules": 1507,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3a2b51f20a288fc8163051b0a2552c7c8869e14d9d498b002f9bab4b4ad0fcbd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c52bf1.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5e7504",
@@ -13468,16 +13524,20 @@
    "titol": "1 plaça d'Agutzil — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=518302&idens=4311350006",
    "data": "2024-09-09",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/e0a26ee7-650f-4d2f-90b2-ef1502845743/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13366120",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=518302&idens=4311350006"
+   "paraules": 394,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "11f351eb0335d264936a4cdab8a9ce0e4df7d4d0b5f58b4574fdd4e60b07315a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5e7504.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2d6f21",
@@ -13510,16 +13570,20 @@
    "titol": "1 plaça de Netejador — Llista d'admesos i exclosos. Tribunal. Data de la prova — Prova de català (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=496959&idens=4311350006",
    "data": "2024-05-09",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/bbe79b28-47b4-4ec7-b54e-a7d9f1b4fb8e/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13366123",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=496959&idens=4311350006"
+   "paraules": 1327,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ec45cdbebe726c5cc985ff9d11c9974caa85c4f11dd686c994ce71c58ef26441",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--415736.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e9b511",
@@ -13529,16 +13593,20 @@
    "titol": "1 plaça de Netejador — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=518300&idens=4311350006",
    "data": "2024-09-09",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/02da21a8-36d4-4a73-8dd1-6fa479783222/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13366123",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=518300&idens=4311350006"
+   "paraules": 336,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6dcb965fd26a3027e59650ebd00f9fec585d3561d3169951c6e763efc633356f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e9b511.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d107ec",
@@ -13663,16 +13731,20 @@
    "titol": "1 plaça d'Auxiliar administratiu — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=446053&idens=4311350006",
    "data": "2023-08-02",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/6dcb31d3-e033-48a2-9ea9-df6f4a86f184/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13366105",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=446053&idens=4311350006"
+   "paraules": 560,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1a0f3ad4146287085f6df24497024267714207839f0261bcb5c3210f9ad07dfc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c19c25.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--774177",
@@ -13705,16 +13777,20 @@
    "titol": "Borsa de treball de places de Personal de brigada — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=387085&idens=4311350006",
    "data": "2022-10-20",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/d3e76a61-d273-4f77-9b29-0bd6fbc8e92e/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13669751",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=387085&idens=4311350006"
+   "paraules": 753,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "450c53865f5abeed204c6089fed6ed32684e64e6b967a621d46ceb7b17e895bb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b84861.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eff04e",
@@ -13724,16 +13800,21 @@
    "titol": "Borsa de treball de places de Personal de brigada — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=397895&idens=4311350006",
    "data": "2022-12-16",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/8e74d04c-eaf8-42f5-a6b5-e3dee53ff80c/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13669751",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=397895&idens=4311350006"
+   "paraules": 1249,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "2858cf5cd57acbbaaf55fbbbf3feacde5b3cc3c6b793840c908efe2fa476001b",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eff04e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--577d43",
@@ -13789,16 +13870,20 @@
    "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=330065&idens=4311350006",
    "data": "2021-11-16",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/a6cabc14-927c-4dcf-9766-e65fa0e306bb/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/12420858",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=330065&idens=4311350006"
+   "paraules": 1044,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "831994c569c0e7106a6bb53811d8d1cd8ea83faf591861ae87d490993166f417",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f86c6a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--49423c",
@@ -13808,16 +13893,20 @@
    "titol": "Borsa de treball de places d'Auxiliar administratiu — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=332272&idens=4311350006",
    "data": "2021-11-29",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/b4cfd952-16a4-4336-8660-cd5dfce78842/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/12420858",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=332272&idens=4311350006"
+   "paraules": 1027,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "2f7a2a32ec89e78b418805bf31934348ff52aa9a528b0f3343e4f64a47eb2d24",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--49423c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3d24df",
@@ -13850,16 +13939,20 @@
    "titol": "Borsa de treball de places d'Agutzil — Correcció d'errades — Anunci 03/05/2021 / Base 6a (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=300823&idens=4311350006",
    "data": "2021-05-14",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/9277e582-bbd0-48c1-9b84-c5036835de0e/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11655268",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=300823&idens=4311350006"
+   "paraules": 229,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "768c3a34f118133bbf865e2a8711efedd883e19eeb79c5f388c54cbd3445fa14",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--66c66e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f1e7fd",
@@ -13869,16 +13962,20 @@
    "titol": "Borsa de treball de places d'Agutzil — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=300838&idens=4311350006",
    "data": "2021-05-16",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/0cc09507-75cd-44f3-aab5-52aa882b924d/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11655268",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=300838&idens=4311350006"
+   "paraules": 927,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8401aeb3f714ad9be4311369d577fe5623f70dd166b39bc567e7d6f48d8632ae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f1e7fd.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d145ff",
@@ -13888,16 +13985,20 @@
    "titol": "Borsa de treball de places d'Agutzil — Tribunal (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=302152&idens=4311350006",
    "data": "2021-05-23",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/f2601d55-d644-43a6-bdeb-6bb22d1fb166/info?ens=4311350006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11655268",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=302152&idens=4311350006"
+   "paraules": 719,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "d379b488c2090103a37bbca8f1cabb00ffb948636350b8e5a17f70d4837d03a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d145ff.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--21c594",
@@ -14473,5 +14574,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--32378d.md"
   }
  ],
- "pendents": 95
+ "pendents": 28,
+ "en_curs": true
 }

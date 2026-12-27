@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43082"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/elmasroig/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 172
+paraules: 218
 extraccio: "html"
 motor: "6"
 ---
@@ -38,3 +38,8 @@ motor: "6"
 | Ordenances fiscals | 01-01-2018 | [https://www.base.cat/web/ca/ens/SobreBASE/OnAdrecar-se/XarxaAjuntaments/Priorat/Masroig.html](https://www.base.cat/web/ca/ens/SobreBASE/OnAdrecar-se/XarxaAjuntaments/Priorat/Masroig.html) |
 | 2018-09033 Ajuntament del Masroig | 30-10-2018 | [https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20181030&anyp=2018&num=09033&v=i](https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20181030&anyp=2018&num=09033&v=i) |
 | 2007/14688 – AJUNTAMENT DEL MASROIG | 18-12-2007 | [https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2007_12_20071218_BOPT_20071218_047_049.pdf](https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2007_12_20071218_BOPT_20071218_047_049.pdf) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22398699) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18368519) | True |

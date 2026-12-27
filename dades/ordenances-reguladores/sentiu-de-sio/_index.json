@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/lasentiudesio/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-21",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 43,
   "amb_text": 39,
@@ -314,27 +314,8 @@
    "fitxa": "https://cido.diba.cat/normativa_local/17083999"
   },
   {
-   "id": "OR-2024-7c90ef",
-   "titol": "Instrucció de funcionament del sistema intern d'alertes de l'Ajuntament — Aprovació definitiva (BOPL 41)",
-   "data": "2024-02-27",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/41/20244101585.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/41/20244101585.pdf",
-   "fitxer": "documents/OR-2024-7c90ef.md",
-   "pagines": 1,
-   "paraules": 200,
-   "sha256": "17c2ea924dcf1621",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16969859"
-  },
-  {
-   "id": "OR-2024-105e83",
-   "titol": "Instrucció de funcionament del sistema intern d'alertes de l'Ajuntament",
+   "id": "OR-2024-5ed00d",
+   "titol": "Instrucció de funcionament del sistema intern d'alertes de l'Ajuntament — Aprovació definitiva (TA 0)",
    "data": "2024-02-27",
    "url": "https://www.sentiu.cat/1-instruccio-signada.pdf",
    "pdf": null,
@@ -350,6 +331,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "OR-2024-ae44d5",
+   "titol": "Instrucció de funcionament del sistema intern d'alertes de l'Ajuntament",
+   "data": "2024-02-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/41/20244101585.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/41/20244101585.pdf",
+   "fitxer": "documents/OR-2024-ae44d5.md",
+   "pagines": 1,
+   "paraules": 200,
+   "sha256": "17c2ea924dcf1621",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16969859"
   },
   {
    "id": "OR-2024-c34697",
@@ -808,10 +808,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/437247"
   },
   {
-   "id": "OR-2003-696962",
+   "id": "OR-2003-19b5bd",
    "titol": "Ordenança municipal per a la gestió dels residus de la construcció",
    "data": "2003-05-10",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030510/BOPL_20030510_039_041.pdf&4e7b7624011762fa81168239ded5d7fd572239b9e47064562845c7b81c96d731",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030510/BOPL_20030510_039_041.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -819,7 +819,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030510/BOPL_20030510_039_041.pdf&4e7b7624011762fa81168239ded5d7fd572239b9e47064562845c7b81c96d731 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030510/BOPL_20030510_039_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030510/BOPL_20030510_039_041.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -827,10 +827,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2002-0bbcb5",
+   "id": "OR-2002-827841",
    "titol": "Ordenança municipal per a la gestió dels residus de la construcció — Aprovació inicial (BOPL 139)",
    "data": "2002-11-19",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/11/20021119/BOPL_20021119_036_036.pdf&32e50855a56891eaa476e37347c2ddb7841f70318f8d36f2a3c5e01774ed85fa",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/11/20021119/BOPL_20021119_036_036.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -838,7 +838,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/11/20021119/BOPL_20021119_036_036.pdf&32e50855a56891eaa476e37347c2ddb7841f70318f8d36f2a3c5e01774ed85fa (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/11/20021119/BOPL_20021119_036_036.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/11/20021119/BOPL_20021119_036_036.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

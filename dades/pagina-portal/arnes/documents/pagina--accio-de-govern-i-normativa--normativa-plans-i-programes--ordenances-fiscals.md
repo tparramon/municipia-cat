@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43018"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/arnes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 357
+paraules: 417
 extraccio: "html"
 motor: "6"
 ---
@@ -54,3 +54,9 @@ motor: "6"
 [Ordenança núm. 19. ](https://seu-e.cat/documents/27712/16965965/ORDENAN%C3%87A+N%C3%9AMERO+19+REGULADORA+DE+LA+TAXA+PER+L%27ESTACIONAMENT+DE+VEHICLES+DE+TRACCI%C3%93+MEC%C3%80NICA+EN+ELS+ESPAIS+NATURALS+DEL+MUNICIPI+D%E2%80%99ARNES.pdf/abae8144-6bc3-4da4-9406-ef7eafefe449)-ORDENANÇA FISCAL REGULADORA DE LA TAXA PER L'ESTACIONAMENT DE VEHICLES DE TRACCIÓ MECÀNICA EN ELS ESPAIS NATURALS DEL MUNICIPI D’ARNES
 
 [Ordenança núm. 22](https://seu-e.cat/documents/27712/16965965/ORDENAN%C3%87A+NUMERO+22+REGULADORA+DE+LA+TAXA+PER+APROFITAMENT+ESPECIAL+O+UTILITZACI%C3%93+PRIVATIVA+DELS+B%C3%89NS+DE+DOMINI+PUBLIC+-+CARREGADOR+COTXES.pdf/abf3ae53-677b-4775-b27d-3bf9f31893ea)[ ](https://seu-e.cat/documents/27712/14633344/ORDENAN%C3%87A+1.pdf/28d57251-2a2c-455a-8590-b776b908d6cd)[-](https://seu-e.cat/documents/27712/14633344/GESTIO+DE+RESIDUS+%28+ESTACIO+DE+TRANSFERENCIA+%29.pdf/b7c79f1b-901c-4a2f-b824-f15974f23c87)ORDENANÇA FISCAL REGULADORA DE LA TAXA PER APROFITAMENT ESPECIAL O UTILITZACIÓ PRIVATIVA DELS BÉNS DE DOMINI PÚBLIC I LA PRESTRACIÓ D'ALTRES SERVEIS
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22360312) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-04-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20507774) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-09-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19847960) | True |

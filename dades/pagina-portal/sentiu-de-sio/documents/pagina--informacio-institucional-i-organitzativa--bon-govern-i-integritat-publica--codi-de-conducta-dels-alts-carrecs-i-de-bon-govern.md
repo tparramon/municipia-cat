@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lasentiudesio/govern-obert-i-transparencia/inform
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 1029
+paraules: 1061
 extraccio: "html"
 motor: "6"
 ---
@@ -74,3 +74,7 @@ Els mitjans de comunicació local de titularitat pública han de funcionar amb e
 10- S'han de gestionar ajustant-se a les possibilitats econòmiques de cada municipi .Les institucions o organismes públics que gestionin els mitjans de comunicació local de titularitat pública han de dissenyar plans municipals de comunicació a partir d'un diagnosi i una anàlisi de la situació comunicacional local i han de definir els objectius que s'han d'assolir establint els recursos humans i tècnics i les dotacions econòmiques necessaris, sempre d'acord amb les possibilitats i necessitats de cada municipi.
 
 2on.- Disposar la difusió del Decàleg a la ciutadania mitjançant la seva publicació al web municipal.
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi de conducta dels alts càrrecs electes | 2022-02-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12540450) |  |

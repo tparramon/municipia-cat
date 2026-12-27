@@ -29,7 +29,7 @@ Adreça: Camí Ral, 15– 17539-BOLVIR (Girona)
 
 Tel: 972 895 001 Fax: 972 895 012
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#afcdc0c3d9c6ddefcbcbc8c681cccedb)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0e6c616278677c4e6a6a6967206d6f7a)
 
 Contacte: S.B.F.
 
@@ -37,15 +37,15 @@ FUNDACIÓ EL CASTELLOT DE BOLVIR
 
 Adreça: Carrer de la font, 2 – 17539-BOLVIR (Girona)
 
-Tel: 972-895192 – [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bcded3d0cad5cefcded3d0cad5ce92dfddc8)
+Tel: 972-895192 – [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#791b16150f100b391b16150f100b571a180d)
 
 NIF G-55089734
 
 Registre Fundacions Generalitat núm. 2645
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#dbbea8abbab2b8bea9beafbab5b2baea9bbcb6bab2b7f5b8b4b6)
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2d485e5d4c444e485f48594c43444c1c6d4a404c4441034e4240)
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#dab7afa9bfaf9ab8b5b6acb3a8f4b9bbae)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d1bca4a2b4a491b3bebda7b8a3ffb2b0a5)
 
 Tel. Ajuntament: 972-895001
 
@@ -61,7 +61,7 @@ G17979766
 
 Adreça: Carrer Estaragalls, 16 – 17539 Bolvir
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f182909f8590929492989d9890939e9d879883b1969c90989ddf929e9c)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ec9f8d82988d8f898f8580858d8e83809a859eac8b818d8580c28f8381)
 
 - Càrrecs curs 2022-2023:
 
