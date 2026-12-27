@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 73,
+  "pagines": 378,
   "publicacions": 13,
-  "publicacions_text": 5,
-  "amb_text": 5
+  "publicacions_text": 11,
+  "amb_text": 11
  },
  "exercicis": [
   2025,
@@ -44,25 +44,56 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2024-10-31",
    "url": "http://bop.diba.cat/anunci/3691569",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691569",
+   "fitxer": "documents/OF-2024-525202.md",
+   "pagines": 2,
+   "paraules": 725,
+   "sha256": "5e4a13ff2a536754",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18343316",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-PARADES",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "18"
+     ],
+     "TX-ENSENYAMENT": [
+      "13"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -78,25 +109,58 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2024-12-18",
    "url": "http://bop.diba.cat/anunci/3711363",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711363",
+   "fitxer": "documents/OF-2024-54aa1c.md",
+   "pagines": 110,
+   "paraules": 58637,
+   "sha256": "5c8080fd79d5b7ed",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (110 pàgines). S'ha transcrit el que fa referència a Torrelles de Foix (pàg. 1–110); la resta del número són altres anuncis.",
    "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
+   "finestra": "1–110",
+   "pagines_text": 110,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18343316",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-PARADES",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "18"
+     ],
+     "TX-ENSENYAMENT": [
+      "13"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -112,25 +176,52 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-10-30",
    "url": "http://bop.diba.cat/anunci/3846835",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3846835",
+   "fitxer": "documents/OF-2025-5cb6dc.md",
+   "pagines": 2,
+   "paraules": 728,
+   "sha256": "03ac96f27a1c8678",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20525782",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IAE",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "18"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "11"
+     ],
+     "TX-ENSENYAMENT": [
+      "13"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -146,25 +237,53 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-12-16",
    "url": "http://bop.diba.cat/anunci/3874371",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3874371",
+   "fitxer": "documents/OF-2025-606672.md",
+   "pagines": 84,
+   "paraules": 44025,
+   "sha256": "bf4b6d7a34e2338e",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (84 pàgines). S'ha transcrit el que fa referència a Torrelles de Foix (pàg. 1–84); la resta del número són altres anuncis.",
    "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
+   "finestra": "1–84",
+   "pagines_text": 84,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20525782",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IAE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "18"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "11"
+     ],
+     "TX-ENSENYAMENT": [
+      "13"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -180,25 +299,85 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 11 sobre taxes i l'Ordenança de contribucions especials (BOPB 0)",
    "data": "2026-10-29",
    "url": "http://bop.diba.cat/anunci/4008221",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008221",
+   "fitxer": "documents/OF-2026-1cfaa3.md",
+   "pagines": 2,
+   "paraules": 902,
+   "sha256": "56951b21261d7fad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/22405090",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "22"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "27"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ACTIVITATS": [
+      "7",
+      "26"
+     ],
+     "TX-TAULES": [
+      "12"
+     ],
+     "TX-PARADES": [
+      "18"
+     ],
+     "TX-GRUA": [
+      "37"
+     ],
+     "TX-PUBLICITAT": [
+      "26"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-ENSENYAMENT": [
+      "13"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -214,25 +393,86 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 11 sobre taxes i l'Ordenança de contribucions especials (BOPB 0)",
    "data": "2026-12-16",
    "url": "http://bop.diba.cat/anunci/4028609",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4028609",
+   "fitxer": "documents/OF-2026-2cd6ce.md",
+   "pagines": 105,
+   "paraules": 55174,
+   "sha256": "a98d39db3dd2d684",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (105 pàgines). S'ha transcrit el que fa referència a Torrelles de Foix (pàg. 1–105); la resta del número són altres anuncis.",
    "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
+   "finestra": "1–105",
+   "pagines_text": 105,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/22405090",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "22"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CLAVEGUERAM": [
+      "27"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ACTIVITATS": [
+      "7",
+      "26"
+     ],
+     "TX-TAULES": [
+      "12"
+     ],
+     "TX-PARADES": [
+      "18"
+     ],
+     "TX-GRUA": [
+      "37"
+     ],
+     "TX-PUBLICITAT": [
+      "26"
+     ],
+     "TX-ESPORTS": [
+      "19"
+     ],
+     "TX-ENSENYAMENT": [
+      "13"
+     ]
+    },
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,

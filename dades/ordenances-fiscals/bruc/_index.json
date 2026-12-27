@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -1486,6 +1486,41 @@
    }
   },
   {
+   "id": "OF-2025-9d2f05",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic, venda de llibres, publicacions i material institucional (BOPB 0)",
+   "data": "2025-12-29",
+   "url": "http://bop.diba.cat/anunci/3880993",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880993",
+   "fitxer": "documents/OF-2025-9d2f05.md",
+   "pagines": 10,
+   "paraules": 3200,
+   "sha256": "f63ad5bfee8577b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576041",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic, venda de llibres, publicacions i material institucional",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
    "id": "OF-2025-6eed8d",
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 00, general de gestió, inspecció i recaptació dels ingressos de dret públic municipals (BOPB 0)",
    "data": "2025-12-29",
@@ -2016,41 +2051,6 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 42, general de preus públics",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
-   }
-  },
-  {
-   "id": "OF-2025-9d2f05",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic, venda de llibres, publicacions i material institucional (BOPB 0)",
-   "data": "2025-12-29",
-   "url": "http://bop.diba.cat/anunci/3880993",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880993",
-   "fitxer": "documents/OF-2025-9d2f05.md",
-   "pagines": 10,
-   "paraules": 3200,
-   "sha256": "f63ad5bfee8577b7",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 10,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20576041",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "annex",
-    "exercici": 2026,
-    "fase": "definitiva",
-    "detall": "Preu públic, venda de llibres, publicacions i material institucional",
     "butlleti": {
      "nom": "BOPB",
      "num": 0

@@ -11,17 +11,17 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 430,
   "pagines": 135,
   "pagines_text": 22,
   "documents": 295,
-  "documents_text": 288,
+  "documents_text": 292,
   "sense_text": 113,
-  "errors": 7,
-  "paraules": 1142709,
+  "errors": 3,
+  "paraules": 1145272,
   "actualitzat": "2026-12-16",
   "seccions_amb_data": 21,
   "seccions_antigues": 3,
@@ -2207,22 +2207,6 @@
    "pdf": "https://seu-e.cat/documents/712907/0/RECURS+CONTENCIOS+ADMINISTRATIU++7++18+D/0ecf020a-6158-4c6f-944e-727336ad0100"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ddaa4c",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08122",
-   "titol": "DECRETS 2022",
-   "url": "https://seu-e.cat/documents/712907/20458351/DECRETS+2022/6f5f462e-f197-40fa-be0a-68383e4c2f8f",
-   "pagines": 4,
-   "paraules": 4188,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ddaa4c.md",
-   "data": "2022",
-   "pdf": "https://seu-e.cat/documents/712907/20458351/DECRETS+2022/6f5f462e-f197-40fa-be0a-68383e4c2f8f"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--2ba300",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2638,34 +2622,51 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a64a24",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--099f31",
    "classe": "document",
+   "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08122",
-   "titol": "OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024",
-   "url": "https://www.seu-e.cat/documents/712907/10167083/OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024/a91c6fc3-5578-4fd2-9395-2ede6b15a1aa",
+   "titol": "OF-12 Taxa per la prestació del servei d'escola bressol",
+   "url": "https://www.seu-e.cat/documents/712907/10167083/OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024/c0d53b36-af64-47d4-903f-1ba9524ac769",
+   "pagines": 9,
+   "paraules": 3209,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--099f31.md",
    "data": "2024",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/712907/10167083/OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024/a91c6fc3-5578-4fd2-9395-2ede6b15a1aa",
+   "pdf": "https://www.seu-e.cat/documents/712907/10167083/OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024/c0d53b36-af64-47d4-903f-1ba9524ac769",
    "classificacio": {
     "codis": [
      "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "resum",
+    "confianca": 1.0,
+    "contingut": "base",
     "numeros": {
      "TX-ESCOLA-BRESSOL": [
       "12"
      ]
     },
-    "exercici": 2024,
-    "detall": "OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024"
+    "detall": "OF-12 Taxa per la prestació del servei d'escola bressol"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ddaa4c",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08122",
+   "titol": "DECRETS 2022",
+   "url": "https://seu-e.cat/documents/712907/20458351/DECRETS+2022/6f5f462e-f197-40fa-be0a-68383e4c2f8f",
+   "pagines": 4,
+   "paraules": 4188,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ddaa4c.md",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/712907/20458351/DECRETS+2022/6f5f462e-f197-40fa-be0a-68383e4c2f8f"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c9848",
@@ -2697,37 +2698,6 @@
      ]
     },
     "detall": "OF-14 Taxa per la prestació del serveis de fotocopiadora i fax"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--099f31",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08122",
-   "titol": "OF-12 Taxa per la prestació del servei d'escola bressol",
-   "url": "https://www.seu-e.cat/documents/712907/10167083/OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024/c0d53b36-af64-47d4-903f-1ba9524ac769",
-   "pagines": 9,
-   "paraules": 3209,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--099f31.md",
-   "data": "2024",
-   "pdf": "https://www.seu-e.cat/documents/712907/10167083/OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024/c0d53b36-af64-47d4-903f-1ba9524ac769",
-   "classificacio": {
-    "codis": [
-     "TX-ESCOLA-BRESSOL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-ESCOLA-BRESSOL": [
-      "12"
-     ]
-    },
-    "detall": "OF-12 Taxa per la prestació del servei d'escola bressol"
    }
   },
   {
@@ -2793,6 +2763,36 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec7163",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08122",
+   "titol": "OF-17 Preu públic per la prestació de serveis en la piscina municipal",
+   "url": "https://seu-e.cat/documents/712907/10167083/OF_17+PREU+PUBLIC+PRESTACIO+SERVEIS+PISCINA/bbfa24cd-b094-44f3-a042-15037e0351be",
+   "pagines": 3,
+   "paraules": 1180,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec7163.md",
+   "pdf": "https://seu-e.cat/documents/712907/10167083/OF_17+PREU+PUBLIC+PRESTACIO+SERVEIS+PISCINA/bbfa24cd-b094-44f3-a042-15037e0351be",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "OF-17 Preu públic per la prestació de serveis en la piscina municipal"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5af5d6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2823,33 +2823,33 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec7163",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a64a24",
    "classe": "document",
-   "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08122",
-   "titol": "OF-17 Preu públic per la prestació de serveis en la piscina municipal",
-   "url": "https://seu-e.cat/documents/712907/10167083/OF_17+PREU+PUBLIC+PRESTACIO+SERVEIS+PISCINA/bbfa24cd-b094-44f3-a042-15037e0351be",
-   "pagines": 3,
-   "paraules": 1180,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec7163.md",
-   "pdf": "https://seu-e.cat/documents/712907/10167083/OF_17+PREU+PUBLIC+PRESTACIO+SERVEIS+PISCINA/bbfa24cd-b094-44f3-a042-15037e0351be",
+   "titol": "OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024",
+   "url": "https://www.seu-e.cat/documents/712907/10167083/OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024/a91c6fc3-5578-4fd2-9395-2ede6b15a1aa",
+   "data": "2024",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/712907/10167083/OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024/a91c6fc3-5578-4fd2-9395-2ede6b15a1aa",
    "classificacio": {
     "codis": [
-     "PP-ESPORTS"
+     "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
+    "confianca": 0.8,
+    "contingut": "resum",
     "numeros": {
-     "PP-ESPORTS": [
-      "17"
+     "TX-ESCOLA-BRESSOL": [
+      "12"
      ]
     },
-    "detall": "OF-17 Preu públic per la prestació de serveis en la piscina municipal"
+    "exercici": 2024,
+    "detall": "OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024"
    }
   },
   {
@@ -3182,37 +3182,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af1c4b",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08122",
-   "titol": "OF-29 Taxa per la instal·lació de caixers automàtics a les façanes dels immobles amb accés directe a la via pública.",
-   "url": "https://www.seu-e.cat/documents/712907/10167083/OF-29+Taxa+instal%C2%B7lacio+caixers+a+les+fa%C3%A7anes+d%27immobles+%28Vigent+1+de+gener+de+2021%29/0e224863-ea6e-44e3-97ed-3db0b092584d",
-   "pagines": 3,
-   "paraules": 1085,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af1c4b.md",
-   "data": "2021",
-   "pdf": "https://www.seu-e.cat/documents/712907/10167083/OF-29+Taxa+instal%C2%B7lacio+caixers+a+les+fa%C3%A7anes+d%27immobles+%28Vigent+1+de+gener+de+2021%29/0e224863-ea6e-44e3-97ed-3db0b092584d",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-GENERAL": [
-      "29"
-     ]
-    },
-    "detall": "OF-29 Taxa per la instal·lació de caixers automàtics a les façanes dels immobles amb accés directe a la via pública."
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b41a0",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -3443,6 +3412,37 @@
    "avisos": "10 de 10 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8390cc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af1c4b",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08122",
+   "titol": "OF-29 Taxa per la instal·lació de caixers automàtics a les façanes dels immobles amb accés directe a la via pública.",
+   "url": "https://www.seu-e.cat/documents/712907/10167083/OF-29+Taxa+instal%C2%B7lacio+caixers+a+les+fa%C3%A7anes+d%27immobles+%28Vigent+1+de+gener+de+2021%29/0e224863-ea6e-44e3-97ed-3db0b092584d",
+   "pagines": 3,
+   "paraules": 1085,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af1c4b.md",
+   "data": "2021",
+   "pdf": "https://www.seu-e.cat/documents/712907/10167083/OF-29+Taxa+instal%C2%B7lacio+caixers+a+les+fa%C3%A7anes+d%27immobles+%28Vigent+1+de+gener+de+2021%29/0e224863-ea6e-44e3-97ed-3db0b092584d",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "29"
+     ]
+    },
+    "detall": "OF-29 Taxa per la instal·lació de caixers automàtics a les façanes dels immobles amb accés directe a la via pública."
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fbd571",
@@ -3719,21 +3719,6 @@
    "pdf": "https://seu-e.cat/documents/712907/18062800/Condicions+reguladores++subvencions+directes+nominatives+per+a+entitats+i+associacions+del+municipi++Mediona/d5c100de-5399-4e13-9d2a-a1d7e0200a9a"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e6675",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08122",
-   "titol": "Instruccions de control intern de la gestió econòmica de l'Ajuntament de Mediona i Addenda.",
-   "url": "https://seu-e.cat/documents/712907/18062800/Instruccions+de+control+intern+de+la+gesti%C3%B3+econ%C3%B2mica+de+l%27Ajuntament+de+Mediona+%2B+Addenda/7cf9a5c9-1030-4072-ab12-bca62768d19a",
-   "pagines": 22,
-   "paraules": 9905,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e6675.md",
-   "pdf": "https://seu-e.cat/documents/712907/18062800/Instruccions+de+control+intern+de+la+gesti%C3%B3+econ%C3%B2mica+de+l%27Ajuntament+de+Mediona+%2B+Addenda/7cf9a5c9-1030-4072-ab12-bca62768d19a"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--282740",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -3798,6 +3783,21 @@
    "pdf": "https://mediona.cat/wp-content/uploads/2026/11/PLA-DE-GESTIO-ETICA-DE-COLONIES-FELINAS-DE-MEDIONA.pdf"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e6675",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08122",
+   "titol": "Instruccions de control intern de la gestió econòmica de l'Ajuntament de Mediona i Addenda.",
+   "url": "https://seu-e.cat/documents/712907/18062800/Instruccions+de+control+intern+de+la+gesti%C3%B3+econ%C3%B2mica+de+l%27Ajuntament+de+Mediona+%2B+Addenda/7cf9a5c9-1030-4072-ab12-bca62768d19a",
+   "pagines": 22,
+   "paraules": 9905,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e6675.md",
+   "pdf": "https://seu-e.cat/documents/712907/18062800/Instruccions+de+control+intern+de+la+gesti%C3%B3+econ%C3%B2mica+de+l%27Ajuntament+de+Mediona+%2B+Addenda/7cf9a5c9-1030-4072-ab12-bca62768d19a"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--f753ce",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -3812,22 +3812,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--f753ce.md",
    "data": "2025",
    "pdf": "https://mediona.cat/wp-content/uploads/2025/02/PLA-LOCAL-DE-SALUT.pdf"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--f0849e",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
-   "ine": "08122",
-   "titol": "AJUTS I BEQUES SOCIALS 2024",
-   "url": "https://seu-e.cat/documents/712907/21912302/AJUTS+I+BEQUES+SOCIALS+2024/e10ddf10-53a3-4683-b615-97aa90f90154",
-   "pagines": 1,
-   "paraules": 718,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--f0849e.md",
-   "data": "2024",
-   "pdf": "https://seu-e.cat/documents/712907/21912302/AJUTS+I+BEQUES+SOCIALS+2024/e10ddf10-53a3-4683-b615-97aa90f90154"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--a5e976",
@@ -3891,19 +3875,20 @@
    "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+col%C2%B7laboraci%C3%B3+entre+ajuntament+de+mediona+i+escola+la+Fassina+en+refer%C3%A8ncia+a+l%27%C3%BAs+del+recinte+de+la+piscina+municipal/0e3dd892-d9c4-402e-9e5f-6c3a36b67999"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7ce7dd",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--f0849e",
    "classe": "document",
    "tipus": "pagina-portal",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
    "ine": "08122",
-   "titol": "Conveni col·laboració entre ajuntament de medioa i escola el Roure en referència a l'ús del Poliesportiu",
-   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+col%C2%B7laboraci%C3%B3+entre+ajuntament+de+medioa+i+escola+el+Roure+en+refer%C3%A8ncia+a+l%27%C3%BAs+del+Poliesportiu/c6e3a772-d768-477f-b69f-1bf1392de8b9",
-   "pagines": 2,
-   "paraules": 740,
-   "extraccio": "ocr",
+   "titol": "AJUTS I BEQUES SOCIALS 2024",
+   "url": "https://seu-e.cat/documents/712907/21912302/AJUTS+I+BEQUES+SOCIALS+2024/e10ddf10-53a3-4683-b615-97aa90f90154",
+   "pagines": 1,
+   "paraules": 718,
+   "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7ce7dd.md",
-   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+col%C2%B7laboraci%C3%B3+entre+ajuntament+de+medioa+i+escola+el+Roure+en+refer%C3%A8ncia+a+l%27%C3%BAs+del+Poliesportiu/c6e3a772-d768-477f-b69f-1bf1392de8b9"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--f0849e.md",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/712907/21912302/AJUTS+I+BEQUES+SOCIALS+2024/e10ddf10-53a3-4683-b615-97aa90f90154"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c8d5b4",
@@ -3921,6 +3906,21 @@
    "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+de+col%C2%B7laboraci%C3%B3+entre+ajuntament+de+mediona+i+l%27institut+d%27estudis+penedesencs/1406bc85-be35-4c12-8b16-839e2fd1bbef"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7ce7dd",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08122",
+   "titol": "Conveni col·laboració entre ajuntament de medioa i escola el Roure en referència a l'ús del Poliesportiu",
+   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+col%C2%B7laboraci%C3%B3+entre+ajuntament+de+medioa+i+escola+el+Roure+en+refer%C3%A8ncia+a+l%27%C3%BAs+del+Poliesportiu/c6e3a772-d768-477f-b69f-1bf1392de8b9",
+   "pagines": 2,
+   "paraules": 740,
+   "extraccio": "ocr",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7ce7dd.md",
+   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+col%C2%B7laboraci%C3%B3+entre+ajuntament+de+medioa+i+escola+el+Roure+en+refer%C3%A8ncia+a+l%27%C3%BAs+del+Poliesportiu/c6e3a772-d768-477f-b69f-1bf1392de8b9"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b29d60",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -3934,21 +3934,6 @@
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b29d60.md",
    "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+entre+Ajuntament+de+Mediona+i+Anaigua/a9cb3afa-2420-46f6-a918-5179da7ca57a"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ee0932",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08122",
-   "titol": "Conveni de col·laboració entre l'Ajuntament de Mediona i l'Associació Ampert",
-   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+de+col%C2%B7laboraci%C3%B3+entre+l%27Ajuntament+de+Mediona+i+l%27Associaci%C3%B3+Ampert/79578c6c-db55-4384-b9a9-02ec554a75e9",
-   "pagines": 2,
-   "paraules": 72,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ee0932.md",
-   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+de+col%C2%B7laboraci%C3%B3+entre+l%27Ajuntament+de+Mediona+i+l%27Associaci%C3%B3+Ampert/79578c6c-db55-4384-b9a9-02ec554a75e9"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--937359",
@@ -3966,19 +3951,19 @@
    "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+Col%C2%B7laboraci%C3%B3+entre+el+CCAP+i+l%27Ajuntament+de+Mediona+per+a+l%27Execuci%C3%B3+de+l%27operaci%C3%B3+Penedes+360%C2%BA/4ec29530-8636-4f7c-83dd-ccada421a61b"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1022e1",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ee0932",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08122",
-   "titol": "Conveni col·laboració entre l'Ajuntament de Mediona i el president del Bici Club Alt Penedès",
-   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+col%C2%B7laboraci%C3%B3+entre+l%27Ajuntament+de+Mediona+i+el+president+del+Bici+Club+Alt+Pened%C3%A8s/5b6a3285-3e87-47b8-9f5b-0b670f8f8ca4",
-   "pagines": 1,
-   "paraules": 355,
-   "extraccio": "ocr",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Mediona i l'Associació Ampert",
+   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+de+col%C2%B7laboraci%C3%B3+entre+l%27Ajuntament+de+Mediona+i+l%27Associaci%C3%B3+Ampert/79578c6c-db55-4384-b9a9-02ec554a75e9",
+   "pagines": 2,
+   "paraules": 72,
+   "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1022e1.md",
-   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+col%C2%B7laboraci%C3%B3+entre+l%27Ajuntament+de+Mediona+i+el+president+del+Bici+Club+Alt+Pened%C3%A8s/5b6a3285-3e87-47b8-9f5b-0b670f8f8ca4"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ee0932.md",
+   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+de+col%C2%B7laboraci%C3%B3+entre+l%27Ajuntament+de+Mediona+i+l%27Associaci%C3%B3+Ampert/79578c6c-db55-4384-b9a9-02ec554a75e9"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--817288",
@@ -4011,19 +3996,19 @@
    "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+de+col%C2%B7laboraci%C3%B3+entre+el+CCAP+i+l%27Ajuntament+de+Mediona+relatiu+als+programes+socials+d%27habitatge/a49dd915-8244-4956-92ca-024769ccb325"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2ac546",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1022e1",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08122",
-   "titol": "Conveni de Col·laboracio entre el CCAP i l'Ajuntament de Mediona Enoturística",
-   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+de+Col%C2%B7laboracio+entre+el+CCAP+i+l%27Ajuntament+de+Mediona+Enotur%C3%ADstica/22efb060-e3e8-4dda-afa7-680188891c68",
-   "pagines": 6,
-   "paraules": 554,
-   "extraccio": "text-natiu",
+   "titol": "Conveni col·laboració entre l'Ajuntament de Mediona i el president del Bici Club Alt Penedès",
+   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+col%C2%B7laboraci%C3%B3+entre+l%27Ajuntament+de+Mediona+i+el+president+del+Bici+Club+Alt+Pened%C3%A8s/5b6a3285-3e87-47b8-9f5b-0b670f8f8ca4",
+   "pagines": 1,
+   "paraules": 355,
+   "extraccio": "ocr",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2ac546.md",
-   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+de+Col%C2%B7laboracio+entre+el+CCAP+i+l%27Ajuntament+de+Mediona+Enotur%C3%ADstica/22efb060-e3e8-4dda-afa7-680188891c68"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1022e1.md",
+   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+col%C2%B7laboraci%C3%B3+entre+l%27Ajuntament+de+Mediona+i+el+president+del+Bici+Club+Alt+Pened%C3%A8s/5b6a3285-3e87-47b8-9f5b-0b670f8f8ca4"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b2151c",
@@ -4087,20 +4072,19 @@
    "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+de+col%C2%B7laboraci%C3%B3+entre++CCAP+i+l%27Ajuntament+de+Mediona+per+el+foment+de+l%27ocupaci%C3%B3+i+promoci%C3%B3+econ%C3%B2mica+any+2018/aa8f7641-c9ef-40d8-9d7e-9d1450aaffdb"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a85ba8",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2ac546",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08122",
-   "titol": "Conveni de col·laboració entre el CCAP i l'Ajuntament de Mediona en Matèria de Joventut any 2018",
-   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+de+col%C2%B7laboraci%C3%B3+entre+el++CCAP+i+l%27Ajuntament+de+Mediona+en+Mat%C3%A8ria+de+Joventut+any+2018/57f78b00-5696-4102-b608-a469e96fdff8",
-   "pagines": 14,
-   "paraules": 1172,
+   "titol": "Conveni de Col·laboracio entre el CCAP i l'Ajuntament de Mediona Enoturística",
+   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+de+Col%C2%B7laboracio+entre+el+CCAP+i+l%27Ajuntament+de+Mediona+Enotur%C3%ADstica/22efb060-e3e8-4dda-afa7-680188891c68",
+   "pagines": 6,
+   "paraules": 554,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a85ba8.md",
-   "data": "2018",
-   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+de+col%C2%B7laboraci%C3%B3+entre+el++CCAP+i+l%27Ajuntament+de+Mediona+en+Mat%C3%A8ria+de+Joventut+any+2018/57f78b00-5696-4102-b608-a469e96fdff8"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2ac546.md",
+   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+de+Col%C2%B7laboracio+entre+el+CCAP+i+l%27Ajuntament+de+Mediona+Enotur%C3%ADstica/22efb060-e3e8-4dda-afa7-680188891c68"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6e70cb",
@@ -4164,21 +4148,6 @@
    "pdf": "https://seu-e.cat/documents/712907/7647049/Annex+Conveni+col%C2%B7laboraci%C3%B3+CCAP+promocio+tur%C3%ADstica+senyalitzaci%C3%B3+enotur%C3%ADstica/1c9f25e2-a55b-48a4-8fe0-e7b315efdc82"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--52d20a",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08122",
-   "titol": "Conveni CCAP organització XII Mostra Cervesa Artesana",
-   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+CCAP+organitzaci%C3%B3+XII+Mostra+Cervesa+Artesana/8a00a432-c918-4454-9024-38d28667c318",
-   "pagines": 3,
-   "paraules": 1196,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--52d20a.md",
-   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+CCAP+organitzaci%C3%B3+XII+Mostra+Cervesa+Artesana/8a00a432-c918-4454-9024-38d28667c318"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ac1f7e",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -4192,6 +4161,21 @@
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ac1f7e.md",
    "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+de+cooperaci%C3%B3+per+a+la+prestaci%C3%B3conjunta+del+servei+del+taxi+a+la+comarca+de+l%27Alt+Pened%C3%A8s/cddb96df-7e96-440b-8549-c54206706dfc"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--52d20a",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08122",
+   "titol": "Conveni CCAP organització XII Mostra Cervesa Artesana",
+   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+CCAP+organitzaci%C3%B3+XII+Mostra+Cervesa+Artesana/8a00a432-c918-4454-9024-38d28667c318",
+   "pagines": 3,
+   "paraules": 1196,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--52d20a.md",
+   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+CCAP+organitzaci%C3%B3+XII+Mostra+Cervesa+Artesana/8a00a432-c918-4454-9024-38d28667c318"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--dcc263",
@@ -4282,6 +4266,22 @@
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--53c23c.md",
    "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+col%C2%B7laboraci%C3%B3+%C3%A0rea+d%27autocaravanes/c271cef9-0327-427b-ad62-2b1ecc5d7e29"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a85ba8",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08122",
+   "titol": "Conveni de col·laboració entre el CCAP i l'Ajuntament de Mediona en Matèria de Joventut any 2018",
+   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+de+col%C2%B7laboraci%C3%B3+entre+el++CCAP+i+l%27Ajuntament+de+Mediona+en+Mat%C3%A8ria+de+Joventut+any+2018/57f78b00-5696-4102-b608-a469e96fdff8",
+   "pagines": 14,
+   "paraules": 1172,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a85ba8.md",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+de+col%C2%B7laboraci%C3%B3+entre+el++CCAP+i+l%27Ajuntament+de+Mediona+en+Mat%C3%A8ria+de+Joventut+any+2018/57f78b00-5696-4102-b608-a469e96fdff8"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--20a111",
@@ -5505,24 +5505,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8fa62d.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5b18e4",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08122",
-   "titol": "Conveni col·laboració diamització i promoció econòmica i el foment de l'ocupació 2023",
-   "url": "https://seu-e.cat/documents/712907/7647049/Conveni++col%C2%B7laboraci%C3%B3+diamitzaci%C3%B3+i+promoci%C3%B3+econ%C3%B2mica+i+el+foment+de+l%27ocupaci%C3%B3+2023/9614eb77-62b7-4533-b6fd-f6c09dfc5f54",
-   "data": "2023",
-   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni++col%C2%B7laboraci%C3%B3+diamitzaci%C3%B3+i+promoci%C3%B3+econ%C3%B2mica+i+el+foment+de+l%27ocupaci%C3%B3+2023/9614eb77-62b7-4533-b6fd-f6c09dfc5f54",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 2035,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "f4099daeaaa0878638d370350156bfa2df61e3ca84af8bc5752320f61935e2f4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5b18e4.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--536a90",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -5539,6 +5521,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--536a90.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5b18e4",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08122",
+   "titol": "Conveni col·laboració diamització i promoció econòmica i el foment de l'ocupació 2023",
+   "url": "https://seu-e.cat/documents/712907/7647049/Conveni++col%C2%B7laboraci%C3%B3+diamitzaci%C3%B3+i+promoci%C3%B3+econ%C3%B2mica+i+el+foment+de+l%27ocupaci%C3%B3+2023/9614eb77-62b7-4533-b6fd-f6c09dfc5f54",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni++col%C2%B7laboraci%C3%B3+diamitzaci%C3%B3+i+promoci%C3%B3+econ%C3%B2mica+i+el+foment+de+l%27ocupaci%C3%B3+2023/9614eb77-62b7-4533-b6fd-f6c09dfc5f54",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 2035,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f4099daeaaa0878638d370350156bfa2df61e3ca84af8bc5752320f61935e2f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5b18e4.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a9ff3a",
@@ -5848,24 +5848,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--076a40.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--55f34c",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08122",
-   "titol": "Conveni Institut Estudis Penedesencs 12062024",
-   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+Institut+Estudis+Penedesencs+12062024/cd2d2cf0-a1e9-46a0-87da-0c38b008db42",
-   "data": "2024-06-12",
-   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+Institut+Estudis+Penedesencs+12062024/cd2d2cf0-a1e9-46a0-87da-0c38b008db42",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 106,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "5336f7111a1a27d787dc1f02c3792eee93637ce4a72106a4769e0881cac3f0ac",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--55f34c.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b5d063",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -5884,22 +5866,22 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b5d063.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c380d8",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--55f34c",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08122",
-   "titol": "Conveni S. Socials i altres programes 18042024",
-   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+S.+Socials+i+altres+programes+18042024/a86e7a83-a89b-4546-93a7-591891de04f2",
-   "data": "2024-04-18",
-   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+S.+Socials+i+altres+programes+18042024/a86e7a83-a89b-4546-93a7-591891de04f2",
+   "titol": "Conveni Institut Estudis Penedesencs 12062024",
+   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+Institut+Estudis+Penedesencs+12062024/cd2d2cf0-a1e9-46a0-87da-0c38b008db42",
+   "data": "2024-06-12",
+   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+Institut+Estudis+Penedesencs+12062024/cd2d2cf0-a1e9-46a0-87da-0c38b008db42",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 10945,
-   "pagines": 23,
+   "paraules": 106,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "3b03b8090be237da1ea26debdd87684e0baca2c12ef89ae5e5edcfef2dfed501",
+   "sha256": "5336f7111a1a27d787dc1f02c3792eee93637ce4a72106a4769e0881cac3f0ac",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c380d8.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--55f34c.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9185c2",
@@ -5918,6 +5900,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9185c2.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c380d8",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08122",
+   "titol": "Conveni S. Socials i altres programes 18042024",
+   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+S.+Socials+i+altres+programes+18042024/a86e7a83-a89b-4546-93a7-591891de04f2",
+   "data": "2024-04-18",
+   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+S.+Socials+i+altres+programes+18042024/a86e7a83-a89b-4546-93a7-591891de04f2",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 10945,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "3b03b8090be237da1ea26debdd87684e0baca2c12ef89ae5e5edcfef2dfed501",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c380d8.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8bb796",
@@ -6100,24 +6100,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ccbbca.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9e7344",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08122",
-   "titol": "Conveni adhesió conveni col ARC i ECOVIDRIO",
-   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+adhesi%C3%B3+conveni+col+ARC+i+ECOVIDRIO/0c9fae78-e664-4e43-83c5-e3515d29d3b1",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+adhesi%C3%B3+conveni+col+ARC+i+ECOVIDRIO/0c9fae78-e664-4e43-83c5-e3515d29d3b1",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 21664,
-   "pagines": 44,
-   "extraccio": "text-natiu",
-   "sha256": "3eb8f79b47645ce8a3b00793956983612985365b53bf2f91744534dd9dada1f7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9e7344.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ee4ea2",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -6134,6 +6116,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ee4ea2.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9e7344",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08122",
+   "titol": "Conveni adhesió conveni col ARC i ECOVIDRIO",
+   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+adhesi%C3%B3+conveni+col+ARC+i+ECOVIDRIO/0c9fae78-e664-4e43-83c5-e3515d29d3b1",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+adhesi%C3%B3+conveni+col+ARC+i+ECOVIDRIO/0c9fae78-e664-4e43-83c5-e3515d29d3b1",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 21664,
+   "pagines": 44,
+   "extraccio": "text-natiu",
+   "sha256": "3eb8f79b47645ce8a3b00793956983612985365b53bf2f91744534dd9dada1f7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9e7344.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8304f5",
@@ -6262,24 +6262,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ee5f9d.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--44a853",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08122",
-   "titol": "CONVENI AAVV SANT ELIES F.M 2026",
-   "url": "https://seu-e.cat/documents/712907/21870517/CONVENI+AAVV+SANT+ELIES+F.M+2026/73c33962-2d0d-49ff-a1be-838f6f49267c",
-   "data": "2026",
-   "pdf": "https://seu-e.cat/documents/712907/21870517/CONVENI+AAVV+SANT+ELIES+F.M+2026/73c33962-2d0d-49ff-a1be-838f6f49267c",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 2162,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "b10a130e9163f9c367367583c2c61299e5227fe7e0d5a50181189682b65d7a27",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--44a853.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7e45d7",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -6352,6 +6334,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0f85aa.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--44a853",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08122",
+   "titol": "CONVENI AAVV SANT ELIES F.M 2026",
+   "url": "https://seu-e.cat/documents/712907/21870517/CONVENI+AAVV+SANT+ELIES+F.M+2026/73c33962-2d0d-49ff-a1be-838f6f49267c",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/712907/21870517/CONVENI+AAVV+SANT+ELIES+F.M+2026/73c33962-2d0d-49ff-a1be-838f6f49267c",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 2162,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "b10a130e9163f9c367367583c2c61299e5227fe7e0d5a50181189682b65d7a27",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--44a853.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--344f03",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -6386,24 +6386,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0b35b3.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--48009b",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08122",
-   "titol": "CONVENI AGRUPACIÓ CORAL DE MEDIONA 2026",
-   "url": "https://seu-e.cat/documents/712907/21870517/CONVENI+AGRUPACI%C3%93+CORAL+DE+MEDIONA+2026/48101ac5-6e83-4fd9-8100-1e58c851d868",
-   "data": "2026",
-   "pdf": "https://seu-e.cat/documents/712907/21870517/CONVENI+AGRUPACI%C3%93+CORAL+DE+MEDIONA+2026/48101ac5-6e83-4fd9-8100-1e58c851d868",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 2358,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "31494d2905c55b705e25e04fc70ee36dd1cb7b036132e3c9ebcd822c614df332",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--48009b.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0cb30d",
@@ -6532,22 +6514,22 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--da120d.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0d0a8d",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--48009b",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08122",
-   "titol": "CONVENI COMISSIÓ FESTA MAJOR DE SANT JOAN DE MEDIONA 2026",
-   "url": "https://seu-e.cat/documents/712907/21870517/CONVENI+COMISSI%C3%93+FESTA+MAJOR++DE+SANT+JOAN+DE+MEDIONA+2026/aa055fae-7394-408b-977b-a4799ae527ab",
+   "titol": "CONVENI AGRUPACIÓ CORAL DE MEDIONA 2026",
+   "url": "https://seu-e.cat/documents/712907/21870517/CONVENI+AGRUPACI%C3%93+CORAL+DE+MEDIONA+2026/48101ac5-6e83-4fd9-8100-1e58c851d868",
    "data": "2026",
-   "pdf": "https://seu-e.cat/documents/712907/21870517/CONVENI+COMISSI%C3%93+FESTA+MAJOR++DE+SANT+JOAN+DE+MEDIONA+2026/aa055fae-7394-408b-977b-a4799ae527ab",
+   "pdf": "https://seu-e.cat/documents/712907/21870517/CONVENI+AGRUPACI%C3%93+CORAL+DE+MEDIONA+2026/48101ac5-6e83-4fd9-8100-1e58c851d868",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 2176,
+   "paraules": 2358,
    "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "65bdec0b75086b1f591490bb60b1efe36a80f149cc4fbb3b026e581a66b70fe0",
+   "sha256": "31494d2905c55b705e25e04fc70ee36dd1cb7b036132e3c9ebcd822c614df332",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0d0a8d.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--48009b.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--da285a",
@@ -6694,6 +6676,42 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cb15c7.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0d0a8d",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08122",
+   "titol": "CONVENI COMISSIÓ FESTA MAJOR DE SANT JOAN DE MEDIONA 2026",
+   "url": "https://seu-e.cat/documents/712907/21870517/CONVENI+COMISSI%C3%93+FESTA+MAJOR++DE+SANT+JOAN+DE+MEDIONA+2026/aa055fae-7394-408b-977b-a4799ae527ab",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/712907/21870517/CONVENI+COMISSI%C3%93+FESTA+MAJOR++DE+SANT+JOAN+DE+MEDIONA+2026/aa055fae-7394-408b-977b-a4799ae527ab",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 2176,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "65bdec0b75086b1f591490bb60b1efe36a80f149cc4fbb3b026e581a66b70fe0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0d0a8d.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--3946ad",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "08122",
+   "titol": "SUBVENCIONS ATORGADES 2025",
+   "url": "https://seu-e.cat/documents/712907/21914006/SUBVENCIONS+ATORGADES+2025/1dd6dd56-df5a-49db-9202-cf0f54c86447",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/712907/21914006/SUBVENCIONS+ATORGADES+2025/1dd6dd56-df5a-49db-9202-cf0f54c86447",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
+   "paraules": 1156,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "28ca0d6b7b71880b43ac0914f7d9d817015aa629ee47660f838e8cec5013dabe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--3946ad.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--e3ab91",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
@@ -6719,25 +6737,15 @@
    "titol": "PROVEÏDORS I CONTRACTISTES2023",
    "url": "https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES2023/7a589bbc-aa6d-4b05-abd0-24ed4d7f11f9",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES2023/7a589bbc-aa6d-4b05-abd0-24ed4d7f11f9",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES2023/7a589bbc-aa6d-4b05-abd0-24ed4d7f11f9 (https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES2023/7a589bbc-aa6d-4b05-abd0-24ed4d7f11f9: ZIP que no sabem llegir a https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES2023/7a589bbc-aa6d-)"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--a3c424",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "ine": "08122",
-   "titol": "PROVEÏDORS I CONTRACTISTES 2024",
-   "url": "https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES+2024/687af879-f853-4f4a-aa06-f57024e52c15",
-   "data": "2024",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES+2024/687af879-f853-4f4a-aa06-f57024e52c15 (https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES+2024/687af879-f853-4f4a-aa06-f57024e52c15: ZIP que no sabem llegir a https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES+2024/687af879-f853)"
+   "paraules": 764,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "2d69590fa1dbb3dd2a79c317a4c983a106c60710a9c6aa620ec0b620cddea9e6",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--7187ad.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--1b582e",
@@ -6747,29 +6755,15 @@
    "titol": "PROVEÏDORS I CONTRACTISTES 2025",
    "url": "https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES+2025/b022351a-9b87-472f-9b93-59dc03c6f3c7",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES+2025/b022351a-9b87-472f-9b93-59dc03c6f3c7",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES+2025/b022351a-9b87-472f-9b93-59dc03c6f3c7 (https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES+2025/b022351a-9b87-472f-9b93-59dc03c6f3c7: ZIP que no sabem llegir a https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES+2025/b022351a-9b87)"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--3946ad",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "08122",
-   "titol": "SUBVENCIONS ATORGADES 2025",
-   "url": "https://seu-e.cat/documents/712907/21914006/SUBVENCIONS+ATORGADES+2025/1dd6dd56-df5a-49db-9202-cf0f54c86447",
-   "data": "2025",
-   "pdf": "https://seu-e.cat/documents/712907/21914006/SUBVENCIONS+ATORGADES+2025/1dd6dd56-df5a-49db-9202-cf0f54c86447",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
-   "paraules": 1156,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "28ca0d6b7b71880b43ac0914f7d9d817015aa629ee47660f838e8cec5013dabe",
-   "format": "pdf",
+   "paraules": 769,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "7c878df8e9814b96237c67065ea502ebe40b39d456c43156fdba9e21088c47e5",
+   "format": "xlsx",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--3946ad.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--1b582e.md"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--auditories-de-comptes--72f8d4",
@@ -6983,20 +6977,6 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--fbd677.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--701d0d",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
-   "ine": "08122",
-   "titol": "EXECUCIÓ 2025 3r TRIMESTRE (DESPESES, CONCEPTES E INGRESSOS)",
-   "url": "https://seu-e.cat/documents/712907/10034688/EXECUCI%C3%93+2025+3r+TRIMESTRE+%28DESPESES%2C+CONCEPTES+E+INGRESSOS%29/8d41f56e-2f2e-439c-9bb2-b219aef9dab5",
-   "data": "2025",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/712907/10034688/EXECUCI%C3%93+2025+3r+TRIMESTRE+%28DESPESES%2C+CONCEPTES+E+INGRESSOS%29/8d41f56e-2f2e-439c-9bb2-b219aef9dab5 (https://seu-e.cat/documents/712907/10034688/EXECUCI%C3%93+2025+3r+TRIMESTRE+%28DESPESES%2C+CONCEPTES+E+INGRESSOS%29/8d41f56e-2f2e-439c-9bb2-b219aef9dab5: ZIP que no sabem llegir a https://seu-e.cat/documents/712907/10034688/EXECUCI%C3%93+2025+3r+TRIMESTRE+%28DESPESES%2C+CON)"
-  },
-  {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--f9d6d1",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
@@ -7013,6 +6993,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--f9d6d1.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--a3c424",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
+   "ine": "08122",
+   "titol": "PROVEÏDORS I CONTRACTISTES 2024",
+   "url": "https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES+2024/687af879-f853-4f4a-aa06-f57024e52c15",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/712907/22162509/PROVE%C3%8FDORS+I+CONTRACTISTES+2024/687af879-f853-4f4a-aa06-f57024e52c15",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
+   "paraules": 770,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "b35852a40721c8f302624db1b1d31e70853480b934ea9aec7271f388d84d5496",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--a3c424.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--9b2c4e",
@@ -7177,20 +7175,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--33d59e.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--713086",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
-   "ine": "08122",
-   "titol": "ORGANIGRAMA INSTITUCIONAL",
-   "url": "https://seu-e.cat/documents/712907/20458351/ORGANIGRAMA+INSTITUCIONAL/2366a262-d01e-48d3-a656-6784857e9d64",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/712907/20458351/ORGANIGRAMA+INSTITUCIONAL/2366a262-d01e-48d3-a656-6784857e9d64"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--informacio-historica-sobre-el-municipi--6e7c4a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/informacio-historica-sobre-el-municipi",
@@ -7207,6 +7191,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--informacio-historica-sobre-el-municipi--6e7c4a.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--701d0d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "08122",
+   "titol": "EXECUCIÓ 2025 3r TRIMESTRE (DESPESES, CONCEPTES E INGRESSOS)",
+   "url": "https://seu-e.cat/documents/712907/10034688/EXECUCI%C3%93+2025+3r+TRIMESTRE+%28DESPESES%2C+CONCEPTES+E+INGRESSOS%29/8d41f56e-2f2e-439c-9bb2-b219aef9dab5",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/712907/10034688/EXECUCI%C3%93+2025+3r+TRIMESTRE+%28DESPESES%2C+CONCEPTES+E+INGRESSOS%29/8d41f56e-2f2e-439c-9bb2-b219aef9dab5",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 260,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "12d4aa2e13d33cb47dd16f4409e20c82d861b400dbd75fea305c72fd1b32b548",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--701d0d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--ac1149",
@@ -7678,7 +7680,21 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--participacio--normativa-reglaments-i-directrius-de-participacio-ciutadana--b25cb8.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--713086",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
+   "ine": "08122",
+   "titol": "ORGANIGRAMA INSTITUCIONAL",
+   "url": "https://seu-e.cat/documents/712907/20458351/ORGANIGRAMA+INSTITUCIONAL/2366a262-d01e-48d3-a656-6784857e9d64",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/712907/20458351/ORGANIGRAMA+INSTITUCIONAL/2366a262-d01e-48d3-a656-6784857e9d64"
   }
  ],
- "pendents": 7
+ "pendents": 3
 }

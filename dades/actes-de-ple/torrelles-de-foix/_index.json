@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/torrellesdefoix/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 137,
   "amb_text": 137,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 2842,
-  "ocr": 11
+  "ocr": 11,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-dcbeb5",
@@ -521,25 +523,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2023-d2c636",
-   "titol": "Acta del Ple extraordinària del 27 de juny de 2023",
-   "data": "2023-06-27",
-   "url": "https://media.seu-e.cat/acteca/828830008/2023/f744e042-2d5c-4e14-b9eb-d4e8b33cec52/ACTA%20PLE%206-2023%20DE%2027%20DE%20JUNY%20DE%202023.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/828830008/2023/f744e042-2d5c-4e14-b9eb-d4e8b33cec52/ACTA%20PLE%206-2023%20DE%2027%20DE%20JUNY%20DE%202023.pdf",
-   "fitxer": "documents/AP-2023-d2c636.md",
-   "pagines": 4,
-   "paraules": 1592,
-   "sha256": "a0324ceabdbbbaa8",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 4,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2023-7f506e",
    "titol": "Acta del Ple extraordinària del 27 de juny de 2023",
    "data": "2023-06-27",
@@ -555,6 +538,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 20,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-d2c636",
+   "titol": "Acta del Ple extraordinària del 27 de juny de 2023",
+   "data": "2023-06-27",
+   "url": "https://media.seu-e.cat/acteca/828830008/2023/f744e042-2d5c-4e14-b9eb-d4e8b33cec52/ACTA%20PLE%206-2023%20DE%2027%20DE%20JUNY%20DE%202023.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/828830008/2023/f744e042-2d5c-4e14-b9eb-d4e8b33cec52/ACTA%20PLE%206-2023%20DE%2027%20DE%20JUNY%20DE%202023.pdf",
+   "fitxer": "documents/AP-2023-d2c636.md",
+   "pagines": 4,
+   "paraules": 1592,
+   "sha256": "a0324ceabdbbbaa8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": null
   },

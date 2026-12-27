@@ -1,0 +1,56 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c2874c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08134"
+titol: "1 plaça d'Agutzil/vigilant — Convocatòria (DOGC 8192)"
+url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=879518&type=01&language=ca_ES"
+data: "2020-08-03"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=879518&type=01&language=ca_ES"
+fitxa: "https://cido.diba.cat/oposicions/10444393"
+pagines: 1
+paraules: 311
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 8192 - 3.8.2020 
+
+CVE-DOGC-A-20209048-2020 
+
+# **<mark>ANUNCIS DE L'ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE FIGARÓ-MONTMANY** 
+
+**EDICTE sobre aprovació de la convocatòria i les bases reguladores per a la provisió, mitjançant el sistema de concurs oposició lliure, d'una plaça de vigilant municipal, en règim de funcionari de carrera, i la creació d’una borsa de treball per a la cobertura provisional de vacants, substitucions o altres situacions temporals de l'Ajuntament per a l'exercici 2020.** 
+
+La Junta de Govern Local de l'Ajuntament de Figaró-Montmany, en la seva sessió ordinària celebrada en data 9 de juliol de 2020 va aprovar, entre d'altres, la convocatòria i les bases reguladores per a la provisió, mitjançant el sistema de concurs oposició lliure, d'una plaça de Vigilant municipal, en règim de funcionari de carrera, Grup C2, nivell de destinació 14, i la creació d'una borsa de treball per a la cobertura provisional de vacants, substitucions o altres situacions temporals de l'Ajuntament de Figaró-Montmany per a l'exercici 2020. 
+
+L'anunci de la convocatòria i les bases específiques del procés selectiu han sortit publicades en el Butlletí Oficial de la Província de Barcelona, de data 21 de juliol de 2020. 
+
+Així mateix, en la mateixa data s'ha publicat en el tauler d'anuncis de la Corporació. 
+
+S'obre la convocatòria per tal d'iniciar el procés de selecció i poder presentar les sol·licituds a partir de l'endemà de la publicació de l'extracte de la convocatòria en el Diari Oficial de la Generalitat de Catalunya, amb un termini de vint dies naturals. 
+
+Figaró-Montmany, 21 de juliol de 2020 
+
+Ramon Garcia González 
+
+Alcalde 
+
+(20.209.048) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+

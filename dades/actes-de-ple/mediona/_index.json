@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/mediona/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 223,
   "amb_text": 223,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 1485,
-  "ocr": 4
+  "ocr": 4,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-781338",
@@ -1984,25 +1986,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2019-28eda5",
-   "titol": "Acta del Ple ordinària del 8 de octubre de 2019",
-   "data": "2019-10-08",
-   "url": "https://media.seu-e.cat/acteca/812280001/2019/d3225150-44b1-41ee-8396-de7d40427b7b/ACORD%20DE%20PLE%20AMI.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/812280001/2019/d3225150-44b1-41ee-8396-de7d40427b7b/ACORD%20DE%20PLE%20AMI.pdf",
-   "fitxer": "documents/AP-2019-28eda5.md",
-   "pagines": 2,
-   "paraules": 517,
-   "sha256": "0517b4b5fbeaa96e",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2019-c47c68",
    "titol": "Acta del Ple ordinària del 8 de octubre de 2019",
    "data": "2019-10-08",
@@ -2018,6 +2001,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2019-28eda5",
+   "titol": "Acta del Ple ordinària del 8 de octubre de 2019",
+   "data": "2019-10-08",
+   "url": "https://media.seu-e.cat/acteca/812280001/2019/d3225150-44b1-41ee-8396-de7d40427b7b/ACORD%20DE%20PLE%20AMI.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/812280001/2019/d3225150-44b1-41ee-8396-de7d40427b7b/ACORD%20DE%20PLE%20AMI.pdf",
+   "fitxer": "documents/AP-2019-28eda5.md",
+   "pagines": 2,
+   "paraules": 517,
+   "sha256": "0517b4b5fbeaa96e",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": null
   },
