@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/talavera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 16,
-  "amb_text": 15,
-  "sense_document": 1,
+  "amb_text": 16,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 68,
-  "ocr": 0
+  "pagines": 69,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2024-c92c2f",
@@ -88,19 +90,19 @@
    "titol": "1 plaça d'Enginyer tècnic agrícola — Llista d'admesos i exclosos. Tribunal (TA 0)",
    "data": "2024-01-10",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=473468&idens=2521670005",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/6e347733-fa9a-4ca6-ac3f-fd0216ec10fb/info?ens=2521670005",
+   "fitxer": "documents/CP-2024-7d3156.md",
+   "pagines": 1,
+   "paraules": 406,
+   "sha256": "5fe4f3a3988c1336",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/15247538"
   },
   {
    "id": "CP-2023-d55f2b",

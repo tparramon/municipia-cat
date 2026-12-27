@@ -4,7 +4,7 @@
   "nom": "Alàs i Cerc",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://alascerc.ddl.net",
+  "web": "https://alascerc.ddl.net",
   "slug_portal": "alasicerc"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/alasicerc/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 136,
   "amb_text": 136,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 465,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-a0686e",
@@ -84,25 +86,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/21153455"
   },
   {
-   "id": "CF-2026-ebf60a",
-   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 2 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 81)",
-   "data": "2026-04-29",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/81/20268103093.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/81/20268103093.pdf",
-   "fitxer": "documents/CF-2026-ebf60a.md",
-   "pagines": 6,
-   "paraules": 1749,
-   "sha256": "1c5d7e82c1ac59a3",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 6,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21153455"
-  },
-  {
    "id": "CF-2026-d9c80c",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 2 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 81)",
    "data": "2026-04-29",
@@ -118,6 +101,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21153455"
+  },
+  {
+   "id": "CF-2026-ebf60a",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 2 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 81)",
+   "data": "2026-04-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/81/20268103093.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/81/20268103093.pdf",
+   "fitxer": "documents/CF-2026-ebf60a.md",
+   "pagines": 6,
+   "paraules": 1749,
+   "sha256": "1c5d7e82c1ac59a3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/21153455"
   },
@@ -2345,25 +2347,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/206092"
   },
   {
-   "id": "CF-2005-9a2fa8",
-   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic (BOPL 140)",
-   "data": "2005-10-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/10/20051013/BOPL_20051013_020_020.pdf&cb119b312a2a925b38fbb9e76e9f2c543a49d9012fccbfd7bbe34ef9ed404645",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2005_10_20051013_BOPL_20051013_020_020.pdf",
-   "fitxer": "documents/CF-2005-9a2fa8.md",
-   "pagines": 1,
-   "paraules": 1199,
-   "sha256": "6a17f0c37585400e",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/156726"
-  },
-  {
    "id": "CF-2005-2d7f50",
    "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic (BOPL 140)",
    "data": "2005-10-13",
@@ -2379,6 +2362,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/156726"
+  },
+  {
+   "id": "CF-2005-9a2fa8",
+   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic (BOPL 140)",
+   "data": "2005-10-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/10/20051013/BOPL_20051013_020_020.pdf&cb119b312a2a925b38fbb9e76e9f2c543a49d9012fccbfd7bbe34ef9ed404645",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2005_10_20051013_BOPL_20051013_020_020.pdf",
+   "fitxer": "documents/CF-2005-9a2fa8.md",
+   "pagines": 1,
+   "paraules": 1199,
+   "sha256": "6a17f0c37585400e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/156726"
   },

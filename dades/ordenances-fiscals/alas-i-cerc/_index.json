@@ -4,7 +4,7 @@
   "nom": "Alàs i Cerc",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://alascerc.ddl.net",
+  "web": "https://alascerc.ddl.net",
   "slug_portal": "alasicerc"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/alasicerc/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 2,
   "exercicis": [
@@ -81,6 +81,47 @@
    }
   },
   {
+   "id": "OF-2024-f96d02",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 19 taxa per la utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals (BOPL 248)",
+   "data": "2024-12-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010771.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010771.pdf",
+   "fitxer": "documents/OF-2024-f96d02.md",
+   "pagines": 5,
+   "paraules": 1690,
+   "sha256": "e980d8f5c892721e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18341871",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 19 taxa per la utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
+  },
+  {
    "id": "OF-2024-a0d2e0",
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 1 sobre taxes (BOPL 248)",
    "data": "2024-12-27",
@@ -123,47 +164,6 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 248
-    }
-   }
-  },
-  {
-   "id": "OF-2024-f96d02",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 19 taxa per la utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals (BOPL 248)",
-   "data": "2024-12-27",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010771.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/248/2024248010771.pdf",
-   "fitxer": "documents/OF-2024-f96d02.md",
-   "pagines": 5,
-   "paraules": 1690,
-   "sha256": "e980d8f5c892721e",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 5,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18341871",
-   "classificacio": {
-    "codis": [
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "annex",
-    "numeros": {
-     "TX-EQUIPAMENTS": [
-      "19"
-     ]
-    },
-    "exercici": 2025,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "OF núm. 19 taxa per la utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals",
     "butlleti": {
      "nom": "BOPL",
      "num": 248

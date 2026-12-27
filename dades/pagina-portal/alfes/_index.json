@@ -4,14 +4,14 @@
   "nom": "Alfés",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.alfes.cat",
+  "web": "https://alfes.cat",
   "slug_portal": "alfes"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 140,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b3f296",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25014",
-   "titol": "ACTA PLE EXTRAORDINARI 27062023.pdf",
-   "url": "https://seu-e.cat/documents/6390055/0/ACTA+PLE+EXTRAORDINARI+27062023.pdf/0a6e88b8-33c7-480e-812f-db21b9ccf30d",
-   "data": "2023-06-27",
-   "pdf": "https://seu-e.cat/documents/6390055/0/ACTA+PLE+EXTRAORDINARI+27062023.pdf/0a6e88b8-33c7-480e-812f-db21b9ccf30d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1153,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "8996f446431761c71790cd5eedc2b5ec5b87ddc8fbfe589dbd84bcc7d17e15f5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b3f296.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ecb53a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2226,6 +2208,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ecb53a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b3f296",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25014",
+   "titol": "ACTA PLE EXTRAORDINARI 27062023.pdf",
+   "url": "https://seu-e.cat/documents/6390055/0/ACTA+PLE+EXTRAORDINARI+27062023.pdf/0a6e88b8-33c7-480e-812f-db21b9ccf30d",
+   "data": "2023-06-27",
+   "pdf": "https://seu-e.cat/documents/6390055/0/ACTA+PLE+EXTRAORDINARI+27062023.pdf/0a6e88b8-33c7-480e-812f-db21b9ccf30d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1153,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "8996f446431761c71790cd5eedc2b5ec5b87ddc8fbfe589dbd84bcc7d17e15f5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b3f296.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b02c04",

@@ -4,7 +4,7 @@
   "nom": "Alfés",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.alfes.cat",
+  "web": "https://alfes.cat",
   "slug_portal": "alfes"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/alfes/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 118,
   "amb_text": 118,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 928,
-  "ocr": 108
+  "ocr": 108,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2022-cb8630",

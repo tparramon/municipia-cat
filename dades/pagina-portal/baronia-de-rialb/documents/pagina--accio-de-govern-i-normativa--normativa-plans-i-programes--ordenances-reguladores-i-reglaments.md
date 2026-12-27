@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25042"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/labaroniaderialb/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-11"
+data: "2026-12-27"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 3650
+paraules: 3932
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ORDENANÇA num. 26 REGULADORA DELS ESPAIS NATURALS DEL MUNICIPI DE LA BARONIA DE RIALB
 
@@ -82,6 +82,8 @@ No són permeses, sense l’escaient autorització, l’alteració del sòl, de 
 - Art. 37.1 de la Llei 12/1985, de 13 de juny, d’espais naturals.
 
 - Art. 74.2 e) de la Llei 6/1988, de 30 de març, forestal de Catalunya.
+
+Article 7
 
 Protecció de l’aigua
 
@@ -255,6 +257,8 @@ Queda prohibit, de manera específica, l’abandonament de vehicles, maquinària
 
 - Art. 46 de la Llei 22/2011, de 28 de juliol, de Residuos.
 
+Article 20
+
 Edificis, instal·lacions, mobiliari i altres béns públics
 
 Queda prohibit malmetre o deteriorar les instal·lacions, edificis, mobiliari, senyalització i la resta d’elements d’ús públic instal·lats en el municipi, així com realitzar-hi pintades o enganxar-hi cartells o propaganda de cap tipus.
@@ -267,6 +271,8 @@ Queda prohibit malmetre o deteriorar les instal·lacions, edificis, mobiliari, s
 
 - Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal
 
+Article 21
+
 Sorolls i pertorbacions
 
 Amb caràcter general la utilització d’equips d’amplificació sonora resta prohibida a tot l’àmbit, llevat d’aquells esdeveniments que comptin amb l’autorització de l’Ajuntament.
@@ -276,6 +282,8 @@ Amb caràcter general la utilització d’equips d’amplificació sonora resta 
 - Art. 38.4 de la Ley 4/1989, de 27 de marzo, de conservación de los Espacios Naturales y de la Flora y Fauna silvestres.
 
 - Arts. 7 i 12.5 de la Llei 16/2002 de protecció contra la contaminació acústica.
+
+Article 22
 
 Foc
 
@@ -321,4 +329,20 @@ DISPOSICIO FINAL
 
 La present Ordenança entrarà en vigor el següent dia hàbil al de la publicació del seu text íntegre en el Butlletí Oficial de la província de Lleida, aprovat definitivament, o del provisional elevat a automàticament a tal categoria d’acord amb l’art. 70.2 LBRL.
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/labaroniaderialb/indicadors-de-transparencia)
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Reglament d'ús del servei de local social, bar-cafeteria i agrobotiga a Cal Carnisser de Gualter | 2026-11-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22513385) | True |
+| Plànol de delimitació de les urbanitzacions, els nuclis de població, les instal·lacions i les edificacions situats en terrenys forestals | 2026-10-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22358056) | True |
+| Planejament urbanístic | 2026-04-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7952543) | True |
+| Ordenança municipal reguladora de l'ús del local polivalent de Gualter | 2025-12-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20483412) | True |
+| Ordenança reguladora núm. 23, de la prestació del servei d'alberg de la rectoria de la Torre de Rialb | 2025-05-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11255348) | True |
+| Pla de protecció civil | 2023-02-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12370836) | True |
+| Pla de desplegament d'una xarxa de fibra òptica | 2022-04-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13207848) | True |
+| Ordenança dels espais naturals | 2021-08-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11791894) | True |
+| Ordenança de gestió de residus de la construcció | 2021-06-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11255365) | True |
+| Codi de conducta dels alts càrrecs | 2017-11-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7234031) | True |
+| Ordenança reguladora del registre i control sanitari municipal d'activitats alimentàries | 2015-01-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/1655607) | True |
+| Ordenança reguladora de l'Administració electrònica | 2012-09-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/412016) | True |
+| Dades de caràcter personal: reglamentació i fitxers | 2010-09-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/363832) | True |
+| Reglament de funcionament intern de la revista municipal El Rialb Avui | 2010-05-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/354038) | True |
+| Reglament regulador del servei públic d'accés a la xarxa municipal sense fils | 2008-12-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/316698) | True |

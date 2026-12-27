@@ -4,7 +4,7 @@
   "nom": "Alàs i Cerc",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://alascerc.ddl.net",
+  "web": "https://alascerc.ddl.net",
   "slug_portal": "alasicerc"
  },
  "font": {
@@ -17,7 +17,7 @@
    }
   ]
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 12,
@@ -57,25 +57,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--15e84b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8ef8ca",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25005",
-   "titol": "Ordenança núm. 2 - Impost sobre vehicles de tracció mecànica",
-   "url": "https://alasicerc.eadministracio.cat/preview-document/f1571731-407c-42dd-aeab-93b842066f8b",
-   "data": null,
-   "dins_de": "https://alasicerc.eadministracio.cat/transparency/cea3ec3e-524a-426a-8f9a-8b8363c0406b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 522,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d7cb4f0316e6e8d0214237e2b41c26ce1f27cff9441bdfa6e1b6beb102c96143",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8ef8ca.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21ee6e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -93,6 +74,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21ee6e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8ef8ca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25005",
+   "titol": "Ordenança núm. 2 - Impost sobre vehicles de tracció mecànica",
+   "url": "https://alasicerc.eadministracio.cat/preview-document/f1571731-407c-42dd-aeab-93b842066f8b",
+   "data": null,
+   "dins_de": "https://alasicerc.eadministracio.cat/transparency/cea3ec3e-524a-426a-8f9a-8b8363c0406b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 522,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d7cb4f0316e6e8d0214237e2b41c26ce1f27cff9441bdfa6e1b6beb102c96143",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8ef8ca.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dfde29",
@@ -114,25 +114,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dfde29.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0af0b4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25005",
-   "titol": "Ordenança núm. 7 - Taxa del cementiri municipal",
-   "url": "https://alasicerc.eadministracio.cat/preview-document/f842a855-706f-4dcb-a289-d05037f368e4",
-   "data": null,
-   "dins_de": "https://alasicerc.eadministracio.cat/transparency/cea3ec3e-524a-426a-8f9a-8b8363c0406b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 151,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "a3412bfb62d226a4ad6a70a68fba8c09b339f2b046dcdfe8526192325fb38dff",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0af0b4.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--487a8a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -152,23 +133,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--487a8a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--72b832",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0af0b4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25005",
-   "titol": "Ordenança núm. 18 - Ocupació de terrenys d’ús públic amb parades, barraques, casetes de venda, espectacles, atraccions o esbarjo ¡",
-   "url": "https://alasicerc.eadministracio.cat/preview-document/004c27a7-9b4c-48a2-ab54-485df0ba9248",
+   "titol": "Ordenança núm. 7 - Taxa del cementiri municipal",
+   "url": "https://alasicerc.eadministracio.cat/preview-document/f842a855-706f-4dcb-a289-d05037f368e4",
    "data": null,
    "dins_de": "https://alasicerc.eadministracio.cat/transparency/cea3ec3e-524a-426a-8f9a-8b8363c0406b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2395,
-   "pagines": 2,
+   "paraules": 151,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "6d3e7e6567d7bb2ec3aebe3f8b37ab405953ed20f9276d0cd4ff5508b0ab9858",
+   "sha256": "a3412bfb62d226a4ad6a70a68fba8c09b339f2b046dcdfe8526192325fb38dff",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--72b832.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0af0b4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--51e3b2",
@@ -209,23 +190,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8a7c64.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b06cb5",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--72b832",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25005",
-   "titol": "Ordenança núm. 23 - Servei del Casal d&#039;Estiu i del servei d&#039;acollida de l&#039;Escola Sant Esteve",
-   "url": "https://alasicerc.eadministracio.cat/preview-document/9ba808b9-f784-463a-912e-c9f9f7e7468e",
+   "titol": "Ordenança núm. 18 - Ocupació de terrenys d’ús públic amb parades, barraques, casetes de venda, espectacles, atraccions o esbarjo ¡",
+   "url": "https://alasicerc.eadministracio.cat/preview-document/004c27a7-9b4c-48a2-ab54-485df0ba9248",
    "data": null,
    "dins_de": "https://alasicerc.eadministracio.cat/transparency/cea3ec3e-524a-426a-8f9a-8b8363c0406b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1363,
-   "pagines": 4,
+   "paraules": 2395,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "5875fe89c8774cd8d485268df673935d2c2cf1a6d455200456ec67b82e3f0d58",
+   "sha256": "6d3e7e6567d7bb2ec3aebe3f8b37ab405953ed20f9276d0cd4ff5508b0ab9858",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b06cb5.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--72b832.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--427e7a",
@@ -264,6 +245,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--34e544.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b06cb5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25005",
+   "titol": "Ordenança núm. 23 - Servei del Casal d&#039;Estiu i del servei d&#039;acollida de l&#039;Escola Sant Esteve",
+   "url": "https://alasicerc.eadministracio.cat/preview-document/9ba808b9-f784-463a-912e-c9f9f7e7468e",
+   "data": null,
+   "dins_de": "https://alasicerc.eadministracio.cat/transparency/cea3ec3e-524a-426a-8f9a-8b8363c0406b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1363,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "5875fe89c8774cd8d485268df673935d2c2cf1a6d455200456ec67b82e3f0d58",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b06cb5.md"
   }
  ],
  "pendents": 0

@@ -4,7 +4,7 @@
   "nom": "Sant Jaume de Frontanyà",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.santjaumedefrontanya.cat",
+  "web": "https://www.santjaumedefrontanya.cat",
   "slug_portal": "santjaumedefrontanya"
  },
  "font": {
@@ -20,21 +20,62 @@
    "exercici": 2025
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 1,
   "exercicis": [
    2024
   ],
-  "pagines": 27,
-  "publicacions": 5,
-  "publicacions_text": 5,
-  "amb_text": 5
+  "pagines": 29,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2024
  ],
  "documents": [
+  {
+   "id": "OF-2023-47be4e",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 8, taxa pel subministrament d'aigua (BOPB 0)",
+   "data": "2023-11-03",
+   "url": "http://bop.diba.cat/anunci/3547279",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3547279",
+   "fitxer": "documents/OF-2023-47be4e.md",
+   "pagines": 2,
+   "paraules": 608,
+   "sha256": "1c57f583078e761e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16311326",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "8"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa pel subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
   {
    "id": "OF-ORGT-2025-9077a0",
    "titol": "Impost sobre béns immobles urbans — Ordenances fiscals 2025",
