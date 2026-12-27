@@ -19,4 +19,4 @@ Horari d'atenció: de dilluns a divendres de 10 a 14h.
 
 Telefon: 977 17 83 28
 
-e-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c7a6ade9a4a6b7a4a6a9a2b487a6abb3a6a9a2b3e9a8b5a0)
+e-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4d2c27632e2c3d2e2c23283e0d2c21392c23283963223f2a)

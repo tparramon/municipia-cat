@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43062"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/freginals/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-11"
+data: "2026-12-27"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 249
+paraules: 523
 extraccio: "html"
 motor: "6"
 ---
@@ -33,3 +33,22 @@ Avantprojecte Bases participació Fira Artesania, Freginarts 2023
 | Anunci aprovació inicial Ordenança municipal reguladora de la tinença animals terme de Freginals | 20-08-2021 | [https://tauler.seu.cat/pagDetall.do?idEdicte=317192&idens=4306290004](https://tauler.seu.cat/pagDetall.do?idEdicte=317192&idens=4306290004) |
 | Anunci consulta pública ordenança reguladora tinença animals terme de Freginals | 10-05-2021 | [https://tauler.seu.cat/pagDetall.do?idEdicte=299719&idens=4306290004](https://tauler.seu.cat/pagDetall.do?idEdicte=299719&idens=4306290004) |
 | Anunci consulta pública bases participació fira artesania | 05-05-2021 | [https://tauler.seu.cat/pagDetall.do?idEdicte=298977&idens=4306290004](https://tauler.seu.cat/pagDetall.do?idEdicte=298977&idens=4306290004) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Planejament urbanístic | 2026-12-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6619947) | True |
+| Plànol de delimitació de mesures de prevenció d'incendis forestals | 2026-11-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22515735) | True |
+| Pla estratègic de subvencions | 2025-08-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19958430) | True |
+| Reglament municipal de les bases de participació de la Fira d'Artesania | 2025-06-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11841985) | True |
+| Ordenança municipal reguladora de la tinença d'animals dins del terme municipal | 2021-11-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12187880) | True |
+| Pla de protecció civil | 2018-12-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/348678) | True |
+| Reglament del servei d'abastament d'aigua potable | 2018-02-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/129168) | True |
+| Ordenança de les activitats econòmiques sotmeses a comunicació prèvia o declaració responsable | 2018-02-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7368349) | True |
+| Reglament del servei públic de la piscina municipal | 2014-10-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/1563807) | True |
+| Ordenança de creació i funcionament del registre electrònic municipal | 2013-05-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/430055) | True |
+| Reglament de creació i funcionament de la seu electrònica municipal | 2013-05-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/430071) | True |
+| Reglament de règim intern del Centre d'Interpretació de la Serra del Montsià | 2012-10-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/413583) | True |
+| Reglament d'ús de la pista coberta per a usos múltiples | 2011-04-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/377202) | True |
+| Dades de caràcter personal: reglamentació i fitxers | 2010-12-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/370374) | True |
+| Ordenança de policia i bon govern | 2005-06-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/152922) | True |
+| Ordenança municipal reguladora de les activitats classificades | 2000-12-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/1660) | True |

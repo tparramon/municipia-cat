@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 2823
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 D’acord amb l’article 55 de la Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern, els alts càrrecs de les administracions publiques es sujecten als seguents principis d’actuació:
 

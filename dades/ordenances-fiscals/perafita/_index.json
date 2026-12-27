@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 290,
-  "publicacions": 14,
-  "publicacions_text": 13,
-  "amb_text": 13
+  "pagines": 348,
+  "publicacions": 15,
+  "publicacions_text": 14,
+  "amb_text": 14
  },
  "exercicis": [
   2025,
@@ -464,6 +464,56 @@
     "fase": "derogacio",
     "modificacio": true,
     "detall": "1 ordenança fiscal sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 24",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-812d14",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-24",
+   "url": "http://bop.diba.cat/anunci/4032931",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4032931",
+   "fitxer": "documents/OF-2026-812d14.md",
+   "pagines": 58,
+   "paraules": 30867,
+   "sha256": "829017de2e96d898",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (58 pàgines). S'ha transcrit el que fa referència a Perafita (pàg. 1–58); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–58",
+   "pagines_text": 58,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22453175",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-CLAVEGUERAM": [
+      "27"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
     "butlleti": {
      "nom": "BOPB",
      "num": 0

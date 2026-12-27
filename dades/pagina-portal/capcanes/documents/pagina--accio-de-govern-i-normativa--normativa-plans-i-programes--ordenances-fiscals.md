@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43040"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/capcanes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 170
+paraules: 216
 extraccio: "html"
 motor: "6"
 ---
@@ -54,3 +54,8 @@ motor: "6"
 - [Descarrega Ordenança fiscal nº21, Reglament regulador](https://seu-e.cat/documents/3772637/7209210/Ordenan%C3%A7a+fiscal+n%C2%BA21%2C+Reglament+regulador/a797e726-d553-4c36-88ae-452082dec318)
 
 - [Descarrega Ordenança fiscal nº22,preu públic servei menjador escolar](https://seu-e.cat/documents/3772637/7209210/Ordenan%C3%A7a+fiscal+n%C2%BA22%2Cpreu+p%C3%BAblic+servei+menjador+escolar/ecd72108-e623-48d2-85a7-70eb1b888261)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-06-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20575227) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-06-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18481112) | True |

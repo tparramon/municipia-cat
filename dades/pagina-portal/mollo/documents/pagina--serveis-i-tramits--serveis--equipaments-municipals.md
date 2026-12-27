@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 429
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Clica sobre l’equipament per obtenir-ne més informació:
 
@@ -101,7 +101,7 @@ C/ d'Ençà, 5
 
 ESPINAVELL
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cfbdaaa9baa8a6aaa3bcaabcbbbaaba6bc8fa8a2aea6a3e1aca0a2f0bcbaada5aaacbbf286a1a9a0bda2aeaca6ea8cfcea8dfc)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#dcaeb9baa9bbb5b9b0afb9afa8a9b8b5af9cbbb1bdb5b0f2bfb3b1e3afa9beb6b9bfa8e195b2bab3aeb1bdbfb5f99feff99eef)
 
 Telf. +0034 666.57.74.47 (informació i reserves)
 

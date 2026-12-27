@@ -10,7 +10,7 @@ data: "2021-12-28"
 pagines: 1
 paraules: 354
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 |  |  |  |
 | --- | --- | --- |

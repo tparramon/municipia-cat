@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 305
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 ## Al terme de Molló celebrem diferents fires i festes al llarg de l'any que tenen a veure amb la nostra història.
 

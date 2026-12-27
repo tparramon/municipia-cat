@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 4248
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Consulta el Registre d'Activitats de Tractament a l'arxiu adjunt.
 

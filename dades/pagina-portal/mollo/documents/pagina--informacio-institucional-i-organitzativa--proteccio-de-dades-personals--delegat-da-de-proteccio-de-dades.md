@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/mollo/govern-obert-i-transparencia/informacio-ins
 data: "2022-12-13"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 470
+paraules: 553
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Definició
 
@@ -52,3 +52,7 @@ Dades de contacte DPD
 - Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 - Telèfon: 972 18 51 38 / 972 14 30 05
+
+| DPD | EMAIL_CONTACTE | TELEFON_CONTACTE | ADRECA_POSTAL | FUNCIONS |
+| --- | --- | --- | --- | --- |
+| Govern Obert (Diputació de Girona) | protecciodedades@ddgi.cat | 972 185 205 | Pujada de Sant Martí, 4-5, 17004 Girona | El DPD assessora i supervisa el compliment del RGPD, dona suport en les avaluacions d’impacte, actua com a punt de contacte amb l’APDCAT/AEPD, col·labora en la gestió de bretxes de seguretat i impulsa la formació i conscienciació del personal. |

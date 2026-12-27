@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43062"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/freginals/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 306
+paraules: 352
 extraccio: "html"
 motor: "6"
 ---
@@ -33,3 +33,8 @@ motor: "6"
 | ANUNCI APROVACIÓ INICIAL DE LA MODIFICACIÓ DE LES ORDENANCES FISCALS EXERCICI 2021 | 29-10-2021 | [https://tauler.seu.cat/pagDetall.do?idEdicte=327091&idens=4306290004](https://tauler.seu.cat/pagDetall.do?idEdicte=327091&idens=4306290004) |
 | ANUNCI APROVACIÓ PROVISIONAL PREU PÚBLIC VENTA DE LLIBRES PUBLICATS PER L'AJUNTAMENT I ORDENANÇA FISCAL CORRESPONENT | 25-10-2021 | [https://tauler.seu.cat/pagDetall.do?idEdicte=326096&idens=4306290004](https://tauler.seu.cat/pagDetall.do?idEdicte=326096&idens=4306290004) |
 | Anunci aprovació inicial ordenança fiscal de la taxa registre cens animals | 20-08-2021 | [https://tauler.seu.cat/pagDetall.do?idEdicte=317193&idens=4306290004](https://tauler.seu.cat/pagDetall.do?idEdicte=317193&idens=4306290004) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-08-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21716970) | True |
+| Ordenances fiscals per a l'any 2024 | 2023-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16313628) | True |
