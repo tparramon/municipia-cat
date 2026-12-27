@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "17140",
-   "titol": "Ple extraordinari 11-10-2016",
-   "url": "https://seu-e.cat/documents/2091992/0/Ple+extraordinari+11-10-2016.pdf/6ad3efc4-fa6a-45e3-a6bf-144eae1844e4",
-   "data": "2016-10-11",
-   "pdf": "https://seu-e.cat/documents/2091992/0/Ple+extraordinari+11-10-2016.pdf/6ad3efc4-fa6a-45e3-a6bf-144eae1844e4",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "paraules": 172,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "8290fa9285aee54d25bf423076662b0b77c343f0a987aa3c84d2ace0482a0b63",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6bd767",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -2228,6 +2210,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6bd767.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "17140",
+   "titol": "Ple extraordinari 11-10-2016",
+   "url": "https://seu-e.cat/documents/2091992/0/Ple+extraordinari+11-10-2016.pdf/6ad3efc4-fa6a-45e3-a6bf-144eae1844e4",
+   "data": "2016-10-11",
+   "pdf": "https://seu-e.cat/documents/2091992/0/Ple+extraordinari+11-10-2016.pdf/6ad3efc4-fa6a-45e3-a6bf-144eae1844e4",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "paraules": 172,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8290fa9285aee54d25bf423076662b0b77c343f0a987aa3c84d2ace0482a0b63",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--d0cd46",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
@@ -2240,6 +2240,40 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 1 IBI urbana i rústica 2017",
+   "url": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 7050,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "92125f533ff53859276b282b0c5239736af5f94dfe6b7279417b414ae2e85cc6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "OF núm 1 IBI urbana i rústica 2017"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624",
@@ -2323,40 +2357,6 @@
      ]
     },
     "detall": "OF núm 3 Vehicles tracció mecànica"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 1 IBI urbana i rústica 2017",
-   "url": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
-   "data": "2017",
-   "pdf": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 7050,
-   "pagines": 16,
-   "extraccio": "text-natiu",
-   "sha256": "92125f533ff53859276b282b0c5239736af5f94dfe6b7279417b414ae2e85cc6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8.md",
-   "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ]
-    },
-    "exercici": 2017,
-    "detall": "OF núm 1 IBI urbana i rústica 2017"
    }
   },
   {
@@ -2459,6 +2459,39 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 7 Taxa expedició documents administratius",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1907,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "f2f53f599c9f99d10ecabccd9d47d46745eddf47c99c7ad49c5f911694df71b7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "detall": "OF núm 7 Taxa expedició documents administratius"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f92814",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2492,36 +2525,36 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3d89b1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "17140",
-   "titol": "OF núm 7 Taxa expedició documents administratius",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
+   "titol": "OF núm 9 Taxa atorgament llicències o compovació activitats en matèria d'urbanisme",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+9+Taxa+atorgament+llic%C3%A8ncies+o+compovaci%C3%B3+activitats+en+mat%C3%A8ria+d%27urbanisme.pdf/95cc08bb-1da3-4798-9ee0-a4e521340da4",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+9+Taxa+atorgament+llic%C3%A8ncies+o+compovaci%C3%B3+activitats+en+mat%C3%A8ria+d%27urbanisme.pdf/95cc08bb-1da3-4798-9ee0-a4e521340da4",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1907,
+   "paraules": 2083,
    "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "f2f53f599c9f99d10ecabccd9d47d46745eddf47c99c7ad49c5f911694df71b7",
+   "sha256": "0817f9c433ce978e364617fe33b86a5259e649d0e184f2a920525e6795dcdbd2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3d89b1.md",
    "classificacio": {
     "codis": [
-     "TX-DOCUMENTS"
+     "TX-URBANISME"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "TX-DOCUMENTS": [
-      "7"
+     "TX-URBANISME": [
+      "9"
      ]
     },
-    "detall": "OF núm 7 Taxa expedició documents administratius"
+    "detall": "OF núm 9 Taxa atorgament llicències o compovació activitats en matèria d'urbanisme"
    }
   },
   {
@@ -2656,36 +2689,36 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3d89b1",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10d4a1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "17140",
-   "titol": "OF núm 9 Taxa atorgament llicències o compovació activitats en matèria d'urbanisme",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+9+Taxa+atorgament+llic%C3%A8ncies+o+compovaci%C3%B3+activitats+en+mat%C3%A8ria+d%27urbanisme.pdf/95cc08bb-1da3-4798-9ee0-a4e521340da4",
+   "titol": "OF núm 14 Taxa parades, barraques i rodatge cinematogràfic",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+14+Taxa+parades%2C+barraques+i+rodatge+cinematogr%C3%A0fic.pdf/95b9e1fa-8607-43ed-985f-a8a53cbd11fb",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+9+Taxa+atorgament+llic%C3%A8ncies+o+compovaci%C3%B3+activitats+en+mat%C3%A8ria+d%27urbanisme.pdf/95cc08bb-1da3-4798-9ee0-a4e521340da4",
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+14+Taxa+parades%2C+barraques+i+rodatge+cinematogr%C3%A0fic.pdf/95b9e1fa-8607-43ed-985f-a8a53cbd11fb",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 2083,
-   "pagines": 5,
+   "paraules": 1519,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "0817f9c433ce978e364617fe33b86a5259e649d0e184f2a920525e6795dcdbd2",
+   "sha256": "853d85e015eca6d36af4a232ec7e3e12c60bb0ebcff82fe687f86f6d5f65d80d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3d89b1.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10d4a1.md",
    "classificacio": {
     "codis": [
-     "TX-URBANISME"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "TX-URBANISME": [
-      "9"
+     "TX-PARADES": [
+      "14"
      ]
     },
-    "detall": "OF núm 9 Taxa atorgament llicències o compovació activitats en matèria d'urbanisme"
+    "detall": "OF núm 14 Taxa parades, barraques i rodatge cinematogràfic"
    }
   },
   {
@@ -2854,39 +2887,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10d4a1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 14 Taxa parades, barraques i rodatge cinematogràfic",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+14+Taxa+parades%2C+barraques+i+rodatge+cinematogr%C3%A0fic.pdf/95b9e1fa-8607-43ed-985f-a8a53cbd11fb",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+14+Taxa+parades%2C+barraques+i+rodatge+cinematogr%C3%A0fic.pdf/95b9e1fa-8607-43ed-985f-a8a53cbd11fb",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1519,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "853d85e015eca6d36af4a232ec7e3e12c60bb0ebcff82fe687f86f6d5f65d80d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10d4a1.md",
-   "classificacio": {
-    "codis": [
-     "TX-PARADES"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-PARADES": [
-      "14"
-     ]
-    },
-    "detall": "OF núm 14 Taxa parades, barraques i rodatge cinematogràfic"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17e93b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -3027,24 +3027,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17140",
-   "titol": "2014 - ORDENANÇA REGULADORA DE LA iNSTAL·LACIÓ D’APARELLS DE CLIMATITZACIÓ I ALTRES ELEMENTS ASSIMILABLES A L'EXTERIOR DELS IMMOBLES",
-   "url": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+REGULADORA+DE+LA+iNSTAL%C2%B7LACI%C3%93+D%E2%80%99APARELLS+DE+CLIMATITZACI%C3%93+I+ALTRES+ELEMENTS+ASSIMILABLES+A+L%27EXTERIOR+DELS+IMMOBLES.pdf/262d6dc8-757b-4fd6-abca-50129402a81e",
-   "data": "2014",
-   "pdf": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+REGULADORA+DE+LA+iNSTAL%C2%B7LACI%C3%93+D%E2%80%99APARELLS+DE+CLIMATITZACI%C3%93+I+ALTRES+ELEMENTS+ASSIMILABLES+A+L%27EXTERIOR+DELS+IMMOBLES.pdf/262d6dc8-757b-4fd6-abca-50129402a81e",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 1331,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "d16147e7ed79491cd41242ffadc46e80268495341e1203cdb1bcbe41ea154e63",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--322e04",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3061,6 +3043,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--322e04.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17140",
+   "titol": "2014 - ORDENANÇA REGULADORA DE LA iNSTAL·LACIÓ D’APARELLS DE CLIMATITZACIÓ I ALTRES ELEMENTS ASSIMILABLES A L'EXTERIOR DELS IMMOBLES",
+   "url": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+REGULADORA+DE+LA+iNSTAL%C2%B7LACI%C3%93+D%E2%80%99APARELLS+DE+CLIMATITZACI%C3%93+I+ALTRES+ELEMENTS+ASSIMILABLES+A+L%27EXTERIOR+DELS+IMMOBLES.pdf/262d6dc8-757b-4fd6-abca-50129402a81e",
+   "data": "2014",
+   "pdf": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+REGULADORA+DE+LA+iNSTAL%C2%B7LACI%C3%93+D%E2%80%99APARELLS+DE+CLIMATITZACI%C3%93+I+ALTRES+ELEMENTS+ASSIMILABLES+A+L%27EXTERIOR+DELS+IMMOBLES.pdf/262d6dc8-757b-4fd6-abca-50129402a81e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 1331,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d16147e7ed79491cd41242ffadc46e80268495341e1203cdb1bcbe41ea154e63",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aa208e",
@@ -3115,6 +3115,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6c1714.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--69f13b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17140",
+   "titol": "2011 - ORDENANÇA DE RESIDUS DE LA CONSTRUCCIÓ",
+   "url": "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+DE+RESIDUS+DE+LA+CONSTRUCCI%C3%93.pdf/ea54cd7a-2aa1-4ec1-8f99-2107621728be",
+   "data": "2011",
+   "pdf": "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+DE+RESIDUS+DE+LA+CONSTRUCCI%C3%93.pdf/ea54cd7a-2aa1-4ec1-8f99-2107621728be",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 2465,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "dc7b30ec40576a569358db3f1de58e352437d3332e6c44383aa6be7a32caa95f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--69f13b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04c73b",
@@ -3413,6 +3431,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--43cf3b.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--aa56e7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "17140",
+   "titol": "Pla Especial Aprovacio Inicial",
+   "url": "https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd (https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd: ZIP que no sabem llegir a https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f6180d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -3430,20 +3462,6 @@
    "avisos": "40 de 97 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f6180d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--aa56e7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "17140",
-   "titol": "Pla Especial Aprovacio Inicial",
-   "url": "https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd (https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd: ZIP que no sabem llegir a https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--0e625b",
@@ -3645,24 +3663,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5075e0.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--69f13b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17140",
-   "titol": "2011 - ORDENANÇA DE RESIDUS DE LA CONSTRUCCIÓ",
-   "url": "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+DE+RESIDUS+DE+LA+CONSTRUCCI%C3%93.pdf/ea54cd7a-2aa1-4ec1-8f99-2107621728be",
-   "data": "2011",
-   "pdf": "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+DE+RESIDUS+DE+LA+CONSTRUCCI%C3%93.pdf/ea54cd7a-2aa1-4ec1-8f99-2107621728be",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 2465,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "dc7b30ec40576a569358db3f1de58e352437d3332e6c44383aa6be7a32caa95f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--69f13b.md"
   }
  ],
  "pendents": 2

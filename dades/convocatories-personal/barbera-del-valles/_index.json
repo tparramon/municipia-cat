@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 841,
-  "amb_text": 734,
+  "total": 843,
+  "amb_text": 736,
   "sense_document": 25,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 82,
-  "pagines": 2987,
-  "ocr": 54,
-  "pendents": 2
+  "pagines": 3036,
+  "ocr": 55,
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-16d534",
@@ -16269,6 +16269,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CP-2017-7127fb",
+   "titol": "Bases generals reguladores dels processos de selecció de personal funcionari i laboral — Bases generals (BOPB 0)",
+   "data": "2017-03-17",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&03/022017004178.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&03/022017004178.pdf&1",
+   "fitxer": "documents/CP-2017-7127fb.md",
+   "pagines": 25,
+   "paraules": 15315,
+   "sha256": "2908f96f53e35174",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 25 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 25,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6909112",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CP-2016-13cf09",
    "titol": "1 plaça de Tècnic mitjà adscrit als Serveis Econòmics",
    "data": "2016-12-20",
@@ -16566,6 +16586,26 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6306915",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2016-fe408c",
+   "titol": "Bases generals reguladores dels processos de selecció de personal funcionari i laboral — Bases generals (BOPB 0)",
+   "data": "2016-02-22",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&02/022016002321.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&02/022016002321.pdf&1",
+   "fitxer": "documents/CP-2016-fe408c.md",
+   "pagines": 24,
+   "paraules": 14041,
+   "sha256": "78b3e15c3d7027a5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6306600",
    "revisat_obsolet": null
   },
   {
