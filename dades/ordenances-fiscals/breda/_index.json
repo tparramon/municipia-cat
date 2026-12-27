@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/breda/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -120,18 +120,11 @@
    "motor": "3",
    "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IVTM"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "IVTM": [
-      "3"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -608,8 +601,6 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
-     "TX-GRUA",
-     "TX-CASAMENTS",
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-numero",
@@ -617,12 +608,6 @@
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
-     "TX-GRUA": [
-      "14"
-     ],
-     "TX-CASAMENTS": [
-      "20"
-     ],
      "TX-SERVEIS-SOCIALS": [
       "23"
      ]
@@ -727,8 +712,6 @@
    "fitxa": null,
    "classificacio": {
     "codis": [
-     "TX-GRUA",
-     "TX-CASAMENTS",
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-numero",
@@ -736,12 +719,6 @@
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
-     "TX-GRUA": [
-      "14"
-     ],
-     "TX-CASAMENTS": [
-      "20"
-     ],
      "TX-SERVEIS-SOCIALS": [
       "23"
      ]

@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/olivella/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 151,
   "amb_text": 150,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 7468,
-  "ocr": 50
+  "ocr": 50,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-35e885",
@@ -578,25 +580,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2023-d33542",
-   "titol": "Acta del Ple extraordinària del 14 de juny de 2023",
-   "data": "2023-06-14",
-   "url": "https://media.seu-e.cat/acteca/814830008/2023/b0950310-4f8a-4875-b6a9-89d2fae29302/ACTAJGLACTAJGLJGL14062023JGL0012202316871629410261687164794372.docx.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/814830008/2023/b0950310-4f8a-4875-b6a9-89d2fae29302/ACTAJGLACTAJGLJGL14062023JGL0012202316871629410261687164794372.docx.pdf",
-   "fitxer": "documents/AP-2023-d33542.md",
-   "pagines": 2,
-   "paraules": 572,
-   "sha256": "ca4f3859122adb62",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2023-865d38",
    "titol": "Acta del Ple extraordinària del 14 de juny de 2023",
    "data": "2023-06-14",
@@ -612,6 +595,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-d33542",
+   "titol": "Acta del Ple extraordinària del 14 de juny de 2023",
+   "data": "2023-06-14",
+   "url": "https://media.seu-e.cat/acteca/814830008/2023/b0950310-4f8a-4875-b6a9-89d2fae29302/ACTAJGLACTAJGLJGL14062023JGL0012202316871629410261687164794372.docx.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/814830008/2023/b0950310-4f8a-4875-b6a9-89d2fae29302/ACTAJGLACTAJGLJGL14062023JGL0012202316871629410261687164794372.docx.pdf",
+   "fitxer": "documents/AP-2023-d33542.md",
+   "pagines": 2,
+   "paraules": 572,
+   "sha256": "ca4f3859122adb62",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": null
   },

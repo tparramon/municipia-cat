@@ -4,7 +4,7 @@
   "nom": "Callús",
   "comarca": "Bages",
   "provincia": "Barcelona",
-  "web": "http://www.callus.cat",
+  "web": "https://www.callus.cat",
   "slug_portal": "callus"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/callus/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 47,
   "amb_text": 47,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 87,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CT-2026-e969a7",
@@ -407,25 +409,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9081483"
   },
   {
-   "id": "CT-2020-ec74a7",
-   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Representació en òrgans col·legiats (BOPB 0)",
-   "data": "2020-06-26",
-   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&06/022020008473.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&06/022020008473.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "fitxer": "documents/CT-2020-ec74a7.md",
-   "pagines": 2,
-   "paraules": 360,
-   "sha256": "6bc98195dcb96e02",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9081483"
-  },
-  {
    "id": "CT-2020-210af5",
    "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Representació en òrgans col·legiats (BOPB 0)",
    "data": "2020-06-26",
@@ -441,6 +424,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9081483"
+  },
+  {
+   "id": "CT-2020-ec74a7",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Representació en òrgans col·legiats (BOPB 0)",
+   "data": "2020-06-26",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&06/022020008473.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&06/022020008473.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "fitxer": "documents/CT-2020-ec74a7.md",
+   "pagines": 2,
+   "paraules": 360,
+   "sha256": "6bc98195dcb96e02",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/9081483"
   },
