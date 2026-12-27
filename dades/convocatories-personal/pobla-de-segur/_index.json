@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 350,
-  "amb_text": 295,
+  "total": 351,
+  "amb_text": 296,
   "sense_document": 34,
   "sense_text": 0,
   "pendent_ocr": 6,
   "errors": 15,
-  "pagines": 1266,
+  "pagines": 1272,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-10b0cd",
@@ -7024,6 +7024,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7600084",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2018-8bfbcc",
+   "titol": "1 plaça de Cuiner per a la Fundació Pública Municipal Nostra Senyora de Ribera — Bases específiques. Convocatòria (BOPL 36)",
+   "data": "2018-02-20",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_36_1297",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_36_1297",
+   "fitxer": "documents/CP-2018-8bfbcc.md",
+   "pagines": 6,
+   "paraules": 2466,
+   "sha256": "abacda0ef02a84f2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/7600084",
    "revisat_obsolet": null
