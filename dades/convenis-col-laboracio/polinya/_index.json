@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 140,
-  "amb_text": 90,
+  "total": 142,
+  "amb_text": 92,
   "sense_document": 1,
   "sense_text": 1,
   "pendent_ocr": 48,
   "errors": 0,
-  "pagines": 753,
-  "ocr": 15,
-  "pendents": 2
+  "pagines": 772,
+  "ocr": 17,
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2026-9f3456",
@@ -2685,6 +2685,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-9e2376",
+   "titol": "Conveni de coordinació Intermunicipal entre diferents Ajuntaments de les comarques del Vallès Occidental i el Vallès Oriental per a la prestació conjunta del servei de taxi en l'àmbit territorial d'aquests municipis.",
+   "data": "2016-12-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0093/2016_11_0093_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0093/2016_11_0093_0.pdf",
+   "fitxer": "documents/CVL-2016-9e2376.md",
+   "pagines": 10,
+   "paraules": 2262,
+   "sha256": "153e2407d985b3b9",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "10 de 10 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-1998-2bca68",
+   "titol": "Conveni de col·laboració regulador del finançament de la contractació del personal destinat a l'EAIA.",
+   "data": "1998-03-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/1998/1998_11_0001/1998_11_0001_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/1998/1998_11_0001/1998_11_0001_0.pdf",
+   "fitxer": "documents/CVL-1998-2bca68.md",
+   "pagines": 9,
+   "paraules": 2450,
+   "sha256": "5eb543232ee23498",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
    "motor": "3",
    "fitxa": null
   }
