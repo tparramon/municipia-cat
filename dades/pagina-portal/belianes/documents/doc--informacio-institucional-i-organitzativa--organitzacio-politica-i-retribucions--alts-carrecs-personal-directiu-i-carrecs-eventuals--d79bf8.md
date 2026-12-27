@@ -1,0 +1,33 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--d79bf8"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
+municipi: "25046"
+titol: "REGISTRE INTERRESSOS I ACTIVITATS"
+url: "https://seu-e.cat/documents/696867/0/REGISTRE+INTERRESSOS+I+ACTIVITATS/0b668d0c-b8de-48a5-9d30-470df385b3f3"
+pdf: "https://seu-e.cat/documents/696867/0/REGISTRE+INTERRESSOS+I+ACTIVITATS/0b668d0c-b8de-48a5-9d30-470df385b3f3"
+pagines: 1
+paraules: 136
+extraccio: "xlsx"
+motor: "6"
+---
+MEMBRES | | Bé | | ACCIONS | VEHICLES | | | ALTRES TREBALLS (AAPP, EMPRESES PÚBLIQUES O PRIVADES) | | ALTRES ACTIVITATS QUE GENERIN INGRESSOS
+
+NOM | CÀRREC | Tipus de bé | % PROPIETAT | ACCIONS, PLANS DE PENSIONS, FONS INVERSIÓ | MARCA | MODEL | ANY | DENOMINACIÓ | ACTIVITATS MERCANTILS
+
+MARIA CARME CULLERÉ LLAVORÉ | ALCALDESSA | URBANA: 2 LOCALS COMERCIALS | 1 | PLANS DE PENSIONS | BMW | CABRIO Z42 | 2012 | ADVOCADA I MEDIADORA | SÒCIA | LLOGUER IMMOBLES
+
+URBANA: 3 PARKINGS | 1
+
+URBANA: HABITATGE | 1
+
+ELENA CATALÀ OSETE | REGIDORA | URBANA: HABITATGE | 0.33 | | | | | MESTRA D'EDUCACIÓ PRIMÀRIA
+
+MARIA ROSA GUASCH BERENGUÉ | REGIDORA | URBANA: HABITATGE i URBÀ: TERRENY | 100% I 50% respectivament | | | COTXE, TRACTOR I COSETXADORA | 2012,2015,1982
+
+MARIA ARMENGOL GONZÁLEZ | REGIDORA | | | | | | | AUTÒNOMA
+
+MARIA CARME PIQUÉ FARRÉ | REGIDORA | URBANA: HABITATGE | 0.5 | FONS INVERSIÓ, ASSEGURANÇA ESTALVI, PLANS PENSIONS , ACCIONS | | | | ADMINISTRATIVA
+
+ELISABET NAVARRO MATAMOROS | REGIDORA | URBANA: HABITATGE I 8 RÚSTIQUES | AL 50% I AL 100% | | | | | FISCAL, COMPTABLE, LABORAL

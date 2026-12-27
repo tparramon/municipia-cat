@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "43132"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/rodonya/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-12"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 778
+paraules: 1059
 extraccio: "html"
 motor: "6"
 ---
@@ -30,3 +30,21 @@ motor: "6"
 | Anunci de baremació de la borsa de treball d'auxiliar administratiu/va | 1 |  |  | 4313250006-2020-0000191 | [Anunci baremació](https://seu-e.cat/documents/628438/0/Anunci+baremaci%C3%B3/7bab2537-aff9-4e8f-bcfe-0eb39969462a) | Concurs-oposició | Laboral |  |  |  |  |  |  |  |  |
 | Resolució aprovació admesos i exclosos proves borsa treball aux. admi. |  |  |  |  | [Resolució aprovació admesos i exclosos proves borsa treball aux. admi._signat.pdf](https://seu-e.cat/documents/628438/6868951/Resoluci%C3%B3+aprovaci%C3%B3+admesos+i+exclosos+proves+borsa+treball+aux.+admi._signat.pdf/24b4ae37-aecb-4aeb-970c-4d5c4d4ceb9c) |  |  |  |  |  |  |  |  |  |  |
 | BASES DEL PROCÉS SELECTIU PER A LA CONSTITUCIÓ D’UNA BORSA DE TREBALL D’AUXILIAR ADMINISTRATIU PER A L’AJUNTAMENT DE RODONYÀ | 1 |  |  |  | [Anunci](https://seu-e.cat/documents/628438/6868951/Anunci/e950c3d1-3ee6-4fe0-b519-4a1dacdb1838) | concurs-oposició |  |  |  |  |  |  |  |  |  |
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| Borsa de treball de places d'Auxiliar administratiu | 2025-06-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18918902) | 2025-06-05T00:00:00 | 2025-04-10T00:00:00 |
+| Borsa de treball de places d'Operari de serveis bàsics | 2024-12-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18423036) | 2024-12-20T00:00:00 | 2024-11-21T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2024-12-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16550143) | 2024-12-10T00:00:00 | 2024-10-08T00:00:00 |
+| 2 places d'Operari de serveis bàsics | 2024-09-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12493960) | 2024-09-25T00:00:00 | 2023-01-25T00:00:00 |
+| Borsa de treball de places d'Auxiliar administratiu | 2024-05-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16943991) | 2024-05-09T00:00:00 | 2024-03-14T00:00:00 |
+| 1 plaça de Dinamitzador social | 2023-11-22T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12493947) | 2023-11-22T00:00:00 | 2023-01-25T00:00:00 |
+| 1 plaça de Monitor cultural | 2023-11-22T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12493957) | 2023-11-22T00:00:00 | 2023-01-25T00:00:00 |
+| 1 plaça d'Operari de neteja | 2023-11-22T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12493963) | 2023-11-22T00:00:00 | 2023-01-25T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2023-11-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12493942) | 2023-11-21T00:00:00 | 2023-01-27T00:00:00 |
+| Borsa de treball de places d'Operari de serveis bàsics | 2022-07-07T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13641167) | 2022-07-07T00:00:00 | 2022-07-12T00:00:00 |
+| 1 plaça d'Agent cívic a la piscina municipal per la temporada d'estiu 2022 | 2022-06-22T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13514356) | 2022-06-22T00:00:00 | 2022-06-20T00:00:00 |
+| Borsa de treball de places d'Auxiliar administratiu | 2020-08-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10280071) | 2020-08-04T00:00:00 | 2020-07-08T00:00:00 |
+| 1 plaça d'Auxiliar tècnic dinamitzador social | 2020-07-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10252793) | 2020-07-23T00:00:00 | 2020-07-02T00:00:00 |
+| 1 plaça de Secretari interventor de l'Agrupació dels Municipis de Rodonyà, Alió i el Rourell | 2017-11-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7303320) | 2017-11-06T00:00:00 | 2017-10-26T00:00:00 |
+| Borsa de treball de places d'Auxiliar administratiu | 2017-05-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7030488) | 2017-05-15T00:00:00 | 2017-05-31T00:00:00 |
