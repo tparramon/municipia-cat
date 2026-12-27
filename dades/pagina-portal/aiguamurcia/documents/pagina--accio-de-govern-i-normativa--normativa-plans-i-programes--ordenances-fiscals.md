@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43001"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/aiguamurcia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 255
+paraules: 301
 extraccio: "html"
 motor: "6"
 ---
@@ -76,3 +76,8 @@ motor: "6"
 - [Descarrega Ordenança de l'Impost construccions, instal·lacions i obres](https://seu-e.cat/documents/1019654/6649544/Ordenan%C3%A7a+de+l%27Impost+construccions%2C+instal%C2%B7lacions+i+obres/8763b29f-bdbe-44a7-b6b0-0e5e99f4d254)
 
 - [Descarrega Ordenança de l'Impost sobre Veichles de Tracció Mecànica](https://seu-e.cat/documents/1019654/6649544/Ordenan%C3%A7a+de+l%27Impost+sobre+Veichles+de+Tracci%C3%B3+Mec%C3%A0nica/9f5b8a3b-fe00-43d4-bceb-55c16f3e31b6)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22389443) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18295257) | True |

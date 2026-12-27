@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 26
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [PLA LOCAL DE JOVENTUT 2017-2020 PRORROGAT](https://seu-e.cat/documents/1964218/0/PROG_PLA+LOCAL+DE+JOVENTUT+2017-2020+PRORROGAT+PEL+2021_20052021.pdf/fce248bd-e899-438d-a95b-9df32daa0504) 2021
 

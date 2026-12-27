@@ -4,14 +4,14 @@
   "nom": "Castellserà",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://www.castellsera.cat",
+  "web": "https://www.castellsera.cat",
   "slug_portal": "castellsera"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 137,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--e42b7d",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
-   "ine": "25070",
-   "titol": "FACTURES 2017",
-   "url": "https://seu-e.cat/documents/899624/0/FACTURES+2017/21386b94-15b9-482c-a924-e7c2fd98e13b",
-   "data": "2017",
-   "pdf": "https://seu-e.cat/documents/899624/0/FACTURES+2017/21386b94-15b9-482c-a924-e7c2fd98e13b",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
-   "paraules": 11318,
-   "pagines": 28,
-   "extraccio": "text-natiu",
-   "sha256": "dcfd98580f1fc6b7a9d157f469608205dd0a401b8c27f31b25ffb12f9e31ce15",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--e42b7d.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--5ec643",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
@@ -2226,6 +2208,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--5ec643.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--e42b7d",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+   "ine": "25070",
+   "titol": "FACTURES 2017",
+   "url": "https://seu-e.cat/documents/899624/0/FACTURES+2017/21386b94-15b9-482c-a924-e7c2fd98e13b",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/899624/0/FACTURES+2017/21386b94-15b9-482c-a924-e7c2fd98e13b",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
+   "paraules": 11318,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "dcfd98580f1fc6b7a9d157f469608205dd0a401b8c27f31b25ffb12f9e31ce15",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--e42b7d.md"
   }
  ],
  "pendents": 0

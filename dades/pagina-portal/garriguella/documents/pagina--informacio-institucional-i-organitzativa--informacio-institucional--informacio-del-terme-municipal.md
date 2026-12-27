@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/garriguella/govern-obert-i-transparencia/informac
 data: "2018-09-07"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 454
+paraules: 709
 extraccio: "html"
 motor: "6"
 ---
@@ -34,3 +34,7 @@ GARRIGUELLA (NOVES)
 La major part de les cases d’aquest indret de Noves són del s. XVIII – XIX. Als baixos hi ha els cellers i l’entrada pels estris dels conreus i del bestiar, amb patis al darrera.
 
 A finals del s. XIX els “Americanos ” feren un parc a l’indret de la font de St. Nassari on hi queden encara les restes de l’antiga capella del mateix nom del s. XIII. Durant aquest període es delimitaren els principals carrers del poble.
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| St. Ferran, 1 | Garriguella | 972-530093 | 972-530100 | P1708300G | Alt Empordà | 8100220002 | Girona | 8001760009 | N | 2025 | 989 | 2 | 2.115 |  | Municipis | 17780 |  | N | AE | 56 | D | Garriguella | info@garriguella.cat | info@garriguella.cat | [enllaç](http://www.garriguella.cat) | Figueres | Figueres | garriguellencs | Garriguella | Girona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=1707730008) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=505328.6511&lat=4688030.2336) | [enllaç](https://goo.gl/maps/9KZijwNU3rybQt9K8) |  | Benvolguda Alcaldessa Presidenta | 2026-07-25 | Ajuntament de Garriguella | Ajuntament de Garriguella | L01170773 |

@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "08154",
+  "nom": "Pacs del Penedès",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "https://www.pacsdelpenedes.cat",
+  "slug_portal": "pacsdelpenedes"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/pacsdelpenedes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 34,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2023-ed7929",
+   "titol": "Ajuntament de Pacs del Penedès, empleats públics",
+   "data": "2023-03-27",
+   "url": "http://bop.diba.cat/anunci/3409779",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3409779",
+   "fitxer": "documents/CV-2023-ed7929.md",
+   "pagines": 39,
+   "paraules": 9485,
+   "sha256": "27d109167de231b1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (39 pàgines). S'ha transcrit el que fa referència a Pacs del Penedès (pàg. 1–2, 4–5, 16–17, 19–20, 26–28, 30–35); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 4–5, 16–17, 19–20, 26–28, 30–35",
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/14811427"
+  },
+  {
+   "id": "CV-2023-535573",
+   "titol": "Ajuntament de Pacs del Penedès, empleats públics — Acord o pacte — 01/01/2022 - 31/12/2024 (BOPB 0)",
+   "data": "2023-02-02",
+   "url": "http://bop.diba.cat/anunci/3386091",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3386091",
+   "fitxer": "documents/CV-2023-535573.md",
+   "pagines": 38,
+   "paraules": 9843,
+   "sha256": "e1d26c212ae8263d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (38 pàgines). S'ha transcrit el que fa referència a Pacs del Penedès (pàg. 1–2, 4–5, 16–17, 19–20, 26–34); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 4–5, 16–17, 19–20, 26–34",
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/14811427"
+  }
+ ]
+}

@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43001"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/aiguamurcia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-14"
+data: "2026-12-27"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 531
+paraules: 741
 extraccio: "html"
 motor: "6"
 ---
@@ -86,3 +86,18 @@ Podeu fer arribar les vostre aportacions i suggeriments presencialment o telemà
 [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 La durada de la consulta pública serà de 15 dies hàbils des de la publicació de l'Anunci en el portal de la web de l'ens local.
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Planejament urbanístic | 2026-05-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/8635631) | True |
+| Pla de protecció civil | 2025-11-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12434482) | True |
+| Pla d'igualtat | 2025-10-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20420134) | True |
+| Protocol per a la prevenció i el tractament de l'assetjament en l'àmbit laboral | 2025-10-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20420148) | True |
+| Pla director d'abastament d'aigua potable | 2025-02-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/17998806) | True |
+| Plànol de delimitació de mesures de prevenció d'incendis forestals | 2024-03-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13040761) | True |
+| Ordenança de convivència ciutadana | 2021-06-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11443818) | True |
+| Ordenança del comportament a la via pública i al medi ambient | 2017-03-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6805843) | True |
+| Reglament de protecció de l'entorn de les places de Santa Llúcia, Sant Bernat i Jaume el Just de Santes Creus | 2013-06-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/431201) | True |
+| Reglament de creació i funcionament del registre electrònic | 2013-05-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/428978) | True |
+| Dades de caràcter personal: reglamentació i fitxers | 2010-10-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/366597) | True |
+| Ordenança reguladora de la instal·lació i el funcionament d'instal·lacions de radiocomunicació | 2001-12-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21105) | True |

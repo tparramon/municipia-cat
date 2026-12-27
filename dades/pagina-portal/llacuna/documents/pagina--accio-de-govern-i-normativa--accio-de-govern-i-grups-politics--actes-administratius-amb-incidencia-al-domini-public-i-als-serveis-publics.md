@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 70
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - Protocol entre l'Ajuntament de La Llacuna i Transparenta Cicle integral de l'Aigua S.L. per afrontar l'emergéncia en l'àmbit de la pobresa energètica:
 

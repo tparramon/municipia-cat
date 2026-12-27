@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 109
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Convocatories de sessions del Ple any 2022:
 

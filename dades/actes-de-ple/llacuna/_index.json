@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/lallacuna/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 89,
   "amb_text": 89,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 1023,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-bbe53c",
@@ -65,25 +67,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2026-750c1a",
-   "titol": "Acta del Ple urgent del 22 de juny de 2026",
-   "data": "2026-06-22",
-   "url": "https://media.seu-e.cat/acteca/810430008/2026/14cd82be-b18f-4b45-a539-cebe5b6aa817/ACTA_PLE_2026_3_PLE%20EXTRAORDINARI%20URGENT%20DE%20DATA%2022%20DE%20JUNY%20DE%202026_20072026.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/810430008/2026/14cd82be-b18f-4b45-a539-cebe5b6aa817/ACTA_PLE_2026_3_PLE%20EXTRAORDINARI%20URGENT%20DE%20DATA%2022%20DE%20JUNY%20DE%202026_20072026.pdf",
-   "fitxer": "documents/AP-2026-750c1a.md",
-   "pagines": 6,
-   "paraules": 2239,
-   "sha256": "bc7e6e1922d87c8d",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 6,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2026-ea2ed4",
    "titol": "Acta del Ple urgent del 22 de juny de 2026",
    "data": "2026-06-22",
@@ -103,21 +86,21 @@
    "fitxa": null
   },
   {
-   "id": "AP-2026-842b45",
-   "titol": "Acta del Ple ordinària del 29 de abril de 2026",
-   "data": "2026-04-29",
-   "url": "https://media.seu-e.cat/acteca/810430008/2026/2e71ac54-1cb8-493d-aadd-c7661afbe03d/ACTA_PLE_2026_2_PLE%20ORDINARI%20DE%20DATA%2029%20ABRIL%20DE%202026_20072026.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/810430008/2026/2e71ac54-1cb8-493d-aadd-c7661afbe03d/ACTA_PLE_2026_2_PLE%20ORDINARI%20DE%20DATA%2029%20ABRIL%20DE%202026_20072026.pdf",
-   "fitxer": "documents/AP-2026-842b45.md",
-   "pagines": 23,
-   "paraules": 6922,
-   "sha256": "092393ec55b823a2",
+   "id": "AP-2026-750c1a",
+   "titol": "Acta del Ple urgent del 22 de juny de 2026",
+   "data": "2026-06-22",
+   "url": "https://media.seu-e.cat/acteca/810430008/2026/14cd82be-b18f-4b45-a539-cebe5b6aa817/ACTA_PLE_2026_3_PLE%20EXTRAORDINARI%20URGENT%20DE%20DATA%2022%20DE%20JUNY%20DE%202026_20072026.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/810430008/2026/14cd82be-b18f-4b45-a539-cebe5b6aa817/ACTA_PLE_2026_3_PLE%20EXTRAORDINARI%20URGENT%20DE%20DATA%2022%20DE%20JUNY%20DE%202026_20072026.pdf",
+   "fitxer": "documents/AP-2026-750c1a.md",
+   "pagines": 6,
+   "paraules": 2239,
+   "sha256": "bc7e6e1922d87c8d",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 23,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": null
   },
@@ -137,6 +120,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 42,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2026-842b45",
+   "titol": "Acta del Ple ordinària del 29 de abril de 2026",
+   "data": "2026-04-29",
+   "url": "https://media.seu-e.cat/acteca/810430008/2026/2e71ac54-1cb8-493d-aadd-c7661afbe03d/ACTA_PLE_2026_2_PLE%20ORDINARI%20DE%20DATA%2029%20ABRIL%20DE%202026_20072026.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/810430008/2026/2e71ac54-1cb8-493d-aadd-c7661afbe03d/ACTA_PLE_2026_2_PLE%20ORDINARI%20DE%20DATA%2029%20ABRIL%20DE%202026_20072026.pdf",
+   "fitxer": "documents/AP-2026-842b45.md",
+   "pagines": 23,
+   "paraules": 6922,
+   "sha256": "092393ec55b823a2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
    "motor": "3",
    "fitxa": null
   },

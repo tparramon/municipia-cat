@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Pots consultar el detall del planejament urbanístic de La Llacuna seguint el següent enllaç
 

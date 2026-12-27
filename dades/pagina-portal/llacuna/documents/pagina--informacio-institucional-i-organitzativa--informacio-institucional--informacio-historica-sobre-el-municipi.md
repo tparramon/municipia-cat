@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 1337
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El poble de la Llacuna està situat en una petita vall entre les serres del Puigfred i d’Ancosa, al límit amb l’Alt Penedès. Les aigües vessen amb diversos torrents cap a la riera de la Llacuna, que al seu pas per Sant Joan pren el nom de riera de Mediona, i més endavant riu de Bitlles, afluent de l’Anoia. El punt més alt del terme és el Castellar amb 945 m d’altura.
 

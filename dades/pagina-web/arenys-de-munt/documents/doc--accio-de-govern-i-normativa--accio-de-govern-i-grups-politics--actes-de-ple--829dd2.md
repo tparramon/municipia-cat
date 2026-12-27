@@ -1,0 +1,59 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--829dd2"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08007"
+titol: "Ordre del dia"
+url: "https://www.arenysdemunt.cat/media/repository/anys/2024/secretaria/Cartell_Ple_ordinari_8-2-2024.pdf"
+data: "2024"
+pdf: "https://www.arenysdemunt.cat/media/repository/anys/2024/secretaria/Cartell_Ple_ordinari_8-2-2024.pdf"
+pagines: 1
+paraules: 285
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **EL PLE** 
+
+DIJOUS, dia 8 de febrer, a dos quarts de set del vespre, a la Masia Can Borrell També es podrà seguir pel canal de Youtube de l’Ajuntament: <u>https://www.youtube.com/channel/UCeQ-_nq1eJFvutv2CwVhj1Q</u> 
+
+## **ORDRE DEL DIA:** 
+
+## **PART RESOLUTIVA** 
+
+1. PROPOSTA D’APROVACIÓ DE L’ACTA DE LA SESSIÓ ORDINÀRIA DE DATA 18/1/2024. 
+
+2. PROPOSTA D’APROVACIÓ DEL PLA ESTRATÈGIC DE SUBVENCIONS 2024-2027. 
+
+## **PART DE CONTROL** 
+
+3. DACIÓ DE COMPTE SOBRE L’ESTAT D’EXECUCIÓ DEL PRESSUPOST CORRESPONENT AL QUART TRIMESTRE 2023. 
+
+4. DACIÓ DE COMPTE DE L’INFORME DEL PERÍODE MITJÀ DE PAGAMENT CORRESPONENT AL QUART TRIMESTRE 2023. 
+
+5. DACIÓ DE COMPTE DE L’INFORME DE MOROSITAT CORRESPONENT AL QUART TRIMESTRE 2023. 
+
+6. DESPATX OFICI 
+
+## **PREC I PREGUNTES** 
+
+7. PREC DEL GRUP PSC PERQUÈ S’INTRODUEIXI SUBTITULACIÓ A LA RETRANSMISSIÓ I GRAVACIONS DELS PLENS MUNICIPALS I ALTRES ACTES INSTITUCIONALS GRAVATS EN SUPORT AUDIOVISUAL. 
+
+8. PREGUNTA DEL GRUP PSC SOBRE EL PUNT EN QUÈ ES TROBA LA CREACIÓ DEL SERVEI D’HABITATGE MUNICIPAL. 
+
+9. PREGUNTA DEL GRUP PSC SOBRE QUINES NOVES ACCIONS INCLOSES DINS EL NOU REGLAMENT DE PARTICIPACIÓ CIUTADANA S’HAN DESENVOLUPAT DESPRÉS DE LA SEVA APROVACIÓ. 
+
+10. PREC DEL GRUP JUNTS PERQUÈ SE’NS COMUNIQUI EN FORMA I TEMPS ELS ACTES ALS QUALS ES CONVIDA L’AJUNTAMENT PER PART DE LES ENTITATS. 
+
+11. PREGUNTA DEL GRUP JUNTS SOBRE LA NAU LLOGADA A LA ZONA DEL BELLSOLELL. 
+
+12. PREGUNTA DEL GRUP JUNTS SOBRE LES ZONES DE CÀRREGA I DESCÀRREGA DEL MUNICIPI. 
+
+13. PREGUNTA DEL GRUP JUNTS SOBRE EL PROJECTE D’ARRANJAMENT DE LES VORERES DE CAN JALPÍ I LA TALA D’ARBRAT. 
+
+14. PRECS I PREGUNTES 
+
+ARENYS DE MUNT, 5 de febrer de 2024
+
