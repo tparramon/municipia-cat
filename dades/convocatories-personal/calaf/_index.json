@@ -18,10 +18,10 @@
  "resum": {
   "total": 69,
   "amb_text": 54,
-  "sense_document": 8,
+  "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 7,
+  "errors": 8,
   "pagines": 661,
   "ocr": 11,
   "pendents": 0
@@ -1019,8 +1019,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "calaf.eadministracio.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

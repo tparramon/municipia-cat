@@ -18,10 +18,10 @@
  "resum": {
   "total": 43,
   "amb_text": 33,
-  "sense_document": 5,
+  "sense_document": 4,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 5,
+  "errors": 6,
   "pagines": 111,
   "ocr": 0,
   "pendents": 0
@@ -239,8 +239,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "begur.eadministracio.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
