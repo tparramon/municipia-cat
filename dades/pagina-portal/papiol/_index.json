@@ -14,21 +14,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 550,
+  "total": 562,
   "pagines": 135,
   "pagines_text": 51,
-  "documents": 415,
-  "documents_text": 202,
+  "documents": 427,
+  "documents_text": 214,
   "sense_text": 85,
   "errors": 160,
-  "paraules": 4533446,
+  "paraules": 4572525,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 45,
   "seccions_antigues": 8,
   "actualitzat_propi": "2025-12-17",
   "seccions_propies_amb_data": 13,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 6991
+  "pagines_pdf": 7077
  },
  "documents": [
   {
@@ -9628,7 +9628,273 @@
    "avisos": "4 de 189 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--62abcf.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--5044a6",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "08158",
+   "titol": "enllaç",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L07_MATERIAL_ESCOLAR_2025/PUBLICACION_BASES_MATERIAL_2025_2026_CASTELLANO.pdf",
+   "data": "2025",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L07_MATERIAL_ESCOLAR_2025/PUBLICACION_BASES_MATERIAL_2025_2026_CASTELLANO.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "seccions": [
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+   ],
+   "paraules": 3407,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "1c961da80cc2cd1000c327ecd5a5d4590bdde08d98c3bf75c4eb316690fcbc05",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--5044a6.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--6fed13",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "08158",
+   "titol": "enllaç",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L06_BEQUES_ESCOLA_MUSICA/PUBLICACION_BASES_ESCOLA_MUSICA_2025_2026_CASTELLANO.pdf",
+   "data": "2025",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L06_BEQUES_ESCOLA_MUSICA/PUBLICACION_BASES_ESCOLA_MUSICA_2025_2026_CASTELLANO.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "seccions": [
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+   ],
+   "paraules": 3984,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "fec11949d732b7195ae1e8a626d2d000b5ec558ebf81b4d3a18004d69bbb8c3b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--6fed13.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--961938",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "08158",
+   "titol": "enllaç",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L03_ACTIVITAT_EXTRAESCOLARS_2025/PUBLICACION_BASES_EXTRAESCOLARES_2025_2026_CASTELLANO.pdf",
+   "data": "2025",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L03_ACTIVITAT_EXTRAESCOLARS_2025/PUBLICACION_BASES_EXTRAESCOLARES_2025_2026_CASTELLANO.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "seccions": [
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+   ],
+   "paraules": 3066,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "b2cf622e34aac0e12a2fdda48a1ac87a34975baaaaeb6dd3755527bada0f5df0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--961938.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--867f3f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "08158",
+   "titol": "enllaç",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L13_IMMOBLES_CATALOGATS_2025/PUBLICACION_BASES_SUBVENCION_INMUEBLES_CATALOGADOS_CASTELLANO_2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L13_IMMOBLES_CATALOGATS_2025/PUBLICACION_BASES_SUBVENCION_INMUEBLES_CATALOGADOS_CASTELLANO_2025.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "seccions": [
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+   ],
+   "paraules": 373,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5219354339c9f53167368282f4c6706640169b734f7165dfbc6f265778b911ac",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--867f3f.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--bb65c5",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "08158",
+   "titol": "enllaç",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L01_COMPLEMENTARIES_MENJADOR_2025/PUBLICACION_BASES_COMEDOR_ESCOLAR_2024_2025_CASTELLANO.pdf",
+   "data": "2025",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L01_COMPLEMENTARIES_MENJADOR_2025/PUBLICACION_BASES_COMEDOR_ESCOLAR_2024_2025_CASTELLANO.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "seccions": [
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+   ],
+   "paraules": 5666,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "d0b06c5e025d9b7536681b0cc68c8da3df3631abffdc4cdb24ee7ec2444ddd84",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--bb65c5.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--0a6261",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "08158",
+   "titol": "enllaç",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L08_ACTIVITATS_ESTIU_2025/PUBLICACION_BASES_ACTIVIDADES_VERANO_2025_CASTELLANO.pdf",
+   "data": "2025",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L08_ACTIVITATS_ESTIU_2025/PUBLICACION_BASES_ACTIVIDADES_VERANO_2025_CASTELLANO.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "seccions": [
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+   ],
+   "paraules": 3543,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "3861c70c6b5e290a4eed1892f459626b246077a214315bf68c4d98cc9db20acc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--0a6261.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--7fbb93",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "08158",
+   "titol": "enllaç",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L10_ENTITATS_GENERALS_2025/PUBLICACION_BASES_SUBVENCION_CASTELLANO_ENTIDADES_2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L10_ENTITATS_GENERALS_2025/PUBLICACION_BASES_SUBVENCION_CASTELLANO_ENTIDADES_2025.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "seccions": [
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+   ],
+   "paraules": 2686,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "3efb2381732d92a08e24729e503c4343cdc96492ff50c737dc171232053862f8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--7fbb93.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--13cc75",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "08158",
+   "titol": "enllaç",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L02_SUFICIENCIA_ALIMENTARIA_ESCOLA_BRESSOL_2025/PUBLICACION_BASES_SUFICIENCIA_ALIMENTARIA_2025_2026_CASTELLANO.pdf",
+   "data": "2025",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L02_SUFICIENCIA_ALIMENTARIA_ESCOLA_BRESSOL_2025/PUBLICACION_BASES_SUFICIENCIA_ALIMENTARIA_2025_2026_CASTELLANO.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "seccions": [
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+   ],
+   "paraules": 3199,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "811d220a51856a8a8b551bda1f3057466199505b998e6c49ab1f6f60e5ebe22d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--13cc75.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--70ac7e",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "08158",
+   "titol": "enllaç",
+   "url": "https://elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2024/L02_SUFICIENCIA_ALIMENTARIA_ESCOLA_BRESSOL_2024/PUBLICACION_BASES_SUFICIENCIA_ALIMENTARIA_2024_2025_CASTELLANO.pdf",
+   "data": "2024",
+   "pdf": "https://elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2024/L02_SUFICIENCIA_ALIMENTARIA_ESCOLA_BRESSOL_2024/PUBLICACION_BASES_SUFICIENCIA_ALIMENTARIA_2024_2025_CASTELLANO.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "seccions": [
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+   ],
+   "paraules": 3216,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "b642d528d82f2981baf79bb539f3650c43fff14fe10c2a3f4517585021b8f198",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--70ac7e.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--c3fae4",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "08158",
+   "titol": "enllaç",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L17_ENERGIES_RENOVABLES_2025/PUBLICACION_BASES_ENERGIAS_2025_CASTELLANO.pdf",
+   "data": "2025",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L17_ENERGIES_RENOVABLES_2025/PUBLICACION_BASES_ENERGIAS_2025_CASTELLANO.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "seccions": [
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+   ],
+   "paraules": 2290,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "26ed83e370a8ee8189ddcc533daac81c3e457f296af9fb53723feb0845a4937c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--c3fae4.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--74e374",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "08158",
+   "titol": "enllaç",
+   "url": "https://elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2024/L07_MATERIAL_ESCOLAR_2024/PUBLICACION_BASES_MATERIAL_2024_2025_CASTELLANO.pdf",
+   "data": "2024",
+   "pdf": "https://elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2024/L07_MATERIAL_ESCOLAR_2024/PUBLICACION_BASES_MATERIAL_2024_2025_CASTELLANO.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "seccions": [
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+   ],
+   "paraules": 3371,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "521aec5f393faf45cc56d7dce519111f954e5519db95600ec5644ccc19fded84",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--74e374.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--b5de39",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "08158",
+   "titol": "enllaç",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L11_ENTITATS_ESPORTIVES_2025/PUBLICACION_BASES_SUBVENCION_CASTELLANO_DEPORTIVAS_L11_2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2025/L11_ENTITATS_ESPORTIVES_2025/PUBLICACION_BASES_SUBVENCION_CASTELLANO_DEPORTIVAS_L11_2025.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "seccions": [
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+   ],
+   "paraules": 4278,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "3afca0b300b628aacd28c91031ff78195e34acf5be1c8307d9aefd68442242f8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--b5de39.md"
   }
  ],
- "pendents": 1058
+ "pendents": 886,
+ "en_curs": true
 }
