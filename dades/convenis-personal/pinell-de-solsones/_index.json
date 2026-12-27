@@ -17,35 +17,35 @@
  "revisat": "2026-12-27",
  "resum": {
   "total": 1,
-  "amb_text": 0,
-  "sense_document": 1,
+  "amb_text": 1,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 0,
+  "pagines": 2,
   "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
   {
-   "id": "CV-2019-269e88",
+   "id": "CV-2019-f0eafe",
    "titol": "Ajuntament de Pinell de Solsonès, empleats públics",
    "data": "2019-06-20",
-   "url": "https://cido.diba.cat/convenis_collectius/8972025",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_119_4322",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_119_4322",
+   "fitxer": "documents/CV-2019-f0eafe.md",
+   "pagines": 2,
+   "paraules": 854,
+   "sha256": "82a0e8e0c270526d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/convenis_collectius/8972025"
   }
  ]
 }

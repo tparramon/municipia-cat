@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 29
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Per trobar les dades, feu clic a l'enllaç [Quadre de Classificació Documental](https://dadesobertes.diba.cat/datasets/quadres-de-classificacio-documental-dels-arxius-municipals).
 

@@ -4,7 +4,7 @@
   "nom": "Baronia de Rialb",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.baroniarialb.cat",
+  "web": "https://www.baroniarialb.cat",
   "slug_portal": "labaroniaderialb"
  },
  "font": {
@@ -14,18 +14,693 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/labaroniaderialb/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 28,
+  "publicacions": 17,
+  "publicacions_text": 17,
+  "amb_text": 17
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-7cb350",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 5, taxa per la recollida i tractament de residus (BOPL 216)",
+   "data": "2024-11-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/216/202421609019.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/216/202421609019.pdf",
+   "fitxer": "documents/OF-2024-7cb350.md",
+   "pagines": 1,
+   "paraules": 230,
+   "sha256": "ad6bd28aa5ae426c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18376735",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa per la recollida i tractament de residus",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 216
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ddbbe7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 5, taxa per la recollida i tractament de residus (BOPL 250)",
+   "data": "2024-12-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/250/2024250010935.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/250/2024250010935.pdf",
+   "fitxer": "documents/OF-2024-ddbbe7.md",
+   "pagines": 1,
+   "paraules": 439,
+   "sha256": "f1c6c40386d319df",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18376735",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa per la recollida i tractament de residus",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 250
+    }
+   }
+  },
+  {
+   "id": "OF-2025-caee8b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança de preus públics (BOPL 12)",
+   "data": "2025-01-20",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/12/2025120297.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/12/2025120297.pdf",
+   "fitxer": "documents/OF-2025-caee8b.md",
+   "pagines": 1,
+   "paraules": 299,
+   "sha256": "b55ac962d75e674e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18376735",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "25"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i l'Ordenança de preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 12
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1e00f6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 15, taxa per la realització de visites guiades (BOPL 37)",
+   "data": "2025-02-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/37/20253701415.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/37/20253701415.pdf",
+   "fitxer": "documents/OF-2025-1e00f6.md",
+   "pagines": 1,
+   "paraules": 242,
+   "sha256": "aa7b7f6fadbbd6fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18376735",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per la realització de visites guiades",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 37
+    }
+   }
+  },
+  {
+   "id": "OF-2025-53e180",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança de preus públics (BOPL 52)",
+   "data": "2025-03-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/52/20255202133.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/52/20255202133.pdf",
+   "fitxer": "documents/OF-2025-53e180.md",
+   "pagines": 6,
+   "paraules": 3197,
+   "sha256": "03503e3ea374ab30",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18376735",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "25"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i l'Ordenança de preus públics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 52
+    }
+   }
+  },
+  {
+   "id": "OF-2025-79cebd",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 17/03/2025 / OF núm.28, preu públic pel lloguer de l'antic ajuntament de la Torra de Rialb com a habitatge d'ús turístic (BOPL 72)",
+   "data": "2025-04-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/72/20257202974.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/72/20257202974.pdf",
+   "fitxer": "documents/OF-2025-79cebd.md",
+   "pagines": 1,
+   "paraules": 402,
+   "sha256": "8cf3bc35c0cd7f60",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18376735",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 17/03/2025 / OF núm.28, preu públic pel lloguer de l'antic ajuntament de la Torra de Rialb com a habitatge d'ús turístic",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 72
+    }
+   }
+  },
+  {
+   "id": "OF-2025-06cee2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 15, taxa per la realització de visites guiades (BOPL 72)",
+   "data": "2025-04-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/72/20257202975.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/72/20257202975.pdf",
+   "fitxer": "documents/OF-2025-06cee2.md",
+   "pagines": 1,
+   "paraules": 320,
+   "sha256": "7109db1770e37fe8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18376735",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa per la realització de visites guiades",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 72
+    }
+   }
+  },
+  {
+   "id": "OF-2025-997894",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 5, taxa per la prestació del servei de gestió de residus municipals i OF núm. 17, preu públic per la prestació del servei d'accés a la xarxa municipal sens fils (xarxa wifi) (BOPL 202)",
+   "data": "2025-10-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/202/202520208497.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/202/202520208497.pdf",
+   "fitxer": "documents/OF-2025-997894.md",
+   "pagines": 1,
+   "paraules": 257,
+   "sha256": "6e5bb2cee6273428",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482508",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa per la prestació del servei de gestió de residus municipals i OF núm. 17, preu públic per la prestació del servei d'accés a la xarxa municipal sens fils (xarxa wifi)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 202
+    }
+   }
+  },
+  {
+   "id": "OF-2025-29fd1b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 5, taxa per la prestació del servei de gestió de residus municipals (BOPL 241)",
+   "data": "2025-12-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/241/2025241010309.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/241/2025241010309.pdf",
+   "fitxer": "documents/OF-2025-29fd1b.md",
+   "pagines": 7,
+   "paraules": 3805,
+   "sha256": "f6e4b2ec9aba07c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482508",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 241
+    }
+   }
+  },
+  {
+   "id": "OF-2025-af7a06",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 17, preu públic per la prestació del servei d'accés a la xarxa municipal sense fils (xarxa wifi) (BOPL 246)",
+   "data": "2025-12-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/246/2025246010606.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/246/2025246010606.pdf",
+   "fitxer": "documents/OF-2025-af7a06.md",
+   "pagines": 1,
+   "paraules": 336,
+   "sha256": "179a4fd5b7081b7e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482508",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 17, preu públic per la prestació del servei d'accés a la xarxa municipal sense fils (xarxa wifi)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2026-accf11",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 5, taxa per la prestació del servei de gestió de residus municipals i OF núm. 17, preu públic per la prestació del servei d'accés a la xarxa municipal sens fils (xarxa wifi) (DOGC 9580)",
+   "data": "2026-01-12",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1033938&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1033938&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-accf11.md",
+   "pagines": 1,
+   "paraules": 183,
+   "sha256": "825c5d5455ee01b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482508",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa per la prestació del servei de gestió de residus municipals i OF núm. 17, preu públic per la prestació del servei d'accés a la xarxa municipal sens fils (xarxa wifi)",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9580
+    }
+   }
+  },
+  {
+   "id": "OF-2026-049dec",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 25, taxa per la prestació del servei d'alberg de la rectoria de la Torre de Rialb (BOPL 14)",
+   "data": "2026-01-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/14/2026140345.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/14/2026140345.pdf",
+   "fitxer": "documents/OF-2026-049dec.md",
+   "pagines": 1,
+   "paraules": 246,
+   "sha256": "e27a2d6a06ae8519",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482508",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "25"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 25, taxa per la prestació del servei d'alberg de la rectoria de la Torre de Rialb",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 14
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6fa4ee",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 25, taxa per la prestació del servei d'alberg de la rectoria de la Torra de Rialb / Article 5 (BOPL 59)",
+   "data": "2026-03-26",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/59/20265902159.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/59/20265902159.pdf",
+   "fitxer": "documents/OF-2026-6fa4ee.md",
+   "pagines": 1,
+   "paraules": 344,
+   "sha256": "b0d96fdb4237c834",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482508",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "25"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 25, taxa per la prestació del servei d'alberg de la rectoria de la Torra de Rialb / Article 5",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 59
+    }
+   }
+  },
+  {
+   "id": "OF-2026-63efaf",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Impost sobre construccions, instal·lacions i obres (ICIO) i taxa per la prestació del servei d'alberg a la rectoria de la Torra de Rialb (BOPL 74)",
+   "data": "2026-04-20",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/74/20267402843.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/74/20267402843.pdf",
+   "fitxer": "documents/OF-2026-63efaf.md",
+   "pagines": 1,
+   "paraules": 262,
+   "sha256": "14f932ac926b633a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482508",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost sobre construccions, instal·lacions i obres (ICIO) i taxa per la prestació del servei d'alberg a la rectoria de la Torra de Rialb",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 74
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9e39ab",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 25, taxa per la prestació del servei d'alberg de la rectoria de la Torra de Rialb / Article 6 (BOPL 112)",
+   "data": "2026-06-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/112/202611204821.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/112/202611204821.pdf",
+   "fitxer": "documents/OF-2026-9e39ab.md",
+   "pagines": 1,
+   "paraules": 270,
+   "sha256": "61b1cebea5090e31",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482508",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "25"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 25, taxa per la prestació del servei d'alberg de la rectoria de la Torra de Rialb / Article 6",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 112
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e02814",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Impost sobre construccions, instal·lacions i obres (BOPL 112)",
+   "data": "2026-06-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/112/202611204822.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/112/202611204822.pdf",
+   "fitxer": "documents/OF-2026-e02814.md",
+   "pagines": 1,
+   "paraules": 504,
+   "sha256": "92ac200a2321f95d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482508",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 112
+    }
+   }
+  },
+  {
+   "id": "OF-2026-90dfe8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — 15/6/2026 - Impost sobre construccions, instal·lacions i obres (BOPL 196)",
+   "data": "2026-10-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/196/202619608418.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/196/202619608418.pdf",
+   "fitxer": "documents/OF-2026-90dfe8.md",
+   "pagines": 1,
+   "paraules": 149,
+   "sha256": "2b7d1d7bd94ea617",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20482508",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "15/6/2026 — Impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 196
+    }
+   }
+  }
+ ]
 }

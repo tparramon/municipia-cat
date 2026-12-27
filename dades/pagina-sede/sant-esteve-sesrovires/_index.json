@@ -1960,21 +1960,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 590,
+  "total": 591,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 590,
-  "documents_text": 548,
+  "documents": 591,
+  "documents_text": 549,
   "sense_text": 5,
   "errors": 5,
-  "paraules": 10601699,
+  "paraules": 10841639,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 21086
+  "pagines_pdf": 21516
  },
  "documents": [
   {
@@ -13374,9 +13374,29 @@
    "avisos": "S'ha fet OCR de 2 pagines i 17 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8cb512.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e7b5a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08208",
+   "titol": "Projecte modificat obres urbanització Can Margarit (II)",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/eb7ced46-6070-4619-8e08-40ba2f3d0a16",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a6ced272-6ddd-4b77-89dd-a65e0ff6d33a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 239940,
+   "pagines": 430,
+   "extraccio": "text-natiu",
+   "sha256": "dc0a0a2852cfa8c46ce4f8bcbb9b0c14720d9c662c0a9044191d8f27aba7d412",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 60 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e7b5a2.md"
   }
  ],
- "pendents": 2667,
+ "pendents": 2666,
  "avisos": [
   "sant-esteve-sesrovires: 2644 dels 2704 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]

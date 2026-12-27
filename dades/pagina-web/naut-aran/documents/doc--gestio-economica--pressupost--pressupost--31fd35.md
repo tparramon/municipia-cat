@@ -1,0 +1,54 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--31fd35"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "25025"
+titol: "CERTIFICAT JGL 04-12-2025"
+url: "https://www.nautaran.org/wp-content/uploads/2026/01/CERTIFICAT-JGL-04-12-2025.pdf"
+data: "2026-01-29"
+pdf: "https://www.nautaran.org/wp-content/uploads/2026/01/CERTIFICAT-JGL-04-12-2025.pdf"
+pagines: 1
+paraules: 596
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+C/ Balmes, 2 25598 Salardú Naut Aran (Lleida) 973644030 P-2523300-H **info@nautaran.org - www.nautaran.org** 
+
+
+Mariano Capdevila Noguero, com a secretari-interventor de l’Ajuntament de Naut Aran, Val d’Aran, Lleida, 
+
+# **C E R T I F I C O :** 
+
+Que la Junta de Govern Local, en sessió Ordinària del dia 4 de desembre de 2025, va prendre, entre d’altres, l’acord següent: 
+
+**PRP2025/725** 
+
+**Expedient:** 2025/440 (2356) **Assumpte:** PROJECTE DE MILLORA DE LA SEGURETA VIÀRIA AMB LA REPARACIÓ DE VIAL EXISTENT A LA CARRETERA C28 EN EL TRAM URBÀ DE SALARDÚ, NAUT ARAN **Interessat:** AJUNTAMENT DE NAUT ARAN 
+
+# **APROVACIÓ INICIAL DEL PROJECTE DE MILLORA DE LA SEGURETA VIÀRIA AMB LA REPARACIÓ DE VIAL EXISTENT A LA CARRETERA C28 EN EL TRAM URBÀ DE SALARDÚ, NAUT ARAN** 
+
+En el procés de renovació de l’entorn urbà i millora de la circulació de veïns i vehicles, l’Alcalde proposa l’aprovació del **_Projecte de millora de la seguretat viària amb la reparació de vial existent a la carretera C28, en el tram urbà de Salardú, Naut Aran_** , redactat per l’arquitecte tècnic Alejo Puértolas Solé, amb un pressupost total de vint-i-dos mil sis-cents trenta-nou euros amb quaranta-cinc cèntims (22.639,45 €), dels quals divuit mil set-cents deu euros amb vint-i-nou cèntims (18.710,29 €) corresponen a l’execució de l’obra, i tres mil nou-cents vint-i-nou euros amb quaranta-cinc cèntims (3.929,45 €) corresponen a l’IVA. 
+
+La Junta de Govern Local, per UNANIMITAT dels assistents, acorda: 
+
+**Primer.-** Aprovar inicialment el **_Projecte de millora de la seguretat viària amb la reparació de vial existent a la carretera C28, en el tram urbà de Salardú, Naut Aran_** , redactat per l’arquitecte tècnic Alejo Puértolas Solé, amb un pressupost total de vint-i-dos mil sis-cents trenta-nou euros amb quaranta-cinc cèntims (22.639,45 €), dels quals divuit mil set-cents deu euros amb vint-i-nou cèntims (18.710,29 €) corresponen a l’execució de l’obra, i tres mil nou-cents vint-i-nou euros amb quaranta-cinc cèntims (3.929,45 €) corresponen a l’IVA. 
+
+**Segon.-** Sotmetre aquest acord a informació pública pel termini de trenta (30) dies hàbils en el _Butlletí Oficial de la Província_ , al tauler d’anuncis municipal i a la plataforma eAgora. Així mateix, el Projecte es trobarà a disposició dels interessats a la pàgina web de l’Ajuntament de Naut Aran: <u>www.nautaran.org, a fi que els</u> interessats en aquest expedient puguin formular totes les al·legacions, suggeriments o reclamacions que considerin oportunes. Un cop finalitzat el termini d’exposició pública, i sense que s’hagi presentat cap tipus d’al·legació, suggeriment o reclamació respecte a l’acord esmentat, i de conformitat amb l’acord d’aprovació inicial, es considerarà aprovat definitivament el projecte de referència. 
+
+I, perquè així consti i assoleixi els efectes corresponents, expedeixo aquest certificat, amb el vistiplau de l’alcalde. 
+
+Vist i plau El secretari-interventor L’alcalde Mariano Capdevila Noguero César Ruiz-Canela Nieto 
+
+Naut Aran, en la data de la signatura 
+
+_Document signat digitalment_ 
+
+
+**Podeu comprovar l'autenticitat del document introduint el codi segur de validació (CSV): Podetz comprovar era autenticitat deth document en tot méter eth còdi segur de validacion (CSV): Puede comprobar la autenticidad del documento introduciendo el Código Seguro de Validación (CSV): Codi Segur de Validació df9f2823a1a846c79818710581fc91f8001 Url de validació** _http://seu.nautaran.org/ABSIS/IDI/ARX/IDiARXABSAWEB/catala/ASP/verificadorfirma.asp_ **Metadades Classificador:Certificat  -** 
+
+
+**1**
+
