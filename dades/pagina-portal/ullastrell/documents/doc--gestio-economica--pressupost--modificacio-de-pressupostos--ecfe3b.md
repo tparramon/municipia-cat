@@ -1,0 +1,44 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ecfe3b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08290"
+titol: "Pressupost i plantilla per a l'any 2025 — Informació pública del compte general (BOPB 0)"
+url: "http://bop.diba.cat/anunci/4021702"
+data: "2026-12-04"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/4021702"
+fitxa: "https://cido.diba.cat/normativa_local/18484756"
+pagines: 1
+paraules: 166
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Expedient núm.:** 849/2026 **Procediment:** Tancament i Liquidació del Pressupost **Assumpte:** Compte General Pressupost 2025 
+
+# **ANUNCI** 
+
+**Ajuntament d’Ullastrell** 
+
+# **SUMARI** 
+
+
+Informe de la Comissió Especial de Comptes de l’Ajuntament d’Ullastrell sobre la justificació del Compte General referent a l’exercici pressupostari 2025. 
+
+# **CONTINGUT** 
+
+En compliment de quant disposa l'article 212 del Text Refós de la Llei Reguladora de les Hisendes Locals aprovat per Reial decret Legislatiu 2/2004, de 5 de març, i una vegada que ha estat degudament informat per la Comissió Especial de Comptes, s'exposa al públic el Compte General corresponent a l'exercici 2025, per un termini de quinze dies hàbils, durant els quals, els qui s'estimin persones interessades, podran presentar reclamacions, objeccions o observacions que tinguin per convenients. Al seu torn, estarà a la disposició de les persones interessades a la seu electrònica d'aquesta entitat. 
+
+L’Alcalde, 
+
+Jaume Puig Puig 
+
+
+1 
+
+**Ajuntament d' Ullastrell** 
+
+C/ Serra, 17, Ullastrell. 08231 (Barcelona). Tel. 937887262. Fax: 937887195
+

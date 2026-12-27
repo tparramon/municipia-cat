@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/vinyolsielsarcs/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 80,
-  "publicacions": 25,
-  "publicacions_text": 25,
-  "amb_text": 25
+  "pagines": 87,
+  "publicacions": 27,
+  "publicacions_text": 27,
+  "amb_text": 27
  },
  "exercicis": [
   2025,
@@ -60,11 +60,12 @@
      "TX-ACTIVITATS",
      "TX-PARADES",
      "TX-ESTACIONAMENT",
-     "TX-ESPORTS"
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "IBI": [
@@ -87,10 +88,12 @@
       "16"
      ],
      "TX-ESTACIONAMENT": [
-      "24",
-      "27"
+      "24"
      ],
      "TX-ESPORTS": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
       "26"
      ]
     },
@@ -131,11 +134,12 @@
      "TX-ACTIVITATS",
      "TX-PARADES",
      "TX-ESTACIONAMENT",
-     "TX-ESPORTS"
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
      "IBI": [
@@ -158,10 +162,12 @@
       "16"
      ],
      "TX-ESTACIONAMENT": [
-      "24",
-      "27"
+      "24"
      ],
      "TX-ESPORTS": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
       "26"
      ]
     },
@@ -202,11 +208,12 @@
      "TX-ACTIVITATS",
      "TX-PARADES",
      "TX-ESTACIONAMENT",
-     "TX-ESPORTS"
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "IBI": [
@@ -229,10 +236,12 @@
       "16"
      ],
      "TX-ESTACIONAMENT": [
-      "24",
-      "27"
+      "24"
      ],
      "TX-ESPORTS": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
       "26"
      ]
     },
@@ -1051,11 +1060,12 @@
      "TX-GUALS",
      "TX-PARADES",
      "TX-ESTACIONAMENT",
-     "TX-ESPORTS"
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "ICIO": [
@@ -1068,15 +1078,115 @@
       "16"
      ],
      "TX-ESTACIONAMENT": [
-      "24",
-      "27"
+      "18",
+      "24"
      ],
      "TX-ESPORTS": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
       "26"
      ]
     },
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 4 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b15dd0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preu públic per al sopar de cistell (BOPT 0)",
+   "data": "2026-12-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367919",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367919",
+   "fitxer": "documents/OF-2026-b15dd0.md",
+   "pagines": 2,
+   "paraules": 489,
+   "sha256": "38d6d45f486a9ebb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22330462",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preu públic per al sopar de cistell",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-85513f",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 4 sobre taxes i 1 sobre preus públics (BOPT 0)",
+   "data": "2026-12-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367826",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367826",
+   "fitxer": "documents/OF-2026-85513f.md",
+   "pagines": 5,
+   "paraules": 2012,
+   "sha256": "8d7749a7bee82632",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22330462",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "18",
+      "24"
+     ],
+     "TX-ESPORTS": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
+      "26"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "1 ordenança fiscal sobre impostos, 4 sobre taxes i 1 sobre preus públics",
     "butlleti": {

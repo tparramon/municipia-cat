@@ -14,18 +14,39 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/albatarrec/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 179,
-  "amb_text": 179,
+  "total": 180,
+  "amb_text": 180,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 271,
-  "ocr": 2
+  "pagines": 273,
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "PR-2026-6d767b",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 4/26 (BOPL 244)",
+   "data": "2026-12-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/244/2026244010862.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/244/2026244010862.pdf",
+   "fitxer": "documents/PR-2026-6d767b.md",
+   "pagines": 2,
+   "paraules": 652,
+   "sha256": "71c4354953d5adbc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21387972"
+  },
   {
    "id": "PR-2026-8a04d5",
    "titol": "Pressupost i plantilla per a l'any 2026",

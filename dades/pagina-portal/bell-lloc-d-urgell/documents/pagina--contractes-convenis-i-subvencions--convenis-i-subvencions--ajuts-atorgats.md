@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/bell-llocdurgell/govern-obert-i-transparencia/con
 data: "2016-02-11"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 126
+paraules: 195
 extraccio: "html"
 motor: "6"
 ---
@@ -30,3 +30,7 @@ motor: "6"
 | CLUB BASQUET | 2.000,00 | 28-12-15 |
 | CLUB ESPORTIU | 400,00 | 14-04-15 |
 | CLUB PATI | 3.000,00 | 28-12-15 |
+
+| TITOL | DATA_DE_CONCESSIO | IMPORT | BASES_REGULADORES | BENEFICIARI | INSTRUMENT | AJUDA_EQUIVALENT | APLICACIO_PRESSUPOSTARIA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Convocatòria del XX Concurs de cartells de la Festa Major de setembre de 2026 | 2026-09-08T00:00:00 | 300 | [enllaç](https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/161/202616107130.pdf) | ***9644** WNB | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 300 |  |
