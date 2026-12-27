@@ -1168,21 +1168,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 1122,
+  "total": 1124,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 1122,
-  "documents_text": 1038,
+  "documents": 1124,
+  "documents_text": 1040,
   "sense_text": 2,
   "errors": 23,
-  "paraules": 18327551,
+  "paraules": 18653099,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 43822
+  "pagines_pdf": 44506
  },
  "documents": [
   {
@@ -23334,9 +23334,48 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--cae71d.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--4799be",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "08213",
+   "titol": "Anunci Aprovació inicial del document tècnic anomenat “Projecte bàsic i d’execució per a la rehabilitació i reforma de sala “la Cooperativa”",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/5f5682af-84d4-4c13-bc1a-3d7685db4b96",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/51e9cb89-b5e2-4628-9667-48fbc6904a7d/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 246,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "26c874509a28161793d211f454b742fefe0264d470fdd0852b2d95a2874943d4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--4799be.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--783f73",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "08213",
+   "titol": "PE_Inst_InteriorBiomassa_Pavelló_SFB",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/5792aeaf-dc83-48fa-89b7-b871bfaca2e4",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/87932228-f2ac-4e58-9ffb-aa75d640b719/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 325302,
+   "pagines": 683,
+   "extraccio": "text-natiu",
+   "sha256": "86b566c1f31faa83a34781040373891308b44d8229d6160f93f7d73bbfd30f8f",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 5 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--783f73.md"
   }
  ],
- "pendents": 325,
+ "pendents": 323,
  "avisos": [
   "sant-fruitos-de-bages: 317 dels 377 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
