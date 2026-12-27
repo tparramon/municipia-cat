@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "08063",
+  "nom": "Castellolí",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.castelloli.cat",
+  "slug_portal": "castelloli"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/castelloli/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 19,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2011-ae0c0f",
+   "titol": "Ajuntament de Castellolí, personal laboral",
+   "data": "2011-09-16",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/062011002779.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/062011002779.pdf",
+   "fitxer": "documents/CV-2011-ae0c0f.md",
+   "pagines": 19,
+   "paraules": 10761,
+   "sha256": "865922663f705f7c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/13495"
+  },
+  {
+   "id": "CV-2007-3b40e1",
+   "titol": "Ajuntament de Castellolí, personal laboral — Acord o pacte — 01/07/2007 - 30/06/2010 (DOGC 5025)",
+   "data": "2007-12-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/12/20071210/07318006.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/12/20071210/07318006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/12/20071210/07318006.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

@@ -1,0 +1,907 @@
+{
+ "municipi": {
+  "ine": "43052",
+  "nom": "Xerta",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "http://www.xerta.cat",
+  "slug_portal": "xerta"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "http://www.xerta.cat/ordenances-fiscals"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+    "url": "http://www.xerta.cat/organs-de-govern"
+   }
+  ]
+ },
+ "revisat": "2026-12-27",
+ "motor": "6",
+ "resum": {
+  "total": 25,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 25,
+  "documents_text": 25,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 56724,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 145
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c19241",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "02. Ordenança fiscal reguladora de l'impost sobre activitats econòmiques (IAE).",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_2_iae.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_2_iae.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4662,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "3e72490af29b451e5998d726f0e958a76efd6c3d5b1d845a83bfe2f821c4dd08",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c19241.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "02. Ordenança fiscal reguladora de l'impost sobre activitats econòmiques (IAE)."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b8f4c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "01. Ordenança fiscal reguladora de l'impost sobre béns immobles (IBI)",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_1_ibi.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_1_ibi.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6383,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "a714de90359a4d2ddd0b678637f9a7726576301ca7a4fac1ab64f9a6d572ab06",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b8f4c.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "01. Ordenança fiscal reguladora de l'impost sobre béns immobles (IBI)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb057c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "03. Ordenança fiscal reguladora de l'impost sobre vehicles de tracció mecànica (IVTM).",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_3_ivtm.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_3_ivtm.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3313,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "f0f332997b7be6c7e3b223785da8d6634108de487e93c04bd9b9cecd25af5d1d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb057c.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "03. Ordenança fiscal reguladora de l'impost sobre vehicles de tracció mecànica (IVTM)."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d15634",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "04. Ordenança fiscal reguladora de l'impost sobre construccions i obres (ICIO).",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_4_icio.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_4_icio.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4125,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "10236342b47e39fb424a96ba4cd416268f876c37fc26b5638fec4ca82d11d02f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d15634.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "detall": "04. Ordenança fiscal reguladora de l'impost sobre construccions i obres (ICIO)."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba0ab8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "05. Ordenança fiscal reguladora de l'impost sobre l’increment del valor dels terrenys urbans (IVTNU).",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_5_ivtnu_plusvalues.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_5_ivtnu_plusvalues.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6079,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "b0295879ad765f82c3e71bed79b3cb62532563d170530fc4bd9476efc3f77177",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba0ab8.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "detall": "05. Ordenança fiscal reguladora de l'impost sobre l’increment del valor dels terrenys urbans (IVTNU)."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9f607c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "06. Ordenança fiscal reguladora de les contribucions especials (CE).",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_6_contribucions_especials.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_6_contribucions_especials.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4156,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "6136f479dc583c546c11eaf526485671c68e71bd49bda8d24cc95ebe67b144e6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9f607c.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
+    "detall": "06. Ordenança fiscal reguladora de les contribucions especials (CE)."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aec6b4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "07. Ordenança fiscal reguladora de la taxa per la prestació dels serveis d’intervenció administrativa en l’activitat dels ciutadans i les empreses a través del sotmetiment a prèvia llicència, comunicació prèvia o declaració responsable, revisions, modificacions de les activitats i altres.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_7_activitats.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_7_activitats.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1637,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "aa5b2e9149775b469817043d29f2495cca7795ea2fdddd4d73ffac9de05a0a6b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aec6b4.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "7"
+     ]
+    },
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "07. Ordenança fiscal reguladora de la taxa per la prestació dels serveis d’intervenció administrativa en l’activitat dels ciutadans i les empreses a través del sotmetiment a prèvia llicència, comunicació prèvia o declaració responsable, revisions, modificacions de les activitats i altres."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f39de",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "09. Ordenança fiscal reguladora de la taxa pel subministrament d’aigua.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_9_aigua_2026_0.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_9_aigua_2026_0.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 909,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "3b2bd2dad82717c3f5aa86bf03279141327db5f5ea870397a39a00df9a10f958",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f39de.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "9"
+     ]
+    },
+    "detall": "09. Ordenança fiscal reguladora de la taxa pel subministrament d’aigua."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68d2d7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "08. Ordenança fiscal reguladora de la taxa per expedició de documents administratius i preus públics per serveis generals.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_8_serveis_generals.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_8_serveis_generals.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1394,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "b0ed0ec9454062c6634bfaf126442aabaa3099404d20fa553dbce94256f43978",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68d2d7.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "8"
+     ]
+    },
+    "detall": "08. Ordenança fiscal reguladora de la taxa per expedició de documents administratius i preus públics per serveis generals."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--83a5cf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "10. Ordenança fiscal reguladora de la taxa pel servei de clavegueram.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_10_clavegueram.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_10_clavegueram.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1230,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "e92703fd12038b417962681a79ec18b8f0d7b339d93677cafb5d27d60b2e0e42",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--83a5cf.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "10"
+     ]
+    },
+    "detall": "10. Ordenança fiscal reguladora de la taxa pel servei de clavegueram."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9672b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "11. Ordenança fiscal reguladora de la taxa per la prestació del servei de recollida, gestió i tractament d’escombraries.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_11_escombraries.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_11_escombraries.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1601,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "84686d7c6dfe228b8db0697c5b9df758df89536377e920c658362276f8816193",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9672b.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "detall": "11. Ordenança fiscal reguladora de la taxa per la prestació del servei de recollida, gestió i tractament d’escombraries."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--683173",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "12. Ordenança fiscal reguladora de la taxa per la prestació del servei d’escola bressol.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_12_escola_bressol.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_12_escola_bressol.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1525,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "010b3ffb299cc068d8fd0682f2f1290599ba791787abfc18d65129daf47f6f86",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--683173.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "12"
+     ]
+    },
+    "detall": "12. Ordenança fiscal reguladora de la taxa per la prestació del servei d’escola bressol."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1f1c4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "13. Ordenança fiscal reguladora del preu públic per la prestació de serveis o activitats de caire lúdic, cultural, esportiu, recreatiu i activitats firals.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_13_activitats_culturals_i_esportives.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_13_activitats_culturals_i_esportives.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 755,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "cff74ccd891161273a968549194fd1ce0fcbdb2e0241516bc17f18ed5fd7c623",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1f1c4.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "detall": "13. Ordenança fiscal reguladora del preu públic per la prestació de serveis o activitats de caire lúdic, cultural, esportiu, recreatiu i activitats firals."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cdc5a7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "14. Ordenança fiscal reguladora de taxa de cementiri municipal.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_14_cementiri.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_14_cementiri.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1182,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "b82358aed78048991ae8307deb5b99bfe7b5513b712e746ab8b0c1135af00310",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cdc5a7.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "14"
+     ]
+    },
+    "detall": "14. Ordenança fiscal reguladora de taxa de cementiri municipal."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ecf611",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "15. Ordenança fiscal reguladora de la taxa per la utilització privativa o aprofitament especial d’equipaments i béns esportius i culturals municipals.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_15_espais_municipals.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_15_espais_municipals.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1522,
+   "pagines": 5,
+   "extraccio": "mixt",
+   "sha256": "0ef904ccd8cb987d0223f98a8e52f5f5f6eefd89ab3dbc8ee34bbc5268c7f6d1",
+   "format": "pdf",
+   "avisos": "1 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ecf611.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "15"
+     ]
+    },
+    "detall": "15. Ordenança fiscal reguladora de la taxa per la utilització privativa o aprofitament especial d’equipaments i béns esportius i culturals municipals."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--abf3ab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "16. Ordenança fiscal reguladora de taxa per l’ocupació de terrenys d’ús públic.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_16_ocupacio_terrenys_us_public.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_16_ocupacio_terrenys_us_public.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1667,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "08daa9719bc3ef5a4afeeee770817d2bce4a6437b10a9e96f0b35c38c611e282",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--abf3ab.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
+    "detall": "16. Ordenança fiscal reguladora de taxa per l’ocupació de terrenys d’ús públic."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d3be82",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "18. Ordenança fiscal reguladora de taxa per l’entrada de vehicles a través de les voreres (guals).",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_18_guals_mod.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_18_guals_mod.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1401,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ef8a342362b9a9aafdb3f199ffacafa817dbdbf5d0592f24b3dc2e8b27f02467",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d3be82.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "18"
+     ]
+    },
+    "detall": "18. Ordenança fiscal reguladora de taxa per l’entrada de vehicles a través de les voreres (guals)."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4eeda",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "17. Ordenança fiscal reguladora de la taxa per a la gestió dels residus de la construcció.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_17_residus_construccio.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_17_residus_construccio.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2437,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "0a0fa014b18a5965d5ec5f7ebd526510617b9544e1f716f654a750b12ebf3de4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4eeda.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "17"
+     ]
+    },
+    "detall": "17. Ordenança fiscal reguladora de la taxa per a la gestió dels residus de la construcció."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f70d8f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "19. Ordenança fiscal reguladora de la taxa per la concessió de llicències o autoritzacions administratives d’autotaxis i altres vehicles de lloguer.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_19_taxis.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_19_taxis.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 974,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "2db2315983615abf2ea9ef1be514f7abdd48530388d9ec0b600096e773029628",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f70d8f.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "19"
+     ]
+    },
+    "detall": "19. Ordenança fiscal reguladora de la taxa per la concessió de llicències o autoritzacions administratives d’autotaxis i altres vehicles de lloguer."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ebe03",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "20. Ordenança fiscal reguladora de la taxa per la retirada o immobilització de vehicles abandonats o estacionats defectuosament o abusivament a la via pública.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_20_retirada_vehicles.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_20_retirada_vehicles.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1557,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4e6f453e6b989cb504e85eb01db4b3563d84deb1d86bff1d0fac78b75fdb4745",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ebe03.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "20"
+     ]
+    },
+    "detall": "20. Ordenança fiscal reguladora de la taxa per la retirada o immobilització de vehicles abandonats o estacionats defectuosament o abusivament a la via pública."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--97e8c3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "21. Ordenança fiscal reguladora de l’impost municipal sobre les despeses sumptuàries per vedats de caça i pesca.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_21_despeses_sumptuaries.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_21_despeses_sumptuaries.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 712,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "06ccde078cbda6f9cfdc6b9ebd5770737270c1048ef8e29e56ae1d66cbbe1f75",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--97e8c3.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "base",
+    "detall": "21. Ordenança fiscal reguladora de l’impost municipal sobre les despeses sumptuàries per vedats de caça i pesca."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85c83a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "23. Ordenança fiscal reguladora de drets i taxes per serveis urbanístics.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_23_serveis_urbanistics.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_23_serveis_urbanistics.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1580,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "86c426ece07f1bbcc39486821461871aed838c51843308df757e4cc41060bd99",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85c83a.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "23"
+     ]
+    },
+    "detall": "23. Ordenança fiscal reguladora de drets i taxes per serveis urbanístics."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7892c1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "22. Ordenança fiscal reguladora de la tinença d’animals.",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_22_tinenca_animals.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_22_tinenca_animals.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2955,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "75ececcbccee4e404760155689b8f4b9a65882cc22070f45e31400fa7ce3a9da",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7892c1.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "22"
+     ]
+    },
+    "detall": "22. Ordenança fiscal reguladora de la tinença d’animals."
+   }
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--3cc60b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+   "ine": "43052",
+   "titol": "Certificat composicio cecomptes ple 21 06 2019",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ple/certificat_composicio_cecomptes_ple_21_06_2019.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ple/certificat_composicio_cecomptes_ple_21_06_2019.pdf",
+   "dins_de": "http://www.xerta.cat/organs-de-govern",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 553,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ac2711410c4ab52a176f0bffa6cb8919fcb5e1f83c93691572c7b20e98c904c7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--3cc60b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0bb899",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43052",
+   "titol": "24. Ordenança fiscal reguladora de la taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament",
+   "url": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_24_taxa_empreses_subministrament.pdf",
+   "data": null,
+   "pdf": "http://www.xerta.cat/sites/xerta/files/recursos/Ajuntament/Ordenances/ordenances_2026/of_24_taxa_empreses_subministrament.pdf",
+   "dins_de": "http://www.xerta.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2415,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "9631b0f1740fd2d036ab2c6330f8e19fed6e0e60d214c84ace69a9f89ee46416",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0bb899.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "24"
+     ],
+     "TX-EQUIPAMENTS": [
+      "24"
+     ]
+    },
+    "detall": "24. Ordenança fiscal reguladora de la taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament"
+   }
+  }
+ ],
+ "pendents": 0
+}

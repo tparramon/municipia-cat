@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/pratdip/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -475,6 +475,41 @@
    }
   },
   {
+   "id": "OF-2026-e1bf27",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics per l'ús de l'espai Coworking a la biblioteca municipal (BOPT 0)",
+   "data": "2026-06-18",
+   "url": "https://www.dipta.cat/bopt/web/anunci/361072",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361072",
+   "fitxer": "documents/OF-2026-e1bf27.md",
+   "pagines": 1,
+   "paraules": 244,
+   "sha256": "ba2c330ca254398a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20527590",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Preus públics per l'ús de l'espai Coworking a la biblioteca municipal",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
    "id": "OF-2026-6813f4",
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa de la llar d'infants municipal Els Dips (BOPT 0)",
    "data": "2026-06-18",
@@ -504,41 +539,6 @@
     "fase": "inicial",
     "modificacio": true,
     "detall": "Taxa de la llar d'infants municipal Els Dips",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
-   }
-  },
-  {
-   "id": "OF-2026-e1bf27",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preus públics per l'ús de l'espai Coworking a la biblioteca municipal (BOPT 0)",
-   "data": "2026-06-18",
-   "url": "https://www.dipta.cat/bopt/web/anunci/361072",
-   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361072",
-   "fitxer": "documents/OF-2026-e1bf27.md",
-   "pagines": 1,
-   "paraules": 244,
-   "sha256": "ba2c330ca254398a",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20527590",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "exercici": 2026,
-    "fase": "inicial",
-    "detall": "Preus públics per l'ús de l'espai Coworking a la biblioteca municipal",
     "butlleti": {
      "nom": "BOPT",
      "num": 0

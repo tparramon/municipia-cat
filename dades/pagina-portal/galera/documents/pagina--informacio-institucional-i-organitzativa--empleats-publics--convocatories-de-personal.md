@@ -8,7 +8,7 @@ titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/lagalera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
 data: "2026-07-13"
 pagines: 1
-paraules: 1336
+paraules: 1710
 extraccio: "html"
 motor: "6"
 ---
@@ -29,3 +29,25 @@ motor: "6"
 | Borsa de treball de socorristes per a la piscina municipal | 2 |  |  | 4306350006-2020-0000030 | [Bases_Socorristes](https://seu-e.cat/documents/1337833/2476016/Bases_Socorristes/8f750397-897c-4d37-980d-383b357bc7c4) [Sol·licitud_Socorristes](https://seu-e.cat/documents/1337833/2476016/Sol%C2%B7licitud_Socorristes/f5910bb1-17fe-457e-a000-2b05237c9f7c) [Relació provisional admesos i exclosos](https://seu-e.cat/documents/1337833/2476268/Relaci%C3%B3+provisional+admesos+i+exclosos/fc68aafe-09ef-424a-bc41-e3abba393e8b) [Relació definitiva admesos i exclosos - Data entrevistes](https://seu-e.cat/documents/1337833/2476268/Relaci%C3%B3+definitiva+admesos+i+exclosos+-+Data+entrevistes/adde9943-f2da-49c4-bc69-9677842d20b6) [Anunci valoració mèrits i entrevistes](https://seu-e.cat/documents/1337833/2476268/Anunci+valoraci%C3%B3+m%C3%A8rits+i+entrevistes/487c250a-a991-45ba-a05d-01a406bbdeb7) | Concurs de valoració de mèrits | Laboral temporal | C2 | 6. Estar inscrit/a al Registre Oficial de Professionals de l’Esport a Catalunya (ROPEC) com a socorrista |  | Finalitzat el termini per presentar sol·licituds | 23-06-2020 | Ajuntament de la Galera | BOPT 03/03/2020 | Presentació de sol·licituds: FINS EL 4 DE JUNY DE 2020 |
 | Borsa de treball de peó de neteja d'edificis i instal·lacions municipals | 1 |  |  | 4306350006-2020-0000019 | [Bases_PeóNeteja](https://seu-e.cat/documents/1337833/2476016/Bases_Pe%C3%B3Neteja/5fd10bf3-a886-453c-b32f-30e8b8cbefcb) [Sol·licitud_PeóNeteja](https://seu-e.cat/documents/1337833/2476016/Sol%C2%B7licitud_Pe%C3%B3Neteja/76a866ad-fb4a-456f-b4b8-83bec4f12329) [Relacio provisional admesos i exclosos](https://seu-e.cat/documents/1337833/2476016/Relacio+provisional+admesos+i+exclosos/b8d2d0c1-8d79-431c-ad75-494b339ef441) [Anunci resultats](https://seu-e.cat/documents/1337833/2476268/Anunci+resultats/6568dec9-01a0-47d3-9b93-eeab157a1151) | Concurs de valoració de mèrits | Laboral temporal | AP |  |  | Finalitzat el termini per presentar sol·licituds | 08-09-2020 | Ajuntament de la Galera | BOPT 03/03/2020 | Presentació de sol·licituds: FINS EL 17 DE JUNY DE 2020 |
 | Borsa de treball de peó jardiner | 1 |  |  | 4306350006-2019-0000147 | [Bases](https://seu-e.cat/documents/1337833/2476268/Bases/ebec3f08-dfde-4874-a711-4472da05c5cc) [Sol·licitud](https://seu-e.cat/documents/1337833/2476268/Sol%C2%B7licitud/bee037d6-a52f-4182-ba23-c77efee83e4d) [Relació provisional admesos i exclosos](https://seu-e.cat/documents/1337833/2476016/Relaci%C3%B3+provisional+admesos+i+exclosos/533ffd62-a80b-42d7-a9aa-ae37bea393b8) [Anunci resultats prova català i convocatòria entrevistes](https://seu-e.cat/documents/1337833/2476268/Anunci+resultats+prova+catal%C3%A0+i+convocat%C3%B2ria+entrevistes/9187b0d0-074d-471e-8368-2ee304a0e0c3) [Anunci baremació mèrits i entrevistes](https://seu-e.cat/documents/1337833/2476268/Anunci+baremaci%C3%B3+m%C3%A8rits+i+entrevistes/b964412a-9440-472f-bb55-9e2e5dc0ea9f) | Concurs de valoració de mèrits | Laboral temporal | AP |  |  | Finalitzat el termini per presentar sol·licituds | 09-12-2019 | Ajuntament de la Galera | BOPT 16/10/2019 | Presentació de sol·licituds: fins el dia 14/11/2019 |
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| Borsa de treball de places de Peó jardiner | 2026-06-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21625495) | 2026-06-29T00:00:00 | 2026-05-27T00:00:00 |
+| 1 plaça de Secretari interventor | 2026-03-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20964143) | 2026-03-13T00:00:00 | 2026-02-06T00:00:00 |
+| Borsa de treball de places de Socorrista per a la piscina municipal | 2025-06-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19652934) | 2025-06-18T00:00:00 | 2025-06-23T00:00:00 |
+| Borsa de treball de places de Socorrista per a la piscina municipal | 2025-06-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19430094) | 2025-06-13T00:00:00 | 2025-06-09T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2024-11-08T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13436251) | 2024-11-08T00:00:00 | 2023-01-30T00:00:00 |
+| Borsa de treball de places de Peó de brigada | 2024-07-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17676699) | 2024-07-23T00:00:00 | 2024-07-03T00:00:00 |
+| Borsa de treball de places de Peó de neteja d'edificis i instal·lacions municipals | 2024-02-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16511144) | 2024-02-21T00:00:00 | 2023-12-14T00:00:00 |
+| Borsa de treball de places de Peó jardiner | 2023-07-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15692670) | 2023-07-20T00:00:00 | 2023-07-05T00:00:00 |
+| 1 plaça de Peó brigada | 2023-05-12T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13436223) | 2023-05-12T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça de Dinamitzador turístic i cultural | 2023-04-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13436229) | 2023-04-21T00:00:00 | 2023-01-30T00:00:00 |
+| 1 plaça d'Agent d'ocupació i desenvolupament local | 2023-04-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13436239) | 2023-04-19T00:00:00 | 2023-01-30T00:00:00 |
+| 2 places de Socorrista | 2023-04-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13436256) | 2023-04-19T00:00:00 | 2023-01-30T00:00:00 |
+| Borsa de treball de places de Peó de brigada | 2021-01-12T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10959543) | 2021-01-12T00:00:00 | 2020-12-17T00:00:00 |
+| Borsa de treball de places de Peó de neteja d'edificis i instal·lacions municipals | 2020-09-08T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9880461) | 2020-09-08T00:00:00 | 2020-06-17T00:00:00 |
+| Borsa de treball de places de Socorrista per a la piscina municipal | 2020-06-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9880475) | 2020-06-23T00:00:00 | 2020-06-04T00:00:00 |
+| Borsa de treball de places de Peó jardiner | 2019-12-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9297021) | 2019-12-10T00:00:00 | 2019-11-14T00:00:00 |
+| Borsa de treball de places de Peó de brigada | 2017-06-28T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7094556) | 2017-06-28T00:00:00 | 2017-06-27T00:00:00 |
+| Borsa de treball de places de Socorrista per a la piscina municipal | 2017-05-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7039418) | 2017-05-18T00:00:00 | 2017-06-01T00:00:00 |
+| 1 plaça de Peó jardiner | 2016-07-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6488920) | 2016-07-20T00:00:00 | 2016-08-12T00:00:00 |

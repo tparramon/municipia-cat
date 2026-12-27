@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/lagranadella/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 217,
   "amb_text": 216,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 1990,
-  "ocr": 135
+  "ocr": 135,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-0da50a",
@@ -388,25 +390,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2024-ab158f",
-   "titol": "Acta del Ple extraordinària del 26 de juny de 2024",
-   "data": "2024-06-26",
-   "url": "https://media.seu-e.cat/acteca/2510180001/2024/12ecec0f-96d6-4d24-8c99-debf61185546/20240917_ACTA%20DEL%20PLE%202024-0010%20[ACTA%20PLE%2026-06-2024].pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2510180001/2024/12ecec0f-96d6-4d24-8c99-debf61185546/20240917_ACTA%20DEL%20PLE%202024-0010%20[ACTA%20PLE%2026-06-2024].pdf",
-   "fitxer": "documents/AP-2024-ab158f.md",
-   "pagines": 1,
-   "paraules": 74,
-   "sha256": "0b432eab6f9bc93f",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2024-d11726",
    "titol": "Acta del Ple extraordinària del 26 de juny de 2024",
    "data": "2024-06-26",
@@ -422,6 +405,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-ab158f",
+   "titol": "Acta del Ple extraordinària del 26 de juny de 2024",
+   "data": "2024-06-26",
+   "url": "https://media.seu-e.cat/acteca/2510180001/2024/12ecec0f-96d6-4d24-8c99-debf61185546/20240917_ACTA%20DEL%20PLE%202024-0010%20[ACTA%20PLE%2026-06-2024].pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2510180001/2024/12ecec0f-96d6-4d24-8c99-debf61185546/20240917_ACTA%20DEL%20PLE%202024-0010%20[ACTA%20PLE%2026-06-2024].pdf",
+   "fitxer": "documents/AP-2024-ab158f.md",
+   "pagines": 1,
+   "paraules": 74,
+   "sha256": "0b432eab6f9bc93f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": null
   },

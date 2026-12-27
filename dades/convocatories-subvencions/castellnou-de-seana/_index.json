@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "25068",
+  "nom": "Castellnou de Seana",
+  "comarca": "Pla d'Urgell",
+  "provincia": "Lleida",
+  "web": "https://castellnouseana.ddl.net",
+  "slug_portal": "castellnoudeseana"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/castellnoudeseana/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 23,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2026-a1bc64",
+   "titol": "Adjudicació de 2 habitatges municipals en lloguer (pisos dels mestres)",
+   "data": "2026-10-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/197/202619708557.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/197/202619708557.pdf",
+   "fitxer": "documents/CS-2026-a1bc64.md",
+   "pagines": 3,
+   "paraules": 687,
+   "sha256": "84bc4f31341df153",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21448470"
+  },
+  {
+   "id": "CS-2026-af89a6",
+   "titol": "Adjudicació de 2 habitatges municipals en lloguer (pisos dels mestres) — Aprovació definitiva. Convocatòria — Text íntegre (BOPL 75)",
+   "data": "2026-04-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/75/20267502988.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/75/20267502988.pdf",
+   "fitxer": "documents/CS-2026-af89a6.md",
+   "pagines": 20,
+   "paraules": 5742,
+   "sha256": "1e1fda86a15dea55",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21448470"
+  }
+ ]
+}

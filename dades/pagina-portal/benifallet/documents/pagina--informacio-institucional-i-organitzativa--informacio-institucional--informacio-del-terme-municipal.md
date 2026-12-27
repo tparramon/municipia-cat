@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "43025"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/benifallet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
-data: "2026-12-13"
+data: "2026-12-23"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 664
+paraules: 920
 extraccio: "html"
 motor: "6"
 ---
@@ -44,3 +44,7 @@ L'economia del terme ha estat des de sempre eminentment agrícola. Les terres d'
 | 896 | 886 | 883 | 863 | 821 | 1029 | 802 | 788 | 771 | 703 |
 | 2016 | 2018 | 2020 | 2022 | 2024 | 2026 | 2028 | 2030 | 2032 | 2034 |
 | 708 [document](https://www.wikidata.org/wiki/Q1228593?uselang=ca#P1082) | 714 [document](https://www.wikidata.org/wiki/Q1228593?uselang=ca#P1082) | 723 | - | - | - | - | - | - | - |
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Major, 1 | Benifallet | 977-462005 | 977-462289 | P4302500F | Baix Ebre | 8100940003 | Tarragona | 8004330008 | N | 2025 | 706 | 2 | 622 |  | Municipis | 43512 |  | N | BB | 19 | D | Benifallet | aj.benifallet@altanet.org | aj.benifallet@altanet.org | [enllaç](http://www.benifallet.altanet.org) | Tortosa | Tortosa | benifalletencs | Benifallet | Terres de l'Ebre | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=4302520002) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=291168.1246&lat=4538871.9865) | [enllaç](https://goo.gl/maps/oLtD7sa6KrM8xUWK7) |  | Benvolguda Alcaldessa Presidenta | 2019-01-31 | Ajuntament de Benifallet | Ajuntament de Benifallet | L01430252 |

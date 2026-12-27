@@ -23,13 +23,13 @@ A Benifallet hi ha varies associacions i entitats que enriqueixen el municipi i 
 
 “Associació de Joves de Benifallet”
 
-“Associació Afectats per la Mosca Negra” - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#09686f6c6a7d687d7a64667a6a68676c6e7b68496e64686065276a6664)
+“Associació Afectats per la Mosca Negra” - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2e4f484b4d5a4f5a5d43415d4d4f404b495c4f6e49434f4742004d4143)
 
-“Associació Fent Sendera de Benifallet” - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7a13141c153a16150a1b090e1309091f0e54191517)
+“Associació Fent Sendera de Benifallet” - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#97fef9f1f8d7fbf8e7f6e4e3fee4e4f2e3b9f4f8fa)
 
-“Associació Nacional Catalana (ANC)”- [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d4b5aea1a4bba2bdb8b894b3b9b5bdb8fab7bbb9)
+“Associació Nacional Catalana (ANC)”- [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d9b8a3aca9b6afb0b5b599beb4b8b0b5f7bab6b4)
 
-“Delegació de la Lliga Contra el Càncer” - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#395455555c5041580b79414d5c5a175a584d)
+“Delegació de la Lliga Contra el Càncer” - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#513c3d3d343829306311292534327f323025)
 
 "Futbol Sala Benifallet" - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 

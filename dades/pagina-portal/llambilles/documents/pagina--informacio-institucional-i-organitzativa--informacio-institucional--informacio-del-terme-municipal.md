@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/llambilles/govern-obert-i-transparencia/informaci
 data: "2016-02-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 324
+paraules: 590
 extraccio: "html"
 motor: "6"
 ---
@@ -30,3 +30,7 @@ Llambilles té dos sectors mol diferenciats: l’un que es troba inscrit en els 
 Els assentaments poblacionals d’origen medieval que han donat lloc als nuclis de població coneguts per Erols i per Sant Cristòfol del Bosc foren fundats en llocs aturonats i amagats de la plana per defensar-se dels violents anys medievals, mentre que els assentaments més moderns es varen anar situant en la plana i propers a la carretera de Girona a Sant Feliu de Guíxols, que en temps més segurs els propiciaven una millor comunicació amb els pobles de la rodalia.
 
 Aquí i allà centenàries masies pairals testimonien la progressiva extensió poblacional a redós de nombroses zones de cultiu. De la muntanya boscosa a la plana fèrtil, Llambilles esdevé un bon exemple de nuclis concentrats formant diversos veïnats arrelats en turonets d’antiga arrel medieval i en punts estratègics a peu pla. Però al mateix temps destaca per tot arreu la presència de masies isolades, que s’alcen sòlides en la majestuositat que atorguen les centúries, escampades per tot el territori llambillenc
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Plaça de la Vila, 1 | Llambilles | 972-469301 | 972-468170 | P1709700G | Gironès | 8102060009 | Girona | 8001760009 | N | 2025 | 737 | 2 | 1.464 |  | Municipis | 17243 | dil. dime. div. de 10h-13h / dima. dij. de 17h-20h | N | GN | 143 | H | Llambilles | ajuntament@llambilles.cat | ajuntament@llambilles.cat | [enllaç](http://www.llambilles.cat) | Girona | Girona | llambillencs | Llambilles | Girona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=1709040003) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=488331.3922&lat=4641020.3046) | [enllaç](https://goo.gl/maps/baCxYr99ieM4fWjN9) |  | Benvolgut Alcalde President | 2018-01-24 | Ajuntament de Llambilles | Ajuntament de Llambilles | L01170904 |
