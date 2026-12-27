@@ -1,0 +1,86 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--ff29c0"
+tipus: "pagina-web"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+municipi: "08115"
+titol: "2025"
+url: "https://www.martorelles.cat/media/repository/documents_oficials/Informacio_economica/SUBVENCIONS/3127_20251231_AjutsSocial_Memoria.xlsx"
+data: "2025"
+pdf: "https://www.martorelles.cat/media/repository/documents_oficials/Informacio_economica/SUBVENCIONS/3127_20251231_AjutsSocial_Memoria.xlsx"
+pagines: 1
+paraules: 170
+extraccio: "xlsx"
+motor: "6"
+---
+RESUM ANUAL BENESTAR I FAMILIA 2025 | | | | | RESUM ANUAL BENESTAR I FAMILIA 2025
+
+TOTAL DÍES LABORABLES: 241
+
+Nº AJUTS
+
+ATENCIONS TELEFÒNIQUES | 2294
+
+ATENCIONS PRESENCIALS (CISTELLES NADONS = 26) | 1968
+
+TOTAL ATENCIONS RECEPCIÓ | 4262
+
+VISITES, REUNIONS I DOMICILIS TREBALLADOR SOCIAL | 360
+
+VISITES, REUNIONS I DOMICILIS EDUCADORES SOCIALS | 1080
+
+ATENCIONS TÈCNIQUES | 1440
+
+TOTAL AJUTS SOCIALS DONES | 1491
+
+TOTAL AJUTS SOCIALS HOMES | 341
+
+TOTAL AJUTS SOCIALS | 1832
+
+42 | MENJADOR ESCOLAR | 5538.11
+
+4 | ACOLLIDA MATINAL / TARDA | 822
+
+1694 | ALIMENTS | 74364.19
+
+21 | DESPESES ESCOLARS | 4607.8999999999996
+
+4 | GAS | 872.7
+
+13 | LLOGUER | 15731.26
+
+14 | CASAL | 6816
+
+1 | FARMACIA | 16.02
+
+16 | EXTRAESCOLARS | 5672.47
+
+1 | URGENCIA HABITACIONAL | 750
+
+7 | COLONIES | 1088
+
+1 | GAS + LLUM | 601.79999999999995
+
+1 | AIGUA | 100.7
+
+2 | ULLERES | 265
+
+5 | LLUM | 1453.4
+
+1 | ABONAMENT PISCINES | 70
+
+2 | TRANSPORT | 20.100000000000001
+
+1 | LLET FARMACIA | 179.7
+
+1 | RESIDENCIA | 1030.1600000000001
+
+1 | ROBA I COMPLEMENTS | 202.9
+
+1832 | TOTALS | 120202.40999999999
+
+TOTAL ECONÒMIC AJUTS SOCIALS DONES | 97814.27
+
+TOTAL ECONÒMIC AJUTS SOCIALS HOMES | 22388.14
+
+TOTAL ECONÒMIC AJUTS SOCIALS | 120202.41

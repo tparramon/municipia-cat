@@ -1168,21 +1168,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 1421,
+  "total": 1423,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 1421,
-  "documents_text": 1321,
+  "documents": 1423,
+  "documents_text": 1323,
   "sense_text": 2,
   "errors": 33,
-  "paraules": 25372957,
+  "paraules": 25726120,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 58681
+  "pagines_pdf": 59290
  },
  "documents": [
   {
@@ -29005,9 +29005,49 @@
    "avisos": "1 de 165 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--1f7aad.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--cf6dcd",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "08213",
+   "titol": "44922-_FASE_2C_-PR_URBANITZACIO_EXTERIOR_R_F",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/9bd59b59-4720-4068-aa4d-8c4291e027d7",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/47065aaa-df53-4e9d-985b-a254e7ce13a1/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 104723,
+   "pagines": 244,
+   "extraccio": "mixt",
+   "sha256": "ccb5a42a5ec7f62745707375108675bb4ac1dd99b6f79d5b1aa0439562dbf6e0",
+   "format": "pdf",
+   "avisos": "1 de 244 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--cf6dcd.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--301e6d",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "08213",
+   "titol": "26693-_PC__PLEC_DE_CONDICIONS_F",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/aef3a45b-8145-426a-97d8-b184e15af292",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/47065aaa-df53-4e9d-985b-a254e7ce13a1/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 248440,
+   "pagines": 365,
+   "extraccio": "mixt",
+   "sha256": "9bed574fe4c8b492ef2e7bc140220b0b403e97f6589d5b9dccbe54e5519edb5c",
+   "format": "pdf",
+   "avisos": "10 de 365 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--301e6d.md"
   }
  ],
- "pendents": 26,
+ "pendents": 24,
  "avisos": [
   "sant-fruitos-de-bages: 16 dels 76 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
