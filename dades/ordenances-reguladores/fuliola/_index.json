@@ -14,18 +14,39 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/lafuliola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 59,
-  "amb_text": 59,
+  "total": 60,
+  "amb_text": 60,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 409,
-  "ocr": 2
+  "pagines": 410,
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "OR-2026-7e73d9",
+   "titol": "Pla de protecció civil — Aprovació definitiva de modificació — Document únic de protecció civil municipal (DUPROCIM) (BOPL 241)",
+   "data": "2026-12-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/241/2026241010573.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/241/2026241010573.pdf",
+   "fitxer": "documents/OR-2026-7e73d9.md",
+   "pagines": 1,
+   "paraules": 239,
+   "sha256": "96ace911a364ad27",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/419821"
+  },
   {
    "id": "OR-2026-7fc8a1",
    "titol": "Plànol de delimitació de mesures de prevenció d'incendis forestals",

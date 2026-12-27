@@ -11,17 +11,17 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 351,
   "pagines": 135,
   "pagines_text": 30,
   "documents": 216,
-  "documents_text": 205,
+  "documents_text": 206,
   "sense_text": 107,
-  "errors": 9,
-  "paraules": 1595861,
+  "errors": 8,
+  "paraules": 1595934,
   "actualitzat": "2026-12-16",
   "seccions_amb_data": 29,
   "seccions_antigues": 15,
@@ -2318,42 +2318,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b9214c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3650e5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/1266780/7652050/07.04.2021.pdf/510e48f2-a766-4031-8f08-15a94493072f",
-   "data": "2021",
-   "pdf": "https://seu-e.cat/documents/1266780/7652050/07.04.2021.pdf/510e48f2-a766-4031-8f08-15a94493072f",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 2932,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "7aec67c650bdf39b3f9c7081c4ab139ae0b787e69532628fecb5ee890251f63d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3650e5.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7cc5ec",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/1266780/7652050/24.03.2021.pdf/b5d4d3bd-6fff-4b09-b2e9-29956a63dd4f",
-   "data": "2021",
-   "pdf": "https://seu-e.cat/documents/1266780/7652050/24.03.2021.pdf/b5d4d3bd-6fff-4b09-b2e9-29956a63dd4f",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 7761,
-   "pagines": 12,
-   "extraccio": "text-natiu",
-   "sha256": "e9b9a32cab082c69d46bc9c60e621f321bea716289b31fdb2c999d531199bd36",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7cc5ec.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--074c50",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2370,6 +2334,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--074c50.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3650e5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/1266780/7652050/07.04.2021.pdf/510e48f2-a766-4031-8f08-15a94493072f",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/1266780/7652050/07.04.2021.pdf/510e48f2-a766-4031-8f08-15a94493072f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 2932,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "7aec67c650bdf39b3f9c7081c4ab139ae0b787e69532628fecb5ee890251f63d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3650e5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--bef104",
@@ -2390,22 +2372,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--bef104.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a629a4",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7cc5ec",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17226",
    "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/1266780/7652050/24.02.2021.pdf/b693acfd-d867-469e-8ea2-4645bd0d8041",
+   "url": "https://seu-e.cat/documents/1266780/7652050/24.03.2021.pdf/b5d4d3bd-6fff-4b09-b2e9-29956a63dd4f",
    "data": "2021",
-   "pdf": "https://seu-e.cat/documents/1266780/7652050/24.02.2021.pdf/b693acfd-d867-469e-8ea2-4645bd0d8041",
+   "pdf": "https://seu-e.cat/documents/1266780/7652050/24.03.2021.pdf/b5d4d3bd-6fff-4b09-b2e9-29956a63dd4f",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 13029,
-   "pagines": 20,
+   "paraules": 7761,
+   "pagines": 12,
    "extraccio": "text-natiu",
-   "sha256": "85415c13cf277123d456eef114b2e0cce2f8bfcae19fa9a0428f8b5eb7a5d4fc",
+   "sha256": "e9b9a32cab082c69d46bc9c60e621f321bea716289b31fdb2c999d531199bd36",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a629a4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7cc5ec.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--be3ca5",
@@ -2426,6 +2408,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--be3ca5.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a629a4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/1266780/7652050/24.02.2021.pdf/b693acfd-d867-469e-8ea2-4645bd0d8041",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/1266780/7652050/24.02.2021.pdf/b693acfd-d867-469e-8ea2-4645bd0d8041",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 13029,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "85415c13cf277123d456eef114b2e0cce2f8bfcae19fa9a0428f8b5eb7a5d4fc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a629a4.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3ad2b4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2442,24 +2442,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3ad2b4.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e623d5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/1266780/7652050/09.12.2020.pdf/086d0749-a18a-48df-abc7-ee35d7170a7f",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/1266780/7652050/09.12.2020.pdf/086d0749-a18a-48df-abc7-ee35d7170a7f",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 4209,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "34f76b11c8c657f0e7a4ae015066df37021ef75db4ed96d6a6d3dca6e5870f36",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e623d5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b13969",
@@ -2480,6 +2462,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b13969.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e623d5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/1266780/7652050/09.12.2020.pdf/086d0749-a18a-48df-abc7-ee35d7170a7f",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/1266780/7652050/09.12.2020.pdf/086d0749-a18a-48df-abc7-ee35d7170a7f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 4209,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "34f76b11c8c657f0e7a4ae015066df37021ef75db4ed96d6a6d3dca6e5870f36",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e623d5.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--89e573",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2496,24 +2496,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--89e573.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1305d3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/1266780/7652050/11.11.2020.pdf/079d3dd7-6401-4b61-8283-bd51902658a3",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/1266780/7652050/11.11.2020.pdf/079d3dd7-6401-4b61-8283-bd51902658a3",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 7867,
-   "pagines": 12,
-   "extraccio": "text-natiu",
-   "sha256": "c724605f1d08bdeae5e693ce040700d450ba661b8c7cea75cee5315f299fc65f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1305d3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--affcdf",
@@ -2534,6 +2516,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--affcdf.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1305d3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/1266780/7652050/11.11.2020.pdf/079d3dd7-6401-4b61-8283-bd51902658a3",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/1266780/7652050/11.11.2020.pdf/079d3dd7-6401-4b61-8283-bd51902658a3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 7867,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "c724605f1d08bdeae5e693ce040700d450ba661b8c7cea75cee5315f299fc65f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1305d3.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7c54ce",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2550,24 +2550,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7c54ce.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5e2f4a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/1266780/7652050/30.09.2020.pdf/9f8d3438-9cf8-48bf-9982-b81d2fb13112",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/1266780/7652050/30.09.2020.pdf/9f8d3438-9cf8-48bf-9982-b81d2fb13112",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 3149,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "3e8eb6f89343a7273edae1bfcccfdc4bb9813e5abe7d89969c47cc4a7ac42566",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5e2f4a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--74d8ed",
@@ -2588,6 +2570,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--74d8ed.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5e2f4a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/1266780/7652050/30.09.2020.pdf/9f8d3438-9cf8-48bf-9982-b81d2fb13112",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/1266780/7652050/30.09.2020.pdf/9f8d3438-9cf8-48bf-9982-b81d2fb13112",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 3149,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3e8eb6f89343a7273edae1bfcccfdc4bb9813e5abe7d89969c47cc4a7ac42566",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5e2f4a.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--04bef3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2604,24 +2604,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--04bef3.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7d1ade",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/1266780/7652050/13.07.2020.pdf/b7347d7f-d051-4659-9928-94a03a85317b",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/1266780/7652050/13.07.2020.pdf/b7347d7f-d051-4659-9928-94a03a85317b",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 15626,
-   "pagines": 23,
-   "extraccio": "text-natiu",
-   "sha256": "689f0868d470c9193a9fde3818b693fc01d24044abf0d62a94aa1a96aea16569",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7d1ade.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0a330a",
@@ -2642,6 +2624,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0a330a.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7d1ade",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/1266780/7652050/13.07.2020.pdf/b7347d7f-d051-4659-9928-94a03a85317b",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/1266780/7652050/13.07.2020.pdf/b7347d7f-d051-4659-9928-94a03a85317b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 15626,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "689f0868d470c9193a9fde3818b693fc01d24044abf0d62a94aa1a96aea16569",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7d1ade.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8c3eb0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2658,24 +2658,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8c3eb0.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4042c2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/1266780/7652050/10.06.2020.pdf/f211eb4b-c99b-44e1-b5ae-2751d77c1bbe",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/1266780/7652050/10.06.2020.pdf/f211eb4b-c99b-44e1-b5ae-2751d77c1bbe",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 9464,
-   "pagines": 15,
-   "extraccio": "text-natiu",
-   "sha256": "83c7ea0a2754176c83abc0f7ff255a8cb65d20ff2a06be041b9a0a492dc68898",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4042c2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ca6209",
@@ -2696,6 +2678,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ca6209.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4042c2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/1266780/7652050/10.06.2020.pdf/f211eb4b-c99b-44e1-b5ae-2751d77c1bbe",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/1266780/7652050/10.06.2020.pdf/f211eb4b-c99b-44e1-b5ae-2751d77c1bbe",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 9464,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "83c7ea0a2754176c83abc0f7ff255a8cb65d20ff2a06be041b9a0a492dc68898",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4042c2.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--805c73",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2712,24 +2712,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--805c73.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2ae566",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/1266780/7652050/13.05.2020.pdf/cc413ae2-c073-415f-977e-9620e9e47b27",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/1266780/7652050/13.05.2020.pdf/cc413ae2-c073-415f-977e-9620e9e47b27",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 6534,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "287bc1323dd85ea1a11894f51dd569dc4bd928117adcd1518525ec5bc0f2f9bb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2ae566.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7e0bf3",
@@ -2750,6 +2732,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7e0bf3.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2ae566",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/1266780/7652050/13.05.2020.pdf/cc413ae2-c073-415f-977e-9620e9e47b27",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/1266780/7652050/13.05.2020.pdf/cc413ae2-c073-415f-977e-9620e9e47b27",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 6534,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "287bc1323dd85ea1a11894f51dd569dc4bd928117adcd1518525ec5bc0f2f9bb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2ae566.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--54819d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2766,24 +2766,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--54819d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9b63ae",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/1266780/7652050/04.03.2020.pdf/2639ce2b-6ed8-418d-be28-f003b481a55d",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/1266780/7652050/04.03.2020.pdf/2639ce2b-6ed8-418d-be28-f003b481a55d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 3373,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "62023e526d4b21a2457578f88bbe505da8a162e27d94d4e667eb381266f1197f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9b63ae.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4366d5",
@@ -2804,6 +2786,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4366d5.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9b63ae",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/1266780/7652050/04.03.2020.pdf/2639ce2b-6ed8-418d-be28-f003b481a55d",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/1266780/7652050/04.03.2020.pdf/2639ce2b-6ed8-418d-be28-f003b481a55d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 3373,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "62023e526d4b21a2457578f88bbe505da8a162e27d94d4e667eb381266f1197f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9b63ae.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1c04e8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2820,24 +2820,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1c04e8.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--676d16",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/1266780/7652050/22.01.2020.pdf/418db38b-8e9c-418a-a463-5267a350b032",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/1266780/7652050/22.01.2020.pdf/418db38b-8e9c-418a-a463-5267a350b032",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 7282,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "d5954a4300f09cfa0b0288058b70f229f3dc9e179eaf4e4f161e4aa3ce601b35",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--676d16.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2ac7a8",
@@ -2858,6 +2840,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2ac7a8.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--676d16",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/1266780/7652050/22.01.2020.pdf/418db38b-8e9c-418a-a463-5267a350b032",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/1266780/7652050/22.01.2020.pdf/418db38b-8e9c-418a-a463-5267a350b032",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 7282,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "d5954a4300f09cfa0b0288058b70f229f3dc9e179eaf4e4f161e4aa3ce601b35",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--676d16.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3b5a25",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2874,24 +2874,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3b5a25.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--90ab7d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/1266780/7652050/30.10.2026/0d21b5a7-b74e-4d24-9ec7-bdc40d8e6779",
-   "data": "2026",
-   "pdf": "https://seu-e.cat/documents/1266780/7652050/30.10.2026/0d21b5a7-b74e-4d24-9ec7-bdc40d8e6779",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 11872,
-   "pagines": 19,
-   "extraccio": "text-natiu",
-   "sha256": "3a329050a5adbf9f623d894988675606ce2a1ff3e92118c37c39225e9404c65f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--90ab7d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e3e544",
@@ -2912,6 +2894,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e3e544.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--90ab7d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/1266780/7652050/30.10.2026/0d21b5a7-b74e-4d24-9ec7-bdc40d8e6779",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/1266780/7652050/30.10.2026/0d21b5a7-b74e-4d24-9ec7-bdc40d8e6779",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 11872,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "3a329050a5adbf9f623d894988675606ce2a1ff3e92118c37c39225e9404c65f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--90ab7d.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f16d7a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2928,24 +2928,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f16d7a.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7876a6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/1266780/7652050/JGL+02.10.2019/1538255f-a291-4f2f-9147-a45b95565e66",
-   "data": "2019",
-   "pdf": "https://seu-e.cat/documents/1266780/7652050/JGL+02.10.2019/1538255f-a291-4f2f-9147-a45b95565e66",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 5769,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "6e135522cddcafaba053055d606b9b399b89b85d6efdcf600c9e6a93d7d3fb17",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7876a6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a4d38d",
@@ -2966,6 +2948,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a4d38d.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7876a6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/1266780/7652050/JGL+02.10.2019/1538255f-a291-4f2f-9147-a45b95565e66",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/1266780/7652050/JGL+02.10.2019/1538255f-a291-4f2f-9147-a45b95565e66",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 5769,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "6e135522cddcafaba053055d606b9b399b89b85d6efdcf600c9e6a93d7d3fb17",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7876a6.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c2a7a2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2982,24 +2982,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c2a7a2.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a7c8d3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+04-09-2019/4784c5d2-5609-4d8c-ac91-fd4ccb54bfb2",
-   "data": "2019-09-04",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+04-09-2019/4784c5d2-5609-4d8c-ac91-fd4ccb54bfb2",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 1629,
-   "pagines": 25,
-   "extraccio": "text-natiu",
-   "sha256": "80d888441c707f0e36a54fdefe34fc54d10058d60ee1e25a38fa1e3551006269",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a7c8d3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--08e60b",
@@ -3020,6 +3002,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--08e60b.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a7c8d3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+04-09-2019/4784c5d2-5609-4d8c-ac91-fd4ccb54bfb2",
+   "data": "2019-09-04",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+04-09-2019/4784c5d2-5609-4d8c-ac91-fd4ccb54bfb2",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 1629,
+   "pagines": 25,
+   "extraccio": "text-natiu",
+   "sha256": "80d888441c707f0e36a54fdefe34fc54d10058d60ee1e25a38fa1e3551006269",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a7c8d3.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--095c28",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3036,24 +3036,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--095c28.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c20173",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+10-07-2019/2638442f-d59a-4c15-bd3a-a1b6af618e78",
-   "data": "2019-07-10",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+10-07-2019/2638442f-d59a-4c15-bd3a-a1b6af618e78",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 2734,
-   "pagines": 42,
-   "extraccio": "text-natiu",
-   "sha256": "8c077112f4782b1aa322d5cbe899027fd451122a7be11e81d8710f62c6e7aec7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c20173.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1c007c",
@@ -3074,6 +3056,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1c007c.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c20173",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+10-07-2019/2638442f-d59a-4c15-bd3a-a1b6af618e78",
+   "data": "2019-07-10",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+10-07-2019/2638442f-d59a-4c15-bd3a-a1b6af618e78",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 2734,
+   "pagines": 42,
+   "extraccio": "text-natiu",
+   "sha256": "8c077112f4782b1aa322d5cbe899027fd451122a7be11e81d8710f62c6e7aec7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c20173.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--03ee34",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3090,6 +3090,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--03ee34.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6f1c7e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+05-06-2019/e68ac217-ead0-4a1e-a8bf-5bf6f1c5d951",
+   "data": "2019-06-05",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+05-06-2019/e68ac217-ead0-4a1e-a8bf-5bf6f1c5d951",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 1954,
+   "pagines": 30,
+   "extraccio": "text-natiu",
+   "sha256": "7d4740456f517253a05686921828843befd9d902b2d219da028ccb75b61d0b17",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6f1c7e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b50abc",
@@ -3110,22 +3128,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b50abc.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6f1c7e",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3118df",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17226",
    "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+05-06-2019/e68ac217-ead0-4a1e-a8bf-5bf6f1c5d951",
-   "data": "2019-06-05",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+05-06-2019/e68ac217-ead0-4a1e-a8bf-5bf6f1c5d951",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+08-05-2019/5ecca798-b745-4a28-ab09-864b4e0f1fd5",
+   "data": "2019-05-08",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+08-05-2019/5ecca798-b745-4a28-ab09-864b4e0f1fd5",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 1954,
-   "pagines": 30,
+   "paraules": 1058,
+   "pagines": 17,
    "extraccio": "text-natiu",
-   "sha256": "7d4740456f517253a05686921828843befd9d902b2d219da028ccb75b61d0b17",
+   "sha256": "a051c179a26e62eecfbd957fd187e87200d50bfa75f3cdfcbcba8cf3d82460db",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6f1c7e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3118df.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fd2195",
@@ -3164,22 +3182,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e542aa.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3118df",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--03bd22",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17226",
    "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+08-05-2019/5ecca798-b745-4a28-ab09-864b4e0f1fd5",
-   "data": "2019-05-08",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+08-05-2019/5ecca798-b745-4a28-ab09-864b4e0f1fd5",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+20-03-2019/7bb3268a-7675-4ef9-b2fa-68d5a2fd6b71",
+   "data": "2019-03-20",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+20-03-2019/7bb3268a-7675-4ef9-b2fa-68d5a2fd6b71",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 1058,
-   "pagines": 17,
+   "paraules": 872,
+   "pagines": 14,
    "extraccio": "text-natiu",
-   "sha256": "a051c179a26e62eecfbd957fd187e87200d50bfa75f3cdfcbcba8cf3d82460db",
+   "sha256": "f5212c9fd768ff7904c658dfd8152fc47c5dba87c422450f82042759df3c6476",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3118df.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--03bd22.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2b0f80",
@@ -3200,24 +3218,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2b0f80.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--03bd22",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+20-03-2019/7bb3268a-7675-4ef9-b2fa-68d5a2fd6b71",
-   "data": "2019-03-20",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+20-03-2019/7bb3268a-7675-4ef9-b2fa-68d5a2fd6b71",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 872,
-   "pagines": 14,
-   "extraccio": "text-natiu",
-   "sha256": "f5212c9fd768ff7904c658dfd8152fc47c5dba87c422450f82042759df3c6476",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--03bd22.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--651731",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3234,24 +3234,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--651731.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--15299e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+09-01-2019/69f7f1ac-1524-4c89-835d-6a2b56541339",
-   "data": "2019-01-09",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+09-01-2019/69f7f1ac-1524-4c89-835d-6a2b56541339",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 257,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "e4c1f665fb516929141e3fcfaaf6892fcb64ad8914cc657a24db562233596b61",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--15299e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--63bf9a",
@@ -3272,22 +3254,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--63bf9a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--62f5cc",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--15299e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17226",
    "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+19-12-2018/23eb15a6-8bfc-4f35-9cf1-7f3774d4ca1d",
-   "data": "2018-12-19",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+19-12-2018/23eb15a6-8bfc-4f35-9cf1-7f3774d4ca1d",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+09-01-2019/69f7f1ac-1524-4c89-835d-6a2b56541339",
+   "data": "2019-01-09",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+09-01-2019/69f7f1ac-1524-4c89-835d-6a2b56541339",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 1873,
-   "pagines": 28,
+   "paraules": 257,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "be2a3b274ab0c51fea3cd445248e22bd9178b3be65b19314ffa665c89db47801",
+   "sha256": "e4c1f665fb516929141e3fcfaaf6892fcb64ad8914cc657a24db562233596b61",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--62f5cc.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--15299e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3db2c3",
@@ -3308,6 +3290,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3db2c3.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--62f5cc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+19-12-2018/23eb15a6-8bfc-4f35-9cf1-7f3774d4ca1d",
+   "data": "2018-12-19",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+19-12-2018/23eb15a6-8bfc-4f35-9cf1-7f3774d4ca1d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 1873,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "be2a3b274ab0c51fea3cd445248e22bd9178b3be65b19314ffa665c89db47801",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--62f5cc.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--691df2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3324,24 +3324,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--691df2.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7a4246",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+07-11-2018/451ada8e-bc1c-470a-af74-47d5037cdb51",
-   "data": "2018-11-07",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+07-11-2018/451ada8e-bc1c-470a-af74-47d5037cdb51",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 2284,
-   "pagines": 24,
-   "extraccio": "text-natiu",
-   "sha256": "717db4f90140202ee9cf9f31fe8568385e1646cc2177c488c5109a1e1ec4b135",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7a4246.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--bea7e3",
@@ -3362,6 +3344,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--bea7e3.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7a4246",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/JGL+07-11-2018/451ada8e-bc1c-470a-af74-47d5037cdb51",
+   "data": "2018-11-07",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/JGL+07-11-2018/451ada8e-bc1c-470a-af74-47d5037cdb51",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 2284,
+   "pagines": 24,
+   "extraccio": "text-natiu",
+   "sha256": "717db4f90140202ee9cf9f31fe8568385e1646cc2177c488c5109a1e1ec4b135",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7a4246.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--84c744",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3378,24 +3378,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--84c744.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4f5c44",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+26092018/56a74c0e-3e27-442a-b84a-c0809c53076d",
-   "data": "2018-09-26",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+26092018/56a74c0e-3e27-442a-b84a-c0809c53076d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 985,
-   "pagines": 24,
-   "extraccio": "text-natiu",
-   "sha256": "ed54ecadc6ae2125af464e69c7af17e7b3aa9fdbf83078b3f1edea7c46d65547",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4f5c44.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--379087",
@@ -3416,6 +3398,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--379087.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4f5c44",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+26092018/56a74c0e-3e27-442a-b84a-c0809c53076d",
+   "data": "2018-09-26",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+26092018/56a74c0e-3e27-442a-b84a-c0809c53076d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 985,
+   "pagines": 24,
+   "extraccio": "text-natiu",
+   "sha256": "ed54ecadc6ae2125af464e69c7af17e7b3aa9fdbf83078b3f1edea7c46d65547",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4f5c44.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0a3843",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3432,24 +3432,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0a3843.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--122309",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+02082018/ee4fcdfd-3157-4fae-967e-b8a4348da2b6",
-   "data": "2018-08-02",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+02082018/ee4fcdfd-3157-4fae-967e-b8a4348da2b6",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 7348,
-   "pagines": 12,
-   "extraccio": "text-natiu",
-   "sha256": "618c2eff2587b19be3a0fb67d0a5feb16fdb8c18385dc7858ee0814e400991aa",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--122309.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--dd1f6d",
@@ -3470,6 +3452,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--dd1f6d.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--122309",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+02082018/ee4fcdfd-3157-4fae-967e-b8a4348da2b6",
+   "data": "2018-08-02",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+02082018/ee4fcdfd-3157-4fae-967e-b8a4348da2b6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 7348,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "618c2eff2587b19be3a0fb67d0a5feb16fdb8c18385dc7858ee0814e400991aa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--122309.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b5acce",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3486,6 +3486,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b5acce.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--12cf2e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+04072018/d7d2e79c-e009-4001-8979-22688e41a01c",
+   "data": "2018-07-04",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+04072018/d7d2e79c-e009-4001-8979-22688e41a01c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 993,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "eddc3ef371df7f20cd460494d36a6b68be28c2d9454ece73438496d16a8456f0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--12cf2e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--407060",
@@ -3506,22 +3524,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--407060.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--12cf2e",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8c2062",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17226",
    "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+04072018/d7d2e79c-e009-4001-8979-22688e41a01c",
-   "data": "2018-07-04",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+04072018/d7d2e79c-e009-4001-8979-22688e41a01c",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+23052018/e431a665-0397-498e-a0bf-a2325126ceb0",
+   "data": "2018-05-23",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+23052018/e431a665-0397-498e-a0bf-a2325126ceb0",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 993,
-   "pagines": 20,
+   "paraules": 21618,
+   "pagines": 33,
    "extraccio": "text-natiu",
-   "sha256": "eddc3ef371df7f20cd460494d36a6b68be28c2d9454ece73438496d16a8456f0",
+   "sha256": "4b19879195c05158f54f80023627c94ba82356d80cb227ae702bb354613cfe04",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--12cf2e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8c2062.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d4ad06",
@@ -3560,24 +3578,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fc97ba.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8c2062",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+23052018/e431a665-0397-498e-a0bf-a2325126ceb0",
-   "data": "2018-05-23",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+23052018/e431a665-0397-498e-a0bf-a2325126ceb0",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 21618,
-   "pagines": 33,
-   "extraccio": "text-natiu",
-   "sha256": "4b19879195c05158f54f80023627c94ba82356d80cb227ae702bb354613cfe04",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8c2062.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a8cd19",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3594,24 +3594,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a8cd19.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c665b4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+28032018/42b9a1b5-55d2-4781-be2a-e57e0eb55ac3",
-   "data": "2018-03-28",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+28032018/42b9a1b5-55d2-4781-be2a-e57e0eb55ac3",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 19366,
-   "pagines": 32,
-   "extraccio": "text-natiu",
-   "sha256": "376064a40f8839fb838050c8bf8aae3c827d406202d817f27e51e879ae2fec43",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c665b4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5e61e1",
@@ -3632,6 +3614,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5e61e1.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c665b4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+28032018/42b9a1b5-55d2-4781-be2a-e57e0eb55ac3",
+   "data": "2018-03-28",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+28032018/42b9a1b5-55d2-4781-be2a-e57e0eb55ac3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 19366,
+   "pagines": 32,
+   "extraccio": "text-natiu",
+   "sha256": "376064a40f8839fb838050c8bf8aae3c827d406202d817f27e51e879ae2fec43",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c665b4.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8c6c19",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3648,24 +3648,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8c6c19.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--519b87",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/Junta+de+Govern+Local+14022018/94a0fb14-40d9-4447-badc-f3371c340a8b",
-   "data": "2018-02-14",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/Junta+de+Govern+Local+14022018/94a0fb14-40d9-4447-badc-f3371c340a8b",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 8484,
-   "pagines": 15,
-   "extraccio": "text-natiu",
-   "sha256": "b93d9bf133660d46f3b67b7e2893b48afbd1d0758187e46f9cb0fa21002eff32",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--519b87.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--08eae4",
@@ -3686,6 +3668,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--08eae4.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--519b87",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/Junta+de+Govern+Local+14022018/94a0fb14-40d9-4447-badc-f3371c340a8b",
+   "data": "2018-02-14",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/Junta+de+Govern+Local+14022018/94a0fb14-40d9-4447-badc-f3371c340a8b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 8484,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "b93d9bf133660d46f3b67b7e2893b48afbd1d0758187e46f9cb0fa21002eff32",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--519b87.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--520190",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3702,6 +3702,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--520190.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--db3ac8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17226",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+17+01+2018/0001f624-0217-4562-9202-f69dbd40c306",
+   "data": "2018",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+17+01+2018/0001f624-0217-4562-9202-f69dbd40c306",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 13491,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "dcee24eea0ac578d9ee4d50c9918dc3da90281bc8ed8c8629b123df03c97c04a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--db3ac8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--10ccfb",
@@ -4283,24 +4301,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3e9682.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--235043",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "17226",
-   "titol": "Resolucions i decrets 2024",
-   "url": "https://seu-e.cat/documents/1266780/4616681/Resolucions+i+decrets+2024/a3dc2fad-ab0b-4924-93c5-09301a971eeb",
-   "data": "2024",
-   "pdf": "https://seu-e.cat/documents/1266780/4616681/Resolucions+i+decrets+2024/a3dc2fad-ab0b-4924-93c5-09301a971eeb",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 14447,
-   "pagines": 58,
-   "extraccio": "text-natiu",
-   "sha256": "8df7fd5b27dfe5922cc70a4c75c2c10942025f5c8add449c9bb367e9b6ba8de2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--235043.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--e1cef1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
@@ -4327,6 +4327,24 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir http://xac.gencat.cat/web/.content/xac/01_continguts_arxius_comarcals/ac_alt_emporda/01_home_acae/banners/Eliminats/Eliminats-2017.pdf (http://xac.gencat.cat/web/.content/xac/01_continguts_arxius_comarcals/ac_alt_emporda/01_home_acae/banners/Eliminats/Eliminats-2017.pdf: HTTP Error 404: Not Found)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--235043",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "17226",
+   "titol": "Resolucions i decrets 2024",
+   "url": "https://seu-e.cat/documents/1266780/4616681/Resolucions+i+decrets+2024/a3dc2fad-ab0b-4924-93c5-09301a971eeb",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/1266780/4616681/Resolucions+i+decrets+2024/a3dc2fad-ab0b-4924-93c5-09301a971eeb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 14447,
+   "pagines": 58,
+   "extraccio": "text-natiu",
+   "sha256": "8df7fd5b27dfe5922cc70a4c75c2c10942025f5c8add449c9bb367e9b6ba8de2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--235043.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--113881",
@@ -4438,25 +4456,6 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--e3a690.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--fc3382",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "17226",
-   "titol": "Classificació de sòl 7.2 Estructura bàsica i territorial",
-   "url": "https://www.seu-e.cat/documents/1266780/7859562/car_7_2.pdf/bc9342b2-f242-4002-9469-9b6be6e9376b",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/1266780/7859562/car_7_2.pdf/bc9342b2-f242-4002-9469-9b6be6e9376b",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 171,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "d0baffb4eccdcb4fc12aa5a79455f94b98aea850b8cc6bfb9f70874cfd73ab6d",
-   "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--fc3382.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--cb1542",
@@ -4705,22 +4704,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c194a5.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--2cc503",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--fc3382",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
    "ine": "17226",
-   "titol": "Plànol d'ordenació 8.14 Ordenació de sòl Urbà i urbanitzable",
-   "url": "https://www.seu-e.cat/documents/1266780/7859562/car_8_14_+modif.pdf/4b5b3e24-bc21-4e3d-ac66-568544e2152e",
+   "titol": "Classificació de sòl 7.2 Estructura bàsica i territorial",
+   "url": "https://www.seu-e.cat/documents/1266780/7859562/car_7_2.pdf/bc9342b2-f242-4002-9469-9b6be6e9376b",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/1266780/7859562/car_8_14_+modif.pdf/4b5b3e24-bc21-4e3d-ac66-568544e2152e",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7859562/car_7_2.pdf/bc9342b2-f242-4002-9469-9b6be6e9376b",
    "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 26,
+   "paraules": 171,
    "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "0f6594efb7e645edc7ed83d78d5aa0766586dad344b4399317d8ead78c5f82bf",
+   "extraccio": "ocr",
+   "sha256": "d0baffb4eccdcb4fc12aa5a79455f94b98aea850b8cc6bfb9f70874cfd73ab6d",
    "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--2cc503.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--fc3382.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--ebdb76",
@@ -4907,6 +4907,24 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1266780/19043450/Text+ref%C3%B3s+del+PPU+del+sector+SUD-1/cf339b09-444d-42d1-b49c-3b48d50a34b6"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--2cc503",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "17226",
+   "titol": "Plànol d'ordenació 8.14 Ordenació de sòl Urbà i urbanitzable",
+   "url": "https://www.seu-e.cat/documents/1266780/7859562/car_8_14_+modif.pdf/4b5b3e24-bc21-4e3d-ac66-568544e2152e",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1266780/7859562/car_8_14_+modif.pdf/4b5b3e24-bc21-4e3d-ac66-568544e2152e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 26,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0f6594efb7e645edc7ed83d78d5aa0766586dad344b4399317d8ead78c5f82bf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--2cc503.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--db351a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -4982,6 +5000,20 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f72d32.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--91d7ad",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "17226",
+   "titol": "Pla estrategic 2019-2020",
+   "url": "https://seu-e.cat/documents/1266780/4961841/Pla+estrategic+2019-2020/65dfe5b0-afba-40b9-a895-6ff2bddd9dfc",
+   "data": "2019",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1266780/4961841/Pla+estrategic+2019-2020/65dfe5b0-afba-40b9-a895-6ff2bddd9dfc"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics--65d7bb",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics",
@@ -4999,38 +5031,6 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics--65d7bb.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--91d7ad",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "17226",
-   "titol": "Pla estrategic 2019-2020",
-   "url": "https://seu-e.cat/documents/1266780/4961841/Pla+estrategic+2019-2020/65dfe5b0-afba-40b9-a895-6ff2bddd9dfc",
-   "data": "2019",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1266780/4961841/Pla+estrategic+2019-2020/65dfe5b0-afba-40b9-a895-6ff2bddd9dfc"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--1b8f03",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "17226",
-   "titol": "Llistat de subvencions atorgades a entitats durant el 2017",
-   "url": "https://www.seu-e.cat/documents/1266780/7914409/SUBVENCIONS+ATORGADES+2017.pdf/c2909561-99e4-4312-9b84-cb0910543bd9",
-   "data": "2017",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7914409/SUBVENCIONS+ATORGADES+2017.pdf/c2909561-99e4-4312-9b84-cb0910543bd9",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
-   "paraules": 83,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "76bd476173fac39cb54927d1ded8d5661ba7c41613852380f21acda6fda40b72",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--1b8f03.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--7c683f",
@@ -5816,11 +5816,15 @@
    "titol": "Llistat del cost de les campanyes institucionals contractades per l'Ajuntament de Vilamalla durant el 2017",
    "url": "https://www.seu-e.cat/documents/1266780/0/PUBLICITAT+INSTITUCIONAL.xlsx/672a15da-28e1-4458-b03e-3245e7b99800",
    "data": "2017",
-   "pdf": null,
+   "pdf": "https://www.seu-e.cat/documents/1266780/0/PUBLICITAT+INSTITUCIONAL.xlsx/672a15da-28e1-4458-b03e-3245e7b99800",
    "dins_de": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.seu-e.cat/documents/1266780/0/PUBLICITAT+INSTITUCIONAL.xlsx/672a15da-28e1-4458-b03e-3245e7b99800 (https://www.seu-e.cat/documents/1266780/0/PUBLICITAT+INSTITUCIONAL.xlsx/672a15da-28e1-4458-b03e-3245e7b99800: ZIP que no sabem llegir a https://www.seu-e.cat/documents/1266780/0/PUBLICITAT+INSTITUCIONAL.xlsx/672a15da-28e1-4458-b03)"
+   "paraules": 73,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "51a692c521591da2db7256a1892a74431b58168467ce14c766db5db7d159ce4b",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--5afabc.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--liquidacio-del-pressupost--fa2acd",
@@ -6010,7 +6014,7 @@
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206679.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206679.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206679.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/152/202315206679.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--187530",
@@ -6059,23 +6063,23 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.vilamalla.cat/media/sites/109/Horaris-Tren-RG1-2014.pdf (http://www.vilamalla.cat/media/sites/109/Horaris-Tren-RG1-2014.pdf: <urlopen error [Errno 61] Connection refused>)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--db3ac8",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--1b8f03",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
    "ine": "17226",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+17+01+2018/0001f624-0217-4562-9202-f69dbd40c306",
-   "data": "2018",
-   "pdf": "https://www.seu-e.cat/documents/1266780/7652050/ACTA+JGL+17+01+2018/0001f624-0217-4562-9202-f69dbd40c306",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 13491,
-   "pagines": 23,
+   "titol": "Llistat de subvencions atorgades a entitats durant el 2017",
+   "url": "https://www.seu-e.cat/documents/1266780/7914409/SUBVENCIONS+ATORGADES+2017.pdf/c2909561-99e4-4312-9b84-cb0910543bd9",
+   "data": "2017",
+   "pdf": "https://www.seu-e.cat/documents/1266780/7914409/SUBVENCIONS+ATORGADES+2017.pdf/c2909561-99e4-4312-9b84-cb0910543bd9",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
+   "paraules": 83,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "dcee24eea0ac578d9ee4d50c9918dc3da90281bc8ed8c8629b123df03c97c04a",
+   "sha256": "76bd476173fac39cb54927d1ded8d5661ba7c41613852380f21acda6fda40b72",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--db3ac8.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--1b8f03.md"
   }
  ],
- "pendents": 9
+ "pendents": 8
 }

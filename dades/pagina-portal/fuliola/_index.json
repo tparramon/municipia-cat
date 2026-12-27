@@ -11,17 +11,17 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 151,
   "pagines": 135,
   "pagines_text": 12,
   "documents": 16,
-  "documents_text": 14,
+  "documents_text": 15,
   "sense_text": 123,
-  "errors": 1,
-  "paraules": 275154,
+  "errors": 0,
+  "paraules": 275295,
   "actualitzat": "2020-01-16",
   "seccions_amb_data": 12,
   "seccions_antigues": 5,
@@ -2192,6 +2192,25 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--5e7e41",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "25096",
+   "titol": "Pla__DUPROCIM_LA FULIOLA COPIA PÚBLICA PER ENVIAR AMB MARGES SIGNAT",
+   "url": "https://seu-e.cat/documents/2576500/0/Pla__DUPROCIM_LA+FULIOLA+COPIA+P%C3%9ABLICA++PER+ENVIAR+AMB+MARGES+SIGNAT.pdf/8ccda2aa-2c5a-4608-ae22-a034ed653030",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2576500/0/Pla__DUPROCIM_LA+FULIOLA+COPIA+P%C3%9ABLICA++PER+ENVIAR+AMB+MARGES+SIGNAT.pdf/8ccda2aa-2c5a-4608-ae22-a034ed653030",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
+   "paraules": 36365,
+   "pagines": 153,
+   "extraccio": "mixt",
+   "sha256": "2430bd9fe1d94ca9fb4591d4a0f1c3a9078984e4fa805142f7bcfacd027e0a63",
+   "format": "pdf",
+   "avisos": "12 de 153 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--5e7e41.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0bec84",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -2228,25 +2247,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--5dbea6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--5e7e41",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
-   "ine": "25096",
-   "titol": "Pla__DUPROCIM_LA FULIOLA COPIA PÚBLICA PER ENVIAR AMB MARGES SIGNAT",
-   "url": "https://seu-e.cat/documents/2576500/0/Pla__DUPROCIM_LA+FULIOLA+COPIA+P%C3%9ABLICA++PER+ENVIAR+AMB+MARGES+SIGNAT.pdf/8ccda2aa-2c5a-4608-ae22-a034ed653030",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2576500/0/Pla__DUPROCIM_LA+FULIOLA+COPIA+P%C3%9ABLICA++PER+ENVIAR+AMB+MARGES+SIGNAT.pdf/8ccda2aa-2c5a-4608-ae22-a034ed653030",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
-   "paraules": 36365,
-   "pagines": 153,
-   "extraccio": "mixt",
-   "sha256": "2430bd9fe1d94ca9fb4591d4a0f1c3a9078984e4fa805142f7bcfacd027e0a63",
-   "format": "pdf",
-   "avisos": "12 de 153 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--5e7e41.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--ada53f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -2263,24 +2263,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--ada53f.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4dde83",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25096",
-   "titol": "Certificat d'aprovació inicial de la modificació puntual de les normes subsidiàries",
-   "url": "https://seu-e.cat/documents/2576500/0/Certificat+d%27aprovaci%C3%B3+inicial+de+la+modificaci%C3%B3+puntual+de+les+normes+subsidi%C3%A0ries/51d0f959-f114-401a-bbcc-e594c7e59449",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2576500/0/Certificat+d%27aprovaci%C3%B3+inicial+de+la+modificaci%C3%B3+puntual+de+les+normes+subsidi%C3%A0ries/51d0f959-f114-401a-bbcc-e594c7e59449",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic",
-   "paraules": 1370,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "2062f4765e93dab3465c1d4e837f131e51b1e6c15a4aeddf92b998ad36f03c7f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4dde83.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--1bcf49",
@@ -2319,23 +2301,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e4038d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a1b25e",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4dde83",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "25096",
-   "titol": "Qualificació de serveis tècnics i equipaments d'una parcel·la municipal en sòl no urbanitzable",
-   "url": "https://seu-e.cat/documents/2576500/0/Qualificaci%C3%B3+de+serveis+t%C3%A8cnics+i+equipaments+d%27una+parcel%C2%B7la+municipal+en+s%C3%B2l+no+urbanitzable/c7d6fec8-579d-457d-b26e-1b17fff36d69",
+   "titol": "Certificat d'aprovació inicial de la modificació puntual de les normes subsidiàries",
+   "url": "https://seu-e.cat/documents/2576500/0/Certificat+d%27aprovaci%C3%B3+inicial+de+la+modificaci%C3%B3+puntual+de+les+normes+subsidi%C3%A0ries/51d0f959-f114-401a-bbcc-e594c7e59449",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2576500/0/Qualificaci%C3%B3+de+serveis+t%C3%A8cnics+i+equipaments+d%27una+parcel%C2%B7la+municipal+en+s%C3%B2l+no+urbanitzable/c7d6fec8-579d-457d-b26e-1b17fff36d69",
+   "pdf": "https://seu-e.cat/documents/2576500/0/Certificat+d%27aprovaci%C3%B3+inicial+de+la+modificaci%C3%B3+puntual+de+les+normes+subsidi%C3%A0ries/51d0f959-f114-401a-bbcc-e594c7e59449",
    "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic",
-   "paraules": 18521,
-   "pagines": 67,
-   "extraccio": "mixt",
-   "sha256": "dde1bc18650c3775ed620674eb106a4d257c5d02dc1c75b8dd46bcf97e458de8",
+   "paraules": 1370,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "2062f4765e93dab3465c1d4e837f131e51b1e6c15a4aeddf92b998ad36f03c7f",
    "format": "pdf",
-   "avisos": "10 de 67 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a1b25e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4dde83.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--10e807",
@@ -2357,6 +2338,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--10e807.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a1b25e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25096",
+   "titol": "Qualificació de serveis tècnics i equipaments d'una parcel·la municipal en sòl no urbanitzable",
+   "url": "https://seu-e.cat/documents/2576500/0/Qualificaci%C3%B3+de+serveis+t%C3%A8cnics+i+equipaments+d%27una+parcel%C2%B7la+municipal+en+s%C3%B2l+no+urbanitzable/c7d6fec8-579d-457d-b26e-1b17fff36d69",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2576500/0/Qualificaci%C3%B3+de+serveis+t%C3%A8cnics+i+equipaments+d%27una+parcel%C2%B7la+municipal+en+s%C3%B2l+no+urbanitzable/c7d6fec8-579d-457d-b26e-1b17fff36d69",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic",
+   "paraules": 18521,
+   "pagines": 67,
+   "extraccio": "mixt",
+   "sha256": "dde1bc18650c3775ed620674eb106a4d257c5d02dc1c75b8dd46bcf97e458de8",
+   "format": "pdf",
+   "avisos": "10 de 67 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a1b25e.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8ba65f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2376,24 +2376,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8ba65f.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--bc40ef",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
-   "ine": "25096",
-   "titol": "FACTURES 2018",
-   "url": "https://seu-e.cat/documents/2576500/0/FACTURES+2018/8426dec1-0475-4899-923c-5776d8e0e5bc",
-   "data": "2018",
-   "pdf": "https://seu-e.cat/documents/2576500/0/FACTURES+2018/8426dec1-0475-4899-923c-5776d8e0e5bc",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
-   "paraules": 59306,
-   "pagines": 175,
-   "extraccio": "text-natiu",
-   "sha256": "b3c2030a072aeb350e13b8504ac6d527c749891707d955833efc41cbe3ec1309",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--bc40ef.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--5e44e0",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
@@ -2410,6 +2392,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--5e44e0.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--bc40ef",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+   "ine": "25096",
+   "titol": "FACTURES 2018",
+   "url": "https://seu-e.cat/documents/2576500/0/FACTURES+2018/8426dec1-0475-4899-923c-5776d8e0e5bc",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/2576500/0/FACTURES+2018/8426dec1-0475-4899-923c-5776d8e0e5bc",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
+   "paraules": 59306,
+   "pagines": 175,
+   "extraccio": "text-natiu",
+   "sha256": "b3c2030a072aeb350e13b8504ac6d527c749891707d955833efc41cbe3ec1309",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--bc40ef.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--43be9a",
@@ -2448,20 +2448,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--a7b789.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--2b944a",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
-   "ine": "25096",
-   "titol": "Càrrecs electes. Fuliola",
-   "url": "https://seu-e.cat/documents/2576500/0/C%C3%A0rrecs+electes.+Fuliola.xlsx/7b7a15e9-0691-4523-bdae-b31511fd0ac6",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2576500/0/C%C3%A0rrecs+electes.+Fuliola.xlsx/7b7a15e9-0691-4523-bdae-b31511fd0ac6 (https://seu-e.cat/documents/2576500/0/C%C3%A0rrecs+electes.+Fuliola.xlsx/7b7a15e9-0691-4523-bdae-b31511fd0ac6: ZIP que no sabem llegir a https://seu-e.cat/documents/2576500/0/C%C3%A0rrecs+electes.+Fuliola.xlsx/7b7a15e9-0691-4523-bd)"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--0c4134",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
@@ -2478,7 +2464,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--0c4134.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--2b944a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
+   "ine": "25096",
+   "titol": "Càrrecs electes. Fuliola",
+   "url": "https://seu-e.cat/documents/2576500/0/C%C3%A0rrecs+electes.+Fuliola.xlsx/7b7a15e9-0691-4523-bdae-b31511fd0ac6",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2576500/0/C%C3%A0rrecs+electes.+Fuliola.xlsx/7b7a15e9-0691-4523-bdae-b31511fd0ac6",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
+   "paraules": 141,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "6165e8285c1395c727b549f2290ad624a924adb0e15c5195ba60f596567cbffb",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--2b944a.md"
   }
  ],
- "pendents": 1
+ "pendents": 0
 }

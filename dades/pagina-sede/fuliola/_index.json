@@ -117,7 +117,7 @@
    }
   ]
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 62,
@@ -137,6 +137,26 @@
   "pagines_pdf": 1375
  },
  "documents": [
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ce9ab3",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25096",
+   "titol": "Certificat d&#039;acord de Ple, aprovació inicial Plànol de delimitació de mesures de prevenció d&#039;incendis",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/f12292d4-649a-48f3-a89a-09e420e14fd1",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/be0bb054-6995-4b29-8ae4-b6ea0540f7c7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9066,
+   "pagines": 60,
+   "extraccio": "mixt",
+   "sha256": "6f21b195aa29e7763288293606e558e13785b270ced1d608a3c6e4f710d0de96",
+   "format": "pdf",
+   "avisos": "42 de 60 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ce9ab3.md"
+  },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ff78ee",
    "classe": "document",
@@ -178,43 +198,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a7e7f3.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ce9ab3",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--868b68",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "25096",
-   "titol": "Certificat d&#039;acord de Ple, aprovació inicial Plànol de delimitació de mesures de prevenció d&#039;incendis",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/f12292d4-649a-48f3-a89a-09e420e14fd1",
+   "titol": "PROJECTE D’ACTIVITAT D’AUTOCOMPOSTATGE DELS FEMS GENERATS PER DIVERSES EXPLOTACIONS BOVINES QUE FORMEN UNA UNITAT EPIDEMIOLÒGICA A LA PARCEL·LA 127 DEL POLÍGON 3 DEL TERME MUNICIPAL DE LA FULIOLA(BOP 217 · Núm. edicte 9569 · Data 12-11-2026)",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/5711d0cb-726c-4620-83df-e2980f374742",
    "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/be0bb054-6995-4b29-8ae4-b6ea0540f7c7/",
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/1286ddcc-242f-4477-969c-51948e6e76e6/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 9066,
-   "pagines": 60,
+   "paraules": 80028,
+   "pagines": 577,
    "extraccio": "mixt",
-   "sha256": "6f21b195aa29e7763288293606e558e13785b270ced1d608a3c6e4f710d0de96",
+   "sha256": "2348970b446337525f156311a18add7a0b5a71217217076ac98d4e9832b851b7",
    "format": "pdf",
-   "avisos": "42 de 60 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "S'ha fet OCR de 150 pagines i 374 mes queden fora (topall de 150 pagines amb OCR per document).",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ce9ab3.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--b17b83",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25096",
-   "titol": "Certificat d&#039;acord",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/4c30b9e6-68c0-4cef-aa4f-d697a504835b",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/696de044-dd16-4102-a31e-fb3ffad927ea/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 998,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "9791300484b1c84138b32f5faa4c33b16a78c8e6972f6d50276a370eb7b4dadc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b17b83.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--868b68.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--3efb5f",
@@ -293,26 +294,6 @@
    "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--43be9a)."
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--868b68",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25096",
-   "titol": "PROJECTE D’ACTIVITAT D’AUTOCOMPOSTATGE DELS FEMS GENERATS PER DIVERSES EXPLOTACIONS BOVINES QUE FORMEN UNA UNITAT EPIDEMIOLÒGICA A LA PARCEL·LA 127 DEL POLÍGON 3 DEL TERME MUNICIPAL DE LA FULIOLA(BOP 217 · Núm. edicte 9569 · Data 12-11-2026)",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/5711d0cb-726c-4620-83df-e2980f374742",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/1286ddcc-242f-4477-969c-51948e6e76e6/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 80028,
-   "pagines": 577,
-   "extraccio": "mixt",
-   "sha256": "2348970b446337525f156311a18add7a0b5a71217217076ac98d4e9832b851b7",
-   "format": "pdf",
-   "avisos": "S'ha fet OCR de 150 pagines i 374 mes queden fora (topall de 150 pagines amb OCR per document).",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--868b68.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a8fb08",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -330,6 +311,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a8fb08.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a0ac00",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25096",
+   "titol": "cartipas consell cultura",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/578bf6f9-bc18-4c67-85a8-fc0329be0b16",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/c2cc4eba-ef6a-4e0a-900b-9c11bf5634e9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 293,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ae3ca8c31946a9915235e330afeea03a601faf9b03506244211d5bac298332bc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a0ac00.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fb4172",
@@ -370,23 +370,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6ed28a.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a0ac00",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4f7343",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "25096",
-   "titol": "cartipas consell cultura",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/578bf6f9-bc18-4c67-85a8-fc0329be0b16",
+   "titol": "adhesio empleats al conveni colectiu de empleats publics municipals de menys de 2000 habitants",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/b0725720-4fc9-4bba-9a16-ea622969283e",
    "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/c2cc4eba-ef6a-4e0a-900b-9c11bf5634e9/",
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/0c2d4892-cfdf-4ca4-b2cb-ed15c86f1c84/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 293,
-   "pagines": 1,
+   "paraules": 964,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "ae3ca8c31946a9915235e330afeea03a601faf9b03506244211d5bac298332bc",
+   "sha256": "db1bc6e3ff88778eb7e9704ec1fb34b68fea4a3b097a9ae827936e23c26f21e6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a0ac00.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4f7343.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--78c894",
@@ -408,23 +408,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--78c894.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4f7343",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6de716",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "25096",
-   "titol": "adhesio empleats al conveni colectiu de empleats publics municipals de menys de 2000 habitants",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/b0725720-4fc9-4bba-9a16-ea622969283e",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/0a5dcccd-ff38-4b74-955a-cf45d93254b6",
    "data": null,
    "dins_de": "https://lafuliola.eadministracio.cat/transparency/0c2d4892-cfdf-4ca4-b2cb-ed15c86f1c84/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 964,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "db1bc6e3ff88778eb7e9704ec1fb34b68fea4a3b097a9ae827936e23c26f21e6",
+   "paraules": 16789,
+   "pagines": 56,
+   "extraccio": "mixt",
+   "sha256": "cb0c950a123b5bdd11f15d152bd384735322799a015b7b5ded2de0c178388e9d",
    "format": "pdf",
+   "avisos": "1 de 56 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4f7343.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6de716.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--47a6a3",
@@ -445,26 +446,6 @@
    "avisos": "1 de 56 pagines sense capa de text, llegides amb OCR.",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6de716)."
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6de716",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "25096",
-   "titol": "Certificat d&#039;acord",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/0a5dcccd-ff38-4b74-955a-cf45d93254b6",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/0c2d4892-cfdf-4ca4-b2cb-ed15c86f1c84/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 16789,
-   "pagines": 56,
-   "extraccio": "mixt",
-   "sha256": "cb0c950a123b5bdd11f15d152bd384735322799a015b7b5ded2de0c178388e9d",
-   "format": "pdf",
-   "avisos": "1 de 56 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6de716.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9b5e0a",
@@ -503,6 +484,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ea6578.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8efee7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25096",
+   "titol": "oferta d&#039;ocupació 2022",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/78b85ef2-0e2a-4490-92e9-ef8395448c28",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/38c1a105-dc01-4299-ba0e-e3ca1c20bc92/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 469,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "49d603466499c662ef1810aeb25f22eda1a73f0bc5cffa5453cdc26fedcabe18",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8efee7.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9d47d5",
@@ -626,23 +626,43 @@
    }
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8efee7",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ff8ec3",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25096",
-   "titol": "oferta d&#039;ocupació 2022",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/78b85ef2-0e2a-4490-92e9-ef8395448c28",
+   "titol": "OF 3 mod. impost sobre vehiculs de traccio mecanica 2018",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/3a7726bb-e854-411b-93aa-109398ef522d",
    "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/38c1a105-dc01-4299-ba0e-e3ca1c20bc92/",
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 469,
+   "paraules": 425,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "49d603466499c662ef1810aeb25f22eda1a73f0bc5cffa5453cdc26fedcabe18",
+   "sha256": "12c4ef3eafefebdf56b4fd6e40b65e2b73be4bf4426ae9520010a49b7b592593",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8efee7.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ff8ec3.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-AIGUA": [
+      "8"
+     ]
+    },
+    "exercici": 2018,
+    "detall": "OF 3 mod. impost sobre vehiculs de traccio mecanica 2018"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bef153",
@@ -760,45 +780,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ff8ec3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25096",
-   "titol": "OF 3 mod. impost sobre vehiculs de traccio mecanica 2018",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/3a7726bb-e854-411b-93aa-109398ef522d",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 425,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "12c4ef3eafefebdf56b4fd6e40b65e2b73be4bf4426ae9520010a49b7b592593",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ff8ec3.md",
-   "classificacio": {
-    "codis": [
-     "IVTM",
-     "TX-AIGUA"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IVTM": [
-      "3"
-     ],
-     "TX-AIGUA": [
-      "8"
-     ]
-    },
-    "exercici": 2018,
-    "detall": "OF 3 mod. impost sobre vehiculs de traccio mecanica 2018"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e6807",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -830,40 +811,6 @@
      ]
     },
     "detall": "OF 6 reguladora de les taxes per a la prestació del servei de gestió de residus municipals"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4871d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25096",
-   "titol": "OF 8 Taxa pel subministrament domiciliari d&#039;aigua potable",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/d19bacc7-8476-44d0-a371-2b376f034f84",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1402,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "8a1054dc3290cd80b24469e34c95157ea9dffb32ca4d23c829df726adbe89eb6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4871d.md",
-   "classificacio": {
-    "codis": [
-     "TX-AIGUA"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "annex",
-    "numeros": {
-     "TX-AIGUA": [
-      "8"
-     ]
-    },
-    "detall": "OF 8 Taxa pel subministrament domiciliari d'aigua potable"
    }
   },
   {
@@ -901,6 +848,40 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4871d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25096",
+   "titol": "OF 8 Taxa pel subministrament domiciliari d&#039;aigua potable",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/d19bacc7-8476-44d0-a371-2b376f034f84",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1402,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8a1054dc3290cd80b24469e34c95157ea9dffb32ca4d23c829df726adbe89eb6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4871d.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "8"
+     ]
+    },
+    "detall": "OF 8 Taxa pel subministrament domiciliari d'aigua potable"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--32505f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -932,6 +913,40 @@
      ]
     },
     "detall": "OF 9 Taxa per serveis de cementeri municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--778d11",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25096",
+   "titol": "OF 10 Prestació dels serveis d&#039;intervenció administrativa en l&#039;activitat dels ciutadans",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/2a8fe40d-7fbe-44f6-962b-a4dae8691efa",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3938,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "76918243eb76a1616dfdd6fdc0a385627f50fefcc93dc49f20c04e68f430e6f5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--778d11.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "10"
+     ]
+    },
+    "detall": "OF 10 Prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans"
    }
   },
   {
@@ -969,37 +984,37 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--778d11",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3cbbf",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25096",
-   "titol": "OF 10 Prestació dels serveis d&#039;intervenció administrativa en l&#039;activitat dels ciutadans",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/2a8fe40d-7fbe-44f6-962b-a4dae8691efa",
+   "titol": "OF 12 Aprofitament especial del domini públic local a favor d&#039;empreses explotadores de subministraments",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/b35ac5c7-8c0a-4e12-93ad-930261cb0c1a",
    "data": null,
    "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 3938,
-   "pagines": 11,
+   "paraules": 2054,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "76918243eb76a1616dfdd6fdc0a385627f50fefcc93dc49f20c04e68f430e6f5",
+   "sha256": "3dc25eeb0ed6a5a16da19be4f08fab295ef23151ff58f9decc35f3c50fd4351a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--778d11.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3cbbf.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS"
+     "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "TX-ACTIVITATS": [
-      "10"
+     "TX-SUBMINISTRAMENTS": [
+      "12"
      ]
     },
-    "detall": "OF 10 Prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans"
+    "detall": "OF 12 Aprofitament especial del domini públic local a favor d'empreses explotadores de subministraments"
    }
   },
   {
@@ -1042,40 +1057,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3cbbf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25096",
-   "titol": "OF 12 Aprofitament especial del domini públic local a favor d&#039;empreses explotadores de subministraments",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/b35ac5c7-8c0a-4e12-93ad-930261cb0c1a",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2054,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "3dc25eeb0ed6a5a16da19be4f08fab295ef23151ff58f9decc35f3c50fd4351a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3cbbf.md",
-   "classificacio": {
-    "codis": [
-     "TX-SUBMINISTRAMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-SUBMINISTRAMENTS": [
-      "12"
-     ]
-    },
-    "detall": "OF 12 Aprofitament especial del domini públic local a favor d'empreses explotadores de subministraments"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0ec4f3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1107,6 +1088,40 @@
      ]
     },
     "detall": "OF 13 Utilització privativa o l'aprofitament especial del domini públic local"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e4037",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25096",
+   "titol": "OF 14 mod. prestacio del servei de veu publica",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/6cf5d5db-312d-41be-bedd-ed4c8e4e5caf",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 311,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "709537b1c4618521877a3837aad62b98d702de9e47ce7bdf47216f0d950b5949",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e4037.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "14"
+     ]
+    },
+    "detall": "OF 14 mod. prestacio del servei de veu publica"
    }
   },
   {
@@ -1142,40 +1157,6 @@
     },
     "exercici": 2016,
     "detall": "OF 14 Prestacio de serveis de veu publica 2016"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e4037",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25096",
-   "titol": "OF 14 mod. prestacio del servei de veu publica",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/6cf5d5db-312d-41be-bedd-ed4c8e4e5caf",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 311,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "709537b1c4618521877a3837aad62b98d702de9e47ce7bdf47216f0d950b5949",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e4037.md",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.7,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-GENERAL": [
-      "14"
-     ]
-    },
-    "detall": "OF 14 mod. prestacio del servei de veu publica"
    }
   },
   {
@@ -1217,25 +1198,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--11d26a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25096",
-   "titol": "ORD. TINENÇA D&#039;ANIMALS",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/8fd6c2ae-7b1f-480c-a107-7573b9ef7e81",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/28bdcedb-461a-4541-8263-8f17d06a83b7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2816,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "2bb39e67991803c55e0c1e1b25a67f627d7ed429381d96c2f5f8c4710a2c91eb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--11d26a.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7cc689",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1270,6 +1232,25 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--11d26a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25096",
+   "titol": "ORD. TINENÇA D&#039;ANIMALS",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/8fd6c2ae-7b1f-480c-a107-7573b9ef7e81",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/28bdcedb-461a-4541-8263-8f17d06a83b7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2816,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "2bb39e67991803c55e0c1e1b25a67f627d7ed429381d96c2f5f8c4710a2c91eb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--11d26a.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--13e613",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1287,25 +1268,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--13e613.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3ce4ac",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25096",
-   "titol": "Proposta de Resolució PR/2026/30 - Actuació genèrica AMB proposta de resolució",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/a044bc3c-7f0d-4375-8985-58c331335491",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/28bdcedb-461a-4541-8263-8f17d06a83b7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 25946,
-   "pagines": 62,
-   "extraccio": "text-natiu",
-   "sha256": "e9bcfed3d17e4974d8a4c882d556ce916a570e48a10480e4fec1b70dc6933820",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3ce4ac.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3b0b0f",
@@ -1327,23 +1289,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3b0b0f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--647a35",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3ce4ac",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25096",
-   "titol": "ORD. REGULADORA DE LA GESTIÓ DE RESIDUS DE CONSTRUCCIÓ I DEMOLICIÓ DE LA FULIOLA",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/9d79ceb5-5631-44cb-ba76-e40b1e85f254",
+   "titol": "Proposta de Resolució PR/2026/30 - Actuació genèrica AMB proposta de resolució",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/a044bc3c-7f0d-4375-8985-58c331335491",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bef153",
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/28bdcedb-461a-4541-8263-8f17d06a83b7/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2844,
-   "pagines": 6,
+   "paraules": 25946,
+   "pagines": 62,
    "extraccio": "text-natiu",
-   "sha256": "5e52668000c9d67331e1dda816223fc3f282734060fdbb1aa352ea53a5314d46",
+   "sha256": "e9bcfed3d17e4974d8a4c882d556ce916a570e48a10480e4fec1b70dc6933820",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bef153)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3ce4ac.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ba5cb1",
@@ -1365,23 +1327,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ba5cb1.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6644b0",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--647a35",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25096",
-   "titol": "ORD. 29 RECOLLIDA SELECTIVA RESIDUS PORTA A PORTA A LA FULIOLA I BOLDÚ",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/c7c6fb96-efc0-4cfa-a458-8761efd8f199",
+   "titol": "ORD. REGULADORA DE LA GESTIÓ DE RESIDUS DE CONSTRUCCIÓ I DEMOLICIÓ DE LA FULIOLA",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/9d79ceb5-5631-44cb-ba76-e40b1e85f254",
    "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/28bdcedb-461a-4541-8263-8f17d06a83b7/",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bef153",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 7894,
-   "pagines": 24,
+   "paraules": 2844,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "c27cb59cfd8de0f77abaf55b662588af7afad16ec58f5df3d79636fa5f004fad",
+   "sha256": "5e52668000c9d67331e1dda816223fc3f282734060fdbb1aa352ea53a5314d46",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6644b0.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bef153)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21dfdf",
@@ -1403,6 +1365,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21dfdf.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6644b0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25096",
+   "titol": "ORD. 29 RECOLLIDA SELECTIVA RESIDUS PORTA A PORTA A LA FULIOLA I BOLDÚ",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/c7c6fb96-efc0-4cfa-a458-8761efd8f199",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/28bdcedb-461a-4541-8263-8f17d06a83b7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7894,
+   "pagines": 24,
+   "extraccio": "text-natiu",
+   "sha256": "c27cb59cfd8de0f77abaf55b662588af7afad16ec58f5df3d79636fa5f004fad",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6644b0.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--77420e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1420,6 +1401,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--77420e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04736d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25096",
+   "titol": "REG. DE CAMINS",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/89629039-d4b5-483a-a382-1cc2fb7fbe2f",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/25f91d0b-90b5-40f3-a72c-424632c12557/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2421,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "b476cdb74b19573eca3d8f4e85bb3a82ab2633297c68e136ffd74f80caf9cff7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04736d.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a4a891",
@@ -1441,23 +1441,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a4a891.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04736d",
+   "id": "doc--gestio-economica--pressupost--pressupost--f6e134",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "25096",
-   "titol": "REG. DE CAMINS",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/89629039-d4b5-483a-a382-1cc2fb7fbe2f",
+   "titol": "20250121_Uns altres_CERTIFICAT APROVACIÓ DEFINITIVA PRESSUPOST",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/4978783c-5697-42fc-860d-15adb73a31cd",
    "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/25f91d0b-90b5-40f3-a72c-424632c12557/",
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/07beafdc-5c54-415a-a2a8-13dd250b7837/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2421,
-   "pagines": 7,
+   "paraules": 738,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "b476cdb74b19573eca3d8f4e85bb3a82ab2633297c68e136ffd74f80caf9cff7",
+   "sha256": "5806ea758c0cae254964fd2bc0878d9376f851f5a51c3891325406f84b7c0a2a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04736d.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f6e134.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--29092b",
@@ -1517,23 +1517,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d0859e.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--f6e134",
+   "id": "doc--gestio-economica--pressupost--pressupost--1ee254",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "25096",
-   "titol": "20250121_Uns altres_CERTIFICAT APROVACIÓ DEFINITIVA PRESSUPOST",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/4978783c-5697-42fc-860d-15adb73a31cd",
+   "titol": "modificacio de credit de 2024",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/8efa4d21-57aa-4217-a5d1-fd321b25e6ff",
    "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/07beafdc-5c54-415a-a2a8-13dd250b7837/",
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/2d0c2b8d-4af7-4c1e-b54e-9a9bd9b64019/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 738,
-   "pagines": 3,
+   "paraules": 320,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "5806ea758c0cae254964fd2bc0878d9376f851f5a51c3891325406f84b7c0a2a",
+   "sha256": "8e3868c07ddb75cd2b6d412cd96829fba510a58525385e6bc2a183272877fd82",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f6e134.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1ee254.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--6cf609",
@@ -1574,25 +1574,6 @@
    "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9b5e0a)."
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--1ee254",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25096",
-   "titol": "modificacio de credit de 2024",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/8efa4d21-57aa-4217-a5d1-fd321b25e6ff",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/2d0c2b8d-4af7-4c1e-b54e-9a9bd9b64019/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 320,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "8e3868c07ddb75cd2b6d412cd96829fba510a58525385e6bc2a183272877fd82",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1ee254.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--05c984",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1612,22 +1593,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--05c984.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c22535",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25096",
-   "titol": "CODI DE CONDUCTA DE ALTS CÀRRECS FULIOLA",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/db1d2aa5-e215-4b94-a7df-8ac45b2ef520",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/48640fa0-fe8a-413c-a235-54a1ce493d11/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--c266c6",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1645,6 +1610,41 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c266c6.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c22535",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25096",
+   "titol": "CODI DE CONDUCTA DE ALTS CÀRRECS FULIOLA",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/db1d2aa5-e215-4b94-a7df-8ac45b2ef520",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/48640fa0-fe8a-413c-a235-54a1ce493d11/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--b17b83",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25096",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/4c30b9e6-68c0-4cef-aa4f-d697a504835b",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/696de044-dd16-4102-a31e-fb3ffad927ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 998,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "9791300484b1c84138b32f5faa4c33b16a78c8e6972f6d50276a370eb7b4dadc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b17b83.md"
   }
  ],
  "pendents": 1
