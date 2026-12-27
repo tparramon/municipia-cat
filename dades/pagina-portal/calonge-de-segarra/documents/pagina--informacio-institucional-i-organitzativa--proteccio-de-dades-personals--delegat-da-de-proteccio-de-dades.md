@@ -9,14 +9,14 @@ url: "https://seu-e.cat/ca/web/calongedesegarra/govern-obert-i-transparencia/inf
 data: "2025-04-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 44
+paraules: 46
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Delegat Proteció de Dades: Servei d’Assistència Municipal i Suport Estratègic – DPD ENS LOCALS - Diputació de Barcelona
 
 Adreça: Recinte Mundet. Ed Migjorn, bloc B, 2a planta - Passeig de la Vall d’Hebron, 171 - 08035 Barcelona
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#701400145e111a13111c1f1e171514150315171102021130141912115e131104)
+Telèfon: 93 472 65 00
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/calongedesegarra/indicadors-de-transparencia)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7c180c18521d161f1d1013121b1918190f191b1d0e0e1d3c18151e1d521f1d08)
