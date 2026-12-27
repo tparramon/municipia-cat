@@ -77,6 +77,9 @@ const municipis = Object.entries(resum)
       plens_any: r.plens_any ?? 0,
       plens_minim: r.plens_minim ?? 0,
       plens_ultima: r.plens_ultima ?? null,
+      plens_acta: r.plens_acta ?? null,
+      plens_convocatoria: r.plens_convocatoria ?? null,
+      plens_sense_acta: Boolean(r.plens_sense_acta),
       plens_total: r.sessions ?? 0,
       ultim_document: r.ultim_document ?? null,
       cobertura: r.seccions ? Math.round(((ambDades + ambPagina) / r.seccions) * 100) : 0,
@@ -311,6 +314,43 @@ const plensNoArriben = municipis
       a.nom.localeCompare(b.nom, 'ca')
   )
 
+// Municipis que han convocat el Ple després de l'última acta publicada: el
+// portal diu que la sessió hi és, però l'acta no ha arribat. És el senyal que
+// detecta un forat abans que el mínim legal de l'any es vegi incomplert (o
+// quan ja no es veu, com el 2027). Es compta només el que consta publicat.
+const plensSenseActa = municipis
+  .filter(
+    (m) => m.plens_convocatoria && (!m.plens_acta || m.plens_convocatoria > m.plens_acta)
+  )
+  .map((m) => ({
+    ine: m.ine,
+    nom: m.nom,
+    comarca: m.comarca,
+    poblacio: m.poblacio,
+    plens_any: m.plens_any,
+    plens_minim: m.plens_minim,
+    plens_ultima: m.plens_ultima,
+    plens_acta: m.plens_acta,
+    plens_convocatoria: m.plens_convocatoria,
+    plens_total: m.plens_total,
+  }))
+  .sort((a, b) => {
+    // Primer els municipis amb acta publicada, i entre ells els forats més
+    // llargs (dies entre l'última acta i la convocatòria). Els que només tenen
+    // convocatòries i cap acta al corpus van al final, pel més recent.
+    const dies = (m) =>
+      m.plens_acta
+        ? (Date.parse(`${m.plens_convocatoria}T00:00:00Z`) -
+            Date.parse(`${m.plens_acta}T00:00:00Z`)) /
+          86400000
+        : -1
+    const da = dies(a)
+    const db = dies(b)
+    if ((da >= 0) !== (db >= 0)) return db >= 0 ? 1 : -1
+    if (da < 0 && db < 0) return b.plens_convocatoria.localeCompare(a.plens_convocatoria)
+    return db - da || a.nom.localeCompare(b.nom, 'ca')
+  })
+
 const sortida = {
   ...capcalera,
   per_tipus: perTipus,
@@ -321,7 +361,12 @@ const sortida = {
     // una acusació que no facin plens.
     no_arriben: plensNoArriben.length,
     total_amb_dades: municipis.filter((m) => m.plens_total > 0).length,
-    llista: plensNoArriben.slice(0, 20),
+    // La llista sencera, no les vint primeres: tallar-la amagava Balenyà
+    // (3/4 sessions el 2026) i tots els municipis petits que queden darrere.
+    llista: plensNoArriben,
+    // Convocatòria de Ple posterior a l'última acta publicada.
+    sense_acta: plensSenseActa.length,
+    llista_sense_acta: plensSenseActa,
   },
   ranquings: {
     cob: top('cob', { filtre: (m) => m.documents > 0 }),

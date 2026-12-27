@@ -7,7 +7,7 @@ import { computed, onMounted, ref } from 'vue'
 import { RouterLink } from 'vue-router'
 import directori from '@dades/municipis.json'
 import { formataData, formataNombre } from '@/lib/dades.js'
-import { minimLegalPlens, normalitzaOrgan, NOMS_ORGAN } from '@/lib/estat.js'
+import { minimLegalPlens, normalitzaOrgan, teActa, NOMS_ORGAN } from '@/lib/estat.js'
 import { carregaJson } from '@/lib/carrega.js'
 import { actualitzaMetadades, ORIGEN } from '@/lib/seo.js'
 import EnllacExtern from '@/components/EnllacExtern.vue'
@@ -67,11 +67,14 @@ function nomOrgan(organ) {
 const poblacio = computed(() => Number(municipi.value?.poblacio) || 0)
 const minimLegal = computed(() => minimLegalPlens(poblacio.value))
 
+// Només les sessions amb acta compten per al mínim legal: l'índex també porta
+// les convocatòries, que són sessions convocades i no pas celebrades.
 const sessionsPleAnyActual = computed(
   () =>
     sessions.value.filter(
       (s) =>
         organDe(s) === 'ple' &&
+        teActa(s) &&
         s.any === String(anyActual) &&
         !/extraord|urgent/i.test(String(s.tipus ?? ''))
     ).length
@@ -79,7 +82,12 @@ const sessionsPleAnyActual = computed(
 
 const ultimaSessioPle = computed(() => {
   const dates = sessions.value
-    .filter((s) => organDe(s) === 'ple' && /^\d{4}-\d{2}-\d{2}$/.test(String(s.data ?? '')))
+    .filter(
+      (s) =>
+        organDe(s) === 'ple' &&
+        teActa(s) &&
+        /^\d{4}-\d{2}-\d{2}$/.test(String(s.data ?? ''))
+    )
     .map((s) => s.data)
     .sort()
   return dates.at(-1) ?? null
@@ -126,7 +134,7 @@ const MESOS = ['gen', 'feb', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'o
 const cronologia = computed(() => {
   const perAny = new Map()
   for (const s of sessions.value) {
-    if (organDe(s) !== 'ple') continue
+    if (organDe(s) !== 'ple' || !teActa(s)) continue
     if (!/^\d{4}$/.test(String(s.any ?? ''))) continue
     const any = String(s.any)
     const mes = Number(String(s.data ?? '').slice(5, 7)) - 1

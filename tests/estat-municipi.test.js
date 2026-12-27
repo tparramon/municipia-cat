@@ -7,6 +7,8 @@ import {
   construeixFonts,
   construeixLectura,
   construeixNovetats,
+  dataDeConvocatoria,
+  dataDeTitol,
   documentsDeIndex,
   hostDe,
   keyDe,
@@ -211,4 +213,129 @@ test('el duplicat es reconeix encara que el portal desi el sha256 escurçat', ()
     keyDe({ url: 'https://exemple.cat/acta.pdf' })
   )
   assert.equal(keyDe({}), null)
+})
+
+test('la data de la convocatòria surt del camp o del títol quan el portal només diu l any', () => {
+  const avui = '2026-12-27'
+  // Balenyà: el camp `data` és només «2026» i la sessió és al títol.
+  assert.equal(
+    dataDeConvocatoria(
+      { data: '2026', titol: 'Convocatòria Ple 27 de juliol 2026' },
+      { avui }
+    ),
+    '2026-07-27'
+  )
+  assert.equal(
+    dataDeTitol('Ordre del dia de la sessió ordinària del Ple de 23-01-26'),
+    '2026-01-23'
+  )
+  assert.equal(dataDeTitol('Ple del dia 26 de febrer de 2025'), '2025-02-26')
+  assert.equal(dataDeTitol('Sessió sense data'), null)
+  assert.equal(dataDeTitol('32 de març de 2026'), null)
+  // Si el camp ja porta una data completa i plausible, mana el camp.
+  assert.equal(
+    dataDeConvocatoria({ data: '2026-11-30', titol: 'Convocatòria Ple 27 de juliol 2026' }, { avui }),
+    '2026-11-30'
+  )
+  // Una data futura no és creïble i es descarta.
+  assert.equal(dataDeConvocatoria({ data: '2027-01-15' }, { avui }), null)
+})
+
+test('l estat marca el ple convocat sense acta publicada', () => {
+  const seccions = [
+    { id: 'a', familia: 'f1', cobertura: 'amb-text', frescor: 'al-dia', periodicitat: 'sessio', ultim: '2026-05-25', n: 10 },
+  ]
+  const plensIndex = {
+    sessions: [
+      { organ: 'Ple', tipus: 'ordinària', data: '2026-05-25' },
+      { organ: 'Ple', tipus: 'ordinària', data: '2026-03-30' },
+      { organ: 'Ple', tipus: 'ordinària', data: '2026-01-26' },
+    ],
+  }
+  const ambForat = construeixEstat({
+    ine: '08017',
+    estatLectura: { enllacats: 3, unics: 3, extret: 3 },
+    fonts: { fonts: [] },
+    seccions,
+    plensIndex,
+    convocatories: ['2026-07-27', '2026-09-28', '2026-11-30'],
+    població: 4021,
+    revisat: '2026-12-27',
+    avui: '2026-12-27',
+  })
+  const p = ambForat.ajuntament.frescor.plens
+  assert.equal(p.ultima_sessio, '2026-05-25')
+  assert.equal(p.ultima_acta, '2026-05-25')
+  assert.equal(p.ultima_convocatoria, '2026-11-30')
+  assert.equal(p.convocatoria_sense_acta, true)
+  assert.deepEqual(p.convocatories_sense_acta, ['2026-07-27', '2026-09-28', '2026-11-30'])
+
+  // Si l'acta d'extraordinària és posterior a la convocatòria, no hi ha forat.
+  const senseForat = construeixEstat({
+    ine: '08017',
+    estatLectura: { enllacats: 3, unics: 3, extret: 3 },
+    fonts: { fonts: [] },
+    seccions,
+    plensIndex: {
+      sessions: [
+        { organ: 'Ple', tipus: 'ordinària', data: '2026-09-28' },
+        { organ: 'Ple', tipus: 'extraordinària', data: '2026-10-26' },
+      ],
+    },
+    convocatories: ['2026-07-27', '2026-09-28', '2026-10-26'],
+    població: 4021,
+    revisat: '2026-12-27',
+    avui: '2026-12-27',
+  })
+  assert.equal(senseForat.ajuntament.frescor.plens.convocatoria_sense_acta, false)
+  assert.deepEqual(senseForat.ajuntament.frescor.plens.convocatories_sense_acta, [])
+  // El mínim legal continua comptant només les ordinàries.
+  assert.deepEqual(senseForat.ajuntament.frescor.plens.per_any, [{ any: 2026, sessions: 1 }])
+})
+
+test('una convocatòria a l índex de plens no compta com a sessió ni com a acta', () => {
+  const seccions = [
+    { id: 'a', familia: 'f1', cobertura: 'amb-text', frescor: 'al-dia', periodicitat: 'sessio', ultim: '2026-09-28', n: 5 },
+  ]
+  const estat = construeixEstat({
+    ine: '08183',
+    estatLectura: { enllacats: 3, unics: 3, extret: 3 },
+    fonts: { fonts: [] },
+    seccions,
+    plensIndex: {
+      sessions: [
+        { organ: 'Ple', tipus: 'ordinària', data: '2026-09-28' },
+        {
+          organ: 'Ple',
+          tipus: 'ordinària',
+          data: '2026-11-17',
+          seccio: 'accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple',
+          documents: [{ id: 'doc--x--convocatories-de-sessions-del-ple--1', titol: 'Convocatòria' }],
+        },
+        {
+          // Convocatòria i acta el mateix dia: fusionada, sí que compta.
+          organ: 'Ple',
+          tipus: 'ordinària',
+          data: '2026-07-27',
+          seccio: 'accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple',
+          documents: [
+            { id: 'doc--x--convocatories-de-sessions-del-ple--2', titol: 'Convocatòria' },
+            { id: 'doc--x--actes-de-ple--2', titol: 'Acta' },
+          ],
+        },
+      ],
+    },
+    convocatories: ['2026-07-27', '2026-11-17'],
+    població: 6937,
+    revisat: '2026-12-27',
+    avui: '2026-12-27',
+  })
+  const p = estat.ajuntament.frescor.plens
+  // 2 actes ordinàries (28/09 i 27/07), no la convocatòria del 17/11.
+  assert.deepEqual(p.per_any, [{ any: 2026, sessions: 2 }])
+  assert.equal(p.ultima_sessio, '2026-09-28')
+  assert.equal(p.ultima_acta, '2026-09-28')
+  assert.equal(p.ultima_convocatoria, '2026-11-17')
+  assert.equal(p.convocatoria_sense_acta, true)
+  assert.deepEqual(p.convocatories_sense_acta, ['2026-11-17'])
 })
