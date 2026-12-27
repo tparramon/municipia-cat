@@ -217,21 +217,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 100,
+  "total": 102,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 100,
-  "documents_text": 99,
+  "documents": 102,
+  "documents_text": 101,
   "sense_text": 0,
   "errors": 1,
-  "paraules": 409670,
+  "paraules": 498777,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1218
+  "pagines_pdf": 1416
  },
  "documents": [
   {
@@ -2762,8 +2762,49 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--84f64b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5109b5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08030",
+   "titol": "Acta del Ple - 26.03.26 Ajuntament de Cabrils",
+   "url": "https://www.cabrils.cat/media/repository/documents/Plens/2025/20260618_Acta_Acta_ple_ACTA_DEL_PLE_2026-6C6569726520746520616D6F__02.-_ACTA_PLE_ORDINARI_26.03.2026_.pdf",
+   "data": "2025",
+   "pdf": "https://www.cabrils.cat/media/repository/documents/Plens/2025/20260618_Acta_Acta_ple_ACTA_DEL_PLE_2026-6C6569726520746520616D6F__02.-_ACTA_PLE_ORDINARI_26.03.2026_.pdf",
+   "dins_de": "https://www.cabrils.cat/ajuntament/ple-municipal/ple-municipal-26-de-marc-de-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 81256,
+   "pagines": 171,
+   "extraccio": "mixt",
+   "sha256": "4846093399b50978f0613aaa605b7dbd781617a24909c7bd66cbdb5b2fc02c46",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 57 pagines i 16 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5109b5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8ef69e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08030",
+   "titol": "Memòria social",
+   "url": "https://www.cabrils.cat/media/repository/POUM/Memoria_social.pdf",
+   "data": null,
+   "pdf": "https://www.cabrils.cat/media/repository/POUM/Memoria_social.pdf",
+   "dins_de": "https://www.cabrils.cat/ajuntament/normativa-municipal/poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7851,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "b0ea92dc02c40f88043a45c147a0252d92c1a1f7ea91a3e5c3dcddececd28e57",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8ef69e.md"
   }
  ],
- "pendents": 94,
+ "pendents": 92,
  "en_curs": true
 }
