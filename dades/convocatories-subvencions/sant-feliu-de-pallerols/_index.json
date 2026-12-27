@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "17161",
+  "nom": "Sant Feliu de Pallerols",
+  "comarca": "Garrotxa",
+  "provincia": "Girona",
+  "web": "http://www.santfeliudepallerols.cat",
+  "slug_portal": "santfeliudepallerols"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/santfeliudepallerols/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 4,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 13,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2020-f6a2d5",
+   "titol": "Subvencions per a les activitats econòmiques amb motiu de la COVID-19",
+   "data": "2020-08-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/167/202016706222.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/167/202016706222.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/167/202016706222.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2020-e1c6f1",
+   "titol": "Subvencions per a les activitats econòmiques amb motiu de la COVID-19 — Bases — Text en castellà (TA 0)",
+   "data": "2020-08-26",
+   "url": "https://www.seu-e.cat/documents/3700383/10678437/Bases+Bases+convocat%C3%B2ria+Subvencions+COVID+19+%28Castell%C3%A0%29/64718fc3-ea99-4107-932e-f2b95fe6bec6",
+   "pdf": "https://www.seu-e.cat/documents/3700383/10678437/Bases+Bases+convocat%C3%B2ria+Subvencions+COVID+19+%28Castell%C3%A0%29/64718fc3-ea99-4107-932e-f2b95fe6bec6",
+   "fitxer": "documents/CS-2020-e1c6f1.md",
+   "pagines": 13,
+   "paraules": 3156,
+   "sha256": "02b8527794038b79",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/10407725"
+  },
+  {
+   "id": "CS-2020-f930d5",
+   "titol": "Subvencions per a les activitats econòmiques amb motiu de la COVID-19 — Bases — Text en català (TA 0)",
+   "data": "2020-07-14",
+   "url": "http://www.santfeliudepallerols.cat/media/sites/218/bases-subv-covid.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.santfeliudepallerols.cat/media/sites/218/bases-subv-covid.pdf (http://www.santfeliudepallerols.cat/media/sites/218/bases-subv-covid.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2020-33d24b",
+   "titol": "Subvencions per a les activitats econòmiques amb motiu de la COVID-19 — Aprovació inicial (BOPG 133)",
+   "data": "2020-07-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/133/202013304625.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/133/202013304625.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/133/202013304625.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

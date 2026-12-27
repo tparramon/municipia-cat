@@ -21,6 +21,6 @@ Responsable de comuniciació i premsa.
 
 Telèfon: 972547069.
 
-e-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2c49425f4942554d414942586c4d5a4542554342495848495c59454b5a494258435f024f4d58)
+e-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0f6a617c6a61766e626a617b4f6e7966617660616a7b6b6a7f7a6668796a617b607c216c6e7b)
 
 Vols rebre cada matí al teu mail el recull de notícies publicades a la web municipal referents a Avinyonet de Puigventós? [Subscriute aquí](http://www.avinyonetdepuigventos.cat/index.php/ajuntament/informacio/subscripcio-a-les-noticies2).

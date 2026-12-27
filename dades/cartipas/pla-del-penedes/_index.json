@@ -4,7 +4,7 @@
   "nom": "Pla del Penedès",
   "comarca": "Alt Penedès",
   "provincia": "Barcelona",
-  "web": "http://www.elpladelpenedes.cat",
+  "web": "https://www.elpladelpenedes.cat",
   "slug_portal": "elpladelpenedes"
  },
  "font": {
@@ -14,18 +14,39 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/elpladelpenedes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 15,
-  "amb_text": 15,
+  "total": 16,
+  "amb_text": 16,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 29,
-  "ocr": 0
+  "pagines": 30,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "CT-2026-a32bd3",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Tinències d'alcaldia i règim de dedicació (BOPB 0)",
+   "data": "2026-12-14",
+   "url": "http://bop.diba.cat/anunci/4025396",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4025396",
+   "fitxer": "documents/CT-2026-a32bd3.md",
+   "pagines": 1,
+   "paraules": 302,
+   "sha256": "bef205c316716062",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15830025"
+  },
   {
    "id": "CT-2026-92978c",
    "titol": "Cartipàs municipal per al mandat 2023-2027",
