@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "17209"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/vall-llobrega/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
-data: "2026-12-13"
+data: "2026-12-23"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 152
+paraules: 412
 extraccio: "html"
 motor: "6"
 ---
@@ -30,3 +30,7 @@ Per més informació :
 -
 
 [ICGC Institut Cartogràfic i Geològic de Catalunya](http://www.icc.cat/vissir3/)
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Plaça de l'Ajuntament, s/n | Vall-llobrega | 972-315464 | 972-318410 | P1722300I | Baix Empordà | 8101080001 | Girona | 8001760009 | N | 2025 | 891 | 2 | 543 |  | Municipis | 17253 |  | N | BM | 49 | H | Vall-llobrega | ajuntament@vall-llobrega.cat | ajuntament@vall-llobrega.cat | [enllaç](http://www.vall-llobrega.cat) | La Bisbal d'Empordà | La Bisbal d'Empordà | vall-llobreguencs | Vall-llobrega | Girona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=1720950006) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=510533.4242&lat=4636520.1293) | [enllaç](https://goo.gl/maps/T9umwQqBeNmwSK4S6) |  | Benvolgut Alcalde President | 2018-01-24 | Ajuntament de Vall-llobrega | Ajuntament de Vall-llobrega | L01172095 |

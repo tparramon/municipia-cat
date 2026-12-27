@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 150,
-  "amb_text": 74,
+  "total": 152,
+  "amb_text": 76,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 76,
   "errors": 0,
-  "pagines": 3086,
+  "pagines": 3120,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-27499f",
@@ -2875,6 +2875,44 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2011-aeded0",
+   "titol": "Acta del Ple ordinària del 3 de febrer de 2011",
+   "data": "2011-02-03",
+   "url": "https://media.seu-e.cat/acteca/2507290004/2011/8e77111a-ec2b-4113-9a2b-b30a5f8224d3/03022011%20acta%20ple.docx",
+   "pdf": "https://media.seu-e.cat/acteca/2507290004/2011/8e77111a-ec2b-4113-9a2b-b30a5f8224d3/03022011%20acta%20ple.docx",
+   "fitxer": "documents/AP-2011-aeded0.md",
+   "pagines": null,
+   "paraules": 14610,
+   "sha256": "580e00be0afe749c",
+   "extraccio": "docx",
+   "estat": "extret",
+   "error": null,
+   "format": "docx",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-ac7143",
+   "titol": "Acta del Ple ordinària del 5 de octubre de 2010",
+   "data": "2010-10-05",
+   "url": "https://media.seu-e.cat/acteca/2507290004/2010/c2595643-728a-48b1-9fdd-b7df9b202c4d/Tramesa%20actes%20i%20acords.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2507290004/2010/c2595643-728a-48b1-9fdd-b7df9b202c4d/Tramesa%20actes%20i%20acords.pdf",
+   "fitxer": "documents/AP-2010-ac7143.md",
+   "pagines": 34,
+   "paraules": 12944,
+   "sha256": "092929ffc9443239",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 34,
    "motor": "3",
    "fitxa": null
   }

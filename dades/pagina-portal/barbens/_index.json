@@ -4,14 +4,14 @@
   "nom": "Barbens",
   "comarca": "Pla d'Urgell",
   "provincia": "Lleida",
-  "web": "http://barbens.ddl.net",
+  "web": "https://www.barbens.cat",
   "slug_portal": "barbens"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 143,
@@ -2192,25 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--c37602",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
-   "ine": "25041",
-   "titol": "Projecte bàsic i d'execució per a la construcció d'una pista esportiva a la zona de les Escoles",
-   "url": "https://seu-e.cat/documents/2807370/0/Projecte+b%C3%A0sic+i+d%27execuci%C3%B3+per+a+la+construcci%C3%B3+d%27una+pista+esportiva+a+la+zona+de+les+Escoles/65a72d91-2d75-4019-90ad-11a85242e811",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2807370/0/Projecte+b%C3%A0sic+i+d%27execuci%C3%B3+per+a+la+construcci%C3%B3+d%27una+pista+esportiva+a+la+zona+de+les+Escoles/65a72d91-2d75-4019-90ad-11a85242e811",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
-   "paraules": 132241,
-   "pagines": 205,
-   "extraccio": "mixt",
-   "sha256": "388544f7ddce930375ed59176eae1ed69badd1d4e42777d051afbf8582e9e56e",
-   "format": "pdf",
-   "avisos": "6 de 205 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--c37602.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0b5784",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -2229,33 +2210,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0b5784.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0e377f",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--c37602",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
    "ine": "25041",
-   "titol": "Ordenança fiscal núm. 8 Taxa de cementiri municipal",
-   "url": "https://seu-e.cat/documents/2807370/11218630/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/cbb510ec-cadd-494b-9a5a-ceb9e2256b8d",
+   "titol": "Projecte bàsic i d'execució per a la construcció d'una pista esportiva a la zona de les Escoles",
+   "url": "https://seu-e.cat/documents/2807370/0/Projecte+b%C3%A0sic+i+d%27execuci%C3%B3+per+a+la+construcci%C3%B3+d%27una+pista+esportiva+a+la+zona+de+les+Escoles/65a72d91-2d75-4019-90ad-11a85242e811",
    "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2807370/11218630/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/cbb510ec-cadd-494b-9a5a-ceb9e2256b8d",
-   "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "resum",
-    "numeros": {
-     "TX-CEMENTIRI": [
-      "8"
-     ]
-    },
-    "detall": "Ordenança fiscal núm. 8 Taxa de cementiri municipal"
-   }
+   "pdf": "https://seu-e.cat/documents/2807370/0/Projecte+b%C3%A0sic+i+d%27execuci%C3%B3+per+a+la+construcci%C3%B3+d%27una+pista+esportiva+a+la+zona+de+les+Escoles/65a72d91-2d75-4019-90ad-11a85242e811",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
+   "paraules": 132241,
+   "pagines": 205,
+   "extraccio": "mixt",
+   "sha256": "388544f7ddce930375ed59176eae1ed69badd1d4e42777d051afbf8582e9e56e",
+   "format": "pdf",
+   "avisos": "6 de 205 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--c37602.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf55e7",
@@ -2342,6 +2313,35 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2807370/0/Cartip%C3%A0s+municipal/6d344cdd-addb-488b-8531-235cca326352"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0e377f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "Ordenança fiscal núm. 8 Taxa de cementiri municipal",
+   "url": "https://seu-e.cat/documents/2807370/11218630/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/cbb510ec-cadd-494b-9a5a-ceb9e2256b8d",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2807370/11218630/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/cbb510ec-cadd-494b-9a5a-ceb9e2256b8d",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 8 Taxa de cementiri municipal"
+   }
   }
  ],
  "pendents": 2

@@ -17,4 +17,4 @@ motor: "6"
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Llar d'Infants municipal | Ajuntament |  |  |  |  |  |  | Contacte: |  |
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0d6f3a3d3d353f3d3c4d7579686e236e6c79)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f89acfc8c8c0cac8c9b8808c9d9bd69b998c)

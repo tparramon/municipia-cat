@@ -4,7 +4,7 @@
   "nom": "Sudanell",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.sudanell.cat",
+  "web": "https://www.sudanell.cat",
   "slug_portal": "sudanell"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/sudanell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 52,
   "amb_text": 51,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 256,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-c2134a",
@@ -255,8 +257,27 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7371308"
   },
   {
-   "id": "OR-2023-c4a16d",
-   "titol": "Pla de mesures antifrau — Aprovació definitiva — Inclou 7 annexos (TA 0)",
+   "id": "OR-2023-9d19a9",
+   "titol": "Pla de mesures antifrau — Aprovació definitiva (BOPL 39)",
+   "data": "2023-02-24",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_39_1543",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_39_1543",
+   "fitxer": "documents/OR-2023-9d19a9.md",
+   "pagines": 1,
+   "paraules": 189,
+   "sha256": "64cc63889ab16cdb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14976927"
+  },
+  {
+   "id": "OR-2023-2fc25f",
+   "titol": "Pla de mesures antifrau",
    "data": "2023-02-24",
    "url": "https://sudanell.eadministracio.cat/info.1?x=xYWFCpR8HADgg99ryTGcP*8U9fx2Z87wSliBdhxbVO6HohvTwuC4X54au9ojoCXaTtsdS3Q8quiig8JzdvssguInAbarM38IzVy5*FW4zKbiUUG4TutnOlqHbDtIgETa",
    "pdf": null,
@@ -272,25 +293,6 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
-  },
-  {
-   "id": "OR-2023-927044",
-   "titol": "Pla de mesures antifrau",
-   "data": "2023-02-24",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_39_1543",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_39_1543",
-   "fitxer": "documents/OR-2023-927044.md",
-   "pagines": 1,
-   "paraules": 189,
-   "sha256": "64cc63889ab16cdb",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14976927"
   },
   {
    "id": "OR-2022-e57970",

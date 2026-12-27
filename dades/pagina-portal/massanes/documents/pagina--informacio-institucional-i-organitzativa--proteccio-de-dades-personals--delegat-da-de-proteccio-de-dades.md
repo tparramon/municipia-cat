@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/massanes/govern-obert-i-transparencia/informacio-
 data: "2024-02-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 109
+paraules: 192
 extraccio: "html"
 motor: "6"
 ---
@@ -24,3 +24,7 @@ Adreça postal: Pujada de Sant Martí, núm. 4-5, 17004 Girona
 Observacions: El Delegat de Protecció de Dades (DPD) és la persona que supervisa el compliment de la política de protecció de dades de l’Ajuntament de Massanes, vetllant perquè es tractin adequadament les dades personals i es protegeixin els drets de les persones. Entre les seves funcions figura la d’atendre qualsevol dubte, suggeriment, queixa o reclamació de les persones de qui es tracten dades.
 
 La persona designada com a delegada de protecció de dades de l'Ajuntament de Massanes és la Sra. Esther Guilana Sureda.
+
+| DPD | EMAIL_CONTACTE | TELEFON_CONTACTE | ADRECA_POSTAL | FUNCIONS |
+| --- | --- | --- | --- | --- |
+| Govern Obert (Diputació de Girona) | protecciodedades@ddgi.cat | 972 185 205 | Pujada de Sant Martí, 4-5, 17004 Girona | El DPD assessora i supervisa el compliment del RGPD, dona suport en les avaluacions d’impacte, actua com a punt de contacte amb l’APDCAT/AEPD, col·labora en la gestió de bretxes de seguretat i impulsa la formació i conscienciació del personal. |

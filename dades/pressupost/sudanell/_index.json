@@ -4,7 +4,7 @@
   "nom": "Sudanell",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.sudanell.cat",
+  "web": "https://www.sudanell.cat",
   "slug_portal": "sudanell"
  },
  "font": {
@@ -14,18 +14,39 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/sudanell/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 168,
-  "amb_text": 168,
+  "total": 169,
+  "amb_text": 169,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 227,
-  "ocr": 0
+  "pagines": 228,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "PR-2026-57df5f",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 3/26 (BOPL 243)",
+   "data": "2026-12-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/243/2026243010808.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/243/2026243010808.pdf",
+   "fitxer": "documents/PR-2026-57df5f.md",
+   "pagines": 1,
+   "paraules": 193,
+   "sha256": "ae3e565c300efbbf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20712009"
+  },
   {
    "id": "PR-2026-50ba78",
    "titol": "Pressupost i plantilla per a l'any 2026",

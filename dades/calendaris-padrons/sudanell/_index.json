@@ -4,7 +4,7 @@
   "nom": "Sudanell",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.sudanell.cat",
+  "web": "https://www.sudanell.cat",
   "slug_portal": "sudanell"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/sudanell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 208,
   "amb_text": 207,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 527,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-311a1b",
@@ -3352,10 +3354,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/250126"
   },
   {
-   "id": "CF-2007-cf8258",
+   "id": "CF-2007-73f91f",
    "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic (BOPL 132)",
    "data": "2007-09-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070915/BOPL_20070915_052_053.pdf&83e381b55af228be1dacbc2ec0902bfaa720a98de786b9ca9cb3cfb88083ed00",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070915/BOPL_20070915_052_053.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -3363,7 +3365,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070915/BOPL_20070915_052_053.pdf&83e381b55af228be1dacbc2ec0902bfaa720a98de786b9ca9cb3cfb88083ed00 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070915/BOPL_20070915_052_053.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070915/BOPL_20070915_052_053.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

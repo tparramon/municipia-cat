@@ -6,14 +6,17 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17166"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/santjordidesvalls/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
-data: "2026-11-20"
+data: "2026-12-23"
 pagines: 1
-paraules: 891
+paraules: 921
 extraccio: "html"
 motor: "6"
 ---
 | Data acord | Tipus | Enllaç acta | Codi acta |
 | --- | --- | --- | --- |
+| 09-12-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/3859387/20835362/Acta+JGL+09122026/a5aa0199-8f31-4dce-913c-959d1e81e26b) | JGL2026000021 |
+| 19-11-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/3859387/20835362/Acta+JGL+19112026/8dd44dc5-2de2-455d-9b64-30bb18bae37c) | JGL2026000020 |
+| 05-11-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/3859387/20835362/Acta+JGL+05112026/1264efab-efdb-40a7-a499-cc34521f1c4f) | JGL2026000019 |
 | 15-10-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/3859387/20835362/Acta+JGL+15102026/9e0a94d7-5c1e-440e-ad26-c219e6ad1db1) | JGL2026000018 |
 | 01-10-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/3859387/20835362/Acta+JGL+01102026/28f629a4-e274-4300-a0c7-c6463a338c94) | JGL2026000017 |
 | 17-09-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/3859387/20835362/Acta+JGL+17092026/a66e2d88-30dc-4d4f-a116-71a4ab24af1f) | JGL2026000016 |
