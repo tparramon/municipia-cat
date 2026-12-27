@@ -6,24 +6,32 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08166"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/lapobladelillet/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
-data: "2026-11-06"
+data: "2026-12-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 847
+paraules: 843
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els documents publicats per aquest ens han sigut degudament anonimitzats per la seva publicació al portal de transparència.
 
 Actes Junta Govern Local 2026
 
-- [ACTA DE JUNTA DE GOVERN 2026-0018 [Acta JGL 01-10-2026]](https://transparencia.bergueda.cat/la pobla de lillet/JGL/2026/ACTA DE JUNTA DE GOVERN 2026-0018 [Acta JGL 01-10-26].pdf)
+- [ACTA DE JUNTA DE GOVERN 2026-0018 [Acta JGL 03-12-2026]](https://seu-e.cat/documents/4388303/22280704/ACTA+DE+JUNTA+DE+GOVERN+2026-0022+%5BActa+JGL+3-12-26%5D.pdf/7b7ac1e1-c8e3-4cb5-a41b-dc9ed447618d)
 
-- [ACTA DE JUNTA DE GOVERN 2026-0017 [Acta JGL 17-09-2026]](https://transparencia.bergueda.cat/la pobla de lillet/JGL/2026/ACTA DE JUNTA DE GOVERN 2026-0017 [Acta JGL 17-09-26].pdf)
+- [ACTA DE JUNTA DE GOVERN 2026-0018 [Acta JGL 19-11-2026]](https://seu-e.cat/documents/4388303/22280704/ACTA+DE+JUNTA+DE+GOVERN+2026-0021+%5BActa+JGL+19-11-26%5D.pdf/adef0850-56ce-425f-a576-5f622141aa3b)
 
-- [ACTA DE JUNTA DE GOVERN 2026-0016 [Acta JGL 03-09-2026]](https://transparencia.bergueda.cat/la pobla de lillet/JGL/2026/ACTA DE JUNTA DE GOVERN 2026-0016 [Acta JGL 03-09-26].pdf)
+- [ACTA DE JUNTA DE GOVERN 2026-0018 [Acta JGL 05-11-2026]](https://seu-e.cat/documents/4388303/22280704/ACTA+DE+JUNTA+DE+GOVERN+2026-0020+%5BActa+JGL+05-11-26%5D.pdf/cac4bc58-4938-48f0-a089-4c8f1daee5d5)
 
-- [ACTA DE JUNTA DE GOVERN 2026-0015 [Acta JGL 19-08-2026]](https://transparencia.bergueda.cat/la pobla de lillet/JGL/2026/ACTA DE JUNTA DE GOVERN 2026-0015 [Acta JGL 19-08-26].pdf)
+- [ACTA DE JUNTA DE GOVERN 2026-0018 [Acta JGL 22-10-2026]](https://seu-e.cat/documents/4388303/22280704/ACTA+DE+JUNTA+DE+GOVERN+2026-0019+%5BActa+JGL+22-10-26%5D.pdf/f0c5c806-1228-476e-b3a4-743fc634e070)
+
+- [ACTA DE JUNTA DE GOVERN 2026-0018 [Acta JGL 01-10-2026]](https://seu-e.cat/documents/4388303/22280704/ACTA+DE+JUNTA+DE+GOVERN+2026-0018+%5BActa+JGL+01-10-26%5D.pdf/93c46e67-974a-415a-88c8-900f0158896d)
+
+- [ACTA DE JUNTA DE GOVERN 2026-0017 [Acta JGL 17-09-2026]](https://seu-e.cat/documents/4388303/22280704/ACTA+DE+JUNTA+DE+GOVERN+2026-0017+%5BActa+JGL+17-09-26%5D.pdf/c29e3842-ae32-4652-a045-7cd50dc20eec)
+
+- [ACTA DE JUNTA DE GOVERN 2026-0016 [Acta JGL 03-09-2026]](https://seu-e.cat/documents/4388303/22280704/ACTA+DE+JUNTA+DE+GOVERN+2026-0016+%5BActa+JGL+03-09-26%5D.pdf/3aa295b3-db05-4b44-87ca-5dc01a9b24d6)
+
+- [ACTA DE JUNTA DE GOVERN 2026-0015 [Acta JGL 19-08-2026]](https://seu-e.cat/documents/4388303/22280704/ACTA+DE+JUNTA+DE+GOVERN+2026-0015+%5BActa+JGL+19-08-26%5D.pdf/c557ccf7-1d15-4b95-b1db-21be2d1ddb31)
 
 - [ACTA DE JUNTA DE GOVERN 2026-0014 [Acta JGL 16-07-2026]](https://transparencia.bergueda.cat/la pobla de lillet/JGL/2026/ACTA DE JUNTA DE GOVERN 2026-0014 [Acta JGL 16-07-26].pdf)
 

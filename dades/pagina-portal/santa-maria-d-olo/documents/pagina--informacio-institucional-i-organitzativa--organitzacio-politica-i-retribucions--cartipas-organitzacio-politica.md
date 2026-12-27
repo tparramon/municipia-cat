@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08258"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/santamariadolo/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-14"
+data: "2026-12-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 421
+paraules: 481
 extraccio: "html"
 motor: "6"
 ---
@@ -34,3 +34,9 @@ Segons els articles 23.3 de la LRBRL i 55 del TRLMC, els tinents d'alcalde són 
 L'única missió d’aquests òrgans és substituir l’alcalde o l'alcaldessa, d'acord amb l'ordre de prelació establert en el seu nomenament, en els supòsits de vacant, absència, malaltia o qualsevol altra impossibilitat en la totalitat de les seves funcions, que exerciran en qualitat d'alcaldes accidentals, amb independència de les que puguin exercir en la seva eventual condició de regidors delegats.
 
 (Gencat-Formació Oberta)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2025-10-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15874664) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2019-07-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9006975) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2018-02-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6120465) | False |

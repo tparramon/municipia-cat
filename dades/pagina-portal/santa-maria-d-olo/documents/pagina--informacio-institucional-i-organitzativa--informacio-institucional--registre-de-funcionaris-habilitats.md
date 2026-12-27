@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/regis
 municipi: "08258"
 titol: "Registre de funcionaris habilitats"
 url: "https://seu-e.cat/ca/web/santamariadolo/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats"
-data: "2026-12-15"
+data: "2026-12-24"
 font_ens: "https://www.aoc.cat/"
 pagines: 1
-paraules: 220
+paraules: 254
 extraccio: "html"
 motor: "6"
 ---
@@ -30,3 +30,7 @@ Articles 12, apartats 2 i 3, i 27.1 de la Llei 39/2015 d’1 d’octubre, del pr
 Dictamen 46/2020 de l'APDCAT:
 
 "La publicació del nom i cognoms dels funcionaris/àries habilitats per a la identificació i autenticació de les persones i l’expedició de còpies autèntiques en l’àmbit de l’Ajuntament podria trobar empara en l’article 6.1.c) de l’RGPD en atenció a les previsions de la LPAC en matèria d’assistència en l’ús de mitjans electrònics als interessats, i a les previsions de publicitat activa de l’LTAIPBG." Font: Gencat.
+
+| NOM | DATA_ALTA | DATA_BAIXA | ASSISTIR_INTERESSATS | EXPEDIR_COPIES_AUTENTIQUES |
+| --- | --- | --- | --- | --- |
+| ÀNGEL GINESTA MOLIST | 2026-07-13T00:00:00 |  | SÍ | SÍ |

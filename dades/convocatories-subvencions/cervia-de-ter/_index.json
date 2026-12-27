@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "17050",
+  "nom": "Cervià de Ter",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "http://www.cerviadeter.cat",
+  "slug_portal": "cerviadeter"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/cerviadeter/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2020-01a83b",
+   "titol": "Ajuts a famílies i autònoms del municipi com a conseqüència de la situació generada per la COVID-19",
+   "data": "2020-06-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/113/202011303613.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/113/202011303613.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/113/202011303613.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2020-81950f",
+   "titol": "Ajuts a famílies amb infants que assisteixen al Casal d'Estiu 2020",
+   "data": "2020-06-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/113/202011303614.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/113/202011303614.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/113/202011303614.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}
