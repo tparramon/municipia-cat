@@ -14,15 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/armentera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 139,
-  "amb_text": 65,
+  "total": 129,
+  "amb_text": 63,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 73,
-  "pagines": 298,
+  "errors": 65,
+  "pagines": 242,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-eca15f",
@@ -59,12 +60,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/41/20264101384.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/41/20264101384.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/41/20264101384.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/41/20264101384.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-1ed116",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-59a84a",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-8ca520",
@@ -116,12 +120,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/235/2024235010538.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/235/2024235010538.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/235/2024235010538.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/235/2024235010538.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-91a173",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-328a9d",
@@ -154,12 +160,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404037.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404037.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404037.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404037.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-cd1d05",
@@ -173,12 +180,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404032.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404032.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404032.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404032.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-22f88a",
@@ -192,12 +200,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404038.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404038.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404038.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/94/20249404038.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-5f5b78",
@@ -211,12 +220,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/53/20245301929.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/53/20245301929.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/53/20245301929.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/53/20245301929.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-092517",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17049015"
+   "fitxa": "https://cido.diba.cat/normativa_local/17049015",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-66d185",
@@ -249,12 +260,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/53/20245301932.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/53/20245301932.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/53/20245301932.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/53/20245301932.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-33a5ce",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/364284"
+   "fitxa": "https://cido.diba.cat/normativa_local/364284",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-ff3323",
@@ -287,12 +300,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245201905.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245201905.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245201905.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245201905.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-874bbc",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17048885"
+   "fitxa": "https://cido.diba.cat/normativa_local/17048885",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-904618",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17049015"
+   "fitxa": "https://cido.diba.cat/normativa_local/17049015",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-6a3a49",
@@ -349,7 +365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/364284"
+   "fitxa": "https://cido.diba.cat/normativa_local/364284",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-8e5cf7",
@@ -368,7 +385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15684785"
+   "fitxa": "https://cido.diba.cat/normativa_local/15684785",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-731b3d",
@@ -382,12 +400,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/208/202320808861.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/208/202320808861.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/208/202320808861.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/208/202320808861.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-ad0e5b",
@@ -406,7 +425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15143308"
+   "fitxa": "https://cido.diba.cat/normativa_local/15143308",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-4f81e6",
@@ -420,12 +440,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/150/202315006504.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/150/202315006504.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/150/202315006504.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/150/202315006504.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-56ff3e",
@@ -444,7 +465,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-800a5a",
@@ -458,12 +480,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/123/202312305191.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/123/202312305191.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/123/202312305191.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/123/202312305191.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-1e523c",
@@ -477,12 +500,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/118/202311805058.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/118/202311805058.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/118/202311805058.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/118/202311805058.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-5ea8c1",
@@ -501,7 +525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15684785"
+   "fitxa": "https://cido.diba.cat/normativa_local/15684785",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-f3eefd",
@@ -515,12 +540,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/67/20236702528.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/67/20236702528.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/67/20236702528.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/67/20236702528.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-42d448",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15143308"
+   "fitxa": "https://cido.diba.cat/normativa_local/15143308",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-66e8ef",
@@ -558,7 +585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14216014"
+   "fitxa": "https://cido.diba.cat/normativa_local/14216014",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-fa89fe",
@@ -572,12 +600,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/47/20234701673.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/47/20234701673.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/47/20234701673.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/47/20234701673.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-10bb67",
@@ -596,7 +625,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-d5395e",
@@ -610,12 +640,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/18/2023180420.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/18/2023180420.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/18/2023180420.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/18/2023180420.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-8c1a47",
@@ -634,7 +665,8 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-06c030",
@@ -648,12 +680,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/226/2022226010308.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/226/2022226010308.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/226/2022226010308.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/226/2022226010308.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-962061",
@@ -672,7 +705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14216014"
+   "fitxa": "https://cido.diba.cat/normativa_local/14216014",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-d26981",
@@ -686,12 +720,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/212/202221209549.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/212/202221209549.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/212/202221209549.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/212/202221209549.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-39fe29",
@@ -710,7 +745,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-d55bb7",
@@ -724,12 +760,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230576.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230576.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230576.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230576.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-4564f4",
@@ -743,12 +780,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/193/202119308290.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/193/202119308290.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/193/202119308290.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/193/202119308290.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-1c7cdc",
@@ -762,12 +800,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/177/202117707747.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/177/202117707747.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/177/202117707747.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/177/202117707747.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-465ea3",
@@ -781,12 +820,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/176/202117607721.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/176/202117607721.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/176/202117607721.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/176/202117607721.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-819b44",
@@ -805,7 +845,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-804d75",
@@ -824,7 +865,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-bb8344",
@@ -843,7 +885,8 @@
    "finestra": null,
    "pagines_text": 75,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6523709"
+   "fitxa": "https://cido.diba.cat/normativa_local/6523709",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-aa934f",
@@ -857,12 +900,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/109/202110904868.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/109/202110904868.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/109/202110904868.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/109/202110904868.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-17d443",
@@ -881,7 +925,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-a8f632",
@@ -895,12 +940,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/77/20217703144.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/77/20217703144.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/77/20217703144.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/77/20217703144.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-8efab0",
@@ -914,12 +960,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/33/20213301117.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/33/20213301117.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/33/20213301117.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/33/20213301117.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-2634bd",
@@ -938,7 +985,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-7919a9",
@@ -957,7 +1005,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11307959"
+   "fitxa": "https://cido.diba.cat/normativa_local/11307959",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-d6cbdc",
@@ -976,7 +1025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11306913"
+   "fitxa": "https://cido.diba.cat/normativa_local/11306913",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-a9de61",
@@ -995,7 +1045,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-3cc8ea",
@@ -1014,7 +1065,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-d22afd",
@@ -1033,7 +1085,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-478b7b",
@@ -1052,7 +1105,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10051625"
+   "fitxa": "https://cido.diba.cat/normativa_local/10051625",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-8f3e73",
@@ -1071,7 +1125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/364284"
+   "fitxa": "https://cido.diba.cat/normativa_local/364284",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-849c22",
@@ -1085,12 +1140,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/23/2020230592.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/23/2020230592.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/23/2020230592.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/23/2020230592.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-bdd289",
@@ -1104,12 +1160,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/248/2019248010369.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/248/2019248010369.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/248/2019248010369.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/248/2019248010369.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-7fff03",
@@ -1123,12 +1180,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/162/201916206781.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/162/201916206781.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/162/201916206781.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/162/201916206781.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-67c4a4",
@@ -1142,12 +1200,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/134/201913405412.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/134/201913405412.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/134/201913405412.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/134/201913405412.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-d09bb3",
@@ -1166,7 +1225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/364284"
+   "fitxa": "https://cido.diba.cat/normativa_local/364284",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-76f150",
@@ -1185,7 +1245,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-3ae28d",
@@ -1204,7 +1265,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-e6dbe7",
@@ -1218,12 +1280,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/22/2019220534.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/22/2019220534.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/22/2019220534.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/22/2019220534.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-590786",
@@ -1237,12 +1300,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/246/2018246010869.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/246/2018246010869.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/246/2018246010869.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/246/2018246010869.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-cd6744",
@@ -1256,12 +1320,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/130/201813006013.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/130/201813006013.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/130/201813006013.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/130/201813006013.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-c82e29",
@@ -1280,7 +1345,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-98d799",
@@ -1299,7 +1365,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-1a9489",
@@ -1313,12 +1380,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/162/201716207218.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/162/201716207218.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/162/201716207218.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/162/201716207218.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-511729",
@@ -1337,7 +1405,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7124151"
+   "fitxa": "https://cido.diba.cat/normativa_local/7124151",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-1024be",
@@ -1351,12 +1420,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/121/201712105295.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/121/201712105295.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/121/201712105295.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/121/201712105295.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-72867f",
@@ -1375,7 +1445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6523709"
+   "fitxa": "https://cido.diba.cat/normativa_local/6523709",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-0e9ebd",
@@ -1389,12 +1460,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/202/201620208702.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/202/201620208702.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/202/201620208702.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/202/201620208702.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-82dc63",
@@ -1413,7 +1485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6523709"
+   "fitxa": "https://cido.diba.cat/normativa_local/6523709",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-57b69d",
@@ -1427,12 +1500,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/155/201615507027.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/155/201615507027.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/155/201615507027.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/155/201615507027.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-76b575",
@@ -1451,7 +1525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/331890"
+   "fitxa": "https://cido.diba.cat/normativa_local/331890",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-c4309f",
@@ -1470,7 +1545,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/364284"
+   "fitxa": "https://cido.diba.cat/normativa_local/364284",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-12c9b4",
@@ -1489,7 +1565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/305325"
+   "fitxa": "https://cido.diba.cat/normativa_local/305325",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-88d9de",
@@ -1508,7 +1585,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-b68474",
@@ -1527,7 +1605,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-3e709f",
@@ -1546,7 +1625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-7e00b0",
@@ -1565,7 +1645,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-376cde",
@@ -1584,7 +1665,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/364284"
+   "fitxa": "https://cido.diba.cat/normativa_local/364284",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-e5a0eb",
@@ -1603,7 +1685,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-41d98a",
@@ -1622,7 +1705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/331890"
+   "fitxa": "https://cido.diba.cat/normativa_local/331890",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-5b0ba6",
@@ -1641,7 +1725,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-5cf6a5",
@@ -1660,7 +1745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/305325"
+   "fitxa": "https://cido.diba.cat/normativa_local/305325",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-ac32e1",
@@ -1679,7 +1765,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-516ec2",
@@ -1698,7 +1785,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1492997"
+   "fitxa": "https://cido.diba.cat/normativa_local/1492997",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-189272",
@@ -1717,7 +1805,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-0efd49",
@@ -1736,7 +1825,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1492997"
+   "fitxa": "https://cido.diba.cat/normativa_local/1492997",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-08f5d3",
@@ -1755,7 +1845,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/401713"
+   "fitxa": "https://cido.diba.cat/normativa_local/401713",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-5e6fd6",
@@ -1774,7 +1865,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/165724"
+   "fitxa": "https://cido.diba.cat/normativa_local/165724",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-bb354f",
@@ -1793,26 +1885,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "OR-2012-c3abc5",
-   "titol": "Reglament del servei d'abastament d'aigua — Aprovació definitiva (BOPG 100)",
-   "data": "2012-05-24",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/05/20120524/BOPG_20120524_066_073.pdf&1b891dca6d03b1eba5b642fbd6515bd88178bf751160431b69b1cc3891945b85",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/05/20120524/BOPG_20120524_066_073.pdf&1b891dca6d03b1eba5b642fbd6515bd88178bf751160431b69b1cc3891945b85 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/05/20120524/BOPG_20120524_066_073.pdf&1b891dca6",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-a29797",
@@ -1831,26 +1905,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "OR-2012-da4209",
-   "titol": "Ordenança reguladora del soroll i les vibracions i Mapa de capacitat acústica — Aprovació definitiva (BOPG 85)",
-   "data": "2012-05-03",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/05/20120503/BOPG_20120503_024_034.pdf&9b82c5e3985a2f99c0d2c266cb28873571ffb7ce8831928d0a2ec1d67d2484fe",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/05/20120503/BOPG_20120503_024_034.pdf&9b82c5e3985a2f99c0d2c266cb28873571ffb7ce8831928d0a2ec1d67d2484fe (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/05/20120503/BOPG_20120503_024_034.pdf&9b82c5e39",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-42163f",
@@ -1869,7 +1925,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/401713"
+   "fitxa": "https://cido.diba.cat/normativa_local/401713",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-49b3ff",
@@ -1888,26 +1945,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "OR-2012-05eb5c",
-   "titol": "Reglament del servei d'abastament d'aigua — Aprovació inicial (BOPG 41)",
-   "data": "2012-02-28",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120228/BOPG_20120228_036_036.pdf&1b31e5ef15f89ff5f943ab1c327b060fc3e2f44e1c6a9165bc41aea1fbb539b0",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120228/BOPG_20120228_036_036.pdf&1b31e5ef15f89ff5f943ab1c327b060fc3e2f44e1c6a9165bc41aea1fbb539b0 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120228/BOPG_20120228_036_036.pdf&1b31e5ef1",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-308299",
@@ -1926,7 +1965,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/165724"
+   "fitxa": "https://cido.diba.cat/normativa_local/165724",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-1d04d9",
@@ -1945,26 +1985,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "OR-2012-5c1af7",
-   "titol": "Ordenança reguladora del soroll i les vibracions i Mapa de capacitat acústica — Aprovació inicial (BOPG 41)",
-   "data": "2012-02-28",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120228/BOPG_20120228_035_035.pdf&b880b456aa65222168d3935cb56616f13b7e3a6cb420fcf42dfd81694012ece9",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120228/BOPG_20120228_035_035.pdf&b880b456aa65222168d3935cb56616f13b7e3a6cb420fcf42dfd81694012ece9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120228/BOPG_20120228_035_035.pdf&b880b456a",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-c469ef",
@@ -1983,7 +2005,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/397202"
+   "fitxa": "https://cido.diba.cat/normativa_local/397202",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-142adf",
@@ -2002,45 +2025,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "OR-2012-d07266",
-   "titol": "Ordenança municipal de subjecció al règim de comunicació prèvia per a alguns supòsits sotmesos a llicència urbanística — Aprovació definitiva (BOPG 35)",
-   "data": "2012-02-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120220/BOPG_20120220_086_089.pdf&eaf39a6297ccd7487b4c7249236b7a40df4036534e88dc1a77f0a2075ae64185",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120220/BOPG_20120220_086_089.pdf&eaf39a6297ccd7487b4c7249236b7a40df4036534e88dc1a77f0a2075ae64185 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120220/BOPG_20120220_086_089.pdf&eaf39a629",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "OR-2012-41f379",
-   "titol": "Ordenança municipal de subjecció al règim de comunicació prèvia per a alguns supòsits sotmesos a llicència urbanística — Aprovació inicial (DOGC 6036)",
-   "data": "2012-01-02",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2012/01/20120102/11361066.pdf&5fc3e35c12fe7d66bb62f939f6a9602f7dfd534ae59ef9b65843d292cf9a26c3",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2012_01_20120102_11361066.pdf",
-   "fitxer": "documents/OR-2012-41f379.md",
-   "pagines": 1,
-   "paraules": 185,
-   "sha256": "3c63829e80eb43e3",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/397202"
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-856dcc",
@@ -2059,26 +2045,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "OR-2011-d1dc5b",
-   "titol": "Ordenança municipal de subjecció al règim de comunicació prèvia per a alguns supòsits sotmesos a llicència urbanística — Aprovació inicial (BOPG 249)",
-   "data": "2011-12-31",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/12/20111231/BOPG_20111231_103_103.pdf&fcf21b6ed1554d1f10c34efe4465b62004ae2e064a14ce79c8d41d999ea7c208",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2011_12_20111231_BOPG_20111231_103_103.pdf",
-   "fitxer": "documents/OR-2011-d1dc5b.md",
-   "pagines": 1,
-   "paraules": 154,
-   "sha256": "0703625553a47330",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/397202"
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-7394b1",
@@ -2097,26 +2065,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "OR-2011-b2299a",
-   "titol": "Reglament del règim intern del servei públic Llar d'Infants Pública Municipal Passet a Passet — Anunci de referència (DOGC 5790)",
-   "data": "2011-01-05",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/01/20110105/10363110.pdf&b2ab1eeb254d16d06b60916ba01aa07f9a21c93c011f6d7a37fc56465f33630d",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/01/20110105/10363110.pdf&b2ab1eeb254d16d06b60916ba01aa07f9a21c93c011f6d7a37fc56465f33630d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/01/20110105/10363110.pdf&b2ab1eeb254d16d06b60916ba01aa07f9a2",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-ef2b04",
@@ -2135,26 +2085,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "OR-2010-bb3e3e",
-   "titol": "Reglament del règim intern del servei públic Llar d'Infants Pública Municipal Passet a Passet — Aprovació definitiva (BOPG 240)",
-   "data": "2010-12-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/12/20101217/BOPG_20101217_011_025.pdf&369a81a5e83209b36fd54b6a5731cfea3347459542b5e1f141f009b5e35c0e58",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/12/20101217/BOPG_20101217_011_025.pdf&369a81a5e83209b36fd54b6a5731cfea3347459542b5e1f141f009b5e35c0e58 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/12/20101217/BOPG_20101217_011_025.pdf&369a81a5e",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-3df1f2",
@@ -2173,26 +2105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "OR-2010-566ee3",
-   "titol": "Reglament del règim intern del servei públic Llar d'Infants Pública Municipal Passet a Passet — Aprovació inicial (BOPG 186)",
-   "data": "2010-09-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/09/20100927/BOPG_20100927_092_092.pdf&04d9109537404a88ba4c9c9cf505b31e66550a9ebe379081e85b1e46e513f999",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/09/20100927/BOPG_20100927_092_092.pdf&04d9109537404a88ba4c9c9cf505b31e66550a9ebe379081e85b1e46e513f999 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/09/20100927/BOPG_20100927_092_092.pdf&04d910953",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-298c04",
@@ -2211,13 +2125,14 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2010-f2762e",
+   "id": "OR-2010-20aaa4",
    "titol": "Reglament del règim intern del servei públic Llar d'Infants Pública Municipal Passet a Passet — Aprovació inicial (DOGC 5717)",
    "data": "2010-09-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/09/20100917/10256085.pdf&129701b11f438157c382db315f664f2f7e0b6ea38692aac1545b834ccd8fcad0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/09/20100917/10256085.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2225,12 +2140,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/09/20100917/10256085.pdf&129701b11f438157c382db315f664f2f7e0b6ea38692aac1545b834ccd8fcad0 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/09/20100917/10256085.pdf&129701b11f438157c382db315f664f2f7e0",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/09/20100917/10256085.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/09/20100917/10256085.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-d0cd0c",
@@ -2249,7 +2165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/331890"
+   "fitxa": "https://cido.diba.cat/normativa_local/331890",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-d3c78e",
@@ -2268,7 +2185,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/331890"
+   "fitxa": "https://cido.diba.cat/normativa_local/331890",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-ca4a2e",
@@ -2287,7 +2205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/331890"
+   "fitxa": "https://cido.diba.cat/normativa_local/331890",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-6788ac",
@@ -2306,7 +2225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/331890"
+   "fitxa": "https://cido.diba.cat/normativa_local/331890",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-ca9ea5",
@@ -2325,7 +2245,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/305325"
+   "fitxa": "https://cido.diba.cat/normativa_local/305325",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-8b789d",
@@ -2344,7 +2265,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/305325"
+   "fitxa": "https://cido.diba.cat/normativa_local/305325",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-3f7dba",
@@ -2363,7 +2285,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/305325"
+   "fitxa": "https://cido.diba.cat/normativa_local/305325",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2007-67a316",
@@ -2382,7 +2305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/260179"
+   "fitxa": "https://cido.diba.cat/normativa_local/260179",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2006-b53cd0",
@@ -2401,7 +2325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/230618"
+   "fitxa": "https://cido.diba.cat/normativa_local/230618",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2006-adccdb",
@@ -2420,7 +2345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/212836"
+   "fitxa": "https://cido.diba.cat/normativa_local/212836",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2006-a2dcd1",
@@ -2439,7 +2365,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/212836"
+   "fitxa": "https://cido.diba.cat/normativa_local/212836",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2005-bce84b",
@@ -2458,7 +2385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/165724"
+   "fitxa": "https://cido.diba.cat/normativa_local/165724",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2005-377e4c",
@@ -2477,7 +2405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/69587"
+   "fitxa": "https://cido.diba.cat/normativa_local/69587",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2005-1e5641",
@@ -2496,7 +2425,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/69587"
+   "fitxa": "https://cido.diba.cat/normativa_local/69587",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2005-db77ec",
@@ -2510,12 +2440,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050330/DOGC_20050330_035_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050330/DOGC_20050330_035_035.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050330/DOGC_20050330_035_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050330/DOGC_20050330_035_035.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2005-ff7069",
@@ -2529,12 +2460,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050302/BOPG_20050302_039_039.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050302/BOPG_20050302_039_039.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050302/BOPG_20050302_039_039.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050302/BOPG_20050302_039_039.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2003-34e328",
@@ -2548,12 +2480,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/04/20030428/DOGC_20030428_102_102.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/04/20030428/DOGC_20030428_102_102.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/04/20030428/DOGC_20030428_102_102.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/04/20030428/DOGC_20030428_102_102.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2003-5b57b0",
@@ -2567,12 +2500,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030416/BOPG_20030416_030_030.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030416/BOPG_20030416_030_030.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030416/BOPG_20030416_030_030.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030416/BOPG_20030416_030_030.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2003-54ced1",
@@ -2586,12 +2520,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/02/20030227/DOGC_20030227_045_045.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/02/20030227/DOGC_20030227_045_045.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/02/20030227/DOGC_20030227_045_045.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/02/20030227/DOGC_20030227_045_045.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2003-2e7f9d",
@@ -2605,12 +2540,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/02/20030224/BOPG_20030224_047_047.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/02/20030224/BOPG_20030224_047_047.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/02/20030224/BOPG_20030224_047_047.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/02/20030224/BOPG_20030224_047_047.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2002-48e841",
@@ -2624,12 +2560,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/09/20020912/BOPG_20020912_033_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/09/20020912/BOPG_20020912_033_035.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/09/20020912/BOPG_20020912_033_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/09/20020912/BOPG_20020912_033_035.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2002-63ea98",
@@ -2643,12 +2580,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/07/20020719/BOPG_20020719_011_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/07/20020719/BOPG_20020719_011_011.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/07/20020719/BOPG_20020719_011_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/07/20020719/BOPG_20020719_011_011.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2000-c674f4",
@@ -2662,12 +2600,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2000/11/20001121/BOPG_20001121_012_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2000/11/20001121/BOPG_20001121_012_013.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2000/11/20001121/BOPG_20001121_012_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2000/11/20001121/BOPG_20001121_012_013.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

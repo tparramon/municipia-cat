@@ -1,0 +1,562 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--d8bb67"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08020"
+titol: "Informe Intervenció"
+url: "https://www.begues.cat/media/repository/intervencio/pressupost/2024/Pressupost_inicial/INFORME_INTERVENCIO_PRESSUPOST_2024.pdf"
+data: "2024"
+pdf: "https://www.begues.cat/media/repository/intervencio/pressupost/2024/Pressupost_inicial/INFORME_INTERVENCIO_PRESSUPOST_2024.pdf"
+pagines: 14
+paraules: 4682
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **INFORME  DE SECRETARIA-INTERVENCIÓ** 
+
+Exp.:1619-4125-2023 SERVEIS ECONÒMICS 
+
+## **ASSUMPTE: APROVACIÓ PRESSUPOST GENERAL EXERCICI 2024.** 
+
+El present informe s’emet de conformitat amb el que disposa l’article 4.1.b) 2º del Reial Decret 128/2018 de 16 de març pel que es regula el règim jurídic dels funcionaris de l’Administració Local amb habilitació de caràcter nacional,  en el desenvolupament de les funcions de control intern de la gestió econòmic financera i pressupostària atribuïda a la intervenció municipal. 
+
+## **<u>ANTECEDENTS</u>** 
+
+Vist que s’ha elaborat la proposta de pressupost inicial per a l’exercici 2024 per part l’Alcaldessa-Presidenta de la Corporació. 
+
+Vist l’informe econòmic financer elaborat en data 11 de desembre de 2023 en el que es justifiquen les bases utilitzades per l’avaluació d’ingressos i es justifica alhora, la inclusió de totes les obligacions de despesa contretes per la Corporació i que resulten d’obligat compliment en l’exercici 2024, acreditant doncs la suficiència pressupostària. 
+
+## **<u>NORMATIVA D’APLICACIÓ</u>** 
+
+Articles 112 al 116 de la Llei 7/1985 de 2 d’abril, reguladora de les Bases del Règim Local (LRBRL). 
+
+Articles 162 al 169 del Reial Decret 2/2004 del 5 de març, pel que s’aprova el Text Refós de la Llei Reguladora de les Hisendes Locals (TRLRHL). 
+
+Articles 12, 13, 18, 19 i 20 del Reial Decret 500/1990 de 20 d'abril, pel que es desenvolupa el capítol I títol VI de la Llei 39/1988, en material de pressupostos. 
+
+Ordre EHA/3565/2008, de 3 de desembre, per la que s’aprova l’Estructura dels Pressupostos de les Entitats Locals, i modificada per l’Ordre HAP/419/2014 de 14 de març. 
+
+
+1 
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació 6a3303d6d8dd4a7681ca0da1470e9977001 Url de validació** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Metadades Origen: Origen administració    Estat d'elaboració: Original** 
+
+_https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 2 -->
+
+Llei Orgànica 2/2012 de 27 d’abril, d’estabilitat pressupostària i sostenibilitat financera (en endavant LOEPSF). 
+
+Ordre HAP/1781/2013, de 20 de setembre. Per la que s’aprova d’Instrucció del model Normal de comptabilitat Local. 
+
+## **<u>INFORME</u>** 
+
+## **PRIMER.- CONTINGUT DE L’EXPEDIENT** 
+
+La documentació que figura a l’expedient del pressupost, en compliment del que disposa l’article 168.1 del TRLRHL i 18.1 del RD 500/90, és la següent: 
+
+- Memòria explicativa del seu contingut i principals modificacions que presenta en relació al vigent. 
+
+- Liquidació del Pressupost de l'exercici anterior i avanç de la del corrent, referida al menys a sis mesos. 
+
+- Annex de Personal de l'Entitat Local. 
+
+- Annex de les inversions que s'hagin de realitzar a l'exercici. 
+
+- Annex de beneficis fiscals en els tributs locals. 
+
+- Annex de convenis amb la Generalitat de Catalunya en matèria de despesa social. 
+
+- Informe econòmic financer. 
+
+## **SEGON.- ESTRUCTURA DEL PRESSUPOST** 
+
+El Pressupost s’adapta a la estructura pressupostaria recollida en l’Ordre HAP/419/2014, de 14 de març, per la que es modifica l’Ordre EHA/3565/2008, de 3 de desembre per la que s’aprova la Estructura dels Pressupostos de les Entitats Locals. 
+
+Així com a la ordre HAP/1781/2013, de 20 de setembre, per la que s’aprova la Instrucció de model normal de comptabilitat Local. 
+
+
+2 
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació 6a3303d6d8dd4a7681ca0da1470e9977001 Url de validació** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Metadades Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 3 -->
+
+## **TERCER.- ESTABILITAT PRESSUPOSTÀRIA** 
+
+El Pressupost General de l'Ajuntament de Begues per a l'exercici de 2024 té un import de : 
+
+## <u>Estat de Ingressos</u> 
+
+- Ordinaris............................11.375.099,76 € 
+
+- De capital .................................5.000,00 €<sup>1</sup> 
+
+- Financers .........................................0,00 € 
+
+- **Total ..............................11.380.099,76 €** 
+
+## <u>Estat de Despeses</u> 
+
+- Ordinaris............................10.614.280,70 € 
+
+- De capital..............................483.354,08 €<sup>2</sup> 
+
+- Financers ...............................282.464,98 € 
+
+- **Total ..............................11.380.099,76 €** 
+
+El pressupost presenta equilibri formal i equilibri material. També atén al principi d’estabilitat pressupostària previst a la Llei Orgànica 2/2012 de 27 d’abril, d’estabilitat pressupostària i sostenibilitat financera, que analitza aquesta magnitud en termes del Sistema Europeu de Comptes. 
+
+En aquest sentit, pel que fa al càlcul d’estabilitat, de la comparació entre els capítols I a VII d’ingressos, respecte als capítols I a VII de despeses en resulta una magnitud positiva de 793.942,98 € 
+
+|1. Ingressos dels capítols 1 a 7|11.380.099,76|
+|---|---|
+|2. Despeses dels capítols 1 a 7|11.097.634,78|
+|3. Ajustaments SEC 95|511.478,00|
+|**Capacitat (+)/Necessitat(-) de finançament (1-2+3)**|**793.942,98**|
+
+
+## Detall dels ajustaments: 
+
+- 1 L’origen d’aquest ingrés és la venta de la maquinària de fitness de la piscina municipal. 
+
+> 2 El contingut detallat es troba a l’annex d’inversions que consta a l’expedient. 
+
+
+3 
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació 6a3303d6d8dd4a7681ca0da1470e9977001 Url de validació** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Metadades Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 4 -->
+
+|GR000|Ajustper no recaptació - Cap1|-95.520,00|
+|---|---|---|
+|GR000b|Ajustper no recaptació - Cap2|-9.500,00|
+|GR000c|Ajustper no recaptació - Cap3|-49.416,00|
+|GR015|No execució|665.915,00|
+|**Total ajus**|**taments**|**511.478,00**|
+
+
+Pel que fa al nivell de deute viu, a 31 de desembre de 2024 és de 1.246.414,56 €, el que suposa una ratio del 11,98%, molt per sota del màxim legal del 110% establert per la normativa vigent en matèria d’endeutament de les Administracions Locals. Aquesta però és orientativa ja que es calcula amb les dades de la liquidació del 2022, i per tant, al tancament del l’any 2023, aquest percentatge pot variar. 
+
+En seguiment de les recomanacions i perspectives futures dels informes del Departament de Tutela Financera de la Generalitat de Catalunya, aquest percentatge de deute està dins del que s’entén per recomanable com a política de bon govern i com a paràmetre per poder optar a diferents subvencions supramunicipals. 
+
+|1. Saldo del deute a llargtermini a 1/01/2024|1.528.879,54|
+|---|---|
+|2. Disposicions de noves operacions d’endeutament.|0,00|
+|3. Amortització ordinària i/o excepcional|282.464,98|
+|4. Retencionsper liquidacions negatives PIE<sup>3</sup> previstes|0,00|
+|5. Variació endeutament a llargtermini(2-3-4)|-282.464,98|
+|6. Saldo del deute a llargtermini a 31/12/2024(1+5)|1.246.414,56|
+|7. Ingressos corrents liquidats(últimpressupost liquidat)|10.403.958,17|
+|**8. Ràtio deute viuprevist a 31/12/2024(6/7)**|**11,98%**|
+
+
+Es preveu que no es prorrogui la suspensió de les regles fiscals per a l’exercici 2024, trencant la dinàmica dels darrers tres anys en els quals han estat suspeses.  Per tant, pel que fa al principi d’estabilitat pressupostària previst a la LOEPSF, que analitza aquesta magnitud en termes del Sistema Europeu de Comptes, es preveu que torni ha exigir-se al llarg de 2024 el compliment dels objectius d’estabilitat pressupostària, regla de la despesa i de deute. 
+
+Pel que fa a l’objectiu de la regla de la despesa, aquest no és exigible en el moment de l’aprovació del pressupost, tal i com estableix l’apartat novè de 
+
+> 3 Participació en els Ingressos de l’Estat. 
+
+
+4 
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació 6a3303d6d8dd4a7681ca0da1470e9977001 Url de validació** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Metadades Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 5 -->
+
+l’Ordre HAP/2082/2014 de 7 de novembre, per la qual es modifiquen les obligacions de subministrament d’informació previstes a la LOEPSF. 
+
+Aquest apartat novè modifica l’article 15.1.h LOEPSF, ja que estableix **que l’informe d’Intervenció relatiu al pressupost ha de fer referència al compliment de l’objectiu d’estabilitat i al límit del deute** . D’aquesta manera s’exclou el compliment de l’objectiu de la regla de la despesa en el moment d’aprovar el pressupost. Serà en el moment d’aprovar la liquidació del pressupost quan es comprovi el compliment d’aquest objectiu. 
+
+En qualsevol cas, continua sent d’aplicació el principi d’equilibri pressupostari recollit a l’article 165.4 TRLRHL, en el sentit que _“cadascun dels pressupostos que s’integren en el pressupost general hauran d’aprovarse sense dèficit inicial”_ . En aquest sentit, de les dades que consten a l’inici d’aquest apartat tercer, es conclou que el pressupost s’aprova sense dèficit inicial. 
+
+## **QUART.- PROCEDIMENT D’APROVACIÓ** 
+
+Correspon al Ple de la Corporació l’aprovació inicial del Pressupost General per a l’exercici 2024, juntament amb les Bases d’execució, Pla d’inversions, la plantilla de personal, i la resta de documentació complementària que s’incorpora a l’expedient. 
+
+S’exposarà al públic, mitjançant anunci al BOP i al taulell d’anuncis de la corporació durant 15 dies hàbils, als efectes de presentació de reclamacions i s’entendrà definitivament aprovat si aquestes no es produeixen, previ tràmit de certificació per part de la Secretaria, cas contrari caldrà procedir a la resolució de les mateixes i aprovació definitiva sempre i quan estiguin dins del motius taxats per la normativa. 
+
+La publicació definitiva s’inclourà al mateix diari oficial, amb la plantilla aprovada, conjuntament amb el resum del pressupost de l’exercici a què corresponen i es trametrà copia a la Generalitat i a l’Administració de l’estat, en compliment del que preveu l’article 28 del Decret 214/1990, de 30 de juliol. 
+
+Amb la publicació definitiva entrarà en vigor el Pressupost, la qual s’ha de realitzar en els terminis establerts als respecte a l’art. 169 del TRLRHL. 
+
+
+5 
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació 6a3303d6d8dd4a7681ca0da1470e9977001 Url de validació** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Metadades Origen: Origen administració    Estat d'elaboració: Original** 
+
+_https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 6 -->
+
+## **CINQUÈ.- PRINCIPALS VARIACIONS RESPECTE AL PRESSUPOST 2023.** 
+
+##  **Pressupost d’ingressos** 
+
+|**PRESSUPOST D’INGRESSOS**|**2023**|**2024**|
+|---|---|---|
+|Capítol 1 Impostos directes|4.788.000,00|4.776.000,00|
+|Capítol 2 Impostos indirectes|475.000,00|475.000,00|
+|Capítol 3 Taxes i altres Ingressos|2.697.695,00|2.850.510,00|
+|Capítol 4 Transferències corrents|2.667.817,40|3.194.589,76|
+|Capítol 5 Ingressos patrimonials|196.390,00|79.000,00|
+|**Total Ingressos corrents**|**10.834.902,40 **|**11.375.099,76**|
+|Capítol 6 Alienació d'inversions reals|0,00|5.000,00|
+|Capítol 7 Transferències de capital|529.771,43|0,00|
+|**Total Ingressos de capital**|**529.771,43**|**5.000,00**|
+|Capítol 8 Actius financers|0,00|0,00|
+|Capítol 9 Passius financers|0,00|0,00|
+|**Total Ingressos financers**|**0,00**|**0,00**|
+|**TOTAL**|**11.364.673,83 **|**11.380.099,76**|
+
+
+##  **Pressupost de despeses** 
+
+|**PRESSUPOST DE DESPESES**|**2.023**|**2.024**|
+|---|---|---|
+|Capítol 1  Despeses de personal|4.020.887,58|4.407.051,84|
+|Capítol 2. Despeses en bens corrents i<br>serveis|4.782.689,08|4.883.992,54|
+|Capítol 3. Despeses financeres|41.000,00|63.200,00|
+|Capítol 4. Transferències corrents|725.736,32|779.942,32|
+|Capítol 5. Fons de contingència|0,00|480.094,00|
+|**Total despesa corrent**|**9.570.312,98 **|**10.614.280,70**|
+|Capítol 6. Inversions reals|623.954,70|483.354,08|
+|Capítol 7. Transferències de capital|880.406,15|0,00|
+|**Total despesa de capital**|**1.504.360,85**|**483.354,08**|
+|Capítol 8. Actius financers|0,00|0,00|
+|Capítol 9. Passius financers|290.000,00|282.464,98|
+|**Total despesa financera**|**290.000,00**|**282.464,98**|
+|**Total**|**11.364.673,83 **|**11.380.099,76**|
+
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació 6a3303d6d8dd4a7681ca0da1470e9977001 Url de validació** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Metadades Origen: Origen administració    Estat d'elaboració: Original** 
+
+
+6
+
+<!-- pàgina 7 -->
+
+##  **Bases d’execució del pressupost** 
+
+Les modificacions de les Bases d’Execució del Pressupost 2024, des del punt de vista tècnic, i com a novetats sobre les Bases de 2023, són les següents: 
+
+## **1. Article 3. Crèdits inicials del Pressupost General.** 
+
+S’actualitzen els imports dels crèdits d’ingressos i despeses. 
+
+On deia: 
+
+_“1. El pressupost General de l’Ajuntament de Begues per a l’exercici 2023, està integrat per:_ 
+
+_a) Ens Administratius_ 
+
+|_PRESSUPOST_|_CRÈDITS_|_CRÈDITS_|_RECURSOS_|
+|---|---|---|---|
+||_DESPESES_|_INGRESSOS_|_ORDINARIS_|
+|_Ajuntament_<br>_Begues_|11.364.673,83|11.364.673,83|10.834.902,40|
+
+
+## Ha de dir: 
+
+_“1. El pressupost General de l’Ajuntament de Begues per a l’exercici 2024, està integrat per:_ 
+
+_a) Ens Administratius_ 
+
+|_PRESSUPOST_|_CRÈDITS_|_CRÈDITS_|_RECURSOS_|
+|---|---|---|---|
+||_DESPESES_|_INGRESSOS_|_ORDINARIS_|
+|_Ajuntament_<br>_Begues_|**11.380.099,76**|**11.380.099,76**|**11.375.099,76**|
+
+
+## **2. Article 6. Nivells de vinculació jurídica.** 
+
+Es revisa l’apartat 4 d’aquest article 6els nivells Es passen de 3 a 5 les bosses de vinculació. 
+
+On deia: 
+
+_“4. Els nivells de vinculació jurídica són:_ 
+
+
+7 
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació 6a3303d6d8dd4a7681ca0da1470e9977001 Url de validació** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Metadades Origen: Origen administració    Estat d'elaboració: Original** 
+
+**6a3303d6d8dd4a7681ca0da1470e9977001** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 8 -->
+
+_<u>Despeses de personal (Capítol I)</u>_ 
+
+- _a) Respecte a la classificació econòmica, el capítol, excepte les retribucions dels alts càrrecs: la vinculació s'estableix a nivell d'article._ 
+
+_a.1) Retribucions d'alts càrrecs (Art. 10)._ 
+
+_<u>Despeses en béns corrents i serveis (Capítol II)</u>_ 
+
+- _a) Respecte a la classificació orgànica, la orgànica._ 
+
+_<u>Transferències corrents i de capital (Capítol IV i VII)</u>_ 
+
+- _a) Respecte a la classificació orgànica, la orgànica_ 
+
+- _b) Respecte a la classificació per programes, l’àrea de despesa._ 
+
+- _c) Respecte a la classificació econòmica, l'article, llevat de les aportacions obligatòries a altres entitats, la vinculació de les quals s'estableix a nivell de concepte._ 
+
+_<u>Inversions reals (Capítol VI)</u>_ 
+
+_a) Respecte a la classificació orgànica, la orgànica_ 
+
+_b) Respecte a la classificació per programes, el subprograma. c) Respecte a la classificació econòmica, el subconcepte._ 
+
+_Malgrat això, formaran una única bossa de vinculació jurídica les següents aplicacions pressupostàries contingudes en el capítol VI:_ 
+
+###  _Bossa de vinculació 1_ 
+
+- _33 3331 62300 01 Adquisició maquinària centre cívic:....  5.000,00 - 33 3331 62501 01 Adquisició mobiliari centre cívic: .......  2.000,00 - 33 3331 63205 01 Inversions millora i reposició centre cívic:........................................................................17.000,00_ **_Total bossa 1: ....................................................... 24.000,00_** 
+
+###  _Bossa de vinculació 2_ 
+
+- _34 3424 62300 01  Adquisició maquinària piscina: .........19.000,00 - 34 3424 62501 01 Inversions mobiliari piscina:...............4.000,00 - 34 3424 63209 01 Inversions millora i reposició piscina:.21.000,00_ **_Total bossa 2 .........................................................44.000,00_** 
+
+|**Para descargar una copia de e**|**ste documento consulte la siguiente página web**|
+|---|---|
+|**Codi Segur de Validació**|**6a3303d6d8dd4a7681ca0da1470e9977001**|
+|**Url de validació**|_https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_|
+|**Metadades**|**Origen: Origen administració    Estat d'elaboració: Original**|
+
+
+8
+
+<!-- pàgina 9 -->
+
+###  _Bossa de vinculació 3_ 
+
+- _92 9200 62300 01 Adquisició maquinària: ....................  6.000,00_ 
+
+- _92 9200 62500 01 Adquisició material actes municipals....1.600,00_ 
+
+- _92 9200 62501 01 Adquisició mobiliari:........................  4.000,00_ 
+
+- _33 3331 63205 01 Inversions millora i reposició en edificis i instal·lacions municipals ............................................23.000,00_ **_Total bossa 3:...................................................... 34.600,00”_** 
+
+Ha de dir: 
+
+_“4. Els nivells de vinculació jurídica són:_ 
+
+### _<u>Despeses de personal (Capítol I)</u>_ 
+
+- **_a) Respecte a la classificació per programes, l’àrea de despesa. b) Respecte a la classificació econòmica, el capítol, excepte les retribucions dels alts  càrrecs: la vinculació s'estableix a nivell d'article._** 
+
+### _<u>Despeses en béns corrents i serveis (Capítol II)</u>_ 
+
+_a) Respecte a la classificació orgànica, la orgànica_ 
+
+### _b)_ **_Respecte a la classificació per programes, l’àrea de despesa. c) Respecte a la classificació econòmica, el capítol._** 
+
+### _<u>Transferències corrents i de capital (Capítol IV i VII)</u>_ 
+
+- _a) Respecte a la classificació orgànica, la orgànica_ 
+
+- _b) Respecte a la classificació per programes, l’àrea de despesa._ 
+
+- _c) Respecte a la classificació econòmica, l'article, llevat de les aportacions obligatòries a altres entitats, la vinculació de les quals s'estableix a nivell de concepte._ 
+
+### _<u>Inversions reals (Capítol VI)</u>_ 
+
+_a) Respecte a la classificació orgànica, la orgànica_ 
+
+_b) Respecte a la classificació per programes, el subprograma._ 
+
+- _c) Respecte a la classificació econòmica, el subconcepte._ 
+
+_Malgrat això, formaran una única bossa de vinculació jurídica les següents aplicacions pressupostàries contingudes en el capítol VI:_ 
+
+- _Bossa de vinculació 1_ 
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació 6a3303d6d8dd4a7681ca0da1470e9977001** 
+
+
+9 
+
+**6a3303d6d8dd4a7681ca0da1470e9977001** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Origen: Origen administració    Estat d'elaboració: Original** 
+
+**Url de validació Metadades**
+
+<!-- pàgina 10 -->
+
+|_- 23 23143 62300 Adquisició maquinària centre de serveis_|
+|---|
+|_gent gran:..........................................................................5.000,00_<br>|
+|_- 23 23143 62501 Adquisició mobiliari centre de serveis_<br>|
+|_gent gran:........................................................................ 5..000,00_<br>|
+|_- 33 3331 63205 Inversions millora i reposició centre de serveis_<br>_gent gran .........................................................................10.000,00_|
+|**_Total bossa 1: ................................................................... 20.000,00_**|
+|_Bossa de vinculació 2_|
+|_- 33 3331 62300 Adquisició maquinària centre cívic: ................  15.000,00_|
+|_- 33 3331 62501 Adquisició mobiliari centre cívic: .....................  2.000,00_<br>_- 33 3331 63205 Inversions millora i reposició centre cívic:12.000,00_<br>**_Total bossa 2: ......................................................... 29.000,00_**|
+|_Bossa de vinculació 3_|
+|_- 34 3424 62300 Adquisició maquinària piscina: ........................19.000,00_|
+|_- 34 3424 62501 Inversions mobiliari piscina: .............................1.000,00_|
+|_- 34 3424 63209 Inversions millora i reposició piscina:...............16.000,00_|
+|**_Total bossa 3 ...........................................................36.000,00_**|
+|_Bossa de vinculació 4_|
+|_- 92 9200 62300 Adquisició maquinària: ..................................  6.000,00_|
+|_- 92 9200 62500 Adquisició material actes municipals..................1.600,00_|
+|_- 92 9200 62501 Adquisició mobiliari: ......................................  4.000,00_|
+|_- 33 3331 63205 Inversions millora i reposició en edificis i_<br>_instal·lacions municipals............................33.000,00_|
+|**_Total bossa 4: ......................................................... 44.600,00_**|
+|_Bossa de vinculació 5_|
+|_- 92 9200 62400 Millora instal·lació informàtica Ajuntament:...... 15.000,00_<br>_- 92 9200 63200 rehabilitació i millora eficiència energètica_<br>_Ajuntament.....................................................................245.000,00_|
+|**_Total bossa 5:...................................................... 260.000,00”_**<br> <br> <br> <br> <br>|
+|**3. Article**<br>**31.**<br>**Indemnitzacions**<br>**per**<br>**assistència**<br>**a**<br>**òrgans**<br>|
+|**col·legiats.**|
+
+
+Mitjançant acord plenari de 3 de juliol de 2023 es van fixar les retribucions, indemnitzacions i dietes dels membres de la corporació. L’esmentat acord modificava l’article 32 de les Bases d’Execució del Pressupost 2023. 
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació 6a3303d6d8dd4a7681ca0da1470e9977001 Url de validació** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Metadades Origen: Origen administració    Estat d'elaboració: Original** 
+
+
+10
+
+<!-- pàgina 11 -->
+
+A títol informatiu, es transcriu a continuació el redactat de l’article 31 d’acord amb el contingut de l’acord plenari de 3 de juliol de 2023: 
+
+- _“1. Els membres de la Corporació sense dedicació exclusiva o parcial, percebran indemnitzacions per assistència a les sessions dels òrgans col·legiats d'acord amb les següents quanties:_ 
+
+|_Òrgan col·legiat_|_Import percepció per_<br>_assistència_|
+|---|---|
+|Ple|320,00 € / sessió|
+|Comissions informatives|150,00 € / sessió|
+|Comissió Especial de Comptes|150,00 € / sessió|
+|Junta degovern|300,00 € / sessió|
+|Consell degovern|300,00 € / sessió|
+|Junta deportaveus|300,00 € / sessió|
+
+
+_2. A les sessions de la Junta de Govern Local assistiran els membres de l’equip de govern amb responsabilitats delegades de regidories, els quals també podran percebre les indemnitzacions descrites al punt 1, si no tenen cap dedicació a l’Ajuntament._ 
+
+_3. Els substituts que assisteixen a les sessions d’aquests òrgans col·legiats també podran percebre les indemnitzacions descrites al punt 1._ 
+
+_4. L'acreditació de l'assistència als òrgans col·legiats de caràcter preceptiu serà expedida pel Secretari/a de l’Ajuntament._ 
+
+_5. L’acreditació de l’assistència efectiva als Consell de Govern o la Junta de Portaveus serà expedida per la presidència de la Corporació._ 
+
+_6. L’acreditació de l’assistència als “Altres òrgans col·legiats” serà expedida per la presidència de la Corporació. En el cas que aquests òrgans no fossin municipals l’acreditació de l’assistència serà expedida pel Secretari/a de òrgan corresponent.”_ 
+
+## **4. Article 32. Assignacions als grups polítics.** 
+
+Mitjançant acord plenari de 3 de juliol de 2023 es van fixar les retribucions, indemnitzacions i dietes dels membres de la corporació. L’esmentat acord modificava l’article 31 de les Bases d’Execució del Pressupost 2023. 
+
+
+11 
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació 6a3303d6d8dd4a7681ca0da1470e9977001 Url de validació** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Metadades Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 12 -->
+
+Ara es proposen petits canvis en el redactat d’aquest article respecte a l’acordat en la sessió plenària de 3 de juliol de 2023 per fer-lo més entenedor. 
+
+## On deia: 
+
+- _“1. D’acord amb la redacció donada a l’article 73.3 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, per la Llei 11/1999, de 21 d’abril, s’assigna una dotació econòmica anual a tots els grups polítics municipals de 11.400,00 €, import que figura a la partida 91 9121 23302 del Pressupost Municipal._ 
+
+_2. Cada Grup polític disposarà d’una dotació determinada en funció d’un component fix (150,00 € trimestrals) i un component variable (150,00 € trimestrals) en funció del nombre de membres de cadascú d’ells._ 
+
+_3. Les esmentades quantitats es lliuraran de forma trimestral a parts iguals i es pot modificar la periodicitat o l‘import a sol·licitud del grup interessat, i es tramitaran en un sol acte administratiu que acumularà les tres fases de la despesa (autorització, disposició i reconeixement de l‘obligació) utilitzant el document comptable ADO._ 
+
+_4. Cada Grup polític haurà de portar una comptabilitat específica de la seva dotació, que posarà a disposició del Ple de la Corporació sempre que aquest ho demani.”_ 
+
+## Ha de dir: 
+
+- _“1. D’acord amb la redacció donada a l’article 73.3 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, per la Llei 11/1999, de 21 d’abril, s’assigna una dotació econòmica_ **_per al conjunt de_** _grups polítics municipals d’11.400,00 €, import que figura a la partida 91 9121 23302 del Pressupost Municipal,_ **_d’acord amb els següents paràgrafs_** _._ 
+
+_2. Cada Grup polític disposarà d’una dotació determinada en funció d’un component fix (150,00 € trimestrals) i un component variable (150,00 € trimestrals) en funció del nombre de membres de cadascú d’ells._ 
+
+_3. Les esmentades quantitats es lliuraran de forma trimestral a parts iguals i es pot modificar la periodicitat o l‘import a sol·licitud del grup interessat, i es tramitaran en un sol acte administratiu que acumularà les tres fases de la despesa (autorització, disposició i reconeixement de l‘obligació) utilitzant el document comptable ADO._ 
+
+|**6a3303d6d8dd4a7681ca0da1470e9977001**|
+|---|
+|_https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_|
+|**Origen: Origen administració    Estat d'elaboració: Original**|
+
+
+12 
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació 6a3303d6d8dd4a7681ca0da1470e9977001 Url de validació** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Metadades Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 13 -->
+
+_4. Cada Grup polític haurà de portar una comptabilitat específica de la seva dotació, que posarà a disposició del Ple de la Corporació sempre que aquest ho demani.”_ 
+
+## **5. Article 46. Bestretes de caixa fixa.** 
+
+A l’apartat 2, s’incrementa l’import de la bestreta anual assignada a la tècnica de cultura, que passa de 300,00 € a 500,00 €, i s’elimina la bestreta atorgada a la tècnica auxiliar de participació ciutadana. 
+
+D’altra banda, en el mateix apartat 2, es regula l’atorgament d’una bestreta de caixa fixa, per un import de 200,00 €, a favor de la directora de la Biblioteca La Ginesta, del cap de la Policia Local, i del cap de la brigada municipal. 
+
+On diu: 
+
+- _“2. Els habilitats per a la percepció de bestretes de caixa fixa seran:_ 
+
+   - _a) El/La Tècnic/a de Cultura, per la qual s’estableix una bestreta de caixa fixa per un import de 300,00 €_ 
+
+   - _b) El /La Tècnic/a Auxiliar de Participació Ciutadana i atenció social, per la qual s’estableix una bestreta de caixa fixa per un import de 40,00 €._ 
+
+   - _c) Els que proposi el Tresorer/a.”_ 
+
+Ha de dir: 
+
+- _“2. Els habilitats per a la percepció de bestretes de caixa fixa seran:_ 
+
+   - _a) El/La Tècnic/a de Cultura, per la qual s’estableix una bestreta de caixa fixa per un import de_ **_500,00 €._** 
+
+   - **_b) La directora de la Biblioteca La Ginesta, per la qual s’estableix una bestreta de caixa fixa per un import de 200,00 €._** 
+
+   - **_c) El cap de la Policia Local, pel qual s’estableix una bestreta de caixa fixa per un import de 200,00 €._** 
+
+   - **_d) El cap de la Brigada municipla, pel qual s’estableix una bestreta de caixa fixa per un import de 200,00 €._** 
+
+   - _e) Els que proposi el Tresorer/a.”_ 
+
+**6a3303d6d8dd4a7681ca0da1470e9977001** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Origen: Origen administració    Estat d'elaboració: Original** 
+
+
+13 
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació 6a3303d6d8dd4a7681ca0da1470e9977001 Url de validació** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Metadades Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 14 -->
+
+## **<u>CONCLUSIONS</u>** 
+
+El projecte de Pressupost per l’exercici 2024 compleix amb la normativa d’estabilitat pressupostaria: 
+
+- S’assoleix l’objectiu d’estabilitat, amb un superàvit de **793.942,98 €.** 
+
+- La ràtio de deute viu se situa en el **11,98%** , i no supera el límit previst a la Disposició Final 31ª de la Llei 17/2012 de Pressupostos Generals de l’Estat de 2013 (75%) i al Text Refós de la Llei Reguladora de les Hisendes Locals (110%). 
+
+El pressupost de l’exercici 2024 s’ha elaborat observant les prescripcions legals aplicables i conté les previsions necessàries per atendre les obligacions que incorpora. Pel que fa  als drets que es preveu liquidar durant l’exercici han estat previstos amb criteris de prudència i justificats mitjançant informe econòmic financer que consta a l’expedient. 
+
+No obstant el compliment formal de la proposta, caldrà fer un seguiment acurat de l’evolució de l’execució del pressupost per tal d’establir les mesures que siguin necessàries per mantenir l’equilibri pressupostari inicial. 
+
+Per tant, informo FAVORABLEMENT a l’expedient del pressupost per l’exercici 2024. 
+
+El Secretari-Interventor 
+
+José Félix Velasco Martínez. 
+
+Begues, a la data de la signatura electrònica. 
+
+
+14 
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació 6a3303d6d8dd4a7681ca0da1470e9977001 Url de validació** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Metadades Origen: Origen administració    Estat d'elaboració: Original**
+

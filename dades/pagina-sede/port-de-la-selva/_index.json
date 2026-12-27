@@ -1276,21 +1276,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 1264,
+  "total": 1267,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 1264,
-  "documents_text": 1168,
+  "documents": 1267,
+  "documents_text": 1171,
   "sense_text": 34,
   "errors": 22,
-  "paraules": 8957292,
+  "paraules": 8964446,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 23521
+  "pagines_pdf": 23541
  },
  "documents": [
   {
@@ -26200,10 +26200,63 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cd01f7.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--490c6d",
+   "classe": "document",
+   "tipus": "pagina-sede",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17140",
+   "titol": "Conveni de delegació de competències entre el Consell Comarcal de l&#039;Alt Empordà i els Ajuntaments participants, per a la realització del Programa Treball i Formació 2022, línies MG52, PRGC i PANP, del Servei d&#039;Ocupació de Catalunya.",
+   "url": "https://elportdelaselva.eadministracio.cat/preview-document/77f987c9-0e31-47c2-9e86-77562a128653",
+   "pagines": 11,
+   "paraules": 4192,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--490c6d.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1c1b16",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17140",
+   "titol": "Conveni de col·laboració entre l&#039;Ajuntament del Port de la Selva i Humana per al foment del reciclatge i el comportament sostenible",
+   "url": "https://elportdelaselva.eadministracio.cat/preview-document/468d6adf-b561-4376-a367-2c587b78b472",
+   "data": null,
+   "dins_de": "https://elportdelaselva.eadministracio.cat/transparency/1cb4f0d6-25d7-4929-87c0-d2d0e525b319/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2208,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "300e4b04995a55e565dad374d649dc34a62119aec1ce073bdb511d19e917f6ed",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1c1b16.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--01f2bf",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17140",
+   "titol": "20210909_Certificat d&#039;acords_Certificat d&#039;acord",
+   "url": "https://elportdelaselva.eadministracio.cat/preview-document/c7dd2f0a-0acc-40ad-8166-41cbdae9bf42",
+   "data": null,
+   "dins_de": "https://elportdelaselva.eadministracio.cat/transparency/8338976f-aa6d-4977-884f-1041c6be7bb8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 754,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "34faa2dba8fef9140bba2939bcf5564940b6d771c95b3a11b9477194277979bb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--01f2bf.md"
   }
  ],
- "pendents": 165,
+ "pendents": 162,
  "avisos": [
-  "port-de-la-selva: 163 dels 223 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "port-de-la-selva: 161 dels 221 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }
