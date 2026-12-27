@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 208,
-  "amb_text": 198,
+  "total": 210,
+  "amb_text": 200,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
   "errors": 7,
-  "pagines": 837,
+  "pagines": 905,
   "ocr": 0,
-  "pendents": 118
+  "pendents": 116
  },
- "pendents": 118,
+ "pendents": 116,
  "documents": [
   {
    "id": "RP-2026-d3a2f7",
@@ -3979,6 +3979,44 @@
    "pagines_text": 99,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13453455"
+  },
+  {
+   "id": "RP-2022-47b3c3",
+   "titol": "1 plaça de Tècnic d'esports — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2022-12-30",
+   "url": "https://bop.diba.cat/anunci/3361966/aprovacio-de-les-bases-i-la-convocatoria-del-proces-d-estabilitzacio-per-a-la-provisio-de-les-places-vacants-del-patronat-d-esports-i-la-constitucio-d-una-borsa-de-treball-ajuntament-de-gelida",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3361966",
+   "fitxer": "documents/RP-2022-47b3c3.md",
+   "pagines": 34,
+   "paraules": 18457,
+   "sha256": "df47e8ba1ec95311",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (34 pàgines). S'ha transcrit el que fa referència a Gelida (pàg. 1–34); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–34",
+   "pagines_text": 34,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17239632"
+  },
+  {
+   "id": "RP-2022-5bea3c",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2022-12-30",
+   "url": "http://bop.diba.cat/anunci/3361966",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3361966",
+   "fitxer": "documents/RP-2022-5bea3c.md",
+   "pagines": 34,
+   "paraules": 18457,
+   "sha256": "df47e8ba1ec95311",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (34 pàgines). S'ha transcrit el que fa referència a Gelida (pàg. 1–34); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–34",
+   "pagines_text": 34,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13445512"
   }
  ]
 }
