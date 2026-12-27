@@ -63,7 +63,7 @@ Tràmits i gestions: veure [Tràmits i gestions en matèria de recaptació](http
 
 Lloc i formes de pagament: s’especifiquen en els corresponents anuncis d’aprovació dels padrons i de notificació col·lectiva.
 
-- Ajuntament: Plaça de Sant Roc, 2 Castellfollit de la Roca | 972 294 003 mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ff9e958a918b9e929a918bbf9c9e8c8b9a939399909393968bd19c9e8b)
+- Ajuntament: Plaça de Sant Roc, 2 Castellfollit de la Roca | 972 294 003 mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bcddd6c9d2c8ddd1d9d2c8fcdfddcfc8d9d0d0dad3d0d0d5c892dfddc8)
 
 ​
 

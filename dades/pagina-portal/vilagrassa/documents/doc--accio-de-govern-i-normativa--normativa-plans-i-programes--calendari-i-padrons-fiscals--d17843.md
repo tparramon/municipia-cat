@@ -1,0 +1,41 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d17843"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+municipi: "25244"
+titol: "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padrons de les taxes de subministrament d'aigua potable i de clavegueram, 3r trimestre (BOPL 202)"
+url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/202/202420208412.pdf"
+data: "2024-10-18"
+pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/202/202420208412.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/16586485"
+pagines: 1
+paraules: 358
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **AJUNTAMENT DE VILAGRASSA** 
+
+**_Edicte d’aprovació dels padrons fiscals de subministrament d’aigua potable i de clavegueram del 3r trimestre de 2024_** 
+
+Mitjançant Decret de l’Alcaldia núm. 257/2024 de data 16.10.2024, es van aprovar els padrons fiscals corresponents al subministrament d’aigua potable i de clavegueram, del tercer trimestre de l’exercici de l’any 2024. 
+
+El padrons fiscals s’exposen al públic pel termini d’un mes, des de l’endemà de la publicació d’aquest edicte en el BOP, a la web municipal a través de l’e-Tauler, i estan a disposició dels interessats a la secretaria de l’Ajuntament en hores d’oficina. 
+
+Atès el que disposen l’art. 102.3 de la Llei 58/03 LGT i l’art. 14.2.c) del RDL 2/04 TR LRHL, es notifica col·lectivament la present resolució, contra la qual es podrà interposar recurs de reposició, previ al contenciós-administratiu, davant el mateix òrgan que l’ha dictat en el termini d’un mes a comptar des de l’endemà de la finalització del termini d’exposició al públic dels padrons fiscals. 
+
+L’esmentat recurs s’entendrà desestimat presumptament si transcorre un mes des de la seva interposició sense que es notifiqui la seva resolució. Contra la desestimació del recurs de reposició es podrà interposar recurs contenciós administratiu davant del Jutjat Contenciós Administratiu de Lleida, en el termini de dos mesos comptats des de l’endemà de la notificació de l’acord resolutori del recurs de reposició; i si no es notifiqués cap acord resolutori, en el termini de 6 mesos a comptar des de l’endemà del dia en què el recurs de reposició s’hagi d’entendre desestimat presumptament. 
+
+Tot això, d’acord amb l’establert pels articles 8.1 i 46.1 de la Llei 29/1998, de 13 de juliol, RJCA. No obstant, es podrà interposar qualsevol altre recurs si es considera oportú. 
+
+Vilagrassa, 16 d’octubre de 2024 
+
+L’alcalde, Josep M. Mor i Nosas _Signat electrònicament_ 
+
+
+Signat per: Diputació de Lleida 
+
+Document signat per José Maria Mor Nosas en data 16/10/2024
+

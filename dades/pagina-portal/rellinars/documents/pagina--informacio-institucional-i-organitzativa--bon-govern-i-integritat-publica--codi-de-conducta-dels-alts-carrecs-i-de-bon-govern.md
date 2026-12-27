@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/rellinars/govern-obert-i-transparencia/informacio
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 166
+paraules: 198
 extraccio: "html"
 motor: "6"
 ---
@@ -24,3 +24,7 @@ A continuació, s'annexa l'acord d'aprovació del Ple del Codi ètic i de Bon Go
 - [Descarrega Anunci aprovació model Bona conducta dels Alts Càrrecs](https://seu-e.cat/documents/3315642/9128552/Anunci+aprovaci%C3%B3+model+Bona+conducta+dels+Alts+C%C3%A0rrecs/07ded616-1fa5-4ed6-936b-cbf8e2cd482c)
 
 - [Descarrega Codi Bona conducta Alts Càrrecs](https://seu-e.cat/documents/3315642/9128552/Codi+Bona+conducta+Alts+C%C3%A0rrecs/11ea9880-378a-43df-82b4-5a4cab39b7ec)
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi de bona conducta dels alts càrrecs | 2017-08-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7230670) |  |

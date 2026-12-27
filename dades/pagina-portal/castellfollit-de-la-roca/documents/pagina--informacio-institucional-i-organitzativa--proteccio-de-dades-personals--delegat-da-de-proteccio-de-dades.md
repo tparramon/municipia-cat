@@ -8,7 +8,7 @@ titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/castellfollitdelaroca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
 data: "2026-09-16"
 pagines: 1
-paraules: 167
+paraules: 250
 extraccio: "html"
 motor: "6"
 ---
@@ -26,7 +26,7 @@ Delegat de protecció de dades:
 
 - Unitat encarregada: Servei d'Assistència i Cooperació als Municipis
 
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1f6f6d706b7a7c7c76707b7a7b7e7b7a6c5f7b7b7876317c7e6b)
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#09797b667d6c6a6a60666d6c6d686d6c7a496d6d6e60276a687d)
 
 - Telèfon: 972 18 52 05
 
@@ -51,3 +51,7 @@ Enllaços d'interès:
 - [Registre de les activitats de tractament de dades personals](https://www.seu-e.cat/ca/web/santjaumedellierca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals)
 
 - [Autoritat Catalana de Protecció de Dades (APDCAT) ](https://apdcat.gencat.cat/ca/inici/)
+
+| DPD | EMAIL_CONTACTE | TELEFON_CONTACTE | ADRECA_POSTAL | FUNCIONS |
+| --- | --- | --- | --- | --- |
+| Govern Obert (Diputació de Girona) | protecciodedades@ddgi.cat | 972 185 205 | Pujada de Sant Martí, 4-5, 17004 Girona | El DPD assessora i supervisa el compliment del RGPD, dona suport en les avaluacions d’impacte, actua com a punt de contacte amb l’APDCAT/AEPD, col·labora en la gestió de bretxes de seguretat i impulsa la formació i conscienciació del personal. |

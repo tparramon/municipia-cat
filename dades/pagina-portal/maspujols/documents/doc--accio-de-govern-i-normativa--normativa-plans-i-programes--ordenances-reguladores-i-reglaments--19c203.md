@@ -1,0 +1,52 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--19c203"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43081"
+titol: "Ordenança sobre la protecció i tinença d'animals de companyia — Anunci de referència (DOGC 9313)"
+url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1002103&type=01&language=ca_ES"
+data: "2024-12-18"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1002103&type=01&language=ca_ES"
+fitxa: "https://cido.diba.cat/normativa_local/18017907"
+pagines: 1
+paraules: 213
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 9313 - 18.12.2024 
+
+CVE-DOGC-A-24346112-2024 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE MASPUJOLS** 
+
+### **ANUNCI sobre aprovació definitiva de l’Ordenança sobre protecció i tinença d’animals de companyia.** 
+
+La Corporació municipal en sessió extraordinària celebrada el dia 8 d'agost de 2024, va adoptar l'acord d'aprovar inicialment l' ordenança sobre protecció i tinença d'animals de companyia, essent exposat aquest acord al públic durant un termini de 30 dies hàbils mitjançant edicte publicat al DOGC núm. A-24234048-2024 de 28 d' agost de 2024 i al BOPT núm. 2024-07583 de data 30 d'agost de 2024. 
+
+Havent transcorregut el termini d'informació pública, a tenor d'allò que disposa l'article 49 de la Llei 7/1985, de Bases del Règim Local, en relació a l'article 63 del ROAS sense que s'hagi formulat cap al·legació ni suggeriment, ha quedat aprovat definitivament l'ordenança. El text íntegre de l'ordenança ha estat publicat al BOPT núm. 2024-11119 de data 11 de desembre de 2024. 
+
+Maspujols, 11 de desembre de 2024 
+
+José Antonio Rodríguez Mateo 
+
+Alcalde 
+
+(24.346.112) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+

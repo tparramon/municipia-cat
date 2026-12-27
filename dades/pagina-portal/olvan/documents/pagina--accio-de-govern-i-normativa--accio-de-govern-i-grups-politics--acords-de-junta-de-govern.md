@@ -6,14 +6,22 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08144"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/olvan/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
-data: "2026-11-11"
+data: "2026-12-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 486
+paraules: 534
 extraccio: "html"
 motor: "6"
 ---
 Actes de la Junta de Govern local any 2026
+
+- [ACTA DE JUNTA DE GOVERN 2026-0022](https://transparencia.bergueda.cat/olvan/juntagovern/2026/ACTA DE JUNTA DE GOVERN 2026-0022.pdf)
+
+- [ACTA DE JUNTA DE GOVERN 2026-0021](https://transparencia.bergueda.cat/olvan/juntagovern/2026/ACTA DE JUNTA DE GOVERN 2026-0021.pdf)
+
+- [ACTA DE JUNTA DE GOVERN 2026-0020](https://transparencia.bergueda.cat/olvan/juntagovern/2026/ACTA DE JUNTA DE GOVERN 2026-0020.pdf)
+
+- [ACTA DE JUNTA DE GOVERN 2026-0019](https://transparencia.bergueda.cat/olvan/juntagovern/2026/ACTA DE JUNTA DE GOVERN 2026-0019.pdf)
 
 - [ACTA DE JUNTA DE GOVERN 2026-0018](https://transparencia.bergueda.cat/olvan/juntagovern/2026/ACTA DE JUNTA DE GOVERN 2026-0018.pdf)
 

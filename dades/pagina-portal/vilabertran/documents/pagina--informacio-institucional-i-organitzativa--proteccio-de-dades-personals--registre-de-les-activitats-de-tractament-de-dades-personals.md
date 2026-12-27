@@ -24,8 +24,8 @@ Les categories de dades personals indicades a cada una de les activitats de trac
 |  |  |
 | --- | --- |
 | Nom responsable | Ajuntament de Vilabertran |
-| Dades de contacte | Carrer Josep Reig i Palau, 10, de Vilabertran (CP 17760), [www.vilabertran.cat](http://www.vilabertran.cat/), [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#dbbaafbeb5b8b2b4bab7b8b2aeafbabfba9badb2b7bab9bea9afa9bab5f5b8baaf). |
-| Dades contacte del DPD | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#117561755167787d707374636563707f3f727065) |
+| Dades de contacte | Carrer Josep Reig i Palau, 10, de Vilabertran (CP 17760), [www.vilabertran.cat](http://www.vilabertran.cat/), [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#127366777c717b7d737e717b676673767352647b7e737077606660737c3c717366). |
+| Dades contacte del DPD | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#84e0f4e0c4f2ede8e5e6e1f6f0f6e5eaaae7e5f0) |
 
 TRACTAMENTS EN QUALITAT DE RESPONSABLE
 
@@ -649,5 +649,5 @@ S’enumeren seguidament les dades de caràcter personal agrupades per categorie
 |  |  |
 | --- | --- |
 | Nom responsable | Ajuntament de Vilabertran |
-| Dades de contacte | Carrer Josep Reig i Palau, 10, de Vilabertran (CP 17760), , . [www.vilabertran.cat](http://www.vilabertran.cat/) [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#dbbaafbeb5b8b2b4bab7b8b2aeafbabfba9badb2b7bab9bea9afa9bab5f5b8baaf) |
-| Dades contacte del DPD | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#117561755167787d707374636563707f3f727065) |
+| Dades de contacte | Carrer Josep Reig i Palau, 10, de Vilabertran (CP 17760), , . [www.vilabertran.cat](http://www.vilabertran.cat/) [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#127366777c717b7d737e717b676673767352647b7e737077606660737c3c717366) |
+| Dades contacte del DPD | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#84e0f4e0c4f2ede8e5e6e1f6f0f6e5eaaae7e5f0) |

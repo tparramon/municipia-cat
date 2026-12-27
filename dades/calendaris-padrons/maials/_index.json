@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/maials/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 164,
   "amb_text": 163,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 454,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-0de164",
@@ -2459,10 +2461,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/303022"
   },
   {
-   "id": "CF-2007-dcad5f",
+   "id": "CF-2007-d5e97b",
    "titol": "Calendari i padrons fiscals per a l'any 2007",
    "data": "2007-10-18",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_024_024.pdf&3ef9af8383808a670087b0463b8f3912721f56475329b3a0961734feaada5d7a",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_024_024.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2470,7 +2472,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_024_024.pdf&3ef9af8383808a670087b0463b8f3912721f56475329b3a0961734feaada5d7a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_024_024.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_024_024.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

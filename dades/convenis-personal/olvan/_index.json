@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "08144",
+  "nom": "Olvan",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.olvan.cat",
+  "slug_portal": "olvan"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/olvan/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 31,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2021-a34426",
+   "titol": "Ajuntament d'Olvan, empleats públics",
+   "data": "2021-12-09",
+   "url": "http://bop.diba.cat/anunci/3159404",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3159404",
+   "fitxer": "documents/CV-2021-a34426.md",
+   "pagines": 1,
+   "paraules": 238,
+   "sha256": "ecac17c4b2d8fe5b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/10507476"
+  },
+  {
+   "id": "CV-2020-e6574e",
+   "titol": "Ajuntament d'Olvan, empleats públics — Acord o pacte — 01/01/2019 - 31/12/2022 (BOPB 0)",
+   "data": "2020-08-04",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&08/062020000165.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&08/062020000165.pdf&1",
+   "fitxer": "documents/CV-2020-e6574e.md",
+   "pagines": 30,
+   "paraules": 16215,
+   "sha256": "2b004a00c3214448",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 30,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/10507476"
+  }
+ ]
+}

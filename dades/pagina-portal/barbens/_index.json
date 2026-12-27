@@ -2229,22 +2229,33 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--c37602.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf55e7",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0e377f",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25041",
    "titol": "Ordenança fiscal núm. 8 Taxa de cementiri municipal",
-   "url": "https://seu-e.cat/documents/2807370/0/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/2de408c4-29bd-41fe-a90f-8a55ed006c81",
+   "url": "https://seu-e.cat/documents/2807370/11218630/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/cbb510ec-cadd-494b-9a5a-ceb9e2256b8d",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2807370/0/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/2de408c4-29bd-41fe-a90f-8a55ed006c81",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 1208,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "46fffa0b48b60d37623d6ef9abba92a34883729e4425caec4f341960ee206d42",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf55e7.md"
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2807370/11218630/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/cbb510ec-cadd-494b-9a5a-ceb9e2256b8d",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 8 Taxa de cementiri municipal"
+   }
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0e242d",
@@ -2265,22 +2276,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0e242d.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--57da84",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf55e7",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25041",
-   "titol": "PMP 1r. trimestre 2020",
-   "url": "https://seu-e.cat/documents/2807370/0/PMP+1r.+trimestre+2020/3057461d-75d1-4a3b-9799-70901f7e19ea",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/2807370/0/PMP+1r.+trimestre+2020/3057461d-75d1-4a3b-9799-70901f7e19ea",
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 55,
-   "pagines": 1,
+   "titol": "Ordenança fiscal núm. 8 Taxa de cementiri municipal",
+   "url": "https://seu-e.cat/documents/2807370/0/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/2de408c4-29bd-41fe-a90f-8a55ed006c81",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2807370/0/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/2de408c4-29bd-41fe-a90f-8a55ed006c81",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 1208,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "c01d6ffd4589b6e8289b7434d3f0476b49550b436c4f69eb61f4b2dc7f873aeb",
+   "sha256": "46fffa0b48b60d37623d6ef9abba92a34883729e4425caec4f341960ee206d42",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--57da84.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf55e7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3e4782",
@@ -2315,33 +2326,22 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2807370/0/Cartip%C3%A0s+municipal/6d344cdd-addb-488b-8531-235cca326352"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0e377f",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--57da84",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "25041",
-   "titol": "Ordenança fiscal núm. 8 Taxa de cementiri municipal",
-   "url": "https://seu-e.cat/documents/2807370/11218630/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/cbb510ec-cadd-494b-9a5a-ceb9e2256b8d",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2807370/11218630/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/cbb510ec-cadd-494b-9a5a-ceb9e2256b8d",
-   "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "resum",
-    "numeros": {
-     "TX-CEMENTIRI": [
-      "8"
-     ]
-    },
-    "detall": "Ordenança fiscal núm. 8 Taxa de cementiri municipal"
-   }
+   "titol": "PMP 1r. trimestre 2020",
+   "url": "https://seu-e.cat/documents/2807370/0/PMP+1r.+trimestre+2020/3057461d-75d1-4a3b-9799-70901f7e19ea",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/2807370/0/PMP+1r.+trimestre+2020/3057461d-75d1-4a3b-9799-70901f7e19ea",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 55,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c01d6ffd4589b6e8289b7434d3f0476b49550b436c4f69eb61f4b2dc7f873aeb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--57da84.md"
   }
  ],
  "pendents": 2
