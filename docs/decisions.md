@@ -2113,3 +2113,46 @@ trobat 1.100 entrades repetides en 36 municipis: el dataset de vegades porta la
 mateixa fila dos cops (Artes 08010 té el calendari de padrons tres vegades) i
 l'índex la desava tres vegades. Ara es deduplica per id abans de processar i en
 escriure l'índex.
+
+## 82. El que l'auditoria del conjunt veu i un sol worker no
+
+Una passada de `scripts/audita-corpus.py` (a ops) mira el corpus sencer, no un
+municipi: compara el `resum` de cada `_index.json` amb les seves entrades, els
+`.md` amb els índexs i les dates amb el calendari. Sobre 1,5 milions de
+documents i 32.652 índexs va deixar cinc coses, cap greu i totes reals, que cap
+worker podia veure tot sol:
+
+1. **196 entrades repetides al web de Tremp (25234).** Quan totes les arengades
+   d'un municipi cauen (12 amb 503 el 27/12), els documents de l'índex es
+   conserven i el descobriment per sitemap torna a proposar els mateixos
+   enllaços: la mateixa fila entrava dues vegades. `web._unics_per_id` deixa una
+   fila per id abans d'escriure l'índex, amb preferència per la que té text.
+2. **Dates amb l'any a zero** («0018-10-18» a Albesa, «0011-02-10» a Palamós,
+   «0005-12-21» a Tivissa): les dades obertes i el RPUC donen l'any amb dos
+   dígits encoixinat a zero. `dates.normalitza_data` el llegeix com del segle
+   XXI i descarta el que continua sent impossible. El mínim d'una data ja
+   desada és 1950 (un PGOU de 1976 és un document de debò; el 1979 de
+   `dates.ANY_MIN` és només per a dates tretes del text).
+3. **Un espai codificat no és una data.** `acta%2027-01-11` a l'acteca de
+   seu-e és «acta 27-01-11», però el parser hi llegia el 2027-01-11: 114 actes
+   amb data de l'any que ve. `dates.data_de_url` desfà el percentatge abans de
+   mirar la URL, i els límits de les dates miren només els dígits, perquè una
+   lletra enganxada (`Acta Ple 2016-04-07E.pdf`) tampoc no amagui la data. Al
+   corpus, 583 dates que havien quedat només amb l'any es van restaurar i més de
+   21.000 que només en tenien l'any van passar a data completa quan la URL la
+   dona.
+4. **El resum del RPUC comptava els errors dins de `sense_text`**: 12 municipis
+   deien 97 sense text quan eren 94 i 3 errors. Ara `errors` és un camp propi.
+5. **87 carpetes de `pagina-sede` sense `_municipi.yaml`**: el portal
+   d'espublico, quan no troba cap document, torna abans d'escriure el yaml. Ara
+   `_desa_buit` també el deixa.
+
+I una cosa que l'auditoria marcava i no és error: `publicada`,
+`dins-anunci`, `modificada` i `no-publicada` són estats propis del planejament
+urbanístic (`scripts/importa-recull.mjs`), no estats desconeguts. L'auditoria
+també admet les dates de l'any que ve, com el motor: els pressupostos de 2027 es
+publiquen el 2026.
+
+Queda pendent a posta el `sha_repetit` (49.585 documents amb el mateix hash en
+dos tipus del mateix municipi): els derivats ja no els compten dos cops i
+`marca-duplicats` no els ha de marcar si no és que es vol canviar l'estat.
