@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08303"
 titol: "Estat d'execució del 1r. trimestre del 2018"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/documents_oficials/estat_execucio/2018/estadis_estat_d_execucio_1r.trim._2018_19042018.pdf"
-data: "2018"
+data: "2018-04-19"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/documents_oficials/estat_execucio/2018/estadis_estat_d_execucio_1r.trim._2018_19042018.pdf"
 pagines: 9
 paraules: 3711

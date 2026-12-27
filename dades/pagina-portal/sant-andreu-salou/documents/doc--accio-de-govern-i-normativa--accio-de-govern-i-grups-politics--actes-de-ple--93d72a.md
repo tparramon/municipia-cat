@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2024/fa285f55-9f75-45c3-8079-7a3c566e4a24/ACTA%20PE%20SAS%2026062024.pdf"
-data: "2024"
+data: "2024-06-26"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2024/fa285f55-9f75-45c3-8079-7a3c566e4a24/ACTA%20PE%20SAS%2026062024.pdf"
 pagines: 8
 paraules: 2529

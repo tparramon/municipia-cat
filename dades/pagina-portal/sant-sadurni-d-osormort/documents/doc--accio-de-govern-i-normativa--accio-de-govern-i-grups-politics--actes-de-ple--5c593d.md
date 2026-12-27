@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824180001/2026/89b9e5ac-830c-49da-b8a6-919007f2eac7/ACTA_PLE%206_2026%20EXTRAORDINARIA%2002112026.pdf"
-data: "2026"
+data: "2026-11-02"
 pdf: "https://media.seu-e.cat/acteca/824180001/2026/89b9e5ac-830c-49da-b8a6-919007f2eac7/ACTA_PLE%206_2026%20EXTRAORDINARIA%2002112026.pdf"
 pagines: 2
 paraules: 528

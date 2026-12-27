@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809610007/2024/8831551a-a738-49ae-bb5c-d0c8863c506a/Acta%20Ple%2030-09-2024%20Estat%20de%20la%20ciutat.pdf"
-data: "2024"
+data: "2024-09-30"
 pdf: "https://media.seu-e.cat/acteca/809610007/2024/8831551a-a738-49ae-bb5c-d0c8863c506a/Acta%20Ple%2030-09-2024%20Estat%20de%20la%20ciutat.pdf"
 pagines: 3
 paraules: 831

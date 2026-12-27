@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2018/3ae0499a-afc7-46aa-bff3-31fdd22d10e1/Acta%20del%20Ple%2024-07-2018-signat.pdf"
-data: "2018"
+data: "2018-07-24"
 pdf: "https://media.seu-e.cat/acteca/817860009/2018/3ae0499a-afc7-46aa-bff3-31fdd22d10e1/Acta%20del%20Ple%2024-07-2018-signat.pdf"
 pagines: 1
 paraules: 252

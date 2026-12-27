@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17159"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715950006/2024/0db2fdf1-b86d-46f9-aa23-81a96486ba6e/Acta%204%20Ple%2014052024.pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://media.seu-e.cat/acteca/1715950006/2024/0db2fdf1-b86d-46f9-aa23-81a96486ba6e/Acta%204%20Ple%2014052024.pdf"
 pagines: 3
 paraules: 756

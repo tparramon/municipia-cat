@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710300000/2020/15b2bce4-b4ef-428e-ad0c-d83f84c6d1fb/ple%201%20ord%2003022020.pdf"
-data: "2020"
+data: "2020-02-03"
 pdf: "https://media.seu-e.cat/acteca/1710300000/2020/15b2bce4-b4ef-428e-ad0c-d83f84c6d1fb/ple%201%20ord%2003022020.pdf"
 pagines: 18
 paraules: 6798

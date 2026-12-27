@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514840003/2010/1f288e98-cb41-4daf-865d-99c334ba51b5/09%202010_dia%2010-12-2010.pdf"
-data: "2010"
+data: "2010-12-10"
 pdf: "https://media.seu-e.cat/acteca/2514840003/2010/1f288e98-cb41-4daf-865d-99c334ba51b5/09%202010_dia%2010-12-2010.pdf"
 pagines: 11
 paraules: 3861

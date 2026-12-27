@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "Acta Ple 23 de novembre de 2021"
 url: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/ACTA_PLE_2022_1_ACTA_PLE_23_DE_NOVEMBRE_DE_2021_13122021.pdf"
-data: "2021"
+data: "2021-12-13"
 pdf: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/ACTA_PLE_2022_1_ACTA_PLE_23_DE_NOVEMBRE_DE_2021_13122021.pdf"
 pagines: 31
 paraules: 12069

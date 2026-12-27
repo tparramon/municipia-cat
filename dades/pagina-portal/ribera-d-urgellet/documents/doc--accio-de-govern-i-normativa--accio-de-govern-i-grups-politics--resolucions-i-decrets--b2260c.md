@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 78/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+78+APROVACIO+CONVENI+MONTANT+A+COLLDARNAT+25062021.pdf/993ff348-25de-410c-94be-a9e6115e29dd"
-data: "2021"
+data: "2021-06-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+78+APROVACIO+CONVENI+MONTANT+A+COLLDARNAT+25062021.pdf/993ff348-25de-410c-94be-a9e6115e29dd"
 pagines: 2
 paraules: 757

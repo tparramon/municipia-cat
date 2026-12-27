@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2015/357477c3-e02d-431d-9e45-6f2558e8a281/01%2008%20002%20008%202015%20ACTA%20PLE%20ORDINARI%2028102015.pdf"
-data: "2015"
+data: "2015-10-28"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2015/357477c3-e02d-431d-9e45-6f2558e8a281/01%2008%20002%20008%202015%20ACTA%20PLE%20ORDINARI%2028102015.pdf"
 pagines: 4
 paraules: 1619

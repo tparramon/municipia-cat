@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 25/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+25+LLIC+OBRES+JOSEP+GALABERT+14032022.pdf/a208611d-c8d3-4880-a3ca-e0ee268ba560"
-data: "2022"
+data: "2022-03-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+25+LLIC+OBRES+JOSEP+GALABERT+14032022.pdf/a208611d-c8d3-4880-a3ca-e0ee268ba560"
 pagines: 2
 paraules: 555

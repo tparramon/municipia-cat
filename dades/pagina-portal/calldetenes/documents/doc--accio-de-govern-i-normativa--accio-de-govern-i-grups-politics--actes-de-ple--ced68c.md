@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2012/f5eeb37e-ee57-4918-8a1c-a5845eba6971/15.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%205-11-2012-INTERVENCIONS.docx"
-data: "2012"
+data: "2012-11-05"
 pdf: "https://media.seu-e.cat/acteca/803700000/2012/f5eeb37e-ee57-4918-8a1c-a5845eba6971/15.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%205-11-2012-INTERVENCIONS.docx"
 pagines: 1
 paraules: 8030

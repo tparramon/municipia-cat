@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2022/74ff0c4f-4c6c-4932-a1df-f3f7d076f8e2/ACTA%20AP%2003-22%20-%2026-05-22.pdf"
-data: "2026-05-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2022/74ff0c4f-4c6c-4932-a1df-f3f7d076f8e2/ACTA%20AP%2003-22%20-%2026-05-22.pdf"
 pagines: 30
 paraules: 13633

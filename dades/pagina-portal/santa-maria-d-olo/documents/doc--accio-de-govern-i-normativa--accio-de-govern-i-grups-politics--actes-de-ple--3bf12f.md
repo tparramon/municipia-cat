@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2016/8637fa0d-3017-48e0-8371-301cca7dbdfc/ACTA%2009_16%20EXTRAORDINARIA%2022122016.pdf"
-data: "2016"
+data: "2016-12-22"
 pdf: "https://media.seu-e.cat/acteca/825890004/2016/8637fa0d-3017-48e0-8371-301cca7dbdfc/ACTA%2009_16%20EXTRAORDINARIA%2022122016.pdf"
 pagines: 24
 paraules: 12264

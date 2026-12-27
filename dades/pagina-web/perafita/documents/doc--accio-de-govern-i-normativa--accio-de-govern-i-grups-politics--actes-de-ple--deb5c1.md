@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "Acta del ple del 23 de novembre de 2017"
 url: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2017/2017-11-23_acta.pdf"
-data: "2017"
+data: "2017-11-23"
 pdf: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2017/2017-11-23_acta.pdf"
 pagines: 10
 paraules: 3612

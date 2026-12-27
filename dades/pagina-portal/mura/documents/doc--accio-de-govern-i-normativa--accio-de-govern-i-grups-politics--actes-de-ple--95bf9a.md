@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813980001/2025/827cbdb5-c589-4e9c-80cc-a2df3a404c3b/ACTA_3_29042025.pdf"
-data: "2025"
+data: "2025-04-29"
 pdf: "https://media.seu-e.cat/acteca/813980001/2025/827cbdb5-c589-4e9c-80cc-a2df3a404c3b/ACTA_3_29042025.pdf"
 pagines: 28
 paraules: 14882

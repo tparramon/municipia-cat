@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 28 de setembre de 2020"
 url: "https://www.ametlla.cat/media/repository/jgl/2020/SETEMBRE_20/JGL_28092020.pdf"
-data: "2020"
+data: "2020-09-28"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2020/SETEMBRE_20/JGL_28092020.pdf"
 pagines: 1
 paraules: 294

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304190004/2019/0067d433-4a8e-4400-893b-94ca21559503/Acta%20Ple%20Extra%2030-04-2019.pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://media.seu-e.cat/acteca/4304190004/2019/0067d433-4a8e-4400-893b-94ca21559503/Acta%20Ple%20Extra%2030-04-2019.pdf"
 pagines: 2
 paraules: 571

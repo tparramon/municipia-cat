@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2016/6167da31-a55d-4a86-8887-ff996442cef9/ACTA%20PLE%20ORDINARI%2002092016.pdf"
-data: "2016"
+data: "2016-09-02"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2016/6167da31-a55d-4a86-8887-ff996442cef9/ACTA%20PLE%20ORDINARI%2002092016.pdf"
 pagines: 14
 paraules: 6189

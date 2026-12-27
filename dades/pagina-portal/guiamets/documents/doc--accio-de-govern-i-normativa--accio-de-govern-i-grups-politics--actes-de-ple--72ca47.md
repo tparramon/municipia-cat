@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2020/c53270e0-7a27-4963-94e2-c360a086054d/1-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2030-01-2020.pdf"
-data: "2020"
+data: "2020-01-30"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2020/c53270e0-7a27-4963-94e2-c360a086054d/1-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2030-01-2020.pdf"
 pagines: 6
 paraules: 1775

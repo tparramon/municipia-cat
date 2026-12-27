@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2026/5c779e28-10de-4259-99ba-e1127e3220b5/2026-3%20Acta%20del%20Ple%202026-0003,%2008-06-2026.pdf"
-data: "2026"
+data: "2026-06-08"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2026/5c779e28-10de-4259-99ba-e1127e3220b5/2026-3%20Acta%20del%20Ple%202026-0003,%2008-06-2026.pdf"
 pagines: 5
 paraules: 1511

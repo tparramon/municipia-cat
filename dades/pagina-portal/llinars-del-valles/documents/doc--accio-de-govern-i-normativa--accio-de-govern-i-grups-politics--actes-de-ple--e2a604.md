@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2020/844b5e0c-74b4-4a0a-b06d-ee7be66f5d74/Acta%20Ple%20ordinari%2028-09-2020.pdf"
-data: "2020"
+data: "2020-09-28"
 pdf: "https://media.seu-e.cat/acteca/810690004/2020/844b5e0c-74b4-4a0a-b06d-ee7be66f5d74/Acta%20Ple%20ordinari%2028-09-2020.pdf"
 pagines: 14
 paraules: 4448

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2023/461d7b9c-0607-444c-899e-dcd9c61533c1/PLE_6_27062023_%20ORGANITZACIO_I_FUNCIONAMENT_AJUNTAMENT.pdf"
-data: "2023"
+data: "2023-06-27"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2023/461d7b9c-0607-444c-899e-dcd9c61533c1/PLE_6_27062023_%20ORGANITZACIO_I_FUNCIONAMENT_AJUNTAMENT.pdf"
 pagines: 7
 paraules: 4144

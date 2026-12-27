@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2021/15f67836-ac69-43fa-b877-70c10f91e8cd/8%20-%20%20Acta%20Ple%20SE%2022-12-2021.pdf"
-data: "2021"
+data: "2021-12-22"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2021/15f67836-ac69-43fa-b877-70c10f91e8cd/8%20-%20%20Acta%20Ple%20SE%2022-12-2021.pdf"
 pagines: 11
 paraules: 5362

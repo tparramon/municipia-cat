@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807060009/2025/f97e3170-80c5-4a9c-b491-d7a1fddd9606/ACTA%20DEL%20PLE%202025-0001%20[ACTA_PLE%20SESSIO%20ORDINARIA%2029%20DE%20GENER%20DE%202025%2029012025.pdf"
-data: "2025"
+data: "2025-01-29"
 pdf: "https://media.seu-e.cat/acteca/807060009/2025/f97e3170-80c5-4a9c-b491-d7a1fddd9606/ACTA%20DEL%20PLE%202025-0001%20[ACTA_PLE%20SESSIO%20ORDINARIA%2029%20DE%20GENER%20DE%202025%2029012025.pdf"
 pagines: 11
 paraules: 5006

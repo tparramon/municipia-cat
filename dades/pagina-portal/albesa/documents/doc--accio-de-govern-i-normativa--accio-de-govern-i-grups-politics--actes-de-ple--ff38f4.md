@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2018/3947548e-b28e-4fa5-b28e-54789c8fb231/02%20ACTA%20EXTRAORDINARIADEL%20PLE%2026-02-2018%20PENENET%20DE%20REMETRE%20GOVERNACIO.pdf"
-data: "2018"
+data: "2018-02-26"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2018/3947548e-b28e-4fa5-b28e-54789c8fb231/02%20ACTA%20EXTRAORDINARIADEL%20PLE%2026-02-2018%20PENENET%20DE%20REMETRE%20GOVERNACIO.pdf"
 pagines: 6
 paraules: 2813

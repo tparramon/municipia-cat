@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2017/9aacfe08-f742-4e6b-8193-aa09abcf6c0a/ACTA%20PO%201-06-2017.pdf"
-data: "2017"
+data: "2017-06-01"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2017/9aacfe08-f742-4e6b-8193-aa09abcf6c0a/ACTA%20PO%201-06-2017.pdf"
 pagines: 31
 paraules: 10566

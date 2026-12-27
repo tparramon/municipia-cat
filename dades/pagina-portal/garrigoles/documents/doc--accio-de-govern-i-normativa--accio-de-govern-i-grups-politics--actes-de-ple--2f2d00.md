@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707670005/2017/90fe0698-c0a0-4aab-b2c5-688d3e28c782/2-Acta%20Ple%2021-06-2017.doc"
-data: "2017"
+data: "2017-06-21"
 pdf: "https://media.seu-e.cat/acteca/1707670005/2017/90fe0698-c0a0-4aab-b2c5-688d3e28c782/2-Acta%20Ple%2021-06-2017.doc"
 pagines: 1
 paraules: 2617

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2015/10a103b3-cb0b-4b01-8f84-388d028cebce/acta%202.%2015-05-2015.pdf"
-data: "2015"
+data: "2015-05-15"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2015/10a103b3-cb0b-4b01-8f84-388d028cebce/acta%202.%2015-05-2015.pdf"
 pagines: 4
 paraules: 1387

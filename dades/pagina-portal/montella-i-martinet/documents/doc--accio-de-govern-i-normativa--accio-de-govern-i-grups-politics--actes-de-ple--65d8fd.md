@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2023/c0a0b1ee-9b50-40df-8fe1-d1fa522c1700/06%2024-07-2023%20-sense%20dades%20personals-.pdf"
-data: "2023"
+data: "2023-07-24"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2023/c0a0b1ee-9b50-40df-8fe1-d1fa522c1700/06%2024-07-2023%20-sense%20dades%20personals-.pdf"
 pagines: 14
 paraules: 6742

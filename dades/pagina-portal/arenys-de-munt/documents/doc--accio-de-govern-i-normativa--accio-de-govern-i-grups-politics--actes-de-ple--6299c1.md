@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2025/584a78a1-d664-44c9-838f-a58e243fa8ee/13%20Ple%2016-12-2025_anonimitzada.pdf"
-data: "2025"
+data: "2025-12-16"
 pdf: "https://media.seu-e.cat/acteca/800760009/2025/584a78a1-d664-44c9-838f-a58e243fa8ee/13%20Ple%2016-12-2025_anonimitzada.pdf"
 pagines: 109
 paraules: 35001

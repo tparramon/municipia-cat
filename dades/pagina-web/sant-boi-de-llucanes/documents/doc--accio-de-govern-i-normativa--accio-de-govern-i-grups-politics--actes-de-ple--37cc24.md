@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinària del ple del dia 14 de gener de 2026"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/01/ACTA_PLE_2026_1_ORDINARI_14012026.pdf"
-data: "2026"
+data: "2026-01-14"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/01/ACTA_PLE_2026_1_ORDINARI_14012026.pdf"
 pagines: 5
 paraules: 2518

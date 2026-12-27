@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2022/f8daddf1-f221-432a-a388-0346fdb57c40/ACTA%20PL-2022-01%2014-03-2022%20ordinari.pdf"
-data: "2022"
+data: "2022-03-14"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2022/f8daddf1-f221-432a-a388-0346fdb57c40/ACTA%20PL-2022-01%2014-03-2022%20ordinari.pdf"
 pagines: 75
 paraules: 29071

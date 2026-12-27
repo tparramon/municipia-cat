@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08286"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828610007/2010/015bf4ee-414a-4bae-a0b8-a0a3da279991/Ple%202010-12-01%20%2046-VIII.doc"
-data: "2010"
+data: "2010-12-01"
 pdf: "https://media.seu-e.cat/acteca/828610007/2010/015bf4ee-414a-4bae-a0b8-a0a3da279991/Ple%202010-12-01%20%2046-VIII.doc"
 pagines: 1
 paraules: 4461

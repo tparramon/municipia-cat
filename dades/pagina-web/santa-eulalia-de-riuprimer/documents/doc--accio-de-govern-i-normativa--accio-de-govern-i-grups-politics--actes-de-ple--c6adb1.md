@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple ordinari del 18 de maig 2015"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2015/acta_2015-05-18.pdf"
-data: "2015"
+data: "2015-05-18"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2015/acta_2015-05-18.pdf"
 pagines: 4
 paraules: 1459

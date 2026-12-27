@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2011/cce0cfb7-6d8b-49c9-9c30-75b9384ba5a3/APEX%2022-11-2011.pdf"
-data: "2011"
+data: "2011-11-22"
 pdf: "https://media.seu-e.cat/acteca/826130008/2011/cce0cfb7-6d8b-49c9-9c30-75b9384ba5a3/APEX%2022-11-2011.pdf"
 pagines: 6
 paraules: 2474

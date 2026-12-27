@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 10. ACTA DE LA SESSIÓ DEL PLE DE L'AJUNTAMENT DEL DIA 4 DE NOVEMBRE DE 2022"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2023/07/4-11-2022.pdf"
-data: "2022"
+data: "2022-11-04"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2023/07/4-11-2022.pdf"
 pagines: 34
 paraules: 13744

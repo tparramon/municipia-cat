@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2017/da5cbe63-cbc1-48ac-938f-5808738ee555/ACTA%20DEL%20PLE%202017-0001%20[ACTA%20PLE%20EXTRAORDINARI%2008-06-2017].pdf"
-data: "2017"
+data: "2017-06-08"
 pdf: "https://media.seu-e.cat/acteca/809960009/2017/da5cbe63-cbc1-48ac-938f-5808738ee555/ACTA%20DEL%20PLE%202017-0001%20[ACTA%20PLE%20EXTRAORDINARI%2008-06-2017].pdf"
 pagines: 2
 paraules: 860

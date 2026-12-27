@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2019/48943242-b72b-43a8-80b6-88164e70b603/Acta%209.2019.%2014-10-2019.pdf"
-data: "2019"
+data: "2019-10-14"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2019/48943242-b72b-43a8-80b6-88164e70b603/Acta%209.2019.%2014-10-2019.pdf"
 pagines: 5
 paraules: 1827

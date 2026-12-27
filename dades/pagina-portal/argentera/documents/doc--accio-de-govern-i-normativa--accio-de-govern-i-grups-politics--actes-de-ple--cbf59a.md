@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301730008/2013/6abad199-d116-4e8d-b443-8eaa04dba2df/acta%20ple%2005-07-2013.pdf"
-data: "2013"
+data: "2013-07-05"
 pdf: "https://media.seu-e.cat/acteca/4301730008/2013/6abad199-d116-4e8d-b443-8eaa04dba2df/acta%20ple%2005-07-2013.pdf"
 pagines: 9
 paraules: 4750

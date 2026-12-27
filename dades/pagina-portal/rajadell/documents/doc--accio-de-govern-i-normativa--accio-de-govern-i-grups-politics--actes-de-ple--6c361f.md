@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2021/1fbaa061-cec1-4728-badc-511e7fa7bf65/ACTA_PLE_2021_8_Ordinari%2029-09-2021.pdf"
-data: "2021"
+data: "2021-09-29"
 pdf: "https://media.seu-e.cat/acteca/817860009/2021/1fbaa061-cec1-4728-badc-511e7fa7bf65/ACTA_PLE_2021_8_Ordinari%2029-09-2021.pdf"
 pagines: 14
 paraules: 4625

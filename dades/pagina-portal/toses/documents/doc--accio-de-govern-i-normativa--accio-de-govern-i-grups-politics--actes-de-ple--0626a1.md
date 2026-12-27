@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2023/35690316-91ff-4048-b821-1591ec01a836/5.ACTA%20PLE%2017-06-23%20constitucio.pdf"
-data: "2017-06-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2023/35690316-91ff-4048-b821-1591ec01a836/5.ACTA%20PLE%2017-06-23%20constitucio.pdf"
 pagines: 4
 paraules: 1144

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2025/1a9f5b39-dca3-4c07-a606-e2d81f53d0e9/10-PLE%20EXTRA%20URG%2016-12-2025.pdf"
-data: "2025"
+data: "2025-12-16"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2025/1a9f5b39-dca3-4c07-a606-e2d81f53d0e9/10-PLE%20EXTRA%20URG%2016-12-2025.pdf"
 pagines: 18
 paraules: 8303

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17120"
 titol: "Raport extracte jgl28092020"
 url: "https://www.palau-saverdera.cat/wp-content/uploads/2020/10/raport_extracte_jgl28092020.pdf"
-data: "2020"
+data: "2020-09-28"
 pdf: "https://www.palau-saverdera.cat/wp-content/uploads/2020/10/raport_extracte_jgl28092020.pdf"
 pagines: 9
 paraules: 455

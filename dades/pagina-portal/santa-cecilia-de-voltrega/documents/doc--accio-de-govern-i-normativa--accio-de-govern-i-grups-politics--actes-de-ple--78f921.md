@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824390004/2017/d34d8740-7ed8-4519-8f5b-5ffa688dc3b1/PLE%204..%2026-09-2017.docx"
-data: "2017"
+data: "2017-09-26"
 pdf: "https://media.seu-e.cat/acteca/824390004/2017/d34d8740-7ed8-4519-8f5b-5ffa688dc3b1/PLE%204..%2026-09-2017.docx"
 pagines: 1
 paraules: 2667

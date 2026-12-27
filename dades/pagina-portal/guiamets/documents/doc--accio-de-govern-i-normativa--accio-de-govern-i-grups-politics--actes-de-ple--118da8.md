@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2016/38004d13-3470-4ad6-9be7-be0e57f4caf5/8%20-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2021-12-2016.pdf"
-data: "2016"
+data: "2016-12-21"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2016/38004d13-3470-4ad6-9be7-be0e57f4caf5/8%20-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2021-12-2016.pdf"
 pagines: 14
 paraules: 4304

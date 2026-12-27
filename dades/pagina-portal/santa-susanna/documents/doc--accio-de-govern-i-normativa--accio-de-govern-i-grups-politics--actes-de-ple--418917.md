@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2025/fc413d78-1302-429a-a1d3-0124bb4e2b44/4.%20APOR25032025_sgt.pdf"
-data: "2025"
+data: "2025-03-25"
 pdf: "https://media.seu-e.cat/acteca/826130008/2025/fc413d78-1302-429a-a1d3-0124bb4e2b44/4.%20APOR25032025_sgt.pdf"
 pagines: 32
 paraules: 13167

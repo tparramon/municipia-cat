@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2023/6732978d-688e-4e55-84ca-281c3c0f33bc/10-23%20Acta%20de%20la%20sessi%f3%20del%20Ple%20del%2017-08-2023.pdf"
-data: "2023"
+data: "2023-08-17"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2023/6732978d-688e-4e55-84ca-281c3c0f33bc/10-23%20Acta%20de%20la%20sessi%f3%20del%20Ple%20del%2017-08-2023.pdf"
 pagines: 30
 paraules: 11408

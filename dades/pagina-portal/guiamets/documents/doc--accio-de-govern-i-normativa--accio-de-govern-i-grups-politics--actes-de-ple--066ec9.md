@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2024/60ddeb0e-28e1-49c0-8613-58b3752ce3d2/4-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2013-05-2024.pdf"
-data: "2024"
+data: "2024-05-13"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2024/60ddeb0e-28e1-49c0-8613-58b3752ce3d2/4-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2013-05-2024.pdf"
 pagines: 5
 paraules: 2201

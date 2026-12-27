@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2011/6a07a320-fffa-463f-a2f1-2b96f191508b/Ple%20n%BA2%20ord.%2027-01-2011.doc"
-data: "2011"
+data: "2011-01-27"
 pdf: "https://media.seu-e.cat/acteca/804250006/2011/6a07a320-fffa-463f-a2f1-2b96f191508b/Ple%20n%BA2%20ord.%2027-01-2011.doc"
 pagines: 1
 paraules: 5440

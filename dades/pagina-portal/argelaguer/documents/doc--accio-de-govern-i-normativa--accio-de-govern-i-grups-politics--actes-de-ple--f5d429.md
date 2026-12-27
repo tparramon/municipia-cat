@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2020/97487ea8-d4f1-492e-a5ac-55f4c1530f5b/PLE%2029042020%20SIGNAT.pdf"
-data: "2020"
+data: "2020-04-29"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2020/97487ea8-d4f1-492e-a5ac-55f4c1530f5b/PLE%2029042020%20SIGNAT.pdf"
 pagines: 12
 paraules: 816

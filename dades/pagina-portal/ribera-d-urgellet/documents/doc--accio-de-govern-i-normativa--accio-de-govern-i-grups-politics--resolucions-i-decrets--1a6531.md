@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 148/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+148+AUTORITZA+CONNEXIO+AIGUA+MAPISAOIL+30092024.pdf/3f0360d5-ce89-44f4-8e36-a2b0d11ce091"
-data: "2024"
+data: "2024-09-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+148+AUTORITZA+CONNEXIO+AIGUA+MAPISAOIL+30092024.pdf/3f0360d5-ce89-44f4-8e36-a2b0d11ce091"
 pagines: 5
 paraules: 1079

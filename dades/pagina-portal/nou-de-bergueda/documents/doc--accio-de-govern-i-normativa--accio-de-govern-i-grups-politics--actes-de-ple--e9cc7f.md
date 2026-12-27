@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08142"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814240003/2015/d2c1f1c3-f15f-4007-beba-2ec94381084b/ACTA%2016-4-2015.docx"
-data: "2015"
+data: "2015-04-16"
 pdf: "https://media.seu-e.cat/acteca/814240003/2015/d2c1f1c3-f15f-4007-beba-2ec94381084b/ACTA%2016-4-2015.docx"
 pagines: 1
 paraules: 4639

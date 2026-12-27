@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 78/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+78+EDISTRIBUCION+13062022.pdf/f9cbc61e-a47e-40fa-a3da-067eafe7cca7"
-data: "2022"
+data: "2022-06-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+78+EDISTRIBUCION+13062022.pdf/f9cbc61e-a47e-40fa-a3da-067eafe7cca7"
 pagines: 2
 paraules: 582

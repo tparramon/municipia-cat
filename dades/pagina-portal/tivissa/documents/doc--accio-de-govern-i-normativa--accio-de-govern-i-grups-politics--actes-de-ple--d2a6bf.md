@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43150"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315080001/2014/e35963ce-7b89-41af-9bce-ee0b4478ba43/08%20Ple%20-%2031-10-2014.pdf"
-data: "2014"
+data: "2014-10-31"
 pdf: "https://media.seu-e.cat/acteca/4315080001/2014/e35963ce-7b89-41af-9bce-ee0b4478ba43/08%20Ple%20-%2031-10-2014.pdf"
 pagines: 9
 paraules: 3605

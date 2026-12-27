@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 108/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+108+PAGAMENTS+SETEMBRE+22092023.pdf/ee8e3eb6-c3d8-46b7-81ba-f6e17ff0cd78"
-data: "2023"
+data: "2023-09-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+108+PAGAMENTS+SETEMBRE+22092023.pdf/ee8e3eb6-c3d8-46b7-81ba-f6e17ff0cd78"
 pagines: 3
 paraules: 628

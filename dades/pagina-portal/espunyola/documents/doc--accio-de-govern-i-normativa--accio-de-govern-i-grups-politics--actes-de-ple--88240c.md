@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2026/72dc8b24-de03-4424-8f56-41709ffadf52/ACTA_PLE_2026_2_ORDINARI%20DE%2023%20DE%20MAR%c7_23062026.PDF"
-data: "2026"
+data: "2026-06-23"
 pdf: "https://media.seu-e.cat/acteca/807870005/2026/72dc8b24-de03-4424-8f56-41709ffadf52/ACTA_PLE_2026_2_ORDINARI%20DE%2023%20DE%20MAR%c7_23062026.PDF"
 pagines: 6
 paraules: 2501

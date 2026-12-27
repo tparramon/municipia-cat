@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2023/6d4f90fc-1bb5-4380-82d5-77260863ded9/20230920_Acta_Acta%20ple_ACTA%20DEL%20PLE%202023-0005%20[ACTA%20PLE%20CONSTITUCI%d3%2017-06-2023].pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/809960009/2023/6d4f90fc-1bb5-4380-82d5-77260863ded9/20230920_Acta_Acta%20ple_ACTA%20DEL%20PLE%202023-0005%20[ACTA%20PLE%20CONSTITUCI%d3%2017-06-2023].pdf"
 pagines: 4
 paraules: 1726

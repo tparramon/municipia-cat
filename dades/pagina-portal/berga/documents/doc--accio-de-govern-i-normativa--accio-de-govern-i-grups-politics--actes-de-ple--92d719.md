@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2024/d39ba62f-4844-482d-a8d7-12f4260a2924/ACTA%20PLE%202024-05%2004-04-24%20ANONIMITZADA.pdf"
-data: "2004-04-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/802290004/2024/d39ba62f-4844-482d-a8d7-12f4260a2924/ACTA%20PLE%202024-05%2004-04-24%20ANONIMITZADA.pdf"
 pagines: 71
 paraules: 33432

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806730008/2013/dc18d07f-5388-46f7-8635-e9a7b1637ad2/Ple%202013-10-30.pdf"
-data: "2013"
+data: "2013-10-30"
 pdf: "https://media.seu-e.cat/acteca/806730008/2013/dc18d07f-5388-46f7-8635-e9a7b1637ad2/Ple%202013-10-30.pdf"
 pagines: 20
 paraules: 8322

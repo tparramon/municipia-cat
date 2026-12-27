@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301200000/2022/1bcbb4dc-5e3e-4d2c-ad04-2e0bc3f60446/Acta%20JGL%202022-04-25.pdf"
-data: "2022"
+data: "2022-04-25"
 pdf: "https://media.seu-e.cat/acteca/4301200000/2022/1bcbb4dc-5e3e-4d2c-ad04-2e0bc3f60446/Acta%20JGL%202022-04-25.pdf"
 pagines: 13
 paraules: 6232

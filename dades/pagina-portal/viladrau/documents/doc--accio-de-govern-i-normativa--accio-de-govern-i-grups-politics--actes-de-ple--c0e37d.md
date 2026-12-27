@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2016/cb397ae4-6c12-4c8d-9f2b-06b0f80b86cf/01%2008%20002%20014%202015%20ACTA_PLE%2008012016.pdf"
-data: "2016"
+data: "2016-01-08"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2016/cb397ae4-6c12-4c8d-9f2b-06b0f80b86cf/01%2008%20002%20014%202015%20ACTA_PLE%2008012016.pdf"
 pagines: 12
 paraules: 5513

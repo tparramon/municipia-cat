@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2020/0e361453-8f58-4c44-b7a4-5b4794c8ab2f/ACTA%2024-1-2020.pdf"
-data: "2020"
+data: "2020-01-24"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2020/0e361453-8f58-4c44-b7a4-5b4794c8ab2f/ACTA%2024-1-2020.pdf"
 pagines: 2
 paraules: 543

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2015/26883155-41b0-422c-b65f-1f315860ba04/ACTA%20PE%2023-11-2015.doc"
-data: "2015"
+data: "2015-11-23"
 pdf: "https://media.seu-e.cat/acteca/803120002/2015/26883155-41b0-422c-b65f-1f315860ba04/ACTA%20PE%2023-11-2015.doc"
 pagines: 1
 paraules: 1199

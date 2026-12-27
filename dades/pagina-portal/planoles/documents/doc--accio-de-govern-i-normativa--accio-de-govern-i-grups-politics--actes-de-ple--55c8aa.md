@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2022/a15f8f14-5635-473b-bd22-7a94aa219391/9.ACTA%20PLE%2014-11-22%20ordinari.pdf"
-data: "2014-11-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2022/a15f8f14-5635-473b-bd22-7a94aa219391/9.ACTA%20PLE%2014-11-22%20ordinari.pdf"
 pagines: 14
 paraules: 5198

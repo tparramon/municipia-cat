@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2025/eda67e2e-e917-4357-a9d3-b8b053ee5043/ACTA%20PEU%2010-11-2025.pdf"
-data: "2025"
+data: "2025-11-10"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2025/eda67e2e-e917-4357-a9d3-b8b053ee5043/ACTA%20PEU%2010-11-2025.pdf"
 pagines: 6
 paraules: 2820

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2023/feedc3e5-c78d-4139-b6dd-318dca173528/ACTA_PLE_2023_10_ORDINARI%2025%20DE%20NOVEMBRE_07122023.PDF"
-data: "2023"
+data: "2023-12-07"
 pdf: "https://media.seu-e.cat/acteca/807870005/2023/feedc3e5-c78d-4139-b6dd-318dca173528/ACTA_PLE_2023_10_ORDINARI%2025%20DE%20NOVEMBRE_07122023.PDF"
 pagines: 13
 paraules: 4944

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17105"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710580001/2024/39d758f2-cf2c-41a6-887b-b6be66e1850f/Acta_ple_extraordinari_30042024.pdf"
-data: "2024"
+data: "2024-04-30"
 pdf: "https://media.seu-e.cat/acteca/1710580001/2024/39d758f2-cf2c-41a6-887b-b6be66e1850f/Acta_ple_extraordinari_30042024.pdf"
 pagines: 14
 paraules: 4608

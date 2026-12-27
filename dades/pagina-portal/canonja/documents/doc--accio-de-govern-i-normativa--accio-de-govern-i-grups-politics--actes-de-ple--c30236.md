@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43907"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390760009/2015/8a472733-d686-4930-9f2b-dc9f5a462828/11.-%20ACTA%20ple%20ordinari%203-12-2015.pdf"
-data: "2015"
+data: "2015-12-03"
 pdf: "https://media.seu-e.cat/acteca/4390760009/2015/8a472733-d686-4930-9f2b-dc9f5a462828/11.-%20ACTA%20ple%20ordinari%203-12-2015.pdf"
 pagines: 33
 paraules: 14439

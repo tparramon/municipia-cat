@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple de 18 de desembre de 2025 - Extraordinari"
 url: "https://www.elpont.cat/media/repository/plens/2025/12_DESEMBRE/10-25_Convocatoria_ple_18-12-2025.pdf"
-data: "2025"
+data: "2025-12-18"
 pdf: "https://www.elpont.cat/media/repository/plens/2025/12_DESEMBRE/10-25_Convocatoria_ple_18-12-2025.pdf"
 pagines: 1
 paraules: 199

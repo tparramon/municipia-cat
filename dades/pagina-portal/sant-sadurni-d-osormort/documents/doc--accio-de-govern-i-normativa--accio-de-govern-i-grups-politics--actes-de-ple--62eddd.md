@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824180001/2024/28fc74aa-fca0-48bd-b75c-c8ddd22c0477/ACTA_PLE%204_2024%20ORDINARI%2003062024.pdf"
-data: "2024"
+data: "2024-06-03"
 pdf: "https://media.seu-e.cat/acteca/824180001/2024/28fc74aa-fca0-48bd-b75c-c8ddd22c0477/ACTA_PLE%204_2024%20ORDINARI%2003062024.pdf"
 pagines: 5
 paraules: 1982

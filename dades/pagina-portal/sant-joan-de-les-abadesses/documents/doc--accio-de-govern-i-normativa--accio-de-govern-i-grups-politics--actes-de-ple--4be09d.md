@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2024/1cade99f-48a2-44ce-bd55-c90d1f6a780c/5.%20ACTA%20PLE%20DE%2012052024.pdf"
-data: "2024"
+data: "2024-05-12"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2024/1cade99f-48a2-44ce-bd55-c90d1f6a780c/5.%20ACTA%20PLE%20DE%2012052024.pdf"
 pagines: 2
 paraules: 458

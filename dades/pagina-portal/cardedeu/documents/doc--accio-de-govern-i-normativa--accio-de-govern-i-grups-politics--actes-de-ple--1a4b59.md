@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2014/140cf772-abc2-468e-bf2a-83bf1c654cbe/03.%20Acta%20Ple%20n%BA%2003%20-%20extraordinari%2006-03-2014.doc"
-data: "2014"
+data: "2014-03-06"
 pdf: "https://media.seu-e.cat/acteca/804620002/2014/140cf772-abc2-468e-bf2a-83bf1c654cbe/03.%20Acta%20Ple%20n%BA%2003%20-%20extraordinari%2006-03-2014.doc"
 pagines: 1
 paraules: 17239

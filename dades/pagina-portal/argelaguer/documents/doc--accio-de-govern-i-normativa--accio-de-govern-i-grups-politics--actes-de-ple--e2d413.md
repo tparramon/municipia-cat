@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2017/bea65272-72cf-4778-9b8e-1b822d2c5663/ACTA%20PLE%2022112017%20APROVADA.pdf"
-data: "2017"
+data: "2017-11-22"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2017/bea65272-72cf-4778-9b8e-1b822d2c5663/ACTA%20PLE%2022112017%20APROVADA.pdf"
 pagines: 6
 paraules: 2196

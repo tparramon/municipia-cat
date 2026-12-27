@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 152/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+152+LLIC+1A+OCUPA+JULIA+REQUENA+05122022.pdf/a8fbb1af-5392-49ee-8043-67d64741d1e3"
-data: "2022"
+data: "2022-12-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+152+LLIC+1A+OCUPA+JULIA+REQUENA+05122022.pdf/a8fbb1af-5392-49ee-8043-67d64741d1e3"
 pagines: 1
 paraules: 192

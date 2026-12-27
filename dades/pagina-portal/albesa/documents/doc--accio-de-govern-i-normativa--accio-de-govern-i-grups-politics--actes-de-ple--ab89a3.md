@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2023/60b7e4c5-86bf-4af1-8856-1460a4cd2d18/ACTA%20DEL%20PLE%20DE%2005-09-2023%20CORRECTA.pdf"
-data: "2023"
+data: "2023-09-05"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2023/60b7e4c5-86bf-4af1-8856-1460a4cd2d18/ACTA%20DEL%20PLE%20DE%2005-09-2023%20CORRECTA.pdf"
 pagines: 37
 paraules: 21136

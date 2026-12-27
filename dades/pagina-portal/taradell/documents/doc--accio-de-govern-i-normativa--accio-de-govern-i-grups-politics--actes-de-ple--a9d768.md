@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2017/07f083cb-88d7-4ee5-8559-17c957696110/Ple%2011%202017-10-05.pdf"
-data: "2017"
+data: "2017-10-05"
 pdf: "https://media.seu-e.cat/acteca/827850006/2017/07f083cb-88d7-4ee5-8559-17c957696110/Ple%2011%202017-10-05.pdf"
 pagines: 7
 paraules: 2463

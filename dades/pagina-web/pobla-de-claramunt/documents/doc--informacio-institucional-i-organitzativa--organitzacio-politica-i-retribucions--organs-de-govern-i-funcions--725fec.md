@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Decret convocatori ple extraordinari 20 d'octubre de 2022"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2022/DECRET_CONVOCATORIA_Ple_extraordinari_20-10-2022.pdf"
-data: "2022"
+data: "2022-10-20"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2022/DECRET_CONVOCATORIA_Ple_extraordinari_20-10-2022.pdf"
 pagines: 1
 paraules: 396

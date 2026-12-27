@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314440003/2014/c3ca277c-71da-4121-b609-a95868a4e698/18%20%20Ple%2005-03-2014.pdf"
-data: "2014"
+data: "2014-03-05"
 pdf: "https://media.seu-e.cat/acteca/4314440003/2014/c3ca277c-71da-4121-b609-a95868a4e698/18%20%20Ple%2005-03-2014.pdf"
 pagines: 2
 paraules: 1124

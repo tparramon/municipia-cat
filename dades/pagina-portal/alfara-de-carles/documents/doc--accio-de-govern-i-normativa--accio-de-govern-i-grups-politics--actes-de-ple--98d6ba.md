@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2012/b4d4ea7f-0104-405d-aac2-d05ed87d0f83/acta%20extraordinaria%207-05-2012.pdf"
-data: "2012"
+data: "2012-05-07"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2012/b4d4ea7f-0104-405d-aac2-d05ed87d0f83/acta%20extraordinaria%207-05-2012.pdf"
 pagines: 20
 paraules: 6952

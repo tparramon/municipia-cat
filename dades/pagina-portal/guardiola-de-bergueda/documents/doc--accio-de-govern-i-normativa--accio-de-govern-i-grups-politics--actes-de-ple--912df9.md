@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2011/ef46c4b0-eee8-4b1e-9ecb-dc181e7e9bb3/ESBORRANY%20ACTA%20PLE%20EXTRAORDINARI%2024-10-2011.doc"
-data: "2011"
+data: "2011-10-24"
 pdf: "https://media.seu-e.cat/acteca/809960009/2011/ef46c4b0-eee8-4b1e-9ecb-dc181e7e9bb3/ESBORRANY%20ACTA%20PLE%20EXTRAORDINARI%2024-10-2011.doc"
 pagines: 1
 paraules: 415

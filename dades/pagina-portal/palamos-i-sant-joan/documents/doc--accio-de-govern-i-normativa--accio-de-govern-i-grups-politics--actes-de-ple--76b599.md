@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17118"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711810007/2023/c8b95ac8-04f8-497a-be29-66af94bcb39e/Acta_Ple_13_06-11-2023_Extr.pdf"
-data: "2023"
+data: "2023-11-06"
 pdf: "https://media.seu-e.cat/acteca/1711810007/2023/c8b95ac8-04f8-497a-be29-66af94bcb39e/Acta_Ple_13_06-11-2023_Extr.pdf"
 pagines: 11
 paraules: 4065

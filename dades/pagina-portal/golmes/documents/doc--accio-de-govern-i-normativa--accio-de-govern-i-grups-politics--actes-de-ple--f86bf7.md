@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2022/25905c0a-b837-42d7-8836-51d0d0df84c9/1032%200003%202022%20ACTA%20PLE%20EXTRAORDINARI%2003_01062022.pdf"
-data: "2022"
+data: "2022-06-01"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2022/25905c0a-b837-42d7-8836-51d0d0df84c9/1032%200003%202022%20ACTA%20PLE%20EXTRAORDINARI%2003_01062022.pdf"
 pagines: 15
 paraules: 6109

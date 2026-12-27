@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2021/4d3ed918-b4a0-4bcf-8623-ecc687938347/ACTA%20PE%2015092021.pdf"
-data: "2021"
+data: "2021-09-15"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2021/4d3ed918-b4a0-4bcf-8623-ecc687938347/ACTA%20PE%2015092021.pdf"
 pagines: 3
 paraules: 884

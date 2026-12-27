@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2016/f79c4955-dc83-48e7-a78d-45e733cc21ff/ACTA%20PLE%202016-01-28.pdf"
-data: "2016"
+data: "2016-01-28"
 pdf: "https://media.seu-e.cat/acteca/826710007/2016/f79c4955-dc83-48e7-a78d-45e733cc21ff/ACTA%20PLE%202016-01-28.pdf"
 pagines: 34
 paraules: 17813

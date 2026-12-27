@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Document Word Acta Ple municipal 25 de gener de 2022 - Ordinari"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2022/ACTA_PLE_1-2022_ODINARIA_25012022.doc"
-data: "2022"
+data: "2022-01-25"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2022/ACTA_PLE_1-2022_ODINARIA_25012022.doc"
 pagines: 1
 paraules: 10033

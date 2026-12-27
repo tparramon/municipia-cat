@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08104"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810430008/2025/76ec1dff-6167-413c-97ba-2d1a11e1f24e/ACTA_PLE_ORDINARI_NUMERO_3_DATA_30_ABRIL%202025_12062025.pdf"
-data: "2025"
+data: "2025-06-12"
 pdf: "https://media.seu-e.cat/acteca/810430008/2025/76ec1dff-6167-413c-97ba-2d1a11e1f24e/ACTA_PLE_ORDINARI_NUMERO_3_DATA_30_ABRIL%202025_12062025.pdf"
 pagines: 7
 paraules: 2341

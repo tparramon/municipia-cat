@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08303"
 titol: "Convenis formalitzats durant l'any 2018"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/documents_oficials/convenis/estadis_convenis_2018_14022019.pdf"
-data: "2018"
+data: "2019-02-14"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/documents_oficials/convenis/estadis_convenis_2018_14022019.pdf"
 pagines: 1
 paraules: 261

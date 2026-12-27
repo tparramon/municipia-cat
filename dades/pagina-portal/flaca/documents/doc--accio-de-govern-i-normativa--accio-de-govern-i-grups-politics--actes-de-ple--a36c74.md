@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2022/5e029e3e-cb65-4b5e-8d0c-7b5015fae4ee/09-PLE%20ORDINARI%2022-11-2022.pdf"
-data: "2022"
+data: "2022-11-22"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2022/5e029e3e-cb65-4b5e-8d0c-7b5015fae4ee/09-PLE%20ORDINARI%2022-11-2022.pdf"
 pagines: 6
 paraules: 3091

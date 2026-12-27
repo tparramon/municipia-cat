@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2019/823e36d6-f9d3-4161-abbe-ae86ff3d848f/ACTA%2006-19%20%20%20%20%2015-06-19%20constituci%f3.pdf"
-data: "2015-06-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2019/823e36d6-f9d3-4161-abbe-ae86ff3d848f/ACTA%2006-19%20%20%20%20%2015-06-19%20constituci%f3.pdf"
 pagines: 13
 paraules: 4924

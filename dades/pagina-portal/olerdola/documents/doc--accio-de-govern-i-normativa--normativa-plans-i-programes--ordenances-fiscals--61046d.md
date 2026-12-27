@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08145"
 titol: "Accedeix al Text Refós de les Ordenandes Fiscals de l'Ajuntament per a l'any 2023. Inclou la modificació aprovada en sessió de Ple de 4 d'abril de 2023, modificació de l' OOFF número 35"
 url: "https://seu-e.cat/documents/9592283/0/TEXT+REFOS+OOFF2023_MODIFICACIO+PLE+04042023.pdf/bdaec55d-58c4-4ef6-aea7-840be6c0965b"
-data: "2023"
+data: "2023-04-04"
 pdf: "https://seu-e.cat/documents/9592283/0/TEXT+REFOS+OOFF2023_MODIFICACIO+PLE+04042023.pdf/bdaec55d-58c4-4ef6-aea7-840be6c0965b"
 pagines: 188
 paraules: 81696

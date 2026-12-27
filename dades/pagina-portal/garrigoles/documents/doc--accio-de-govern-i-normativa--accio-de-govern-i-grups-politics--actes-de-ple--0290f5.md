@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707670005/2017/270bc0d7-ab93-42ac-9e47-5d0ee9a2f809/2-Ple%20extra%2011-10-2017.doc"
-data: "2017"
+data: "2017-10-11"
 pdf: "https://media.seu-e.cat/acteca/1707670005/2017/270bc0d7-ab93-42ac-9e47-5d0ee9a2f809/2-Ple%20extra%2011-10-2017.doc"
 pagines: 1
 paraules: 802

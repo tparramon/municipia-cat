@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2010/952d4e34-9ddc-4104-94d2-de9a2d276a61/ACTA%20PLE%20ORDINARI%20%2030-12-2010.doc"
-data: "2010"
+data: "2010-12-30"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2010/952d4e34-9ddc-4104-94d2-de9a2d276a61/ACTA%20PLE%20ORDINARI%20%2030-12-2010.doc"
 pagines: 1
 paraules: 1842

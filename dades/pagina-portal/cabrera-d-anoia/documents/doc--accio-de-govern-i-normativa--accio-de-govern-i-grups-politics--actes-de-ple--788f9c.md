@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802880001/2025/d79b8d3c-174d-41e3-8bb1-701b3a754716/05-%2009.01%20Acta%20ple%20ordinari%2001-09-2025.pdf"
-data: "2025"
+data: "2025-09-01"
 pdf: "https://media.seu-e.cat/acteca/802880001/2025/d79b8d3c-174d-41e3-8bb1-701b3a754716/05-%2009.01%20Acta%20ple%20ordinari%2001-09-2025.pdf"
 pagines: 5
 paraules: 1914

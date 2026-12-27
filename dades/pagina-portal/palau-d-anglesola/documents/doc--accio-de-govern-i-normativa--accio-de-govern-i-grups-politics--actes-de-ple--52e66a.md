@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2023/f43a8692-2cf0-4b8e-b352-5006e8d8ae40/Acta%20Ple%20ordinari%2028-9-2023.pdf"
-data: "2023"
+data: "2023-09-28"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2023/f43a8692-2cf0-4b8e-b352-5006e8d8ae40/Acta%20Ple%20ordinari%2028-9-2023.pdf"
 pagines: 15
 paraules: 6037

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2018/5c7b6404-e5b5-4f06-afcd-c863d87f1cd2/4.%20AP31072018_petjada.pdf"
-data: "2018"
+data: "2018-07-31"
 pdf: "https://media.seu-e.cat/acteca/826130008/2018/5c7b6404-e5b5-4f06-afcd-c863d87f1cd2/4.%20AP31072018_petjada.pdf"
 pagines: 82
 paraules: 29579

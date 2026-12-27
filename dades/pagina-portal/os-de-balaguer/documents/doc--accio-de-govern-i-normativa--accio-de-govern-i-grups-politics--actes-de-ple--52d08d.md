@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2022/a604ec96-18c8-4abd-953e-8490f55f77fd/ACORD%20PLE%20ORDINARI%2025042022_S_S.pdf"
-data: "2022"
+data: "2022-04-25"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2022/a604ec96-18c8-4abd-953e-8490f55f77fd/ACORD%20PLE%20ORDINARI%2025042022_S_S.pdf"
 pagines: 6
 paraules: 3646

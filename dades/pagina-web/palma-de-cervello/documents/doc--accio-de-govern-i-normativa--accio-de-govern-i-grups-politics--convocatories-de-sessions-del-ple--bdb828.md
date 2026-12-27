@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08905"
 titol: "Fitxer PDF Convocatòria Ple Extraordinari Núm 2 (05.02.2026)"
 url: "https://www.lapalmadecervello.cat/media/repository/documents_oficials/Convocatories_Ple_2026/PLE_EXTRAORDINARI_NU%CC%81M_2_DEL_05-02-2026.pdf"
-data: "2026"
+data: "2026-02-05"
 pdf: "https://www.lapalmadecervello.cat/media/repository/documents_oficials/Convocatories_Ple_2026/PLE_EXTRAORDINARI_NU%CC%81M_2_DEL_05-02-2026.pdf"
 pagines: 1
 paraules: 336

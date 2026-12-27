@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43107"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310740003/2023/be690858-bd99-40b7-920b-d289d016653d/Extraordinari%2028042023.pdf"
-data: "2023"
+data: "2023-04-28"
 pdf: "https://media.seu-e.cat/acteca/4310740003/2023/be690858-bd99-40b7-920b-d289d016653d/Extraordinari%2028042023.pdf"
 pagines: 3
 paraules: 1243

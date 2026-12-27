@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08141"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814190004/2017/b1967236-3518-430f-8e7e-d99f10bec19b/ACTA%20DEL%20PLE%202017-0004%20[Acta%20Ple%2019-06-17].pdf"
-data: "2019-06-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/814190004/2017/b1967236-3518-430f-8e7e-d99f10bec19b/ACTA%20DEL%20PLE%202017-0004%20[Acta%20Ple%2019-06-17].pdf"
 pagines: 23
 paraules: 11551

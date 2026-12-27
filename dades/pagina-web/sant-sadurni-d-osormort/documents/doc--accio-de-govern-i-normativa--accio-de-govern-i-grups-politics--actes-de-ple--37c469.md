@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Convocatòria del Ple del dia 7 d'abril de 2025"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2025/02_2025/DEC_CONVOCATORIA_PLE_ORDINARI_07042025_31032025.pdf"
-data: "2025"
+data: "2025-04-07"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2025/02_2025/DEC_CONVOCATORIA_PLE_ORDINARI_07042025_31032025.pdf"
 pagines: 1
 paraules: 403

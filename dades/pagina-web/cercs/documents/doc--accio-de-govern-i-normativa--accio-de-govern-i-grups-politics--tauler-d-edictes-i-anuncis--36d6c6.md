@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08268"
 titol: "Fitxer PDF Edicte nomenament lloc de treball A2"
 url: "https://www.cercs.cat/media/repository/documents_generics/ANUNCI_24_EDICTE_NOMENAMENT_LLOC_TREBALL_A2_TMGP_EXPDT.2026-210_CPH_08102026%C2%A0-%C2%A0ANUNCI__TD08-010_.pdf"
-data: "2026"
+data: "2026-10-08"
 pdf: "https://www.cercs.cat/media/repository/documents_generics/ANUNCI_24_EDICTE_NOMENAMENT_LLOC_TREBALL_A2_TMGP_EXPDT.2026-210_CPH_08102026%C2%A0-%C2%A0ANUNCI__TD08-010_.pdf"
 pagines: 2
 paraules: 842

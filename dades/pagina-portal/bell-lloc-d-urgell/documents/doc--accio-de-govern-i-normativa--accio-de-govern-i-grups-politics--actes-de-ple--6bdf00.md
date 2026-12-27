@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25048"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2504850006/2022/06e74033-5687-45d6-804d-2ad44af500f6/20220722_Acta_Acta%20ple_ACTES%20DE%20PLENS%202022%202022-0006%20[ACTA%20PLE%2023-05-2022].pdf"
-data: "2022"
+data: "2022-05-23"
 pdf: "https://media.seu-e.cat/acteca/2504850006/2022/06e74033-5687-45d6-804d-2ad44af500f6/20220722_Acta_Acta%20ple_ACTES%20DE%20PLENS%202022%202022-0006%20[ACTA%20PLE%2023-05-2022].pdf"
 pagines: 10
 paraules: 5157

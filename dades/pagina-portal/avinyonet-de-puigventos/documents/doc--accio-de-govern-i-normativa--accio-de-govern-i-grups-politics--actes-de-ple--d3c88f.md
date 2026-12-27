@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701230008/2020/ca5d55a8-49d3-4e03-a201-ea80c2c5d2bf/6.-%20ACTA%2004-11-20.pdf"
-data: "2004-11-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/1701230008/2020/ca5d55a8-49d3-4e03-a201-ea80c2c5d2bf/6.-%20ACTA%2004-11-20.pdf"
 pagines: 25
 paraules: 1531

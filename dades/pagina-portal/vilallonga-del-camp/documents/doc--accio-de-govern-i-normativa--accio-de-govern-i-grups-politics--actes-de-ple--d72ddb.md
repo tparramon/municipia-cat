@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2011/7f25e4f2-a99b-4f38-8dba-cc8639a80d53/ACTA%20PLE%20ORDINARI%20%2017-3-2011.doc"
-data: "2011"
+data: "2011-03-17"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2011/7f25e4f2-a99b-4f38-8dba-cc8639a80d53/ACTA%20PLE%20ORDINARI%20%2017-3-2011.doc"
 pagines: 1
 paraules: 5005

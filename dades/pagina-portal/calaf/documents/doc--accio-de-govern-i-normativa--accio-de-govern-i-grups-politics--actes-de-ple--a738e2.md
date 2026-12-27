@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2011/23e90dd3-2a00-4336-aa68-65fb9a446bb8/Esborrany%20Acta%20Ple%20Extraord%2022-12-2011%20sintetitzada.doc"
-data: "2011"
+data: "2011-12-22"
 pdf: "https://media.seu-e.cat/acteca/803120002/2011/23e90dd3-2a00-4336-aa68-65fb9a446bb8/Esborrany%20Acta%20Ple%20Extraord%2022-12-2011%20sintetitzada.doc"
 pagines: 1
 paraules: 4948

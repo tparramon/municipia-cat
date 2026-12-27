@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 95/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+95+DELEGA+TINENT+ALCALDE+01082023.pdf/e741e792-d0e7-48a3-bb56-ceb7a1fd9069"
-data: "2023"
+data: "2023-08-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+95+DELEGA+TINENT+ALCALDE+01082023.pdf/e741e792-d0e7-48a3-bb56-ceb7a1fd9069"
 pagines: 1
 paraules: 184

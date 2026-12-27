@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08005"
 titol: "Projecte d'urbanització dels Carrers Montsià, Osona i Ripollès"
 url: "https://www.ametlla.cat/media/repository/documents/2024/TERRITORI/OBRES_COMPLEMENTARIES/PROJECTE_D_URBANITZACIO_OBRES_COMPLEMENTARIES_C_RIPOLLES_1-_C_OSONA_8-C_MONTSIA_8_APROVAT_INICIALMENT_JGL_29-04-2024.pdf"
-data: "2024"
+data: "2024-04-29"
 pdf: "https://www.ametlla.cat/media/repository/documents/2024/TERRITORI/OBRES_COMPLEMENTARIES/PROJECTE_D_URBANITZACIO_OBRES_COMPLEMENTARIES_C_RIPOLLES_1-_C_OSONA_8-C_MONTSIA_8_APROVAT_INICIALMENT_JGL_29-04-2024.pdf"
 pagines: 481
 paraules: 237353

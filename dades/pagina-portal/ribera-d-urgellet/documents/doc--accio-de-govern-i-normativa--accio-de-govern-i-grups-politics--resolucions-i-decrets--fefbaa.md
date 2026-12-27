@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 49/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+53+RELACIO+ADMESOS+I+EXCLOSOS+07042026.pdf/de061e62-d608-4057-8f39-f85e58204eb3"
-data: "2026"
+data: "2026-04-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+53+RELACIO+ADMESOS+I+EXCLOSOS+07042026.pdf/de061e62-d608-4057-8f39-f85e58204eb3"
 pagines: 3
 paraules: 726

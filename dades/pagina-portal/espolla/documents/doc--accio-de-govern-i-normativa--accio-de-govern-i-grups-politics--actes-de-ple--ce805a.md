@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2024/85653e98-a1a8-4aa1-b213-f337cb9480c5/ACTA_PLE%20ORDINARI%2005_2024%2013092024.pdf"
-data: "2024"
+data: "2024-09-13"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2024/85653e98-a1a8-4aa1-b213-f337cb9480c5/ACTA_PLE%20ORDINARI%2005_2024%2013092024.pdf"
 pagines: 41
 paraules: 20601

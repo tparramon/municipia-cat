@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2023/90190164-7c84-47cd-ab10-5f72e6a68294/ACTA%20PO%20NUM%201-2023%20DE%2009-03-23%20EXTRACTE.pdf"
-data: "2009-03-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2023/90190164-7c84-47cd-ab10-5f72e6a68294/ACTA%20PO%20NUM%201-2023%20DE%2009-03-23%20EXTRACTE.pdf"
 pagines: 37
 paraules: 12245

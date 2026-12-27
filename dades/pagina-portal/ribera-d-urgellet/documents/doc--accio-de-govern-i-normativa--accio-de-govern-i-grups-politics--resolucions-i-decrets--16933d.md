@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 115/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+115+DESESTIMANT+RECLAMACIO+ECHEVARRIA+06102023.pdf/267b4afe-b4bd-4934-9862-74b9c33dc5c4"
-data: "2023"
+data: "2023-10-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+115+DESESTIMANT+RECLAMACIO+ECHEVARRIA+06102023.pdf/267b4afe-b4bd-4934-9862-74b9c33dc5c4"
 pagines: 2
 paraules: 352

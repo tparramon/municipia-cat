@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 15 de juliol de 2026"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2026/04_2026_15072026/DEC_CONVOCATORIA_PLE_ORDINARI_15072026_10072026.pdf"
-data: "2026"
+data: "2026-07-15"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2026/04_2026_15072026/DEC_CONVOCATORIA_PLE_ORDINARI_15072026_10072026.pdf"
 pagines: 1
 paraules: 376

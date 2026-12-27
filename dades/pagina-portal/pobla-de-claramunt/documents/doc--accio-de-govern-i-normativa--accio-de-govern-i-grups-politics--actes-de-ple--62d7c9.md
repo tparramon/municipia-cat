@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816530008/2024/41e34c65-587e-4329-9613-0e968fefc9d3/2024_1405%20Acta%20PLE_2024_7%20Sessi%f3%20Extraordin%e0ria%2019-06-2024.pdf"
-data: "2024"
+data: "2024-06-19"
 pdf: "https://media.seu-e.cat/acteca/816530008/2024/41e34c65-587e-4329-9613-0e968fefc9d3/2024_1405%20Acta%20PLE_2024_7%20Sessi%f3%20Extraordin%e0ria%2019-06-2024.pdf"
 pagines: 13
 paraules: 6780

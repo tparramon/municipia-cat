@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 13 d'abril de 2021"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/7_ACTA_JGL_13-04-2021.pdf"
-data: "2021"
+data: "2021-04-13"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/7_ACTA_JGL_13-04-2021.pdf"
 pagines: 17
 paraules: 8922

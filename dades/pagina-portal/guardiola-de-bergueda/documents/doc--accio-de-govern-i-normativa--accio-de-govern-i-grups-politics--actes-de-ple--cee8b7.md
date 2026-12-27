@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2010/99afcd9b-bc0e-4d14-b79c-fac8256c5ad0/ESBORRANY%20ACTA%20PLE%20EXTRAORDINARI%2027-11-10.doc"
-data: "2027-11-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/809960009/2010/99afcd9b-bc0e-4d14-b79c-fac8256c5ad0/ESBORRANY%20ACTA%20PLE%20EXTRAORDINARI%2027-11-10.doc"
 pagines: 1
 paraules: 1960

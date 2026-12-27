@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2024/79d966c2-177f-491f-b737-b2e6a5753a08/ACTA_PLE%20ORDINARI%2006_2024%2027062024.pdf"
-data: "2024"
+data: "2024-06-27"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2024/79d966c2-177f-491f-b737-b2e6a5753a08/ACTA_PLE%20ORDINARI%2006_2024%2027062024.pdf"
 pagines: 32
 paraules: 16788

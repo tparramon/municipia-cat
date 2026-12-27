@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2018/c600df43-69bd-4366-b299-96cd1be7a784/Acta%20del%20Ple%2007-06-2018%20N%fam%203-2018%20Signat.pdf"
-data: "2018"
+data: "2018-06-07"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2018/c600df43-69bd-4366-b299-96cd1be7a784/Acta%20del%20Ple%2007-06-2018%20N%fam%203-2018%20Signat.pdf"
 pagines: 43
 paraules: 2805

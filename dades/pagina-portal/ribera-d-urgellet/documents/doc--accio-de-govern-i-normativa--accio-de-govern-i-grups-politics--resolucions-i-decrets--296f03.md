@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 61/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+61+APROVA+BASES+I+CONTRACTACIO+11052023.pdf/5c8bfbf1-f320-457a-be88-dd1b3a1be804"
-data: "2023"
+data: "2023-05-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+61+APROVA+BASES+I+CONTRACTACIO+11052023.pdf/5c8bfbf1-f320-457a-be88-dd1b3a1be804"
 pagines: 1
 paraules: 240

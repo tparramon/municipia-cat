@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2017/d31e031b-d8bd-4ea2-9926-a1b5509a3bf8/Acta%207%20Ple%2022-11-17%20STPAU%20Extraordinari%20Eleccions%20i%20Pressupost.pdf"
-data: "2022-11-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2017/d31e031b-d8bd-4ea2-9926-a1b5509a3bf8/Acta%207%20Ple%2022-11-17%20STPAU%20Extraordinari%20Eleccions%20i%20Pressupost.pdf"
 pagines: 4
 paraules: 1472

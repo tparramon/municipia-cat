@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple dia 14 de desembre de 2015"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/P-14122015.pdf"
-data: "2015"
+data: "2015-12-14"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/P-14122015.pdf"
 pagines: 12
 paraules: 3528

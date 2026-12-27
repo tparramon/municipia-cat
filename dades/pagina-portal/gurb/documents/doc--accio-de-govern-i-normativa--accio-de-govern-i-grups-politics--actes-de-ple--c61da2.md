@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2023/4ceb1fb8-398e-4040-9dda-9c271d37e41d/ACTA%20PLE%20MAIG%20EXTRAORDINARI%20URGENT%20SORTEIG%20MEMBRES%20MESES%2003052023.pdf"
-data: "2023"
+data: "2023-05-03"
 pdf: "https://media.seu-e.cat/acteca/810000000/2023/4ceb1fb8-398e-4040-9dda-9c271d37e41d/ACTA%20PLE%20MAIG%20EXTRAORDINARI%20URGENT%20SORTEIG%20MEMBRES%20MESES%2003052023.pdf"
 pagines: 3
 paraules: 768

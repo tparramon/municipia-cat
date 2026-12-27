@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702740003/2020/63369e1c-6175-4af5-8a71-7d5b7ae0d176/ACTA_PLE2020000001_27012020.pdf"
-data: "2020"
+data: "2020-01-27"
 pdf: "https://media.seu-e.cat/acteca/1702740003/2020/63369e1c-6175-4af5-8a71-7d5b7ae0d176/ACTA_PLE2020000001_27012020.pdf"
 pagines: 26
 paraules: 16528

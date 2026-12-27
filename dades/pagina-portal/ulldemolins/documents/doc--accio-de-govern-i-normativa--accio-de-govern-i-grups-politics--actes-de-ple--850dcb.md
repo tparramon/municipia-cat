@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2022/2e5f3bcb-6ffd-49b3-b0c9-59fbac69490f/Ple%20extraordinari%2014-09-2022.pdf"
-data: "2022"
+data: "2022-09-14"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2022/2e5f3bcb-6ffd-49b3-b0c9-59fbac69490f/Ple%20extraordinari%2014-09-2022.pdf"
 pagines: 3
 paraules: 871

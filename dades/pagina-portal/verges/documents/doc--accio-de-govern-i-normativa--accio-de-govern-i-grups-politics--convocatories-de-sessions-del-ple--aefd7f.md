@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17211"
 titol: "Convocatòria de Ple Extraordinari de 10 de maig de 2018"
 url: "https://www.seu-e.cat/documents/2279800/9013316/2018-05-10+Convocat%C3%B2ria+Ple+extraordinari.doc/ca77a314-e1a5-4b4f-98aa-1a01eae3fb83"
-data: "2018"
+data: "2018-05-10"
 pdf: "https://www.seu-e.cat/documents/2279800/9013316/2018-05-10+Convocat%C3%B2ria+Ple+extraordinari.doc/ca77a314-e1a5-4b4f-98aa-1a01eae3fb83"
 pagines: 1
 paraules: 144

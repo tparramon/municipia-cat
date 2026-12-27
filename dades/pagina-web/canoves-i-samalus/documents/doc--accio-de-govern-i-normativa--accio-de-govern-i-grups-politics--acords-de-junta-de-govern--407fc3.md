@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acta-9"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2024/Acta_no9_JGL_2-5-2024.pdf"
-data: "2024"
+data: "2024-05-02"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2024/Acta_no9_JGL_2-5-2024.pdf"
 pagines: 32
 paraules: 9385

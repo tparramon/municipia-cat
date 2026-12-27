@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2024/0b9e247c-afcc-410e-83eb-ca01715fccad/05-PLE%2008-07-2024%20ACTA%20signada.pdf"
-data: "2024"
+data: "2024-07-08"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2024/0b9e247c-afcc-410e-83eb-ca01715fccad/05-PLE%2008-07-2024%20ACTA%20signada.pdf"
 pagines: 13
 paraules: 5334

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17175"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717530008/2021/e4dae100-46ad-4c98-b84e-db0ca6a19ded/01.%20sessi%f3%20extra.%20urgent%2020012021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/1717530008/2021/e4dae100-46ad-4c98-b84e-db0ca6a19ded/01.%20sessi%f3%20extra.%20urgent%2020012021.pdf"
 pagines: 2
 paraules: 359

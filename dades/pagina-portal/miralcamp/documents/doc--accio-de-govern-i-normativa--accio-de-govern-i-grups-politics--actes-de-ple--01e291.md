@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513510007/2024/c1636672-1a76-4614-89a9-8ceddc6db1a8/20240326_Acta_Acta%20ple_ACTA%20PLE%20EXTR.%2005-02-2024.pdf"
-data: "2024"
+data: "2024-02-05"
 pdf: "https://media.seu-e.cat/acteca/2513510007/2024/c1636672-1a76-4614-89a9-8ceddc6db1a8/20240326_Acta_Acta%20ple_ACTA%20PLE%20EXTR.%2005-02-2024.pdf"
 pagines: 4
 paraules: 1281

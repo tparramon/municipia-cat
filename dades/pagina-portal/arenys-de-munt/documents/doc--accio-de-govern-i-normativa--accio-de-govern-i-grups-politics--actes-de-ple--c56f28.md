@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2025/d6876d21-8b85-4d77-b13c-d7bda94cdc00/04%20Ple%2022-04-2025.pdf"
-data: "2025"
+data: "2025-04-22"
 pdf: "https://media.seu-e.cat/acteca/800760009/2025/d6876d21-8b85-4d77-b13c-d7bda94cdc00/04%20Ple%2022-04-2025.pdf"
 pagines: 31
 paraules: 12062

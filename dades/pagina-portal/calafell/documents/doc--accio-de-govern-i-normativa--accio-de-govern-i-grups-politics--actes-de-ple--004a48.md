@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303790004/2010/5e96005a-ac2b-4fd2-aa77-7bb141682c75/ACTA%2014%20DE%2028102010.PDF"
-data: "2010"
+data: "2010-10-28"
 pdf: "https://media.seu-e.cat/acteca/4303790004/2010/5e96005a-ac2b-4fd2-aa77-7bb141682c75/ACTA%2014%20DE%2028102010.PDF"
 pagines: 44
 paraules: 26212

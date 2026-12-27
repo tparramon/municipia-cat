@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25189"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2518980001/2019/5b0179f7-5f67-451e-808f-54cb8181e345/SESSI%d3%20P%daBLICA%20DE%20CONSTITUCI%d3%20DEL%20NOU%20AJUNTAMENT%2015062019%20ESBORRANY.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/2518980001/2019/5b0179f7-5f67-451e-808f-54cb8181e345/SESSI%d3%20P%daBLICA%20DE%20CONSTITUCI%d3%20DEL%20NOU%20AJUNTAMENT%2015062019%20ESBORRANY.pdf"
 pagines: 7
 paraules: 2549

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807060009/2017/60b781cc-aab7-4766-aeed-72cea0972cf4/ACTA_PLE%20006_2017%20EXTR_OCTUBRE%2019102017.pdf"
-data: "2017"
+data: "2017-10-19"
 pdf: "https://media.seu-e.cat/acteca/807060009/2017/60b781cc-aab7-4766-aeed-72cea0972cf4/ACTA_PLE%20006_2017%20EXTR_OCTUBRE%2019102017.pdf"
 pagines: 6
 paraules: 2914

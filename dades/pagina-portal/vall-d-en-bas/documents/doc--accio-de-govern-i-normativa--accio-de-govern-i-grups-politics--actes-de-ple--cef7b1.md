@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2025/fc2cd5bd-98a0-40ab-991e-64891d321f39/ACTA%20EXTRAORDINARI%20URGENT%2022072025.pdf"
-data: "2025"
+data: "2025-07-22"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2025/fc2cd5bd-98a0-40ab-991e-64891d321f39/ACTA%20EXTRAORDINARI%20URGENT%2022072025.pdf"
 pagines: 8
 paraules: 3355

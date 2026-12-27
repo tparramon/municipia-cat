@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2018/ff68b6f5-efc1-4fb4-9f0e-38fcf27705ea/06-ACTAPLEJULIOL%2009072018.doc"
-data: "2018"
+data: "2018-07-09"
 pdf: "https://media.seu-e.cat/acteca/823310007/2018/ff68b6f5-efc1-4fb4-9f0e-38fcf27705ea/06-ACTAPLEJULIOL%2009072018.doc"
 pagines: 1
 paraules: 3451

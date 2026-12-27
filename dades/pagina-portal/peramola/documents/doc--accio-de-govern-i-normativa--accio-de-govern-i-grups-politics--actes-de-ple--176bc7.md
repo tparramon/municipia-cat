@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516540003/2022/bfe77f74-62a3-483d-bc25-3ee9c1080faf/03062022SO.pdf"
-data: "2022"
+data: "2022-06-03"
 pdf: "https://media.seu-e.cat/acteca/2516540003/2022/bfe77f74-62a3-483d-bc25-3ee9c1080faf/03062022SO.pdf"
 pagines: 28
 paraules: 14182

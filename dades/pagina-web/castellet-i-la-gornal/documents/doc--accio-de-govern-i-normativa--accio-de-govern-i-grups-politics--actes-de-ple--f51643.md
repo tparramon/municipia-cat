@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "Ple de data 7 de març de 2024 - Ple Extraordinari (3)"
 url: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2024/BAN_PLE_EXTRAORDINAR_07032024.pdf"
-data: "2024"
+data: "2024-03-07"
 pdf: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2024/BAN_PLE_EXTRAORDINAR_07032024.pdf"
 pagines: 1
 paraules: 242

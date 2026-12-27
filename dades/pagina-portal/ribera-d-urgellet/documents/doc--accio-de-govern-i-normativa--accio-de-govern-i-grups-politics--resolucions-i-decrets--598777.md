@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 116/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+116+LLIC+OBRES+JUAN+ESPA%C3%91A+21092026.pdf/e0827689-f76d-419d-a864-659cfada4d65"
-data: "2026"
+data: "2026-09-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+116+LLIC+OBRES+JUAN+ESPA%C3%91A+21092026.pdf/e0827689-f76d-419d-a864-659cfada4d65"
 pagines: 6
 paraules: 1565

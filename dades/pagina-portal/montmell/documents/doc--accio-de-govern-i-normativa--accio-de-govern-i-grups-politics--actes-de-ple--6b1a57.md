@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309010007/2024/00a14671-f88c-429d-a39a-f15480ae70c6/08-ACTA%2018-12-2024%20ORD_compressed.pdf"
-data: "2024"
+data: "2024-12-18"
 pdf: "https://media.seu-e.cat/acteca/4309010007/2024/00a14671-f88c-429d-a39a-f15480ae70c6/08-ACTA%2018-12-2024%20ORD_compressed.pdf"
 pagines: 117
 paraules: 38900

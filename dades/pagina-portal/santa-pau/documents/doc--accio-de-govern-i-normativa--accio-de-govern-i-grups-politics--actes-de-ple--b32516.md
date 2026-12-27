@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2015/9195effb-c7fb-4543-9e27-505020b81b54/ACTA%2010%20ORD%2011-11-2015.pdf"
-data: "2015"
+data: "2015-11-11"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2015/9195effb-c7fb-4543-9e27-505020b81b54/ACTA%2010%20ORD%2011-11-2015.pdf"
 pagines: 15
 paraules: 5035

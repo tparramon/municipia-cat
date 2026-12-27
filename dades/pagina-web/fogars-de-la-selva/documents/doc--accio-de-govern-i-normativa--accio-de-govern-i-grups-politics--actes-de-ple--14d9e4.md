@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple dia 16 de novembre de 2018"
 url: "https://www.fogarsdelaselva.cat/media/repository/import/documents/documents/16112018.pdf"
-data: "2018"
+data: "2018-11-16"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/import/documents/documents/16112018.pdf"
 pagines: 15
 paraules: 4678

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Memòria justificativa"
 url: "https://www.jorba.cat/media/repository/anuncis/2023/MEM_SUSP_LLICENCIES_RENOVABLES_M_RAJA_04102023.pdf"
-data: "2023"
+data: "2023-10-04"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2023/MEM_SUSP_LLICENCIES_RENOVABLES_M_RAJA_04102023.pdf"
 pagines: 14
 paraules: 4539

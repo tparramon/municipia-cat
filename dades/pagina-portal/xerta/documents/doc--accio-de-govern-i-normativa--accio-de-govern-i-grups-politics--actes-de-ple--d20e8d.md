@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2022/90fccbb8-4638-4e28-a4ab-ef72d3e9547f/11_Acta_ple_extraordinari_urgent_05-08-2022.pdf"
-data: "2022"
+data: "2022-08-05"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2022/90fccbb8-4638-4e28-a4ab-ef72d3e9547f/11_Acta_ple_extraordinari_urgent_05-08-2022.pdf"
 pagines: 10
 paraules: 3625

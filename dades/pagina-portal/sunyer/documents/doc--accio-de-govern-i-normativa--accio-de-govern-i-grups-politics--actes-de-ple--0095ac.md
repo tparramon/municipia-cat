@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2015/dd28f25f-2e8f-4789-8aa8-3314baac81c8/PLE%20extraordinari%2009-04-15.pdf"
-data: "2009-04-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2015/dd28f25f-2e8f-4789-8aa8-3314baac81c8/PLE%20extraordinari%2009-04-15.pdf"
 pagines: 3
 paraules: 942

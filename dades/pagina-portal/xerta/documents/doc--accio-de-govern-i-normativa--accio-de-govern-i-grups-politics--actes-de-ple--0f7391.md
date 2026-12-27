@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2014/6fff7026-b2af-41f7-900a-bf75ac6b94ec/14.%20Acta%20del%20ple%20ordinari%20de%2018-11-14.pdf"
-data: "2018-11-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2014/6fff7026-b2af-41f7-900a-bf75ac6b94ec/14.%20Acta%20del%20ple%20ordinari%20de%2018-11-14.pdf"
 pagines: 31
 paraules: 14383

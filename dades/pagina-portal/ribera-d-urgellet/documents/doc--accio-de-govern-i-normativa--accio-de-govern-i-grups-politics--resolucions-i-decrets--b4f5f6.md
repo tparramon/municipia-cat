@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 146/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+146+CONNEXIONS+XAVIER+REQUENA+08112022.pdf/0a1a8a1e-a3cc-42ca-8d88-0f39632ff9fc"
-data: "2022"
+data: "2022-11-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+146+CONNEXIONS+XAVIER+REQUENA+08112022.pdf/0a1a8a1e-a3cc-42ca-8d88-0f39632ff9fc"
 pagines: 1
 paraules: 301

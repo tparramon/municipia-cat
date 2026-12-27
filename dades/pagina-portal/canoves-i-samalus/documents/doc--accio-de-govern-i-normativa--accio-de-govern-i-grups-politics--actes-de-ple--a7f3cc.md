@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2021/4d0c2464-dbac-445a-9cb1-456b14b53b26/Acta%20Ple%20n%BA1%2020-1-2021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/804250006/2021/4d0c2464-dbac-445a-9cb1-456b14b53b26/Acta%20Ple%20n%BA1%2020-1-2021.pdf"
 pagines: 4
 paraules: 673

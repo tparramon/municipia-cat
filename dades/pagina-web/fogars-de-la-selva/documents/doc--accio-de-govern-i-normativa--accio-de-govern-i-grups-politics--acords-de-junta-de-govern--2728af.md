@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08082"
 titol: "Acta Junta de Govern de 21 d'agost de 2026"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_de__junta/JG_2026/JG_21082026.pdf"
-data: "2026"
+data: "2026-08-21"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_de__junta/JG_2026/JG_21082026.pdf"
 pagines: 100
 paraules: 39309

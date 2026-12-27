@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08189"
 titol: "Convocatòria 13/26 Ple ordinari 23 de desembre de 2026"
 url: "https://www.sallavinera.cat/media/repository/Plens/Plens_2024/Convocatories_plens_2024/convocatoria_sessio_ple_13-26__de_23-12-2026-signat.pdf"
-data: "2026"
+data: "2026-12-23"
 pdf: "https://www.sallavinera.cat/media/repository/Plens/Plens_2024/Convocatories_plens_2024/convocatoria_sessio_ple_13-26__de_23-12-2026-signat.pdf"
 pagines: 2
 paraules: 583

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2023/7359a905-3437-4471-9461-df427b238507/Acta%20Ple%20ordinari%2027-11-2023.pdf"
-data: "2023"
+data: "2023-11-27"
 pdf: "https://media.seu-e.cat/acteca/810690004/2023/7359a905-3437-4471-9461-df427b238507/Acta%20Ple%20ordinari%2027-11-2023.pdf"
 pagines: 20
 paraules: 8040

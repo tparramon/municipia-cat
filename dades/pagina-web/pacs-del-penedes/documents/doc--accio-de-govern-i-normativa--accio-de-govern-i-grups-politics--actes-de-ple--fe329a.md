@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 29 de març de 2022 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2022/Acta/02.AC.29-03-2022.SO.pdf"
-data: "2022"
+data: "2022-03-29"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2022/Acta/02.AC.29-03-2022.SO.pdf"
 pagines: 23
 paraules: 9917

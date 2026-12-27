@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Anunci d'informació pública"
 url: "https://www.jorba.cat/media/repository/anuncis/2025/ANUNCI_INCORPORACIO_ESMENES_NOVA_INFORMACIO_PUBLICA_ORDENANCA_PRESTACIO_PATRIMONIAL_AIGUA_24072025.PDF"
-data: "2025"
+data: "2025-07-24"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2025/ANUNCI_INCORPORACIO_ESMENES_NOVA_INFORMACIO_PUBLICA_ORDENANCA_PRESTACIO_PATRIMONIAL_AIGUA_24072025.PDF"
 pagines: 4
 paraules: 2045

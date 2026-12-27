@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2021/1e2fff94-2e3d-4a5d-8c17-041130fa5cae/acta%20ple%2020072021.pdf"
-data: "2021"
+data: "2021-07-20"
 pdf: "https://media.seu-e.cat/acteca/808110007/2021/1e2fff94-2e3d-4a5d-8c17-041130fa5cae/acta%20ple%2020072021.pdf"
 pagines: 19
 paraules: 649

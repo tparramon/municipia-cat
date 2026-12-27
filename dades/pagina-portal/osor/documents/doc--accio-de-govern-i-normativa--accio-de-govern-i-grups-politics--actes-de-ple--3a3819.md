@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2019/8dc8d7b2-41d3-4219-a802-4659092dc25c/Acta%2007-2019%20PE%2015-06-2019%20constitucio%20ajuntament.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2019/8dc8d7b2-41d3-4219-a802-4659092dc25c/Acta%2007-2019%20PE%2015-06-2019%20constitucio%20ajuntament.pdf"
 pagines: 8
 paraules: 2716

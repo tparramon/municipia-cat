@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2014/cf31ae37-e14c-479c-8b65-e9a6efb4ee6e/ACTA%20DE%20LA%20SESSI%d3%2005-08-2014.pdf"
-data: "2014"
+data: "2014-08-05"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2014/cf31ae37-e14c-479c-8b65-e9a6efb4ee6e/ACTA%20DE%20LA%20SESSI%d3%2005-08-2014.pdf"
 pagines: 8
 paraules: 3339

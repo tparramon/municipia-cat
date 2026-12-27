@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 21/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+21+AMPLIACIO+TERMINI+CERT+TRIBUTARI+03022021.pdf/40dab53c-9d35-4588-9f0c-07c78d223729"
-data: "2021"
+data: "2021-02-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+21+AMPLIACIO+TERMINI+CERT+TRIBUTARI+03022021.pdf/40dab53c-9d35-4588-9f0c-07c78d223729"
 pagines: 1
 paraules: 236

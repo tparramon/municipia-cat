@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43032"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303260009/2018/6037c650-1e57-43d1-9ef5-91d7fa8d73f5/ACTA%20PLE%20Extra%20%205%2012-09-18%20DEFsignat.pdf"
-data: "2012-09-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/4303260009/2018/6037c650-1e57-43d1-9ef5-91d7fa8d73f5/ACTA%20PLE%20Extra%20%205%2012-09-18%20DEFsignat.pdf"
 pagines: 6
 paraules: 2554

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2013/6f5c253b-6e43-403b-9dfe-381eb5aa0072/Acta%201%20Ple%2010-01-2013.pdf"
-data: "2013"
+data: "2013-01-10"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2013/6f5c253b-6e43-403b-9dfe-381eb5aa0072/Acta%201%20Ple%2010-01-2013.pdf"
 pagines: 2
 paraules: 723

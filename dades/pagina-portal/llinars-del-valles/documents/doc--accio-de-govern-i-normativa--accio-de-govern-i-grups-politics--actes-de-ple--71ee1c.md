@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2013/72e40dc7-cf47-4b53-97b5-0ba8bde86a3f/Acta%20num.%202%20Ple%20extraordinari%2005-03-13.pdf"
-data: "2005-03-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/810690004/2013/72e40dc7-cf47-4b53-97b5-0ba8bde86a3f/Acta%20num.%202%20Ple%20extraordinari%2005-03-13.pdf"
 pagines: 17
 paraules: 7553

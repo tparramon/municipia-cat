@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2011/e8bed2bf-311a-4de6-845c-7721cff780fe/Acta%20Ple%20ordinari%2020-01-11.pdf"
-data: "2020-01-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/810690004/2011/e8bed2bf-311a-4de6-845c-7721cff780fe/Acta%20Ple%20ordinari%2020-01-11.pdf"
 pagines: 27
 paraules: 13668

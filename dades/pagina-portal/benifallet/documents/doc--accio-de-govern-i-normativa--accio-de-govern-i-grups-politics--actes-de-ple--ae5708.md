@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302520002/2019/c6ee65ef-bce0-4957-a448-02e609e7b4c4/Acta_Sessio_15_2019_31102019.pdf"
-data: "2019"
+data: "2019-10-31"
 pdf: "https://media.seu-e.cat/acteca/4302520002/2019/c6ee65ef-bce0-4957-a448-02e609e7b4c4/Acta_Sessio_15_2019_31102019.pdf"
 pagines: 4
 paraules: 1394

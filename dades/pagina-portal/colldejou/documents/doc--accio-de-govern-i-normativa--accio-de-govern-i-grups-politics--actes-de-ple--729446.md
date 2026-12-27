@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2013/441ff6ab-93e0-487a-b9fd-b32ed5cf25a9/Acta%2029-11-2013.pdf"
-data: "2013"
+data: "2013-11-29"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2013/441ff6ab-93e0-487a-b9fd-b32ed5cf25a9/Acta%2029-11-2013.pdf"
 pagines: 8
 paraules: 3771

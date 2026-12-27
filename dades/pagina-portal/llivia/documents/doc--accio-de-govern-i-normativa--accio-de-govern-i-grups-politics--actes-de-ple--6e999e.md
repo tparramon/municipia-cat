@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2011/a8c6e72d-0d54-4a2c-84a1-e93e0a3e243a/Esborrany%20acta%20Ple%20dia%2024-03-2011,%20n%fam.%201-2011.pdf"
-data: "2011"
+data: "2011-03-24"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2011/a8c6e72d-0d54-4a2c-84a1-e93e0a3e243a/Esborrany%20acta%20Ple%20dia%2024-03-2011,%20n%fam.%201-2011.pdf"
 pagines: 21
 paraules: 9450

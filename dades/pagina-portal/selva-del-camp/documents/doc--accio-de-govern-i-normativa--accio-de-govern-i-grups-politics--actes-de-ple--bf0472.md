@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2018/909556d7-2253-4477-a42d-0456902ac20a/Acta%20PLE%2031-7-2018%20sessi%f3%20ordin%e0ria.pdf"
-data: "2018"
+data: "2018-07-31"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2018/909556d7-2253-4477-a42d-0456902ac20a/Acta%20PLE%2031-7-2018%20sessi%f3%20ordin%e0ria.pdf"
 pagines: 49
 paraules: 18923

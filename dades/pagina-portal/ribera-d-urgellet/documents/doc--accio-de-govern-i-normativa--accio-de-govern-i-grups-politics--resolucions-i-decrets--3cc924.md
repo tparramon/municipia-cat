@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 36/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+36+APROVA+MEMORIA+VALORADA+29022024.pdf/746b6168-cada-49ac-978a-1114b8754367"
-data: "2024"
+data: "2024-02-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+36+APROVA+MEMORIA+VALORADA+29022024.pdf/746b6168-cada-49ac-978a-1114b8754367"
 pagines: 1
 paraules: 148

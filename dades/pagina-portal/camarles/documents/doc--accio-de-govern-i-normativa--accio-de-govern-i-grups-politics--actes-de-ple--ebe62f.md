@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390390004/2020/95c61222-acd2-47e7-a65a-f27e813cf04d/Ple%2006-02-2020.pdf"
-data: "2020"
+data: "2020-02-06"
 pdf: "https://media.seu-e.cat/acteca/4390390004/2020/95c61222-acd2-47e7-a65a-f27e813cf04d/Ple%2006-02-2020.pdf"
 pagines: 28
 paraules: 12055

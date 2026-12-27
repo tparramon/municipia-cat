@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08267"
 titol: "Bases"
 url: "https://www.sentmenat.cat/media/repository/Repositori_hemeroteca/2015-ordenances-i-reglaments/0001-bases/2704151224_2014-10-14basesreguladoresdebonificacionsperalcomplexesportiu.pdf"
-data: "2015"
+data: "2014-10-14"
 pdf: "https://www.sentmenat.cat/media/repository/Repositori_hemeroteca/2015-ordenances-i-reglaments/0001-bases/2704151224_2014-10-14basesreguladoresdebonificacionsperalcomplexesportiu.pdf"
 pagines: 4
 paraules: 2224

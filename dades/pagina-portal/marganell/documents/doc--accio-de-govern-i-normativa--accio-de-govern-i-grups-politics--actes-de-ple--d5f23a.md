@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824230008/2020/b2052302-f816-479f-9ff5-11ab47fc5006/ACTA_PLE_2020_4_SESSIO%20EXTRAORDINARIA%20PLE%20DIA%2027_08_2020_30122020.PDF"
-data: "2020"
+data: "2020-12-30"
 pdf: "https://media.seu-e.cat/acteca/824230008/2020/b2052302-f816-479f-9ff5-11ab47fc5006/ACTA_PLE_2020_4_SESSIO%20EXTRAORDINARIA%20PLE%20DIA%2027_08_2020_30122020.PDF"
 pagines: 11
 paraules: 5121

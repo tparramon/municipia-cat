@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17105"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710580001/2025/a323e63a-a3e5-4d0f-a124-702482b67804/Acta_ple_ordinari_25032025.pdf"
-data: "2025"
+data: "2025-03-25"
 pdf: "https://media.seu-e.cat/acteca/1710580001/2025/a323e63a-a3e5-4d0f-a124-702482b67804/Acta_ple_ordinari_25032025.pdf"
 pagines: 69
 paraules: 24531

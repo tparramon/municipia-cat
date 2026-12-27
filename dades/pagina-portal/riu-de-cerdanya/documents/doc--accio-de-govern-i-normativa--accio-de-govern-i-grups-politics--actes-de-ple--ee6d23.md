@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2023/20be7ac4-b060-4cba-b815-26f0558d3a28/ACTA%20DE%20SESSI%d3%20DEL%20PLE%2003042023.pdf"
-data: "2023"
+data: "2023-04-03"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2023/20be7ac4-b060-4cba-b815-26f0558d3a28/ACTA%20DE%20SESSI%d3%20DEL%20PLE%2003042023.pdf"
 pagines: 6
 paraules: 1600

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08174"
 titol: "Acta 02-19 d'1 d'abril de 2019"
 url: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2019/1-aple-02-19-01042019-w.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2019/1-aple-02-19-01042019-w.pdf"
 pagines: 4
 paraules: 753

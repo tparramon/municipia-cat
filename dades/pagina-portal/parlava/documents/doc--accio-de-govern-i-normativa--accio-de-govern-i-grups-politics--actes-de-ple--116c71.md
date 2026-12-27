@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17126"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712670005/2014/fa9a5a9b-6ebb-45e3-8f13-d6da1602b709/12%20de%2022-12-2014.pdf"
-data: "2014"
+data: "2014-12-22"
 pdf: "https://media.seu-e.cat/acteca/1712670005/2014/fa9a5a9b-6ebb-45e3-8f13-d6da1602b709/12%20de%2022-12-2014.pdf"
 pagines: 8
 paraules: 3703

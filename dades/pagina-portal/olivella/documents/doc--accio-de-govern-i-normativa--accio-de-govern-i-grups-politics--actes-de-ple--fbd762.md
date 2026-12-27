@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2012/8a97a074-c0e4-4acb-bf8b-424556391218/ACTA%20PLE%2029-05-2012%20DEFINITIVA%20APROVADA%20PLE%20JULIOL-12.pdf"
-data: "2012"
+data: "2012-05-29"
 pdf: "https://media.seu-e.cat/acteca/814830008/2012/8a97a074-c0e4-4acb-bf8b-424556391218/ACTA%20PLE%2029-05-2012%20DEFINITIVA%20APROVADA%20PLE%20JULIOL-12.pdf"
 pagines: 12
 paraules: 5754

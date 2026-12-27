@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702800000/2018/806a80e1-3b63-4869-8334-6eb5ef281a8f/ACTA_PLE_ORDINARI_03052018sensenom.pdf"
-data: "2018"
+data: "2018-05-03"
 pdf: "https://media.seu-e.cat/acteca/1702800000/2018/806a80e1-3b63-4869-8334-6eb5ef281a8f/ACTA_PLE_ORDINARI_03052018sensenom.pdf"
 pagines: 43
 paraules: 17679

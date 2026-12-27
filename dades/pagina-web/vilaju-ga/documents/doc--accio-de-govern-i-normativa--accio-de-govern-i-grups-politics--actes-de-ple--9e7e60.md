@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Acta de la Sessió Extraordinària (9 de juliol de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/7-acta-pe-09-07-2019-1153845.pdf"
-data: "2019"
+data: "2019-07-09"
 pdf: "https://docs.hoobaweb.com/2063/7-acta-pe-09-07-2019-1153845.pdf"
 pagines: 20
 paraules: 7761

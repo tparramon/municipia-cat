@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 03. ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 24 DE MARÇ DE 2021"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/0A3.-Sessio-2021-03-24-Ordinaria-de-Ple-Municipal-del-24-de-marc-de-20210A.pdf"
-data: "2021"
+data: "2021-03-24"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/0A3.-Sessio-2021-03-24-Ordinaria-de-Ple-Municipal-del-24-de-marc-de-20210A.pdf"
 pagines: 4
 paraules: 927

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2019/d023e01b-8774-4b9b-a48b-3378700ecc0a/7%20Acta%2007-10-19.pdf"
-data: "2007-10-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2019/d023e01b-8774-4b9b-a48b-3378700ecc0a/7%20Acta%2007-10-19.pdf"
 pagines: 4
 paraules: 1344

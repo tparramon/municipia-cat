@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2014/abd60257-98f4-4d01-a18f-41e2e10c0957/PLE%202014-06-19_2.pdf"
-data: "2014"
+data: "2014-06-19"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2014/abd60257-98f4-4d01-a18f-41e2e10c0957/PLE%202014-06-19_2.pdf"
 pagines: 5
 paraules: 1354

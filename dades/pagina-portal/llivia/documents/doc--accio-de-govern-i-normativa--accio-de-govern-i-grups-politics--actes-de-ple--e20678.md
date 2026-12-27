@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2014/e0e96cae-3633-4380-9649-621b877be880/Esborrany%20acta%20Ple%202-2014%20de%204-03-2014.pdf"
-data: "2014"
+data: "2014-03-04"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2014/e0e96cae-3633-4380-9649-621b877be880/Esborrany%20acta%20Ple%202-2014%20de%204-03-2014.pdf"
 pagines: 28
 paraules: 12600

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2022/8d56c5ae-3fb8-43f8-8e5a-061de3c4fad8/ACTA_2022-7_10112022_23122022.pdf"
-data: "2022"
+data: "2022-11-10"
 pdf: "https://media.seu-e.cat/acteca/824600000/2022/8d56c5ae-3fb8-43f8-8e5a-061de3c4fad8/ACTA_2022-7_10112022_23122022.pdf"
 pagines: 6
 paraules: 2181

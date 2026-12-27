@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2026/d461aa71-bc18-4b0b-a2a6-98cda4af253e/ACTA%20DE%20PLE%2013-05-26.pdf"
-data: "2013-05-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2026/d461aa71-bc18-4b0b-a2a6-98cda4af253e/ACTA%20DE%20PLE%2013-05-26.pdf"
 pagines: 18
 paraules: 7312

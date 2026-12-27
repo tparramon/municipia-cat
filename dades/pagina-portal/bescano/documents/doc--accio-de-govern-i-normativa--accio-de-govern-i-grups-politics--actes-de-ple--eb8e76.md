@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2015/2a06c0ce-cc1e-4be9-9e94-1d62b91881e6/ACTA%20DE%20LA%20SESSI%d3%20Ple%2027-10-2015.pdf"
-data: "2015"
+data: "2015-10-27"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2015/2a06c0ce-cc1e-4be9-9e94-1d62b91881e6/ACTA%20DE%20LA%20SESSI%d3%20Ple%2027-10-2015.pdf"
 pagines: 18
 paraules: 8026

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311910007/2017/e6ab1ade-714b-4ba6-af9d-23a9c8306f85/04%2004-07-2017.doc"
-data: "2017"
+data: "2017-07-04"
 pdf: "https://media.seu-e.cat/acteca/4311910007/2017/e6ab1ade-714b-4ba6-af9d-23a9c8306f85/04%2004-07-2017.doc"
 pagines: 1
 paraules: 8046

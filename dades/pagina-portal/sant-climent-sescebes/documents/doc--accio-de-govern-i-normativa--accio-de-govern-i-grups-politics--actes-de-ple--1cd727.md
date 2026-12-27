@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715820002/2018/4caddd15-63c8-4043-8ef4-0ac329df82cc/ACTA%20DE%20LA%20JUNTA%20DE%20GOVERN%20N%daM%20%2004-05-2018.pdf"
-data: "2018"
+data: "2018-05-04"
 pdf: "https://media.seu-e.cat/acteca/1715820002/2018/4caddd15-63c8-4043-8ef4-0ac329df82cc/ACTA%20DE%20LA%20JUNTA%20DE%20GOVERN%20N%daM%20%2004-05-2018.pdf"
 pagines: 6
 paraules: 2068

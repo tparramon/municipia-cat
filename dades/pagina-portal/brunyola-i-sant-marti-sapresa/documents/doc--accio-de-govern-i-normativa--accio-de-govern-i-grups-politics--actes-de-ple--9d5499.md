@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702800000/2019/7afe1563-bed1-45b3-963d-5be287cda4f8/Acta_PLE_EXTRAORDINARI_01022019snom.pdf"
-data: "2019"
+data: "2019-02-01"
 pdf: "https://media.seu-e.cat/acteca/1702800000/2019/7afe1563-bed1-45b3-963d-5be287cda4f8/Acta_PLE_EXTRAORDINARI_01022019snom.pdf"
 pagines: 9
 paraules: 3641

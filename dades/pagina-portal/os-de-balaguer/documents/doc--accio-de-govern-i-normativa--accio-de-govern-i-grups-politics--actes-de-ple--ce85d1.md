@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2017/be400014-a51c-4bbd-943f-fac25dc0fb8e/ACTA%20PLE20%2022-11-2017%20extraordinari%20MESES%20ELECCIONS_pressupost%202018.pdf"
-data: "2017"
+data: "2017-11-22"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2017/be400014-a51c-4bbd-943f-fac25dc0fb8e/ACTA%20PLE20%2022-11-2017%20extraordinari%20MESES%20ELECCIONS_pressupost%202018.pdf"
 pagines: 7
 paraules: 3401

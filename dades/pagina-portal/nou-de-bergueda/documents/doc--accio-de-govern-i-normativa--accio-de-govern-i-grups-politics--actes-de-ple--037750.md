@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08142"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814240003/2013/27ade67f-55eb-44a6-938e-fa818125d866/ACTA%205-11-2013.docx"
-data: "2013"
+data: "2013-11-05"
 pdf: "https://media.seu-e.cat/acteca/814240003/2013/27ade67f-55eb-44a6-938e-fa818125d866/ACTA%205-11-2013.docx"
 pagines: 1
 paraules: 5295

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2014/f747f91e-f6df-4f2b-a4e0-a0e524bff04b/CERTIFICAT%20acta%2028-04-2014.pdf"
-data: "2014"
+data: "2014-04-28"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2014/f747f91e-f6df-4f2b-a4e0-a0e524bff04b/CERTIFICAT%20acta%2028-04-2014.pdf"
 pagines: 22
 paraules: 8246

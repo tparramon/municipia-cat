@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica
 municipi: "08144"
 titol: "Relació de contractes 2016-2017"
 url: "https://www.olvan.cat/media/repository/ajuntament/contractacio/relacio_contractes___del_01-01-2016_al_31-10-2017_.pdf"
-data: "2016"
+data: "2016-01-01"
 pdf: "https://www.olvan.cat/media/repository/ajuntament/contractacio/relacio_contractes___del_01-01-2016_al_31-10-2017_.pdf"
 pagines: 1
 paraules: 816

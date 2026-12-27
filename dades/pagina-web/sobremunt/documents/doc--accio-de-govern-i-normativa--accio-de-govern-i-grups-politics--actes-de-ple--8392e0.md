@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "ACTA PLE 27 DE NOVEMBRE DE 2018 Ajuntament de Sobremunt"
 url: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/8._acta_ple_27112018.pdf"
-data: "2018"
+data: "2018-11-27"
 pdf: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/8._acta_ple_27112018.pdf"
 pagines: 8
 paraules: 2703

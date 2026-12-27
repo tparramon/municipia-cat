@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2018/10c9475e-6479-43e1-9272-31ff88bba3d9/ACTA_PLE%20OCTUBRE%2010_2018%2025102018.pdf"
-data: "2018"
+data: "2018-10-25"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2018/10c9475e-6479-43e1-9272-31ff88bba3d9/ACTA_PLE%20OCTUBRE%2010_2018%2025102018.pdf"
 pagines: 12
 paraules: 734

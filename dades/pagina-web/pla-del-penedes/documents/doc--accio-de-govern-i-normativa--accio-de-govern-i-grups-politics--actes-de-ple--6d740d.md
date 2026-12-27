@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Ordinari del 24 d'octubre del 2019"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE__ORDINARI__24-10-2019.pdf"
-data: "2019"
+data: "2019-10-24"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE__ORDINARI__24-10-2019.pdf"
 pagines: 34
 paraules: 15869

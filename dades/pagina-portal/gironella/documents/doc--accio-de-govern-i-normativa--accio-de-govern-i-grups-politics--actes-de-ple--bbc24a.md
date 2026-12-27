@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809240003/2024/c13d0e3e-82be-4e55-8c1a-0b71cf52223d/PLE%202024-09-03%20ORD.pdf"
-data: "2024"
+data: "2024-09-03"
 pdf: "https://media.seu-e.cat/acteca/809240003/2024/c13d0e3e-82be-4e55-8c1a-0b71cf52223d/PLE%202024-09-03%20ORD.pdf"
 pagines: 9
 paraules: 4214

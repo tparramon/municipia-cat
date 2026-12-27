@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25003"
 titol: "Resolució CTU aprovació definitiva amb condicions - 20.09.2023"
 url: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/poum/documentacio-administrativa/2-acord-informe-urbanistic-ctu-23-11-2022.pdf/@@download/file"
-data: "2023"
+data: "2022-11-23"
 pdf: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/poum/documentacio-administrativa/2-acord-informe-urbanistic-ctu-23-11-2022.pdf/@@download/file"
 pagines: 38
 paraules: 20344

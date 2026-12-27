@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809240003/2014/e8da5ac6-bf04-47d5-89ae-b5b195e362db/ACTA%20PLE%202014-09-22.pdf"
-data: "2014"
+data: "2014-09-22"
 pdf: "https://media.seu-e.cat/acteca/809240003/2014/e8da5ac6-bf04-47d5-89ae-b5b195e362db/ACTA%20PLE%202014-09-22.pdf"
 pagines: 6
 paraules: 2752

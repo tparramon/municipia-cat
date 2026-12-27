@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2022/8c79fe81-5969-49f0-aef7-8bd6ea04f197/5.Acta%20Ple%202022-06-30_extraordin%e0ria_s.pdf"
-data: "2022"
+data: "2022-06-30"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2022/8c79fe81-5969-49f0-aef7-8bd6ea04f197/5.Acta%20Ple%202022-06-30_extraordin%e0ria_s.pdf"
 pagines: 11
 paraules: 3750

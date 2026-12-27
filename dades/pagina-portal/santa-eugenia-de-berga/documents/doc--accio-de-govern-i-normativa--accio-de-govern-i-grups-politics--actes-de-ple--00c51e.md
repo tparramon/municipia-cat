@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2024/d33b5a6e-3ddd-4ec0-8949-cf45ebb82098/ACTA_PLE_2024_9_EXTRAORDINARI%20OCTUBRE_21102024.PDF"
-data: "2024"
+data: "2024-10-21"
 pdf: "https://media.seu-e.cat/acteca/824600000/2024/d33b5a6e-3ddd-4ec0-8949-cf45ebb82098/ACTA_PLE_2024_9_EXTRAORDINARI%20OCTUBRE_21102024.PDF"
 pagines: 73
 paraules: 27471

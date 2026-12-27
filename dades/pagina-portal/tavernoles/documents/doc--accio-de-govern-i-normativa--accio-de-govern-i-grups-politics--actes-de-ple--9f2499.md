@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2019/29eaeee1-d006-49b2-83ae-5b3e79bebcad/ACTA%20DE%20CONSTITUCIO%20AJUNTAMENT%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/827500000/2019/29eaeee1-d006-49b2-83ae-5b3e79bebcad/ACTA%20DE%20CONSTITUCIO%20AJUNTAMENT%2015062019.pdf"
 pagines: 8
 paraules: 518

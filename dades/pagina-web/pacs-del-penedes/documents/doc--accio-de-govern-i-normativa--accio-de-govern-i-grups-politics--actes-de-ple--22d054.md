@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 12 de maig de 2020 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2020/Acta/03._AC-12-05-2020._SO.pdf"
-data: "2020"
+data: "2020-05-12"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2020/Acta/03._AC-12-05-2020._SO.pdf"
 pagines: 37
 paraules: 13908

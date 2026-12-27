@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple de 21 de desembre de 2026 - Extraordinari"
 url: "https://www.elpont.cat/media/repository/plens/2026/12._DESEMBRE/09-26_Convocatoria_ple_21-12-2026.pdf"
-data: "2026"
+data: "2026-12-21"
 pdf: "https://www.elpont.cat/media/repository/plens/2026/12._DESEMBRE/09-26_Convocatoria_ple_21-12-2026.pdf"
 pagines: 1
 paraules: 69

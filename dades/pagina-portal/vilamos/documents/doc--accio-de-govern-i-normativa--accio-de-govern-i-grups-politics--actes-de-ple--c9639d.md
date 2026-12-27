@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25247"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524770005/2025/b578765c-5eeb-4186-af36-c2723d9c3443/Sessio_Ple_extraordinaria_22092025_5.pdf"
-data: "2025"
+data: "2025-09-22"
 pdf: "https://media.seu-e.cat/acteca/2524770005/2025/b578765c-5eeb-4186-af36-c2723d9c3443/Sessio_Ple_extraordinaria_22092025_5.pdf"
 pagines: 5
 paraules: 1821

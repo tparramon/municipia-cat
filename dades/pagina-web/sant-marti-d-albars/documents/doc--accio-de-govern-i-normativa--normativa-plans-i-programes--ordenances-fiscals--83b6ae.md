@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08225"
 titol: "Document Word 18. Taxa per la llicència d'autotaxi"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/normativa_fiscal/2027/OF_18_TAXA_LLICENCIA_AUTOTAXI_15072026.doc"
-data: "2027"
+data: "2026-07-15"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/normativa_fiscal/2027/OF_18_TAXA_LLICENCIA_AUTOTAXI_15072026.doc"
 pagines: 1
 paraules: 802

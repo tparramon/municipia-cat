@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple Extraordinari de data 8 d'abril de 2021"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2021/PE-08042021.pdf"
-data: "2021"
+data: "2021-04-08"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2021/PE-08042021.pdf"
 pagines: 2
 paraules: 465

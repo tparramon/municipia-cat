@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2023/11109f32-6137-432e-a6ef-0a2de5e1c69b/ACTA%20PLE%2017-04-2023%20correcta%2017062023.pdf"
-data: "2023"
+data: "2023-04-17"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2023/11109f32-6137-432e-a6ef-0a2de5e1c69b/ACTA%20PLE%2017-04-2023%20correcta%2017062023.pdf"
 pagines: 24
 paraules: 11801

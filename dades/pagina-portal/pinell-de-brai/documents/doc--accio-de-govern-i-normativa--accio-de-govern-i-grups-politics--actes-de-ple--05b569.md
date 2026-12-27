@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2014/94c2fb0d-4a09-4a76-b458-5af65a2d1f63/ORDINARIA%20acta%20plee%205-9-2014.docx"
-data: "2014"
+data: "2014-09-05"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2014/94c2fb0d-4a09-4a76-b458-5af65a2d1f63/ORDINARIA%20acta%20plee%205-9-2014.docx"
 pagines: 1
 paraules: 6084

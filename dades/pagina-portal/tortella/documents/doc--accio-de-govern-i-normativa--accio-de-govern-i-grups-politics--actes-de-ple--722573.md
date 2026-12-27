@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17200"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720010007/2022/9903c413-cd7b-45f3-8aba-f11845afb259/ACTA%20PLE%2022092022%20NO%20SIGNADA.pdf"
-data: "2022"
+data: "2022-09-22"
 pdf: "https://media.seu-e.cat/acteca/1720010007/2022/9903c413-cd7b-45f3-8aba-f11845afb259/ACTA%20PLE%2022092022%20NO%20SIGNADA.pdf"
 pagines: 15
 paraules: 3818

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 128/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+128+SOL+GESTIO+FORESTAL+SOSTENIBLE+06102026.pdf/b61f09cf-373f-43d9-a6f5-cd11121c6275"
-data: "2026"
+data: "2026-10-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+128+SOL+GESTIO+FORESTAL+SOSTENIBLE+06102026.pdf/b61f09cf-373f-43d9-a6f5-cd11121c6275"
 pagines: 2
 paraules: 255

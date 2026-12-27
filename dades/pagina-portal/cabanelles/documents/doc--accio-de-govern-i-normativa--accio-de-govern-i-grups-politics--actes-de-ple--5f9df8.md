@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2021/50078f35-8b7a-45e6-8ac5-e76c81950dd2/ACTA_PLE%202.2021%2020012021%20EXTRAORDINARI%20I%20URGENT%2022012020.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2021/50078f35-8b7a-45e6-8ac5-e76c81950dd2/ACTA_PLE%202.2021%2020012021%20EXTRAORDINARI%20I%20URGENT%2022012020.pdf"
 pagines: 2
 paraules: 605

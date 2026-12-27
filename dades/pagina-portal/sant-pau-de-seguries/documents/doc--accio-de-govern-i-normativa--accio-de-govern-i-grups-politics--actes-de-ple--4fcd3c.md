@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2013/06a73d60-1aec-46c6-bfff-0a7287bd9343/Ac.PLE%202013-06-19%20N%2004%20AprovadaSignada.pdf"
-data: "2013"
+data: "2013-06-19"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2013/06a73d60-1aec-46c6-bfff-0a7287bd9343/Ac.PLE%202013-06-19%20N%2004%20AprovadaSignada.pdf"
 pagines: 3
 paraules: 1360

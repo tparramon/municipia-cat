@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2025/83890f84-b201-484c-9fd7-cb6edb46aa1c/ESBORRANY%20ACTA%20PLE%2018-03-2025.pdf"
-data: "2025"
+data: "2025-03-18"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2025/83890f84-b201-484c-9fd7-cb6edb46aa1c/ESBORRANY%20ACTA%20PLE%2018-03-2025.pdf"
 pagines: 72
 paraules: 27693

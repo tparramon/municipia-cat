@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2011/0482e7fc-9764-4bdf-8ba4-2225b152e317/Acta%20ple%20ordinari%2031-01-2011.pdf"
-data: "2011"
+data: "2011-01-31"
 pdf: "https://media.seu-e.cat/acteca/829000000/2011/0482e7fc-9764-4bdf-8ba4-2225b152e317/Acta%20ple%20ordinari%2031-01-2011.pdf"
 pagines: 21
 paraules: 8209

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2014/e2039d8b-c365-4070-b0f2-506a5c73a769/ACTA%20PLE%20ORDINARI%2015-12-2014.doc"
-data: "2014"
+data: "2014-12-15"
 pdf: "https://media.seu-e.cat/acteca/809960009/2014/e2039d8b-c365-4070-b0f2-506a5c73a769/ACTA%20PLE%20ORDINARI%2015-12-2014.doc"
 pagines: 1
 paraules: 1042

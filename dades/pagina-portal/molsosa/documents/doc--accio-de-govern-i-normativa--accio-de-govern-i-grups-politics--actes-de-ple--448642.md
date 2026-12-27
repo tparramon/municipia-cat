@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2026/fae69054-ac83-49f3-a279-198f009968b9/6-2026.pdf"
-data: "2026"
+data: "2026-06-09"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2026/fae69054-ac83-49f3-a279-198f009968b9/6-2026.pdf"
 pagines: 6
 paraules: 2083

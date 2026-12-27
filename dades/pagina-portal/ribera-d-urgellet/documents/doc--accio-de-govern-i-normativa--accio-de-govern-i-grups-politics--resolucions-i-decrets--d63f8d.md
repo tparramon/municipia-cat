@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 64/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+64+CONTRACTACIO+1+PEO+BRIGADA+15052026.pdf/1be3d6da-b677-4c70-a759-20f09799deba"
-data: "2026"
+data: "2026-05-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+64+CONTRACTACIO+1+PEO+BRIGADA+15052026.pdf/1be3d6da-b677-4c70-a759-20f09799deba"
 pagines: 2
 paraules: 498

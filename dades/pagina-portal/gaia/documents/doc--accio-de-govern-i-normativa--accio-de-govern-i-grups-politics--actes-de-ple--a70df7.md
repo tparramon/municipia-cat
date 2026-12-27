@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809020002/2017/373d8e66-4050-47b7-8789-e545fd83a6dd/Acta%20sessi%f3%20extraordinaria%20urgent%2020092017.pdf"
-data: "2017"
+data: "2017-09-20"
 pdf: "https://media.seu-e.cat/acteca/809020002/2017/373d8e66-4050-47b7-8789-e545fd83a6dd/Acta%20sessi%f3%20extraordinaria%20urgent%2020092017.pdf"
 pagines: 6
 paraules: 2684

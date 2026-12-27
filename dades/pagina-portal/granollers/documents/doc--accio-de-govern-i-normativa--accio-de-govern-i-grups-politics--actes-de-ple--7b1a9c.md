@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809610007/2025/3d896b4c-a52b-470c-a18c-4937f06de7d4/Acta%20Ple%2004-03-2025.pdf"
-data: "2025"
+data: "2025-03-04"
 pdf: "https://media.seu-e.cat/acteca/809610007/2025/3d896b4c-a52b-470c-a18c-4937f06de7d4/Acta%20Ple%2004-03-2025.pdf"
 pagines: 49
 paraules: 23400

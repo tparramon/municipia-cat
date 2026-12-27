@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 87/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+87+PAGAMENTS+16092025.pdf/612fc4d8-6d62-44fa-ad5e-435df2b8d2b2"
-data: "2025"
+data: "2025-09-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+87+PAGAMENTS+16092025.pdf/612fc4d8-6d62-44fa-ad5e-435df2b8d2b2"
 pagines: 2
 paraules: 291

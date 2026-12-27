@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43168"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316870005/2015/74132807-5643-44ba-91e2-af4d51a5af38/6,%2013-06-2015,%20extraordin%e0ria%20i%20urgent.doc"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/4316870005/2015/74132807-5643-44ba-91e2-af4d51a5af38/6,%2013-06-2015,%20extraordin%e0ria%20i%20urgent.doc"
 pagines: 1
 paraules: 525

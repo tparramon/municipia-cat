@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 86/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+86+PONSA+ARFA+12072021.pdf/15cb741c-3bf3-41c3-b089-4fd567e7603b"
-data: "2021"
+data: "2021-07-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+86+PONSA+ARFA+12072021.pdf/15cb741c-3bf3-41c3-b089-4fd567e7603b"
 pagines: 2
 paraules: 634

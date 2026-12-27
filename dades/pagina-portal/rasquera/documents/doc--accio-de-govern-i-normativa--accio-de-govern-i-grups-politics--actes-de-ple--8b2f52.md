@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43121"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312120002/2016/1f93e49a-98e3-42b5-8f76-6ce10865e918/ACTA%20%20SESSI%d3%20ORDINARIA%2011-2-2016.doc"
-data: "2016"
+data: "2016-02-11"
 pdf: "https://media.seu-e.cat/acteca/4312120002/2016/1f93e49a-98e3-42b5-8f76-6ce10865e918/ACTA%20%20SESSI%d3%20ORDINARIA%2011-2-2016.doc"
 pagines: 1
 paraules: 3179

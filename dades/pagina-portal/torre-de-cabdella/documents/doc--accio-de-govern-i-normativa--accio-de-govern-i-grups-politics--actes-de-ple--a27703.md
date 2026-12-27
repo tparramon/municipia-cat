@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2025/3da94451-17d6-445f-9494-4227eed32e3b/ACTA_PLE_27032025_ORDIN.pdf"
-data: "2025"
+data: "2025-03-27"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2025/3da94451-17d6-445f-9494-4227eed32e3b/ACTA_PLE_27032025_ORDIN.pdf"
 pagines: 26
 paraules: 8905

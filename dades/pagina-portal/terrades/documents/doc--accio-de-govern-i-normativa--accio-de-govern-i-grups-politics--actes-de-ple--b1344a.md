@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17196"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719620002/2023/40733ed2-29a6-4e49-9daf-4892a24336ad/tmp2768818641332285174ACTA_PLE_CONSTITUCIO_AJUNTAMENT_17062023__1__terrades.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/1719620002/2023/40733ed2-29a6-4e49-9daf-4892a24336ad/tmp2768818641332285174ACTA_PLE_CONSTITUCIO_AJUNTAMENT_17062023__1__terrades.pdf"
 pagines: 6
 paraules: 2573

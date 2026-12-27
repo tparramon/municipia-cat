@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309600000/2024/2351ca50-8b1d-41a7-a438-83fa929fc656/12%2018122024%20Ple%20ordinari.pdf"
-data: "2024"
+data: "2024-12-18"
 pdf: "https://media.seu-e.cat/acteca/4309600000/2024/2351ca50-8b1d-41a7-a438-83fa929fc656/12%2018122024%20Ple%20ordinari.pdf"
 pagines: 33
 paraules: 12658

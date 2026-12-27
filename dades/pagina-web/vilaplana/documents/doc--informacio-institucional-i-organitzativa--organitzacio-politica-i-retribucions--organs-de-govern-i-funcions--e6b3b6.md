@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[30.04.2013] Acta Ple Ordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2013/01359027-d205-4689-8b35-8703e76a84bd/4.-%2030-04-2013%20Ordin%e0ria.pdf"
-data: "2013"
+data: "2013-04-30"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2013/01359027-d205-4689-8b35-8703e76a84bd/4.-%2030-04-2013%20Ordin%e0ria.pdf"
 pagines: 7
 paraules: 2368

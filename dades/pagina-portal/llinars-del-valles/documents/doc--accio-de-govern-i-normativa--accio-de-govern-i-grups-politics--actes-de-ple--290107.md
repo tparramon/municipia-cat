@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2017/179e09c1-85f1-4c32-b186-7643c50b1e80/Acta_6_Ple%20extraordinari%2026-06-2017.pdf"
-data: "2017"
+data: "2017-06-26"
 pdf: "https://media.seu-e.cat/acteca/810690004/2017/179e09c1-85f1-4c32-b186-7643c50b1e80/Acta_6_Ple%20extraordinari%2026-06-2017.pdf"
 pagines: 6
 paraules: 1609

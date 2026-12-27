@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43056"
 titol: "http://media.seu-e.cat/acteca/4305680001/2016/c55dda54-b1ad-4ec8-8b82-59c95493148f/Acta%20Ple%202016-04-07E.pdf"
 url: "http://media.seu-e.cat/acteca/4305680001/2016/c55dda54-b1ad-4ec8-8b82-59c95493148f/Acta%20Ple%202016-04-07E.pdf"
-data: "2016"
+data: "2016-04-07"
 pdf: "http://media.seu-e.cat/acteca/4305680001/2016/c55dda54-b1ad-4ec8-8b82-59c95493148f/Acta%20Ple%202016-04-07E.pdf"
 pagines: 12
 paraules: 5296

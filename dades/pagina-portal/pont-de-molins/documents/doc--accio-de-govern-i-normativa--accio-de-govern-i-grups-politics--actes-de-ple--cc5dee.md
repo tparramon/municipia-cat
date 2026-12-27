@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2019/6e972168-76cf-4a74-b77a-f72b4518ca35/ACTA%20PO%2003102019.pdf"
-data: "2019"
+data: "2019-10-03"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2019/6e972168-76cf-4a74-b77a-f72b4518ca35/ACTA%20PO%2003102019.pdf"
 pagines: 19
 paraules: 4771

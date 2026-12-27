@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722880001/2019/ab4a4796-669f-463e-9c0e-808c086c8544/06.ACTA%20PLE%20EXTR%2025062019.pdf"
-data: "2019"
+data: "2019-06-25"
 pdf: "https://media.seu-e.cat/acteca/1722880001/2019/ab4a4796-669f-463e-9c0e-808c086c8544/06.ACTA%20PLE%20EXTR%2025062019.pdf"
 pagines: 17
 paraules: 1014

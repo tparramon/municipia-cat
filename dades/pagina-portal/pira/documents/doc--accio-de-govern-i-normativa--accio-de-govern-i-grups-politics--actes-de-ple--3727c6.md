@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43107"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310740003/2022/2c784dc4-3281-45b1-86f6-046a6b48afa3/Ple%20Ordinari%2023122022.pdf"
-data: "2022"
+data: "2022-12-23"
 pdf: "https://media.seu-e.cat/acteca/4310740003/2022/2c784dc4-3281-45b1-86f6-046a6b48afa3/Ple%20Ordinari%2023122022.pdf"
 pagines: 17
 paraules: 8272

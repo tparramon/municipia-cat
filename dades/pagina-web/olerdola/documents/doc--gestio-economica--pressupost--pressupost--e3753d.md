@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Pressupost d'ingressos per a l'anualitat 2021"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2021/2021_-resum-pressupostos-ingressos-per-conceptes-04112020.pdf/view"
-data: "2021"
+data: "2020-11-04"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2021/2021_-resum-pressupostos-ingressos-per-conceptes-04112020.pdf/view"
 pagines: 5
 paraules: 656

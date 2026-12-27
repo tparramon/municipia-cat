@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acta-4"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2023/Acta_JGL_no4_22-2-2023.pdf"
-data: "2023"
+data: "2023-02-22"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2023/Acta_JGL_no4_22-2-2023.pdf"
 pagines: 51
 paraules: 13264

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2017/38e33ae7-9f69-4ffb-818d-8258e3dcd2d8/Acta_7_Ple%20ordinari%2024-07-2017.pdf"
-data: "2017"
+data: "2017-07-24"
 pdf: "https://media.seu-e.cat/acteca/810690004/2017/38e33ae7-9f69-4ffb-818d-8258e3dcd2d8/Acta_7_Ple%20ordinari%2024-07-2017.pdf"
 pagines: 27
 paraules: 12429

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810380001/2024/54e9ae84-e5c0-46c0-9d91-a5c2bc2ff46f/ACTA_PLE%2003042024.pdf"
-data: "2024"
+data: "2024-04-03"
 pdf: "https://media.seu-e.cat/acteca/810380001/2024/54e9ae84-e5c0-46c0-9d91-a5c2bc2ff46f/ACTA_PLE%2003042024.pdf"
 pagines: 7
 paraules: 3833

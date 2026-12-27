@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 86/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+86+SOL+SUBVENCIO+NEU+17072023.pdf/ec6ef22b-0c37-43c6-a5fd-ce5d2cd35b01"
-data: "2023"
+data: "2023-07-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+86+SOL+SUBVENCIO+NEU+17072023.pdf/ec6ef22b-0c37-43c6-a5fd-ce5d2cd35b01"
 pagines: 1
 paraules: 187

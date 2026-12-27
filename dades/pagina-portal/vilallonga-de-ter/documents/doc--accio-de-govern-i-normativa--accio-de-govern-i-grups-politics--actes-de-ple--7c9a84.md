@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2014/66c0b13d-502c-42cb-982d-a10c83a61a53/Acta%203%20Ple%2003-04-2014.pdf"
-data: "2014"
+data: "2014-04-03"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2014/66c0b13d-502c-42cb-982d-a10c83a61a53/Acta%203%20Ple%2003-04-2014.pdf"
 pagines: 19
 paraules: 6451

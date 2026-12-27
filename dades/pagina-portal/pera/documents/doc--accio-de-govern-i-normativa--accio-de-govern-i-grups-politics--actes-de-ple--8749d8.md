@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17130"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713060009/2015/3b8314c5-5889-4247-8cb9-c2a38a1c9085/ple%2002-09-2015.pdf"
-data: "2015"
+data: "2015-09-02"
 pdf: "https://media.seu-e.cat/acteca/1713060009/2015/3b8314c5-5889-4247-8cb9-c2a38a1c9085/ple%2002-09-2015.pdf"
 pagines: 4
 paraules: 1142

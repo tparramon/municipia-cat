@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2022/abff94c3-93c1-482f-bd37-a7c0f3fa8fc7/ACTA-PLE-ORDINARI-07062022_compressed.pdf"
-data: "2022"
+data: "2022-06-07"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2022/abff94c3-93c1-482f-bd37-a7c0f3fa8fc7/ACTA-PLE-ORDINARI-07062022_compressed.pdf"
 pagines: 78
 paraules: 29795

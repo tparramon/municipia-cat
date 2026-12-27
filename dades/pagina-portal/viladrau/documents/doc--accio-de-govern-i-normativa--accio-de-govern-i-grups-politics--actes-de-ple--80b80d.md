@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2020/bc57edbc-c22d-4d72-9636-cf5e3d9cd115/ACTA_PLE%20PO%2004052020.pdf"
-data: "2020"
+data: "2020-05-04"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2020/bc57edbc-c22d-4d72-9636-cf5e3d9cd115/ACTA_PLE%20PO%2004052020.pdf"
 pagines: 15
 paraules: 1050

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2021/82668e02-9af9-4ee2-bc94-cc0d37b5a1d7/Acta%203%20-%20PLE%20ord%2016-03-2021.pdf"
-data: "2021"
+data: "2021-03-16"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2021/82668e02-9af9-4ee2-bc94-cc0d37b5a1d7/Acta%203%20-%20PLE%20ord%2016-03-2021.pdf"
 pagines: 47
 paraules: 23503

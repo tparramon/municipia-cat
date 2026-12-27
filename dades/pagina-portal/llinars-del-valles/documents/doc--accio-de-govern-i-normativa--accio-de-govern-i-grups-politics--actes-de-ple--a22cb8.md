@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2012/c6a8d6fb-fc54-4d60-8bf2-93fc38acdea4/Ple%20ordinari%2026-01-12.pdf"
-data: "2026-01-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/810690004/2012/c6a8d6fb-fc54-4d60-8bf2-93fc38acdea4/Ple%20ordinari%2026-01-12.pdf"
 pagines: 31
 paraules: 13085

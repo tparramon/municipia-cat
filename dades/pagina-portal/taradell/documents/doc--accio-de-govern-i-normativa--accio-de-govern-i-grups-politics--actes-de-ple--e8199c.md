@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2020/f1a3ed6c-ebe9-4b27-a431-3f6ef25644ae/Ple%2002%202020-02-06.pdf"
-data: "2020"
+data: "2020-02-06"
 pdf: "https://media.seu-e.cat/acteca/827850006/2020/f1a3ed6c-ebe9-4b27-a431-3f6ef25644ae/Ple%2002%202020-02-06.pdf"
 pagines: 10
 paraules: 3749

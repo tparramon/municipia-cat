@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "CPLE 25032026"
 url: "https://camarles.cat/wp-content/uploads/2026/03/CPLE_25032026.pdf"
-data: "2026"
+data: "2026-03-25"
 pdf: "https://camarles.cat/wp-content/uploads/2026/03/CPLE_25032026.pdf"
 pagines: 2
 paraules: 288

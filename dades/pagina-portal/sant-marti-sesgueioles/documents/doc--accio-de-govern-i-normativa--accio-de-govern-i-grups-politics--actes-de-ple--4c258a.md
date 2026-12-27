@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2012/aa377c09-77f3-45c2-b37d-d7c9d657ae6f/Acta%20de%20la%20sessio%20extraordinaria%20urgent%2004-09-2012.doc"
-data: "2012"
+data: "2012-09-04"
 pdf: "https://media.seu-e.cat/acteca/822860009/2012/aa377c09-77f3-45c2-b37d-d7c9d657ae6f/Acta%20de%20la%20sessio%20extraordinaria%20urgent%2004-09-2012.doc"
 pagines: 1
 paraules: 685

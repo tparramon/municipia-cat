@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 134/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+134+BAIXA+ESTRANGERS+NO+COMUNITARIS+16122025.pdf/eb06a00e-357c-40c3-a648-48e13acb28ec"
-data: "2025"
+data: "2025-12-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+134+BAIXA+ESTRANGERS+NO+COMUNITARIS+16122025.pdf/eb06a00e-357c-40c3-a648-48e13acb28ec"
 pagines: 2
 paraules: 626

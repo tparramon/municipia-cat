@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710190004/2021/5d110393-0811-4eeb-9b94-1e357c3f792d/ACTA%20PLE%20EX%20PAP%2015072021.pdf"
-data: "2021"
+data: "2021-07-15"
 pdf: "https://media.seu-e.cat/acteca/1710190004/2021/5d110393-0811-4eeb-9b94-1e357c3f792d/ACTA%20PLE%20EX%20PAP%2015072021.pdf"
 pagines: 7
 paraules: 2266

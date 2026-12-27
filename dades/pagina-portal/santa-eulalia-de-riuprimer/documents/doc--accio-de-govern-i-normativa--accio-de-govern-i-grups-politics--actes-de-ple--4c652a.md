@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824760009/2021/daf008fa-6d26-4b16-b3b9-d82833bccdef/ACTA_ESBORRANY%20PLE%20EXTRAORDINARI%20%2009112021.pdf"
-data: "2021"
+data: "2021-11-09"
 pdf: "https://media.seu-e.cat/acteca/824760009/2021/daf008fa-6d26-4b16-b3b9-d82833bccdef/ACTA_ESBORRANY%20PLE%20EXTRAORDINARI%20%2009112021.pdf"
 pagines: 6
 paraules: 3007

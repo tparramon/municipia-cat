@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple extraordinari del 4 d'abril 2016"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2016/acta_4-04-2016.pdf"
-data: "2016"
+data: "2016-04-04"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2016/acta_4-04-2016.pdf"
 pagines: 5
 paraules: 1886

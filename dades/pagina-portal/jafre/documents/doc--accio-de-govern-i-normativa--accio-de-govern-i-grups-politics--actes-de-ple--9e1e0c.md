@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708520002/2025/a5f84fba-3ff9-4f0e-9247-160fd9c1c5bc/ACTA_PLE_23102025_AJ_JAFRE.pdf"
-data: "2025"
+data: "2025-10-23"
 pdf: "https://media.seu-e.cat/acteca/1708520002/2025/a5f84fba-3ff9-4f0e-9247-160fd9c1c5bc/ACTA_PLE_23102025_AJ_JAFRE.pdf"
 pagines: 9
 paraules: 4747

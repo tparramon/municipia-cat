@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2012/1381f391-dcba-4e8d-8e23-aa86fc40212c/3-%20ACTA%20PLE%20extraordinari%2030-03-2012%20pla%20ajustament%20RDL%204-2012%20SAM.doc"
-data: "2012"
+data: "2012-03-30"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2012/1381f391-dcba-4e8d-8e23-aa86fc40212c/3-%20ACTA%20PLE%20extraordinari%2030-03-2012%20pla%20ajustament%20RDL%204-2012%20SAM.doc"
 pagines: 1
 paraules: 765

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2023/345f86e9-792f-49f3-be23-bef5927281bc/Acta%20sessio%20extraordina%20ria%20de%20Ple%20de%2025-10-2023%20aprovada%20en%20sessio%20de%2014-12-2023.pdf"
-data: "2023"
+data: "2023-10-25"
 pdf: "https://media.seu-e.cat/acteca/820740003/2023/345f86e9-792f-49f3-be23-bef5927281bc/Acta%20sessio%20extraordina%20ria%20de%20Ple%20de%2025-10-2023%20aprovada%20en%20sessio%20de%2014-12-2023.pdf"
 pagines: 99
 paraules: 42253

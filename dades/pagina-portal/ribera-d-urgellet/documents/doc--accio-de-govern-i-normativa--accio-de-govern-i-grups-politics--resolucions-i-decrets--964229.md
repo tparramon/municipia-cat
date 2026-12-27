@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 119/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+119+TANIA+RIVAS+19112025.pdf/90ed6c1d-9b8a-4f0e-9346-682983cafb0b"
-data: "2025"
+data: "2025-11-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+119+TANIA+RIVAS+19112025.pdf/90ed6c1d-9b8a-4f0e-9346-682983cafb0b"
 pagines: 2
 paraules: 395

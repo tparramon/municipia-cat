@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2021/3f3f52ac-1abc-4697-a47d-0659de7397ba/02%2012-04-2021%20Esborrany%20acta%20Ple%20-sense%20dades%20personals-.pdf"
-data: "2021"
+data: "2021-04-12"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2021/3f3f52ac-1abc-4697-a47d-0659de7397ba/02%2012-04-2021%20Esborrany%20acta%20Ple%20-sense%20dades%20personals-.pdf"
 pagines: 13
 paraules: 5886

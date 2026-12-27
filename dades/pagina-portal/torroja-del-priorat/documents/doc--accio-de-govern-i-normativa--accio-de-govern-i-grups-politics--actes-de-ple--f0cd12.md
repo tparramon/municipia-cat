@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315410007/2022/6817b0c0-14bc-4d7d-9bec-123e6dc4785e/Acta%20Ple%2006-10-2022.pdf"
-data: "2022"
+data: "2022-10-06"
 pdf: "https://media.seu-e.cat/acteca/4315410007/2022/6817b0c0-14bc-4d7d-9bec-123e6dc4785e/Acta%20Ple%2006-10-2022.pdf"
 pagines: 78
 paraules: 30474

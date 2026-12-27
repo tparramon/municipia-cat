@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2026/03ce3b26-6e92-4e45-8113-be1e2e1d88af/ACTA%20PLE%205-3-2026%20anonimitzada.pdf"
-data: "2026"
+data: "2026-03-05"
 pdf: "https://media.seu-e.cat/acteca/801800000/2026/03ce3b26-6e92-4e45-8113-be1e2e1d88af/ACTA%20PLE%205-3-2026%20anonimitzada.pdf"
 pagines: 23
 paraules: 5975

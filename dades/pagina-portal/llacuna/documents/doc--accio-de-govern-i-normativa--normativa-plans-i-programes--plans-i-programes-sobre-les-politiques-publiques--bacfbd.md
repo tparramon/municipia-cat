@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-program
 municipi: "08104"
 titol: "PLA LOCAL DE JOVENTUT 2017-2020 PRORROGAT"
 url: "https://seu-e.cat/documents/1964218/0/PROG_PLA+LOCAL+DE+JOVENTUT+2017-2020+PRORROGAT+PEL+2021_20052021.pdf/fce248bd-e899-438d-a95b-9df32daa0504"
-data: "2017"
+data: "2021-05-20"
 pdf: "https://seu-e.cat/documents/1964218/0/PROG_PLA+LOCAL+DE+JOVENTUT+2017-2020+PRORROGAT+PEL+2021_20052021.pdf/fce248bd-e899-438d-a95b-9df32daa0504"
 pagines: 89
 paraules: 24096

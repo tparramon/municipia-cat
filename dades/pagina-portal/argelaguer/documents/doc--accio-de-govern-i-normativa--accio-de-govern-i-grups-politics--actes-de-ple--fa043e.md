@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2023/decb53ed-5390-4476-b39e-4cf52d15c0f9/ACTA%20PLE%208-05-2023.pdf"
-data: "2023"
+data: "2023-05-08"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2023/decb53ed-5390-4476-b39e-4cf52d15c0f9/ACTA%20PLE%208-05-2023.pdf"
 pagines: 9
 paraules: 2908

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2024/80e69025-f592-4027-bb9d-b2d504de1246/ACTA%20PLE%20NUM%204%20DEL%2021-5-2024.pdf"
-data: "2024"
+data: "2024-05-21"
 pdf: "https://media.seu-e.cat/acteca/809450006/2024/80e69025-f592-4027-bb9d-b2d504de1246/ACTA%20PLE%20NUM%204%20DEL%2021-5-2024.pdf"
 pagines: 24
 paraules: 11019

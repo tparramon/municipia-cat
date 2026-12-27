@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08082"
 titol: "Ordre del dia ple 09 desembre 2025"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2025/OD_P-_09122025.pdf"
-data: "2025"
+data: "2025-12-09"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2025/OD_P-_09122025.pdf"
 pagines: 1
 paraules: 167

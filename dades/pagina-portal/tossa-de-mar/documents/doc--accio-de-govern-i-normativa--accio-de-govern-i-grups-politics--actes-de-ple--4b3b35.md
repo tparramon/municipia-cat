@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17202"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720230008/2012/4ec6f129-eeb4-459c-a607-fe61afac7105/14-%20Extraord%2018-12-2012.pdf"
-data: "2012"
+data: "2012-12-18"
 pdf: "https://media.seu-e.cat/acteca/1720230008/2012/4ec6f129-eeb4-459c-a607-fe61afac7105/14-%20Extraord%2018-12-2012.pdf"
 pagines: 22
 paraules: 9261

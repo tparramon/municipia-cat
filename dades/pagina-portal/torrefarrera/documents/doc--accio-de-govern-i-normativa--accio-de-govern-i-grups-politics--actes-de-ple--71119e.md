@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2019/5e680556-b3e7-4549-84b4-94d59fee1d08/20190513_Acta_Acta%20ple_ACTA%20DEL%20PLE%202019-0005%20[ACTA%20PLE%20ORDINARI%2021-03-2019]-1.pdf"
-data: "2019"
+data: "2019-03-21"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2019/5e680556-b3e7-4549-84b4-94d59fee1d08/20190513_Acta_Acta%20ple_ACTA%20DEL%20PLE%202019-0005%20[ACTA%20PLE%20ORDINARI%2021-03-2019]-1.pdf"
 pagines: 30
 paraules: 13082

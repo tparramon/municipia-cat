@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta de Ple de 28 de març de 2025"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2025/P-28032025.pdf"
-data: "2025"
+data: "2025-03-28"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2025/P-28032025.pdf"
 pagines: 26
 paraules: 10468

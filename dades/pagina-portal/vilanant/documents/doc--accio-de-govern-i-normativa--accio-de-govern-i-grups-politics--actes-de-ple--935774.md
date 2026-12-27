@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722880001/2018/e1c7a84f-eaae-4600-960c-9b1ed324a87f/ASE%20NUM%206%2029112018.pdf"
-data: "2018"
+data: "2018-11-29"
 pdf: "https://media.seu-e.cat/acteca/1722880001/2018/e1c7a84f-eaae-4600-960c-9b1ed324a87f/ASE%20NUM%206%2029112018.pdf"
 pagines: 5
 paraules: 1701

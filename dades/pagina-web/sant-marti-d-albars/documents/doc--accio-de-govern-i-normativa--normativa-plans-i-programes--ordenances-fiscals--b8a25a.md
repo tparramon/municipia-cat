@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08225"
 titol: "Document Word 41. Reguladora de la prestació patrimonial de caràcter públic no tributari relativa al servei municipal d'aigua"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDENANcA_41_PPNT_SERVEI_AIGUA_15052024.doc"
-data: "2024"
+data: "2024-05-15"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDENANcA_41_PPNT_SERVEI_AIGUA_15052024.doc"
 pagines: 1
 paraules: 2436

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08225"
 titol: "Document Word 00. Ordenança general de gestió, liquidació, inspecció i recaptació dels ingressos de dret públic municipals"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/normativa_fiscal/2026/OF_00_GENERAL_GESTIO_23072025.doc"
-data: "2026"
+data: "2025-07-23"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/normativa_fiscal/2026/OF_00_GENERAL_GESTIO_23072025.doc"
 pagines: 1
 paraules: 18951

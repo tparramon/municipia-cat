@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2019/e2ad3592-0a0c-440e-8f43-eba5df33bc7f/3-ACTA%20%20SESSI%d3%20DEL%20PLE%20DE%2027092019.pdf"
-data: "2019"
+data: "2019-09-27"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2019/e2ad3592-0a0c-440e-8f43-eba5df33bc7f/3-ACTA%20%20SESSI%d3%20DEL%20PLE%20DE%2027092019.pdf"
 pagines: 5
 paraules: 1293

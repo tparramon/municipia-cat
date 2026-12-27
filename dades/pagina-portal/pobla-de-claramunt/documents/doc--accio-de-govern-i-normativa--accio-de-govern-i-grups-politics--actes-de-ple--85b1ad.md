@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816530008/2021/d480fbf0-9ca9-4477-8bd0-5449c75d9a93/01%2009%20002%20228%202021%2003%20ACTA%20Ple%20extraordinari%2010-02-2021_F.pdf"
-data: "2021"
+data: "2021-02-10"
 pdf: "https://media.seu-e.cat/acteca/816530008/2021/d480fbf0-9ca9-4477-8bd0-5449c75d9a93/01%2009%20002%20228%202021%2003%20ACTA%20Ple%20extraordinari%2010-02-2021_F.pdf"
 pagines: 10
 paraules: 4214

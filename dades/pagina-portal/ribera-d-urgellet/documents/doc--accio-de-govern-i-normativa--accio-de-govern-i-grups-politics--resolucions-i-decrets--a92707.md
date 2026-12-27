@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 38/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+38+LLIC+OBRES+MARIA+AZUCENA+SANCHEZ+16032026.pdf/68cba69d-3432-42b2-972e-1ac1b2fa454f"
-data: "2026"
+data: "2026-03-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+38+LLIC+OBRES+MARIA+AZUCENA+SANCHEZ+16032026.pdf/68cba69d-3432-42b2-972e-1ac1b2fa454f"
 pagines: 6
 paraules: 1849

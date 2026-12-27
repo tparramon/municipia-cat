@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 65/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+65+ADJUDIC+ALBERT+ARAJOL+26052022.pdf/bc4d51c1-acf5-428a-a2a0-364e8b53a731"
-data: "2022"
+data: "2022-05-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+65+ADJUDIC+ALBERT+ARAJOL+26052022.pdf/bc4d51c1-acf5-428a-a2a0-364e8b53a731"
 pagines: 1
 paraules: 197

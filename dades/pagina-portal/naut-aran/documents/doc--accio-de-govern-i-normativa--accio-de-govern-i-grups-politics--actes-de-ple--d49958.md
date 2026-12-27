@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502540003/2021/484b0abf-a86f-453a-885a-ffcf55fa46df/Ple%20Extraordinari%2018-02-2021.pdf-SIGNAT.pdf"
-data: "2021"
+data: "2021-02-18"
 pdf: "https://media.seu-e.cat/acteca/2502540003/2021/484b0abf-a86f-453a-885a-ffcf55fa46df/Ple%20Extraordinari%2018-02-2021.pdf-SIGNAT.pdf"
 pagines: 15
 paraules: 7798

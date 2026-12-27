@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08005"
 titol: "Text refós de la Modificació Puntual del Pla General d'Ordenació municipal a l'àmbit del Passatge Ribes"
 url: "https://www.ametlla.cat/media/repository/documents/2025/Projecte_TEXT_REFOS_MPPGO_Passatge_Ribes_Ap._definitivament_CTUB_14-10-2025_Signat.pdf"
-data: "2025"
+data: "2025-10-14"
 pdf: "https://www.ametlla.cat/media/repository/documents/2025/Projecte_TEXT_REFOS_MPPGO_Passatge_Ribes_Ap._definitivament_CTUB_14-10-2025_Signat.pdf"
 pagines: 22
 paraules: 4114

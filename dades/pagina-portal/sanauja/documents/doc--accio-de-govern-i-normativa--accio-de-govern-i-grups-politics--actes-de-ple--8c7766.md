@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25191"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2519190004/2021/d04a75c3-cd9f-4133-aab3-52b11d39ffbf/ACTA%20PLE%2026082021.pdf"
-data: "2021"
+data: "2021-08-26"
 pdf: "https://media.seu-e.cat/acteca/2519190004/2021/d04a75c3-cd9f-4133-aab3-52b11d39ffbf/ACTA%20PLE%2026082021.pdf"
 pagines: 48
 paraules: 17082

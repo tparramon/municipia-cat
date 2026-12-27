@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2025/e7ec959f-cf1d-46ab-952e-ccd178e07ce5/ACTA_PLE_SESSIO%20PLE%20ORDINARI%20NUM%208_21102025.pdf"
-data: "2025"
+data: "2025-10-21"
 pdf: "https://media.seu-e.cat/acteca/822860009/2025/e7ec959f-cf1d-46ab-952e-ccd178e07ce5/ACTA_PLE_SESSIO%20PLE%20ORDINARI%20NUM%208_21102025.pdf"
 pagines: 19
 paraules: 7077

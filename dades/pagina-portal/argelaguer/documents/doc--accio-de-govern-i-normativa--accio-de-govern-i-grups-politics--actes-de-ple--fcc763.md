@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2022/e6da4086-961a-4616-ad61-f5bc064aa119/ACTA%20PLE%20APROVADA%2010-02-2022.pdf"
-data: "2022"
+data: "2022-02-10"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2022/e6da4086-961a-4616-ad61-f5bc064aa119/ACTA%20PLE%20APROVADA%2010-02-2022.pdf"
 pagines: 19
 paraules: 6455

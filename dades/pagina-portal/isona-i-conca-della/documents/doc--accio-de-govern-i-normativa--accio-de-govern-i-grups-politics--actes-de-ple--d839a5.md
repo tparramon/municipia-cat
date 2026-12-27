@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2019/54ea9926-6bc3-4efb-bd47-41bc059cf4a9/133%20-%20%20Acta%20ple%20extraordinari%20133-05%2012-06-2019.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2019/54ea9926-6bc3-4efb-bd47-41bc059cf4a9/133%20-%20%20Acta%20ple%20extraordinari%20133-05%2012-06-2019.pdf"
 pagines: 3
 paraules: 714

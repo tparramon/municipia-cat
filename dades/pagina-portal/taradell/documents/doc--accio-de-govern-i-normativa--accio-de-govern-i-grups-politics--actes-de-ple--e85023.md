@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2011/c7ce8a14-ff2a-497f-98cf-9a74ae2bb98f/Ple%2004%202011-04-07,%20abril.doc"
-data: "2011"
+data: "2011-04-07"
 pdf: "https://media.seu-e.cat/acteca/827850006/2011/c7ce8a14-ff2a-497f-98cf-9a74ae2bb98f/Ple%2004%202011-04-07,%20abril.doc"
 pagines: 1
 paraules: 11901

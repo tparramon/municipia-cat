@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2015/04dd73e3-bded-4a2d-964b-f7f08caa3df5/Acta%2011%20Ple%2029-08-2015%20Les%20Llosses.pdf"
-data: "2015"
+data: "2015-08-29"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2015/04dd73e3-bded-4a2d-964b-f7f08caa3df5/Acta%2011%20Ple%2029-08-2015%20Les%20Llosses.pdf"
 pagines: 2
 paraules: 442

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2014/8072b508-425d-4938-8244-09defa342d64/07%20Acta%20extraordin%e0ria%2024-09-2014.pdf"
-data: "2014"
+data: "2014-09-24"
 pdf: "https://media.seu-e.cat/acteca/830670005/2014/8072b508-425d-4938-8244-09defa342d64/07%20Acta%20extraordin%e0ria%2024-09-2014.pdf"
 pagines: 3
 paraules: 1373

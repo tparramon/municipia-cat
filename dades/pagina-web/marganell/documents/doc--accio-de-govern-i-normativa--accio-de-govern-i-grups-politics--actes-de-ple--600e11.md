@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "Convocatòria Ple municipal 28 de maig de 2025 - Extraordinària"
 url: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/convo_ple_28052025.pdf"
-data: "2025"
+data: "2025-05-28"
 pdf: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/convo_ple_28052025.pdf"
 pagines: 1
 paraules: 310

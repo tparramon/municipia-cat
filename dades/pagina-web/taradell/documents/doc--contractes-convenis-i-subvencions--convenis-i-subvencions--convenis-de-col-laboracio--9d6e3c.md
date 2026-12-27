@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08278"
 titol: "Atorgament de subvencions de concurrència competitiva per a entitats de Taradell 2023"
 url: "https://www.taradell.cat/documents/atorgament-de-subvencions-de-concurrencia-competitiva-per-a-entitats-de-taradell-2023-12122023-105222.pdf"
-data: "2023"
+data: "2023-12-12"
 pdf: "https://www.taradell.cat/documents/atorgament-de-subvencions-de-concurrencia-competitiva-per-a-entitats-de-taradell-2023-12122023-105222.pdf"
 pagines: 4
 paraules: 1185

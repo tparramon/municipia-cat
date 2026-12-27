@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 125/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+125+ASSABENTAT+HUT+ECOGES+05102026.pdf/6b5a4403-3a4e-4f3f-b2c6-49510f56e0d8"
-data: "2026"
+data: "2026-10-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+125+ASSABENTAT+HUT+ECOGES+05102026.pdf/6b5a4403-3a4e-4f3f-b2c6-49510f56e0d8"
 pagines: 4
 paraules: 1094

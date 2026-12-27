@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309600000/2025/13d93f2e-42aa-4e30-932d-b9f410bac0bd/3%2003102025%20Ple%20ordinari.pdf"
-data: "2025"
+data: "2025-10-03"
 pdf: "https://media.seu-e.cat/acteca/4309600000/2025/13d93f2e-42aa-4e30-932d-b9f410bac0bd/3%2003102025%20Ple%20ordinari.pdf"
 pagines: 29
 paraules: 10747

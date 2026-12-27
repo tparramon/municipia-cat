@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2019/c2421b9a-a2fb-487e-b1af-ca5e96daf3bc/ACTA%20DE%20JUNTA%20DE%20GOVERN%20ACTA%20JGL%2028-01-2019.pdf"
-data: "2019"
+data: "2019-01-28"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2019/c2421b9a-a2fb-487e-b1af-ca5e96daf3bc/ACTA%20DE%20JUNTA%20DE%20GOVERN%20ACTA%20JGL%2028-01-2019.pdf"
 pagines: 15
 paraules: 7749

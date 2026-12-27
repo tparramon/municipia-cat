@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2026/a902f6bf-95f6-45f8-a0f7-ee4566b499e8/Acta_Sessio_8_ple_extrordinari_urgent_14-07-2026.pdf"
-data: "2026"
+data: "2026-07-14"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2026/a902f6bf-95f6-45f8-a0f7-ee4566b499e8/Acta_Sessio_8_ple_extrordinari_urgent_14-07-2026.pdf"
 pagines: 49
 paraules: 10201

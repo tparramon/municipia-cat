@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2016/a5c6f057-5d12-4164-b7e8-9952b2411a95/ACTA%2028-11-2016.pdf"
-data: "2016"
+data: "2016-11-28"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2016/a5c6f057-5d12-4164-b7e8-9952b2411a95/ACTA%2028-11-2016.pdf"
 pagines: 19
 paraules: 8889

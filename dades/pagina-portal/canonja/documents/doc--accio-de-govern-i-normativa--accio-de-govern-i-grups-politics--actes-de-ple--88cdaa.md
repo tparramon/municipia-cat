@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43907"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390760009/2016/ed6a691b-176f-4ea0-a0dd-767c4891fbae/04.-%20ACTA%20PLE%20EXT.%2021-07-2016%20P.%20POSSESSI%d3.pdf"
-data: "2016"
+data: "2016-07-21"
 pdf: "https://media.seu-e.cat/acteca/4390760009/2016/ed6a691b-176f-4ea0-a0dd-767c4891fbae/04.-%20ACTA%20PLE%20EXT.%2021-07-2016%20P.%20POSSESSI%d3.pdf"
 pagines: 3
 paraules: 1462

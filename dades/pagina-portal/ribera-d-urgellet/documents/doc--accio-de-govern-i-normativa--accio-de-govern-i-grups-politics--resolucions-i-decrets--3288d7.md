@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 72/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+72+PRORROGA+ANNA+I+MARTA+EZQUERRA+08062022.pdf/d4ba3c77-67db-4439-a116-f8a5a141211d"
-data: "2022"
+data: "2022-06-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+72+PRORROGA+ANNA+I+MARTA+EZQUERRA+08062022.pdf/d4ba3c77-67db-4439-a116-f8a5a141211d"
 pagines: 1
 paraules: 274

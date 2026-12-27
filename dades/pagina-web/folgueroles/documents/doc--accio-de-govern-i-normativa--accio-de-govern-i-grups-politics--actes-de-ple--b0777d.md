@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta ple ordinari del 28 de novembre de 2023"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2023/ACTA_PLE_28112023_SIGNADA.pdf"
-data: "2023"
+data: "2023-11-28"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2023/ACTA_PLE_28112023_SIGNADA.pdf"
 pagines: 25
 paraules: 12987

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 5 d'abril de 2023"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2023/2_2023_05042023/DEC_CONVOCATORIA_PLE_05042023_31032023.pdf"
-data: "2023"
+data: "2023-04-05"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2023/2_2023_05042023/DEC_CONVOCATORIA_PLE_05042023_31032023.pdf"
 pagines: 1
 paraules: 468

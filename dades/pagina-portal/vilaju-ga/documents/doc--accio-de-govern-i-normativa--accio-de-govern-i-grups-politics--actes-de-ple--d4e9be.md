@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2012/e817db27-2416-4f89-8620-77675e0f18d1/Acta%20PO%2014-05-12.pdf"
-data: "2014-05-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2012/e817db27-2416-4f89-8620-77675e0f18d1/Acta%20PO%2014-05-12.pdf"
 pagines: 9
 paraules: 2590

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2010/bbd0c4aa-8899-4db5-b981-ce307028ce91/ESBORRANY%20ACTA%20PLE%20EXTRAORDINARI%2003-11-10.doc"
-data: "2003-11-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/809960009/2010/bbd0c4aa-8899-4db5-b981-ce307028ce91/ESBORRANY%20ACTA%20PLE%20EXTRAORDINARI%2003-11-10.doc"
 pagines: 1
 paraules: 6896

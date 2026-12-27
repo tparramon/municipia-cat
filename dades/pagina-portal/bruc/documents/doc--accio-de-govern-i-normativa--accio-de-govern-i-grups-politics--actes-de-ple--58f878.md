@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2024/80287dd4-34c7-415e-82c6-8b4f6c31c557/ACTA%20PLE%20EXTARORD%20JUNY%2027062024.pdf"
-data: "2024"
+data: "2024-06-27"
 pdf: "https://media.seu-e.cat/acteca/802530008/2024/80287dd4-34c7-415e-82c6-8b4f6c31c557/ACTA%20PLE%20EXTARORD%20JUNY%2027062024.pdf"
 pagines: 8
 paraules: 2680

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2012/bf4af9c0-e093-440e-852b-e22e73cf275b/APOR29032012baixaresol.pdf"
-data: "2012"
+data: "2012-03-29"
 pdf: "https://media.seu-e.cat/acteca/826130008/2012/bf4af9c0-e093-440e-852b-e22e73cf275b/APOR29032012baixaresol.pdf"
 pagines: 44
 paraules: 21009

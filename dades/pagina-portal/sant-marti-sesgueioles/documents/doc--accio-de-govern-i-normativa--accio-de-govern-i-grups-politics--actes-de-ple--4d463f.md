@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2019/80ab7493-1db0-4391-8ddc-0e1081ea14c1/01%2008%20002%20047%202019%20ACTA%20SESIO%20ORDINARIA%2029042019.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://media.seu-e.cat/acteca/822860009/2019/80ab7493-1db0-4391-8ddc-0e1081ea14c1/01%2008%20002%20047%202019%20ACTA%20SESIO%20ORDINARIA%2029042019.pdf"
 pagines: 6
 paraules: 1817

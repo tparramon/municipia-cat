@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 89/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+89+LLIC+OBRES+PERE+ROQUET+04072022.pdf/b346dc82-9b46-44f5-bf20-a3bdd871d0a8"
-data: "2022"
+data: "2022-07-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+89+LLIC+OBRES+PERE+ROQUET+04072022.pdf/b346dc82-9b46-44f5-bf20-a3bdd871d0a8"
 pagines: 2
 paraules: 557

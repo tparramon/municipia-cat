@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2017/afeaa679-0c1e-4245-87be-26e23f2436c1/ACTA%20PLE%204_%2013-06-17.pdf"
-data: "2013-06-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2017/afeaa679-0c1e-4245-87be-26e23f2436c1/ACTA%20PLE%204_%2013-06-17.pdf"
 pagines: 12
 paraules: 3919

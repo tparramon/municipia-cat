@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2021/3e53700a-8d27-4c7a-a07a-633277aeb50f/ACTA%2004-10-21.pdf"
-data: "2004-10-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2021/3e53700a-8d27-4c7a-a07a-633277aeb50f/ACTA%2004-10-21.pdf"
 pagines: 43
 paraules: 16764

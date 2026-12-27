@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2015/b1e51e87-711e-4fa5-b076-8fb8968efe58/Convocatoria%20Ple%2029-09-2015.pdf"
-data: "2015"
+data: "2015-09-29"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2015/b1e51e87-711e-4fa5-b076-8fb8968efe58/Convocatoria%20Ple%2029-09-2015.pdf"
 pagines: 1
 paraules: 353

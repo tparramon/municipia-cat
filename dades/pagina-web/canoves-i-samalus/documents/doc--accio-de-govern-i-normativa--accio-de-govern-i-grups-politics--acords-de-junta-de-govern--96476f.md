@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acta-12"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2025/Acta_no12__12-6-2025.pdf"
-data: "2025"
+data: "2025-06-12"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2025/Acta_no12__12-6-2025.pdf"
 pagines: 32
 paraules: 11086

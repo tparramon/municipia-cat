@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2022/4afededd-206b-451e-9ad6-abcac67852d5/ACTA%20PLE%20NUM.%201_%2024-02-2022.pdf"
-data: "2022"
+data: "2022-02-24"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2022/4afededd-206b-451e-9ad6-abcac67852d5/ACTA%20PLE%20NUM.%201_%2024-02-2022.pdf"
 pagines: 20
 paraules: 7478

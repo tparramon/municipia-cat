@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704050006/2012/052a2ad4-be95-46e9-81a7-7d1bac87269d/ACTA%20EXTRA%2015052012.pdf"
-data: "2012"
+data: "2012-05-15"
 pdf: "https://media.seu-e.cat/acteca/1704050006/2012/052a2ad4-be95-46e9-81a7-7d1bac87269d/ACTA%20EXTRA%2015052012.pdf"
 pagines: 2
 paraules: 623

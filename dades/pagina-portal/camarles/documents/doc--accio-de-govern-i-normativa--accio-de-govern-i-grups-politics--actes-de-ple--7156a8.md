@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390390004/2019/824f2e65-7acc-47cd-b499-fff0fb49538a/10-Ple%2026-09-2019.pdf"
-data: "2019"
+data: "2019-09-26"
 pdf: "https://media.seu-e.cat/acteca/4390390004/2019/824f2e65-7acc-47cd-b499-fff0fb49538a/10-Ple%2026-09-2019.pdf"
 pagines: 10
 paraules: 4698

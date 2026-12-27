@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple ordinari del 25 de febrer de 2019"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2019/acta_ple_25022019.pdf"
-data: "2019"
+data: "2019-02-25"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2019/acta_ple_25022019.pdf"
 pagines: 6
 paraules: 282

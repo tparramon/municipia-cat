@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2019/e558f2fb-4d42-46a0-84b8-286b8f45d734/4-%20Acta%20n%BA%204%20-%20Ple%2025-04-2019.pdf"
-data: "2019"
+data: "2019-04-25"
 pdf: "https://media.seu-e.cat/acteca/804620002/2019/e558f2fb-4d42-46a0-84b8-286b8f45d734/4-%20Acta%20n%BA%204%20-%20Ple%2025-04-2019.pdf"
 pagines: 23
 paraules: 11217

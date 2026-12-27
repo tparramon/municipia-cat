@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 112/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+112+APROV+INICIAL+DOC+TECNICA+05082022.pdf/f952373c-f88b-4b28-a717-c66a4ce9d45a"
-data: "2022"
+data: "2022-08-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+112+APROV+INICIAL+DOC+TECNICA+05082022.pdf/f952373c-f88b-4b28-a717-c66a4ce9d45a"
 pagines: 1
 paraules: 237

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43076"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307640003/2025/fc025eb6-92ad-408d-ad8e-0414cf9fa5da/ACTA%2023122025.pdf"
-data: "2025"
+data: "2025-12-23"
 pdf: "https://media.seu-e.cat/acteca/4307640003/2025/fc025eb6-92ad-408d-ad8e-0414cf9fa5da/ACTA%2023122025.pdf"
 pagines: 5
 paraules: 1950

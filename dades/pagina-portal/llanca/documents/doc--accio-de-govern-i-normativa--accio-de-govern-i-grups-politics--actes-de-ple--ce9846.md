@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2025/d91ab0a3-eaa1-4cca-9130-da5ab29e34e3/Acta%20Ple%2025-05%20de%2013-10-2025%20APROVADA.pdf"
-data: "2025"
+data: "2025-10-13"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2025/d91ab0a3-eaa1-4cca-9130-da5ab29e34e3/Acta%20Ple%2025-05%20de%2013-10-2025%20APROVADA.pdf"
 pagines: 24
 paraules: 9841

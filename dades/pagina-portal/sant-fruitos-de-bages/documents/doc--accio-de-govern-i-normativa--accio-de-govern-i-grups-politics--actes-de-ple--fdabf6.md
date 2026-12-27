@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2014/ff379310-cb0a-4252-8f06-7e914e25666b/2011230%20%20ACTA%20DEF%20PE%2023-12-14%20x%20adm%20-SIGNAT.pdf"
-data: "2023-12-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/821350006/2014/ff379310-cb0a-4252-8f06-7e914e25666b/2011230%20%20ACTA%20DEF%20PE%2023-12-14%20x%20adm%20-SIGNAT.pdf"
 pagines: 20
 paraules: 7440

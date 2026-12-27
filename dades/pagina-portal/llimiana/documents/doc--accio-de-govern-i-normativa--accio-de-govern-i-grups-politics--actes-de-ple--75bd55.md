@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512880001/2015/7f981c84-0bc5-4140-b9a3-5eee82f28627/acta%2023-11-2015.pdf"
-data: "2015"
+data: "2015-11-23"
 pdf: "https://media.seu-e.cat/acteca/2512880001/2015/7f981c84-0bc5-4140-b9a3-5eee82f28627/acta%2023-11-2015.pdf"
 pagines: 3
 paraules: 970

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08092"
 titol: "Maig ACTA DEL PLE 2025 0005 PLE ORD 2025 05 06 compressed"
 url: "https://gironella.cat/wp-content/uploads/2026/02/4-6-maig-ACTA-DEL-PLE-2025-0005-PLE-ORD-2025-05-06_compressed.pdf"
-data: "2026"
+data: "2025-05-06"
 pdf: "https://gironella.cat/wp-content/uploads/2026/02/4-6-maig-ACTA-DEL-PLE-2025-0005-PLE-ORD-2025-05-06_compressed.pdf"
 pagines: 23
 paraules: 9554

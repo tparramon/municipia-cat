@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 5 de març de 2025 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2025/ACTA/03.AC.05-03-2025.SO.pdf"
-data: "2025"
+data: "2025-03-05"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2025/ACTA/03.AC.05-03-2025.SO.pdf"
 pagines: 38
 paraules: 20750

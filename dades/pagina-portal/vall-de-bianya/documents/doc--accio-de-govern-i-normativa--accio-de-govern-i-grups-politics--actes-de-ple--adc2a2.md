@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2019/a87e5a1f-3495-4f5a-a8d0-4c8d57e6baab/ACTA%20JULIOL%2017072019.pdf"
-data: "2019"
+data: "2019-07-17"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2019/a87e5a1f-3495-4f5a-a8d0-4c8d57e6baab/ACTA%20JULIOL%2017072019.pdf"
 pagines: 8
 paraules: 2703

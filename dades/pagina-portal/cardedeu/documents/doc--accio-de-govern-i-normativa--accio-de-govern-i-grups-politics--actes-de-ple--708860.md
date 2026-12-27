@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2018/63ef79cf-d58f-4afa-a383-d7104f5971f9/9-Acta%20n%BA%209%20-%20Ple%2025-10-2018.pdf"
-data: "2018"
+data: "2018-10-25"
 pdf: "https://media.seu-e.cat/acteca/804620002/2018/63ef79cf-d58f-4afa-a383-d7104f5971f9/9-Acta%20n%BA%209%20-%20Ple%2025-10-2018.pdf"
 pagines: 27
 paraules: 12697

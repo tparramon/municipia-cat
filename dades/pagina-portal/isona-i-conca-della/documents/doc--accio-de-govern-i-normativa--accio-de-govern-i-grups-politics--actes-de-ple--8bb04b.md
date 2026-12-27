@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2017/562532c6-3514-4a45-8887-a979a84533d4/119.-%20Acta%20ple%20extraordinari%20urgent%2009-2017,%2025-10-2017.pdf"
-data: "2017"
+data: "2017-10-25"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2017/562532c6-3514-4a45-8887-a979a84533d4/119.-%20Acta%20ple%20extraordinari%20urgent%2009-2017,%2025-10-2017.pdf"
 pagines: 7
 paraules: 2819

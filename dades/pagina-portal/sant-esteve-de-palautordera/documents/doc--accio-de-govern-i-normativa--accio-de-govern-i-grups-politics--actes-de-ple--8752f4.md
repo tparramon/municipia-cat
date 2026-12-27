@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2021/4ec96371-a490-4d5d-b5e4-3281453394a4/Acta%20sessi%f3%20de%20Ple%20ordinari%2029-9-2021.pdf"
-data: "2021"
+data: "2021-09-29"
 pdf: "https://media.seu-e.cat/acteca/820740003/2021/4ec96371-a490-4d5d-b5e4-3281453394a4/Acta%20sessi%f3%20de%20Ple%20ordinari%2029-9-2021.pdf"
 pagines: 47
 paraules: 22129

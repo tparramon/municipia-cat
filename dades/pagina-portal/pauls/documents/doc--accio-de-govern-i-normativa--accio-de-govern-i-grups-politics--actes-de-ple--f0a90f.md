@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43102"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310210007/2010/c547e293-8c2d-42ff-9896-8ada8bf81042/acta%20ple%20extraord.%2021-12-2010.pdf"
-data: "2010"
+data: "2010-12-21"
 pdf: "https://media.seu-e.cat/acteca/4310210007/2010/c547e293-8c2d-42ff-9896-8ada8bf81042/acta%20ple%20extraord.%2021-12-2010.pdf"
 pagines: 1
 paraules: 279

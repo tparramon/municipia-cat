@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822510007/2019/48dc650e-8502-4f08-8a04-1fc1830b0084/ACTA_PLE%205-2019%20ORDINARI%2023052019.pdf"
-data: "2019"
+data: "2019-05-23"
 pdf: "https://media.seu-e.cat/acteca/822510007/2019/48dc650e-8502-4f08-8a04-1fc1830b0084/ACTA_PLE%205-2019%20ORDINARI%2023052019.pdf"
 pagines: 4
 paraules: 276

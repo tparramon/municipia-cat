@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714470005/2011/ff24a840-8eec-49d0-8674-e5b8a7359274/PE%2026-04-11.docx"
-data: "2026-04-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/1714470005/2011/ff24a840-8eec-49d0-8674-e5b8a7359274/PE%2026-04-11.docx"
 pagines: 1
 paraules: 1381

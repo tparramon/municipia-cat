@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Modificació de pressupost 06/2024"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2024/acord_ple-modificacio-de-pressupost-06_2024-de-suplements-de-credit-0-5-cap-1-02042024.pdf/view"
-data: "2024"
+data: "2024-04-02"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2024/acord_ple-modificacio-de-pressupost-06_2024-de-suplements-de-credit-0-5-cap-1-02042024.pdf/view"
 pagines: 5
 paraules: 667

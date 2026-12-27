@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2013/dea2b7fa-ca1c-406d-8633-69204b0bc9b6/6%20-ACTA%2001-07-13%20Ordin%e0ria.pdf"
-data: "2001-07-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/819950006/2013/dea2b7fa-ca1c-406d-8633-69204b0bc9b6/6%20-ACTA%2001-07-13%20Ordin%e0ria.pdf"
 pagines: 7
 paraules: 2850

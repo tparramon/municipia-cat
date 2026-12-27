@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2024/382b9f1f-f49f-442f-a539-ea2984481edd/ACTA%201-24%20DEL%20PLE%20ORDINARI%2001-03-2024.pdf"
-data: "2024"
+data: "2024-03-01"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2024/382b9f1f-f49f-442f-a539-ea2984481edd/ACTA%201-24%20DEL%20PLE%20ORDINARI%2001-03-2024.pdf"
 pagines: 9
 paraules: 4322

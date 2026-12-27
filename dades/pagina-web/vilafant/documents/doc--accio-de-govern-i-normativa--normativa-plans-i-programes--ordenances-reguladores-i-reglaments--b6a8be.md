@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17221"
 titol: "pdf 25.05.2020"
 url: "https://www.vilafant.cat/per-temes/educacio-i-lleure/documentacio-pagina-deducacio-i-lleure/casals-destiu-protocol-especific-20052020-1.pdf"
-data: "2020"
+data: "2020-05-20"
 pdf: "https://www.vilafant.cat/per-temes/educacio-i-lleure/documentacio-pagina-deducacio-i-lleure/casals-destiu-protocol-especific-20052020-1.pdf"
 pagines: 11
 paraules: 4397

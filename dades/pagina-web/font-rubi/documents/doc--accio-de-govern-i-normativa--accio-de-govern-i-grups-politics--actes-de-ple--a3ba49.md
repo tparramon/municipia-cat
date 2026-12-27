@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple extraordinari del 10 de juny de 2015"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2015/ple_2015-06-10_3.pdf"
-data: "2015"
+data: "2015-06-10"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2015/ple_2015-06-10_3.pdf"
 pagines: 1
 paraules: 124

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 134/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+134+FRANCESC+I+HERMINIA+CARULLA+16092024.pdf/23fb68a1-6d43-4b5c-936f-445b18421670"
-data: "2024"
+data: "2024-09-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+134+FRANCESC+I+HERMINIA+CARULLA+16092024.pdf/23fb68a1-6d43-4b5c-936f-445b18421670"
 pagines: 8
 paraules: 2083

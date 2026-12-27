@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2020/c30337ab-0a0b-4ef5-9f0c-e669600c67d0/ActaPleOrdinari_23092020.pdf"
-data: "2020"
+data: "2020-09-23"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2020/c30337ab-0a0b-4ef5-9f0c-e669600c67d0/ActaPleOrdinari_23092020.pdf"
 pagines: 19
 paraules: 8699

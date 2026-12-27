@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507880001/2022/3b4ad56b-6584-40b4-a001-06c4f4b7ffac/ACTA%2029-11-2022%20SS.pdf"
-data: "2022"
+data: "2022-11-29"
 pdf: "https://media.seu-e.cat/acteca/2507880001/2022/3b4ad56b-6584-40b4-a001-06c4f4b7ffac/ACTA%2029-11-2022%20SS.pdf"
 pagines: 8
 paraules: 3674

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08297"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829750006/2011/1ec152cc-42be-4fbf-b3b3-a3a49cec6b45/esborrany%20acta%20%2026-04-11.doc"
-data: "2026-04-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/829750006/2011/1ec152cc-42be-4fbf-b3b3-a3a49cec6b45/esborrany%20acta%20%2026-04-11.doc"
 pagines: 1
 paraules: 1029

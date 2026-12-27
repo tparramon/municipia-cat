@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Convocatòria del ple ordinari del dia 14 de gener de 2026"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/01/CONVOC_PLE_ORDINARI_14012026_08012026.pdf"
-data: "2026"
+data: "2026-01-14"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/01/CONVOC_PLE_ORDINARI_14012026_08012026.pdf"
 pagines: 1
 paraules: 318

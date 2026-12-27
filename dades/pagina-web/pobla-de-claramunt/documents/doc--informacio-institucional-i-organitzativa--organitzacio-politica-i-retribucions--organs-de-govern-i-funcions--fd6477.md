@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Acta Ple ordinari 21 de juliol de 2021"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2021/01_09_002_258_03_ACTA_PLE_ORDINARI_21-07-2021_SD_AD.pdf"
-data: "2021"
+data: "2021-07-21"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2021/01_09_002_258_03_ACTA_PLE_ORDINARI_21-07-2021_SD_AD.pdf"
 pagines: 31
 paraules: 11017

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Estudi d'inundabilitat"
 url: "https://www.jorba.cat/media/repository/anuncis/2026/ESTUDI_INUNDABILITAT_25022026.PDF"
-data: "2026"
+data: "2026-02-25"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2026/ESTUDI_INUNDABILITAT_25022026.PDF"
 pagines: 37
 paraules: 4076

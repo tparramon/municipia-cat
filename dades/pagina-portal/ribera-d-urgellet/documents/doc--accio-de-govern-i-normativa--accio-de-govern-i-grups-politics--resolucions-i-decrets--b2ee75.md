@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 100/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+100+SOL+SUBVENCIO+NEU+30072021.pdf/59873c70-adc4-495b-b858-2cd45378b2ee"
-data: "2021"
+data: "2021-07-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+100+SOL+SUBVENCIO+NEU+30072021.pdf/59873c70-adc4-495b-b858-2cd45378b2ee"
 pagines: 1
 paraules: 194

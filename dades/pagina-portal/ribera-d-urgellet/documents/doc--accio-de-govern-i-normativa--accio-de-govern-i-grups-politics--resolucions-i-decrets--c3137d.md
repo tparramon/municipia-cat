@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 137/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+137+LLIC+OBRES+JULI%C3%80+REQUENA+17102022.pdf/3334d1d2-40b0-4363-94bf-b51e262e6909"
-data: "2022"
+data: "2022-10-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+137+LLIC+OBRES+JULI%C3%80+REQUENA+17102022.pdf/3334d1d2-40b0-4363-94bf-b51e262e6909"
 pagines: 2
 paraules: 565

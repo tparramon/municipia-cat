@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2015/babafc8b-cc36-485e-874a-ffea40c78daa/013-2015%20ACTA%2002-10-2015.pdf"
-data: "2015"
+data: "2015-10-02"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2015/babafc8b-cc36-485e-874a-ffea40c78daa/013-2015%20ACTA%2002-10-2015.pdf"
 pagines: 22
 paraules: 7332

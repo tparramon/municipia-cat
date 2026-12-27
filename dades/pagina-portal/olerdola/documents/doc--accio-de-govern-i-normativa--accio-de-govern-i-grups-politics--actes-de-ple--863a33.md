@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2018/fce7e486-45e5-4300-86fb-f5ae6b114cbe/ACTA%20PLE%20EXTRA%20URGENT%2027112018.pdf"
-data: "2018"
+data: "2018-11-27"
 pdf: "https://media.seu-e.cat/acteca/814580001/2018/fce7e486-45e5-4300-86fb-f5ae6b114cbe/ACTA%20PLE%20EXTRA%20URGENT%2027112018.pdf"
 pagines: 13
 paraules: 871

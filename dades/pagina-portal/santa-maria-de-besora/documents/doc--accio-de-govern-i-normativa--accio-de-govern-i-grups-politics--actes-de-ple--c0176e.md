@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2025/ff9d574b-8e9a-48fa-b97a-a2df29aeb595/ACTA%20Ple%2029-10-2025.pdf"
-data: "2025"
+data: "2025-10-29"
 pdf: "https://media.seu-e.cat/acteca/825360009/2025/ff9d574b-8e9a-48fa-b97a-a2df29aeb595/ACTA%20Ple%2029-10-2025.pdf"
 pagines: 17
 paraules: 6229

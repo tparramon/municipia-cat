@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2019/022fcc21-48e6-4816-85f1-f02bf8cf07d5/Acta%20del%20Ple%20ordinari%2027-5-2019.pdf"
-data: "2019"
+data: "2019-05-27"
 pdf: "https://media.seu-e.cat/acteca/810690004/2019/022fcc21-48e6-4816-85f1-f02bf8cf07d5/Acta%20del%20Ple%20ordinari%2027-5-2019.pdf"
 pagines: 3
 paraules: 633

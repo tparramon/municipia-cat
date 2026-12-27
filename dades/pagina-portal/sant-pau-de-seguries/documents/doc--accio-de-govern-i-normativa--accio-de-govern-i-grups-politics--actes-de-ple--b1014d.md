@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2015/317dfdeb-88ae-4c6d-87a4-ae45a72e8cef/Acta%206%20Ple%2013-06-2015%20Constitucio%202015-2019%20Aprovada.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2015/317dfdeb-88ae-4c6d-87a4-ae45a72e8cef/Acta%206%20Ple%2013-06-2015%20Constitucio%202015-2019%20Aprovada.pdf"
 pagines: 5
 paraules: 2732

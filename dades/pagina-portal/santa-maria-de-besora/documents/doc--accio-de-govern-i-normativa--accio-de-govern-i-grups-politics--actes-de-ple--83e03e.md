@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2025/832ada29-0c45-41d1-be85-db7199032f01/ACTA%20Ple%2001-09-2025.pdf"
-data: "2025"
+data: "2025-09-01"
 pdf: "https://media.seu-e.cat/acteca/825360009/2025/832ada29-0c45-41d1-be85-db7199032f01/ACTA%20Ple%2001-09-2025.pdf"
 pagines: 3
 paraules: 861

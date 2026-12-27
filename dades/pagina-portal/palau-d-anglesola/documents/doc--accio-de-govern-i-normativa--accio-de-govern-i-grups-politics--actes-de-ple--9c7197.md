@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2019/91ac452f-313d-4ab0-9e67-578178889387/Acta%20Ple%20ordinari%2019-12-2019.pdf"
-data: "2019"
+data: "2019-12-19"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2019/91ac452f-313d-4ab0-9e67-578178889387/Acta%20Ple%20ordinari%2019-12-2019.pdf"
 pagines: 26
 paraules: 9849

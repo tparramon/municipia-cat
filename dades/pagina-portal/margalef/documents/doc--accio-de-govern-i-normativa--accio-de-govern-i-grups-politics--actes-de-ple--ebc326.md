@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43075"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307510007/2014/d08d1a49-8b93-4c54-8fe2-630546b6b2f0/acta%2003042014_firmado.pdf"
-data: "2014"
+data: "2014-04-03"
 pdf: "https://media.seu-e.cat/acteca/4307510007/2014/d08d1a49-8b93-4c54-8fe2-630546b6b2f0/acta%2003042014_firmado.pdf"
 pagines: 14
 paraules: 3978

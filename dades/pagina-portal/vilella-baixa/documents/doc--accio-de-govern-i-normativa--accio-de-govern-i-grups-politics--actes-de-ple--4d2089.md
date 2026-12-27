@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317470005/2025/a4dc60fc-8984-4801-86aa-a169a6013f20/ordinaria%2010-06-2025.pdf"
-data: "2025"
+data: "2025-06-10"
 pdf: "https://media.seu-e.cat/acteca/4317470005/2025/a4dc60fc-8984-4801-86aa-a169a6013f20/ordinaria%2010-06-2025.pdf"
 pagines: 30
 paraules: 11920

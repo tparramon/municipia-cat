@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "Acta Ple 15 d'octubre de 2019 Ajuntament de Sobremunt"
 url: "https://www.sobremunt.cat/media/repository/documents_oficials/actes_del_ple/2.__acta_ple_15102019.pdf"
-data: "2019"
+data: "2019-10-15"
 pdf: "https://www.sobremunt.cat/media/repository/documents_oficials/actes_del_ple/2.__acta_ple_15102019.pdf"
 pagines: 4
 paraules: 1320

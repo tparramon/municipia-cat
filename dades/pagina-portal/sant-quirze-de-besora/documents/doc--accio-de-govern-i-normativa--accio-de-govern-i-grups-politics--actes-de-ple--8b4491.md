@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08237"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823780001/2011/65927094-e578-43f4-9cc9-e076359be3bb/2011-12-20ACTAPLE.doc"
-data: "2011"
+data: "2011-12-20"
 pdf: "https://media.seu-e.cat/acteca/823780001/2011/65927094-e578-43f4-9cc9-e076359be3bb/2011-12-20ACTAPLE.doc"
 pagines: 1
 paraules: 2520

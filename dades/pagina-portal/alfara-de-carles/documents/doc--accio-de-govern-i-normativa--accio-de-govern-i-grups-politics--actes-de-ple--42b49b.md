@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2022/38c2ab83-075f-48c9-bb61-24550b52a81d/Acta%20ple%20ordinari%2029-3-2022.pdf"
-data: "2022"
+data: "2022-03-29"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2022/38c2ab83-075f-48c9-bb61-24550b52a81d/Acta%20ple%20ordinari%2029-3-2022.pdf"
 pagines: 20
 paraules: 5908

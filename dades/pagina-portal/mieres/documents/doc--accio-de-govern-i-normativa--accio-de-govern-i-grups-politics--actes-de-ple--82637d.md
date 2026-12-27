@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17105"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710580001/2023/4ea71e07-6d61-4bf6-95bf-e0b9d94d571f/Acta_ple_constituci%f3_ajuntament_17062023_signat.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/1710580001/2023/4ea71e07-6d61-4bf6-95bf-e0b9d94d571f/Acta_ple_constituci%f3_ajuntament_17062023_signat.pdf"
 pagines: 5
 paraules: 1864

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2023/a24e6e15-026a-4c8a-86db-5ee518e8aefb/acta_Ple_23-05_de_17-6-2023_aprovada.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2023/a24e6e15-026a-4c8a-86db-5ee518e8aefb/acta_Ple_23-05_de_17-6-2023_aprovada.pdf"
 pagines: 7
 paraules: 2131

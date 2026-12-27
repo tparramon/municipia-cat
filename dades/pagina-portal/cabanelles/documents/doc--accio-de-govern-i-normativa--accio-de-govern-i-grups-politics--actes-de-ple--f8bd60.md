@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2021/d60dc809-4280-4523-b54b-5b26d1e47a9c/ACTA%20PLE%20SO%20MAR%c7%2010032021.pdf"
-data: "2021"
+data: "2021-03-10"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2021/d60dc809-4280-4523-b54b-5b26d1e47a9c/ACTA%20PLE%20SO%20MAR%c7%2010032021.pdf"
 pagines: 14
 paraules: 4178

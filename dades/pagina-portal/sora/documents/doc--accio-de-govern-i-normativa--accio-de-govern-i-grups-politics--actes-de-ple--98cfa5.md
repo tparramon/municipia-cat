@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827260009/2019/0e6197ae-d169-4a86-9334-2f115227a092/ACORD_PLE_191216-ACTA%20SESSIO%20EXTRAORDINARIA_23122019.PDF"
-data: "2019"
+data: "2019-12-23"
 pdf: "https://media.seu-e.cat/acteca/827260009/2019/0e6197ae-d169-4a86-9334-2f115227a092/ACORD_PLE_191216-ACTA%20SESSIO%20EXTRAORDINARIA_23122019.PDF"
 pagines: 6
 paraules: 1727

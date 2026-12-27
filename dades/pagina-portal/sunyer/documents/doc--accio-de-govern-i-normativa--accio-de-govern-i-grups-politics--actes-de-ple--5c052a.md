@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2016/380e3ce3-88b6-436c-a400-3acc97f1d693/PLE%20extraord.%2028-10-2016.pdf"
-data: "2016"
+data: "2016-10-28"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2016/380e3ce3-88b6-436c-a400-3acc97f1d693/PLE%20extraord.%2028-10-2016.pdf"
 pagines: 1
 paraules: 324

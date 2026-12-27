@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17200"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720010007/2020/5b932bcc-bfb0-4e30-a3ce-aedf68b77be3/ACTA%20PLE%2023072020%20EACAT.pdf"
-data: "2020"
+data: "2020-07-23"
 pdf: "https://media.seu-e.cat/acteca/1720010007/2020/5b932bcc-bfb0-4e30-a3ce-aedf68b77be3/ACTA%20PLE%2023072020%20EACAT.pdf"
 pagines: 26
 paraules: 9088

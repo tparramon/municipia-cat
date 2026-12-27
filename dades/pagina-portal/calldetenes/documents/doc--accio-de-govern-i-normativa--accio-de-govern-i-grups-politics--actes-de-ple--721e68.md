@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2013/d11bcf98-ab31-4f93-9b48-c529bf877973/2.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%204-2-2013-AMB%20INTERVENCIONS-B%20moci%f3%20fracking.docx"
-data: "2013"
+data: "2013-02-04"
 pdf: "https://media.seu-e.cat/acteca/803700000/2013/d11bcf98-ab31-4f93-9b48-c529bf877973/2.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%204-2-2013-AMB%20INTERVENCIONS-B%20moci%f3%20fracking.docx"
 pagines: 1
 paraules: 10021

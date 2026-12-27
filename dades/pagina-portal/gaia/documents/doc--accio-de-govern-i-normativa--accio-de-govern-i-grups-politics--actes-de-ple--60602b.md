@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809020002/2016/60bea6bf-83a6-4a0c-aea3-118f24bc67ce/Acta%20sessi%f3%20ordin%e0ria%20del%2010062016.pdf"
-data: "2016"
+data: "2016-06-10"
 pdf: "https://media.seu-e.cat/acteca/809020002/2016/60bea6bf-83a6-4a0c-aea3-118f24bc67ce/Acta%20sessi%f3%20ordin%e0ria%20del%2010062016.pdf"
 pagines: 9
 paraules: 3536

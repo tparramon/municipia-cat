@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17159"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715950006/2024/5d3d9585-9fe5-4505-ae1c-3462a26d24e1/acta%20PLE%20ordinari%2010%2017-12-2024.pdf"
-data: "2024"
+data: "2024-12-17"
 pdf: "https://media.seu-e.cat/acteca/1715950006/2024/5d3d9585-9fe5-4505-ae1c-3462a26d24e1/acta%20PLE%20ordinari%2010%2017-12-2024.pdf"
 pagines: 99
 paraules: 43687

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2019/036f8673-bfc9-44a4-8221-c58f3a11cab2/20200116_Acta_ACTA%20DEL%20PLE%202019-0013%20[ACTA%2016-12-19].pdf"
-data: "2016-12-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2019/036f8673-bfc9-44a4-8221-c58f3a11cab2/20200116_Acta_ACTA%20DEL%20PLE%202019-0013%20[ACTA%2016-12-19].pdf"
 pagines: 17
 paraules: 5683

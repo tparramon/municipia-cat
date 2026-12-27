@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2014/f532172b-6685-4267-8042-35d24d71435b/ACTA%20PLE%20ORDINARI%2029-09-2014.pdf"
-data: "2014"
+data: "2014-09-29"
 pdf: "https://media.seu-e.cat/acteca/816400000/2014/f532172b-6685-4267-8042-35d24d71435b/ACTA%20PLE%20ORDINARI%2029-09-2014.pdf"
 pagines: 16
 paraules: 3835

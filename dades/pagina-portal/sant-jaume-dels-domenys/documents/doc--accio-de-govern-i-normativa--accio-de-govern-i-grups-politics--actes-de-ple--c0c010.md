@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2022/54bbe584-857e-425e-9463-d1f7fe208c52/ACTA%20DEL%20PLE%20EXTRAORDINARI%2014-02-2022.pdf"
-data: "2022"
+data: "2022-02-14"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2022/54bbe584-857e-425e-9463-d1f7fe208c52/ACTA%20DEL%20PLE%20EXTRAORDINARI%2014-02-2022.pdf"
 pagines: 28
 paraules: 16358

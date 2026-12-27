@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2011/084653c7-d2ee-4f95-ae0b-2e5136b26483/11-%20Ple%2003-08-2011.pdf"
-data: "2011"
+data: "2011-08-03"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2011/084653c7-d2ee-4f95-ae0b-2e5136b26483/11-%20Ple%2003-08-2011.pdf"
 pagines: 27
 paraules: 8395

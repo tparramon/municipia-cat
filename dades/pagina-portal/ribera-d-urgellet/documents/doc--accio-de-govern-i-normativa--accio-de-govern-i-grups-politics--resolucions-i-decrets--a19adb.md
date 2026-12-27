@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 65/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+65+EDISTRIBUCION+PRORROGA+11042024.pdf/4eb1bdbf-1f7d-41b6-ae0e-05b31f33f378"
-data: "2024"
+data: "2024-04-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+65+EDISTRIBUCION+PRORROGA+11042024.pdf/4eb1bdbf-1f7d-41b6-ae0e-05b31f33f378"
 pagines: 2
 paraules: 499

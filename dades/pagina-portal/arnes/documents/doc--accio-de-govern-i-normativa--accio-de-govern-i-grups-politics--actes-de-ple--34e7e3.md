@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301890004/2015/cd41e63a-e40f-4faf-a691-410d1cb086db/Acta%20Ple%20EXTRA%209%20%2013-10-2015_signat_signat.pdf"
-data: "2015"
+data: "2015-10-13"
 pdf: "https://media.seu-e.cat/acteca/4301890004/2015/cd41e63a-e40f-4faf-a691-410d1cb086db/Acta%20Ple%20EXTRA%209%20%2013-10-2015_signat_signat.pdf"
 pagines: 24
 paraules: 9513

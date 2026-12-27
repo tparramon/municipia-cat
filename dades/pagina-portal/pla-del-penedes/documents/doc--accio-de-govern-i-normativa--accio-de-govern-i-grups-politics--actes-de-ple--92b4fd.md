@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2010/981236a0-4665-4f07-956b-bb06c03a27b7/ACTA%20PLE%20EXTRAORDINARI%2015-12-2010.%20PDF.pdf"
-data: "2010"
+data: "2010-12-15"
 pdf: "https://media.seu-e.cat/acteca/816400000/2010/981236a0-4665-4f07-956b-bb06c03a27b7/ACTA%20PLE%20EXTRAORDINARI%2015-12-2010.%20PDF.pdf"
 pagines: 12
 paraules: 3750

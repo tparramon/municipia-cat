@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2013/082d6960-f6c1-4253-b471-b070816f5d11/Acta%204%20Ple%2004-07-2013%20Vilallonga%20de%20Ter.pdf"
-data: "2013"
+data: "2013-07-04"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2013/082d6960-f6c1-4253-b471-b070816f5d11/Acta%204%20Ple%2004-07-2013%20Vilallonga%20de%20Ter.pdf"
 pagines: 4
 paraules: 1581

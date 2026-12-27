@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2011/ce3aba5b-da79-4011-aa75-11b6a03b58de/Acta%20Ple%20Constituci%f3%2011-06-2011.doc"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/803120002/2011/ce3aba5b-da79-4011-aa75-11b6a03b58de/Acta%20Ple%20Constituci%f3%2011-06-2011.doc"
 pagines: 1
 paraules: 3583

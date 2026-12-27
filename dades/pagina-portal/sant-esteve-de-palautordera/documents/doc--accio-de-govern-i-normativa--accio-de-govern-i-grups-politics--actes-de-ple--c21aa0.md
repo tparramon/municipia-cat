@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2023/a95491b5-d994-42e0-8a08-bba8198a7373/Acta%20sessio%20extraordina%20ria%202-5-2023%20sorteig%20membres%20de%20mesa%20aprovada%20en%20sessi%f3%20de%20Ple%2024-5-2023.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/820740003/2023/a95491b5-d994-42e0-8a08-bba8198a7373/Acta%20sessio%20extraordina%20ria%202-5-2023%20sorteig%20membres%20de%20mesa%20aprovada%20en%20sessi%f3%20de%20Ple%2024-5-2023.pdf"
 pagines: 2
 paraules: 451

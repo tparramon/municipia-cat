@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2021/5035fd44-3663-4bc0-ad28-d8fa4a8b4700/ACTA%20PLE%20MUNICIPAL%20ORDINARI%2029-4-2021.pdf"
-data: "2021"
+data: "2021-04-29"
 pdf: "https://media.seu-e.cat/acteca/822330008/2021/5035fd44-3663-4bc0-ad28-d8fa4a8b4700/ACTA%20PLE%20MUNICIPAL%20ORDINARI%2029-4-2021.pdf"
 pagines: 29
 paraules: 12161

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2023/8113e517-ba6d-4a58-8d64-91bdf152ce37/ACTA%20PLE%20EX.%2030-10-2023.pdf"
-data: "2023"
+data: "2023-10-30"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2023/8113e517-ba6d-4a58-8d64-91bdf152ce37/ACTA%20PLE%20EX.%2030-10-2023.pdf"
 pagines: 4
 paraules: 1887

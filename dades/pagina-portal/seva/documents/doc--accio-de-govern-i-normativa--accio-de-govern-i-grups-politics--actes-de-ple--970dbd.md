@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08269"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826900000/2019/04ec3908-7cd7-4380-a06e-44b76addc15e/02%2001042019%20OK%20FET.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/826900000/2019/04ec3908-7cd7-4380-a06e-44b76addc15e/02%2001042019%20OK%20FET.pdf"
 pagines: 31
 paraules: 11188

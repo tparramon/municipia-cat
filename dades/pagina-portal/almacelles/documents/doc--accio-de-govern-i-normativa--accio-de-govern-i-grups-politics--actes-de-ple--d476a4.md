@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25019"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501940003/2013/c10a5d46-4ec8-43d3-ae7c-76ffcd8b5f62/02.-%2030052013%20extraordinari.doc"
-data: "2013"
+data: "2013-05-30"
 pdf: "https://media.seu-e.cat/acteca/2501940003/2013/c10a5d46-4ec8-43d3-ae7c-76ffcd8b5f62/02.-%2030052013%20extraordinari.doc"
 pagines: 1
 paraules: 1472

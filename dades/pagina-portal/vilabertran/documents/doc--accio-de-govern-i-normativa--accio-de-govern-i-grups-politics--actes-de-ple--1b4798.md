@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2016/b29a9a34-c057-4dc4-bdf7-97a1d53d32b4/05%20ACTA_SESSI%d3%20ORD_10052016.doc"
-data: "2016"
+data: "2016-05-10"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2016/b29a9a34-c057-4dc4-bdf7-97a1d53d32b4/05%20ACTA_SESSI%d3%20ORD_10052016.doc"
 pagines: 1
 paraules: 5276

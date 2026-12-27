@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08086"
 titol: "Enllaç"
 url: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/22._Recull_sentencies_530-2011_-_28-04-2023.pdf"
-data: "2011"
+data: "2023-04-28"
 pdf: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/22._Recull_sentencies_530-2011_-_28-04-2023.pdf"
 pagines: 40
 paraules: 15924

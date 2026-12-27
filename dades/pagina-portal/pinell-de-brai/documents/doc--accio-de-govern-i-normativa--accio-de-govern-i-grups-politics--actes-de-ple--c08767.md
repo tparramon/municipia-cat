@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2012/4980faae-5dfe-4907-9ef7-2fbe93af2fb0/ACTA%20DE%20LA%20SESSI%d3%20extraORDIN%c0RIAde%2030-10-2012.doc"
-data: "2012"
+data: "2012-10-30"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2012/4980faae-5dfe-4907-9ef7-2fbe93af2fb0/ACTA%20DE%20LA%20SESSI%d3%20extraORDIN%c0RIAde%2030-10-2012.doc"
 pagines: 1
 paraules: 739

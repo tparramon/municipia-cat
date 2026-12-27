@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2021/c14ef4c9-5df5-4a5b-8e1f-e241edd03662/3-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2003-02-2021.pdf"
-data: "2021"
+data: "2021-02-03"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2021/c14ef4c9-5df5-4a5b-8e1f-e241edd03662/3-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2003-02-2021.pdf"
 pagines: 2
 paraules: 392

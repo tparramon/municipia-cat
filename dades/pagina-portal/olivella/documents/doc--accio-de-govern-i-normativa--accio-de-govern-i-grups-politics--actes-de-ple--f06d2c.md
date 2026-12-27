@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2016/2fad2dee-c3f3-4c96-acc2-ade11b47a6f7/Acta%20Ple%20ordinari%2026-04-2016.pdf"
-data: "2016"
+data: "2016-04-26"
 pdf: "https://media.seu-e.cat/acteca/814830008/2016/2fad2dee-c3f3-4c96-acc2-ade11b47a6f7/Acta%20Ple%20ordinari%2026-04-2016.pdf"
 pagines: 32
 paraules: 13039

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2023/9255cefc-5687-4f13-9a72-f659fc4d98b4/ACTA%20SESSI%d3%20N%daMERO%2011%20DEL%20PLE%20ORDINARI%2030-11-2023.pdf"
-data: "2023"
+data: "2023-11-30"
 pdf: "https://media.seu-e.cat/acteca/806920002/2023/9255cefc-5687-4f13-9a72-f659fc4d98b4/ACTA%20SESSI%d3%20N%daMERO%2011%20DEL%20PLE%20ORDINARI%2030-11-2023.pdf"
 pagines: 40
 paraules: 18984

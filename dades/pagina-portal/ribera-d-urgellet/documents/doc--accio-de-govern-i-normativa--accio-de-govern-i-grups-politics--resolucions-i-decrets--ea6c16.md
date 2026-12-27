@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 34/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+34+APROVACIO+LIQUIDACIO+2021+25032022.pdf/a95b2819-876d-4b0c-8b5d-2b37fea2c388"
-data: "2022"
+data: "2022-03-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+34+APROVACIO+LIQUIDACIO+2021+25032022.pdf/a95b2819-876d-4b0c-8b5d-2b37fea2c388"
 pagines: 7
 paraules: 2207

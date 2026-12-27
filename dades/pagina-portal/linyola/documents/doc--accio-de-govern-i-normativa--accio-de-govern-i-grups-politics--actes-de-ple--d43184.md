@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2021/32de3592-616e-4059-abb8-b8c2a0595de7/22%20-%20Acta%20JGL%2016-12-2021.pdf"
-data: "2021"
+data: "2021-12-16"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2021/32de3592-616e-4059-abb8-b8c2a0595de7/22%20-%20Acta%20JGL%2016-12-2021.pdf"
 pagines: 9
 paraules: 5027

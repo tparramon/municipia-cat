@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2018/4e881394-1e6d-41d0-b6d1-75ec374dca99/20181210_ACTA%20EXTRAORDINARIA%207-11-2018.pdf"
-data: "2018"
+data: "2018-11-07"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2018/4e881394-1e6d-41d0-b6d1-75ec374dca99/20181210_ACTA%20EXTRAORDINARIA%207-11-2018.pdf"
 pagines: 18
 paraules: 8920

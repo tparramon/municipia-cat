@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811670005/2017/f934f2f7-daf4-4501-b0a4-42dab73a8802/1032%200001%202017%20ACTA_PLE%20AGOST%203_17%2028_08%2023082017.pdf_signat.pdf_signat.pdf"
-data: "2017"
+data: "2017-08-23"
 pdf: "https://media.seu-e.cat/acteca/811670005/2017/f934f2f7-daf4-4501-b0a4-42dab73a8802/1032%200001%202017%20ACTA_PLE%20AGOST%203_17%2028_08%2023082017.pdf_signat.pdf_signat.pdf"
 pagines: 10
 paraules: 3674

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08189"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818970005/2025/afa74281-dfb9-4a6e-91bb-dd636449f742/Acta%20ple%2008-25%20de%2027-08-25.pdf"
-data: "2027-08-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/818970005/2025/afa74281-dfb9-4a6e-91bb-dd636449f742/Acta%20ple%2008-25%20de%2027-08-25.pdf"
 pagines: 6
 paraules: 2871

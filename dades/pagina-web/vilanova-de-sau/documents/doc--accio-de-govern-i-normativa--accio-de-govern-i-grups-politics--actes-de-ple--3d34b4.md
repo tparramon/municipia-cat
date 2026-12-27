@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta Ple 4 Febrer 2019"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2019/actes/acta_ple_001_2019_ord__febrer_04022019.pdf"
-data: "2019"
+data: "2019-02-04"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2019/actes/acta_ple_001_2019_ord__febrer_04022019.pdf"
 pagines: 6
 paraules: 2967

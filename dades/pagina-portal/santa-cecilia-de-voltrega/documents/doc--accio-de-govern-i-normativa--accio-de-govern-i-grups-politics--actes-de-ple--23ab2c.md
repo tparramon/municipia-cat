@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824390004/2010/01dd4d2e-ac90-4523-b848-c249d0f57513/PLE%2021-12-2010.doc"
-data: "2010"
+data: "2010-12-21"
 pdf: "https://media.seu-e.cat/acteca/824390004/2010/01dd4d2e-ac90-4523-b848-c249d0f57513/PLE%2021-12-2010.doc"
 pagines: 1
 paraules: 2799

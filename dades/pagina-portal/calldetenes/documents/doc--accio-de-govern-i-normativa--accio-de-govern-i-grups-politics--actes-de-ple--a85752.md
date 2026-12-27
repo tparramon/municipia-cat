@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2015/cfeb6ffc-08cf-4c2b-83bd-3126e8c73095/3.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%202-03-2015%20INTERVENCIONS.docx"
-data: "2015"
+data: "2015-03-02"
 pdf: "https://media.seu-e.cat/acteca/803700000/2015/cfeb6ffc-08cf-4c2b-83bd-3126e8c73095/3.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%202-03-2015%20INTERVENCIONS.docx"
 pagines: 1
 paraules: 6266

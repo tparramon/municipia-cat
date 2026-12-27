@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2021/37a90849-cb4b-407a-bd99-1e7ab437bef9/Acta%20ple%20O%20n%fam%2010-2021_30122021.pdf"
-data: "2021"
+data: "2021-12-30"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2021/37a90849-cb4b-407a-bd99-1e7ab437bef9/Acta%20ple%20O%20n%fam%2010-2021_30122021.pdf"
 pagines: 24
 paraules: 9180

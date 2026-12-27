@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2013/e57eb583-a82f-4153-81a3-d8031dc867ea/08-Acta%20Ple%20n%BA%2008%20-ordinari%2028-11-2013.doc"
-data: "2013"
+data: "2013-11-28"
 pdf: "https://media.seu-e.cat/acteca/804620002/2013/e57eb583-a82f-4153-81a3-d8031dc867ea/08-Acta%20Ple%20n%BA%2008%20-ordinari%2028-11-2013.doc"
 pagines: 1
 paraules: 35366

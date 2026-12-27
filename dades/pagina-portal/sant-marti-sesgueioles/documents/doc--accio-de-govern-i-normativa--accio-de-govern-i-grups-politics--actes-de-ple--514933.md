@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2018/2334d3b7-c8ab-484d-92ce-09b28c104c57/ACTA%20SESSIO%20ORDINARIA%2023042018.pdf"
-data: "2018"
+data: "2018-04-23"
 pdf: "https://media.seu-e.cat/acteca/822860009/2018/2334d3b7-c8ab-484d-92ce-09b28c104c57/ACTA%20SESSIO%20ORDINARIA%2023042018.pdf"
 pagines: 10
 paraules: 3976

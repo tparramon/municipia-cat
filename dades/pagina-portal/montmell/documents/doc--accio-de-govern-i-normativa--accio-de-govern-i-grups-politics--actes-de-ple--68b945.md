@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309010007/2016/c4f1c5ac-f207-41bd-90a7-c780c381ea04/02.-%20extraordinaria%201-6-2016.doc"
-data: "2016"
+data: "2016-06-01"
 pdf: "https://media.seu-e.cat/acteca/4309010007/2016/c4f1c5ac-f207-41bd-90a7-c780c381ea04/02.-%20extraordinaria%201-6-2016.doc"
 pagines: 1
 paraules: 2547

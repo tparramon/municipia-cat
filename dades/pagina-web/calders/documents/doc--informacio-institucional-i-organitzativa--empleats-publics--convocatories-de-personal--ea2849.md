@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "08034"
 titol: "Anunci aprovació convocatòria del procés selectiu publicat al BOPB de data 4 de febrer de 2026"
 url: "https://www.calders.cat/media/repository/Convocatories_personal/8._Anunci_d_aprovacio_de_les_bases_i_convocatoria_de_placa_de_Mestre_a_Llar_d_infants__laboral_fix__-_BOPB_04022026.pdf"
-data: "2026"
+data: "2026-02-04"
 pdf: "https://www.calders.cat/media/repository/Convocatories_personal/8._Anunci_d_aprovacio_de_les_bases_i_convocatoria_de_placa_de_Mestre_a_Llar_d_infants__laboral_fix__-_BOPB_04022026.pdf"
 pagines: 17
 paraules: 7019

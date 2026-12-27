@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43005"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300560009/2011/a1235d22-2d7e-4fdf-852d-6e9935616f22/ple%2023-09-11.doc"
-data: "2023-09-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4300560009/2011/a1235d22-2d7e-4fdf-852d-6e9935616f22/ple%2023-09-11.doc"
 pagines: 1
 paraules: 5923

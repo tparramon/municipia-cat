@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinària del ple del dia 15 de maig de 2024"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2024/2024_04/ACTA_PLE_2024_4_ORDINARI_15052024.pdf"
-data: "2024"
+data: "2024-05-15"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2024/2024_04/ACTA_PLE_2024_4_ORDINARI_15052024.pdf"
 pagines: 6
 paraules: 2998

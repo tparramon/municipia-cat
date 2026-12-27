@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 81/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+81+LLIC+OBRES+AMPARO+SANCHEZ+03072023.pdf/b603a616-c38a-4758-a564-290d4ef2dee4"
-data: "2023"
+data: "2023-07-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+81+LLIC+OBRES+AMPARO+SANCHEZ+03072023.pdf/b603a616-c38a-4758-a564-290d4ef2dee4"
 pagines: 2
 paraules: 562

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2020/4bb6878a-8926-4aa8-9a19-9f35136502e9/ACTA%20PLE%202020-0001%20ORDINARI%2024-02-2020.pdf"
-data: "2020"
+data: "2020-02-24"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2020/4bb6878a-8926-4aa8-9a19-9f35136502e9/ACTA%20PLE%202020-0001%20ORDINARI%2024-02-2020.pdf"
 pagines: 31
 paraules: 3963

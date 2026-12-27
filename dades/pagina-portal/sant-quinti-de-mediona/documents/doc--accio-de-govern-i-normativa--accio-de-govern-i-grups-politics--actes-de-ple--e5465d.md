@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08236"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823620002/2020/03076782-019c-4e54-a17e-85acec19e09c/6%20ACTA%20PLE%20EXTRAORDINARI%2011-11-2020.pdf"
-data: "2020"
+data: "2020-11-11"
 pdf: "https://media.seu-e.cat/acteca/823620002/2020/03076782-019c-4e54-a17e-85acec19e09c/6%20ACTA%20PLE%20EXTRAORDINARI%2011-11-2020.pdf"
 pagines: 36
 paraules: 13768

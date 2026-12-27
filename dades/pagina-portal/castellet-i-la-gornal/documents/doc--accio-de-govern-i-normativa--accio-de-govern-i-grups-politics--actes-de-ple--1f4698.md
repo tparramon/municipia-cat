@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/805810007/2014/089f088d-29df-4745-bb67-b77a4eb3f785/ACTA%2005%2012052014%20PLE%20ORD.doc"
-data: "2014"
+data: "2014-05-12"
 pdf: "https://media.seu-e.cat/acteca/805810007/2014/089f088d-29df-4745-bb67-b77a4eb3f785/ACTA%2005%2012052014%20PLE%20ORD.doc"
 pagines: 1
 paraules: 3848

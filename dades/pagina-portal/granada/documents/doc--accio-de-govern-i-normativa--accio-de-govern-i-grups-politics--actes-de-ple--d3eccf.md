@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2023/f481cbcc-2db9-426c-b96d-6642bacfff68/PLE%2017-6-2023%20CONSTITUCIO%20AJUNTAMENT.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/809450006/2023/f481cbcc-2db9-426c-b96d-6642bacfff68/PLE%2017-6-2023%20CONSTITUCIO%20AJUNTAMENT.pdf"
 pagines: 8
 paraules: 2889

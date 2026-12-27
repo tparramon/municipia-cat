@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2020/1ab64ac5-4fe9-4e99-83e0-a451b934cb12/PLE%2028-01-2020.pdf"
-data: "2020"
+data: "2020-01-28"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2020/1ab64ac5-4fe9-4e99-83e0-a451b934cb12/PLE%2028-01-2020.pdf"
 pagines: 30
 paraules: 13140

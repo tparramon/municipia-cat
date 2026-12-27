@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2017/92f42492-4bf2-4fef-96b7-aa89f691d239/ACTA%20DEL%20PLE%202017-0005%20[Acta%20Ple%20ordinari%2029-5-2017].pdf"
-data: "2017"
+data: "2017-05-29"
 pdf: "https://media.seu-e.cat/acteca/810690004/2017/92f42492-4bf2-4fef-96b7-aa89f691d239/ACTA%20DEL%20PLE%202017-0005%20[Acta%20Ple%20ordinari%2029-5-2017].pdf"
 pagines: 10
 paraules: 3168

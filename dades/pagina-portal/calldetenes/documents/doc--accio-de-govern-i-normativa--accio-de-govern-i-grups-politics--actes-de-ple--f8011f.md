@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2018/309e3fd7-2a2e-42e9-932a-5e5488377cd1/Acta%20Ple%20Municipal%20Ordinari%207-5-2018.pdf"
-data: "2018"
+data: "2018-05-07"
 pdf: "https://media.seu-e.cat/acteca/803700000/2018/309e3fd7-2a2e-42e9-932a-5e5488377cd1/Acta%20Ple%20Municipal%20Ordinari%207-5-2018.pdf"
 pagines: 10
 paraules: 595

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 150/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+150+PRECINTE+COMPTADOR+SANDRA+FLORES+03102024uaci%C3%B3+gen%C3%A8rica%5D.pdf/d1360e09-cde7-405e-bf0f-8228321a06e6"
-data: "2024"
+data: "2024-10-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+150+PRECINTE+COMPTADOR+SANDRA+FLORES+03102024uaci%C3%B3+gen%C3%A8rica%5D.pdf/d1360e09-cde7-405e-bf0f-8228321a06e6"
 pagines: 1
 paraules: 151

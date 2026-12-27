@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2017/a645606d-dd8e-4006-ba62-a46e8d1f20f4/3%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2029-06-2017.pdf"
-data: "2017"
+data: "2017-06-29"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2017/a645606d-dd8e-4006-ba62-a46e8d1f20f4/3%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2029-06-2017.pdf"
 pagines: 56
 paraules: 22153

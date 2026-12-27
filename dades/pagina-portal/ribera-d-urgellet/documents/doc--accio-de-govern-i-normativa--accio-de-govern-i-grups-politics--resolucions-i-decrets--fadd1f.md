@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 9/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+9+AL%C2%B7LEGACIONS+BDA+18012021.pdf/3b8f64c1-5d6a-4f1c-98b7-55e33fb1c142"
-data: "2021"
+data: "2021-01-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+9+AL%C2%B7LEGACIONS+BDA+18012021.pdf/3b8f64c1-5d6a-4f1c-98b7-55e33fb1c142"
 pagines: 2
 paraules: 537

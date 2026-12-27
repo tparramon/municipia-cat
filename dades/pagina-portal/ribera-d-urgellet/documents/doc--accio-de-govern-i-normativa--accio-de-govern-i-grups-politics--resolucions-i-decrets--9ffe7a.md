@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 123/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+123+PAGAMENTS+OCTUBRE+01102026.pdf/3b683082-11d2-4498-9a79-f01728d15679"
-data: "2026"
+data: "2026-10-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+123+PAGAMENTS+OCTUBRE+01102026.pdf/3b683082-11d2-4498-9a79-f01728d15679"
 pagines: 1
 paraules: 202

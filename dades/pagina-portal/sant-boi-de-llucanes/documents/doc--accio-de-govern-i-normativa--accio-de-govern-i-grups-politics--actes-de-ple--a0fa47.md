@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2015/340249f1-2f11-4839-bcfb-8509cb9f73f0/ACTA%20PLE%20ORIDNARI%2029-01-2015.doc"
-data: "2015"
+data: "2015-01-29"
 pdf: "https://media.seu-e.cat/acteca/820160009/2015/340249f1-2f11-4839-bcfb-8509cb9f73f0/ACTA%20PLE%20ORIDNARI%2029-01-2015.doc"
 pagines: 1
 paraules: 3583

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08104"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810430008/2026/14cd82be-b18f-4b45-a539-cebe5b6aa817/ACTA_PLE_2026_3_PLE%20EXTRAORDINARI%20URGENT%20DE%20DATA%2022%20DE%20JUNY%20DE%202026_20072026.pdf"
-data: "2026"
+data: "2026-07-20"
 pdf: "https://media.seu-e.cat/acteca/810430008/2026/14cd82be-b18f-4b45-a539-cebe5b6aa817/ACTA_PLE_2026_3_PLE%20EXTRAORDINARI%20URGENT%20DE%20DATA%2022%20DE%20JUNY%20DE%202026_20072026.pdf"
 pagines: 6
 paraules: 2219

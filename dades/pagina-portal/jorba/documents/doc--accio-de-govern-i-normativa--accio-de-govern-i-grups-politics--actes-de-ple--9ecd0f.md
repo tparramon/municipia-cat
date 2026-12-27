@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810380001/2025/474b357b-f9e8-4ba8-9a2c-9cd699b0b9ec/ACTA%20PLE%20EXTRA%2023072025.pdf"
-data: "2025"
+data: "2025-07-23"
 pdf: "https://media.seu-e.cat/acteca/810380001/2025/474b357b-f9e8-4ba8-9a2c-9cd699b0b9ec/ACTA%20PLE%20EXTRA%2023072025.pdf"
 pagines: 5
 paraules: 2298

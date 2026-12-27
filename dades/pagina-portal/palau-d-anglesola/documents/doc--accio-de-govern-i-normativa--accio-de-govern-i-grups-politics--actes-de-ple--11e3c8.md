@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2011/f711179c-01c6-49ee-85b7-3c142915bb99/Ple%20ordinari%20del%2021-12-2011.pdf"
-data: "2011"
+data: "2011-12-21"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2011/f711179c-01c6-49ee-85b7-3c142915bb99/Ple%20ordinari%20del%2021-12-2011.pdf"
 pagines: 10
 paraules: 5461

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703720002/2015/74240bc4-d0bd-4eda-9d7a-cce6c63e2d8b/Acta%209%20Ple%2028-08-2015%20Campelles.docx"
-data: "2015"
+data: "2015-08-28"
 pdf: "https://media.seu-e.cat/acteca/1703720002/2015/74240bc4-d0bd-4eda-9d7a-cce6c63e2d8b/Acta%209%20Ple%2028-08-2015%20Campelles.docx"
 pagines: 1
 paraules: 3195

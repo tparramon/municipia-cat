@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple extraordinari de l'1 de setembre de 2015"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2015/ple_2015-09-01_0.pdf"
-data: "2015"
+data: "2015-09-01"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2015/ple_2015-09-01_0.pdf"
 pagines: 2
 paraules: 717

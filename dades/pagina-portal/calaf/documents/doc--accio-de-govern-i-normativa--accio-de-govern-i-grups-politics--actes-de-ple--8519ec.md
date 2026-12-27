@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2019/f38fe368-0490-4b7b-94b0-5ff51c47009e/4.%20Acta%20PE%2001-04-2019.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/803120002/2019/f38fe368-0490-4b7b-94b0-5ff51c47009e/4.%20Acta%20PE%2001-04-2019.pdf"
 pagines: 3
 paraules: 936

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2022/8ce2ba88-ffc9-4e6b-bbbe-922e67ff8b56/PLE%20EXTRAORDINARI%20CONSELL%20D%27INFANTS%2013-12-2022.pdf"
-data: "2022"
+data: "2022-12-13"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2022/8ce2ba88-ffc9-4e6b-bbbe-922e67ff8b56/PLE%20EXTRAORDINARI%20CONSELL%20D%27INFANTS%2013-12-2022.pdf"
 pagines: 11
 paraules: 5781

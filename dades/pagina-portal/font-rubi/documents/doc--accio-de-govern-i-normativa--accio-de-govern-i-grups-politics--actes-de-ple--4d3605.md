@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808500000/2011/68cc6036-1a97-4881-8761-3d4c4ffdd5ff/ACTA%20PLE%2029-03-2011.pdf"
-data: "2011"
+data: "2011-03-29"
 pdf: "https://media.seu-e.cat/acteca/808500000/2011/68cc6036-1a97-4881-8761-3d4c4ffdd5ff/ACTA%20PLE%2029-03-2011.pdf"
 pagines: 11
 paraules: 5300

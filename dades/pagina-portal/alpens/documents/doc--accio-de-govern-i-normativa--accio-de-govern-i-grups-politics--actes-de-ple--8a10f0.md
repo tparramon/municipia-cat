@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800440003/2019/fc3b6946-2970-4eb0-af6f-7d1d814834c7/ACTA%20PLE%2015062019_Constitucio.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/800440003/2019/fc3b6946-2970-4eb0-af6f-7d1d814834c7/ACTA%20PLE%2015062019_Constitucio.pdf"
 pagines: 5
 paraules: 2181

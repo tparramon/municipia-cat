@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 87/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+87+ADJUDICACI%C3%93+13072021.pdf/9027a4cd-0f98-4a2b-87a8-5bbd9c1de95d"
-data: "2021"
+data: "2021-07-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+87+ADJUDICACI%C3%93+13072021.pdf/9027a4cd-0f98-4a2b-87a8-5bbd9c1de95d"
 pagines: 2
 paraules: 307

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2022/38d63718-27cd-4f0f-8d54-4871f4cd8db0/1.-%20ACTA%20PLE%20ORDINARI%2026012022.pdf"
-data: "2022"
+data: "2022-01-26"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2022/38d63718-27cd-4f0f-8d54-4871f4cd8db0/1.-%20ACTA%20PLE%20ORDINARI%2026012022.pdf"
 pagines: 17
 paraules: 7915

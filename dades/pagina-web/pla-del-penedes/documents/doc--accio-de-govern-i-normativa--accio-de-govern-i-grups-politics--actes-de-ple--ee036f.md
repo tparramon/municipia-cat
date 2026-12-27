@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Ordinari - 5 d'agost 2025"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE__ACTA_PLE_ORDINARI_05-08-2025.pdf"
-data: "2025"
+data: "2025-08-05"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE__ACTA_PLE_ORDINARI_05-08-2025.pdf"
 pagines: 25
 paraules: 11349

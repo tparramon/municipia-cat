@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Convocatòria Ple Extraordinari (6 d'abril de 2020) (PDF)"
 url: "https://docs.hoobaweb.com/2063/decret-convocatoria-pe-06-04-2020-1251832.pdf"
-data: "2020"
+data: "2020-04-06"
 pdf: "https://docs.hoobaweb.com/2063/decret-convocatoria-pe-06-04-2020-1251832.pdf"
 pagines: 3
 paraules: 159

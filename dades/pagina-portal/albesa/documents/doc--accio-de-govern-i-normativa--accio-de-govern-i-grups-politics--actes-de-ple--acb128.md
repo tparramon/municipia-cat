@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2024/32d75a08-071d-40c5-867e-46d9725b4efc/20250619_Acta_Acta%20ple_ACTA%20PLE%2012-12-2024.pdf"
-data: "2024"
+data: "2024-12-12"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2024/32d75a08-071d-40c5-867e-46d9725b4efc/20250619_Acta_Acta%20ple_ACTA%20PLE%2012-12-2024.pdf"
 pagines: 18
 paraules: 8693

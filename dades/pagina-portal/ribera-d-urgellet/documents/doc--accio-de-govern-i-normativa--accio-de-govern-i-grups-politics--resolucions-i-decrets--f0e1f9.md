@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 119/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+119+LLIC+OBRES+JOANA+CANALS+12092022.pdf/8f76d094-4194-4d55-aba4-db74fbda9661"
-data: "2022"
+data: "2022-09-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+119+LLIC+OBRES+JOANA+CANALS+12092022.pdf/8f76d094-4194-4d55-aba4-db74fbda9661"
 pagines: 2
 paraules: 557

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718640003/2020/1126da7a-bf89-4d20-bfd1-b4978c6024d7/PLE%20MUNICIPAL%20EXTRAORDINARI%20-%20NOVEMBRE%20-%2016112020.pdf"
-data: "2020"
+data: "2020-11-16"
 pdf: "https://media.seu-e.cat/acteca/1718640003/2020/1126da7a-bf89-4d20-bfd1-b4978c6024d7/PLE%20MUNICIPAL%20EXTRAORDINARI%20-%20NOVEMBRE%20-%2016112020.pdf"
 pagines: 22
 paraules: 10970

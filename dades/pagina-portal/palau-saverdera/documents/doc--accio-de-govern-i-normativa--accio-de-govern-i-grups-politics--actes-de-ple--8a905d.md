@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17120"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712080001/2017/a7e4e19c-4eff-4cd2-9d89-4d986886b7f1/ACTA%20PLE%2022112017.pdf"
-data: "2017"
+data: "2017-11-22"
 pdf: "https://media.seu-e.cat/acteca/1712080001/2017/a7e4e19c-4eff-4cd2-9d89-4d986886b7f1/ACTA%20PLE%2022112017.pdf"
 pagines: 34
 paraules: 1984

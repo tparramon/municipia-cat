@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2022/a522d15a-1392-4d78-8e94-a4dc1d53bc53/ACTA%20PLE%2013122022.pdf"
-data: "2022"
+data: "2022-12-13"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2022/a522d15a-1392-4d78-8e94-a4dc1d53bc53/ACTA%20PLE%2013122022.pdf"
 pagines: 28
 paraules: 12276

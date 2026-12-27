@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2026/01b3a7c3-3372-47f3-b633-c9401c139d60/2%2013042026%20Ple%20ordinari.pdf"
-data: "2026"
+data: "2026-04-13"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2026/01b3a7c3-3372-47f3-b633-c9401c139d60/2%2013042026%20Ple%20ordinari.pdf"
 pagines: 36
 paraules: 13805

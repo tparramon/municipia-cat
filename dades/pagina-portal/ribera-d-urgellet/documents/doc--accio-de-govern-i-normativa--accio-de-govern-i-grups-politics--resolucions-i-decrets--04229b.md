@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 17/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+17+FRANCISCO+VIUDEZ+29012021.pdf/dc62e981-8b2f-4e22-ac82-1f1e359ba512"
-data: "2021"
+data: "2021-01-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+17+FRANCISCO+VIUDEZ+29012021.pdf/dc62e981-8b2f-4e22-ac82-1f1e359ba512"
 pagines: 1
 paraules: 144

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2012/9b01c492-8c6e-4c1d-8578-78fd91055fce/Acta%20Ple%2025-06-2012.doc"
-data: "2012"
+data: "2012-06-25"
 pdf: "https://media.seu-e.cat/acteca/813790004/2012/9b01c492-8c6e-4c1d-8578-78fd91055fce/Acta%20Ple%2025-06-2012.doc"
 pagines: 1
 paraules: 2043

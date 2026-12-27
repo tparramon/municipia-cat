@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2023/6abd6585-b0cf-4b64-9b5d-cfbbba36f4b5/ACTA%20PLE%20DE%2027072023.pdf"
-data: "2023"
+data: "2023-07-27"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2023/6abd6585-b0cf-4b64-9b5d-cfbbba36f4b5/ACTA%20PLE%20DE%2027072023.pdf"
 pagines: 50
 paraules: 18158

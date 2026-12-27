@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2014/22761b3f-a58d-4666-bd56-a866274a11a5/ACTA%20PLE%20ORD%2016-07-14.doc"
-data: "2016-07-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2014/22761b3f-a58d-4666-bd56-a866274a11a5/ACTA%20PLE%20ORD%2016-07-14.doc"
 pagines: 1
 paraules: 1289

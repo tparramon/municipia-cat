@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2022/90b141e5-4fd5-423b-b56a-a858b0c2a2d5/ACTA%20PLE%20ORDINARI%2014-03-2022.pdf"
-data: "2022"
+data: "2022-03-14"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2022/90b141e5-4fd5-423b-b56a-a858b0c2a2d5/ACTA%20PLE%20ORDINARI%2014-03-2022.pdf"
 pagines: 33
 paraules: 19415

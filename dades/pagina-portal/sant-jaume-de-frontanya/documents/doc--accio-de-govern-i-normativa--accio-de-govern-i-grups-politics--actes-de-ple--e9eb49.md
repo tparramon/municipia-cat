@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08216"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821660009/2021/88168d71-d03d-4ac8-bdc4-e4ae0a0c6d6f/04-2021-ACTA%20DEL%20PLE%20ORDINARI%2008-06-2021.pdf"
-data: "2021"
+data: "2021-06-08"
 pdf: "https://media.seu-e.cat/acteca/821660009/2021/88168d71-d03d-4ac8-bdc4-e4ae0a0c6d6f/04-2021-ACTA%20DEL%20PLE%20ORDINARI%2008-06-2021.pdf"
 pagines: 41
 paraules: 26765

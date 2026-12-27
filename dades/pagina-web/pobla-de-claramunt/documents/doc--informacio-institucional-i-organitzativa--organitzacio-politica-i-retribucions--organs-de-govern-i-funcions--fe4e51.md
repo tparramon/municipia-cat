@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Decret i convocatòria Ple extraordinari 10 de juny de 2026"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/Plens_2026/2026_1040_Decret_Convocatoria_PLE_Extraordinari_10-06-2026.pdf"
-data: "2026"
+data: "2026-06-10"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/Plens_2026/2026_1040_Decret_Convocatoria_PLE_Extraordinari_10-06-2026.pdf"
 pagines: 2
 paraules: 766

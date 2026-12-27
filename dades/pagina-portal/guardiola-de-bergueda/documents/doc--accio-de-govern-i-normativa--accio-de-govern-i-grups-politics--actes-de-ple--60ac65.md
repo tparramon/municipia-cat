@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2017/e599f909-8f93-402b-8f28-d522439e1fc0/ACTA%20DEL%20PLE%202017-0003%20[ACTA%20PLE%20ORDINARI%2004-07-2017].pdf"
-data: "2017"
+data: "2017-07-04"
 pdf: "https://media.seu-e.cat/acteca/809960009/2017/e599f909-8f93-402b-8f28-d522439e1fc0/ACTA%20DEL%20PLE%202017-0003%20[ACTA%20PLE%20ORDINARI%2004-07-2017].pdf"
 pagines: 14
 paraules: 7132

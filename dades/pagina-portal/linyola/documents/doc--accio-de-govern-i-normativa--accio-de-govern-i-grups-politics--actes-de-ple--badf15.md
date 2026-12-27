@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2023/dd74d8ab-898a-420d-ab6a-38562ed08cbd/4%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2025-5-2023.pdf"
-data: "2023"
+data: "2023-05-25"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2023/dd74d8ab-898a-420d-ab6a-38562ed08cbd/4%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2025-5-2023.pdf"
 pagines: 20
 paraules: 12824

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816530008/2022/67df5fd9-335c-4819-a072-288a552d4768/2022_1985_2005_ACTA%20Ple%20extraordinari%2015-12-2022.pdf"
-data: "2022"
+data: "2022-12-15"
 pdf: "https://media.seu-e.cat/acteca/816530008/2022/67df5fd9-335c-4819-a072-288a552d4768/2022_1985_2005_ACTA%20Ple%20extraordinari%2015-12-2022.pdf"
 pagines: 19
 paraules: 8569

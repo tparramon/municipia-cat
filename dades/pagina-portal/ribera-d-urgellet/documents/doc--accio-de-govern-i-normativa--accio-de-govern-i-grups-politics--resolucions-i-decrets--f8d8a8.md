@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 75/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+75+ADJUDICACIO+CONSMET+17062026+%281%29.pdf/1ef98b30-7108-423e-9b58-117dd649421f"
-data: "2026"
+data: "2026-06-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+75+ADJUDICACIO+CONSMET+17062026+%281%29.pdf/1ef98b30-7108-423e-9b58-117dd649421f"
 pagines: 2
 paraules: 508

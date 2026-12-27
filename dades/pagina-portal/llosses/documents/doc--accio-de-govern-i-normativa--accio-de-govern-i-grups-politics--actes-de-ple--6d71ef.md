@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2026/408e21f7-c411-4b99-b4ee-8aa94499bf68/ACTA_PLE_2_11032026%20EXTRAORDINARI.pdf"
-data: "2026"
+data: "2026-03-11"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2026/408e21f7-c411-4b99-b4ee-8aa94499bf68/ACTA_PLE_2_11032026%20EXTRAORDINARI.pdf"
 pagines: 35
 paraules: 16613

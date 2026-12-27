@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2021/7ac3a1e1-3d70-4aee-9a73-22fda19d9534/ACTA%20SESSIO%20NUMERO%206%20DEL%20PLE%20ORDINARI%2027-09-2021.pdf"
-data: "2021"
+data: "2021-09-27"
 pdf: "https://media.seu-e.cat/acteca/806920002/2021/7ac3a1e1-3d70-4aee-9a73-22fda19d9534/ACTA%20SESSIO%20NUMERO%206%20DEL%20PLE%20ORDINARI%2027-09-2021.pdf"
 pagines: 43
 paraules: 20270

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2019/e9d9f253-a46d-4729-9b4c-7b8587415905/ActaPleOrdinari_15052019.pdf"
-data: "2019"
+data: "2019-05-15"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2019/e9d9f253-a46d-4729-9b4c-7b8587415905/ActaPleOrdinari_15052019.pdf"
 pagines: 13
 paraules: 4953

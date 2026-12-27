@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 81/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+81+LLIC+ROBERTO+CONDE+28062021.pdf/bba6cac0-72ed-49c9-902a-be9229b3df9a"
-data: "2021"
+data: "2021-06-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+81+LLIC+ROBERTO+CONDE+28062021.pdf/bba6cac0-72ed-49c9-902a-be9229b3df9a"
 pagines: 2
 paraules: 587

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702160009/2026/ffcb52e5-e976-428f-bd86-e413a1765d90/ACTA%20PLE%20ORD%202026_06%20CELEBRAT%2001102026.pdf"
-data: "2026"
+data: "2026-10-01"
 pdf: "https://media.seu-e.cat/acteca/1702160009/2026/ffcb52e5-e976-428f-bd86-e413a1765d90/ACTA%20PLE%20ORD%202026_06%20CELEBRAT%2001102026.pdf"
 pagines: 45
 paraules: 15427

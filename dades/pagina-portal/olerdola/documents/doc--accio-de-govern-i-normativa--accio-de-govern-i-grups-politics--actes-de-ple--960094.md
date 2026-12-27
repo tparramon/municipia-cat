@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2020/d42a42d5-868b-4096-bb51-0fc008745171/ACTA%20PLE%204_04082020.pdf"
-data: "2020"
+data: "2020-08-04"
 pdf: "https://media.seu-e.cat/acteca/814580001/2020/d42a42d5-868b-4096-bb51-0fc008745171/ACTA%20PLE%204_04082020.pdf"
 pagines: 66
 paraules: 32295

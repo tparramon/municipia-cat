@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316490004/2023/4ae03ea4-5b80-4476-9402-2b939f5c44dd/SESSI%d3%20ORDIN%c0RIA%2014-6-2023.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/4316490004/2023/4ae03ea4-5b80-4476-9402-2b939f5c44dd/SESSI%d3%20ORDIN%c0RIA%2014-6-2023.pdf"
 pagines: 2
 paraules: 331

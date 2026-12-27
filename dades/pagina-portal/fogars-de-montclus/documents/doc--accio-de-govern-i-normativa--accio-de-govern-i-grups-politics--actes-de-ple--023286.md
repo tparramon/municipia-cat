@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2024/658e7097-5020-425b-95d8-43cfd17bffba/ACTA%20PLE%20URGENT%2020092024.pdf"
-data: "2024"
+data: "2024-09-20"
 pdf: "https://media.seu-e.cat/acteca/808110007/2024/658e7097-5020-425b-95d8-43cfd17bffba/ACTA%20PLE%20URGENT%2020092024.pdf"
 pagines: 33
 paraules: 15583

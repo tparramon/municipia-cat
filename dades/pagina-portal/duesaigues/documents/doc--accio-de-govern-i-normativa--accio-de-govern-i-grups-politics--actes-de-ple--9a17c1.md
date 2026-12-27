@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43053"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305370005/2012/180dccbd-adfa-4515-bd8e-27b009b42b3c/ACTA%20PLE%2018-06-12.pdf"
-data: "2018-06-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/4305370005/2012/180dccbd-adfa-4515-bd8e-27b009b42b3c/ACTA%20PLE%2018-06-12.pdf"
 pagines: 3
 paraules: 730

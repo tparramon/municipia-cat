@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2018/709de3c2-bd46-4420-8fb6-01f08fc43a3c/Acta%20PLE%2027-2-2018_ok.pdf"
-data: "2018"
+data: "2018-02-27"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2018/709de3c2-bd46-4420-8fb6-01f08fc43a3c/Acta%20PLE%2027-2-2018_ok.pdf"
 pagines: 63
 paraules: 22249

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2020/021290c2-46a4-4b23-86ce-01a44897cfaa/ACTA%20JGL%2016-9-2020.pdf"
-data: "2020"
+data: "2020-09-16"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2020/021290c2-46a4-4b23-86ce-01a44897cfaa/ACTA%20JGL%2016-9-2020.pdf"
 pagines: 4
 paraules: 1332

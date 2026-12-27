@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713900000/2023/62a8da2f-e16c-4365-b32c-9d5cbd522ba8/ACTA_PLE%2011_2023%2009112023.pdf"
-data: "2023"
+data: "2023-11-09"
 pdf: "https://media.seu-e.cat/acteca/1713900000/2023/62a8da2f-e16c-4365-b32c-9d5cbd522ba8/ACTA_PLE%2011_2023%2009112023.pdf"
 pagines: 29
 paraules: 10737

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17191"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719100000/2024/666893b7-0ff2-4113-af59-d4fc5f869d50/ACTA_PLE%2005-06-2024.pdf"
-data: "2024"
+data: "2024-06-05"
 pdf: "https://media.seu-e.cat/acteca/1719100000/2024/666893b7-0ff2-4113-af59-d4fc5f869d50/ACTA_PLE%2005-06-2024.pdf"
 pagines: 58
 paraules: 27079

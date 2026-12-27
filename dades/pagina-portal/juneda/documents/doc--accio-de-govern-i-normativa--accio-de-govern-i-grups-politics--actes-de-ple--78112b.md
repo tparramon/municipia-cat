@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2022/9238ca40-eae3-4c26-bde9-54d752d424ef/20220726_Acta_Acta%20ple_ACTA%20PLE%202022-0003%20[Acta%20ple%20sessi%f3%20extraordin%e0ria%2022-7-2022].pdf"
-data: "2022"
+data: "2022-07-22"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2022/9238ca40-eae3-4c26-bde9-54d752d424ef/20220726_Acta_Acta%20ple_ACTA%20PLE%202022-0003%20[Acta%20ple%20sessi%f3%20extraordin%e0ria%2022-7-2022].pdf"
 pagines: 5
 paraules: 1346

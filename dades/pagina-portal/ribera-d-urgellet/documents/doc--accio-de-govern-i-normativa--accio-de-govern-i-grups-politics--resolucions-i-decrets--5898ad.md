@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 139/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+139+LLIC+OBRES+MARIA+ELENA+PUIGDEMASA+20112023.pdf/bee2fe70-09f6-454c-b545-f8abb989c09e"
-data: "2023"
+data: "2023-11-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+139+LLIC+OBRES+MARIA+ELENA+PUIGDEMASA+20112023.pdf/bee2fe70-09f6-454c-b545-f8abb989c09e"
 pagines: 5
 paraules: 1338

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 125/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+125+APROVACIO+PLECS+FUSTA+COMUNAL+ARFA+30092021.pdf/d5aceb03-b913-489f-9ce9-59bafed68104"
-data: "2021"
+data: "2021-09-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+125+APROVACIO+PLECS+FUSTA+COMUNAL+ARFA+30092021.pdf/d5aceb03-b913-489f-9ce9-59bafed68104"
 pagines: 3
 paraules: 1343

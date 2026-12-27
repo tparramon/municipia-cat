@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2025/dca8f31a-c220-4c7a-aa7b-6b96e04d9719/ACTA_PLE_2025_4_ORDINARI%2028%20DE%20JULIOL_13102025.PDF"
-data: "2025"
+data: "2025-10-13"
 pdf: "https://media.seu-e.cat/acteca/807870005/2025/dca8f31a-c220-4c7a-aa7b-6b96e04d9719/ACTA_PLE_2025_4_ORDINARI%2028%20DE%20JULIOL_13102025.PDF"
 pagines: 17
 paraules: 7579

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824230008/2017/6e38ae45-deac-4e2a-af11-f1aa69cbb6f2/ACTA%20APROVADA%20PLE%2027042017.doc"
-data: "2017"
+data: "2017-04-27"
 pdf: "https://media.seu-e.cat/acteca/824230008/2017/6e38ae45-deac-4e2a-af11-f1aa69cbb6f2/ACTA%20APROVADA%20PLE%2027042017.doc"
 pagines: 1
 paraules: 1265

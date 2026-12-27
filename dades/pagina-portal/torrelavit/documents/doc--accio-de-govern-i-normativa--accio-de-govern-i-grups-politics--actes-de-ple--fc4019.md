@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08287"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828770005/2021/e3e92acf-5153-421f-8a01-0cafdabcb7ad/12-%20Acta%20PLE%2029-11-2021.pdf"
-data: "2021"
+data: "2021-11-29"
 pdf: "https://media.seu-e.cat/acteca/828770005/2021/e3e92acf-5153-421f-8a01-0cafdabcb7ad/12-%20Acta%20PLE%2029-11-2021.pdf"
 pagines: 9
 paraules: 2715

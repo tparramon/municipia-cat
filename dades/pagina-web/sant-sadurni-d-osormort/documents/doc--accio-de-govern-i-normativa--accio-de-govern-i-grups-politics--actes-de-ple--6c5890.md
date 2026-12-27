@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Decret d'esmena de la resolució d'endarreriment del ple del mes de juny"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2025/03_2025/DEC_ESMENA_DATA_ENDARRERIMENT_PLE_JUNY_02062025.pdf"
-data: "2025"
+data: "2025-06-02"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2025/03_2025/DEC_ESMENA_DATA_ENDARRERIMENT_PLE_JUNY_02062025.pdf"
 pagines: 1
 paraules: 294

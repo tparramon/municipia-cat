@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2015/e538fe78-f2c7-4177-9316-02126a093a8d/08.%20Acta%20del%20ple%20extraordinari%2019-05-15.pdf"
-data: "2019-05-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2015/e538fe78-f2c7-4177-9316-02126a093a8d/08.%20Acta%20del%20ple%20extraordinari%2019-05-15.pdf"
 pagines: 3
 paraules: 1094

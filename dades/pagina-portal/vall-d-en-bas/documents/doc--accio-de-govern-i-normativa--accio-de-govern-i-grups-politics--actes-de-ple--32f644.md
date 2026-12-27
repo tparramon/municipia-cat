@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2021/87af65bf-cbbd-45d1-8a19-2c3a2a1e3a19/Acta%20Ple%2028092021.pdf"
-data: "2021"
+data: "2021-09-28"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2021/87af65bf-cbbd-45d1-8a19-2c3a2a1e3a19/Acta%20Ple%2028092021.pdf"
 pagines: 48
 paraules: 24693

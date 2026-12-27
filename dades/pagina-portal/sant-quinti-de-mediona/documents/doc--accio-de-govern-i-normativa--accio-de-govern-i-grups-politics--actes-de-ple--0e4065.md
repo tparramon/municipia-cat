@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08236"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823620002/2024/a7b466fb-2a83-4229-8130-c9f7ceb55353/4%20ACTA%20PLE%20ORDINARI%2015-5-2024.pdf"
-data: "2024"
+data: "2024-05-15"
 pdf: "https://media.seu-e.cat/acteca/823620002/2024/a7b466fb-2a83-4229-8130-c9f7ceb55353/4%20ACTA%20PLE%20ORDINARI%2015-5-2024.pdf"
 pagines: 10
 paraules: 3712

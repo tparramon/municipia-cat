@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2022/f12bf537-b178-41d7-b3f6-0bb4f14ea9de/2.%20ACTA%20DEL%20PLE%202022-0002%20[Acta%20sessi%f3%20ordin%e0ria%2021-02-2022].doc"
-data: "2022"
+data: "2022-02-21"
 pdf: "https://media.seu-e.cat/acteca/803120002/2022/f12bf537-b178-41d7-b3f6-0bb4f14ea9de/2.%20ACTA%20DEL%20PLE%202022-0002%20[Acta%20sessi%f3%20ordin%e0ria%2021-02-2022].doc"
 pagines: 1
 paraules: 32008

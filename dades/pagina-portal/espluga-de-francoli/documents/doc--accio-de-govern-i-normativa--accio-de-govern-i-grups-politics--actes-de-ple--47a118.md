@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2017/d6068913-f39b-495b-b4e7-788b6252b1ce/Esborrany%20Acta%20del%20Ple%2001-2017%20de%2026-01-2017.pdf"
-data: "2017"
+data: "2017-01-26"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2017/d6068913-f39b-495b-b4e7-788b6252b1ce/Esborrany%20Acta%20del%20Ple%2001-2017%20de%2026-01-2017.pdf"
 pagines: 21
 paraules: 9008

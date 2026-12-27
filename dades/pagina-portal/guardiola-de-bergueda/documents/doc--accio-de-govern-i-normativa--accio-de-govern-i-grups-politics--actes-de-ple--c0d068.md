@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2014/44b49657-53ce-4dca-b6dc-40949253ef25/ESBORRANY%20ACTA%20PLE%20ORDINARI%2021-03-2014.doc"
-data: "2014"
+data: "2014-03-21"
 pdf: "https://media.seu-e.cat/acteca/809960009/2014/44b49657-53ce-4dca-b6dc-40949253ef25/ESBORRANY%20ACTA%20PLE%20ORDINARI%2021-03-2014.doc"
 pagines: 1
 paraules: 3455

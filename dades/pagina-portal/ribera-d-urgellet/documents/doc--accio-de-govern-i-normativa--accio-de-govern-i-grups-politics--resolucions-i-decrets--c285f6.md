@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 66/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+66+ADJUDICACIO+23052023.pdf/0ba0d219-7f59-4676-b684-45056d1f4f55"
-data: "2023"
+data: "2023-05-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+66+ADJUDICACIO+23052023.pdf/0ba0d219-7f59-4676-b684-45056d1f4f55"
 pagines: 2
 paraules: 588

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2021/9a92522c-42f1-4197-90e3-4ca3ab9c6026/02%20PLE%20ORDINARI%20%2026-01-2020.pdf"
-data: "2021"
+data: "2020-01-26"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2021/9a92522c-42f1-4197-90e3-4ca3ab9c6026/02%20PLE%20ORDINARI%20%2026-01-2020.pdf"
 pagines: 15
 paraules: 6348

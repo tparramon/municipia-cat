@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 79/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+79+LLIC+OBRES+JOSEP+GALABERT+06052024.pdf/d9005c6d-1b3e-46bc-b222-83dafb302c5c"
-data: "2024"
+data: "2024-05-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+79+LLIC+OBRES+JOSEP+GALABERT+06052024.pdf/d9005c6d-1b3e-46bc-b222-83dafb302c5c"
 pagines: 5
 paraules: 1620

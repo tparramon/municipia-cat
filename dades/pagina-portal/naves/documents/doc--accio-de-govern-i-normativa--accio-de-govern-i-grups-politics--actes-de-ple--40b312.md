@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2019/058e033d-89a9-450a-8f1a-ecc6c8e72d23/Acta%205%20CONSTITUCIO%2015-06-2019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2019/058e033d-89a9-450a-8f1a-ecc6c8e72d23/Acta%205%20CONSTITUCIO%2015-06-2019.pdf"
 pagines: 3
 paraules: 1093

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Projecte executiu"
 url: "https://www.jorba.cat/media/repository/anuncis/2025/PROJECT_INSTAL.LACIONS_SOLARS_FOTOVOLTAIQUES_INDIVIDUALS_CONSULTORI_LLAR_SALA_POLIVALENT_05032025-1.PDF"
-data: "2025"
+data: "2025-03-05"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2025/PROJECT_INSTAL.LACIONS_SOLARS_FOTOVOLTAIQUES_INDIVIDUALS_CONSULTORI_LLAR_SALA_POLIVALENT_05032025-1.PDF"
 pagines: 279
 paraules: 82795

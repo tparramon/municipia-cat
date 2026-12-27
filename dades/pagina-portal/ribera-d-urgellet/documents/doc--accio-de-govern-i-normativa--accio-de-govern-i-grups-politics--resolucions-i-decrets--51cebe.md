@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 20/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+20+INICI+EXPEDIENT+02022021.pdf/df04faa4-7111-4ede-ae03-580fe5fdb994"
-data: "2021"
+data: "2021-02-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+20+INICI+EXPEDIENT+02022021.pdf/df04faa4-7111-4ede-ae03-580fe5fdb994"
 pagines: 1
 paraules: 181

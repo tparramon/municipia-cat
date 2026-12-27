@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2018/28871a47-307c-4822-8590-85a78286c276/ACTA%20PLE%20DE%2007032018%20SIGNADA.pdf"
-data: "2018"
+data: "2018-03-07"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2018/28871a47-307c-4822-8590-85a78286c276/ACTA%20PLE%20DE%2007032018%20SIGNADA.pdf"
 pagines: 4
 paraules: 247

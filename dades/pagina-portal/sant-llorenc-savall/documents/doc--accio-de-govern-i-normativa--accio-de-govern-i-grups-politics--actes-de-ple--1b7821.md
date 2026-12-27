@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2010/2b377cba-41e4-4a57-b986-e150d9915d89/Acta%20definitiva%20sessi%f3%20del%20ple%20extr.%20i%20urgent%20del%202-11-2010.doc"
-data: "2010"
+data: "2010-11-02"
 pdf: "https://media.seu-e.cat/acteca/822330008/2010/2b377cba-41e4-4a57-b986-e150d9915d89/Acta%20definitiva%20sessi%f3%20del%20ple%20extr.%20i%20urgent%20del%202-11-2010.doc"
 pagines: 1
 paraules: 680

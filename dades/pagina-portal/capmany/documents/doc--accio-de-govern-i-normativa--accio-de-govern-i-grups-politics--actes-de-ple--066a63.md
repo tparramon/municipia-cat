@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2020/b9e22cec-ff3a-4f11-9411-d1ccac30afe6/ACTA_PLE%20ORDINARI%20JUNY%2004_2020%2025062020.pdf"
-data: "2020"
+data: "2020-06-25"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2020/b9e22cec-ff3a-4f11-9411-d1ccac30afe6/ACTA_PLE%20ORDINARI%20JUNY%2004_2020%2025062020.pdf"
 pagines: 71
 paraules: 36342

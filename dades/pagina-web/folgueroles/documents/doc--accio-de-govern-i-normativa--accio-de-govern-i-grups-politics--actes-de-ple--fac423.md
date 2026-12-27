@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Convocatoria Ple Ordinari de 27 de febrer de 2024"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2024/convoc_ple_27022024.pdf"
-data: "2024"
+data: "2024-02-27"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2024/convoc_ple_27022024.pdf"
 pagines: 1
 paraules: 428

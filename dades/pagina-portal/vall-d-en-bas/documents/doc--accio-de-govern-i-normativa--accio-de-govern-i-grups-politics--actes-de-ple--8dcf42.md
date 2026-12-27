@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2019/c7fde4c2-2fa5-4ab5-b1a9-a40eee6d04a5/Acta%20JGL%2011062019_Extraordin%e0ria.pdf"
-data: "2019"
+data: "2019-06-11"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2019/c7fde4c2-2fa5-4ab5-b1a9-a40eee6d04a5/Acta%20JGL%2011062019_Extraordin%e0ria.pdf"
 pagines: 11
 paraules: 4524

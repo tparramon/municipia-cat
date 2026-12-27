@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Acta del Ple del dia 15 de juliol de 2025"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2026/04_2026_15072026/ACTA_PLE_4_2026_ORDINARI_15072026.pdf"
-data: "2025"
+data: "2026-07-15"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2026/04_2026_15072026/ACTA_PLE_4_2026_ORDINARI_15072026.pdf"
 pagines: 57
 paraules: 37114

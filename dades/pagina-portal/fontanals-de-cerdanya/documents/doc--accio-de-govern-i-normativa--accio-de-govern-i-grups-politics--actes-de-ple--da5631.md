@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706940003/2022/eade1f4b-57e8-4df0-8f20-190f63d985c6/ACTA%20PLE%2001%2015032022.pdf"
-data: "2022"
+data: "2022-03-15"
 pdf: "https://media.seu-e.cat/acteca/1706940003/2022/eade1f4b-57e8-4df0-8f20-190f63d985c6/ACTA%20PLE%2001%2015032022.pdf"
 pagines: 5
 paraules: 2102

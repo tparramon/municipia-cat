@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507720002/2010/89ffda1f-61d6-4ef2-8ac9-7f6765fc10b0/ACTA%20SESSIO%2021-12-2010.DOC"
-data: "2010"
+data: "2010-12-21"
 pdf: "https://media.seu-e.cat/acteca/2507720002/2010/89ffda1f-61d6-4ef2-8ac9-7f6765fc10b0/ACTA%20SESSIO%2021-12-2010.DOC"
 pagines: 1
 paraules: 2060

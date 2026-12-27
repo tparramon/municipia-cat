@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 176/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+176+PAGAMENTS+NOVEMBRE+25112024.pdf/a813f829-9add-448c-bd2a-65ec4b2e853c"
-data: "2024"
+data: "2024-11-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+176+PAGAMENTS+NOVEMBRE+25112024.pdf/a813f829-9add-448c-bd2a-65ec4b2e853c"
 pagines: 3
 paraules: 692

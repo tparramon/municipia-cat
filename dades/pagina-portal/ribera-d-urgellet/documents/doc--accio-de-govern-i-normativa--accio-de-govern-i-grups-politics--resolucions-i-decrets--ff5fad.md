@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 93/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+93+EL+PINXIN+30092025.pdf/a9470233-a368-4cba-9884-0d81c68f10df"
-data: "2025"
+data: "2025-09-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+93+EL+PINXIN+30092025.pdf/a9470233-a368-4cba-9884-0d81c68f10df"
 pagines: 3
 paraules: 693

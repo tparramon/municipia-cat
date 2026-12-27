@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2023/660e7115-d9dc-475e-b3a6-134dc95b55a7/ACTA%20DEL%20PLE%20DE%2003-07-2023%20SESSIO%20EXTRAORDINARIA.pdf"
-data: "2023"
+data: "2023-07-03"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2023/660e7115-d9dc-475e-b3a6-134dc95b55a7/ACTA%20DEL%20PLE%20DE%2003-07-2023%20SESSIO%20EXTRAORDINARIA.pdf"
 pagines: 14
 paraules: 7495

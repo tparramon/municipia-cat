@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17183"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718330008/2020/365c7f75-968d-4c50-91dd-b88e50aaa808/ACTA%20PLE%2027042020.pdf"
-data: "2020"
+data: "2020-04-27"
 pdf: "https://media.seu-e.cat/acteca/1718330008/2020/365c7f75-968d-4c50-91dd-b88e50aaa808/ACTA%20PLE%2027042020.pdf"
 pagines: 17
 paraules: 10825

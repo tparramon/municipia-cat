@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2019/158956e7-b771-48e7-9441-5201812dc775/Acta%2015-6-2019%20anonimitzada.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/801800000/2019/158956e7-b771-48e7-9441-5201812dc775/Acta%2015-6-2019%20anonimitzada.pdf"
 pagines: 8
 paraules: 2212

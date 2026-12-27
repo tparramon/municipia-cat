@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2021/17969f52-37f6-4bed-8c54-03c3f6df2227/01-20-21%20ACTA%20DEL%20PLE%202021-0001%2020-01-2021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2021/17969f52-37f6-4bed-8c54-03c3f6df2227/01-20-21%20ACTA%20DEL%20PLE%202021-0001%2020-01-2021.pdf"
 pagines: 4
 paraules: 479

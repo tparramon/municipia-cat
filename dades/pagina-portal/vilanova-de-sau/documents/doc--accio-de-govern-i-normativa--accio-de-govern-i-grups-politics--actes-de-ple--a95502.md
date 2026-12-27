@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2016/d53c981d-9df2-4746-ba27-49e6ddaf9795/ACTA_PLE%20008%202016%20ORD_NOVEMBRE%2028112016.pdf"
-data: "2016"
+data: "2016-11-28"
 pdf: "https://media.seu-e.cat/acteca/830360009/2016/d53c981d-9df2-4746-ba27-49e6ddaf9795/ACTA_PLE%20008%202016%20ORD_NOVEMBRE%2028112016.pdf"
 pagines: 11
 paraules: 3893

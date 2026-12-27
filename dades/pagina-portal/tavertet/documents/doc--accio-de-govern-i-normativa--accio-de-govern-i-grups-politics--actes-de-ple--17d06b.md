@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08280"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828020002/2024/dc1ec56e-0690-48d1-a952-deba267c09ad/2024_8_PLE%20ORDINARI_12092024.pdf"
-data: "2024"
+data: "2024-09-12"
 pdf: "https://media.seu-e.cat/acteca/828020002/2024/dc1ec56e-0690-48d1-a952-deba267c09ad/2024_8_PLE%20ORDINARI_12092024.pdf"
 pagines: 13
 paraules: 4656

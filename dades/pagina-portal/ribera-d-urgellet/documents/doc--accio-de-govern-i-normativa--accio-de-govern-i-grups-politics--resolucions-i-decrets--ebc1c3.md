@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 102/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+102+LEGALITZA+ALBERT+VILANA+01092026.pdf/1e29c8aa-9959-4140-ba8c-bec6ade8c4ba"
-data: "2026"
+data: "2026-09-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+102+LEGALITZA+ALBERT+VILANA+01092026.pdf/1e29c8aa-9959-4140-ba8c-bec6ade8c4ba"
 pagines: 5
 paraules: 1325

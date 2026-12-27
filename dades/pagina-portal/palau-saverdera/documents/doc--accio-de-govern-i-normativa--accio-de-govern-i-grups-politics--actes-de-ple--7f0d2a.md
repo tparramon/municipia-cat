@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17120"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712080001/2022/74c5eafb-e6b9-4bf0-9e8c-940c75c566a1/PLE2022000003%2024-03-2022.pdf"
-data: "2022"
+data: "2022-03-24"
 pdf: "https://media.seu-e.cat/acteca/1712080001/2022/74c5eafb-e6b9-4bf0-9e8c-940c75c566a1/PLE2022000003%2024-03-2022.pdf"
 pagines: 18
 paraules: 7245

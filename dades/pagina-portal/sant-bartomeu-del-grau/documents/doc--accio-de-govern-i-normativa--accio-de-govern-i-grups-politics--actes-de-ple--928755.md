@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2015/8bb7762b-3ca1-4aa0-b1b3-80601490042f/13-ACTA%2023-11-15.pdf"
-data: "2023-11-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/819950006/2015/8bb7762b-3ca1-4aa0-b1b3-80601490042f/13-ACTA%2023-11-15.pdf"
 pagines: 9
 paraules: 3682

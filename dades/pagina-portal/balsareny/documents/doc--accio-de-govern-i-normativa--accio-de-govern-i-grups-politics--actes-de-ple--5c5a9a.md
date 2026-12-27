@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2025/2b203930-87fd-4642-978f-35fd53adc855/ACTA%20PLE%203-4-2025%20anonimitzada.pdf"
-data: "2025"
+data: "2025-04-03"
 pdf: "https://media.seu-e.cat/acteca/801800000/2025/2b203930-87fd-4642-978f-35fd53adc855/ACTA%20PLE%203-4-2025%20anonimitzada.pdf"
 pagines: 90
 paraules: 35248

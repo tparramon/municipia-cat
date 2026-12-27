@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2021/a9eae32b-5695-4e2c-8f4c-8a7365b25c48/ACTA_PLE__ACTA%20%20SESSIO%20ORDINARIA%20DEL%20DIA%2028%20D%27OCTUBRE%20DE%202021_27012022.pdf"
-data: "2021"
+data: "2022-01-27"
 pdf: "https://media.seu-e.cat/acteca/890190004/2021/a9eae32b-5695-4e2c-8f4c-8a7365b25c48/ACTA_PLE__ACTA%20%20SESSIO%20ORDINARIA%20DEL%20DIA%2028%20D%27OCTUBRE%20DE%202021_27012022.pdf"
 pagines: 40
 paraules: 12676

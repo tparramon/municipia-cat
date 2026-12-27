@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2019/f78a232d-814f-4ebd-81ce-dc6141ee5c17/01%20PLE%20ORDINARI%20%2022-01-2019.pdf"
-data: "2019"
+data: "2019-01-22"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2019/f78a232d-814f-4ebd-81ce-dc6141ee5c17/01%20PLE%20ORDINARI%20%2022-01-2019.pdf"
 pagines: 14
 paraules: 6349

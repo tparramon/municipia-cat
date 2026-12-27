@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2022/01ac1ac3-9f41-4558-97ac-87ecd2ee1271/ACTA%20PLE%20ORDINARI%20SETEMBRE%2021092022.pdf"
-data: "2022"
+data: "2022-09-21"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2022/01ac1ac3-9f41-4558-97ac-87ecd2ee1271/ACTA%20PLE%20ORDINARI%20SETEMBRE%2021092022.pdf"
 pagines: 38
 paraules: 12614

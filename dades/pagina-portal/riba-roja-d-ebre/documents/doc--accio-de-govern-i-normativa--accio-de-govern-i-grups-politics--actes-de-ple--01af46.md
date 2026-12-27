@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312510007/2025/0dd17ea3-178c-4c22-b87d-5763c48165f8/Acta%201%20Ple%20extraordinari%2006-02-2025.pdf"
-data: "2025"
+data: "2025-02-06"
 pdf: "https://media.seu-e.cat/acteca/4312510007/2025/0dd17ea3-178c-4c22-b87d-5763c48165f8/Acta%201%20Ple%20extraordinari%2006-02-2025.pdf"
 pagines: 54
 paraules: 23690

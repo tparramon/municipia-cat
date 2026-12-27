@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712540003/2013/555bfe8a-6839-4e5a-a4a0-1d5143d8279e/Acta%20Sessi%f3%20Extraordin%e0ria_21-02-2013.pdf"
-data: "2013"
+data: "2013-02-21"
 pdf: "https://media.seu-e.cat/acteca/1712540003/2013/555bfe8a-6839-4e5a-a4a0-1d5143d8279e/Acta%20Sessi%f3%20Extraordin%e0ria_21-02-2013.pdf"
 pagines: 5
 paraules: 2057

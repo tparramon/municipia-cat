@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2018/4cec2617-db66-4596-9cf5-bb274ab1c068/Acta%20del%20Ple%2007-03-2018._firmat.pdf"
-data: "2018"
+data: "2018-03-07"
 pdf: "https://media.seu-e.cat/acteca/817860009/2018/4cec2617-db66-4596-9cf5-bb274ab1c068/Acta%20del%20Ple%2007-03-2018._firmat.pdf"
 pagines: 4
 paraules: 1367

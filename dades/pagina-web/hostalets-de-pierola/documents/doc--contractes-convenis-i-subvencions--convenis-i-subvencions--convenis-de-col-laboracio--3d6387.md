@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Serveis podologia i fisioteràpia 2n quadrimestre 2022"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/BO_DEC_ALC_2022_565_APROVACIO-AJUTS-SERVEI-FISIOTERAPIA-I-PODOLOGIA-GENT-GRAN-2n-QUADRIMESTRE-2022_24102022.pdf"
-data: "2022"
+data: "2022-10-24"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/BO_DEC_ALC_2022_565_APROVACIO-AJUTS-SERVEI-FISIOTERAPIA-I-PODOLOGIA-GENT-GRAN-2n-QUADRIMESTRE-2022_24102022.pdf"
 pagines: 2
 paraules: 447

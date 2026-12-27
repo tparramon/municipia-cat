@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2019/580b00c8-a1f4-4e74-8794-aeb6eb5b6bf7/ACTA%20PO%20NUM.2%20DE%2002-04-19%20EXTRACTE.pdf"
-data: "2002-04-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2019/580b00c8-a1f4-4e74-8794-aeb6eb5b6bf7/ACTA%20PO%20NUM.2%20DE%2002-04-19%20EXTRACTE.pdf"
 pagines: 3
 paraules: 808

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2017/2bc7cf32-ff43-4de8-9da9-a2a6c0105ca1/Acta%204%20Extraordinaria%20de%203-11-2017.pdf"
-data: "2017"
+data: "2017-11-03"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2017/2bc7cf32-ff43-4de8-9da9-a2a6c0105ca1/Acta%204%20Extraordinaria%20de%203-11-2017.pdf"
 pagines: 4
 paraules: 1694

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2022/c6f40476-3e3a-48de-b607-0fcae8c2c7f5/Acta%2002-2022%2031-01-2022.pdf"
-data: "2022"
+data: "2022-01-31"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2022/c6f40476-3e3a-48de-b607-0fcae8c2c7f5/Acta%2002-2022%2031-01-2022.pdf"
 pagines: 15
 paraules: 4951

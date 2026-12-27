@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2019/e8c15071-0f0a-4b45-b310-f188014977ff/3.%20APEXUR26022019_signada.pdf"
-data: "2019"
+data: "2019-02-26"
 pdf: "https://media.seu-e.cat/acteca/826130008/2019/e8c15071-0f0a-4b45-b310-f188014977ff/3.%20APEXUR26022019_signada.pdf"
 pagines: 4
 paraules: 248

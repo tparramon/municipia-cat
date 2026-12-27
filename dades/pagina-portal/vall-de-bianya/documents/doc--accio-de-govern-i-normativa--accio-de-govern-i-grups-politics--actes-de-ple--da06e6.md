@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2019/dd69db53-9948-49d4-b1cb-49b9d0ada0d4/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2021102019.pdf"
-data: "2019"
+data: "2019-10-21"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2019/dd69db53-9948-49d4-b1cb-49b9d0ada0d4/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2021102019.pdf"
 pagines: 3
 paraules: 612

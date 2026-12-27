@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817480001/2014/c56248ee-d33a-429d-97e5-e9b1b1bd4d35/APLE%2004_14-28042014def.pdf"
-data: "2014"
+data: "2014-04-28"
 pdf: "https://media.seu-e.cat/acteca/817480001/2014/c56248ee-d33a-429d-97e5-e9b1b1bd4d35/APLE%2004_14-28042014def.pdf"
 pagines: 12
 paraules: 5534

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2021/989fe3a3-f72f-4e7b-a144-6b2401df0b0f/ACTA%20DE%20SESSI%d3%20DEL%20PLE%2026052021.pdf"
-data: "2021"
+data: "2021-05-26"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2021/989fe3a3-f72f-4e7b-a144-6b2401df0b0f/ACTA%20DE%20SESSI%d3%20DEL%20PLE%2026052021.pdf"
 pagines: 8
 paraules: 1900

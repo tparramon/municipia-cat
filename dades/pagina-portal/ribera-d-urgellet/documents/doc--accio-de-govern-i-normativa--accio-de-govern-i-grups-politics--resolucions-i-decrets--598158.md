@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 5/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+5+EDISTRIBUCION+09012023.pdf/ce66ff90-55cb-4d96-a736-95a9a21c162a"
-data: "2023"
+data: "2023-01-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+5+EDISTRIBUCION+09012023.pdf/ce66ff90-55cb-4d96-a736-95a9a21c162a"
 pagines: 2
 paraules: 597

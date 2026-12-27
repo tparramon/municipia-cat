@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2012/0abd03bc-f68c-4b6f-9f6b-76e9fb07137b/ACTA%20PLE%20EXT.%2012-9-2012.doc"
-data: "2012"
+data: "2012-09-12"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2012/0abd03bc-f68c-4b6f-9f6b-76e9fb07137b/ACTA%20PLE%20EXT.%2012-9-2012.doc"
 pagines: 1
 paraules: 2278

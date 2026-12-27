@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17049"
 titol: "Resum d'obligacions reconegudes netes per classificació econòmica i programa"
 url: "https://celra.cat/ajuntament/documents/2023/compte-general/resum_obligacions_recon_netes_economica_programa_07032024.pdf"
-data: "2023"
+data: "2024-03-07"
 pdf: "https://celra.cat/ajuntament/documents/2023/compte-general/resum_obligacions_recon_netes_economica_programa_07032024.pdf"
 pagines: 62
 paraules: 7643

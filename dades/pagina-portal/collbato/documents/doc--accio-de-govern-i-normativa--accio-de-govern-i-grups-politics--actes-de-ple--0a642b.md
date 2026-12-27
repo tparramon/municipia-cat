@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2019/a10cd959-2d3a-4dce-a366-17e7914d1835/2019-06-12_ACTA_PLE_LIQUIDACIO%20MANDAT.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/806920002/2019/a10cd959-2d3a-4dce-a366-17e7914d1835/2019-06-12_ACTA_PLE_LIQUIDACIO%20MANDAT.pdf"
 pagines: 1
 paraules: 224

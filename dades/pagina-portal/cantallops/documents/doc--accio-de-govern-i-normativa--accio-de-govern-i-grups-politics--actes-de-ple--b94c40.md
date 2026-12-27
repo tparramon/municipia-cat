@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704120002/2014/7b88ff3d-f6b3-4f31-9780-ad6fa421aade/03.%20PLE%20ORDINARI%2014-04-2014.PDF"
-data: "2014"
+data: "2014-04-14"
 pdf: "https://media.seu-e.cat/acteca/1704120002/2014/7b88ff3d-f6b3-4f31-9780-ad6fa421aade/03.%20PLE%20ORDINARI%2014-04-2014.PDF"
 pagines: 9
 paraules: 2798

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2014/994782e4-7ad7-42d1-903b-2698f34c1bc0/Acta%2007-11-2014.pdf"
-data: "2014"
+data: "2014-11-07"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2014/994782e4-7ad7-42d1-903b-2698f34c1bc0/Acta%2007-11-2014.pdf"
 pagines: 9
 paraules: 4470

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2016/53cadfd3-4871-4c28-87b9-a18b4d7d18fb/Acta%20Ple%20Ext.%203-11-2016%20n%BA8..docx"
-data: "2016"
+data: "2016-11-03"
 pdf: "https://media.seu-e.cat/acteca/804250006/2016/53cadfd3-4871-4c28-87b9-a18b4d7d18fb/Acta%20Ple%20Ext.%203-11-2016%20n%BA8..docx"
 pagines: 1
 paraules: 68687

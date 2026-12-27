@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08174"
 titol: "Acta 01-18 de 12 de febrer de 2018"
 url: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2018/1-aple-ext-01-18-12022018-.pdf"
-data: "2018"
+data: "2018-02-12"
 pdf: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2018/1-aple-ext-01-18-12022018-.pdf"
 pagines: 5
 paraules: 1508

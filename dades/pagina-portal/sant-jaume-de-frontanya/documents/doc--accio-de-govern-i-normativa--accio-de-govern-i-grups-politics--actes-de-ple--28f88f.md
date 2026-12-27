@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08216"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821660009/2021/20fb7c72-972a-47ac-bb51-b89ab072902d/06-2021-ACTA%20PLE%20EXTRAORDINARI%205-10-2021.pdf"
-data: "2021"
+data: "2021-10-05"
 pdf: "https://media.seu-e.cat/acteca/821660009/2021/20fb7c72-972a-47ac-bb51-b89ab072902d/06-2021-ACTA%20PLE%20EXTRAORDINARI%205-10-2021.pdf"
 pagines: 4
 paraules: 1555

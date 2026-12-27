@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2018/8579b335-661f-44e3-aa33-20c795f6910a/Acta%20Ple%2027-03-2018.pdf"
-data: "2018"
+data: "2018-03-27"
 pdf: "https://media.seu-e.cat/acteca/814830008/2018/8579b335-661f-44e3-aa33-20c795f6910a/Acta%20Ple%2027-03-2018.pdf"
 pagines: 27
 paraules: 13939

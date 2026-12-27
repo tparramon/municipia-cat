@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 78/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+78+LLIC+OBRES+JAUME+MONTANE+06072026.pdf/a1273104-033d-4497-8aef-6ea9975925da"
-data: "2026"
+data: "2026-07-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+78+LLIC+OBRES+JAUME+MONTANE+06072026.pdf/a1273104-033d-4497-8aef-6ea9975925da"
 pagines: 5
 paraules: 1483

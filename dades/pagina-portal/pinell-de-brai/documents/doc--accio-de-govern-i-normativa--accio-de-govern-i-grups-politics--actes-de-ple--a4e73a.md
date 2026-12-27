@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2011/0a1d10f8-f553-4f14-9530-c902948611f7/acta%20prov%207-10-2011definitiva.doc"
-data: "2011"
+data: "2011-10-07"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2011/0a1d10f8-f553-4f14-9530-c902948611f7/acta%20prov%207-10-2011definitiva.doc"
 pagines: 1
 paraules: 10650

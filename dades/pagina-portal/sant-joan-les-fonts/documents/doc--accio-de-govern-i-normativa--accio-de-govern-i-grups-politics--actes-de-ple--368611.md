@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2019/55f52c2b-c04f-4cc1-a4e6-695ea2b524fa/ACTA%20JGL%2015042019%20EACAT.pdf"
-data: "2019"
+data: "2019-04-15"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2019/55f52c2b-c04f-4cc1-a4e6-695ea2b524fa/ACTA%20JGL%2015042019%20EACAT.pdf"
 pagines: 23
 paraules: 1788

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Projecte tècnic"
 url: "https://www.jorba.cat/media/repository/anuncis/2026/PROJECT_ESMENAT_INSTAL.LACIO_ASCENSOR_LENT_ESCOLA_GUERAU_JORBA_21122026.PDF"
-data: "2026"
+data: "2026-12-21"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2026/PROJECT_ESMENAT_INSTAL.LACIO_ASCENSOR_LENT_ESCOLA_GUERAU_JORBA_21122026.PDF"
 pagines: 85
 paraules: 28672

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinària del Ple del dia 13 de setembre de 2022"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_05/ACTA_PLE_2022_5_ORDINARI_13092022.pdf"
-data: "2022"
+data: "2022-09-13"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_05/ACTA_PLE_2022_5_ORDINARI_13092022.pdf"
 pagines: 9
 paraules: 4557

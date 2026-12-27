@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2023/7fb70cd9-c2cd-4504-82a4-f63186fde7eb/ACTA%20PLE%2012%2019-12-2023%20desembre%20ordinaria.pdf"
-data: "2023"
+data: "2023-12-19"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2023/7fb70cd9-c2cd-4504-82a4-f63186fde7eb/ACTA%20PLE%2012%2019-12-2023%20desembre%20ordinaria.pdf"
 pagines: 41
 paraules: 17968

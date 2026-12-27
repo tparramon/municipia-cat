@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2020/0ff2a7a7-991a-4077-97aa-5a48e01da88f/ACTA%20DE%20SESSI%d3%20DEL%20PLE%20%2027072020.pdf"
-data: "2020"
+data: "2020-07-27"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2020/0ff2a7a7-991a-4077-97aa-5a48e01da88f/ACTA%20DE%20SESSI%d3%20DEL%20PLE%20%2027072020.pdf"
 pagines: 6
 paraules: 1675

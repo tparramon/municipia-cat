@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523980001/2018/48be3b03-7af0-405c-86fd-fd2e4ba31401/4-ACTA%20PLE%2024-07-2018.pdf"
-data: "2018"
+data: "2018-07-24"
 pdf: "https://media.seu-e.cat/acteca/2523980001/2018/48be3b03-7af0-405c-86fd-fd2e4ba31401/4-ACTA%20PLE%2024-07-2018.pdf"
 pagines: 4
 paraules: 1320

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 09. ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 23 DE SETEMBRE DE 2020"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/9.-Sessio-2020-09-23-Ordinaria-de-Ple-Municipal-del-23-de-setembre-de-2020.pdf"
-data: "2020"
+data: "2020-09-23"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/9.-Sessio-2020-09-23-Ordinaria-de-Ple-Municipal-del-23-de-setembre-de-2020.pdf"
 pagines: 26
 paraules: 8193

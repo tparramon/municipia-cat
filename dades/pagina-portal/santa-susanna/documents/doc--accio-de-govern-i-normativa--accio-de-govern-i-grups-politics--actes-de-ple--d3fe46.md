@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2013/3fd68242-6ccf-490c-a104-792b6b6a3dd1/APEX22012013%20baixa%20resol.pdf"
-data: "2013"
+data: "2013-01-22"
 pdf: "https://media.seu-e.cat/acteca/826130008/2013/3fd68242-6ccf-490c-a104-792b6b6a3dd1/APEX22012013%20baixa%20resol.pdf"
 pagines: 42
 paraules: 19927

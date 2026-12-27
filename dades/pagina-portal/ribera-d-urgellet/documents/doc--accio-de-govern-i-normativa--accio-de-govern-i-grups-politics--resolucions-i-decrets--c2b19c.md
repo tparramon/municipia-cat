@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 86/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+86+MONTSE+GUIU+12092025.pdf/b85b12e0-36c1-4751-ab7f-a401c5c424b0"
-data: "2025"
+data: "2025-09-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+86+MONTSE+GUIU+12092025.pdf/b85b12e0-36c1-4751-ab7f-a401c5c424b0"
 pagines: 2
 paraules: 381

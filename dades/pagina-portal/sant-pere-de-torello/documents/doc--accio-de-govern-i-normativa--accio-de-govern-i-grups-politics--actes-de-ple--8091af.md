@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2017/2feca573-18b5-4940-a25d-81fee628aa60/11-ACTAPLENOVEMBRE%2013112017.doc"
-data: "2017"
+data: "2017-11-13"
 pdf: "https://media.seu-e.cat/acteca/823310007/2017/2feca573-18b5-4940-a25d-81fee628aa60/11-ACTAPLENOVEMBRE%2013112017.doc"
 pagines: 1
 paraules: 828

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2019/824a2a28-4f11-45ce-9562-7eb64bee4afb/08%2021-10-2019%20-sense%20dades%20personals-.pdf"
-data: "2019"
+data: "2019-10-21"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2019/824a2a28-4f11-45ce-9562-7eb64bee4afb/08%2021-10-2019%20-sense%20dades%20personals-.pdf"
 pagines: 25
 paraules: 9282

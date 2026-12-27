@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2019/35da79a0-3ae3-4f61-a786-d44de9942c3e/20200204_Acta_Acta%20ple_ACTA%20PLE%202019-0007%20[ACTA%20SESSI%d3%20ORDIN%c0RIA%2018-12-2019]-1.docx"
-data: "2019"
+data: "2019-12-18"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2019/35da79a0-3ae3-4f61-a786-d44de9942c3e/20200204_Acta_Acta%20ple_ACTA%20PLE%202019-0007%20[ACTA%20SESSI%d3%20ORDIN%c0RIA%2018-12-2019]-1.docx"
 pagines: 1
 paraules: 9897

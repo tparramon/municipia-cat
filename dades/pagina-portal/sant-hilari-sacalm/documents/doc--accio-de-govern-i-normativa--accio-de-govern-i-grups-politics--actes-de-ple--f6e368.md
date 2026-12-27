@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716420002/2020/a28a1c5d-777f-465a-8f42-ae40d60d03ab/ACTA%20JGL%20N%2043%20%2020102020.pdf"
-data: "2020"
+data: "2020-10-20"
 pdf: "https://media.seu-e.cat/acteca/1716420002/2020/a28a1c5d-777f-465a-8f42-ae40d60d03ab/ACTA%20JGL%20N%2043%20%2020102020.pdf"
 pagines: 9
 paraules: 594

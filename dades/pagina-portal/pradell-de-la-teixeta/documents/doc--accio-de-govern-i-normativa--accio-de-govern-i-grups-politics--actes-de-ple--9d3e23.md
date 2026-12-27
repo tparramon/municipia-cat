@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311530008/2016/0b22e9cc-f89a-4215-acbd-512a72318c61/4_2016_ESBORRANY_ACTA_PLE_ORDINARI_04082016.doc"
-data: "2016"
+data: "2016-08-04"
 pdf: "https://media.seu-e.cat/acteca/4311530008/2016/0b22e9cc-f89a-4215-acbd-512a72318c61/4_2016_ESBORRANY_ACTA_PLE_ORDINARI_04082016.doc"
 pagines: 1
 paraules: 14412

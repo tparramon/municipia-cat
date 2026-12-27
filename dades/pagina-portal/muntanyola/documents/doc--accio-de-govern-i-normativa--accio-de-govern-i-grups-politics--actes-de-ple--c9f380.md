@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08129"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812900000/2019/05d7752e-c94a-41ca-9fee-6162d4590cce/08.-%2014%20OCTUBRE%202019%20moci%f3%20sent%e8ncia%20TS%2014-10-19.pdf"
-data: "2014-10-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/812900000/2019/05d7752e-c94a-41ca-9fee-6162d4590cce/08.-%2014%20OCTUBRE%202019%20moci%f3%20sent%e8ncia%20TS%2014-10-19.pdf"
 pagines: 3
 paraules: 1606

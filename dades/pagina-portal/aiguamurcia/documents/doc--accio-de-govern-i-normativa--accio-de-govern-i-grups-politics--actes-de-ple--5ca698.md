@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2012/8a44ea6b-674e-4084-943b-562438445294/ACTA%20PLE%20EXTRAORDINARI%2014-5-2012.doc"
-data: "2012"
+data: "2012-05-14"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2012/8a44ea6b-674e-4084-943b-562438445294/ACTA%20PLE%20EXTRAORDINARI%2014-5-2012.doc"
 pagines: 1
 paraules: 6365

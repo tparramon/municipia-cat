@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17051"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705190004/2019/911196b7-805a-4104-bc58-5e0956dbd46a/10%20AS%20CONSTITUENT%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1705190004/2019/911196b7-805a-4104-bc58-5e0956dbd46a/10%20AS%20CONSTITUENT%2015062019.pdf"
 pagines: 5
 paraules: 1585

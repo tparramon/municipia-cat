@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 5/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+5+XAVIER+MARSA+14012026.pdf/a7bf19f1-32b1-40de-805d-6e5f987626fd"
-data: "2026"
+data: "2026-01-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+5+XAVIER+MARSA+14012026.pdf/a7bf19f1-32b1-40de-805d-6e5f987626fd"
 pagines: 1
 paraules: 207

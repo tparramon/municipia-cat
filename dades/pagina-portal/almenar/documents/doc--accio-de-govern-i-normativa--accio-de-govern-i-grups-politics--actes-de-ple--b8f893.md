@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502150006/2018/013b93d2-67fd-41a0-8af0-7a03b7644d47/acta%20PL%2027-09-2018.pdf"
-data: "2018"
+data: "2018-09-27"
 pdf: "https://media.seu-e.cat/acteca/2502150006/2018/013b93d2-67fd-41a0-8af0-7a03b7644d47/acta%20PL%2027-09-2018.pdf"
 pagines: 5
 paraules: 1494

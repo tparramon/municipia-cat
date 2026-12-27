@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Acta Ple municipal 26 d'octubre de 2021 - Ordinari"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2021/ACTA_PLE_5_2021_ORDINARI_26102021.pdf"
-data: "2021"
+data: "2021-10-26"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2021/ACTA_PLE_5_2021_ORDINARI_26102021.pdf"
 pagines: 65
 paraules: 29809

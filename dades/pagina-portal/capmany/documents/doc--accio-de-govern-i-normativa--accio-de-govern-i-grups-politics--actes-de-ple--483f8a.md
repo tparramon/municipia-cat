@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2017/6d071e68-77a9-40bf-a552-7131bda46317/ACTA%20PLE%20ABRIL%2027042017.pdf"
-data: "2017"
+data: "2017-04-27"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2017/6d071e68-77a9-40bf-a552-7131bda46317/ACTA%20PLE%20ABRIL%2027042017.pdf"
 pagines: 5
 paraules: 220

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08043"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804310007/2016/9e8919f8-8424-4e0b-98a1-a6a627bfdebe/Ple%20ordinari%2031-05-2016.Acta%20de%20Ple.pdf"
-data: "2016"
+data: "2016-05-31"
 pdf: "https://media.seu-e.cat/acteca/804310007/2016/9e8919f8-8424-4e0b-98a1-a6a627bfdebe/Ple%20ordinari%2031-05-2016.Acta%20de%20Ple.pdf"
 pagines: 22
 paraules: 15012

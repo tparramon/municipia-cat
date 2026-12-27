@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08281"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828190004/2013/d2a4ff8c-60bb-4980-ac28-53de57327d08/3-PLE%202013-03-21%20Ordinari.pdf"
-data: "2013"
+data: "2013-03-21"
 pdf: "https://media.seu-e.cat/acteca/828190004/2013/d2a4ff8c-60bb-4980-ac28-53de57327d08/3-PLE%202013-03-21%20Ordinari.pdf"
 pagines: 34
 paraules: 18109

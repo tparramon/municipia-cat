@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2017/4d4274a3-eff1-46c8-ab09-300d120b4df4/Acta%20Ple%20ordinari%2025-07-2017.pdf"
-data: "2017"
+data: "2017-07-25"
 pdf: "https://media.seu-e.cat/acteca/814830008/2017/4d4274a3-eff1-46c8-ab09-300d120b4df4/Acta%20Ple%20ordinari%2025-07-2017.pdf"
 pagines: 75
 paraules: 29737

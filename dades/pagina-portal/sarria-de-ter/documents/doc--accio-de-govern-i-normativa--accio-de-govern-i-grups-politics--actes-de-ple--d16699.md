@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718640003/2026/039a596a-b13c-4ece-a1ca-629e9433f552/Acta%20Ple%2011%2003112026%20extra.pdf"
-data: "2026"
+data: "2026-11-03"
 pdf: "https://media.seu-e.cat/acteca/1718640003/2026/039a596a-b13c-4ece-a1ca-629e9433f552/Acta%20Ple%2011%2003112026%20extra.pdf"
 pagines: 5
 paraules: 464

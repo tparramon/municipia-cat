@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2026/ac3a74dd-acf8-436d-9a0b-a27294882d6a/ACTA%20PL-2026-1%20de%2015-01-25%20ANON.pdf"
-data: "2015-01-25"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/802290004/2026/ac3a74dd-acf8-436d-9a0b-a27294882d6a/ACTA%20PL-2026-1%20de%2015-01-25%20ANON.pdf"
 pagines: 57
 paraules: 22389

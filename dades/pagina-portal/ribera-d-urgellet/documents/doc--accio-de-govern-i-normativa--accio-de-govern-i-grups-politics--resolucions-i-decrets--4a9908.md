@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 28/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+28+PAGAMENTS+19032025.pdf/f4fed569-3aa7-4bf6-acae-5f3fcf529881"
-data: "2025"
+data: "2025-03-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+28+PAGAMENTS+19032025.pdf/f4fed569-3aa7-4bf6-acae-5f3fcf529881"
 pagines: 2
 paraules: 394

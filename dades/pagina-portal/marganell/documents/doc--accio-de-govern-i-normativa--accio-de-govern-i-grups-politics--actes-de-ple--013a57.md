@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824230008/2018/b112bd44-3c89-4f08-aeae-7190181ec2ec/ESBORANY%20ACTA%20PLE%2025012018.doc"
-data: "2018"
+data: "2018-01-25"
 pdf: "https://media.seu-e.cat/acteca/824230008/2018/b112bd44-3c89-4f08-aeae-7190181ec2ec/ESBORANY%20ACTA%20PLE%2025012018.doc"
 pagines: 1
 paraules: 3188

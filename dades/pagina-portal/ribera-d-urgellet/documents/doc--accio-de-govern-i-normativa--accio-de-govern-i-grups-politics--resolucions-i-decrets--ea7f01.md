@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 139/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+139+APROVACIO+PSS+DIPOSIT+ADRALL+23092024.pdf/e4451c47-80eb-4f2d-8acb-b4d6125ff287"
-data: "2024"
+data: "2024-09-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+139+APROVACIO+PSS+DIPOSIT+ADRALL+23092024.pdf/e4451c47-80eb-4f2d-8acb-b4d6125ff287"
 pagines: 1
 paraules: 228

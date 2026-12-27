@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2018/7d6481de-58a8-495e-97e5-daf0d3564f06/ACTA%20PLE%20JULIOL%2007_18%2030072018.pdf"
-data: "2018"
+data: "2018-07-30"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2018/7d6481de-58a8-495e-97e5-daf0d3564f06/ACTA%20PLE%20JULIOL%2007_18%2030072018.pdf"
 pagines: 6
 paraules: 401

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "Convocatoria Constitució de la nova Corporació Municipal"
 url: "https://www.rellinars.cat/media/repository/plens/convocatories/2023/Convocatoria_Ple_nou_ajuntament_data_17062022.pdf"
-data: "2023"
+data: "2022-06-17"
 pdf: "https://www.rellinars.cat/media/repository/plens/convocatories/2023/Convocatoria_Ple_nou_ajuntament_data_17062022.pdf"
 pagines: 1
 paraules: 69

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2022/9af1f000-3267-430e-add8-c54efcaf1985/ACTA%20PLE%20ORDINARI%2029042022.pdf"
-data: "2022"
+data: "2022-04-29"
 pdf: "https://media.seu-e.cat/acteca/823970005/2022/9af1f000-3267-430e-add8-c54efcaf1985/ACTA%20PLE%20ORDINARI%2029042022.pdf"
 pagines: 52
 paraules: 22914

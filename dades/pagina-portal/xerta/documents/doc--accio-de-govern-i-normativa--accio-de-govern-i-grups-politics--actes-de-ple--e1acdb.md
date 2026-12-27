@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2012/09777fac-a471-4df1-9e91-39cf4d0fc1de/07.%20Acta%20Ple%20Ordinari%2002-10-12.pdf"
-data: "2002-10-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2012/09777fac-a471-4df1-9e91-39cf4d0fc1de/07.%20Acta%20Ple%20Ordinari%2002-10-12.pdf"
 pagines: 8
 paraules: 3402

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 49/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+49+TANCAR+EL+VIAL+30032023.pdf/1109a77e-409a-4a14-a174-6a2664508741"
-data: "2023"
+data: "2023-03-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+49+TANCAR+EL+VIAL+30032023.pdf/1109a77e-409a-4a14-a174-6a2664508741"
 pagines: 1
 paraules: 226

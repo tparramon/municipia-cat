@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811670005/2017/10b8eed8-b90d-4a0e-bf8a-3d3954235208/1032%200004%202017%20ACTA_PLE%20EXTRA%20NOVEMBRE%206_17%2023_11%2014112017.pdf_signat_signat.pdf"
-data: "2017"
+data: "2017-11-14"
 pdf: "https://media.seu-e.cat/acteca/811670005/2017/10b8eed8-b90d-4a0e-bf8a-3d3954235208/1032%200004%202017%20ACTA_PLE%20EXTRA%20NOVEMBRE%206_17%2023_11%2014112017.pdf_signat_signat.pdf"
 pagines: 5
 paraules: 1797

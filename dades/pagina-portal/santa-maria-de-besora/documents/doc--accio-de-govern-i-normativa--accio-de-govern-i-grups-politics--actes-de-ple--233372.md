@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2018/381d16b2-c0b5-42ba-afa3-b8b8308c85e9/ACTA%2026-02-18.pdf"
-data: "2026-02-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/825360009/2018/381d16b2-c0b5-42ba-afa3-b8b8308c85e9/ACTA%2026-02-18.pdf"
 pagines: 5
 paraules: 1642

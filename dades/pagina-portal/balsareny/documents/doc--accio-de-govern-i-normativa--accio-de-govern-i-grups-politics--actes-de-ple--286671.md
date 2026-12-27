@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2019/a0822788-2bcd-4d59-b84b-395c6bce7c5f/12.%20Acta%2025-7-2019%20anonimitzada.pdf"
-data: "2019"
+data: "2019-07-25"
 pdf: "https://media.seu-e.cat/acteca/801800000/2019/a0822788-2bcd-4d59-b84b-395c6bce7c5f/12.%20Acta%2025-7-2019%20anonimitzada.pdf"
 pagines: 18
 paraules: 6232

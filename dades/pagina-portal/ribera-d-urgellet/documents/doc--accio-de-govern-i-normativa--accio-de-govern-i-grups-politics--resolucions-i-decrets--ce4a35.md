@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 6/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+6+CONTRACTE+DOLORS+FONDEVILA+23012025+%281%29.pdf/99a293cf-eafe-48cc-861a-2530f1e992e8"
-data: "2025"
+data: "2025-01-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+6+CONTRACTE+DOLORS+FONDEVILA+23012025+%281%29.pdf/99a293cf-eafe-48cc-861a-2530f1e992e8"
 pagines: 2
 paraules: 459

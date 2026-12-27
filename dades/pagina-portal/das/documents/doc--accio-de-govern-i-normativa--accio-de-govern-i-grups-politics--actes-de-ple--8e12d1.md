@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2021/6aa2a386-1025-4002-b5c5-18f911fbc7f8/Acta%20n%BA%207%20-%20Ple%20ordinari%20-%2028-09-2021.pdf"
-data: "2021"
+data: "2021-09-28"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2021/6aa2a386-1025-4002-b5c5-18f911fbc7f8/Acta%20n%BA%207%20-%20Ple%20ordinari%20-%2028-09-2021.pdf"
 pagines: 48
 paraules: 21558

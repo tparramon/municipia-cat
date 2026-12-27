@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 25 de gener de 2023"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2023/1_2023_25012023/DEC_CONVOC_PLE_ORDINARI_25012023_20012023.pdf"
-data: "2023"
+data: "2023-01-25"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2023/1_2023_25012023/DEC_CONVOC_PLE_ORDINARI_25012023_20012023.pdf"
 pagines: 1
 paraules: 358

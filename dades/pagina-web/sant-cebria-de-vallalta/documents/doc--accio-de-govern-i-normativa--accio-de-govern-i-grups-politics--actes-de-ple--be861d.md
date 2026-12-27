@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08203"
 titol: "Acta del Ple"
 url: "https://www.stcebria.cat/media/repository/documents_oficials/actes_del_ple/2021/6._Acta_del_Ple_ordinari_del_7-10-2021.pdf"
-data: "2021"
+data: "2021-10-07"
 pdf: "https://www.stcebria.cat/media/repository/documents_oficials/actes_del_ple/2021/6._Acta_del_Ple_ordinari_del_7-10-2021.pdf"
 pagines: 78
 paraules: 29726

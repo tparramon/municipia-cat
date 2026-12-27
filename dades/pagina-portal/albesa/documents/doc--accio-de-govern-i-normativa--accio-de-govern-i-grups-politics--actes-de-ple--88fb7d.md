@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2021/705499f2-373b-415d-b2ef-795fc146a2b7/03%20ACTA%20PLE%2028-01-2021%20EXTRAORDINARIA.pdf"
-data: "2021"
+data: "2021-01-28"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2021/705499f2-373b-415d-b2ef-795fc146a2b7/03%20ACTA%20PLE%2028-01-2021%20EXTRAORDINARIA.pdf"
 pagines: 9
 paraules: 4268

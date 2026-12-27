@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2021/62e76590-b238-494c-8197-86b394ba4724/ACTA%20PLE%20ORDINARI%2002-08-21.pdf"
-data: "2002-08-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2021/62e76590-b238-494c-8197-86b394ba4724/ACTA%20PLE%20ORDINARI%2002-08-21.pdf"
 pagines: 58
 paraules: 19705

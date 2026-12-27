@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25140"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514030008/2025/85ca9b45-89e3-4833-bc7e-9243e4bc38f2/01.ACTA%20MAR%c7%202025-03-27.pdf"
-data: "2025"
+data: "2025-03-27"
 pdf: "https://media.seu-e.cat/acteca/2514030008/2025/85ca9b45-89e3-4833-bc7e-9243e4bc38f2/01.ACTA%20MAR%c7%202025-03-27.pdf"
 pagines: 24
 paraules: 8819

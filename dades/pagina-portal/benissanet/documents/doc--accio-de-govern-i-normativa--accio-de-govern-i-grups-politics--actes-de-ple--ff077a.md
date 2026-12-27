@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302650006/2020/555ba5b0-fca9-4367-b9ac-f345d41dcf1c/PLE%20ORDINARI%2030092020.pdf"
-data: "2020"
+data: "2020-09-30"
 pdf: "https://media.seu-e.cat/acteca/4302650006/2020/555ba5b0-fca9-4367-b9ac-f345d41dcf1c/PLE%20ORDINARI%2030092020.pdf"
 pagines: 12
 paraules: 4711

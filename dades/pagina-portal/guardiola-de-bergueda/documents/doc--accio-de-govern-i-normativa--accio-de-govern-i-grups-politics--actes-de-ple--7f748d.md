@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2025/4557b900-c804-4855-8985-de840bcdd819/Guardiola_20250923_Acta_Acta%20ple_ACTA%20DEL%20PLE%202025-0002%20[ACTA%20PLE%20ORDINARI%20%2017-06-2025].pdf"
-data: "2025"
+data: "2025-06-17"
 pdf: "https://media.seu-e.cat/acteca/809960009/2025/4557b900-c804-4855-8985-de840bcdd819/Guardiola_20250923_Acta_Acta%20ple_ACTA%20DEL%20PLE%202025-0002%20[ACTA%20PLE%20ORDINARI%20%2017-06-2025].pdf"
 pagines: 15
 paraules: 6776

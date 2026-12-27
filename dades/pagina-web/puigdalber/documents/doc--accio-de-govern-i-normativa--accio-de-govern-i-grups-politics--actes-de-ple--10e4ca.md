@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08174"
 titol: "Acta 07-18 de 5 de novembre de 2018"
 url: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2018/1-aple-07-18-05112018-.pdf"
-data: "2018"
+data: "2018-11-05"
 pdf: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2018/1-aple-07-18-05112018-.pdf"
 pagines: 4
 paraules: 1431

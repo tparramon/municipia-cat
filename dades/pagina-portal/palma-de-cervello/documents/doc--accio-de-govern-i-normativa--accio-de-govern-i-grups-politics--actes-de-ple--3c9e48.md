@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890580001/2017/1d608645-f1e1-4ea4-a609-471ed349f7c9/acta%20de%20Ple%20n%fam.%208%20de%2025-10-2017.pdf"
-data: "2017"
+data: "2017-10-25"
 pdf: "https://media.seu-e.cat/acteca/890580001/2017/1d608645-f1e1-4ea4-a609-471ed349f7c9/acta%20de%20Ple%20n%fam.%208%20de%2025-10-2017.pdf"
 pagines: 2
 paraules: 828

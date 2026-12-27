@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2023/80e7728a-1d3c-4a3b-96f9-26a4dc9c8953/ACTA%2006-23%20%20%20%20%2017-06-23%20constituci%f3.pdf"
-data: "2017-06-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2023/80e7728a-1d3c-4a3b-96f9-26a4dc9c8953/ACTA%2006-23%20%20%20%20%2017-06-23%20constituci%f3.pdf"
 pagines: 12
 paraules: 4390

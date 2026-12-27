@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08297"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829750006/2011/212f66ac-149e-44aa-8258-beecb5434d12/ESBORRANY%20SESSI%d3%20ORDIN%c0RIA%20DEL%20PLE%20DE%201-09-2011.doc"
-data: "2011"
+data: "2011-09-01"
 pdf: "https://media.seu-e.cat/acteca/829750006/2011/212f66ac-149e-44aa-8258-beecb5434d12/ESBORRANY%20SESSI%d3%20ORDIN%c0RIA%20DEL%20PLE%20DE%201-09-2011.doc"
 pagines: 1
 paraules: 3536

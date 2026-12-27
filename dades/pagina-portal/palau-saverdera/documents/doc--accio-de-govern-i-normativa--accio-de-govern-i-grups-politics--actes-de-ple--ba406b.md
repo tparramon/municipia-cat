@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17120"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712080001/2021/b90b2a7d-075d-4765-9069-dd493c989504/ACTA%20PLE%2029-10-2021.pdf"
-data: "2021"
+data: "2021-10-29"
 pdf: "https://media.seu-e.cat/acteca/1712080001/2021/b90b2a7d-075d-4765-9069-dd493c989504/ACTA%20PLE%2029-10-2021.pdf"
 pagines: 10
 paraules: 4454

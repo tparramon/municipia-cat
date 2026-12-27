@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08095"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809580001/2019/e4a6e4ab-aa15-489e-96d1-9b9f1572a0d6/PLE%20SESSI%d3%20EXTRAORDINARIA%2017072019.pdf"
-data: "2019"
+data: "2019-07-17"
 pdf: "https://media.seu-e.cat/acteca/809580001/2019/e4a6e4ab-aa15-489e-96d1-9b9f1572a0d6/PLE%20SESSI%d3%20EXTRAORDINARIA%2017072019.pdf"
 pagines: 7
 paraules: 441

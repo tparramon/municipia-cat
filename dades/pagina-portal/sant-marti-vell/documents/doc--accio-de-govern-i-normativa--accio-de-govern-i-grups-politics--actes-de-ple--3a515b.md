@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2015/e003545b-af09-4267-8586-9bbebc23e136/9.-%20Acta%20Ple%2012-11-15.pdf"
-data: "2012-11-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2015/e003545b-af09-4267-8586-9bbebc23e136/9.-%20Acta%20Ple%2012-11-15.pdf"
 pagines: 9
 paraules: 3528

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 54/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+54+ANTONI+HERNANDEZ+10062025.pdf/9fbe7bbb-c083-4902-a5a1-567af6b4d134"
-data: "2025"
+data: "2025-06-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+54+ANTONI+HERNANDEZ+10062025.pdf/9fbe7bbb-c083-4902-a5a1-567af6b4d134"
 pagines: 2
 paraules: 368

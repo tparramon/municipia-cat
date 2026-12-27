@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1700310007/2026/14e41d76-f12f-45de-9e1f-66a84fb007f6/ACTA%20PLE%2003-11-2026%20EXTRA%20URGENT.pdf"
-data: "2026"
+data: "2026-11-03"
 pdf: "https://media.seu-e.cat/acteca/1700310007/2026/14e41d76-f12f-45de-9e1f-66a84fb007f6/ACTA%20PLE%2003-11-2026%20EXTRA%20URGENT.pdf"
 pagines: 16
 paraules: 4734

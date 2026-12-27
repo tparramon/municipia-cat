@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2020/3ad1521d-be09-4b4a-b349-587e944a682f/ACTA_PLE%20ORDINARI%2004_2020%2025092020.pdf"
-data: "2020"
+data: "2020-09-25"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2020/3ad1521d-be09-4b4a-b349-587e944a682f/ACTA_PLE%20ORDINARI%2004_2020%2025092020.pdf"
 pagines: 20
 paraules: 1223

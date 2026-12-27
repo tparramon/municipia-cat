@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple de data 28 de juny de 2021"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2021/P-28062021.pdf"
-data: "2021"
+data: "2021-06-28"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2021/P-28062021.pdf"
 pagines: 39
 paraules: 16437

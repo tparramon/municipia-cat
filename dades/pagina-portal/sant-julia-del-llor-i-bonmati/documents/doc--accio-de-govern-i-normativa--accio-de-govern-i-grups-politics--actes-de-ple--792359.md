@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790320002/2019/57be44c6-fa83-4316-85a1-d2fb194b99a4/ACTA%20JGL%20EXTRAORD%20.%2012-19%2012062019%20ok.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/1790320002/2019/57be44c6-fa83-4316-85a1-d2fb194b99a4/ACTA%20JGL%20EXTRAORD%20.%2012-19%2012062019%20ok.pdf"
 pagines: 29
 paraules: 11279

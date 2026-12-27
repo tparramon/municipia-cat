@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2017/f8c313f3-2fe4-49f4-8a3a-db19d374bc3c/ACTA%20DE%20LA%20SESSI%d3%20EXTRAOR.%20%206-07-2017.pdf"
-data: "2017"
+data: "2017-07-06"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2017/f8c313f3-2fe4-49f4-8a3a-db19d374bc3c/ACTA%20DE%20LA%20SESSI%d3%20EXTRAOR.%20%206-07-2017.pdf"
 pagines: 3
 paraules: 504

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824760009/2011/46b7671a-6172-4e52-8a12-bc508523732b/Acta%20ple%20extraordinari%2013-10-08.pdf"
-data: "2013-10-08"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/824760009/2011/46b7671a-6172-4e52-8a12-bc508523732b/Acta%20ple%20extraordinari%2013-10-08.pdf"
 pagines: 5
 paraules: 2319

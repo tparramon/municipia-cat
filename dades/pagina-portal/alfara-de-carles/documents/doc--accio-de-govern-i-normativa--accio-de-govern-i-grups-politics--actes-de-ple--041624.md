@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2010/f11e170f-a4e4-4d96-84bb-6e6504724b81/acta%2020-9-2010.pdf"
-data: "2010"
+data: "2010-09-20"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2010/f11e170f-a4e4-4d96-84bb-6e6504724b81/acta%2020-9-2010.pdf"
 pagines: 11
 paraules: 3831

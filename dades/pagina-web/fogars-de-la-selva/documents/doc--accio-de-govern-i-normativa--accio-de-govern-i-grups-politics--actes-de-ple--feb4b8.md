@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta Ple Extraordinari dia 3 de juliol de 2023"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2023/PE-03072023.pdf"
-data: "2023"
+data: "2023-07-03"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2023/PE-03072023.pdf"
 pagines: 17
 paraules: 6385

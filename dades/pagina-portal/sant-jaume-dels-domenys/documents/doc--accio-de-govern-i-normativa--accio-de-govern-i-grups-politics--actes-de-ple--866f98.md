@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2026/76314967-74af-44fb-b7f2-2064fc6fb77b/ACTA%20JGL%2026-01-2026.pdf"
-data: "2026"
+data: "2026-01-26"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2026/76314967-74af-44fb-b7f2-2064fc6fb77b/ACTA%20JGL%2026-01-2026.pdf"
 pagines: 18
 paraules: 8388

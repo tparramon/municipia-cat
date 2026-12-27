@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2015/6fc6c573-e06a-4349-847d-2865ed70b602/acta%20sessi%f3%20extraordin%e0ria%20%20Ple%20del%208-4-2015.pdf"
-data: "2015"
+data: "2015-04-08"
 pdf: "https://media.seu-e.cat/acteca/822330008/2015/6fc6c573-e06a-4349-847d-2865ed70b602/acta%20sessi%f3%20extraordin%e0ria%20%20Ple%20del%208-4-2015.pdf"
 pagines: 6
 paraules: 2328

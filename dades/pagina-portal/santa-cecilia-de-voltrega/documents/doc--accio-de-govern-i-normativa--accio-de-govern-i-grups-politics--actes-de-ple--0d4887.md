@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824390004/2026/be0cdfe8-0724-4335-989e-15e595a65fae/PLE%2027-01-26.pdf"
-data: "2027-01-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/824390004/2026/be0cdfe8-0724-4335-989e-15e595a65fae/PLE%2027-01-26.pdf"
 pagines: 7
 paraules: 3490

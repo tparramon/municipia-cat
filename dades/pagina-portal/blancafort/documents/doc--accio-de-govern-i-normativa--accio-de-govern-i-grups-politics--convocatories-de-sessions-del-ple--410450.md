@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43029"
 titol: "2025-05_Convocatòria_ple_ordinari_1-07-2025"
 url: "https://seu-e.cat/documents/645865/19961118/2025-05_Convocat%C3%B2ria_ple_ordinari_1-07-2025/da2314b7-2180-4595-8ea4-a16727686fbf"
-data: "2025"
+data: "2025-07-01"
 pdf: "https://seu-e.cat/documents/645865/19961118/2025-05_Convocat%C3%B2ria_ple_ordinari_1-07-2025/da2314b7-2180-4595-8ea4-a16727686fbf"
 pagines: 2
 paraules: 473

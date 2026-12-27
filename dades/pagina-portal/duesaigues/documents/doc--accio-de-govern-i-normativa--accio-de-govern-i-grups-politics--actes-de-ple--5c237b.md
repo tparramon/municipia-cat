@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43053"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305370005/2011/96645bef-c2e4-48be-81b0-7a481853f80e/ACTAS%2012-05-11%20%2008-06-11%20%2011-06-11.pdf"
-data: "2012-05-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4305370005/2011/96645bef-c2e4-48be-81b0-7a481853f80e/ACTAS%2012-05-11%20%2008-06-11%20%2011-06-11.pdf"
 pagines: 7
 paraules: 2156

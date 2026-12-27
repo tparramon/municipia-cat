@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2023/d264bdbe-9d16-4413-ac35-4116760a1e05/ACTA_PLE%20ORDINARI%2014_2023%2028122023.pdf"
-data: "2023"
+data: "2023-12-28"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2023/d264bdbe-9d16-4413-ac35-4116760a1e05/ACTA_PLE%20ORDINARI%2014_2023%2028122023.pdf"
 pagines: 33
 paraules: 17978

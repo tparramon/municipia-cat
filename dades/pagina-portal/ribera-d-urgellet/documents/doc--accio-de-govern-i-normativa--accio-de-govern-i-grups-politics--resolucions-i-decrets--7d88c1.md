@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 84/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+84+TARGETA+APARCAMENT+ROSA+PORTA+16052024.pdf/70b93d2d-1147-4923-81f6-3e7642710fb4"
-data: "2024"
+data: "2024-05-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+84+TARGETA+APARCAMENT+ROSA+PORTA+16052024.pdf/70b93d2d-1147-4923-81f6-3e7642710fb4"
 pagines: 1
 paraules: 184

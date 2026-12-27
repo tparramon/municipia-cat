@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701820002/2021/ed40825e-0715-4c74-aba7-7281621b23b6/ACTA%20PLE%20ORDINARI%2026072021.pdf"
-data: "2021"
+data: "2021-07-26"
 pdf: "https://media.seu-e.cat/acteca/1701820002/2021/ed40825e-0715-4c74-aba7-7281621b23b6/ACTA%20PLE%20ORDINARI%2026072021.pdf"
 pagines: 16
 paraules: 3872

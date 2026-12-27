@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta de Ple de 9 de desembre de 2025"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2025/P-_09122025.pdf"
-data: "2025"
+data: "2025-12-09"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2025/P-_09122025.pdf"
 pagines: 13
 paraules: 4247

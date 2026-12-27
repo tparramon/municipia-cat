@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2010/8a61e9dd-b0eb-4222-979f-1b2b9998bfde/PLE%20ORDINARI%2008-09-2010.pdf"
-data: "2010"
+data: "2010-09-08"
 pdf: "https://media.seu-e.cat/acteca/816400000/2010/8a61e9dd-b0eb-4222-979f-1b2b9998bfde/PLE%20ORDINARI%2008-09-2010.pdf"
 pagines: 15
 paraules: 5412

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "Acta del ple ordinari de 2 de juliol de 2026"
 url: "https://www.odena.cat/media/repository/actes_del_ple/plens_2026/ACTA_DEL_PLE_MUNICIPAL_2026-0006__Acta_aprovada_Ple_02-07-2026_.pdf"
-data: "2026"
+data: "2026-07-02"
 pdf: "https://www.odena.cat/media/repository/actes_del_ple/plens_2026/ACTA_DEL_PLE_MUNICIPAL_2026-0006__Acta_aprovada_Ple_02-07-2026_.pdf"
 pagines: 214
 paraules: 80606

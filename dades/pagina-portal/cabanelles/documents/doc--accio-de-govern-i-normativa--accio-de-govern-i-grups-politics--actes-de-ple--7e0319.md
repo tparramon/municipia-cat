@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2020/5d3ec988-a8fb-49ba-93dc-7468547b76fb/ACTA_PLE%203.2020%2024072020%20EXTRAORDINARI%2023092020.pdf"
-data: "2020"
+data: "2020-07-24"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2020/5d3ec988-a8fb-49ba-93dc-7468547b76fb/ACTA_PLE%203.2020%2024072020%20EXTRAORDINARI%2023092020.pdf"
 pagines: 12
 paraules: 4779

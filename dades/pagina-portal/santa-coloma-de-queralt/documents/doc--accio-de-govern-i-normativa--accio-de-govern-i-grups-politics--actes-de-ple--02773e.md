@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313970005/2010/51263c9d-f557-4ac7-8b9b-872382e1f666/PLE21%2028-10-2010.pdf"
-data: "2010"
+data: "2010-10-28"
 pdf: "https://media.seu-e.cat/acteca/4313970005/2010/51263c9d-f557-4ac7-8b9b-872382e1f666/PLE21%2028-10-2010.pdf"
 pagines: 24
 paraules: 9742

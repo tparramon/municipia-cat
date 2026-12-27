@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2021/751a7770-a87e-4ae9-bfa6-ca4754661875/Acta%20Ple%20ordinari%2027-09-2021.pdf"
-data: "2021"
+data: "2021-09-27"
 pdf: "https://media.seu-e.cat/acteca/810690004/2021/751a7770-a87e-4ae9-bfa6-ca4754661875/Acta%20Ple%20ordinari%2027-09-2021.pdf"
 pagines: 11
 paraules: 4553

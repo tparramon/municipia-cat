@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Decret d'avançament del Ple del mes de maig"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_03/DEC_ALC_2022_65_AVANcAMENT_PLE_MAIG_21042022.pdf"
-data: "2022"
+data: "2022-04-21"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_03/DEC_ALC_2022_65_AVANcAMENT_PLE_MAIG_21042022.pdf"
 pagines: 1
 paraules: 231

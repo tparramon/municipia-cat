@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17209"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720950006/2015/80f06911-bc32-4b71-a387-b6162050da7b/PE%2026-06-15%20Const.AJ.doc"
-data: "2026-06-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1720950006/2015/80f06911-bc32-4b71-a387-b6162050da7b/PE%2026-06-15%20Const.AJ.doc"
 pagines: 1
 paraules: 1300

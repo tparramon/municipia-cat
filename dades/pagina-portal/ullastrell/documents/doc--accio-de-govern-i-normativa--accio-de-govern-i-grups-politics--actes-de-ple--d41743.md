@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2011/7fb992d4-aaaf-4ae5-a4df-9cea61ed9c70/1.b.%20ACTA%20PLE%20EXTRAORDINARI%2021-12-11.pdf"
-data: "2021-12-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/829000000/2011/7fb992d4-aaaf-4ae5-a4df-9cea61ed9c70/1.b.%20ACTA%20PLE%20EXTRAORDINARI%2021-12-11.pdf"
 pagines: 11
 paraules: 4836

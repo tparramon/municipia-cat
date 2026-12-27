@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2019/afc23b55-bc5b-450b-80e7-2a8fca0b92d5/01%2008%20002%20047%202019%20ACTA%20SESSIO%20EXTRAORDINARIA%20ORGA%20I%20FUNCIONAMENT%2008072019.%20SIGNAT.pdf"
-data: "2019"
+data: "2019-07-08"
 pdf: "https://media.seu-e.cat/acteca/822860009/2019/afc23b55-bc5b-450b-80e7-2a8fca0b92d5/01%2008%20002%20047%202019%20ACTA%20SESSIO%20EXTRAORDINARIA%20ORGA%20I%20FUNCIONAMENT%2008072019.%20SIGNAT.pdf"
 pagines: 13
 paraules: 5079

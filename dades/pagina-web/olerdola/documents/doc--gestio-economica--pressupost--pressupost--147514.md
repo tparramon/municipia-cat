@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Estat execució primer trimestre 2015"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/lexecucio-dels-pressupostos-municipals/execucio-dels-pressupostos-municipals-any-2015/execuci31032015.pdf/view"
-data: "2015"
+data: "2015-03-31"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/lexecucio-dels-pressupostos-municipals/execucio-dels-pressupostos-municipals-any-2015/execuci31032015.pdf/view"
 pagines: 5
 paraules: 643

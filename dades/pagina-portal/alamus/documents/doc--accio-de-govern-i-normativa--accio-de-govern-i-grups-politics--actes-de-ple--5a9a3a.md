@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500450006/2021/a0012dd0-ca99-42fb-9e64-d41516447787/10.2021%20Ple%2016-12-21%20AUT.pdf"
-data: "2016-12-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/2500450006/2021/a0012dd0-ca99-42fb-9e64-d41516447787/10.2021%20Ple%2016-12-21%20AUT.pdf"
 pagines: 21
 paraules: 7553

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2014/ce6b7cc0-378b-4cf8-9dd5-5fbaafdcaff7/1-%20ACTA%20PLE%20extraordinari%20%20del%2024-01-2014.pdf"
-data: "2014"
+data: "2014-01-24"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2014/ce6b7cc0-378b-4cf8-9dd5-5fbaafdcaff7/1-%20ACTA%20PLE%20extraordinari%20%20del%2024-01-2014.pdf"
 pagines: 10
 paraules: 3284

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43138"
 titol: "[28.10.2024] Acta Ple Extraordinària - Ajuntament de Santa Bàrbara"
 url: "https://media.seu-e.cat/acteca/4313840003/2024/4a87de6e-f590-4926-8b3d-0d903bf5d310/2024-10-28%20PLE%20EXTRAORDINARI_compressed.pdf"
-data: "2024"
+data: "2024-10-28"
 pdf: "https://media.seu-e.cat/acteca/4313840003/2024/4a87de6e-f590-4926-8b3d-0d903bf5d310/2024-10-28%20PLE%20EXTRAORDINARI_compressed.pdf"
 pagines: 35
 paraules: 18231

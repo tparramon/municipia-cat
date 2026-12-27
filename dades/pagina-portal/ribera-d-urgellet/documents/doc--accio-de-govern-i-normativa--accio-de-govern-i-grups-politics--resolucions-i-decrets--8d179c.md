@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 41/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+41+BAIXA+COMPTADOR+ROSARIO+CERD%C3%80+05032024.pdf/e440d6b9-dda0-4bef-a4d5-1e165c4dfebb"
-data: "2024"
+data: "2024-03-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+41+BAIXA+COMPTADOR+ROSARIO+CERD%C3%80+05032024.pdf/e440d6b9-dda0-4bef-a4d5-1e165c4dfebb"
 pagines: 2
 paraules: 354

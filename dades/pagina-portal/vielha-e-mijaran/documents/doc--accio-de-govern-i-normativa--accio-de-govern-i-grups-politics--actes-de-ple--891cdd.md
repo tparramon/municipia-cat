@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25243"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524300000/2022/08598545-0ba9-4258-9033-0b246aa9c3f3/ACTA%20DEL%20PLE%202022-0009%20[Acta%20ses.extraordinaria%2029-12-2022].pdf"
-data: "2022"
+data: "2022-12-29"
 pdf: "https://media.seu-e.cat/acteca/2524300000/2022/08598545-0ba9-4258-9033-0b246aa9c3f3/ACTA%20DEL%20PLE%202022-0009%20[Acta%20ses.extraordinaria%2029-12-2022].pdf"
 pagines: 10
 paraules: 3308

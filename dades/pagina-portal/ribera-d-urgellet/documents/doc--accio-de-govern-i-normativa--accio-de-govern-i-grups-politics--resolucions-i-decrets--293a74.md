@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 162/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+162+APROVA+DEF+LLISTA+ADMESOS+I+EXCLOSOS+03122026.pdf/cf9bd6c2-445d-46fc-87ae-caecfc442dce"
-data: "2026"
+data: "2026-12-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+162+APROVA+DEF+LLISTA+ADMESOS+I+EXCLOSOS+03122026.pdf/cf9bd6c2-445d-46fc-87ae-caecfc442dce"
 pagines: 4
 paraules: 929

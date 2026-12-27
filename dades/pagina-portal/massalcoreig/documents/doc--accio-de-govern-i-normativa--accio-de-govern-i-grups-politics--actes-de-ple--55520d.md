@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2021/f68f4512-3202-4c8c-8a39-3eccb062e4da/4-21%20ACTA%20SESSI%d3%20PLE%20DEL%2013-10-2021.pdf"
-data: "2021"
+data: "2021-10-13"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2021/f68f4512-3202-4c8c-8a39-3eccb062e4da/4-21%20ACTA%20SESSI%d3%20PLE%20DEL%2013-10-2021.pdf"
 pagines: 23
 paraules: 9965

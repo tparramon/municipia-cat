@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811150006/2011/c379f9ae-6d9b-4d20-ad53-c9f01a8cd56c/12-Acta%20Ple%20ORD%2024-11-2011-APROVADA.doc"
-data: "2011"
+data: "2011-11-24"
 pdf: "https://media.seu-e.cat/acteca/811150006/2011/c379f9ae-6d9b-4d20-ad53-c9f01a8cd56c/12-Acta%20Ple%20ORD%2024-11-2011-APROVADA.doc"
 pagines: 1
 paraules: 2686

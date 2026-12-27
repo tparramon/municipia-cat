@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43060"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306070005/2020/d9206051-1611-4418-be48-65990bbff3e6/Acta%20Ple%2029-06-2020.pdf"
-data: "2020"
+data: "2020-06-29"
 pdf: "https://media.seu-e.cat/acteca/4306070005/2020/d9206051-1611-4418-be48-65990bbff3e6/Acta%20Ple%2029-06-2020.pdf"
 pagines: 40
 paraules: 15697

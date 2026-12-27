@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2021/2fc0ea32-cf25-4a3e-96a1-8cff21b7bf9d/4.-%20ACTA%20PLE%20EXTRAORDINARI%2015042021.pdf"
-data: "2021"
+data: "2021-04-15"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2021/2fc0ea32-cf25-4a3e-96a1-8cff21b7bf9d/4.-%20ACTA%20PLE%20EXTRAORDINARI%2015042021.pdf"
 pagines: 4
 paraules: 1761

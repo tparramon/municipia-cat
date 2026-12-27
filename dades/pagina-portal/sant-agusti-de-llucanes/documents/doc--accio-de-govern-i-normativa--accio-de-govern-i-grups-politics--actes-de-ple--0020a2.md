@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08195"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819570005/2023/9807c5fd-dec2-4021-8f12-24aee75b262f/ACTA_PLE_02-2023_15-03-2023_firmada.pdf"
-data: "2023"
+data: "2023-03-15"
 pdf: "https://media.seu-e.cat/acteca/819570005/2023/9807c5fd-dec2-4021-8f12-24aee75b262f/ACTA_PLE_02-2023_15-03-2023_firmada.pdf"
 pagines: 2
 paraules: 918

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701230008/2025/09e7d426-1b37-4bba-8f4d-36d281e628d3/2.-%20ACTA%2005-03-2025.pdf"
-data: "2025"
+data: "2025-03-05"
 pdf: "https://media.seu-e.cat/acteca/1701230008/2025/09e7d426-1b37-4bba-8f4d-36d281e628d3/2.-%20ACTA%2005-03-2025.pdf"
 pagines: 22
 paraules: 10235

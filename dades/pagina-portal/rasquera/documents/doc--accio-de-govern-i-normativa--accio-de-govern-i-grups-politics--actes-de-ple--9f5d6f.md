@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43121"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312120002/2013/b05f7d61-c146-48b6-a6a8-6092aaa1aae2/SESSI%d3%20EXTRAORDIN%c0RIA%2021062013.pdf"
-data: "2013"
+data: "2013-06-21"
 pdf: "https://media.seu-e.cat/acteca/4312120002/2013/b05f7d61-c146-48b6-a6a8-6092aaa1aae2/SESSI%d3%20EXTRAORDIN%c0RIA%2021062013.pdf"
 pagines: 3
 paraules: 971

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2014/8f32f18a-8e28-440d-aea5-182e70d5ea7f/Acta%20definitiva%20del%20Ple%20del%2030-07-2014.doc"
-data: "2014"
+data: "2014-07-30"
 pdf: "https://media.seu-e.cat/acteca/822330008/2014/8f32f18a-8e28-440d-aea5-182e70d5ea7f/Acta%20definitiva%20del%20Ple%20del%2030-07-2014.doc"
 pagines: 1
 paraules: 3826

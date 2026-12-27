@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08174"
 titol: "Acta 04-18 de 6 d'agost de 2018"
 url: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2018/1-aple-04-18-06082018-.pdf"
-data: "2018"
+data: "2018-08-06"
 pdf: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2018/1-aple-04-18-06082018-.pdf"
 pagines: 5
 paraules: 2092

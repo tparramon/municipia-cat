@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2023/0f212049-c640-45e1-b899-46c2aec040a3/Ple%20extraord.%2003-04-23%20signat.pdf"
-data: "2003-04-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2023/0f212049-c640-45e1-b899-46c2aec040a3/Ple%20extraord.%2003-04-23%20signat.pdf"
 pagines: 9
 paraules: 3546

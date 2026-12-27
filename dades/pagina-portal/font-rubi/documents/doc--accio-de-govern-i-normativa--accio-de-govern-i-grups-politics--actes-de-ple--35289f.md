@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808500000/2010/c2ae5b92-1e54-4b3d-ad3a-cf12bd908f84/ACTA%2026-10-2010.pdf"
-data: "2010"
+data: "2010-10-26"
 pdf: "https://media.seu-e.cat/acteca/808500000/2010/c2ae5b92-1e54-4b3d-ad3a-cf12bd908f84/ACTA%2026-10-2010.pdf"
 pagines: 27
 paraules: 9833

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507720002/2011/5efdc2d4-cb1a-4c61-8b25-8a31bb8132b6/ACTA%20SESSIO%2013-5-2011.DOC"
-data: "2011"
+data: "2011-05-13"
 pdf: "https://media.seu-e.cat/acteca/2507720002/2011/5efdc2d4-cb1a-4c61-8b25-8a31bb8132b6/ACTA%20SESSIO%2013-5-2011.DOC"
 pagines: 1
 paraules: 3116

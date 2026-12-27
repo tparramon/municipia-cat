@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "Convocatòria del ple del 9 de gener de 2018"
 url: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2018/2018-01-09_convocatoria.pdf"
-data: "2018"
+data: "2018-01-09"
 pdf: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2018/2018-01-09_convocatoria.pdf"
 pagines: 1
 paraules: 213

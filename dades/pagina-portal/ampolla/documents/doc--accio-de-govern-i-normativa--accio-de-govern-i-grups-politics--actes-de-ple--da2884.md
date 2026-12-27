@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43906"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390600000/2026/aa768752-d6f1-4ac9-ad7e-7ba100944805/02_2026-03-12.pdf"
-data: "2026"
+data: "2026-03-12"
 pdf: "https://media.seu-e.cat/acteca/4390600000/2026/aa768752-d6f1-4ac9-ad7e-7ba100944805/02_2026-03-12.pdf"
 pagines: 78
 paraules: 32447

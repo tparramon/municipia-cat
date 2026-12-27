@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 38/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+38+APROVA+MEMORIA+VALORADA+29022024.pdf/9822b155-e170-49f2-8a81-d6629154829c"
-data: "2024"
+data: "2024-02-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+38+APROVA+MEMORIA+VALORADA+29022024.pdf/9822b155-e170-49f2-8a81-d6629154829c"
 pagines: 1
 paraules: 152

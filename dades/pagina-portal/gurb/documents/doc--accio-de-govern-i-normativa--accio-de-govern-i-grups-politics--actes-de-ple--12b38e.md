@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2026/47cee9d3-1319-4816-9911-762f4a1c6d32/ACTA%20PLE%20JUNY%20signada%2008062026.pdf"
-data: "2026"
+data: "2026-06-08"
 pdf: "https://media.seu-e.cat/acteca/810000000/2026/47cee9d3-1319-4816-9911-762f4a1c6d32/ACTA%20PLE%20JUNY%20signada%2008062026.pdf"
 pagines: 43
 paraules: 30093

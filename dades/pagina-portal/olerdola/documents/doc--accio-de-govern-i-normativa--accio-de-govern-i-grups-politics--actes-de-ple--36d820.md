@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2025/168dd7eb-657c-4a19-998f-a3522ac06beb/ACTA%20ANONI%20PLE%20EXTRA%2001072025.pdf"
-data: "2025"
+data: "2025-07-01"
 pdf: "https://media.seu-e.cat/acteca/814580001/2025/168dd7eb-657c-4a19-998f-a3522ac06beb/ACTA%20ANONI%20PLE%20EXTRA%2001072025.pdf"
 pagines: 28
 paraules: 13392

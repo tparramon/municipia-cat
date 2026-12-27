@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43059"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305930008/2013/fb18cd7d-11ec-4523-987f-2a0262ee9802/Ple%20ordinari%209-2013,%2018-10-2013.pdf"
-data: "2013"
+data: "2013-10-18"
 pdf: "https://media.seu-e.cat/acteca/4305930008/2013/fb18cd7d-11ec-4523-987f-2a0262ee9802/Ple%20ordinari%209-2013,%2018-10-2013.pdf"
 pagines: 8
 paraules: 3381

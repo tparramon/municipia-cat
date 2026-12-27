@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2015/fd7ec889-d10e-4bb0-9213-7be878d75f7a/016-2015%20ACTA%20EXTRA%2023-11-2015.pdf"
-data: "2015"
+data: "2015-11-23"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2015/fd7ec889-d10e-4bb0-9213-7be878d75f7a/016-2015%20ACTA%20EXTRA%2023-11-2015.pdf"
 pagines: 5
 paraules: 1808

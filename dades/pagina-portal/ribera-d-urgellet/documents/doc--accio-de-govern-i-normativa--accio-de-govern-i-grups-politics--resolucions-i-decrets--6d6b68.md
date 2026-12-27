@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 47/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+47+ADHESIO+ACORD+MARC+14032024.pdf/9d166c6b-0a2b-40d6-8fca-6a837856ebd3"
-data: "2024"
+data: "2024-03-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+47+ADHESIO+ACORD+MARC+14032024.pdf/9d166c6b-0a2b-40d6-8fca-6a837856ebd3"
 pagines: 3
 paraules: 1125

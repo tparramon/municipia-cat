@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703910007/2019/40e91e4f-456d-4dc4-958f-c7d2fecbcfa3/Acta%20Ple%2001-04-2019%20E.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/1703910007/2019/40e91e4f-456d-4dc4-958f-c7d2fecbcfa3/Acta%20Ple%2001-04-2019%20E.pdf"
 pagines: 6
 paraules: 852

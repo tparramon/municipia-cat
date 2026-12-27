@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 150/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+150+ALBERT+CASTELLARNAU+14122021.pdf/eb33eb1c-23e1-4a25-8c97-78f4d988d9ba"
-data: "2021"
+data: "2021-12-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+150+ALBERT+CASTELLARNAU+14122021.pdf/eb33eb1c-23e1-4a25-8c97-78f4d988d9ba"
 pagines: 2
 paraules: 577

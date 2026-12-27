@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43107"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310740003/2024/26546878-f370-45ca-874f-d754e41427e5/Acta%206%20PO%2005-06-2024.pdf"
-data: "2024"
+data: "2024-06-05"
 pdf: "https://media.seu-e.cat/acteca/4310740003/2024/26546878-f370-45ca-874f-d754e41427e5/Acta%206%20PO%2005-06-2024.pdf"
 pagines: 226
 paraules: 67055

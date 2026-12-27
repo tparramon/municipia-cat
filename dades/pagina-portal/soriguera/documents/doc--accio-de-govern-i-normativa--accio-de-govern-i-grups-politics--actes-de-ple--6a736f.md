@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2520810007/2010/718e2cc9-0813-4238-bdb2-96ab547f08e0/Acta%2006-10,%2021-10-10.doc"
-data: "2021-10-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/2520810007/2010/718e2cc9-0813-4238-bdb2-96ab547f08e0/Acta%2006-10,%2021-10-10.doc"
 pagines: 1
 paraules: 552

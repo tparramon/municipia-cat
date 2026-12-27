@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2018/228d84c3-964c-4ec8-85d7-0738b15cc7e7/PLE%20ORD%2008%2027062018.pdf"
-data: "2018"
+data: "2018-06-27"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2018/228d84c3-964c-4ec8-85d7-0738b15cc7e7/PLE%20ORD%2008%2027062018.pdf"
 pagines: 5
 paraules: 322

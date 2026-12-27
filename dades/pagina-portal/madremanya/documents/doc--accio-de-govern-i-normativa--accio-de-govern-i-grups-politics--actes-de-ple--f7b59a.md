@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17097"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709790004/2013/edf844bf-a802-402a-9130-54c541bca665/Ple%202013-04-25.pdf"
-data: "2013"
+data: "2013-04-25"
 pdf: "https://media.seu-e.cat/acteca/1709790004/2013/edf844bf-a802-402a-9130-54c541bca665/Ple%202013-04-25.pdf"
 pagines: 6
 paraules: 2683

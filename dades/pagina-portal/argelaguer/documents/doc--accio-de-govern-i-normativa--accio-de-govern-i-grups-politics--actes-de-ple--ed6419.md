@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2022/7978c8c7-7d54-410f-942f-397bb0ce4940/ACTA%20PLE%203_26042022.pdf"
-data: "2022"
+data: "2022-04-26"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2022/7978c8c7-7d54-410f-942f-397bb0ce4940/ACTA%20PLE%203_26042022.pdf"
 pagines: 50
 paraules: 20775

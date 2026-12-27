@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2026/df362d7c-65dd-4600-a3b8-6e29a2b27147/Acta_Sessio_4_ple_ordinari_24-04-2026.pdf"
-data: "2026"
+data: "2026-04-24"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2026/df362d7c-65dd-4600-a3b8-6e29a2b27147/Acta_Sessio_4_ple_ordinari_24-04-2026.pdf"
 pagines: 40
 paraules: 13978

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08062"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806200000/2018/59dd908e-1051-415e-9251-cbaa32ed4d58/ACTA%20DEL%20PLE%202018-0004%20[ACTA%20PLE%20ORD%2006-03-18].pdf"
-data: "2006-03-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/806200000/2018/59dd908e-1051-415e-9251-cbaa32ed4d58/ACTA%20DEL%20PLE%202018-0004%20[ACTA%20PLE%20ORD%2006-03-18].pdf"
 pagines: 8
 paraules: 2019

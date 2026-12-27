@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513510007/2023/52415272-3d81-43a5-a7f0-d4800f3b71c8/20230615_Acta_Acta%20ple_ACTA%20PLE%20EXTR.%201-06-2023.pdf"
-data: "2023"
+data: "2023-06-01"
 pdf: "https://media.seu-e.cat/acteca/2513510007/2023/52415272-3d81-43a5-a7f0-d4800f3b71c8/20230615_Acta_Acta%20ple_ACTA%20PLE%20EXTR.%201-06-2023.pdf"
 pagines: 9
 paraules: 4193

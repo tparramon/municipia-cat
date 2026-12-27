@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2022/893a8633-92c6-4b9a-8adb-081348de1230/ACTA%20PLE%2006%2003-08-2022_agost_ordinaria.pdf"
-data: "2022"
+data: "2022-08-03"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2022/893a8633-92c6-4b9a-8adb-081348de1230/ACTA%20PLE%2006%2003-08-2022_agost_ordinaria.pdf"
 pagines: 32
 paraules: 15308

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2017/14a10b9b-89c6-4bc3-9ca5-af0e8cc1d1b0/Acta%201%20Ple%2009-03-2017.pdf"
-data: "2017"
+data: "2017-03-09"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2017/14a10b9b-89c6-4bc3-9ca5-af0e8cc1d1b0/Acta%201%20Ple%2009-03-2017.pdf"
 pagines: 12
 paraules: 6134

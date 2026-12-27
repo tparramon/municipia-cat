@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2022/93be172c-90b5-4d35-a78f-e8df4d63ec0d/4-%20Acta%20Ple%2029-07-2022.pdf"
-data: "2022"
+data: "2022-07-29"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2022/93be172c-90b5-4d35-a78f-e8df4d63ec0d/4-%20Acta%20Ple%2029-07-2022.pdf"
 pagines: 9
 paraules: 3197

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08290"
 titol: "Bases cessió instal·lacions solars fotovoltaiques municipals"
 url: "https://www.ullastrell.cat/media/repository/documents_oficials/ordenances_reguladores/20240802_Uns_altres_Exp_536-2024_Publicacio_BOP_Bcn_02-08-2024.pdf"
-data: "2024"
+data: "2024-08-02"
 pdf: "https://www.ullastrell.cat/media/repository/documents_oficials/ordenances_reguladores/20240802_Uns_altres_Exp_536-2024_Publicacio_BOP_Bcn_02-08-2024.pdf"
 pagines: 26
 paraules: 7182

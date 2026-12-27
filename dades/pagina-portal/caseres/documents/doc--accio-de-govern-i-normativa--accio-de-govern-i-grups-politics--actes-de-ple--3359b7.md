@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304190004/2010/e9b02aa9-6d3c-47a9-adb1-1ef047e23258/Acta%20Ple%2029-09-2009.pdf"
-data: "2010"
+data: "2009-09-29"
 pdf: "https://media.seu-e.cat/acteca/4304190004/2010/e9b02aa9-6d3c-47a9-adb1-1ef047e23258/Acta%20Ple%2029-09-2009.pdf"
 pagines: 6
 paraules: 2675

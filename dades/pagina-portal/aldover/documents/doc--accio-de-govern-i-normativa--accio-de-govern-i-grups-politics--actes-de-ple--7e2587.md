@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43006"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300690004/2013/737e1d7b-ac0e-4306-9549-a680f8e05c14/ACTA%20CEC%202013-06-21.doc"
-data: "2013"
+data: "2013-06-21"
 pdf: "https://media.seu-e.cat/acteca/4300690004/2013/737e1d7b-ac0e-4306-9549-a680f8e05c14/ACTA%20CEC%202013-06-21.doc"
 pagines: 1
 paraules: 488

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "Acta Ple extraordinari del 8 d'abril de 2025"
 url: "https://www.sentiu.cat/ajuntament/actes-de-plens/3-acta-ple-extraordinari-08042025.pdf/view"
-data: "2025"
+data: "2025-04-08"
 pdf: "https://www.sentiu.cat/ajuntament/actes-de-plens/3-acta-ple-extraordinari-08042025.pdf/view"
 pagines: 7
 paraules: 872

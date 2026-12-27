@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08049"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804970005/2025/38d3330c-a134-4714-b159-0c418122c8b5/05%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2008-10-2025.pdf"
-data: "2025"
+data: "2025-10-08"
 pdf: "https://media.seu-e.cat/acteca/804970005/2025/38d3330c-a134-4714-b159-0c418122c8b5/05%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2008-10-2025.pdf"
 pagines: 26
 paraules: 8503

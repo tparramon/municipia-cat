@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714980001/2022/3d658818-6f79-445b-b407-4166882398ed/02-2022%20ACTA%20PLE%20EXTRAORDINARI%2024022022.pdf"
-data: "2022"
+data: "2022-02-24"
 pdf: "https://media.seu-e.cat/acteca/1714980001/2022/3d658818-6f79-445b-b407-4166882398ed/02-2022%20ACTA%20PLE%20EXTRAORDINARI%2024022022.pdf"
 pagines: 5
 paraules: 1668

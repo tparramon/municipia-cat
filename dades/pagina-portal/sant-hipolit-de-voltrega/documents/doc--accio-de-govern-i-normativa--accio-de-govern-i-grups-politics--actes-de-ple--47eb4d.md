@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821530008/2010/425e1124-6725-42cf-aa4f-b92e60eb329d/ACTA%20N%BA%207%20Ple%20EXTRAORDINARI%202-12-2010.doc"
-data: "2010"
+data: "2010-12-02"
 pdf: "https://media.seu-e.cat/acteca/821530008/2010/425e1124-6725-42cf-aa4f-b92e60eb329d/ACTA%20N%BA%207%20Ple%20EXTRAORDINARI%202-12-2010.doc"
 pagines: 1
 paraules: 4130

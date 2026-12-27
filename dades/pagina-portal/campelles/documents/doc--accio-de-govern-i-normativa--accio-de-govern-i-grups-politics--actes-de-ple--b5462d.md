@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703720002/2014/f6d425cf-e8c1-4943-8609-6ec47f0648f0/Ple%20ordinari%2022-08-2014.pdf"
-data: "2014"
+data: "2014-08-22"
 pdf: "https://media.seu-e.cat/acteca/1703720002/2014/f6d425cf-e8c1-4943-8609-6ec47f0648f0/Ple%20ordinari%2022-08-2014.pdf"
 pagines: 6
 paraules: 3082

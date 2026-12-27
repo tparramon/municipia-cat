@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinària del ple del dia 19 de novembre de 2025"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2025/06/ACTA_PLE_2025_6_ORDINARI_19112025.pdf"
-data: "2025"
+data: "2025-11-19"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2025/06/ACTA_PLE_2025_6_ORDINARI_19112025.pdf"
 pagines: 14
 paraules: 8013

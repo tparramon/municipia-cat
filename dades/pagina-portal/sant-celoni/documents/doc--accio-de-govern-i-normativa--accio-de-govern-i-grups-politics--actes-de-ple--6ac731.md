@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08202"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820210007/2025/5fb3d429-5e98-42e4-8d21-dbebbc0e25e0/Acta%20de%20JGL%20del%20%2019022025.pdf"
-data: "2025"
+data: "2025-02-19"
 pdf: "https://media.seu-e.cat/acteca/820210007/2025/5fb3d429-5e98-42e4-8d21-dbebbc0e25e0/Acta%20de%20JGL%20del%20%2019022025.pdf"
 pagines: 19
 paraules: 11007

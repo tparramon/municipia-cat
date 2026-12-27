@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311660009/2015/9fac2da3-0152-4828-a6e7-94a57ea6447b/ACTA%2010PE%2026-06-2015%20-%20Organitzaci%f3.pdf"
-data: "2015"
+data: "2015-06-26"
 pdf: "https://media.seu-e.cat/acteca/4311660009/2015/9fac2da3-0152-4828-a6e7-94a57ea6447b/ACTA%2010PE%2026-06-2015%20-%20Organitzaci%f3.pdf"
 pagines: 7
 paraules: 2908

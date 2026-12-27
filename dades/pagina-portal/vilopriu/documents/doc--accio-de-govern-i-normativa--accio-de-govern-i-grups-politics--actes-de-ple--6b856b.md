@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2022/0fb3d27b-86f4-4919-9b6c-233810f96a89/3%2009-05-2022.docx"
-data: "2022"
+data: "2022-05-09"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2022/0fb3d27b-86f4-4919-9b6c-233810f96a89/3%2009-05-2022.docx"
 pagines: 1
 paraules: 655

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702160009/2024/5ecfac7d-3f54-4e41-a10d-2e21b43166a3/ACTA%20ORDINARIA%207%202024%20DIA%2025072024.pdf"
-data: "2024"
+data: "2024-07-25"
 pdf: "https://media.seu-e.cat/acteca/1702160009/2024/5ecfac7d-3f54-4e41-a10d-2e21b43166a3/ACTA%20ORDINARIA%207%202024%20DIA%2025072024.pdf"
 pagines: 25
 paraules: 12749

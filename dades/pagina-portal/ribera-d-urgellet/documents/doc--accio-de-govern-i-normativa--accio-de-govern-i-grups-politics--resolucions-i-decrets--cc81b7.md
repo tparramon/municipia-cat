@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 23/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+23+BAIXES+PADRO+20022023.pdf/8fe619b6-50cf-42b1-a1fc-357720d0f290"
-data: "2023"
+data: "2023-02-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+23+BAIXES+PADRO+20022023.pdf/8fe619b6-50cf-42b1-a1fc-357720d0f290"
 pagines: 1
 paraules: 186

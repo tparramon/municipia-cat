@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2017/083dffdf-2b4f-4467-a2af-8231bd8be672/Acta%206%20Ple%2024-10-17%20extra%20urgent%20les%20Llosses.pdf"
-data: "2024-10-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2017/083dffdf-2b4f-4467-a2af-8231bd8be672/Acta%206%20Ple%2024-10-17%20extra%20urgent%20les%20Llosses.pdf"
 pagines: 3
 paraules: 1350

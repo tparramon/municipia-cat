@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827260009/2019/08c297ec-344d-4bdc-b836-32db11c5e10f/ACTA_PLE_190702-ACTA%20DEL%20PLE%20SESSIO%20EXTRORDINARIA_16092019.PDF"
-data: "2019"
+data: "2019-09-16"
 pdf: "https://media.seu-e.cat/acteca/827260009/2019/08c297ec-344d-4bdc-b836-32db11c5e10f/ACTA_PLE_190702-ACTA%20DEL%20PLE%20SESSIO%20EXTRORDINARIA_16092019.PDF"
 pagines: 14
 paraules: 4372

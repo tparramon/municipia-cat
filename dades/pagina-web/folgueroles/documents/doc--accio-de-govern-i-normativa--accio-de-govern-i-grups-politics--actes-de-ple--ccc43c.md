@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Ple Ordinari 29 d'octubre de 2024"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2024/convoc_ple_29102024.pdf"
-data: "2024"
+data: "2024-10-29"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2024/convoc_ple_29102024.pdf"
 pagines: 2
 paraules: 579

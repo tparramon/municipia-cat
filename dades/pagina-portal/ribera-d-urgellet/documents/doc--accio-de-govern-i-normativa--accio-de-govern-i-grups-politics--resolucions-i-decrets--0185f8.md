@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 59/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+59+PAGAMENTS+JUNY+20062025.pdf/b660f482-2ff6-4298-bbbd-0f457b2a0a2e"
-data: "2025"
+data: "2025-06-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+59+PAGAMENTS+JUNY+20062025.pdf/b660f482-2ff6-4298-bbbd-0f457b2a0a2e"
 pagines: 2
 paraules: 364

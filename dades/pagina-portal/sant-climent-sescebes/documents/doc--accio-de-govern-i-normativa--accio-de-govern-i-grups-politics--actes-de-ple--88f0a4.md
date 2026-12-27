@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715820002/2018/3c6ef519-1ddd-4a17-aa39-5347843fd564/ACTA%20PLE%20N%daM.%204%2006072018.pdf"
-data: "2018"
+data: "2018-07-06"
 pdf: "https://media.seu-e.cat/acteca/1715820002/2018/3c6ef519-1ddd-4a17-aa39-5347843fd564/ACTA%20PLE%20N%daM.%204%2006072018.pdf"
 pagines: 18
 paraules: 1129

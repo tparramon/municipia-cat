@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2022/123fa7a6-4b9e-4e60-84b4-778890661cf8/ACTA%20PLE%20EXTRA%2011022022.pdf"
-data: "2022"
+data: "2022-02-11"
 pdf: "https://media.seu-e.cat/acteca/823970005/2022/123fa7a6-4b9e-4e60-84b4-778890661cf8/ACTA%20PLE%20EXTRA%2011022022.pdf"
 pagines: 4
 paraules: 1894

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2020/7888b12c-f675-431a-ab0f-71f031fcd982/01.%20Ple%2023-01-2020%20.pdf"
-data: "2020"
+data: "2020-01-23"
 pdf: "https://media.seu-e.cat/acteca/800760009/2020/7888b12c-f675-431a-ab0f-71f031fcd982/01.%20Ple%2023-01-2020%20.pdf"
 pagines: 29
 paraules: 9850

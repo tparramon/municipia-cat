@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2012/360123a2-162c-4755-97e0-1c887a3701b0/acta%20extraordinaria%2018-10-2012.pdf"
-data: "2012"
+data: "2012-10-18"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2012/360123a2-162c-4755-97e0-1c887a3701b0/acta%20extraordinaria%2018-10-2012.pdf"
 pagines: 18
 paraules: 6552

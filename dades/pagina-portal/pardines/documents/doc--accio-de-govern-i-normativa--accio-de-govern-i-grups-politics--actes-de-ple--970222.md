@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712540003/2013/527ec999-9bc9-475b-af21-fca0a776679b/Acta%204_Ple_13-06-2013%20Aprovada-pdtsig.pdf"
-data: "2013"
+data: "2013-06-13"
 pdf: "https://media.seu-e.cat/acteca/1712540003/2013/527ec999-9bc9-475b-af21-fca0a776679b/Acta%204_Ple_13-06-2013%20Aprovada-pdtsig.pdf"
 pagines: 32
 paraules: 14183

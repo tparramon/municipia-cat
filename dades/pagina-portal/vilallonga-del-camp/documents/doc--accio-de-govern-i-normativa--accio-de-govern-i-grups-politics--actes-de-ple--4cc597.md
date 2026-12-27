@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2015/1f4aabdc-9802-41cd-8242-152caa2bc951/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%201-9-2015.docx"
-data: "2015"
+data: "2015-09-01"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2015/1f4aabdc-9802-41cd-8242-152caa2bc951/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%201-9-2015.docx"
 pagines: 1
 paraules: 507

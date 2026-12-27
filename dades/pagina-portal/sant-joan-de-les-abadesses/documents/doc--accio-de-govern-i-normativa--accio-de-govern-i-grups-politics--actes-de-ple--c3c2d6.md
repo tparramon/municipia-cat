@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2013/d6f72590-2af4-4936-be7c-c36be0d500e8/PLE%20DE%2026-07-2013.pdf"
-data: "2013"
+data: "2013-07-26"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2013/d6f72590-2af4-4936-be7c-c36be0d500e8/PLE%20DE%2026-07-2013.pdf"
 pagines: 21
 paraules: 10991

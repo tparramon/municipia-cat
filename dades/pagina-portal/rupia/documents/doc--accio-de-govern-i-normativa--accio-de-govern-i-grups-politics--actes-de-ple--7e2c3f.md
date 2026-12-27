@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2021/33553f49-87a8-434b-b275-b57cf40729e5/5%20Acta%20Ple%202021-10-15.pdf"
-data: "2021"
+data: "2021-10-15"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2021/33553f49-87a8-434b-b275-b57cf40729e5/5%20Acta%20Ple%202021-10-15.pdf"
 pagines: 6
 paraules: 1796

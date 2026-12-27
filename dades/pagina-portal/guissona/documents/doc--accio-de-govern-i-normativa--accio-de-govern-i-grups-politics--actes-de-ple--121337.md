@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25110"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511090004/2016/ce601f1c-b053-4ae7-b535-449592b8f8da/Ple28072016.pdf"
-data: "2016"
+data: "2016-07-28"
 pdf: "https://media.seu-e.cat/acteca/2511090004/2016/ce601f1c-b053-4ae7-b535-449592b8f8da/Ple28072016.pdf"
 pagines: 25
 paraules: 9276

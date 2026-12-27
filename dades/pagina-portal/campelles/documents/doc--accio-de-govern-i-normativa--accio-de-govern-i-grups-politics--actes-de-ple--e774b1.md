@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703720002/2016/bb8d2276-244e-49d7-a062-82759ac0d939/Acta%201%20Ple%2026-02-2016%20Campelles.pdf"
-data: "2016"
+data: "2016-02-26"
 pdf: "https://media.seu-e.cat/acteca/1703720002/2016/bb8d2276-244e-49d7-a062-82759ac0d939/Acta%201%20Ple%2026-02-2016%20Campelles.pdf"
 pagines: 12
 paraules: 6302

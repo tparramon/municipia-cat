@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2019/494bb63d-874a-4a04-8b4f-33c32684a022/Ple%2009%202019-06-27%20EXTRA%20CARTIP%c0S.pdf"
-data: "2019"
+data: "2019-06-27"
 pdf: "https://media.seu-e.cat/acteca/827850006/2019/494bb63d-874a-4a04-8b4f-33c32684a022/Ple%2009%202019-06-27%20EXTRA%20CARTIP%c0S.pdf"
 pagines: 17
 paraules: 6550

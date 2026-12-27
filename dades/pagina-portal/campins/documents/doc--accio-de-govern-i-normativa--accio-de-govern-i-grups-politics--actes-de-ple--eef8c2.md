@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2022/8010b464-ea86-47f6-bd45-cd7c53a35ca9/Acta%20sessi%f3%20de%20Ple%20ordinari%2016-5-2022.pdf"
-data: "2022"
+data: "2022-05-16"
 pdf: "https://media.seu-e.cat/acteca/803990004/2022/8010b464-ea86-47f6-bd45-cd7c53a35ca9/Acta%20sessi%f3%20de%20Ple%20ordinari%2016-5-2022.pdf"
 pagines: 16
 paraules: 8236

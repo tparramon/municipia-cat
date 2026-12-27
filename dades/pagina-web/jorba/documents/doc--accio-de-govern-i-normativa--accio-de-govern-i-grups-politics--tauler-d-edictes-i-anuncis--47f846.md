@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Anunci d'informació pública"
 url: "https://www.jorba.cat/media/repository/anuncis/2026/ANUNCI_INFORMACIO_PUBLICA_PAE_TESLA_27112026.PDF"
-data: "2026"
+data: "2026-11-27"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2026/ANUNCI_INFORMACIO_PUBLICA_PAE_TESLA_27112026.PDF"
 pagines: 1
 paraules: 328

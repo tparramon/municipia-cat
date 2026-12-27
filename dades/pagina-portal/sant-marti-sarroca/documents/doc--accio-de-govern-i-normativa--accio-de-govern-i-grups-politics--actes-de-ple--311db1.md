@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822700000/2020/1594a22e-2791-4216-9f82-1cb500aaf373/06.-%20ACTA%20PLE%2029-10-2020.pdf"
-data: "2020"
+data: "2020-10-29"
 pdf: "https://media.seu-e.cat/acteca/822700000/2020/1594a22e-2791-4216-9f82-1cb500aaf373/06.-%20ACTA%20PLE%2029-10-2020.pdf"
 pagines: 21
 paraules: 9393

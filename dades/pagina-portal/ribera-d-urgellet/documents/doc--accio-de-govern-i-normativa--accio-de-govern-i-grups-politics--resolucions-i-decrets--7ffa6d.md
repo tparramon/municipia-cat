@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 59/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+59++BAIXES+PADRO+20052021+.pdf/1d1c4582-deef-4141-afca-869b5fc57db6"
-data: "2021"
+data: "2021-05-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+59++BAIXES+PADRO+20052021+.pdf/1d1c4582-deef-4141-afca-869b5fc57db6"
 pagines: 2
 paraules: 227

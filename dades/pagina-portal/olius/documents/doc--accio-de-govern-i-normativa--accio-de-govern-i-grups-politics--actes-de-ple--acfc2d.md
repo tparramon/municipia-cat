@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25151"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515170005/2026/f43955ad-617c-4ab9-bac0-8f2de06629cd/ACTA%20DEL%20PLE%202026-0011%20EXTRAORDINARI%2021102026.pdf"
-data: "2026"
+data: "2026-10-21"
 pdf: "https://media.seu-e.cat/acteca/2515170005/2026/f43955ad-617c-4ab9-bac0-8f2de06629cd/ACTA%20DEL%20PLE%202026-0011%20EXTRAORDINARI%2021102026.pdf"
 pagines: 20
 paraules: 5221

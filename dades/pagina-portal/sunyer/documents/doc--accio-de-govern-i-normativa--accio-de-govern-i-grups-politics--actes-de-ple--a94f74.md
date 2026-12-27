@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2019/39c07ad6-436e-4933-a969-f28f71a9a402/PLE%20extraordinari%2016-10-19.pdf"
-data: "2016-10-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2019/39c07ad6-436e-4933-a969-f28f71a9a402/PLE%20extraordinari%2016-10-19.pdf"
 pagines: 4
 paraules: 1449

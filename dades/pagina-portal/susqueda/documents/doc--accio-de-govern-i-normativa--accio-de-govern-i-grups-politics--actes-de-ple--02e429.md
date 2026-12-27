@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17194"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719460009/2020/e5cd9f73-950f-46c0-800d-ada428569ad2/ACTA_7_ordinari_30102020.pdf"
-data: "2020"
+data: "2020-10-30"
 pdf: "https://media.seu-e.cat/acteca/1719460009/2020/e5cd9f73-950f-46c0-800d-ada428569ad2/ACTA_7_ordinari_30102020.pdf"
 pagines: 15
 paraules: 6187

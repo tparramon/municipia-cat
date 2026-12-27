@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2023/7a7477ef-491f-4436-90c4-e073a2fd650f/ACTA%20APROVADA%20PLE%2031-08-2023.pdf"
-data: "2023"
+data: "2023-08-31"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2023/7a7477ef-491f-4436-90c4-e073a2fd650f/ACTA%20APROVADA%20PLE%2031-08-2023.pdf"
 pagines: 3
 paraules: 897

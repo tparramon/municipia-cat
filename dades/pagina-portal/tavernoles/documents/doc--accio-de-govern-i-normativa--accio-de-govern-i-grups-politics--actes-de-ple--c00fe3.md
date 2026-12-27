@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2020/a67630e3-5390-4c2a-9774-f8c73f9357e6/ACTA%20PLE%2027042020%20SIGNADA.pdf"
-data: "2020"
+data: "2020-04-27"
 pdf: "https://media.seu-e.cat/acteca/827500000/2020/a67630e3-5390-4c2a-9774-f8c73f9357e6/ACTA%20PLE%2027042020%20SIGNADA.pdf"
 pagines: 20
 paraules: 1244

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08236"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823620002/2021/e292e976-a3e1-4a2f-ad28-aa2be71d587d/2%20ACTA%20PLE%20ORDINARI%2024-3-2021.pdf"
-data: "2021"
+data: "2021-03-24"
 pdf: "https://media.seu-e.cat/acteca/823620002/2021/e292e976-a3e1-4a2f-ad28-aa2be71d587d/2%20ACTA%20PLE%20ORDINARI%2024-3-2021.pdf"
 pagines: 72
 paraules: 34038

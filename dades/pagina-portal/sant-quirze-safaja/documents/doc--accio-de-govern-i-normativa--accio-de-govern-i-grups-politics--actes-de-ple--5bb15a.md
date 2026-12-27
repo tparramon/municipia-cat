@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2017/46bea322-478d-407e-8ac7-512a870bd943/ACTA%20PLE%20ORDIN%2005052017.pdf"
-data: "2017"
+data: "2017-05-05"
 pdf: "https://media.seu-e.cat/acteca/823970005/2017/46bea322-478d-407e-8ac7-512a870bd943/ACTA%20PLE%20ORDIN%2005052017.pdf"
 pagines: 18
 paraules: 924

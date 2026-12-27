@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2026/399e784a-7299-4106-83c1-ef25650d1a2b/ACTA%20PLE%20MUNICIPAL%20ORDINARI%2024-9-2026.pdf"
-data: "2026"
+data: "2026-09-24"
 pdf: "https://media.seu-e.cat/acteca/822330008/2026/399e784a-7299-4106-83c1-ef25650d1a2b/ACTA%20PLE%20MUNICIPAL%20ORDINARI%2024-9-2026.pdf"
 pagines: 13
 paraules: 6448

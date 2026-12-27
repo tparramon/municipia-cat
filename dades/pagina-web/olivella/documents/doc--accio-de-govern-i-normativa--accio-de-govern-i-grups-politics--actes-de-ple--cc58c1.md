@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "Convocatòria ple extraordinari 27 novembre 2023"
 url: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_extraordinari_27112023/Decret_convocatoria_PLE_27_11_2023.pdf"
-data: "2023"
+data: "2023-11-27"
 pdf: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_extraordinari_27112023/Decret_convocatoria_PLE_27_11_2023.pdf"
 pagines: 1
 paraules: 348

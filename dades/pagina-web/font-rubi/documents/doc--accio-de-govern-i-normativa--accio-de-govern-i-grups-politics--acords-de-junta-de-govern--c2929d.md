@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 28 de novembre de 2023"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2023/23_ACTA_JGL_28-11-2023.pdf"
-data: "2023"
+data: "2023-11-28"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2023/23_ACTA_JGL_28-11-2023.pdf"
 pagines: 20
 paraules: 10420

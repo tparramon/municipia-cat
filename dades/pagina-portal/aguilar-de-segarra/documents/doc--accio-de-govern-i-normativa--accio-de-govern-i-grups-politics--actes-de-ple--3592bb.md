@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2021/0b83c1bb-ebdf-4773-a0b3-c7da895ca60f/ACTA_PLE_2021_8_PLE%20EXTRAORDINARI%20DEL%20DIA%2025%20D%27OCTUBRE%20DE%202021_18112021.pdf"
-data: "2021"
+data: "2021-11-18"
 pdf: "https://media.seu-e.cat/acteca/800230008/2021/0b83c1bb-ebdf-4773-a0b3-c7da895ca60f/ACTA_PLE_2021_8_PLE%20EXTRAORDINARI%20DEL%20DIA%2025%20D%27OCTUBRE%20DE%202021_18112021.pdf"
 pagines: 6
 paraules: 1356

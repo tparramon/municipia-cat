@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17200"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720010007/2020/2b64427a-7c45-46ea-bbe9-7e734ec0671f/ACTA%20PLE%2030092020%20EACAT.pdf"
-data: "2020"
+data: "2020-09-30"
 pdf: "https://media.seu-e.cat/acteca/1720010007/2020/2b64427a-7c45-46ea-bbe9-7e734ec0671f/ACTA%20PLE%2030092020%20EACAT.pdf"
 pagines: 31
 paraules: 12665

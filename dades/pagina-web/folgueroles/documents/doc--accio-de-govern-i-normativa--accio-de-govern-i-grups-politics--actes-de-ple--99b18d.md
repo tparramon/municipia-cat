@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta ple extraordinari de constitució del 17 de juny de 2023"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2023/ACTA_PLE_17062023_SIGNADA.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2023/ACTA_PLE_17062023_SIGNADA.pdf"
 pagines: 6
 paraules: 2514

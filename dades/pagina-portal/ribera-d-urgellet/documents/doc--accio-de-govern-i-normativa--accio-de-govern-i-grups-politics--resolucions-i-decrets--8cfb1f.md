@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 122/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+122+LLIC+OBRES+RAMADERIA+MARQUET+12092022.pdf/9424d634-fc4a-4ea4-a7f1-0188f98debf4"
-data: "2022"
+data: "2022-09-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+122+LLIC+OBRES+RAMADERIA+MARQUET+12092022.pdf/9424d634-fc4a-4ea4-a7f1-0188f98debf4"
 pagines: 2
 paraules: 572

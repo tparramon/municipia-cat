@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "Acta"
 url: "https://www.monistroldecalders.cat/media/repository/documents_oficials/actes_del_ple/ACTA_DEL_PLE_ORDINARI_03-10-2019.pdf"
-data: "2019"
+data: "2019-10-03"
 pdf: "https://www.monistroldecalders.cat/media/repository/documents_oficials/actes_del_ple/ACTA_DEL_PLE_ORDINARI_03-10-2019.pdf"
 pagines: 43
 paraules: 18553

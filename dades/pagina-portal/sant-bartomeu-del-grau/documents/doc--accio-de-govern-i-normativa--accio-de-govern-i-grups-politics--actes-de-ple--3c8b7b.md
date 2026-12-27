@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2013/03417499-ed99-48dd-8099-922ff4cae078/1%20PLE%2008-01-13%20Ord.pdf"
-data: "2008-01-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/819950006/2013/03417499-ed99-48dd-8099-922ff4cae078/1%20PLE%2008-01-13%20Ord.pdf"
 pagines: 4
 paraules: 1512

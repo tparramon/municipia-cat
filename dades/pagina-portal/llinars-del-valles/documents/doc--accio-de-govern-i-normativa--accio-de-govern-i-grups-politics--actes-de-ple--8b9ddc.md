@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2024/991f9e0f-5cd2-4d84-a809-5f1537c78894/Acta%20Ple%20ordinari%2025-03-2024.pdf"
-data: "2024"
+data: "2024-03-25"
 pdf: "https://media.seu-e.cat/acteca/810690004/2024/991f9e0f-5cd2-4d84-a809-5f1537c78894/Acta%20Ple%20ordinari%2025-03-2024.pdf"
 pagines: 19
 paraules: 7475

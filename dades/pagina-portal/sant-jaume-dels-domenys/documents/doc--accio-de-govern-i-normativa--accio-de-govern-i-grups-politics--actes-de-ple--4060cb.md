@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2019/0df6a14f-8c5d-4773-9db3-6aee5d264fc9/ACTA%20DEL%20PLE%202019-0009%20[ACTA%20PLE%20EXTRAORDINARI%2020-05-2019].pdf"
-data: "2019"
+data: "2019-05-20"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2019/0df6a14f-8c5d-4773-9db3-6aee5d264fc9/ACTA%20DEL%20PLE%202019-0009%20[ACTA%20PLE%20EXTRAORDINARI%2020-05-2019].pdf"
 pagines: 8
 paraules: 3479

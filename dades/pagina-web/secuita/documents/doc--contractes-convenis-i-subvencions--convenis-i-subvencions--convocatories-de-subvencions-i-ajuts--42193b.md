@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "43144"
 titol: "Relació de les subvencions atorgades per la Diputació de Tarragona l’exercici 2022"
 url: "https://lasecuita.cat/wp-content/uploads/2023/05/lasecuita-subvencions-2022-25052023.pdf"
-data: "2022"
+data: "2023-05-25"
 pdf: "https://lasecuita.cat/wp-content/uploads/2023/05/lasecuita-subvencions-2022-25052023.pdf"
 pagines: 3
 paraules: 339

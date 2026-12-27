@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "Convocatoria Ple extraordinari 14 maig 2024"
 url: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_extraordinari_14052024/CONVOC_PLE_14052024_PLE1715243277124_.pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_extraordinari_14052024/CONVOC_PLE_14052024_PLE1715243277124_.pdf"
 pagines: 1
 paraules: 230

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813850006/2013/a717a35f-3984-4a12-bdd9-84abd17e586b/14-ACTA%20PLE%20SESSI%d3%2028-11-2013.doc"
-data: "2013"
+data: "2013-11-28"
 pdf: "https://media.seu-e.cat/acteca/813850006/2013/a717a35f-3984-4a12-bdd9-84abd17e586b/14-ACTA%20PLE%20SESSI%d3%2028-11-2013.doc"
 pagines: 1
 paraules: 7437

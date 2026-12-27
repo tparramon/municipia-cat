@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Projecte d'actuació específica"
 url: "https://www.jorba.cat/media/repository/anuncis/2025/PROJECT_ACTUACIO_ESPECIFICA_INTERES_PUBLIC_INSTALLACIO_RECARREGA_VEHICLES_ELECTRICS_09102024.PDF"
-data: "2025"
+data: "2024-10-09"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2025/PROJECT_ACTUACIO_ESPECIFICA_INTERES_PUBLIC_INSTALLACIO_RECARREGA_VEHICLES_ELECTRICS_09102024.PDF"
 pagines: 44
 paraules: 8939

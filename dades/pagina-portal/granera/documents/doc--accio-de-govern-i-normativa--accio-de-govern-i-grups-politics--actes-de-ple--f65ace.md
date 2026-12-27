@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08095"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809580001/2020/d389eb65-70c5-43ff-9cdb-63f18ecc087f/ACTA%20SESSI%d3%20EXTRAORDINARIA%2028022020.pdf"
-data: "2020"
+data: "2020-02-28"
 pdf: "https://media.seu-e.cat/acteca/809580001/2020/d389eb65-70c5-43ff-9cdb-63f18ecc087f/ACTA%20SESSI%d3%20EXTRAORDINARIA%2028022020.pdf"
 pagines: 4
 paraules: 251

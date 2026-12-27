@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817050006/2024/68bb6150-1c13-43df-a84c-dbcc2634a051/ACTA%20PLE%20ORDINARI%206_2024%2030042024.pdf"
-data: "2024"
+data: "2024-04-30"
 pdf: "https://media.seu-e.cat/acteca/817050006/2024/68bb6150-1c13-43df-a84c-dbcc2634a051/ACTA%20PLE%20ORDINARI%206_2024%2030042024.pdf"
 pagines: 63
 paraules: 28302

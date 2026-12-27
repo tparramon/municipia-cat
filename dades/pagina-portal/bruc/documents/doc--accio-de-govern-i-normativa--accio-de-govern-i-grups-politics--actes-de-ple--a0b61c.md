@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2023/1c74c369-bc42-4200-bdba-f5df7c781b2b/ACTA%20PLE%2017%20MAIG%202023_postJP12062023_s.pdf"
-data: "2023"
+data: "2023-06-12"
 pdf: "https://media.seu-e.cat/acteca/802530008/2023/1c74c369-bc42-4200-bdba-f5df7c781b2b/ACTA%20PLE%2017%20MAIG%202023_postJP12062023_s.pdf"
 pagines: 8
 paraules: 3214

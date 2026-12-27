@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 87/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+87+LLIC+OBRES+CAL+MANOLO+18072023.pdf/510800d8-9d92-4f84-bb36-d989abd3ca5e"
-data: "2023"
+data: "2023-07-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+87+LLIC+OBRES+CAL+MANOLO+18072023.pdf/510800d8-9d92-4f84-bb36-d989abd3ca5e"
 pagines: 2
 paraules: 547

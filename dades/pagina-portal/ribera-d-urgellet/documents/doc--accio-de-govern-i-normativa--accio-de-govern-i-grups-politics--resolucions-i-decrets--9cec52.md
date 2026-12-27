@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 155/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+155+BASES+espef%C3%ADciques+monitores+menjador+21122022.pdf/813ba6b0-b074-41f6-977d-3d0bb031e3d1"
-data: "2022"
+data: "2022-12-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+155+BASES+espef%C3%ADciques+monitores+menjador+21122022.pdf/813ba6b0-b074-41f6-977d-3d0bb031e3d1"
 pagines: 4
 paraules: 1255

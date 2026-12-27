@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817050006/2025/5e4321a1-7ba3-41d1-92d8-279555206c1e/ACTA_PLE_2025_4_ACTA%20PLE%20ORDINARI%204.2025%20DEL%2001.04.2025_08052025.pdf"
-data: "2025"
+data: "2025-05-08"
 pdf: "https://media.seu-e.cat/acteca/817050006/2025/5e4321a1-7ba3-41d1-92d8-279555206c1e/ACTA_PLE_2025_4_ACTA%20PLE%20ORDINARI%204.2025%20DEL%2001.04.2025_08052025.pdf"
 pagines: 47
 paraules: 16947

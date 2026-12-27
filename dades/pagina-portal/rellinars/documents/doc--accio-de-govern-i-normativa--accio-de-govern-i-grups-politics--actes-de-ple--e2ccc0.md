@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2019/1a52d443-a7f1-48f1-ad85-ab95d7f33132/Acta%20PLE%202%20extraordinari%20urgent%20data%2015102019.pdf"
-data: "2019"
+data: "2019-10-15"
 pdf: "https://media.seu-e.cat/acteca/817990004/2019/1a52d443-a7f1-48f1-ad85-ab95d7f33132/Acta%20PLE%202%20extraordinari%20urgent%20data%2015102019.pdf"
 pagines: 4
 paraules: 268

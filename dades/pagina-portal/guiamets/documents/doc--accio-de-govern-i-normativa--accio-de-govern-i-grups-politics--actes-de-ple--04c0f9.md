@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2018/a8f6101a-739f-4f84-ad51-c225f9c48afc/5%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2027-09-2018.pdf"
-data: "2018"
+data: "2018-09-27"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2018/a8f6101a-739f-4f84-ad51-c225f9c48afc/5%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2027-09-2018.pdf"
 pagines: 9
 paraules: 2826

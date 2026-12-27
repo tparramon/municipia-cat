@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311530008/2015/4cd39670-586c-4ac6-9ef1-a27f20ebaa23/12_2015%20ACTA%20PLE%20ORDINARI%2008102015.pdf"
-data: "2015"
+data: "2015-10-08"
 pdf: "https://media.seu-e.cat/acteca/4311530008/2015/4cd39670-586c-4ac6-9ef1-a27f20ebaa23/12_2015%20ACTA%20PLE%20ORDINARI%2008102015.pdf"
 pagines: 32
 paraules: 16071

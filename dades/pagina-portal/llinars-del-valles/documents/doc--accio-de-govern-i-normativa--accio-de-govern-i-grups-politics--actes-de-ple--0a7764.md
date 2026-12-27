@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2020/9cdd244d-db72-48ca-b86b-f3f29f8f58e9/Acta%20Ple%20ordinari%2030-11-2020.pdf"
-data: "2020"
+data: "2020-11-30"
 pdf: "https://media.seu-e.cat/acteca/810690004/2020/9cdd244d-db72-48ca-b86b-f3f29f8f58e9/Acta%20Ple%20ordinari%2030-11-2020.pdf"
 pagines: 10
 paraules: 3197

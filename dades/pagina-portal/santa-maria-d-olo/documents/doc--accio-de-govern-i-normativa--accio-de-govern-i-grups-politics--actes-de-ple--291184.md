@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2023/ea75dff4-8b03-4c76-b0fe-ae8fe5b0913b/ACTA_CONSTITUCIO_CORPO_SE_17062023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/825890004/2023/ea75dff4-8b03-4c76-b0fe-ae8fe5b0913b/ACTA_CONSTITUCIO_CORPO_SE_17062023.pdf"
 pagines: 6
 paraules: 1761

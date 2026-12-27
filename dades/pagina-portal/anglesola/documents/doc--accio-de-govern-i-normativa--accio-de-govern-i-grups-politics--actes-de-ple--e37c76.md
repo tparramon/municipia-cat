@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2026/3d5a5397-17c2-46f2-8252-a07ca5e78c3e/06.%20ACTA%20_PLE_ORDINARI_24032026.pdf"
-data: "2026"
+data: "2026-03-24"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2026/3d5a5397-17c2-46f2-8252-a07ca5e78c3e/06.%20ACTA%20_PLE_ORDINARI_24032026.pdf"
 pagines: 18
 paraules: 4248

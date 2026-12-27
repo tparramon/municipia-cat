@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2015/2718ca22-6f26-4373-97de-5241af545912/05.%20Acta%20Ple%20n%BA%205-%2028-04-2015%20extraordin%e0ria.doc"
-data: "2015"
+data: "2015-04-28"
 pdf: "https://media.seu-e.cat/acteca/804620002/2015/2718ca22-6f26-4373-97de-5241af545912/05.%20Acta%20Ple%20n%BA%205-%2028-04-2015%20extraordin%e0ria.doc"
 pagines: 1
 paraules: 1911

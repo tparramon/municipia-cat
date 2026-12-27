@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2017/f1115bce-db6e-48c4-8092-e37f3e81f7d5/ACTA%20DEL%20PLE%20ORDINARI%20DEL%2027-7-2017.docx"
-data: "2017"
+data: "2017-07-27"
 pdf: "https://media.seu-e.cat/acteca/804250006/2017/f1115bce-db6e-48c4-8092-e37f3e81f7d5/ACTA%20DEL%20PLE%20ORDINARI%20DEL%2027-7-2017.docx"
 pagines: 1
 paraules: 4434

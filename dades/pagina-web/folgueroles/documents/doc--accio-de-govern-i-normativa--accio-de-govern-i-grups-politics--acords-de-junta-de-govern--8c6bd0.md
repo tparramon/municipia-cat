@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08083"
 titol: "Convocatòria Junta de Govern Local del 12 de novembre de 2024"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_de_juntes/2024/convoc_jgl_12112024.pdf"
-data: "2024"
+data: "2024-11-12"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_de_juntes/2024/convoc_jgl_12112024.pdf"
 pagines: 1
 paraules: 336

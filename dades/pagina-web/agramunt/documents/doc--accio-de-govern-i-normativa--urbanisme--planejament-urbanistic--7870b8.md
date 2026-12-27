@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25003"
 titol: "Resolució CTU aprovació definitiva Text refós 31.01.2024"
 url: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/poum/documentacio-administrativa/resolucio-ctu-aprovacio-definitiva-text-refos-31-01-2024.pdf/@@download/file"
-data: "2024"
+data: "2024-01-31"
 pdf: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/poum/documentacio-administrativa/resolucio-ctu-aprovacio-definitiva-text-refos-31-01-2024.pdf/@@download/file"
 pagines: 26
 paraules: 13802

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17205"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720570005/2024/8f4211b8-52bc-43c7-87da-2c1c01bd2794/ACTA_PLE21102024_ESBORRANY_GR.pdf"
-data: "2024"
+data: "2024-10-21"
 pdf: "https://media.seu-e.cat/acteca/1720570005/2024/8f4211b8-52bc-43c7-87da-2c1c01bd2794/ACTA_PLE21102024_ESBORRANY_GR.pdf"
 pagines: 10
 paraules: 4390

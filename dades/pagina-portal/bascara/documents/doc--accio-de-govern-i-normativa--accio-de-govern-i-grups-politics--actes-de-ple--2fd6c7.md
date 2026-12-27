@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2021/054dc970-b6fc-48b7-8245-3872067ab6cb/ACTA%20PLE%20SESSIO%20EXTRAORDINARIA%2009122021.pdf"
-data: "2021"
+data: "2021-12-09"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2021/054dc970-b6fc-48b7-8245-3872067ab6cb/ACTA%20PLE%20SESSIO%20EXTRAORDINARIA%2009122021.pdf"
 pagines: 10
 paraules: 3268

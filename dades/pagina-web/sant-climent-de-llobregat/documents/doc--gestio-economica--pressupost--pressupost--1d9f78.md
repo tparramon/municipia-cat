@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08204"
 titol: "EDICTE PUBLICACIO BOPB"
 url: "https://www.santclimentdellobregat.cat/media/repository/compte_general/2024/20250605_Uns_altres_05-06-2025_Publicacio_BOPB_edicte_exposicio_publica_compte_general_exercici_2024pdf__1_.pdf"
-data: "2024"
+data: "2025-06-05"
 pdf: "https://www.santclimentdellobregat.cat/media/repository/compte_general/2024/20250605_Uns_altres_05-06-2025_Publicacio_BOPB_edicte_exposicio_publica_compte_general_exercici_2024pdf__1_.pdf"
 pagines: 5
 paraules: 1092

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17120"
 titol: "Extracte acta jgl 13102020 ok"
 url: "https://www.palau-saverdera.cat/wp-content/uploads/2020/10/extracte-acta-jgl-13102020_ok.pdf"
-data: "2020"
+data: "2020-10-13"
 pdf: "https://www.palau-saverdera.cat/wp-content/uploads/2020/10/extracte-acta-jgl-13102020_ok.pdf"
 pagines: 9
 paraules: 457

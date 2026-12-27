@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 11. ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT EXTRORDINÀRIA DEL DIA 16 DE NOVEMBRE DE 2020"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/11.-Sessio-2020-11-16-Extraordinaria-de-Ple-Municipal-del-16-de-novembre-de-202.pdf"
-data: "2020"
+data: "2020-11-16"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/11.-Sessio-2020-11-16-Extraordinaria-de-Ple-Municipal-del-16-de-novembre-de-202.pdf"
 pagines: 22
 paraules: 11006

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 81/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+81+AUREA+HERNANDEZ+01092025.pdf/4ac1c9d5-b190-404e-9696-caa764c00178"
-data: "2025"
+data: "2025-09-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+81+AUREA+HERNANDEZ+01092025.pdf/4ac1c9d5-b190-404e-9696-caa764c00178"
 pagines: 2
 paraules: 379

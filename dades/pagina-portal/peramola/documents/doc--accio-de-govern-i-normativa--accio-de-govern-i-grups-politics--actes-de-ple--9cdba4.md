@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516540003/2023/ab1f4337-e27f-402b-a553-dcca32153a5f/31_07_2023-SO_amb%20esmenes%20ple25092023_SIG.pdf"
-data: "2023"
+data: "2023-09-25"
 pdf: "https://media.seu-e.cat/acteca/2516540003/2023/ab1f4337-e27f-402b-a553-dcca32153a5f/31_07_2023-SO_amb%20esmenes%20ple25092023_SIG.pdf"
 pagines: 19
 paraules: 10569

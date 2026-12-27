@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08095"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809580001/2018/58102b26-8251-4c09-bcb8-a6e931b54966/PLE%20SESSI%d3%20ORDINARIA%2031102018.pdf"
-data: "2018"
+data: "2018-10-31"
 pdf: "https://media.seu-e.cat/acteca/809580001/2018/58102b26-8251-4c09-bcb8-a6e931b54966/PLE%20SESSI%d3%20ORDINARIA%2031102018.pdf"
 pagines: 8
 paraules: 513

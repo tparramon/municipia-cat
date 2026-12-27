@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25152"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515220002/2019/1003a524-cb51-47b4-812f-69080b7d5649/4.-darrera%20acta%2012-6-2019.doc"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/2515220002/2019/1003a524-cb51-47b4-812f-69080b7d5649/4.-darrera%20acta%2012-6-2019.doc"
 pagines: 1
 paraules: 191

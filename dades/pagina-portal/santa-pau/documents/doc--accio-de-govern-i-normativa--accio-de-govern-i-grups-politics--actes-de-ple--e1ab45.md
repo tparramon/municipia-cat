@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2019/159440e6-0156-4061-8761-b37b51531c47/PLE_25092019_Acta.pdf"
-data: "2019"
+data: "2019-09-25"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2019/159440e6-0156-4061-8761-b37b51531c47/PLE_25092019_Acta.pdf"
 pagines: 21
 paraules: 9354

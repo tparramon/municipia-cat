@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2013/59d7757a-7525-4b71-845a-19f859649a76/Ple%2005%202013-05-09.pdf"
-data: "2013"
+data: "2013-05-09"
 pdf: "https://media.seu-e.cat/acteca/827850006/2013/59d7757a-7525-4b71-845a-19f859649a76/Ple%2005%202013-05-09.pdf"
 pagines: 34
 paraules: 13101

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2025/2727a528-306e-423e-8add-0d69d9c667c0/ACTA%20PLE%20EXTRAORD%2010%2026112025.pdf"
-data: "2025"
+data: "2025-11-26"
 pdf: "https://media.seu-e.cat/acteca/802530008/2025/2727a528-306e-423e-8add-0d69d9c667c0/ACTA%20PLE%20EXTRAORD%2010%2026112025.pdf"
 pagines: 5
 paraules: 1651

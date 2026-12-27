@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08252"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825200000/2010/7715a83a-afe3-4961-9d59-567d458933de/11%20Acta%20Ple%20cat%2024-11-10.pdf_signat.pdf"
-data: "2024-11-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/825200000/2010/7715a83a-afe3-4961-9d59-567d458933de/11%20Acta%20Ple%20cat%2024-11-10.pdf_signat.pdf"
 pagines: 15
 paraules: 4971

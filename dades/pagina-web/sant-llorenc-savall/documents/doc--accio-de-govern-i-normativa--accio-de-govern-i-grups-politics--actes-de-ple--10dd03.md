@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "Ordre del dia Ple 29/10"
 url: "https://www.savall.cat/media/repository/documents_oficials/actes_del_ple/2020/Ordre_del_dia_Ple_ordinari_29-10-2020.pdf"
-data: "2020"
+data: "2020-10-29"
 pdf: "https://www.savall.cat/media/repository/documents_oficials/actes_del_ple/2020/Ordre_del_dia_Ple_ordinari_29-10-2020.pdf"
 pagines: 1
 paraules: 389

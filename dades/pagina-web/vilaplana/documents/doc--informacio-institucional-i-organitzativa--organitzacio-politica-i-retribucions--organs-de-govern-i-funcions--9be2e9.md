@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[21.01.2014] Acta Ple Ordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2014/72a0b5fc-a5f7-4c47-a508-58af8dead30d/1.-%2021-01-2014%20Ordin%e0ria.pdf"
-data: "2014"
+data: "2014-01-21"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2014/72a0b5fc-a5f7-4c47-a508-58af8dead30d/1.-%2021-01-2014%20Ordin%e0ria.pdf"
 pagines: 8
 paraules: 2584

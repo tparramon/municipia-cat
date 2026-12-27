@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 4/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+4+AUTORITZACIO+CTTI+09012024.pdf/076f5620-5d6a-43e9-920d-86f2fa59baeb"
-data: "2024"
+data: "2024-01-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+4+AUTORITZACIO+CTTI+09012024.pdf/076f5620-5d6a-43e9-920d-86f2fa59baeb"
 pagines: 5
 paraules: 1376

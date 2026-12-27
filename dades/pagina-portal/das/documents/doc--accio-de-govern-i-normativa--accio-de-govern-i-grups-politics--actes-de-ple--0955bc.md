@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2020/8d92fc83-a0ae-439a-b9d7-bed6c7410d1d/Acta%20n%BA5%20-Ple%20extraordinari%2030-07-2020.pdf"
-data: "2020"
+data: "2020-07-30"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2020/8d92fc83-a0ae-439a-b9d7-bed6c7410d1d/Acta%20n%BA5%20-Ple%20extraordinari%2030-07-2020.pdf"
 pagines: 16
 paraules: 7733

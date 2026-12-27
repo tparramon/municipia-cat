@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 24/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+24+LLIC+OBRES+MARIA+A+BRINGUE+11022021.pdf/ec7a3c78-0e79-4df0-92fa-1b08a6cd458f"
-data: "2021"
+data: "2021-02-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+24+LLIC+OBRES+MARIA+A+BRINGUE+11022021.pdf/ec7a3c78-0e79-4df0-92fa-1b08a6cd458f"
 pagines: 2
 paraules: 570

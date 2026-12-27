@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303980001/2015/ead2d483-469d-48ed-9c89-40f43b3eab88/8.%20Ple%2022-10-2015.pdf"
-data: "2015"
+data: "2015-10-22"
 pdf: "https://media.seu-e.cat/acteca/4303980001/2015/ead2d483-469d-48ed-9c89-40f43b3eab88/8.%20Ple%2022-10-2015.pdf"
 pagines: 12
 paraules: 4652

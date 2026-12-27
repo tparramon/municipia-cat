@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2016/e39d6254-3571-4a5d-9b36-3304caf41b98/1.%20ACTA%20DEL%20PLE%20%2029-02-2016.doc"
-data: "2016"
+data: "2016-02-29"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2016/e39d6254-3571-4a5d-9b36-3304caf41b98/1.%20ACTA%20DEL%20PLE%20%2029-02-2016.doc"
 pagines: 1
 paraules: 3662

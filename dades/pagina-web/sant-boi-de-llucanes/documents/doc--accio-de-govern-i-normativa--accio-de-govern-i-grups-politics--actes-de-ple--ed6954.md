@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Avançament Ple juliol"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2021/2021_05/DEC_ALC_2021_72_AVANcAMENT_PLE_JULIOL__22062021.pdf"
-data: "2021"
+data: "2021-06-22"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2021/2021_05/DEC_ALC_2021_72_AVANcAMENT_PLE_JULIOL__22062021.pdf"
 pagines: 1
 paraules: 227

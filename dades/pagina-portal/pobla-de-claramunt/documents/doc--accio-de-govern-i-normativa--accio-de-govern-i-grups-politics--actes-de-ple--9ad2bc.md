@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816530008/2022/20c0e102-733b-43c0-9cad-bf316e1150a1/2022_1687%2003%20ACTA%20Ple%20extraordinari%2020-10-2022_2023_4.pdf"
-data: "2022"
+data: "2022-10-20"
 pdf: "https://media.seu-e.cat/acteca/816530008/2022/20c0e102-733b-43c0-9cad-bf316e1150a1/2022_1687%2003%20ACTA%20Ple%20extraordinari%2020-10-2022_2023_4.pdf"
 pagines: 12
 paraules: 4953

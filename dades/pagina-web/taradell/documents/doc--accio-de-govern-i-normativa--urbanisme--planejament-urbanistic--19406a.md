@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08278"
 titol: "Pla de Mobilitat Urbana Sostenible 2023—2028"
 url: "https://www.taradell.cat/documents/pla-de-mobilitat-urbana-sostenible-taradell-2023-2028-05122024-144530.pdf"
-data: "2023"
+data: "2024-12-05"
 pdf: "https://www.taradell.cat/documents/pla-de-mobilitat-urbana-sostenible-taradell-2023-2028-05122024-144530.pdf"
 pagines: 26
 paraules: 2583

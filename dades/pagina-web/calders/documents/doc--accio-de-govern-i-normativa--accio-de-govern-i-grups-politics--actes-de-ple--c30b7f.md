@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta de la Comissió de Govern del dia 13 d'octubre de 2020"
 url: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2020/acta-cg-13-10-2020.pdf"
-data: "2020"
+data: "2020-10-13"
 pdf: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2020/acta-cg-13-10-2020.pdf"
 pagines: 5
 paraules: 3049

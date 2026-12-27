@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2012/697bbf99-217d-4f4b-9c48-55c6344e17c1/ACTA%20PLE%2031-01-2012%20BO%20AMB%20MODIFICACIONS%20REGIDORS.pdf"
-data: "2012"
+data: "2012-01-31"
 pdf: "https://media.seu-e.cat/acteca/814830008/2012/697bbf99-217d-4f4b-9c48-55c6344e17c1/ACTA%20PLE%2031-01-2012%20BO%20AMB%20MODIFICACIONS%20REGIDORS.pdf"
 pagines: 48
 paraules: 30847

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 63/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+63+DESESTIMANT+RECURS+12052023.pdf/69e30afb-949f-48d9-b72e-3da8143fa55a"
-data: "2023"
+data: "2023-05-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+63+DESESTIMANT+RECURS+12052023.pdf/69e30afb-949f-48d9-b72e-3da8143fa55a"
 pagines: 1
 paraules: 229

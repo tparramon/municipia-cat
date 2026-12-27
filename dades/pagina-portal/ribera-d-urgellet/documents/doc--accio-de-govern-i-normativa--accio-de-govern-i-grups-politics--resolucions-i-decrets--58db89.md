@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 80/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+80+DESESTIMANT+RECURS+DAVID+BENTANACHS+01092025.pdf/48388c30-7158-4a85-805b-308ee08ed161"
-data: "2025"
+data: "2025-09-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+80+DESESTIMANT+RECURS+DAVID+BENTANACHS+01092025.pdf/48388c30-7158-4a85-805b-308ee08ed161"
 pagines: 2
 paraules: 441

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08145"
 titol: "Accedeix al Text Refós de les Ordenances Fiscals de l'Ajuntament per a l'any 2020"
 url: "https://seu-e.cat/documents/8582580/0/OOFF+2020+APROVADES+PLE+ORDINARI+21102019.pdf/1a98c361-2356-4b06-9033-80e95b868490"
-data: "2020"
+data: "2019-10-21"
 pdf: "https://seu-e.cat/documents/8582580/0/OOFF+2020+APROVADES+PLE+ORDINARI+21102019.pdf/1a98c361-2356-4b06-9033-80e95b868490"
 pagines: 190
 paraules: 80114

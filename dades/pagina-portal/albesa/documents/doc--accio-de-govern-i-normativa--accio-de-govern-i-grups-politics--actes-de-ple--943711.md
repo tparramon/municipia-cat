@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2017/05616760-899f-48bc-b1c9-f53137da9951/07%20ACTA%20EXTRAORDINARIA%2006-11-17.pdf"
-data: "2006-11-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2017/05616760-899f-48bc-b1c9-f53137da9951/07%20ACTA%20EXTRAORDINARIA%2006-11-17.pdf"
 pagines: 5
 paraules: 1349

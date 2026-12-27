@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 27 d'abril de 2021"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/8_ACTA_JGL_27-04-2021.pdf"
-data: "2021"
+data: "2021-04-27"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/8_ACTA_JGL_27-04-2021.pdf"
 pagines: 13
 paraules: 6929

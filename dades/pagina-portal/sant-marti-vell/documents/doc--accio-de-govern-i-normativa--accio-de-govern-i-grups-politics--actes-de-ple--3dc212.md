@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2026/b28c5c09-84ba-4dc8-beda-157986dd0c9e/ACTA%20DE%20PLE%2014-01-26.pdf"
-data: "2014-01-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2026/b28c5c09-84ba-4dc8-beda-157986dd0c9e/ACTA%20DE%20PLE%2014-01-26.pdf"
 pagines: 14
 paraules: 5306

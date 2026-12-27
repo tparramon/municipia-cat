@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2021/0acfaf8f-dd21-4e10-a3da-71e6142be109/10.-%20ACTA%20PLE%20ORDINARI%2015112021.pdf"
-data: "2021"
+data: "2021-11-15"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2021/0acfaf8f-dd21-4e10-a3da-71e6142be109/10.-%20ACTA%20PLE%20ORDINARI%2015112021.pdf"
 pagines: 19
 paraules: 8280

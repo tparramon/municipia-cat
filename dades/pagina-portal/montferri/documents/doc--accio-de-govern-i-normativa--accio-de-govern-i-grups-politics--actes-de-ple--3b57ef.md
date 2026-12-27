@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43089"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308970005/2018/82c5fa03-3357-4cc9-8afc-34e7952050be/acta%2004122018%20extraordinaria.pdf"
-data: "2018"
+data: "2018-12-04"
 pdf: "https://media.seu-e.cat/acteca/4308970005/2018/82c5fa03-3357-4cc9-8afc-34e7952050be/acta%2004122018%20extraordinaria.pdf"
 pagines: 60
 paraules: 21779

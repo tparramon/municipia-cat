@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 149/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+149+LLIC+OBRES+MANEL+GARCIA+22112022.pdf/529d3fd0-331f-40d9-8f5b-dd18bf90181a"
-data: "2022"
+data: "2022-11-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+149+LLIC+OBRES+MANEL+GARCIA+22112022.pdf/529d3fd0-331f-40d9-8f5b-dd18bf90181a"
 pagines: 2
 paraules: 554

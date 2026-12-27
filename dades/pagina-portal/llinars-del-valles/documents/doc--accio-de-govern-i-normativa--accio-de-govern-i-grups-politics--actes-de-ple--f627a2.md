@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2012/ad66232a-cd68-451b-9d3b-d9b60cbcb693/Ple%20ordinari%2027-09-12.pdf"
-data: "2027-09-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/810690004/2012/ad66232a-cd68-451b-9d3b-d9b60cbcb693/Ple%20ordinari%2027-09-12.pdf"
 pagines: 16
 paraules: 6812

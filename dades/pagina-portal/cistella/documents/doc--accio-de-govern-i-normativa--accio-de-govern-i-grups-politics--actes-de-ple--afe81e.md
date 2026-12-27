@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17051"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705190004/2019/dcdeb6a7-45a0-47e6-aecc-9d252070961a/11%20ACTA%20SESSIO%20ORGANITZACIO%2008072019.pdf"
-data: "2019"
+data: "2019-07-08"
 pdf: "https://media.seu-e.cat/acteca/1705190004/2019/dcdeb6a7-45a0-47e6-aecc-9d252070961a/11%20ACTA%20SESSIO%20ORGANITZACIO%2008072019.pdf"
 pagines: 6
 paraules: 1604

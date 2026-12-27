@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2021/60bf25e3-7c7a-434a-a441-ab586f14b6f9/ACTA%20PLENARI%20MUNICIPAL%20DE%2028072021.pdf"
-data: "2021"
+data: "2021-07-28"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2021/60bf25e3-7c7a-434a-a441-ab586f14b6f9/ACTA%20PLENARI%20MUNICIPAL%20DE%2028072021.pdf"
 pagines: 66
 paraules: 29246

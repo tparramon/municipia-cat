@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822510007/2026/01698ee4-6133-4594-ac30-994587ee6676/ACTA_PLE%203_2026%20ORDINARI%2003062026.pdf"
-data: "2026"
+data: "2026-06-03"
 pdf: "https://media.seu-e.cat/acteca/822510007/2026/01698ee4-6133-4594-ac30-994587ee6676/ACTA_PLE%203_2026%20ORDINARI%2003062026.pdf"
 pagines: 9
 paraules: 4671

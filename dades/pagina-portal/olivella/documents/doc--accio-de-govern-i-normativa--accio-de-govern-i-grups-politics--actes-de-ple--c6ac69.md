@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2023/11e6f5e5-7f08-4c23-a4af-f8b8067a1bda/ACTAPLEACTAPLEPLE11072023PLEPLE000720231689323359526.docx.pdf"
-data: "2023"
+data: "2023-07-11"
 pdf: "https://media.seu-e.cat/acteca/814830008/2023/11e6f5e5-7f08-4c23-a4af-f8b8067a1bda/ACTAPLEACTAPLEPLE11072023PLEPLE000720231689323359526.docx.pdf"
 pagines: 31
 paraules: 13523

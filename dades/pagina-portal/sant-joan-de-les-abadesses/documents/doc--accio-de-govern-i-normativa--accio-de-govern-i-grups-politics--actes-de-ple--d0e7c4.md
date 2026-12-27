@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2014/dff1c91d-891c-4e88-8c2b-03d79d6c086d/ACTA%20PLE%20DE%2031-01-2014.pdf"
-data: "2014"
+data: "2014-01-31"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2014/dff1c91d-891c-4e88-8c2b-03d79d6c086d/ACTA%20PLE%20DE%2031-01-2014.pdf"
 pagines: 18
 paraules: 15063

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2021/278d991c-69b4-4656-ae9f-c90a127029ee/ACTA%20PLE%20APROVADA%209-02-2021.pdf"
-data: "2021"
+data: "2021-02-09"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2021/278d991c-69b4-4656-ae9f-c90a127029ee/ACTA%20PLE%20APROVADA%209-02-2021.pdf"
 pagines: 3
 paraules: 743

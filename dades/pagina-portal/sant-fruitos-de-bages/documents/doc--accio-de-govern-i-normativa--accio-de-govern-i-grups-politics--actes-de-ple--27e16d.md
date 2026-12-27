@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2025/184afae0-f6e9-4b0c-96a5-3ea61de37b1e/ACTA%205%202025%20de%20la%20sessi%f3%20ordinaria%20del%20Ple%20Municipal%20de%2015-05-2025.pdf"
-data: "2025"
+data: "2025-05-15"
 pdf: "https://media.seu-e.cat/acteca/821350006/2025/184afae0-f6e9-4b0c-96a5-3ea61de37b1e/ACTA%205%202025%20de%20la%20sessi%f3%20ordinaria%20del%20Ple%20Municipal%20de%2015-05-2025.pdf"
 pagines: 118
 paraules: 41801

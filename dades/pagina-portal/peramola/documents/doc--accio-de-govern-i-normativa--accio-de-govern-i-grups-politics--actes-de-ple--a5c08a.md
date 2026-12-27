@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516540003/2023/821df957-2167-420a-9781-6bab83a06007/17062023SE_CONSTITUTIVA_SIGNAT.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/2516540003/2023/821df957-2167-420a-9781-6bab83a06007/17062023SE_CONSTITUTIVA_SIGNAT.pdf"
 pagines: 7
 paraules: 2808

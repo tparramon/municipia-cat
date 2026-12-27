@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17097"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709790004/2011/7f861c7a-8aa1-4ccb-a8d7-bb6821b4cacd/Ple%202011-03-24-eacat.docx"
-data: "2011"
+data: "2011-03-24"
 pdf: "https://media.seu-e.cat/acteca/1709790004/2011/7f861c7a-8aa1-4ccb-a8d7-bb6821b4cacd/Ple%202011-03-24-eacat.docx"
 pagines: 1
 paraules: 5057

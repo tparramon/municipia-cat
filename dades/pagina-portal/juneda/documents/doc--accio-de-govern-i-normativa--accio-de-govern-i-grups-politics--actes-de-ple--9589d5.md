@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2021/c2c617a7-5fb5-4d53-bdb1-d2fd99c89f8e/20220412_Acta_Acta%20de%20sessi%f3_ACTA%20PLE%20ORDINARI%2023-12-2021.pdf"
-data: "2021"
+data: "2021-12-23"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2021/c2c617a7-5fb5-4d53-bdb1-d2fd99c89f8e/20220412_Acta_Acta%20de%20sessi%f3_ACTA%20PLE%20ORDINARI%2023-12-2021.pdf"
 pagines: 30
 paraules: 11552

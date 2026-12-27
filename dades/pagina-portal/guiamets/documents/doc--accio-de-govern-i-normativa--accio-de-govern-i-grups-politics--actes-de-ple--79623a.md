@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2019/cb4823e0-eb73-489c-a2bb-3b6543e52841/1%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2021-03-2019.pdf"
-data: "2019"
+data: "2019-03-21"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2019/cb4823e0-eb73-489c-a2bb-3b6543e52841/1%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2021-03-2019.pdf"
 pagines: 15
 paraules: 5941

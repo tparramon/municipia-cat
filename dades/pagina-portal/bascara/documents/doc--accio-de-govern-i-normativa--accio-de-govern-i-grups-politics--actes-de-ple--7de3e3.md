@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2013/eb488de5-0c3e-4166-8bf1-9bd02b114fae/ACTA%20PLE%20ORDINARI%2011-10-2013.doc"
-data: "2013"
+data: "2013-10-11"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2013/eb488de5-0c3e-4166-8bf1-9bd02b114fae/ACTA%20PLE%20ORDINARI%2011-10-2013.doc"
 pagines: 1
 paraules: 2855

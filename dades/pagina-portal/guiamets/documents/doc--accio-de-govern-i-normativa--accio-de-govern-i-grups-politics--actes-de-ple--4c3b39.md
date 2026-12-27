@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2017/52a5a8ad-1b45-4b13-862a-ac285fd41895/7%20-ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2023-11-2017.pdf"
-data: "2017"
+data: "2017-11-23"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2017/52a5a8ad-1b45-4b13-862a-ac285fd41895/7%20-ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2023-11-2017.pdf"
 pagines: 8
 paraules: 2338

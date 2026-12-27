@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "Ple 27 de novembre de 2024 - Extraordinari"
 url: "https://www.perafita.cat/media/repository/CONVOC_CONVOCATORIA_22112024.pdf"
-data: "2024"
+data: "2024-11-22"
 pdf: "https://www.perafita.cat/media/repository/CONVOC_CONVOCATORIA_22112024.pdf"
 pagines: 1
 paraules: 168

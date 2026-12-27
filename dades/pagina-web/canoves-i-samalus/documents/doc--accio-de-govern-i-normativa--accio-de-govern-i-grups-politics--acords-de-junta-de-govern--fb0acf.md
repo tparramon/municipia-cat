@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acta-22"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2022/Acta_JGL_no22_30-11-2022.pdf"
-data: "2022"
+data: "2022-11-30"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2022/Acta_JGL_no22_30-11-2022.pdf"
 pagines: 21
 paraules: 5256

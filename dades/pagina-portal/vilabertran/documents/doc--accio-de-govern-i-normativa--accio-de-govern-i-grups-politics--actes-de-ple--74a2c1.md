@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2021/2c6d599c-5716-4ae4-8153-63599f8d2fbc/Acta%20JGL%20de%2002112011.pdf"
-data: "2021"
+data: "2011-11-02"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2021/2c6d599c-5716-4ae4-8153-63599f8d2fbc/Acta%20JGL%20de%2002112011.pdf"
 pagines: 6
 paraules: 2245

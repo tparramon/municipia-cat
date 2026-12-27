@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2017/8bf7a60b-d0dd-415a-ab6b-a6eb6d657cad/ACTA%20PLE%206%20ORDINARI%20DATA%2025102017.pdf"
-data: "2017"
+data: "2017-10-25"
 pdf: "https://media.seu-e.cat/acteca/817990004/2017/8bf7a60b-d0dd-415a-ab6b-a6eb6d657cad/ACTA%20PLE%206%20ORDINARI%20DATA%2025102017.pdf"
 pagines: 19
 paraules: 584

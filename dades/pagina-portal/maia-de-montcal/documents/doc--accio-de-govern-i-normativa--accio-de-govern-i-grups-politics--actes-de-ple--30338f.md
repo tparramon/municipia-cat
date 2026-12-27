@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2024/d232bc6a-5d64-4e58-a6dc-f664f5424204/04_2024_ACTA_SESSIO_ORDINARIA_14052024.docx.pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2024/d232bc6a-5d64-4e58-a6dc-f664f5424204/04_2024_ACTA_SESSIO_ORDINARIA_14052024.docx.pdf"
 pagines: 41
 paraules: 16112

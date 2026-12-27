@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704120002/2013/baf0221a-3cb6-48bf-8cd0-d394bde018cd/05.-%20PLE%20ORDINARI%2014-05-13.PDF"
-data: "2014-05-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/1704120002/2013/baf0221a-3cb6-48bf-8cd0-d394bde018cd/05.-%20PLE%20ORDINARI%2014-05-13.PDF"
 pagines: 12
 paraules: 4836

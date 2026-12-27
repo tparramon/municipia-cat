@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2024/74189add-915c-4a0e-af25-37607d4d92b3/10%20-%20%20Acta%20Ple%20Sessio%20Extraordinaria%2030-12-2024.pdf"
-data: "2024"
+data: "2024-12-30"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2024/74189add-915c-4a0e-af25-37607d4d92b3/10%20-%20%20Acta%20Ple%20Sessio%20Extraordinaria%2030-12-2024.pdf"
 pagines: 17
 paraules: 11153

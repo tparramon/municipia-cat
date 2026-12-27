@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2021/b888c6fd-5374-41fa-8322-de79d371b403/Acta%20Ple%20Extraordinari%2029-04-2021.pdf"
-data: "2021"
+data: "2021-04-29"
 pdf: "https://media.seu-e.cat/acteca/810690004/2021/b888c6fd-5374-41fa-8322-de79d371b403/Acta%20Ple%20Extraordinari%2029-04-2021.pdf"
 pagines: 17
 paraules: 7791

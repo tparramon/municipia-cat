@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2012/d4c3a127-6322-4912-8a10-7a89af735251/Acta%20extraordin%e0ria%2029-10-2012.pdf"
-data: "2012"
+data: "2012-10-29"
 pdf: "https://media.seu-e.cat/acteca/830670005/2012/d4c3a127-6322-4912-8a10-7a89af735251/Acta%20extraordin%e0ria%2029-10-2012.pdf"
 pagines: 2
 paraules: 344

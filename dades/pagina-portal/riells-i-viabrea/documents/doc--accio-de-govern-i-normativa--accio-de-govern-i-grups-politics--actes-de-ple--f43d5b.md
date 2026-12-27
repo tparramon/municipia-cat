@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2016/74be97dd-10e6-4cb9-9073-ddef07ef54c4/ACTA%2030-05-2016.%20TRAMESA%20TELEM%c0TICA.pdf"
-data: "2016"
+data: "2016-05-30"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2016/74be97dd-10e6-4cb9-9073-ddef07ef54c4/ACTA%2030-05-2016.%20TRAMESA%20TELEM%c0TICA.pdf"
 pagines: 19
 paraules: 7461

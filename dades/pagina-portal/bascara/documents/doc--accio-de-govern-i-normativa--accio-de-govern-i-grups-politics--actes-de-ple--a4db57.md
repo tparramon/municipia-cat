@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2019/b0daff27-9cd9-443e-9908-4acf280e223a/acta%2007032019%20signada%20sense%20annexes.pdf"
-data: "2019"
+data: "2019-03-07"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2019/b0daff27-9cd9-443e-9908-4acf280e223a/acta%2007032019%20signada%20sense%20annexes.pdf"
 pagines: 24
 paraules: 1608

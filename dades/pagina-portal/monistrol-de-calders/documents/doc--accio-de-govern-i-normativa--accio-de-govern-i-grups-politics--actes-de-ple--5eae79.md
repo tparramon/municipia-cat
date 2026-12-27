@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812870005/2015/1222f26f-036e-4af3-bf38-e989e9ee73c4/14-ACTA%20DEL%20PLE%20%2017-12-2015.ORDINARI.pdf"
-data: "2015"
+data: "2015-12-17"
 pdf: "https://media.seu-e.cat/acteca/812870005/2015/1222f26f-036e-4af3-bf38-e989e9ee73c4/14-ACTA%20DEL%20PLE%20%2017-12-2015.ORDINARI.pdf"
 pagines: 23
 paraules: 12205

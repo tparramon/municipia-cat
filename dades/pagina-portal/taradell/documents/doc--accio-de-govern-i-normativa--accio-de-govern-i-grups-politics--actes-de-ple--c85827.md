@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2019/28de721a-a1a3-4eb8-ba9b-7a1381a6a300/Ple%2011%202019-08-01.pdf"
-data: "2019"
+data: "2019-08-01"
 pdf: "https://media.seu-e.cat/acteca/827850006/2019/28de721a-a1a3-4eb8-ba9b-7a1381a6a300/Ple%2011%202019-08-01.pdf"
 pagines: 14
 paraules: 5054

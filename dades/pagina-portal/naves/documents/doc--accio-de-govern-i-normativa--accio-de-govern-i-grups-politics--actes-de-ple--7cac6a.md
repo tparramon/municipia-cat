@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2025/1d8a7924-1a25-41b7-a32a-fafb933e3e35/Acta%205-25%20del%20ple%20extraordinari%2028-08-2025.pdf"
-data: "2025"
+data: "2025-08-28"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2025/1d8a7924-1a25-41b7-a32a-fafb933e3e35/Acta%205-25%20del%20ple%20extraordinari%2028-08-2025.pdf"
 pagines: 3
 paraules: 931

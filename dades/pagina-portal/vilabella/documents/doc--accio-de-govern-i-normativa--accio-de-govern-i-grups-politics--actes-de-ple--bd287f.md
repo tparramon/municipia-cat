@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316520002/2010/c28fb7e0-7431-4bd8-b49d-016a022e3133/Acta%20de%20la%20sessi%f3%20ple%20de%202010-12-28%20ord.doc"
-data: "2010"
+data: "2010-12-28"
 pdf: "https://media.seu-e.cat/acteca/4316520002/2010/c28fb7e0-7431-4bd8-b49d-016a022e3133/Acta%20de%20la%20sessi%f3%20ple%20de%202010-12-28%20ord.doc"
 pagines: 1
 paraules: 2665

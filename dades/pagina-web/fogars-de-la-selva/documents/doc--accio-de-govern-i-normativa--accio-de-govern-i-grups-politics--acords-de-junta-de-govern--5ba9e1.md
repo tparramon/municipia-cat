@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08082"
 titol: "Acta Junta de Govern 30 de maig de 2025"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_de__junta/JG_2025/JG-30052025.pdf"
-data: "2025"
+data: "2025-05-30"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_de__junta/JG_2025/JG-30052025.pdf"
 pagines: 55
 paraules: 20508

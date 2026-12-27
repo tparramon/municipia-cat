@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25911"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591180001/2017/d306fba1-e44d-442a-8b44-f5a36a7072f1/acta22-09-2017%20ordina.doc"
-data: "2017"
+data: "2017-09-22"
 pdf: "https://media.seu-e.cat/acteca/2591180001/2017/d306fba1-e44d-442a-8b44-f5a36a7072f1/acta22-09-2017%20ordina.doc"
 pagines: 1
 paraules: 699

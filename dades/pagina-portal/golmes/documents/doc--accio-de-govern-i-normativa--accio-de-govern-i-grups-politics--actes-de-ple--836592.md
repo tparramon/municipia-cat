@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2019/1fa146ef-477b-4c87-b480-c03f173e33ef/1032%200006%202019%20ACTA%20PLE%20EXTRAORDINARI%20CARTIPAS%2006_20062019.pdf"
-data: "2019"
+data: "2019-06-20"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2019/1fa146ef-477b-4c87-b480-c03f173e33ef/1032%200006%202019%20ACTA%20PLE%20EXTRAORDINARI%20CARTIPAS%2006_20062019.pdf"
 pagines: 14
 paraules: 5385

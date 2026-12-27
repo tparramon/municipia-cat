@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "Acta de ple de 9 d'abril de 2026"
 url: "https://www.odena.cat/media/repository/actes_del_ple/plens_2026/ACTA_DEL_PLE_MUNICIPAL_2026-0003__Acta_ple_aprovada_09-04-2026_.pdf"
-data: "2026"
+data: "2026-04-09"
 pdf: "https://www.odena.cat/media/repository/actes_del_ple/plens_2026/ACTA_DEL_PLE_MUNICIPAL_2026-0003__Acta_ple_aprovada_09-04-2026_.pdf"
 pagines: 38
 paraules: 14216

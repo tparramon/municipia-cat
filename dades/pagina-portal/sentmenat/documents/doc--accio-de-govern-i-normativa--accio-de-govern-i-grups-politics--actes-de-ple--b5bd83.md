@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2012/cc1d2e76-b76c-46f6-a742-8edda3d57c77/ACTA%20PLE%2026-04-12.pdf"
-data: "2026-04-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/826710007/2012/cc1d2e76-b76c-46f6-a742-8edda3d57c77/ACTA%20PLE%2026-04-12.pdf"
 pagines: 17
 paraules: 9483

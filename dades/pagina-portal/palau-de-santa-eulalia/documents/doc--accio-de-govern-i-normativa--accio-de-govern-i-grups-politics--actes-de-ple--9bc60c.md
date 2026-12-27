@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711940003/2022/f3f4e487-d938-44c6-b309-b53813e1cfe5/ACTA%20PLE%20ORDINARI%2031052022.pdf"
-data: "2022"
+data: "2022-05-31"
 pdf: "https://media.seu-e.cat/acteca/1711940003/2022/f3f4e487-d938-44c6-b309-b53813e1cfe5/ACTA%20PLE%20ORDINARI%2031052022.pdf"
 pagines: 75
 paraules: 24279

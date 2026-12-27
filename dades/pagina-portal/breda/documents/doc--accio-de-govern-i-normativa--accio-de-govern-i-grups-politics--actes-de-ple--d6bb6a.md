@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702740003/2023/64eacf9d-a6d3-4d01-8403-98bc090daf94/REBUT_TR_EELL_ACTA_PLE2023000002_27032023%2015062023.pdf"
-data: "2023"
+data: "2023-03-27"
 pdf: "https://media.seu-e.cat/acteca/1702740003/2023/64eacf9d-a6d3-4d01-8403-98bc090daf94/REBUT_TR_EELL_ACTA_PLE2023000002_27032023%2015062023.pdf"
 pagines: 2
 paraules: 533

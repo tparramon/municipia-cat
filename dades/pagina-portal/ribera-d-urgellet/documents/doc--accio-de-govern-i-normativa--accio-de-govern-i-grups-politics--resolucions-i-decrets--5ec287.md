@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 82/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+82+APROVA+CONVENI+01092025.pdf/1dd2ba47-2a39-458a-9815-4fccc34c599f"
-data: "2025"
+data: "2025-09-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+82+APROVA+CONVENI+01092025.pdf/1dd2ba47-2a39-458a-9815-4fccc34c599f"
 pagines: 3
 paraules: 1051

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta Ple dia 17 de juny de 2023"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2023/P-17062023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2023/P-17062023.pdf"
 pagines: 9
 paraules: 3265

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 38/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+38+LLIC+OBRES+JOSEP+OBIOLS+18032021.pdf/24ab7a5a-8a7a-4387-8f3a-f542caf6774d"
-data: "2021"
+data: "2021-03-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+38+LLIC+OBRES+JOSEP+OBIOLS+18032021.pdf/24ab7a5a-8a7a-4387-8f3a-f542caf6774d"
 pagines: 2
 paraules: 567

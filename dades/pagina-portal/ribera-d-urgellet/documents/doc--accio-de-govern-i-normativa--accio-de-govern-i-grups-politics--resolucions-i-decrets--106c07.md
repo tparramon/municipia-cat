@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 136/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+136+SOL+BESTRETA+DEL+75%25+28102021.pdf/7751c62a-0402-4e22-927f-02cb92f3e0ee"
-data: "2021"
+data: "2021-10-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+136+SOL+BESTRETA+DEL+75%25+28102021.pdf/7751c62a-0402-4e22-927f-02cb92f3e0ee"
 pagines: 1
 paraules: 200

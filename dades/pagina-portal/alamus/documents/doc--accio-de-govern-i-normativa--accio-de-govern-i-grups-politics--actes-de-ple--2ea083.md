@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500450006/2021/371d75d5-dece-444f-9597-7dcf35f9ea48/8.2021%20Ple%2006-08-21%20AUT.pdf"
-data: "2006-08-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/2500450006/2021/371d75d5-dece-444f-9597-7dcf35f9ea48/8.2021%20Ple%2006-08-21%20AUT.pdf"
 pagines: 25
 paraules: 10377

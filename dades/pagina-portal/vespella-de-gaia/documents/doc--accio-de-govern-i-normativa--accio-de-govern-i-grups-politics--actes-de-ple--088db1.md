@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316490004/2025/d3a3ba55-b263-429a-8812-6879571bd95b/Acta%20ple%20ordinari%2030-7-2025.pdf"
-data: "2025"
+data: "2025-07-30"
 pdf: "https://media.seu-e.cat/acteca/4316490004/2025/d3a3ba55-b263-429a-8812-6879571bd95b/Acta%20ple%20ordinari%2030-7-2025.pdf"
 pagines: 19
 paraules: 7051

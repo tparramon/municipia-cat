@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 50/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+50+EDISTRIBUCION+30032023.pdf/2178a0d2-0aba-4e03-a2b0-5d14b61f766e"
-data: "2023"
+data: "2023-03-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+50+EDISTRIBUCION+30032023.pdf/2178a0d2-0aba-4e03-a2b0-5d14b61f766e"
 pagines: 2
 paraules: 597

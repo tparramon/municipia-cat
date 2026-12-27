@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 122/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+122+ADJUDICACIO+HIDRAULICA+25112025.pdf/dfc64c48-8285-4442-b305-511471f07674"
-data: "2025"
+data: "2025-11-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+122+ADJUDICACIO+HIDRAULICA+25112025.pdf/dfc64c48-8285-4442-b305-511471f07674"
 pagines: 2
 paraules: 478

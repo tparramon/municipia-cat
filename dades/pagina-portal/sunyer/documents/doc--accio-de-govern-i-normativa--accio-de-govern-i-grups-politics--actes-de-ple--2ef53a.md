@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2024/b2774ae2-1c10-4503-98a3-b6e0c5d87a25/ACTA%20DEL%20PLE%2023-07-2024.pdf"
-data: "2024"
+data: "2024-07-23"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2024/b2774ae2-1c10-4503-98a3-b6e0c5d87a25/ACTA%20DEL%20PLE%2023-07-2024.pdf"
 pagines: 8
 paraules: 3528

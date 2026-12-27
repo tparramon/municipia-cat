@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808260009/2021/9f2665d6-c76c-49b2-8f04-27c5d58cdc63/ACTA%20PLE%2026112021%20signada.pdf"
-data: "2021"
+data: "2021-11-26"
 pdf: "https://media.seu-e.cat/acteca/808260009/2021/9f2665d6-c76c-49b2-8f04-27c5d58cdc63/ACTA%20PLE%2026112021%20signada.pdf"
 pagines: 20
 paraules: 9343

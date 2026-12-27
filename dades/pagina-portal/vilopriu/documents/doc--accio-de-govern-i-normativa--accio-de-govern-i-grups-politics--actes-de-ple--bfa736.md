@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2015/c358647a-01fa-4752-b02b-32ae519876ff/8%20Sessio%20%2007-09-15.pdf"
-data: "2007-09-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2015/c358647a-01fa-4752-b02b-32ae519876ff/8%20Sessio%20%2007-09-15.pdf"
 pagines: 2
 paraules: 438

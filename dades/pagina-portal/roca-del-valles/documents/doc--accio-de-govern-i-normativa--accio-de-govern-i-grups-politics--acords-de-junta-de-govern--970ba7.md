@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-18: 16 d'octubre de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-10-16.pdf/952bd57e-f2c1-44eb-8c84-cb6ddac75417"
-data: "2026"
+data: "2026-10-16"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-10-16.pdf/952bd57e-f2c1-44eb-8c84-cb6ddac75417"
 pagines: 1
 paraules: 226

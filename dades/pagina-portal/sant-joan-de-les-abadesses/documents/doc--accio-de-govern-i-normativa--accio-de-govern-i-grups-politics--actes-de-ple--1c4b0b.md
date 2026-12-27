@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2011/d24c951b-26d4-40db-94ea-086e34e28228/Ple%20extraordinari%20i%20urgent%20de%2027-06-11.%20Cartip%e0s%20municipal..docx"
-data: "2027-06-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2011/d24c951b-26d4-40db-94ea-086e34e28228/Ple%20extraordinari%20i%20urgent%20de%2027-06-11.%20Cartip%e0s%20municipal..docx"
 pagines: 1
 paraules: 4864

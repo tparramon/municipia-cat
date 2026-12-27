@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2017/64d27941-a529-444b-8103-6ef7db7c4a52/ACTA%20DEL%20PLE%202017-0003%20[ACTA%20PLE%20ORDINARI%2015-06-2017].pdf"
-data: "2017"
+data: "2017-06-15"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2017/64d27941-a529-444b-8103-6ef7db7c4a52/ACTA%20DEL%20PLE%202017-0003%20[ACTA%20PLE%20ORDINARI%2015-06-2017].pdf"
 pagines: 28
 paraules: 15105

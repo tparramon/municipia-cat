@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308590004/2014/6633104f-48fb-4b83-8216-8dee49e9f9ac/acta%2010-04-14.doc"
-data: "2010-04-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/4308590004/2014/6633104f-48fb-4b83-8216-8dee49e9f9ac/acta%2010-04-14.doc"
 pagines: 1
 paraules: 1173

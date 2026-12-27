@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 153/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+153+LLIC+OBRES+DAVID+BUCHACA+17102024.pdf/40a46f91-eed5-411b-aae2-ca34e9411c1a"
-data: "2024"
+data: "2024-10-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+153+LLIC+OBRES+DAVID+BUCHACA+17102024.pdf/40a46f91-eed5-411b-aae2-ca34e9411c1a"
 pagines: 4
 paraules: 779

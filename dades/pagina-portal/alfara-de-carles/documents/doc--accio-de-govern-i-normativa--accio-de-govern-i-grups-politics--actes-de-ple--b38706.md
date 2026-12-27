@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2013/cb69405a-8f95-46a6-8b43-49b35229ed87/acta%20extraordinaria%202-8-2013.pdf"
-data: "2013"
+data: "2013-08-02"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2013/cb69405a-8f95-46a6-8b43-49b35229ed87/acta%20extraordinaria%202-8-2013.pdf"
 pagines: 16
 paraules: 5882

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302130008/2011/bb683037-c711-41b7-9ce0-dad166a38fac/ESBORRANY%20ACTA%20SESSIO%20PLE%2022-06-2011.pdf"
-data: "2011"
+data: "2011-06-22"
 pdf: "https://media.seu-e.cat/acteca/4302130008/2011/bb683037-c711-41b7-9ce0-dad166a38fac/ESBORRANY%20ACTA%20SESSIO%20PLE%2022-06-2011.pdf"
 pagines: 5
 paraules: 1136

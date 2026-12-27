@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2025/6042b133-7a54-4423-a3a2-7fa4c3219aad/ACTA%20PLE%20ORDINARI%2013-08-2025.pdf"
-data: "2025"
+data: "2025-08-13"
 pdf: "https://media.seu-e.cat/acteca/816400000/2025/6042b133-7a54-4423-a3a2-7fa4c3219aad/ACTA%20PLE%20ORDINARI%2013-08-2025.pdf"
 pagines: 127
 paraules: 65302

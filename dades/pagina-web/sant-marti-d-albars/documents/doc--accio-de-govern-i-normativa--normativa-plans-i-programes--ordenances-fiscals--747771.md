@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08225"
 titol: "Document Word 21. TAXA ACTIVITATS"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/normativa_fiscal/2027/OF_21_TAXA_ACTIVITATS_15072026.doc"
-data: "2027"
+data: "2026-07-15"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/normativa_fiscal/2027/OF_21_TAXA_ACTIVITATS_15072026.doc"
 pagines: 1
 paraules: 1869

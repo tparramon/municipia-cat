@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704050006/2012/6c309785-c4aa-4bec-aba6-507605bde606/ACTA%20RECTIFICADA%20ULTIMA%2030042012.pdf"
-data: "2012"
+data: "2012-04-30"
 pdf: "https://media.seu-e.cat/acteca/1704050006/2012/6c309785-c4aa-4bec-aba6-507605bde606/ACTA%20RECTIFICADA%20ULTIMA%2030042012.pdf"
 pagines: 10
 paraules: 4094

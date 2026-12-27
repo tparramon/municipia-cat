@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 61/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+61+APROVACIO+MODIF+2-25+20062025.pdf/c3eea21f-eb9c-4444-8142-3968371a9024"
-data: "2025"
+data: "2025-06-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+61+APROVACIO+MODIF+2-25+20062025.pdf/c3eea21f-eb9c-4444-8142-3968371a9024"
 pagines: 2
 paraules: 455

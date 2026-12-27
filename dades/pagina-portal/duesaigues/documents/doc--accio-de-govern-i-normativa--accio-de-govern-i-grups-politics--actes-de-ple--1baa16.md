@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43053"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305370005/2019/c8bfabab-299f-4abb-a29e-aea20a8fe2c7/1%20ACTA%20PLE%20EXT%2015-07-2019.pdf"
-data: "2019"
+data: "2019-07-15"
 pdf: "https://media.seu-e.cat/acteca/4305370005/2019/c8bfabab-299f-4abb-a29e-aea20a8fe2c7/1%20ACTA%20PLE%20EXT%2015-07-2019.pdf"
 pagines: 2
 paraules: 492

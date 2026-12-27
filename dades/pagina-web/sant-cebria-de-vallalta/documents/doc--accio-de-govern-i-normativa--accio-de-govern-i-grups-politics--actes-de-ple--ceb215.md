@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08203"
 titol: "Anunci de la convocatòria"
 url: "https://www.stcebria.cat/media/repository/documents_oficials/convocatories_Ple/2023/Anunci_de_la_convocatoria_02-11-2023.pdf"
-data: "2023"
+data: "2023-11-02"
 pdf: "https://www.stcebria.cat/media/repository/documents_oficials/convocatories_Ple/2023/Anunci_de_la_convocatoria_02-11-2023.pdf"
 pagines: 2
 paraules: 252

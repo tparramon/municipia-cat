@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706940003/2024/1eff3ed9-5e9c-4299-ba3c-2f4408dba49f/ACTA%2001%20PLE%20ORDINARI%2030012024.pdf"
-data: "2024"
+data: "2024-01-30"
 pdf: "https://media.seu-e.cat/acteca/1706940003/2024/1eff3ed9-5e9c-4299-ba3c-2f4408dba49f/ACTA%2001%20PLE%20ORDINARI%2030012024.pdf"
 pagines: 20
 paraules: 6650

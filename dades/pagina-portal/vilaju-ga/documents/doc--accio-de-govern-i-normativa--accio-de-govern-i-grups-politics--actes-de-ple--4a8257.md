@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2012/9aa179dc-aa82-41b5-93ba-8c81079267d7/Acta%20PE%2020-06-12.pdf"
-data: "2020-06-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2012/9aa179dc-aa82-41b5-93ba-8c81079267d7/Acta%20PE%2020-06-12.pdf"
 pagines: 8
 paraules: 2360

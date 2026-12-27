@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2023/9b0a0049-f7e2-4f0f-91a3-84d3ca0b5a3f/ACTA%20PLE%2014062023%20SIGNADA.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2023/9b0a0049-f7e2-4f0f-91a3-84d3ca0b5a3f/ACTA%20PLE%2014062023%20SIGNADA.pdf"
 pagines: 3
 paraules: 361

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2019/39eb2b0b-53db-4ddd-a753-953e35ea380a/ACTA%20PEX%20NUM.%2010-2019%20DE%2022-10-19%20EXTRACTE.pdf"
-data: "2022-10-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2019/39eb2b0b-53db-4ddd-a753-953e35ea380a/ACTA%20PEX%20NUM.%2010-2019%20DE%2022-10-19%20EXTRACTE.pdf"
 pagines: 2
 paraules: 609

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25113"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511370005/2012/eece0d82-378a-480e-870d-72b49dd2488f/ACTA%20DE%20LA%20SESSI%d3%20ORDIN%c0RIA%20DEL%20PLE07-06-2012.pdf"
-data: "2012"
+data: "2012-06-07"
 pdf: "https://media.seu-e.cat/acteca/2511370005/2012/eece0d82-378a-480e-870d-72b49dd2488f/ACTA%20DE%20LA%20SESSI%d3%20ORDIN%c0RIA%20DEL%20PLE07-06-2012.pdf"
 pagines: 9
 paraules: 4343

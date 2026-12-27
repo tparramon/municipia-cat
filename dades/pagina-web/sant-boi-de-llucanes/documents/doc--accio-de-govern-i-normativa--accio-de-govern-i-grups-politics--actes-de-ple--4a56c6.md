@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Convocatòria del ple ordinari del dia 20 de setembre de 2023"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_07/CONVOC_PLE_ORDINARI_20092023_14092023.pdf"
-data: "2023"
+data: "2023-09-20"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_07/CONVOC_PLE_ORDINARI_20092023_14092023.pdf"
 pagines: 1
 paraules: 296

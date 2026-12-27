@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25911"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591180001/2017/e52a8d21-29d5-4d8b-b69a-67665f9417b1/acta24-11-2017%20exordina.doc"
-data: "2017"
+data: "2017-11-24"
 pdf: "https://media.seu-e.cat/acteca/2591180001/2017/e52a8d21-29d5-4d8b-b69a-67665f9417b1/acta24-11-2017%20exordina.doc"
 pagines: 1
 paraules: 211

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43124"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312480001/2021/ea4bf6e1-4a62-44f3-a66b-a4b946dba3d5/ACTA%20PLE%204-2021%2001-06-2021.pdf"
-data: "2021"
+data: "2021-06-01"
 pdf: "https://media.seu-e.cat/acteca/4312480001/2021/ea4bf6e1-4a62-44f3-a66b-a4b946dba3d5/ACTA%20PLE%204-2021%2001-06-2021.pdf"
 pagines: 49
 paraules: 21621

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2019/aac39fe1-0f25-4188-868c-1a3cebdd63ba/4%20ACTA%20PLE%20EXTRAORDINARI%2017052019.pdf"
-data: "2019"
+data: "2019-05-17"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2019/aac39fe1-0f25-4188-868c-1a3cebdd63ba/4%20ACTA%20PLE%20EXTRAORDINARI%2017052019.pdf"
 pagines: 2
 paraules: 481

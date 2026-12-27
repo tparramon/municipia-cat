@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2025/9e18fa99-fbe8-447f-988c-3dd62e427692/ACTA%20PLENARIA%2003042025.pdf"
-data: "2025"
+data: "2025-04-03"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2025/9e18fa99-fbe8-447f-988c-3dd62e427692/ACTA%20PLENARIA%2003042025.pdf"
 pagines: 12
 paraules: 4822

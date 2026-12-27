@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516540003/2023/c2aceebe-0cf6-4e6a-9ee8-3eb10c6adf46/14062023SE-SIGNADA.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/2516540003/2023/c2aceebe-0cf6-4e6a-9ee8-3eb10c6adf46/14062023SE-SIGNADA.pdf"
 pagines: 2
 paraules: 467

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17130"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713060009/2016/83ba633a-9234-4ca4-b3dc-32098fcd10b0/acta%204-04-2016%20per%20penjar%20web.pdf"
-data: "2016"
+data: "2016-04-04"
 pdf: "https://media.seu-e.cat/acteca/1713060009/2016/83ba633a-9234-4ca4-b3dc-32098fcd10b0/acta%204-04-2016%20per%20penjar%20web.pdf"
 pagines: 13
 paraules: 3888

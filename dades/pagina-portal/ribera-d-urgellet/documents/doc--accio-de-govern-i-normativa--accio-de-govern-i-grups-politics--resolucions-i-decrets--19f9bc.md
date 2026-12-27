@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 123/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+123+APROV+LINIES+PRESSUPOST+23+13092022.pdf/30e77c40-5c5c-4b77-94de-a3c33f0ff05d"
-data: "2022"
+data: "2022-09-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+123+APROV+LINIES+PRESSUPOST+23+13092022.pdf/30e77c40-5c5c-4b77-94de-a3c33f0ff05d"
 pagines: 5
 paraules: 1486

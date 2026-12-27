@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2015/d65b874f-4ba1-4e76-880c-62cb7739cf2d/ACTA%20PLE%20EXTRAORDINARI%2013-06-2015.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/816400000/2015/d65b874f-4ba1-4e76-880c-62cb7739cf2d/ACTA%20PLE%20EXTRAORDINARI%2013-06-2015.pdf"
 pagines: 8
 paraules: 2795

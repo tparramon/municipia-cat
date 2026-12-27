@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827110007/2013/649cca29-40bd-49d2-af79-37c3f5a2f4a5/ACTA%2022042013%20aprovada%20ple%2031%20juliol%202013.pdf"
-data: "2013"
+data: "2013-04-22"
 pdf: "https://media.seu-e.cat/acteca/827110007/2013/649cca29-40bd-49d2-af79-37c3f5a2f4a5/ACTA%2022042013%20aprovada%20ple%2031%20juliol%202013.pdf"
 pagines: 21
 paraules: 9734

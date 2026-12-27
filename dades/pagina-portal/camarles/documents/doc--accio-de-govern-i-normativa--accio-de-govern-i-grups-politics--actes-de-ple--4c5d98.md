@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390390004/2022/84ae23ef-3b80-408e-9f9e-8000f64ec673/2-PLE%2001-04-2022.pdf"
-data: "2022"
+data: "2022-04-01"
 pdf: "https://media.seu-e.cat/acteca/4390390004/2022/84ae23ef-3b80-408e-9f9e-8000f64ec673/2-PLE%2001-04-2022.pdf"
 pagines: 20
 paraules: 9151

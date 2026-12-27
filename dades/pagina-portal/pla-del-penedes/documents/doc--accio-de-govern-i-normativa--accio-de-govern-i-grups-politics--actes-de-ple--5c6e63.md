@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2024/24a771cd-9020-4d4a-b602-fb08bb17ab23/ACTA%20PLE%20ORDINARI%2001-02-2024.pdf"
-data: "2024"
+data: "2024-02-01"
 pdf: "https://media.seu-e.cat/acteca/816400000/2024/24a771cd-9020-4d4a-b602-fb08bb17ab23/ACTA%20PLE%20ORDINARI%2001-02-2024.pdf"
 pagines: 56
 paraules: 30403

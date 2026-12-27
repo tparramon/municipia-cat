@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08145"
 titol: "Accedeix al Text Refós de les Ordenances Fiscals de l'Ajuntament per a l'any 2023"
 url: "https://seu-e.cat/documents/8596738/0/TEXT+REFOS+ORDENENCES+FISCALS+PER+A+2023_PLE+18102022.pdf/02d04211-8edb-49ab-9a06-97a2cb4944a7"
-data: "2023"
+data: "2022-10-18"
 pdf: "https://seu-e.cat/documents/8596738/0/TEXT+REFOS+ORDENENCES+FISCALS+PER+A+2023_PLE+18102022.pdf/02d04211-8edb-49ab-9a06-97a2cb4944a7"
 pagines: 188
 paraules: 81685

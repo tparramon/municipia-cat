@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "Ple de data 3 de febrer de 2023 - Ple Ordinari (1)"
 url: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2023/BAN_PLE_03022023.pdf"
-data: "2023"
+data: "2023-02-03"
 pdf: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2023/BAN_PLE_03022023.pdf"
 pagines: 1
 paraules: 395

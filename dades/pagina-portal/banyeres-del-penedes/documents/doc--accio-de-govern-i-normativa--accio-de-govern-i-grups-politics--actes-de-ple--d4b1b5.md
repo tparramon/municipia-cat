@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302060009/2016/e6cefe52-4eee-4bf3-98c0-5ca62b28276f/Acta%20PO%2022092016.pdf"
-data: "2016"
+data: "2016-09-22"
 pdf: "https://media.seu-e.cat/acteca/4302060009/2016/e6cefe52-4eee-4bf3-98c0-5ca62b28276f/Acta%20PO%2022092016.pdf"
 pagines: 73
 paraules: 32295

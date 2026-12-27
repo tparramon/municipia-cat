@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2015/8c95a59f-9286-4e25-a837-0c7b843311c6/6%20Sessio%2020-07-15.pdf"
-data: "2020-07-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2015/8c95a59f-9286-4e25-a837-0c7b843311c6/6%20Sessio%2020-07-15.pdf"
 pagines: 5
 paraules: 1408

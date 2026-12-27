@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2012/c10c17ad-ddde-434f-9ea9-654ef8ea3033/13.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%201-10-2012-AMB%20INTERVENCIONS.docx"
-data: "2012"
+data: "2012-10-01"
 pdf: "https://media.seu-e.cat/acteca/803700000/2012/c10c17ad-ddde-434f-9ea9-654ef8ea3033/13.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%201-10-2012-AMB%20INTERVENCIONS.docx"
 pagines: 1
 paraules: 5481

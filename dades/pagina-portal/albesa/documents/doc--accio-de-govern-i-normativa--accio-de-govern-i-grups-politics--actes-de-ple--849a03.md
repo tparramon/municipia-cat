@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2017/74b46665-2588-405b-bcb0-3beb49aa503e/08%20ACTA%20EXTRAORDINARIA%2022-11-17.pdf"
-data: "2022-11-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2017/74b46665-2588-405b-bcb0-3beb49aa503e/08%20ACTA%20EXTRAORDINARIA%2022-11-17.pdf"
 pagines: 5
 paraules: 1549

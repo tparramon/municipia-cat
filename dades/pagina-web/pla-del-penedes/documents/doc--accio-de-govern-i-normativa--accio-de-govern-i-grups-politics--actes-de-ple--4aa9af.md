@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Extraordinari del 5 de novembre del 2020"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_EXT._05-11-2020.pdf"
-data: "2020"
+data: "2020-11-05"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_EXT._05-11-2020.pdf"
 pagines: 102
 paraules: 46679

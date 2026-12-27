@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17202"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720230008/2013/021d9b79-9b31-4fd7-9159-08edccef7d01/1-%20Ordinari%2017-01-2013.pdf"
-data: "2013"
+data: "2013-01-17"
 pdf: "https://media.seu-e.cat/acteca/1720230008/2013/021d9b79-9b31-4fd7-9159-08edccef7d01/1-%20Ordinari%2017-01-2013.pdf"
 pagines: 21
 paraules: 5593

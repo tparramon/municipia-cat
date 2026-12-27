@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2022/15e78bcf-4af2-4bec-8247-b2d5fb14759e/acta%20del%20ple%20de%2021-9-2022.pdf"
-data: "2022"
+data: "2022-09-21"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2022/15e78bcf-4af2-4bec-8247-b2d5fb14759e/acta%20del%20ple%20de%2021-9-2022.pdf"
 pagines: 13
 paraules: 5090

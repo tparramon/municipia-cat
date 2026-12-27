@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2012/4b51ad84-5070-4716-ac67-fbedf5accf07/Ple%20extraordinari%2004-09-12.pdf"
-data: "2004-09-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/810690004/2012/4b51ad84-5070-4716-ac67-fbedf5accf07/Ple%20extraordinari%2004-09-12.pdf"
 pagines: 12
 paraules: 3911

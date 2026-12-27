@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17202"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720230008/2012/479da9f4-bbd0-4bde-b77f-e45cfe5070ed/13-%20Ordinari%2008-11-2012.pdf"
-data: "2012"
+data: "2012-11-08"
 pdf: "https://media.seu-e.cat/acteca/1720230008/2012/479da9f4-bbd0-4bde-b77f-e45cfe5070ed/13-%20Ordinari%2008-11-2012.pdf"
 pagines: 32
 paraules: 9553

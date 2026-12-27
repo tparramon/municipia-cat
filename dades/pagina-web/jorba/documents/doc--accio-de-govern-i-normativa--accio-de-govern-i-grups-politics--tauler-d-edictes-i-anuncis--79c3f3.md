@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Anunci"
 url: "https://www.jorba.cat/media/repository/anuncis/2026/ANUNCI_APROVACIO_INICIAL_PROJECTE_CAMP_GESPA_10062026.PDF"
-data: "2026"
+data: "2026-06-10"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2026/ANUNCI_APROVACIO_INICIAL_PROJECTE_CAMP_GESPA_10062026.PDF"
 pagines: 1
 paraules: 351

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2020/22f263fc-1050-4dec-b3a4-670254e3899e/1%20-%20PLE%20SE%2010-1-2020.pdf"
-data: "2020"
+data: "2020-01-10"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2020/22f263fc-1050-4dec-b3a4-670254e3899e/1%20-%20PLE%20SE%2010-1-2020.pdf"
 pagines: 5
 paraules: 1775

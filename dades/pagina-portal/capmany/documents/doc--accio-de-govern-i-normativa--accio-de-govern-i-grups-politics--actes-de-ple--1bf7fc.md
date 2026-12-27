@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2024/fb9f900b-8f21-41ab-8f06-abb8d778eeff/ACTA_PLE%20ORDINARI%20FEBRER%2002_2024%2029022024.pdf"
-data: "2024"
+data: "2024-02-29"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2024/fb9f900b-8f21-41ab-8f06-abb8d778eeff/ACTA_PLE%20ORDINARI%20FEBRER%2002_2024%2029022024.pdf"
 pagines: 24
 paraules: 12344

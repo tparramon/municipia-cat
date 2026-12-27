@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08129"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812900000/2021/5db8c9e1-8bac-41f1-a8b9-54af817ec0c0/03%20Ple%2019-04-2021.pdf"
-data: "2021"
+data: "2021-04-19"
 pdf: "https://media.seu-e.cat/acteca/812900000/2021/5db8c9e1-8bac-41f1-a8b9-54af817ec0c0/03%20Ple%2019-04-2021.pdf"
 pagines: 6
 paraules: 3981

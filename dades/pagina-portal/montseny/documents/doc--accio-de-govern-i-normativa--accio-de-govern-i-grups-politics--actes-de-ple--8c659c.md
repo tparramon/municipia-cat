@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2021/832714f4-756a-4677-9ca4-4daa8fe0694b/Acta%20Ple%2026042021.pdf"
-data: "2021"
+data: "2021-04-26"
 pdf: "https://media.seu-e.cat/acteca/813790004/2021/832714f4-756a-4677-9ca4-4daa8fe0694b/Acta%20Ple%2026042021.pdf"
 pagines: 18
 paraules: 1102

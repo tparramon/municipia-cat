@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25911"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591180001/2018/93a8d54f-2d3b-486b-9282-a2702d5372e5/acta%2002-03-2018%20ordina.doc"
-data: "2018"
+data: "2018-03-02"
 pdf: "https://media.seu-e.cat/acteca/2591180001/2018/93a8d54f-2d3b-486b-9282-a2702d5372e5/acta%2002-03-2018%20ordina.doc"
 pagines: 1
 paraules: 2813

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 73/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+73+LLIC+OBRES+ERIC+VALLE+15062026+%281%29.pdf/d897952c-b377-4160-b590-0700a0ce2cd5"
-data: "2026"
+data: "2026-06-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+73+LLIC+OBRES+ERIC+VALLE+15062026+%281%29.pdf/d897952c-b377-4160-b590-0700a0ce2cd5"
 pagines: 6
 paraules: 1265

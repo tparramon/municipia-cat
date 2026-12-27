@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513510007/2025/fa803548-39c6-46d7-9063-a53bf1721c32/20250617_Acta_ACTA%20DEL%20PLE%2031-03-2025.pdf"
-data: "2025"
+data: "2025-03-31"
 pdf: "https://media.seu-e.cat/acteca/2513510007/2025/fa803548-39c6-46d7-9063-a53bf1721c32/20250617_Acta_ACTA%20DEL%20PLE%2031-03-2025.pdf"
 pagines: 16
 paraules: 7738

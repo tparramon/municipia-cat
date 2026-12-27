@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 10/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+10+LLIC+OBRES+ANTONIO+BARRAL+22012024.pdf/e11b348b-bfb1-4fd0-bf1c-7cfc2dd33f29"
-data: "2024"
+data: "2024-01-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+10+LLIC+OBRES+ANTONIO+BARRAL+22012024.pdf/e11b348b-bfb1-4fd0-bf1c-7cfc2dd33f29"
 pagines: 5
 paraules: 1254

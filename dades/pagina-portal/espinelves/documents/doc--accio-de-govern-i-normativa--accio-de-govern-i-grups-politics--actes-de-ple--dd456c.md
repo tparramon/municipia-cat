@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2010/e3907fe0-347d-4cd0-81f7-d240fc2bee0c/Acta%20Ple_02112010.pdf"
-data: "2010"
+data: "2010-11-02"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2010/e3907fe0-347d-4cd0-81f7-d240fc2bee0c/Acta%20Ple_02112010.pdf"
 pagines: 2
 paraules: 663

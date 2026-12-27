@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2024/cf0ae1f4-4e1e-4079-b602-70e8710b921d/ACTA%20DEL%20PLE%20ORDINAR%20DE%20FEBRER%2012022024.pdf"
-data: "2024"
+data: "2024-02-12"
 pdf: "https://media.seu-e.cat/acteca/810000000/2024/cf0ae1f4-4e1e-4079-b602-70e8710b921d/ACTA%20DEL%20PLE%20ORDINAR%20DE%20FEBRER%2012022024.pdf"
 pagines: 67
 paraules: 49188

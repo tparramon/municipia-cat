@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 76/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+76+ADJUDICACIO+DIPOSIT+VELL+PARROQUIA+02052024.pdf/2edd2fbd-33aa-4b69-a30d-dd7557596c5f"
-data: "2024"
+data: "2024-05-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+76+ADJUDICACIO+DIPOSIT+VELL+PARROQUIA+02052024.pdf/2edd2fbd-33aa-4b69-a30d-dd7557596c5f"
 pagines: 2
 paraules: 503

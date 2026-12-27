@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2010/8f51e9a7-c5bc-4d81-8794-ea1c9ede066c/ACTA%20PLE%20ORDINARI%2001-10-2010.doc"
-data: "2010"
+data: "2010-10-01"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2010/8f51e9a7-c5bc-4d81-8794-ea1c9ede066c/ACTA%20PLE%20ORDINARI%2001-10-2010.doc"
 pagines: 1
 paraules: 1674

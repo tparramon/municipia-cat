@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302520002/2021/4786d6cd-636c-40f1-adb8-a73d37c2c018/Sessio_011_Acta_Ple_16122021.pdf"
-data: "2021"
+data: "2021-12-16"
 pdf: "https://media.seu-e.cat/acteca/4302520002/2021/4786d6cd-636c-40f1-adb8-a73d37c2c018/Sessio_011_Acta_Ple_16122021.pdf"
 pagines: 244
 paraules: 163475

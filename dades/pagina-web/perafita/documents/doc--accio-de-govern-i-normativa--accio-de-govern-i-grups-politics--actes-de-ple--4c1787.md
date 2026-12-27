@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "Ple 9 d'abril de 2024 - Ordinari"
 url: "https://www.perafita.cat/media/repository/ajuntament/regidors/2015-19/CONVOC_PLE_ORDINARI_9_D_ABRIL_03042024.pdf"
-data: "2024"
+data: "2024-04-03"
 pdf: "https://www.perafita.cat/media/repository/ajuntament/regidors/2015-19/CONVOC_PLE_ORDINARI_9_D_ABRIL_03042024.pdf"
 pagines: 1
 paraules: 252

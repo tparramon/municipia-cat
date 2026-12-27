@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2023/8b82ee1f-8151-425e-856a-1aded578348f/ACTA%20PLE%20EXT.%20URGENT%2020-04-2023.pdf"
-data: "2023"
+data: "2023-04-20"
 pdf: "https://media.seu-e.cat/acteca/816400000/2023/8b82ee1f-8151-425e-856a-1aded578348f/ACTA%20PLE%20EXT.%20URGENT%2020-04-2023.pdf"
 pagines: 4
 paraules: 942

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2025/5a3d3a71-7907-4b8c-9982-9b8df3db698a/ACTA%20DEL%20PLE%20ORDINARI%20DESEMBRE%202025%2022122025.pdf"
-data: "2025"
+data: "2025-12-22"
 pdf: "https://media.seu-e.cat/acteca/810000000/2025/5a3d3a71-7907-4b8c-9982-9b8df3db698a/ACTA%20DEL%20PLE%20ORDINARI%20DESEMBRE%202025%2022122025.pdf"
 pagines: 93
 paraules: 29679

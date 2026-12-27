@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43124"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312480001/2022/29794746-1e8b-4325-bc6f-f460d8ce52e2/ACTA%20PLE%205-2022%2025-10-2022.pdf"
-data: "2022"
+data: "2022-10-25"
 pdf: "https://media.seu-e.cat/acteca/4312480001/2022/29794746-1e8b-4325-bc6f-f460d8ce52e2/ACTA%20PLE%205-2022%2025-10-2022.pdf"
 pagines: 33
 paraules: 15389

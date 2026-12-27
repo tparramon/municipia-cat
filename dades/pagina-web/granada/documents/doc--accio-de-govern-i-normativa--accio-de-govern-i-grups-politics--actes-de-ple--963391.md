@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "Convocatòria ple"
 url: "https://www.lagranada.cat/media/repository/documents_generics/CONVOCATORIA_PLE_22-12-2026.pdf"
-data: "2026"
+data: "2026-12-22"
 pdf: "https://www.lagranada.cat/media/repository/documents_generics/CONVOCATORIA_PLE_22-12-2026.pdf"
 pagines: 2
 paraules: 388

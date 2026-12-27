@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25030"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503060009/2023/15848ff4-073a-4ac3-afa8-b6756b747dd8/03%2014-06-2023%20-Darrera%20sessi%f3-.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/2503060009/2023/15848ff4-073a-4ac3-afa8-b6756b747dd8/03%2014-06-2023%20-Darrera%20sessi%f3-.pdf"
 pagines: 2
 paraules: 600

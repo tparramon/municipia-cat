@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2020/17147a25-16eb-411a-ba65-7fb5ae1f4a1c/ACTA%20PLE%20ORDINARI%209-3-2020.pdf"
-data: "2020"
+data: "2020-03-09"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2020/17147a25-16eb-411a-ba65-7fb5ae1f4a1c/ACTA%20PLE%20ORDINARI%209-3-2020.pdf"
 pagines: 10
 paraules: 3362

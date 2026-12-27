@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824180001/2024/72f77831-7aea-445f-bd92-b0ac20f6609f/ACTA_PLE%203_2024%20EXTRAORDINARI%2013052024.pdf"
-data: "2024"
+data: "2024-05-13"
 pdf: "https://media.seu-e.cat/acteca/824180001/2024/72f77831-7aea-445f-bd92-b0ac20f6609f/ACTA_PLE%203_2024%20EXTRAORDINARI%2013052024.pdf"
 pagines: 3
 paraules: 919

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2022/4ba96c7a-8594-4d5e-98ff-5a51995efdae/Acta%20Ple%20extraordinari%2017-10-2022.pdf"
-data: "2022"
+data: "2022-10-17"
 pdf: "https://media.seu-e.cat/acteca/810690004/2022/4ba96c7a-8594-4d5e-98ff-5a51995efdae/Acta%20Ple%20extraordinari%2017-10-2022.pdf"
 pagines: 7
 paraules: 2399

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511160009/2011/fa375da1-8f83-448d-a37b-c0d264f2a12a/Acta%209%2008-07-11.doc"
-data: "2008-07-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/2511160009/2011/fa375da1-8f83-448d-a37b-c0d264f2a12a/Acta%209%2008-07-11.doc"
 pagines: 1
 paraules: 334

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2020/3f8134eb-7aba-4add-b6d1-21050896f16b/ACTA%2029-12-2020.pdf"
-data: "2020"
+data: "2020-12-29"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2020/3f8134eb-7aba-4add-b6d1-21050896f16b/ACTA%2029-12-2020.pdf"
 pagines: 12
 paraules: 4986

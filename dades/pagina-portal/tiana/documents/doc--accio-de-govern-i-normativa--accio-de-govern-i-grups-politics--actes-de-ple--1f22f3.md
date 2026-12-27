@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08282"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828240003/2025/6ceb60ef-786f-49b6-a39b-cbd4c855c29f/ACTA%20PLE%20MUNICIPAL%2007-10-25.pdf"
-data: "2007-10-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/828240003/2025/6ceb60ef-786f-49b6-a39b-cbd4c855c29f/ACTA%20PLE%20MUNICIPAL%2007-10-25.pdf"
 pagines: 28
 paraules: 7897

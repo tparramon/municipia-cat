@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "Ple de data 27 de febrer de 2025 - Ple Ordinari (12)"
 url: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2025/BAN_PLE_ORDINARI_1_27022025.pdf"
-data: "2025"
+data: "2025-02-27"
 pdf: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2025/BAN_PLE_ORDINARI_1_27022025.pdf"
 pagines: 2
 paraules: 828

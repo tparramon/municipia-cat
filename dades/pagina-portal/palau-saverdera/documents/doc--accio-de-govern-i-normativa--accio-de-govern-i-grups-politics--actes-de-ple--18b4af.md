@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17120"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712080001/2017/fea8ca01-8469-4b94-937f-83ab67566d1f/PLE%2009032017-ilovepdf-compressed.pdf"
-data: "2017"
+data: "2017-03-09"
 pdf: "https://media.seu-e.cat/acteca/1712080001/2017/fea8ca01-8469-4b94-937f-83ab67566d1f/PLE%2009032017-ilovepdf-compressed.pdf"
 pagines: 19
 paraules: 907

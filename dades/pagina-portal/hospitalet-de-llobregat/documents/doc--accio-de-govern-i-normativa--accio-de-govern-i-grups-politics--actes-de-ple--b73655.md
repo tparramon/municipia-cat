@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810170005/2012/d079dddf-a6b4-4427-a0b5-82ffcbf21f1d/Extractes%20Ple%20ordinari%20%2023-10-2012.pdf"
-data: "2012"
+data: "2012-10-23"
 pdf: "https://media.seu-e.cat/acteca/810170005/2012/d079dddf-a6b4-4427-a0b5-82ffcbf21f1d/Extractes%20Ple%20ordinari%20%2023-10-2012.pdf"
 pagines: 6
 paraules: 947

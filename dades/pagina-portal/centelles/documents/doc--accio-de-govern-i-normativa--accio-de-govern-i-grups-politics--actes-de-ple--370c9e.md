@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806730008/2015/fcb278e7-dd32-4c39-a229-cb7d467ad1f3/Ple%202015-09-03.pdf"
-data: "2015"
+data: "2015-09-03"
 pdf: "https://media.seu-e.cat/acteca/806730008/2015/fcb278e7-dd32-4c39-a229-cb7d467ad1f3/Ple%202015-09-03.pdf"
 pagines: 10
 paraules: 4523

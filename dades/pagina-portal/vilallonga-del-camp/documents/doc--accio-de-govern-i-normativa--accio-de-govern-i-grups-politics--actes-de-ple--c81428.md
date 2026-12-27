@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2016/5732845b-483f-4869-82d8-325ac0eafaba/ACTA%20DE%20LA%20SESSI%d3%20EXT.%20I%20URGENT%206-10-2016.docx"
-data: "2016"
+data: "2016-10-06"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2016/5732845b-483f-4869-82d8-325ac0eafaba/ACTA%20DE%20LA%20SESSI%d3%20EXT.%20I%20URGENT%206-10-2016.docx"
 pagines: 1
 paraules: 1109

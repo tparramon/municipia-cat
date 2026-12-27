@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43084"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308460009/2010/b433732e-20f2-4579-a05b-3e878bfc1a54/jgl13.2010_07122010_.pdf"
-data: "2010"
+data: "2010-12-07"
 pdf: "https://media.seu-e.cat/acteca/4308460009/2010/b433732e-20f2-4579-a05b-3e878bfc1a54/jgl13.2010_07122010_.pdf"
 pagines: 15
 paraules: 4576

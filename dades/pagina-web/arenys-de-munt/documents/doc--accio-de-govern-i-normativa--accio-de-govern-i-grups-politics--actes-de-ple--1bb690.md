@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "Ordre del dia"
 url: "https://www.arenysdemunt.cat/media/repository/anys/2026/secretaria/04_PLE_ORD_21-04-2026.pdf"
-data: "2026"
+data: "2026-04-21"
 pdf: "https://www.arenysdemunt.cat/media/repository/anys/2026/secretaria/04_PLE_ORD_21-04-2026.pdf"
 pagines: 1
 paraules: 488

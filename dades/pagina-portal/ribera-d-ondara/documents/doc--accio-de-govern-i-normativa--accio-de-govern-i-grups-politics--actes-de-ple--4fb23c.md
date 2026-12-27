@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2023/64dd5b27-46e1-43c4-bff7-1a3cffe4fbb5/ACTA%20PO%20N%daM.%209-2023%20DE%2008-11-2023%20extracte.pdf"
-data: "2023"
+data: "2023-11-08"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2023/64dd5b27-46e1-43c4-bff7-1a3cffe4fbb5/ACTA%20PO%20N%daM.%209-2023%20DE%2008-11-2023%20extracte.pdf"
 pagines: 4
 paraules: 913

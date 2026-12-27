@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2023/db6dbeb0-5c91-4671-8881-47e582c2f85f/08%20Ple%2029-06-2023%20-%20cartip%e0s%20municipal.pdf"
-data: "2023"
+data: "2023-06-29"
 pdf: "https://media.seu-e.cat/acteca/800760009/2023/db6dbeb0-5c91-4671-8881-47e582c2f85f/08%20Ple%2029-06-2023%20-%20cartip%e0s%20municipal.pdf"
 pagines: 30
 paraules: 8727

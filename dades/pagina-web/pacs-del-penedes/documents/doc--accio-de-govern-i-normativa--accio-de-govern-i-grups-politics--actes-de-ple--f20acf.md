@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 15 de setembre de 2020 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2020/Acta/05._AC-15-09-2020.SO.pdf"
-data: "2020"
+data: "2020-09-15"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2020/Acta/05._AC-15-09-2020.SO.pdf"
 pagines: 41
 paraules: 19289

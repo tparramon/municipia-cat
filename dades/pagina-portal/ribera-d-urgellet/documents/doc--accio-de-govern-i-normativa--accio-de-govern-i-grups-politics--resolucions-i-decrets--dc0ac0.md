@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 7/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+7+LLIC+OBRES+FONAVI+24012022.pdf/9356dcb6-8eab-4a69-88c9-bd93e4edcf56"
-data: "2022"
+data: "2022-01-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+7+LLIC+OBRES+FONAVI+24012022.pdf/9356dcb6-8eab-4a69-88c9-bd93e4edcf56"
 pagines: 2
 paraules: 575

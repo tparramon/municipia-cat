@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 20 de maig de 2019 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/06.AC-20-05-2019.SO.pdf"
-data: "2019"
+data: "2019-05-20"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/06.AC-20-05-2019.SO.pdf"
 pagines: 18
 paraules: 5314

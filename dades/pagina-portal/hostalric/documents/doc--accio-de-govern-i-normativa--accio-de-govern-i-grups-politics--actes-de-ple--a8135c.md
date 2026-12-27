@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17083"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708340003/2025/5d1434dd-23ca-4d23-b1e3-c40934cfa143/ACTA%20PLEO%2030092025%20SIGNADA.pdf"
-data: "2025"
+data: "2025-09-30"
 pdf: "https://media.seu-e.cat/acteca/1708340003/2025/5d1434dd-23ca-4d23-b1e3-c40934cfa143/ACTA%20PLEO%2030092025%20SIGNADA.pdf"
 pagines: 19
 paraules: 7894

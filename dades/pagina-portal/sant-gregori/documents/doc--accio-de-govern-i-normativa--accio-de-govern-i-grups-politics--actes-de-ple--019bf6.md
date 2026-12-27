@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2021/9f1adde3-0aec-440c-a362-04209c9cf2f5/4-Mar%e7%2031-03-2021_ACTA_extraordinaria.pdf"
-data: "2021"
+data: "2021-03-31"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2021/9f1adde3-0aec-440c-a362-04209c9cf2f5/4-Mar%e7%2031-03-2021_ACTA_extraordinaria.pdf"
 pagines: 5
 paraules: 1663

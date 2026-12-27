@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08286"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828610007/2010/626cf91b-a211-484d-b3cb-e279a6aafe5b/ple%202010-09-08%20%2044-VIII.doc"
-data: "2010"
+data: "2010-09-08"
 pdf: "https://media.seu-e.cat/acteca/828610007/2010/626cf91b-a211-484d-b3cb-e279a6aafe5b/ple%202010-09-08%20%2044-VIII.doc"
 pagines: 1
 paraules: 2627

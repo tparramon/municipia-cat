@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43150"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315080001/2015/e62b59bf-8ebb-4e06-a437-eb711d9ab95f/04%20Ple%2010-06-2015.pdf"
-data: "2015"
+data: "2015-06-10"
 pdf: "https://media.seu-e.cat/acteca/4315080001/2015/e62b59bf-8ebb-4e06-a437-eb711d9ab95f/04%20Ple%2010-06-2015.pdf"
 pagines: 2
 paraules: 603

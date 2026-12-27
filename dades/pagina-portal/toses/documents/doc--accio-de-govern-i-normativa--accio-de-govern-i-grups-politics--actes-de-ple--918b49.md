@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2018/77ff16e7-1e18-4236-bb85-726156ea880b/1.%20ACTA%2023-01-2018%20ordinaria.pdf"
-data: "2018"
+data: "2018-01-23"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2018/77ff16e7-1e18-4236-bb85-726156ea880b/1.%20ACTA%2023-01-2018%20ordinaria.pdf"
 pagines: 19
 paraules: 7905

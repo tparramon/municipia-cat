@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806730008/2012/8344e081-5dcc-4f05-8b53-29875e234958/Ple%202012-03-28.doc"
-data: "2012"
+data: "2012-03-28"
 pdf: "https://media.seu-e.cat/acteca/806730008/2012/8344e081-5dcc-4f05-8b53-29875e234958/Ple%202012-03-28.doc"
 pagines: 1
 paraules: 4971

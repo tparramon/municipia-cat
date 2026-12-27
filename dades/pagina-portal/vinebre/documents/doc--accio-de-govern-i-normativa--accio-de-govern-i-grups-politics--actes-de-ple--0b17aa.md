@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317790004/2017/2fed2cca-ee3b-4fa3-ae2d-4df6c23a47ee/04%20Acta%2004-04-28.pdf"
-data: "2004-04-28"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/4317790004/2017/2fed2cca-ee3b-4fa3-ae2d-4df6c23a47ee/04%20Acta%2004-04-28.pdf"
 pagines: 9
 paraules: 2782

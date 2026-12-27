@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "Ple de data 14 de juny de 2023 - Ple Extraordinari (5)"
 url: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2023/BAN_PLE_EXTRAORDINARI_14062023.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2023/BAN_PLE_EXTRAORDINARI_14062023.pdf"
 pagines: 1
 paraules: 141

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2025/59f491d7-3e38-4ae7-982a-50840d761aae/13%20-%20Acta%20n%BA%2013%20-%20Ple%2018-12-2025%20extraordinari.pdf"
-data: "2025"
+data: "2025-12-18"
 pdf: "https://media.seu-e.cat/acteca/804620002/2025/59f491d7-3e38-4ae7-982a-50840d761aae/13%20-%20Acta%20n%BA%2013%20-%20Ple%2018-12-2025%20extraordinari.pdf"
 pagines: 55
 paraules: 19443

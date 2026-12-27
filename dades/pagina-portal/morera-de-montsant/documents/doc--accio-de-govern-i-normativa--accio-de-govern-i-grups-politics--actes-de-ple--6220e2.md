@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309600000/2023/8fae028e-8d32-4283-bdc0-acd4db863d4e/17062023_Ple%20constitucio.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/4309600000/2023/8fae028e-8d32-4283-bdc0-acd4db863d4e/17062023_Ple%20constitucio.pdf"
 pagines: 15
 paraules: 6149

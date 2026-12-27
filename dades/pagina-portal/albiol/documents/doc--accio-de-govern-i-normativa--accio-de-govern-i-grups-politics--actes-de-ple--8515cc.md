@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2020/3bf8f67c-438f-45d7-a14c-48d5fc411d6d/4-%20ACTA%20DE%207-10-2020.pdf"
-data: "2020"
+data: "2020-10-07"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2020/3bf8f67c-438f-45d7-a14c-48d5fc411d6d/4-%20ACTA%20DE%207-10-2020.pdf"
 pagines: 40
 paraules: 17033

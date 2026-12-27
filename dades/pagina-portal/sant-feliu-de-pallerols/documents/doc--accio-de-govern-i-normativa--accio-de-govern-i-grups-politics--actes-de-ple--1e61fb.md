@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17161"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716160009/2020/c471ddc2-ee93-4515-a111-c64a8c907faa/ACTA_dades_personals_PLE_ORDINARI_14122020.pdf"
-data: "2020"
+data: "2020-12-14"
 pdf: "https://media.seu-e.cat/acteca/1716160009/2020/c471ddc2-ee93-4515-a111-c64a8c907faa/ACTA_dades_personals_PLE_ORDINARI_14122020.pdf"
 pagines: 64
 paraules: 27142

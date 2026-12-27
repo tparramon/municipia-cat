@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309440003/2026/4d3364c5-9a4c-4f92-8662-f4fa75b94811/3%20.%20ACTA%20Ple%20Extr.Urgent%20n%fam-3%20de%2031-03-2026.pdf"
-data: "2026"
+data: "2026-03-31"
 pdf: "https://media.seu-e.cat/acteca/4309440003/2026/4d3364c5-9a4c-4f92-8662-f4fa75b94811/3%20.%20ACTA%20Ple%20Extr.Urgent%20n%fam-3%20de%2031-03-2026.pdf"
 pagines: 5
 paraules: 1653

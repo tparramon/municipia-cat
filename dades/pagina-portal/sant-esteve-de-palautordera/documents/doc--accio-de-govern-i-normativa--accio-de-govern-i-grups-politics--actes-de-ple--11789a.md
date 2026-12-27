@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2022/392ce29e-42e4-4a4f-bad7-bcab046df019/20220517_Acta_Acta_Acta%20de%20Ple%20sessi%f3%20extraordin%e0ria%206-4-2022.pdf"
-data: "2022"
+data: "2022-04-06"
 pdf: "https://media.seu-e.cat/acteca/820740003/2022/392ce29e-42e4-4a4f-bad7-bcab046df019/20220517_Acta_Acta_Acta%20de%20Ple%20sessi%f3%20extraordin%e0ria%206-4-2022.pdf"
 pagines: 28
 paraules: 11187

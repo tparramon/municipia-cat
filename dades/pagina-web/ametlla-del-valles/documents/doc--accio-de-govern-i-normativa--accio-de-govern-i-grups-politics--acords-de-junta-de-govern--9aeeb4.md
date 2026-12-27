@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Acta de la Junta de Govern Local del dia 25 de juny de 2026"
 url: "https://www.ametlla.cat/media/repository/jgl/2026/JUNY/ACTA_DE_JUNTA_DE_GOVERN_2026-0023__ESBORRANY_ACTA_25-06-2026__Anonimitzada.pdf"
-data: "2026"
+data: "2026-06-25"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2026/JUNY/ACTA_DE_JUNTA_DE_GOVERN_2026-0023__ESBORRANY_ACTA_25-06-2026__Anonimitzada.pdf"
 pagines: 11
 paraules: 4894

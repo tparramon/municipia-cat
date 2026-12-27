@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2023/a8f4e136-ee82-40e3-8a20-2d63829dc0ad/Acta%20PLE%202%20ordinaria%20de%20data%2026042023.pdf"
-data: "2023"
+data: "2023-04-26"
 pdf: "https://media.seu-e.cat/acteca/817990004/2023/a8f4e136-ee82-40e3-8a20-2d63829dc0ad/Acta%20PLE%202%20ordinaria%20de%20data%2026042023.pdf"
 pagines: 14
 paraules: 3460

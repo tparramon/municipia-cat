@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple dia 30 de setembre de 2016"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/P-30092016.pdf"
-data: "2016"
+data: "2016-09-30"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/P-30092016.pdf"
 pagines: 18
 paraules: 5592

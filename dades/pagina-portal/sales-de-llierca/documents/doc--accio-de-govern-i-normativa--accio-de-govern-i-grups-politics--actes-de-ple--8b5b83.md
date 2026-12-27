@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2014/690fca32-2dfb-485c-8efa-827ee1f2ceaf/PLE%2027-03-2014.pdf"
-data: "2014"
+data: "2014-03-27"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2014/690fca32-2dfb-485c-8efa-827ee1f2ceaf/PLE%2027-03-2014.pdf"
 pagines: 10
 paraules: 2868

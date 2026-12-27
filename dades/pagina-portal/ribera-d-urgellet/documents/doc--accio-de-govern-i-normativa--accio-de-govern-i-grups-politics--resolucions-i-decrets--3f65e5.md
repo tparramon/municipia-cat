@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 118/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+118+JOAQUIM+MASA+19112025.pdf/9b22a51f-26a6-44bc-87bf-55b58b893628"
-data: "2025"
+data: "2025-11-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+118+JOAQUIM+MASA+19112025.pdf/9b22a51f-26a6-44bc-87bf-55b58b893628"
 pagines: 2
 paraules: 37

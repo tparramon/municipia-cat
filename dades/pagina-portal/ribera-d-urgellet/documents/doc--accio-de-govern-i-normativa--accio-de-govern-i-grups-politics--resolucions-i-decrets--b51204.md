@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 154/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+154+LLIC+OBRES+JUAN+GABRIEL+VARGAS+17102024.pdf/29912ad6-5a21-47c0-8e60-c6715fc16f58"
-data: "2024"
+data: "2024-10-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+154+LLIC+OBRES+JUAN+GABRIEL+VARGAS+17102024.pdf/29912ad6-5a21-47c0-8e60-c6715fc16f58"
 pagines: 6
 paraules: 1522

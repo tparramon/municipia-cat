@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302650006/2021/0e40d0f9-2e70-4c5a-8379-37d3462ca725/PLE%20EXTRAORDINARI%2020012021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/4302650006/2021/0e40d0f9-2e70-4c5a-8379-37d3462ca725/PLE%20EXTRAORDINARI%2020012021.pdf"
 pagines: 2
 paraules: 577

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 41/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+41+NEUS+TRENCH+07052025.pdf/63fd3736-3820-414b-9ff8-4e40c2708aaf"
-data: "2025"
+data: "2025-05-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+41+NEUS+TRENCH+07052025.pdf/63fd3736-3820-414b-9ff8-4e40c2708aaf"
 pagines: 2
 paraules: 387

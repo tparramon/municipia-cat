@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2019/567422eb-9721-4659-8c8a-2e90a1ffd531/5.%20Acta%2029-4-2019%20anonimitzada.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://media.seu-e.cat/acteca/801800000/2019/567422eb-9721-4659-8c8a-2e90a1ffd531/5.%20Acta%2029-4-2019%20anonimitzada.pdf"
 pagines: 15
 paraules: 5790

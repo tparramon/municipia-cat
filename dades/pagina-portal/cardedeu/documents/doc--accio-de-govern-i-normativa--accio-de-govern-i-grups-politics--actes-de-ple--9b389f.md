@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2025/b5a8eb9d-88fd-4691-b146-5ef5bf0057de/06%20-%20Acta%20n%BA%206%20-%20Ple%2029-05-2025.pdf"
-data: "2025"
+data: "2025-05-29"
 pdf: "https://media.seu-e.cat/acteca/804620002/2025/b5a8eb9d-88fd-4691-b146-5ef5bf0057de/06%20-%20Acta%20n%BA%206%20-%20Ple%2029-05-2025.pdf"
 pagines: 72
 paraules: 26096

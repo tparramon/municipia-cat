@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2022/66411168-2902-4a30-931c-4f525feb990b/20220330_Acta_Acta_ACTA%20DEL%20PLE%202022-0001%20[Acta%20Ple%20extraordinari%202%20de%20febrer%20de%202022%20aprovada%20Ple%2023-2-2022]-2.pdf"
-data: "2022"
+data: "2022-02-23"
 pdf: "https://media.seu-e.cat/acteca/820740003/2022/66411168-2902-4a30-931c-4f525feb990b/20220330_Acta_Acta_ACTA%20DEL%20PLE%202022-0001%20[Acta%20Ple%20extraordinari%202%20de%20febrer%20de%202022%20aprovada%20Ple%2023-2-2022]-2.pdf"
 pagines: 30
 paraules: 12382

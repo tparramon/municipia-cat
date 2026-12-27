@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2014/ea494410-28ac-4630-ade6-22886e7ff1ff/Acta%20Ple%2008-04-2014.doc"
-data: "2014"
+data: "2014-04-08"
 pdf: "https://media.seu-e.cat/acteca/808110007/2014/ea494410-28ac-4630-ade6-22886e7ff1ff/Acta%20Ple%2008-04-2014.doc"
 pagines: 1
 paraules: 1993

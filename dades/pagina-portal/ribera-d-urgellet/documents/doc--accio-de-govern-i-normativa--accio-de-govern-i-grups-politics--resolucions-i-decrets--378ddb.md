@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 95/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+95+LLIC+OBRES+ANNA+I+MARTA+EZQUERRA+27072021.pdf/2e3a7bea-c60f-4de5-a688-cf12ba950566"
-data: "2021"
+data: "2021-07-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+95+LLIC+OBRES+ANNA+I+MARTA+EZQUERRA+27072021.pdf/2e3a7bea-c60f-4de5-a688-cf12ba950566"
 pagines: 2
 paraules: 572

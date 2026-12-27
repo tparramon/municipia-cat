@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390390004/2020/cc4bd361-798d-4660-b0d0-c1cf3ec27b42/7-Ple%2029-10-2020.pdf"
-data: "2020"
+data: "2020-10-29"
 pdf: "https://media.seu-e.cat/acteca/4390390004/2020/cc4bd361-798d-4660-b0d0-c1cf3ec27b42/7-Ple%2029-10-2020.pdf"
 pagines: 54
 paraules: 27035

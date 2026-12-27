@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302650006/2020/7df33aa7-7a2b-48f0-aa00-d884ec763e01/PLE%20ORDINARI%2028072020.pdf"
-data: "2020"
+data: "2020-07-28"
 pdf: "https://media.seu-e.cat/acteca/4302650006/2020/7df33aa7-7a2b-48f0-aa00-d884ec763e01/PLE%20ORDINARI%2028072020.pdf"
 pagines: 27
 paraules: 11832

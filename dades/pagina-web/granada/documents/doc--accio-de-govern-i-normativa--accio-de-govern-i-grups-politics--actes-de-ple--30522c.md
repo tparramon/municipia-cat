@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "Acta del Ple"
 url: "https://www.lagranada.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_NUM_1_DEL_24-3-2026.pdf"
-data: "2026"
+data: "2026-03-24"
 pdf: "https://www.lagranada.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_NUM_1_DEL_24-3-2026.pdf"
 pagines: 18
 paraules: 8761

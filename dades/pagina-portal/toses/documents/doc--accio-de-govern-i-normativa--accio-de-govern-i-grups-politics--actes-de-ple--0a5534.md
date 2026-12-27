@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2026/716c11db-6ef2-4344-85c4-af5f228d2301/Acta_Ple_ordinari_24-03-2026.pdf"
-data: "2026"
+data: "2026-03-24"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2026/716c11db-6ef2-4344-85c4-af5f228d2301/Acta_Ple_ordinari_24-03-2026.pdf"
 pagines: 29
 paraules: 9496

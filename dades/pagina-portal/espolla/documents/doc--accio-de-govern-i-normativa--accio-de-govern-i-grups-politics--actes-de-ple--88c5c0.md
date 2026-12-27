@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2022/e7e1cc45-b983-4ceb-98a8-059226faf9e5/ACTA_PLE%20EXTRAORDINARI%2005_2022%2025102022.pdf"
-data: "2022"
+data: "2022-10-25"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2022/e7e1cc45-b983-4ceb-98a8-059226faf9e5/ACTA_PLE%20EXTRAORDINARI%2005_2022%2025102022.pdf"
 pagines: 5
 paraules: 2374

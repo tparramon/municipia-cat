@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2020/46a46a8c-528c-42ce-89ca-232b12985594/8%20-%20Acta%20Ple%20SE%2017-12-2020.pdf"
-data: "2020"
+data: "2020-12-17"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2020/46a46a8c-528c-42ce-89ca-232b12985594/8%20-%20Acta%20Ple%20SE%2017-12-2020.pdf"
 pagines: 15
 paraules: 8513

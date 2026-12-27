@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2011/1e2ce59a-fe36-4e44-bc7d-22ec9ce66efa/ACTA%20PLE%20DE%2025-03-11.DOC"
-data: "2025-03-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2011/1e2ce59a-fe36-4e44-bc7d-22ec9ce66efa/ACTA%20PLE%20DE%2025-03-11.DOC"
 pagines: 1
 paraules: 7775

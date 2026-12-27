@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Acta de constitució del tribunal de selecció del procés de selecció mitjançant concurs-oposició lliure d'una plaça d'auxiliar administratiu/iva mitjançant nomenament d'un fucnionari/aÌ€ria interí/na per substitució transitoÌ€ria del seu titular i constitució d'una borsa de treball per cobrir futures substitucions i vacants."
 url: "https://www.jorba.cat/media/repository/anuncis/2024/ACTA_CONSTIT_TRIB_PROVA_CATALA_SELEC_AUX_ADMIN_SUBSTIT_29022024.pdf"
-data: "2024"
+data: "2024-02-29"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2024/ACTA_CONSTIT_TRIB_PROVA_CATALA_SELEC_AUX_ADMIN_SUBSTIT_29022024.pdf"
 pagines: 2
 paraules: 655

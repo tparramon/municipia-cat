@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni Esclerosi Múltiple"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CERT_JGL_SUBVENCIO-DIRECTA-FUNDACIO-ESCLEROSI-MULTIPLE-2023_13112023.pdf"
-data: "2024"
+data: "2023-11-13"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CERT_JGL_SUBVENCIO-DIRECTA-FUNDACIO-ESCLEROSI-MULTIPLE-2023_13112023.pdf"
 pagines: 3
 paraules: 1083

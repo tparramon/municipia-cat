@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2021/712f6d93-acbb-406e-b344-676d18c7cfcf/05-%20Acta%20n%BA%205%20-%20Ple%2027-05-2021.pdf"
-data: "2021"
+data: "2021-05-27"
 pdf: "https://media.seu-e.cat/acteca/804620002/2021/712f6d93-acbb-406e-b344-676d18c7cfcf/05-%20Acta%20n%BA%205%20-%20Ple%2027-05-2021.pdf"
 pagines: 32
 paraules: 11534

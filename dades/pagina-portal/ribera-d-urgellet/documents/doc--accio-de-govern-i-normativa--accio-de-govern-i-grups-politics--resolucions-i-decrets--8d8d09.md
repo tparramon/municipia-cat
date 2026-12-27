@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 187/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+187+NEUS+SERRACANTA+13122024.pdf/5e156bc0-786c-454a-9ac9-e49d4b61635f"
-data: "2024"
+data: "2024-12-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+187+NEUS+SERRACANTA+13122024.pdf/5e156bc0-786c-454a-9ac9-e49d4b61635f"
 pagines: 2
 paraules: 611

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 90/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+90+PAGAMENTS+JULIOL+27072023+.pdf/e6364de3-58ae-4269-957b-7c76f29b4f6f"
-data: "2023"
+data: "2023-07-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+90+PAGAMENTS+JULIOL+27072023+.pdf/e6364de3-58ae-4269-957b-7c76f29b4f6f"
 pagines: 1
 paraules: 132

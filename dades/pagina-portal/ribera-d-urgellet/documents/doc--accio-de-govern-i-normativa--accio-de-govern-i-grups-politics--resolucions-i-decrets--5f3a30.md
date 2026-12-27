@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 64/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+64+PINX%C3%8DN+26052021.pdf/ebb1d2ab-75cf-4fdb-a184-1ad4cd8cbef7"
-data: "2021"
+data: "2021-05-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+64+PINX%C3%8DN+26052021.pdf/ebb1d2ab-75cf-4fdb-a184-1ad4cd8cbef7"
 pagines: 1
 paraules: 163

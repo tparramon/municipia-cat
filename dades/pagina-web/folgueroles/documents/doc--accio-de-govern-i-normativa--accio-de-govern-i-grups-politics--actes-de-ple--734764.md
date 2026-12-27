@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta del Ple extraordinari del 3 de novembre de 2026"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2026/ACTA_PLE_03112026_SIGNADA.pdf"
-data: "2026"
+data: "2026-11-03"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2026/ACTA_PLE_03112026_SIGNADA.pdf"
 pagines: 3
 paraules: 1171

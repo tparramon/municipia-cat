@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2520810007/2010/123b7bae-d5b2-47d4-8a0c-70ce0b6c61f1/Acta%2007-10,%2022-11-10.doc"
-data: "2022-11-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/2520810007/2010/123b7bae-d5b2-47d4-8a0c-70ce0b6c61f1/Acta%2007-10,%2022-11-10.doc"
 pagines: 1
 paraules: 1173

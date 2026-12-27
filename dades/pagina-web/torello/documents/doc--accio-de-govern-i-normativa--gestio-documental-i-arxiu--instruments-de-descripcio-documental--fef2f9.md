@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-de
 municipi: "08285"
 titol: "Registre d’eliminacions de documents (actualització novembre 2026)"
 url: "https://torello.cat/arxiu/wp-content/uploads/2026/11/Registre-deliminacions-23112026.xlsx"
-data: "2026"
+data: "2026-11-23"
 pdf: "https://torello.cat/arxiu/wp-content/uploads/2026/11/Registre-deliminacions-23112026.xlsx"
 pagines: 1
 paraules: 2963

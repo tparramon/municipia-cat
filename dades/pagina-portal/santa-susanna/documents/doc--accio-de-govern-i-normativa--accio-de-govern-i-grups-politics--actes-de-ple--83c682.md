@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2018/fce29b8d-afae-4e46-a23a-6327f6a0cf34/6.%20APEXUR30102018_signada.pdf"
-data: "2018"
+data: "2018-10-30"
 pdf: "https://media.seu-e.cat/acteca/826130008/2018/fce29b8d-afae-4e46-a23a-6327f6a0cf34/6.%20APEXUR30102018_signada.pdf"
 pagines: 16
 paraules: 928

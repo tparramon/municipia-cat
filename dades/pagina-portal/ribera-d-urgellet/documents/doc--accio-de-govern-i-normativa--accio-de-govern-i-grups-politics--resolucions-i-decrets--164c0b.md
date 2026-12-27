@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 133/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+133+LLIC+OBRES+ROSA+MARIA+FAUS+18102021.pdf/de271ce2-e3ee-489d-a5b9-e25ef6464300"
-data: "2021"
+data: "2021-10-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+133+LLIC+OBRES+ROSA+MARIA+FAUS+18102021.pdf/de271ce2-e3ee-489d-a5b9-e25ef6464300"
 pagines: 2
 paraules: 567

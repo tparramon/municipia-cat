@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08044"
 titol: "ACORDS JUNTA 2022-04-20"
 url: "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-04-20/d2952a52-c530-48a6-8ecc-64381540a4a6"
-data: "2022"
+data: "2022-04-20"
 pdf: "https://www.seu-e.cat/documents/27911/15093329/ACORDS+JUNTA+2022-04-20/d2952a52-c530-48a6-8ecc-64381540a4a6"
 pagines: 11
 paraules: 2944

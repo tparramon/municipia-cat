@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314440003/2013/016ed6ba-9db4-4f1a-9d49-bb797d8f8bc6/13%20ple%2017-06-2013.pdf"
-data: "2013"
+data: "2013-06-17"
 pdf: "https://media.seu-e.cat/acteca/4314440003/2013/016ed6ba-9db4-4f1a-9d49-bb797d8f8bc6/13%20ple%2017-06-2013.pdf"
 pagines: 9
 paraules: 5367

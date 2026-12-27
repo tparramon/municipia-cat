@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2020/5426fdcf-1887-4b16-ad8e-3846e754adec/07-17-20%20ACTA%20DEL%20PLE%202020-0001%2017-07-2020.pdf"
-data: "2020"
+data: "2020-07-17"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2020/5426fdcf-1887-4b16-ad8e-3846e754adec/07-17-20%20ACTA%20DEL%20PLE%202020-0001%2017-07-2020.pdf"
 pagines: 40
 paraules: 13869

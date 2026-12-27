@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17175"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717530008/2021/6aa9a8e5-4f06-4f4a-b9fa-aceb6546d377/07.1%20sessi%f3%20ordinaria%2028062021.pdf"
-data: "2021"
+data: "2021-06-28"
 pdf: "https://media.seu-e.cat/acteca/1717530008/2021/6aa9a8e5-4f06-4f4a-b9fa-aceb6546d377/07.1%20sessi%f3%20ordinaria%2028062021.pdf"
 pagines: 3
 paraules: 1255

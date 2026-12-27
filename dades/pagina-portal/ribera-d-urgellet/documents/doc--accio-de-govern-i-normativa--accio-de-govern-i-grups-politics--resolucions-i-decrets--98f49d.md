@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 37/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+37+APROVA+MEMORIA+VALORADA+29022024.pdf/6e36e97a-663d-4424-8e0d-6fb35caadecd"
-data: "2024"
+data: "2024-02-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+37+APROVA+MEMORIA+VALORADA+29022024.pdf/6e36e97a-663d-4424-8e0d-6fb35caadecd"
 pagines: 1
 paraules: 149

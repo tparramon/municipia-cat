@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17200"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720010007/2017/a209b660-be98-486a-abb6-51d6088d1f2a/ACTA_PLE%20ORDINARI%20NOVEMBRE%2023112017.doc"
-data: "2017"
+data: "2017-11-23"
 pdf: "https://media.seu-e.cat/acteca/1720010007/2017/a209b660-be98-486a-abb6-51d6088d1f2a/ACTA_PLE%20ORDINARI%20NOVEMBRE%2023112017.doc"
 pagines: 1
 paraules: 6356

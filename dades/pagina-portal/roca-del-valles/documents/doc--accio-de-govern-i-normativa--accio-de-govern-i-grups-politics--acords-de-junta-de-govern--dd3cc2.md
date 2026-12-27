@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-15: 4 de setembre de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-09-04.pdf/cf419fa7-c5b8-4066-bb92-2b8ff044abbc"
-data: "2026"
+data: "2026-09-04"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-09-04.pdf/cf419fa7-c5b8-4066-bb92-2b8ff044abbc"
 pagines: 2
 paraules: 628

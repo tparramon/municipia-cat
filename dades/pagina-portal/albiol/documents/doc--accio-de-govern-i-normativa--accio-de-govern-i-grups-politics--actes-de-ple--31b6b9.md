@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2022/923eb69c-5dda-4eef-aea0-1a39038f8250/6-acta%20ple%204-11-2022.pdf"
-data: "2022"
+data: "2022-11-04"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2022/923eb69c-5dda-4eef-aea0-1a39038f8250/6-acta%20ple%204-11-2022.pdf"
 pagines: 2
 paraules: 420

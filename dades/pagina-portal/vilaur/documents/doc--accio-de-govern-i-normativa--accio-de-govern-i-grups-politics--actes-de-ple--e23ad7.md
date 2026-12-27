@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17222"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722290004/2021/8a8c3388-7452-4ed8-ba6d-afa7e65c7c9e/PLE%202021%2001%20ACTA%20SESSIO%20ORDINARIA%2018012021.docx"
-data: "2021"
+data: "2021-01-18"
 pdf: "https://media.seu-e.cat/acteca/1722290004/2021/8a8c3388-7452-4ed8-ba6d-afa7e65c7c9e/PLE%202021%2001%20ACTA%20SESSIO%20ORDINARIA%2018012021.docx"
 pagines: 1
 paraules: 1225

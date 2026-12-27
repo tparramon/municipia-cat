@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715820002/2017/50562a8b-de99-46c8-8ee5-b481fe3c1959/Acta%20Sessi%f3%20%2001-09-17.pdf"
-data: "2001-09-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/1715820002/2017/50562a8b-de99-46c8-8ee5-b481fe3c1959/Acta%20Sessi%f3%20%2001-09-17.pdf"
 pagines: 9
 paraules: 2649

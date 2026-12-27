@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 53/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+53+CONTRACT+PERSONA+MANTENIMENT+23042021.pdf/ad017e3c-e951-48fd-9c46-0611dfef5e07"
-data: "2021"
+data: "2021-04-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+53+CONTRACT+PERSONA+MANTENIMENT+23042021.pdf/ad017e3c-e951-48fd-9c46-0611dfef5e07"
 pagines: 1
 paraules: 329

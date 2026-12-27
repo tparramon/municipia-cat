@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08189"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818970005/2026/4b0df7f0-fca1-4b4f-ab7a-c61c25e887fb/Acta%20ple%2005-26%20de%2027-05-26.pdf"
-data: "2027-05-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/818970005/2026/4b0df7f0-fca1-4b4f-ab7a-c61c25e887fb/Acta%20ple%2005-26%20de%2027-05-26.pdf"
 pagines: 12
 paraules: 6060

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 55/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+55+JOSEP+ESCALES+03052021.pdf/904a75c5-d9ee-4498-825b-eba4a1957790"
-data: "2021"
+data: "2021-05-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+55+JOSEP+ESCALES+03052021.pdf/904a75c5-d9ee-4498-825b-eba4a1957790"
 pagines: 2
 paraules: 554

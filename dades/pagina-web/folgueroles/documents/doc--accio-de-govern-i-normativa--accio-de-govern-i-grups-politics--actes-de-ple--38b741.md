@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Convocatoria Ple Ordinari de 28 de novembre de 2023"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2023/convo-ple-28112023.pdf"
-data: "2023"
+data: "2023-11-28"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2023/convo-ple-28112023.pdf"
 pagines: 1
 paraules: 380

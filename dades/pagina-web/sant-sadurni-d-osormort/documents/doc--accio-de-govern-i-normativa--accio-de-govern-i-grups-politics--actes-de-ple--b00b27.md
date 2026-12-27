@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Acta del Ple del dia 7 d'octubre de 2024"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/06_2024_07102024/ACTA_PLE_6_2024_ORDINARI_07102024.pdf"
-data: "2024"
+data: "2024-10-07"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/06_2024_07102024/ACTA_PLE_6_2024_ORDINARI_07102024.pdf"
 pagines: 5
 paraules: 2132

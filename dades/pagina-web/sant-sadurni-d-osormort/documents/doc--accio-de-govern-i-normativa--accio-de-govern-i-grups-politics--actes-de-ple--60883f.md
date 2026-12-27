@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Acta del Ple del dia 3 de juny de 2024"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/04_2024_03062024/ACTA_PLE_4_2024_ORDINARI_03062024.pdf"
-data: "2024"
+data: "2024-06-03"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/04_2024_03062024/ACTA_PLE_4_2024_ORDINARI_03062024.pdf"
 pagines: 5
 paraules: 1982

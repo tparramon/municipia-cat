@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2011/59979dbd-2cb5-4ad7-a0f6-507bb2e05295/Acta%2004%2011-06-2011%20Constituci%f3%20de%20la%20corporaci%f3.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/824600000/2011/59979dbd-2cb5-4ad7-a0f6-507bb2e05295/Acta%2004%2011-06-2011%20Constituci%f3%20de%20la%20corporaci%f3.pdf"
 pagines: 7
 paraules: 2784

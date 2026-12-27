@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 04. ACTA DE LA SESSIÓ DEL PLE DE L'AJUNTAMENT DEL DIA 22 D'ABRIL DEL 2020"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/4.-Sessio-2020-04-22-Ordinaria-de-Ple-Municipal-del-22-dabril-de-2020.pdf"
-data: "2020"
+data: "2020-04-22"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/4.-Sessio-2020-04-22-Ordinaria-de-Ple-Municipal-del-22-dabril-de-2020.pdf"
 pagines: 12
 paraules: 426

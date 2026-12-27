@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 1/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+1+LLIC+OBRES+MARIA+ANGELS+ROQUET+08012024.pdf/9e31f718-88f8-49a4-a42c-c5574c5d5277"
-data: "2024"
+data: "2024-01-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+1+LLIC+OBRES+MARIA+ANGELS+ROQUET+08012024.pdf/9e31f718-88f8-49a4-a42c-c5574c5d5277"
 pagines: 5
 paraules: 1289

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 175/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+175+LLIC+OBRES+ENCARNA+CARMONA+25112024.pdf/351005d0-9a83-488f-a917-82408f34a1ab"
-data: "2024"
+data: "2024-11-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+175+LLIC+OBRES+ENCARNA+CARMONA+25112024.pdf/351005d0-9a83-488f-a917-82408f34a1ab"
 pagines: 6
 paraules: 1443

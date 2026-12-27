@@ -6,7 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "08206"
 titol: "Període Mitjà de Pagament 1r Trimestre 2018"
 url: "https://www.santcugatsesgarrigues.cat/media/repository/documents_oficials/pmp/1754_0001_2018_INF_PMP_1R_TRIMESTRE_2018_09052018.pdf"
-data: "2018"
+data: "2018-05-09"
 pdf: "https://www.santcugatsesgarrigues.cat/media/repository/documents_oficials/pmp/1754_0001_2018_INF_PMP_1R_TRIMESTRE_2018_09052018.pdf"
 pagines: 2
 paraules: 271

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817050006/2025/4f2da273-8278-4c61-9e92-335344b5dc65/ACTA%20PLE%20ORDINARIA%2010%20DE%2028102025.pdf"
-data: "2025"
+data: "2025-10-28"
 pdf: "https://media.seu-e.cat/acteca/817050006/2025/4f2da273-8278-4c61-9e92-335344b5dc65/ACTA%20PLE%20ORDINARIA%2010%20DE%2028102025.pdf"
 pagines: 21
 paraules: 9848

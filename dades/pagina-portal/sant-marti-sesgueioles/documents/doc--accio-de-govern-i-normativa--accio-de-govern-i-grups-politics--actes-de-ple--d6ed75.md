@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2023/8d4efb53-c9e8-43b4-95af-93d9be7d9821/Acta%20Ple%20ordinari%2024-04-2023.pdf"
-data: "2023"
+data: "2023-04-24"
 pdf: "https://media.seu-e.cat/acteca/822860009/2023/8d4efb53-c9e8-43b4-95af-93d9be7d9821/Acta%20Ple%20ordinari%2024-04-2023.pdf"
 pagines: 18
 paraules: 220

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 6/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+6+LLIC+OBRES+PEUSA%2Ccal+forner+15012024.pdf/6ae1cc92-d63d-4334-86c4-1ea343a8ac9b"
-data: "2024"
+data: "2024-01-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+6+LLIC+OBRES+PEUSA%2Ccal+forner+15012024.pdf/6ae1cc92-d63d-4334-86c4-1ea343a8ac9b"
 pagines: 5
 paraules: 1205

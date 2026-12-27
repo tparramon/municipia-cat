@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25909"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590970005/2013/42a8a784-ee8f-4bdb-a080-075053c740e2/ae24072013.pdf"
-data: "2013"
+data: "2013-07-24"
 pdf: "https://media.seu-e.cat/acteca/2590970005/2013/42a8a784-ee8f-4bdb-a080-075053c740e2/ae24072013.pdf"
 pagines: 2
 paraules: 597

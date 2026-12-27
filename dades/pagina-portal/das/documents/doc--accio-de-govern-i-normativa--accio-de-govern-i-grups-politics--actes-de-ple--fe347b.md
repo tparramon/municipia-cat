@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2023/6fea90a1-944a-42d8-8725-3a7c55a0f22c/Acta%20n%BA6%20-%2017-06-2023%20-%20constituci%f3%20ajuntament.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2023/6fea90a1-944a-42d8-8725-3a7c55a0f22c/Acta%20n%BA6%20-%2017-06-2023%20-%20constituci%f3%20ajuntament.pdf"
 pagines: 5
 paraules: 2062

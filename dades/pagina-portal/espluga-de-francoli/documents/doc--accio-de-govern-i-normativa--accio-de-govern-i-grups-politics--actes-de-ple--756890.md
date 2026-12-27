@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2020/c545393e-433c-499e-a92d-4af44e4e1742/Acta%20PLE%2030-01-2020.pdf"
-data: "2020"
+data: "2020-01-30"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2020/c545393e-433c-499e-a92d-4af44e4e1742/Acta%20PLE%2030-01-2020.pdf"
 pagines: 14
 paraules: 5800

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2012/61892f2c-716c-448e-96a2-52e8b18f74b7/ACTA%20PLE%20DE%2029-10-2012.%20SORTEIG%20MEMBRES%20MESES%20ELECCIONS%20PARLAMENT%20CATALUNYA%202012.pdf_signat.pdf_signat.pdf"
-data: "2012"
+data: "2012-10-29"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2012/61892f2c-716c-448e-96a2-52e8b18f74b7/ACTA%20PLE%20DE%2029-10-2012.%20SORTEIG%20MEMBRES%20MESES%20ELECCIONS%20PARLAMENT%20CATALUNYA%202012.pdf_signat.pdf_signat.pdf"
 pagines: 2
 paraules: 422

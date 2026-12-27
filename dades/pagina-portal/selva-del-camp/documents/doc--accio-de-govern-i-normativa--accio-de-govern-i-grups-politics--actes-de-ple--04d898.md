@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2011/e2a9803a-2839-4de2-a0a9-fbd811681c83/acta%20ple%2025-7-2011-OK.pdf"
-data: "2011"
+data: "2011-07-25"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2011/e2a9803a-2839-4de2-a0a9-fbd811681c83/acta%20ple%2025-7-2011-OK.pdf"
 pagines: 14
 paraules: 4426

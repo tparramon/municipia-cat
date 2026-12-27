@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2018/3efde167-b38e-44ca-a26b-f66a74a83357/sessio%20eleccio%20nou%20alcalde%2024-01-2018.doc"
-data: "2018"
+data: "2018-01-24"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2018/3efde167-b38e-44ca-a26b-f66a74a83357/sessio%20eleccio%20nou%20alcalde%2024-01-2018.doc"
 pagines: 1
 paraules: 2792

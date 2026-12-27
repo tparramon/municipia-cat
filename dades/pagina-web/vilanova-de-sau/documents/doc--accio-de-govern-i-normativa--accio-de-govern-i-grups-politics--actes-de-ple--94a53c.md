@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta sessió ordinària 7 de desembre de 2020"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2020/ACTA_PLE_2020_6_SESSIO_ORDINARIA_7_DE_DESEMBRE_DE_2020_09122020.PDF"
-data: "2020"
+data: "2020-12-09"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2020/ACTA_PLE_2020_6_SESSIO_ORDINARIA_7_DE_DESEMBRE_DE_2020_09122020.PDF"
 pagines: 13
 paraules: 5273

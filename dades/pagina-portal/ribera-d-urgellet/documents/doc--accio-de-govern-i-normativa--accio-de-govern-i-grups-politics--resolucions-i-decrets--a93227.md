@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 14/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+14++PAGAMENTS+GENER++web+30012023.pdf/93d89d26-4888-4243-8abb-031700d5d1bd"
-data: "2023"
+data: "2023-01-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+14++PAGAMENTS+GENER++web+30012023.pdf/93d89d26-4888-4243-8abb-031700d5d1bd"
 pagines: 1
 paraules: 132

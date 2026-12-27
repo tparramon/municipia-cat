@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2021/c9849281-09c5-4b95-bfe9-8fac7d8aa3e4/5%20-%20Acta%20Ple%20SO%2029-7-2021.pdf"
-data: "2021"
+data: "2021-07-29"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2021/c9849281-09c5-4b95-bfe9-8fac7d8aa3e4/5%20-%20Acta%20Ple%20SO%2029-7-2021.pdf"
 pagines: 28
 paraules: 16700

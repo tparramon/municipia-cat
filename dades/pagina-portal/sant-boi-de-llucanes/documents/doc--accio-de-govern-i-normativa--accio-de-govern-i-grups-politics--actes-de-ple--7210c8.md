@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2011/f1935f7f-5543-4fd7-9841-c091e3f9570a/Acta%20Ple%2017-05-2011extraordinari.doc"
-data: "2011"
+data: "2011-05-17"
 pdf: "https://media.seu-e.cat/acteca/820160009/2011/f1935f7f-5543-4fd7-9841-c091e3f9570a/Acta%20Ple%2017-05-2011extraordinari.doc"
 pagines: 1
 paraules: 337

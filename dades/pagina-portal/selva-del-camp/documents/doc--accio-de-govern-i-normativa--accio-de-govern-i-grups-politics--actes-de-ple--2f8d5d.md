@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2024/5dff0128-c07a-4911-bb55-7836304c37c5/7-ACTA_PLE%2003-10-2024_ordinaria_INTERVENCIONS_SIGNAT.pdf"
-data: "2024"
+data: "2024-10-03"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2024/5dff0128-c07a-4911-bb55-7836304c37c5/7-ACTA_PLE%2003-10-2024_ordinaria_INTERVENCIONS_SIGNAT.pdf"
 pagines: 98
 paraules: 36369

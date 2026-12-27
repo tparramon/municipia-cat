@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 17 de setembre de 2024"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2024/18_ACTA_JGL_17-09-2024.pdf"
-data: "2024"
+data: "2024-09-17"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2024/18_ACTA_JGL_17-09-2024.pdf"
 pagines: 2
 paraules: 640

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 137/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+137+ADJUDICACIO+DAVID+SERVAT+17092024.pdf/18a10f65-e95a-4d2e-90d4-4c9353c7bd7e"
-data: "2024"
+data: "2024-09-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+137+ADJUDICACIO+DAVID+SERVAT+17092024.pdf/18a10f65-e95a-4d2e-90d4-4c9353c7bd7e"
 pagines: 2
 paraules: 485

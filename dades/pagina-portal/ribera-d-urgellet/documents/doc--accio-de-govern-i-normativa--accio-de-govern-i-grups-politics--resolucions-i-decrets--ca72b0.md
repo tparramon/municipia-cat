@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 52/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+52+LLIC+OBRES+AEMET+15042026.pdf/89d0f79a-2c6f-4d7a-92ee-3edad917d489"
-data: "2026"
+data: "2026-04-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+52+LLIC+OBRES+AEMET+15042026.pdf/89d0f79a-2c6f-4d7a-92ee-3edad917d489"
 pagines: 6
 paraules: 1616

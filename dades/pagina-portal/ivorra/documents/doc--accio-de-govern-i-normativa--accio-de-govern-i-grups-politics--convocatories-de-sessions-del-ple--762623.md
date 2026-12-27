@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "25114"
 titol: "Convocatòria de la sessió del Ple de l'Ajuntament d'Ivorra, 23 de febrer de 2021."
 url: "https://seu-e.cat/documents/1355886/0/1.+CONVOCATORIA+PLE+ORDINARI+23022021.pdf/a0934146-919a-411f-8804-68fad10c2203"
-data: "2021"
+data: "2021-02-23"
 pdf: "https://seu-e.cat/documents/1355886/0/1.+CONVOCATORIA+PLE+ORDINARI+23022021.pdf/a0934146-919a-411f-8804-68fad10c2203"
 pagines: 1
 paraules: 336

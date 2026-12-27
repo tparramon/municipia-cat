@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 82/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+82+LEGALITZACIO+DIMAS+LEIVA+07072026.pdf/ec41e823-e02b-424f-a6ff-79fae97ebe95"
-data: "2026"
+data: "2026-07-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+82+LEGALITZACIO+DIMAS+LEIVA+07072026.pdf/ec41e823-e02b-424f-a6ff-79fae97ebe95"
 pagines: 7
 paraules: 2325

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2012/3189030a-dec8-4d27-bf76-86ae58fcaa96/ACTA%20PLE%20EXTRAORDINARI%2019-09-12.pdf"
-data: "2019-09-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/829000000/2012/3189030a-dec8-4d27-bf76-86ae58fcaa96/ACTA%20PLE%20EXTRAORDINARI%2019-09-12.pdf"
 pagines: 11
 paraules: 5572

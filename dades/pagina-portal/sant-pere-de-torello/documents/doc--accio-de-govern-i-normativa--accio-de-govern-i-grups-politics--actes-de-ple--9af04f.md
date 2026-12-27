@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2021/1b87ed85-4802-4fea-800e-59b7edb183b5/ACTA%20PLE%2013092021.pdf"
-data: "2021"
+data: "2021-09-13"
 pdf: "https://media.seu-e.cat/acteca/823310007/2021/1b87ed85-4802-4fea-800e-59b7edb183b5/ACTA%20PLE%2013092021.pdf"
 pagines: 18
 paraules: 6943

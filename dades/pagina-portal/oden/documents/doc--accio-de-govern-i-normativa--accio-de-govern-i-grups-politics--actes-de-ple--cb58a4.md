@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514840003/2014/446bd5dc-fd44-44e1-89b1-ef6d2ac88d2a/ACTA%2021112014.pdf"
-data: "2014"
+data: "2014-11-21"
 pdf: "https://media.seu-e.cat/acteca/2514840003/2014/446bd5dc-fd44-44e1-89b1-ef6d2ac88d2a/ACTA%2021112014.pdf"
 pagines: 11
 paraules: 6326

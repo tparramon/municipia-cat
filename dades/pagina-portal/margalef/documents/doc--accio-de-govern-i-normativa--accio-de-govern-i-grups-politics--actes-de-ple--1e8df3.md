@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43075"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307510007/2014/95b738f7-6ce1-43a2-ad1d-a8fd881c4e2b/ACTA%20SESSIO%20PLE%2030102014.doc"
-data: "2014"
+data: "2014-10-30"
 pdf: "https://media.seu-e.cat/acteca/4307510007/2014/95b738f7-6ce1-43a2-ad1d-a8fd881c4e2b/ACTA%20SESSIO%20PLE%2030102014.doc"
 pagines: 1
 paraules: 16915

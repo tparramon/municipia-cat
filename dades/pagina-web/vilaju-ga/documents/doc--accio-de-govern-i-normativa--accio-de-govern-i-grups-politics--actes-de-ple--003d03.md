@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Acta de la Sessió Ordinària (5 de setembre de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/8-acta-ple-ord-05-09-2019-1153846.pdf"
-data: "2019"
+data: "2019-09-05"
 pdf: "https://docs.hoobaweb.com/2063/8-acta-ple-ord-05-09-2019-1153846.pdf"
 pagines: 30
 paraules: 13232

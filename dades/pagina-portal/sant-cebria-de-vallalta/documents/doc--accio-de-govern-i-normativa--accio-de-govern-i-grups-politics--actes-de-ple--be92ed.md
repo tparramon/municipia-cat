@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08203"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820370005/2014/ba634c06-184e-4ab2-93cc-b263986811a4/03.%20Acta%20del%20%20Ple%20del%2027-3-2014.doc"
-data: "2014"
+data: "2014-03-27"
 pdf: "https://media.seu-e.cat/acteca/820370005/2014/ba634c06-184e-4ab2-93cc-b263986811a4/03.%20Acta%20del%20%20Ple%20del%2027-3-2014.doc"
 pagines: 1
 paraules: 6599

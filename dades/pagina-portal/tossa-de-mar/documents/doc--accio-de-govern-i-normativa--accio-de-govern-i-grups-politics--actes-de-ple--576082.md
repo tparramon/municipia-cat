@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17202"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720230008/2011/44d7f007-fedc-430c-80ea-93acbe92da7a/Ordinari%208-09-2011.pdf"
-data: "2011"
+data: "2011-09-08"
 pdf: "https://media.seu-e.cat/acteca/1720230008/2011/44d7f007-fedc-430c-80ea-93acbe92da7a/Ordinari%208-09-2011.pdf"
 pagines: 35
 paraules: 13654

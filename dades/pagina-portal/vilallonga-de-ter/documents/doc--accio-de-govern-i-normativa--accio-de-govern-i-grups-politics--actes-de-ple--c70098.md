@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2015/46f3e3ea-1bbe-4814-8fcf-252a72c052b5/Acta%201%20Ple%208-1-2015.pdf"
-data: "2015"
+data: "2015-01-08"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2015/46f3e3ea-1bbe-4814-8fcf-252a72c052b5/Acta%201%20Ple%208-1-2015.pdf"
 pagines: 8
 paraules: 4911

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2024/a1c3fd46-5ac8-4453-b61f-4ddd758bbd89/ACTA%20PLE%20ORDINARI%2018-03-2024.pdf"
-data: "2024"
+data: "2024-03-18"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2024/a1c3fd46-5ac8-4453-b61f-4ddd758bbd89/ACTA%20PLE%20ORDINARI%2018-03-2024.pdf"
 pagines: 106
 paraules: 59901

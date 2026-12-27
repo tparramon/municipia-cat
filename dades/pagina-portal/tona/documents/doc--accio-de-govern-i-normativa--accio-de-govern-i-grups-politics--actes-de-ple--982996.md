@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2011/8d712bec-d127-4dfd-8d27-32a7aaa0e690/ACTA%20SESSIO%20PLE%20EXTRAORDINARI%20DE%20CONSTITUCI%d3%207%20DE%2011-06-2011-AJUNTAMENT%20DE%20TONA.doc"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/828300000/2011/8d712bec-d127-4dfd-8d27-32a7aaa0e690/ACTA%20SESSIO%20PLE%20EXTRAORDINARI%20DE%20CONSTITUCI%d3%207%20DE%2011-06-2011-AJUNTAMENT%20DE%20TONA.doc"
 pagines: 1
 paraules: 3814

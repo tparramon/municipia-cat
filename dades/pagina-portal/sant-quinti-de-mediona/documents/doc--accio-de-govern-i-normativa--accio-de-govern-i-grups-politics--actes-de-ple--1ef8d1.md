@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08236"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823620002/2019/0b8499f4-a396-4d43-8200-1d24a4247409/Acta%20JGL%2023-1-2019.pdf"
-data: "2019"
+data: "2019-01-23"
 pdf: "https://media.seu-e.cat/acteca/823620002/2019/0b8499f4-a396-4d43-8200-1d24a4247409/Acta%20JGL%2023-1-2019.pdf"
 pagines: 18
 paraules: 1027

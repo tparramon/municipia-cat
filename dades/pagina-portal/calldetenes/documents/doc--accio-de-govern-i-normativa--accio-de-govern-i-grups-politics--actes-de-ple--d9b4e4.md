@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2011/19e21830-596e-4689-b99c-8ba55cc71345/ACTA%20PRIMERA%20SESSIO%20EXTRAORDINARIA%20CARTIPAS%204-07-2011.doc"
-data: "2011"
+data: "2011-07-04"
 pdf: "https://media.seu-e.cat/acteca/803700000/2011/19e21830-596e-4689-b99c-8ba55cc71345/ACTA%20PRIMERA%20SESSIO%20EXTRAORDINARIA%20CARTIPAS%204-07-2011.doc"
 pagines: 1
 paraules: 5785

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2021/595de041-166b-49d7-be79-d3e5a337db87/ACTA%20PO%2028072021.pdf"
-data: "2021"
+data: "2021-07-28"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2021/595de041-166b-49d7-be79-d3e5a337db87/ACTA%20PO%2028072021.pdf"
 pagines: 8
 paraules: 2701

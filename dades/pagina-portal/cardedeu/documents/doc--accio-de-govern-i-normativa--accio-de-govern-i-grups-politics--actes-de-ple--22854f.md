@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2021/db1e135d-c3c3-4b75-a08b-f9ade50d6721/10-%20Acta%20n%BA%2010%20-%20Ple%2002-12-2021.pdf"
-data: "2021"
+data: "2021-12-02"
 pdf: "https://media.seu-e.cat/acteca/804620002/2021/db1e135d-c3c3-4b75-a08b-f9ade50d6721/10-%20Acta%20n%BA%2010%20-%20Ple%2002-12-2021.pdf"
 pagines: 68
 paraules: 23038

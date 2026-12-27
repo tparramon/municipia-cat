@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43140"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314010007/2010/b285db72-6635-4ad3-8de1-1791a87c7f81/2010-1.2.703-ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2002-11-10.pdf"
-data: "2002-11-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/4314010007/2010/b285db72-6635-4ad3-8de1-1791a87c7f81/2010-1.2.703-ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2002-11-10.pdf"
 pagines: 3
 paraules: 651

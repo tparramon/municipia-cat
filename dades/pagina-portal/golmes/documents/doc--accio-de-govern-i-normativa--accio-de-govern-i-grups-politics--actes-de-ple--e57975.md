@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2021/52ddc9ba-587a-4d66-9daf-7026537e855d/1032%200002%202021%20ACTA%20PLE%20ORDINARI%2002_25032021.pdf"
-data: "2021"
+data: "2021-03-25"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2021/52ddc9ba-587a-4d66-9daf-7026537e855d/1032%200002%202021%20ACTA%20PLE%20ORDINARI%2002_25032021.pdf"
 pagines: 27
 paraules: 11187

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2013/37bcc22d-7dc1-498d-bc50-be0c30fcfce8/01-11.%20Acta%20Ple%20Ordinari%2001-10-13.pdf"
-data: "2001-10-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2013/37bcc22d-7dc1-498d-bc50-be0c30fcfce8/01-11.%20Acta%20Ple%20Ordinari%2001-10-13.pdf"
 pagines: 4
 paraules: 1574

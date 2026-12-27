@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 28 de juny de 2023"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2023/7_2023_28062023/DEC_CONVOC_PLE_EXTRAORDINARI_28062023_23062023.pdf"
-data: "2023"
+data: "2023-06-28"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2023/7_2023_28062023/DEC_CONVOC_PLE_EXTRAORDINARI_28062023_23062023.pdf"
 pagines: 1
 paraules: 410

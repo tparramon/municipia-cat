@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2022/7c3cddcf-3367-456b-859e-0fd2968d8f2e/Acta%20num.2%20Ple%20ordinari%2025-3-2022.pdf"
-data: "2022"
+data: "2022-03-25"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2022/7c3cddcf-3367-456b-859e-0fd2968d8f2e/Acta%20num.2%20Ple%20ordinari%2025-3-2022.pdf"
 pagines: 26
 paraules: 11571

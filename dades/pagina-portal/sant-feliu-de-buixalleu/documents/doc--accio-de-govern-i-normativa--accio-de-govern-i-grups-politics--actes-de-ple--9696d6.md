@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17159"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715950006/2025/97f0109d-7993-4fb0-8b1c-27d53f8b3153/acta%20PLE%20ordinari%202%2011-03-2025.pdf"
-data: "2025"
+data: "2025-03-11"
 pdf: "https://media.seu-e.cat/acteca/1715950006/2025/97f0109d-7993-4fb0-8b1c-27d53f8b3153/acta%20PLE%20ordinari%202%2011-03-2025.pdf"
 pagines: 91
 paraules: 38657

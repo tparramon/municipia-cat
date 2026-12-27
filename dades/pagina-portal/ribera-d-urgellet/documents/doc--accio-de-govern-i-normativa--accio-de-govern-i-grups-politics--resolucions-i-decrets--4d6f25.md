@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 91/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+91+ADJUDICACI%C3%93+28072023.pdf/1d50096c-1e28-45ed-9760-6e6f9f7d2822"
-data: "2023"
+data: "2023-07-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+91+ADJUDICACI%C3%93+28072023.pdf/1d50096c-1e28-45ed-9760-6e6f9f7d2822"
 pagines: 1
 paraules: 311

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2015/d051e93f-261c-4d83-970c-a1e24da3cd45/101.-%20Acta%20Plenari%20Extraordinari.doc%209-15,%2001-10-15.pdf"
-data: "2001-10-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2015/d051e93f-261c-4d83-970c-a1e24da3cd45/101.-%20Acta%20Plenari%20Extraordinari.doc%209-15,%2001-10-15.pdf"
 pagines: 4
 paraules: 1525

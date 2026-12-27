@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 72/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+72+LLIC+OBRES+LLUIS+SANSA+07062021.pdf/eb1198ef-2445-4ccb-933c-ffdb15a748bc"
-data: "2021"
+data: "2021-06-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+72+LLIC+OBRES+LLUIS+SANSA+07062021.pdf/eb1198ef-2445-4ccb-933c-ffdb15a748bc"
 pagines: 2
 paraules: 561

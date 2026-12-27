@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2017/73d64c90-26cb-469f-9c4b-7dbff23b7b89/ACTA%20PLE%20JUNY%2022062017.pdf"
-data: "2017"
+data: "2017-06-22"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2017/73d64c90-26cb-469f-9c4b-7dbff23b7b89/ACTA%20PLE%20JUNY%2022062017.pdf"
 pagines: 24
 paraules: 1392

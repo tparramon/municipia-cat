@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Acta de la Junta de Govern Local del dia 2 juliol de 2026"
 url: "https://www.ametlla.cat/media/repository/jgl/2026/JULIOL/ACTA_DE_JUNTA_DE_GOVERN_2026-0024__ACTA_JGL_02-07-2026__Anonimitzada.pdf"
-data: "2026"
+data: "2026-07-02"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2026/JULIOL/ACTA_DE_JUNTA_DE_GOVERN_2026-0024__ACTA_JGL_02-07-2026__Anonimitzada.pdf"
 pagines: 15
 paraules: 7023

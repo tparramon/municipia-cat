@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2024/8398f682-6130-457f-94b2-9be3d4371866/Ple%20ord.%2027-02-24-%20Sig.pdf"
-data: "2027-02-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2024/8398f682-6130-457f-94b2-9be3d4371866/Ple%20ord.%2027-02-24-%20Sig.pdf"
 pagines: 6
 paraules: 2577

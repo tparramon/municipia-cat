@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2011/aef07cc2-9b29-4d76-b92b-0fdf51cbb5d8/acta%20prov%2016-12-2011.doc"
-data: "2011"
+data: "2011-12-16"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2011/aef07cc2-9b29-4d76-b92b-0fdf51cbb5d8/acta%20prov%2016-12-2011.doc"
 pagines: 1
 paraules: 7233

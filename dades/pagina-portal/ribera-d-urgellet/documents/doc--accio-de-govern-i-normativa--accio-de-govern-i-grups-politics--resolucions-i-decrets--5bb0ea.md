@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 164/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+164+ADJUDICA+COBERTA+ESCOLA+ARFA+12112024.pdf/0558a187-f564-45e1-a67f-107cef4952c4"
-data: "2024"
+data: "2024-11-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+164+ADJUDICA+COBERTA+ESCOLA+ARFA+12112024.pdf/0558a187-f564-45e1-a67f-107cef4952c4"
 pagines: 2
 paraules: 507

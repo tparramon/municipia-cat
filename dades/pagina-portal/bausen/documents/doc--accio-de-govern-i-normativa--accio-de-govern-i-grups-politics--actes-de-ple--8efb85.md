@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2504500000/2026/3adf6302-cab5-4e54-bd0f-f642de9566ab/Acta%20PLEN%2008052026%20DEFINITIVA.pdf"
-data: "2026"
+data: "2026-05-08"
 pdf: "https://media.seu-e.cat/acteca/2504500000/2026/3adf6302-cab5-4e54-bd0f-f642de9566ab/Acta%20PLEN%2008052026%20DEFINITIVA.pdf"
 pagines: 52
 paraules: 24248

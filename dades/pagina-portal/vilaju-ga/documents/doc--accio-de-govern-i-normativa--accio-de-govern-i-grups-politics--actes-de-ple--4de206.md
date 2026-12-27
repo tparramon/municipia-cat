@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2019/ff1e235c-f38f-4469-b02b-12527ca14e44/ACTA%20PE%2021-10-2019%20VILAJUIGA.pdf"
-data: "2019"
+data: "2019-10-21"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2019/ff1e235c-f38f-4469-b02b-12527ca14e44/ACTA%20PE%2021-10-2019%20VILAJUIGA.pdf"
 pagines: 9
 paraules: 2902

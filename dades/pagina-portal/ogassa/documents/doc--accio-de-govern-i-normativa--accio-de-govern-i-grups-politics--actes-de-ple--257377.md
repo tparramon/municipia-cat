@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711220002/2018/38a7d2f1-e43f-4a61-9d97-6972219951e9/Acta%201%20Ple%2023012018%20Ogassa-1.pdf"
-data: "2018"
+data: "2018-01-23"
 pdf: "https://media.seu-e.cat/acteca/1711220002/2018/38a7d2f1-e43f-4a61-9d97-6972219951e9/Acta%201%20Ple%2023012018%20Ogassa-1.pdf"
 pagines: 13
 paraules: 8086

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2011/ca7a6dc1-e73c-4bb1-bbfc-0e1fedd4e0b1/Acta%20extraordinaria%2024-10-11%20sorteig%20mesa%20electoral.pdf"
-data: "2024-10-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2011/ca7a6dc1-e73c-4bb1-bbfc-0e1fedd4e0b1/Acta%20extraordinaria%2024-10-11%20sorteig%20mesa%20electoral.pdf"
 pagines: 3
 paraules: 322

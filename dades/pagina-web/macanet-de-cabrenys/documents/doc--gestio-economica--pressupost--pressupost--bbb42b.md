@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17102"
 titol: "Decret d'aprovació de la liquidació del pressupost de 2022"
 url: "https://xn--maanetdecabrenys-dpb.cat/wp-content/uploads/2023/03/DEC_16032022_2023DECR000053_LIQUID_PPOST_2022.pdf"
-data: "2022"
+data: "2022-03-16"
 pdf: "https://xn--maanetdecabrenys-dpb.cat/wp-content/uploads/2023/03/DEC_16032022_2023DECR000053_LIQUID_PPOST_2022.pdf"
 pagines: 10
 paraules: 2836

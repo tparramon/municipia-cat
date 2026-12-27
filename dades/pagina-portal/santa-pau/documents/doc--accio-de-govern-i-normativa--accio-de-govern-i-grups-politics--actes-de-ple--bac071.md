@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2013/7605f6d6-d54b-44e1-9f66-40dc95d308b6/01%20ORD%2021-02-2013.pdf"
-data: "2013"
+data: "2013-02-21"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2013/7605f6d6-d54b-44e1-9f66-40dc95d308b6/01%20ORD%2021-02-2013.pdf"
 pagines: 23
 paraules: 8877

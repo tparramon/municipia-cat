@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08222"
 titol: "ACTA DE LA SESSIÓ DEL PLE DE L'AJUNTAMENT DEL DIA 5 DE FEBRER DE 2025"
 url: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2025/ACTES/ACTA_01_PLE_ORDINARI_05022025.pdf"
-data: "2025"
+data: "2025-02-05"
 pdf: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2025/ACTES/ACTA_01_PLE_ORDINARI_05022025.pdf"
 pagines: 50
 paraules: 25624

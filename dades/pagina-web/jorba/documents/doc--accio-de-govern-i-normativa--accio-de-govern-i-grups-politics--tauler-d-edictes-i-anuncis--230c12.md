@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Memòria tècnica"
 url: "https://www.jorba.cat/media/repository/documents_oficials/2026/MEM_USOS_PROVISIONALS_SOL_URBANITZABLE_CAL_ROSSINYOL_10112025.PDF"
-data: "2026"
+data: "2025-11-10"
 pdf: "https://www.jorba.cat/media/repository/documents_oficials/2026/MEM_USOS_PROVISIONALS_SOL_URBANITZABLE_CAL_ROSSINYOL_10112025.PDF"
 pagines: 36
 paraules: 5913

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 75/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+75+DELEGACIO+CELEBRACIO+20062023.pdf/a37e073d-4582-44cf-b4aa-0473476fdd51"
-data: "2023"
+data: "2023-06-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+75+DELEGACIO+CELEBRACIO+20062023.pdf/a37e073d-4582-44cf-b4aa-0473476fdd51"
 pagines: 1
 paraules: 229

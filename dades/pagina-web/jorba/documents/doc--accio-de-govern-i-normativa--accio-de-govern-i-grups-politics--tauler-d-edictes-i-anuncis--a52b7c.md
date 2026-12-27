@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Anunci"
 url: "https://www.jorba.cat/media/repository/anuncis/2024/ANUNCI_SELEC_PLANS_OCUPACIO_2024_04062024.pdf"
-data: "2024"
+data: "2024-06-04"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2024/ANUNCI_SELEC_PLANS_OCUPACIO_2024_04062024.pdf"
 pagines: 2
 paraules: 588

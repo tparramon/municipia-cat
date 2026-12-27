@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 6 de juliol de 2021"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/13_ACTA_JGL_06-07-2021.pdf"
-data: "2021"
+data: "2021-07-06"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/13_ACTA_JGL_06-07-2021.pdf"
 pagines: 24
 paraules: 12822

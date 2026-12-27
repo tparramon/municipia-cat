@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801740003/2020/88c82106-40a2-4f49-a414-40ced6f986a8/PLE%2002%2026022020.pdf"
-data: "2020"
+data: "2020-02-26"
 pdf: "https://media.seu-e.cat/acteca/801740003/2020/88c82106-40a2-4f49-a414-40ced6f986a8/PLE%2002%2026022020.pdf"
 pagines: 13
 paraules: 4548

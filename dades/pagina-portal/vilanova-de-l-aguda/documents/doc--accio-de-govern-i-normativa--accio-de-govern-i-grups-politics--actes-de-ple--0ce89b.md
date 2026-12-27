@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25249"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524960009/2021/2de76af3-20b5-4025-9739-6a54eed3e0d8/ACTA%20N%daM.%204.2021%20PE_31082021.pdf"
-data: "2021"
+data: "2021-08-31"
 pdf: "https://media.seu-e.cat/acteca/2524960009/2021/2de76af3-20b5-4025-9739-6a54eed3e0d8/ACTA%20N%daM.%204.2021%20PE_31082021.pdf"
 pagines: 4
 paraules: 1199

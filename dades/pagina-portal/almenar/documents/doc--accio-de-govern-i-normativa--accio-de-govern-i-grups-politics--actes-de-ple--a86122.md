@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502150006/2025/c2f334ba-c605-4672-97ce-b321b36d8d6c/Esborrany%20d%27acta%20Ple%2024-03-2025.pdf"
-data: "2025"
+data: "2025-03-24"
 pdf: "https://media.seu-e.cat/acteca/2502150006/2025/c2f334ba-c605-4672-97ce-b321b36d8d6c/Esborrany%20d%27acta%20Ple%2024-03-2025.pdf"
 pagines: 7
 paraules: 1862

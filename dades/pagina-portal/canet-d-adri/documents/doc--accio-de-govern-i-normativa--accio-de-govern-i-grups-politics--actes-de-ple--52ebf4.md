@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704050006/2025/3071494d-2e14-4124-afa5-e4d45bcd74cc/acta%20de%20ple%20ordinari%2011-12-2025.pdf"
-data: "2025"
+data: "2025-12-11"
 pdf: "https://media.seu-e.cat/acteca/1704050006/2025/3071494d-2e14-4124-afa5-e4d45bcd74cc/acta%20de%20ple%20ordinari%2011-12-2025.pdf"
 pagines: 33
 paraules: 10831

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "Ple municipal del 20 de juny de 2022 - Ordinària"
 url: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA_NuM._5_PLE_20062022.pdf"
-data: "2022"
+data: "2022-06-20"
 pdf: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA_NuM._5_PLE_20062022.pdf"
 pagines: 21
 paraules: 11242

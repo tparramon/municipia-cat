@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 131/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+131+LLIC+OBRES+ANDRES+LOPEZ+09092024.pdf/f3df02a6-331c-45d4-b944-cc5fbdc15f98"
-data: "2024"
+data: "2024-09-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+131+LLIC+OBRES+ANDRES+LOPEZ+09092024.pdf/f3df02a6-331c-45d4-b944-cc5fbdc15f98"
 pagines: 6
 paraules: 1298

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08079"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807900000/2017/372b9901-4a80-4ea1-940c-2aa893c07def/acta%20201706%2019102017.pdf"
-data: "2017"
+data: "2017-10-19"
 pdf: "https://media.seu-e.cat/acteca/807900000/2017/372b9901-4a80-4ea1-940c-2aa893c07def/acta%20201706%2019102017.pdf"
 pagines: 15
 paraules: 4995

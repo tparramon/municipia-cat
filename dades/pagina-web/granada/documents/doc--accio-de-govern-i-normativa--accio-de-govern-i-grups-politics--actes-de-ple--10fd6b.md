@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "Acta del Ple de 25 de març de 2025 - Ordinari"
 url: "https://www.lagranada.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_ORDINARI_NUM_2_DEL_25-3-2025.pdf"
-data: "2025"
+data: "2025-03-25"
 pdf: "https://www.lagranada.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_ORDINARI_NUM_2_DEL_25-3-2025.pdf"
 pagines: 13
 paraules: 5874

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08048"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804840003/2025/7292f206-16d0-42be-86d6-d4e7cb6386a0/ACTA_PLE_2025%205_ACTA_PLE__ACTA_PLE__Acta%20ple%20ordinari%2024%20de%20febrer%20de%202025_10032025_10032025_10032025.pdf"
-data: "2025"
+data: "2025-03-10"
 pdf: "https://media.seu-e.cat/acteca/804840003/2025/7292f206-16d0-42be-86d6-d4e7cb6386a0/ACTA_PLE_2025%205_ACTA_PLE__ACTA_PLE__Acta%20ple%20ordinari%2024%20de%20febrer%20de%202025_10032025_10032025_10032025.pdf"
 pagines: 12
 paraules: 4708

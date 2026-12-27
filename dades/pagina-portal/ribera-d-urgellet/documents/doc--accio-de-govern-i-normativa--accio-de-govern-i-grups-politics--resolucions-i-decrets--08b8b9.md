@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 107/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+107+MODIFICACIO+CREDIT+4-2025+22102025.pdf/2c2f0ac8-dc1c-422a-ad4a-5b0096e52871"
-data: "2025"
+data: "2025-10-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+107+MODIFICACIO+CREDIT+4-2025+22102025.pdf/2c2f0ac8-dc1c-422a-ad4a-5b0096e52871"
 pagines: 2
 paraules: 431

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08215"
 titol: "ANUNCI: llista definitiva d'admesos/es i exclosos/es en el procés de selecció d'una borsa de treball per cobrir possibles absències del personal administratiu"
 url: "https://www.santhipolitdevoltrega.cat/media/repository/ajuntament/convocatories-de-personal/2026/ANUNCI_LLISTA_DEFINITIVA_ADMESOS_I_EXCLOSOS_PROCES_DE_SELECCIO_BORSA_PERSONAL_ADMINISTRATIU_13042026.PDF"
-data: "2026"
+data: "2026-04-13"
 pdf: "https://www.santhipolitdevoltrega.cat/media/repository/ajuntament/convocatories-de-personal/2026/ANUNCI_LLISTA_DEFINITIVA_ADMESOS_I_EXCLOSOS_PROCES_DE_SELECCIO_BORSA_PERSONAL_ADMINISTRATIU_13042026.PDF"
 pagines: 2
 paraules: 500

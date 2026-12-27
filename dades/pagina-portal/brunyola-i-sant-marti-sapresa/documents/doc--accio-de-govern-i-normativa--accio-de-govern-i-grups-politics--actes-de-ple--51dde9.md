@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702800000/2019/70dcd00e-4d8c-4614-b7bb-47c31742a1a3/Acta_PleExtraordinari_06032019snom.pdf"
-data: "2019"
+data: "2019-03-06"
 pdf: "https://media.seu-e.cat/acteca/1702800000/2019/70dcd00e-4d8c-4614-b7bb-47c31742a1a3/Acta_PleExtraordinari_06032019snom.pdf"
 pagines: 15
 paraules: 3875

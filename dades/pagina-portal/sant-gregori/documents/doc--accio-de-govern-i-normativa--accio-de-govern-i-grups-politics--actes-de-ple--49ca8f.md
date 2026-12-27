@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2021/27961e49-5cef-47b4-ad08-804aff134db5/7-juliol%2012-07-2021-ACTA%20signada.pdf"
-data: "2021"
+data: "2021-07-12"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2021/27961e49-5cef-47b4-ad08-804aff134db5/7-juliol%2012-07-2021-ACTA%20signada.pdf"
 pagines: 23
 paraules: 9343

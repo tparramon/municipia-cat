@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2022/3686a596-8406-4db2-bb71-d4d8b84d5b09/acta%20ple%2011-5-2022.pdf"
-data: "2022"
+data: "2022-05-11"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2022/3686a596-8406-4db2-bb71-d4d8b84d5b09/acta%20ple%2011-5-2022.pdf"
 pagines: 37
 paraules: 13819

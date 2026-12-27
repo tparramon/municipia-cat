@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta del ple extraordinari del dia 15 d'abril de 2024"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2024/ACTA_PLE_15042024_SIGNADA.pdf"
-data: "2024"
+data: "2024-04-15"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2024/ACTA_PLE_15042024_SIGNADA.pdf"
 pagines: 6
 paraules: 2378

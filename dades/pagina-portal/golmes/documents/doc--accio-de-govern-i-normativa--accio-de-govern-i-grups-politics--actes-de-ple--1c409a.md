@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2019/7d6df4db-bd23-43a9-a1a2-9cb734eed61d/1032%200007%202019%20ACTA%20PLE%20ORDINARI%2007_27062019.pdf"
-data: "2019"
+data: "2019-06-27"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2019/7d6df4db-bd23-43a9-a1a2-9cb734eed61d/1032%200007%202019%20ACTA%20PLE%20ORDINARI%2007_27062019.pdf"
 pagines: 7
 paraules: 3029

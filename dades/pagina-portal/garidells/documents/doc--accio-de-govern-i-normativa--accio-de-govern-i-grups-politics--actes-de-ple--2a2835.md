@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43066"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306660009/2019/e13043a9-2d95-45cc-a5b6-13e66c4f5c4e/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%20DEL%20DIA%2029-04-2019.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://media.seu-e.cat/acteca/4306660009/2019/e13043a9-2d95-45cc-a5b6-13e66c4f5c4e/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%20DEL%20DIA%2029-04-2019.pdf"
 pagines: 2
 paraules: 518

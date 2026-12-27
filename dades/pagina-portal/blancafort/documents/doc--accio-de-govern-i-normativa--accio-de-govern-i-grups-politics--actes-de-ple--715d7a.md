@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302900000/2022/1fc43476-c11c-4f6f-a415-616819e85420/7.%20Acta%20ple%20extraordinari%2029-09-2022.pdf"
-data: "2022"
+data: "2022-09-29"
 pdf: "https://media.seu-e.cat/acteca/4302900000/2022/1fc43476-c11c-4f6f-a415-616819e85420/7.%20Acta%20ple%20extraordinari%2029-09-2022.pdf"
 pagines: 7
 paraules: 2058

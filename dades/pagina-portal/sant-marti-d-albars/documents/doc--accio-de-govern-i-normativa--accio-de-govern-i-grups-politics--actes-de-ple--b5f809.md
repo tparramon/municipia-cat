@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822510007/2018/2bbaab94-12b3-4209-9d08-a8542fb24811/ACTA_PLE%20ORDINARI%2031052018.pdf"
-data: "2018"
+data: "2018-05-31"
 pdf: "https://media.seu-e.cat/acteca/822510007/2018/2bbaab94-12b3-4209-9d08-a8542fb24811/ACTA_PLE%20ORDINARI%2031052018.pdf"
 pagines: 2
 paraules: 136

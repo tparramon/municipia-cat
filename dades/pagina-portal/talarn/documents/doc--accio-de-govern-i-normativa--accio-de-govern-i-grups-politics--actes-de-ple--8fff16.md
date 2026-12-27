@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2021/0c7771e7-fe3f-4e21-ae79-0921ea665226/ACTA%20PLE%2009%2005-10-2021_octubre_ordinaria.pdf"
-data: "2021"
+data: "2021-10-05"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2021/0c7771e7-fe3f-4e21-ae79-0921ea665226/ACTA%20PLE%2009%2005-10-2021_octubre_ordinaria.pdf"
 pagines: 17
 paraules: 8384

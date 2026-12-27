@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500770005/2010/65ece115-47d9-4d7d-b541-64ab121eaeb4/ACTA_30102010.pdf"
-data: "2010"
+data: "2010-10-30"
 pdf: "https://media.seu-e.cat/acteca/2500770005/2010/65ece115-47d9-4d7d-b541-64ab121eaeb4/ACTA_30102010.pdf"
 pagines: 9
 paraules: 1558

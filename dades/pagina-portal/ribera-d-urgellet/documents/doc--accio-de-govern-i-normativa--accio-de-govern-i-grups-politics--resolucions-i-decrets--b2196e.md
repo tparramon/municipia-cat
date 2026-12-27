@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 132/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+132+INICI+APROVA+BASES+09102026.pdf/bfaf3a80-a1ee-4d37-8f02-90e488694649"
-data: "2026"
+data: "2026-10-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+132+INICI+APROVA+BASES+09102026.pdf/bfaf3a80-a1ee-4d37-8f02-90e488694649"
 pagines: 1
 paraules: 208

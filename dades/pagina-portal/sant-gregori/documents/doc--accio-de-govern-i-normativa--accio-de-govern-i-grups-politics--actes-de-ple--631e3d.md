@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2023/202a79c6-7c51-41ec-bf4a-b42178a22216/07-PLE%2010-07-2023%20ACTA%20SIGNAT.pdf"
-data: "2023"
+data: "2023-07-10"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2023/202a79c6-7c51-41ec-bf4a-b42178a22216/07-PLE%2010-07-2023%20ACTA%20SIGNAT.pdf"
 pagines: 9
 paraules: 3426

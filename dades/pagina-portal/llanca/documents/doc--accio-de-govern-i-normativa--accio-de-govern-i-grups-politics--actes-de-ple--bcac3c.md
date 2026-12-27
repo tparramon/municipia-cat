@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2024/b6035628-6a9b-4c93-87c2-6fab0e285918/Acta%20Ple%20extr.%2024-08%20de%2020-11-24%20APROVADA.pdf"
-data: "2020-11-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2024/b6035628-6a9b-4c93-87c2-6fab0e285918/Acta%20Ple%20extr.%2024-08%20de%2020-11-24%20APROVADA.pdf"
 pagines: 12
 paraules: 4848

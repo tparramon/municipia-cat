@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2018/2babd505-8ccf-468f-ab66-f2f21e693843/ACTA%20PLE%20ORD%20GENER%20%2029012018.pdf"
-data: "2018"
+data: "2018-01-29"
 pdf: "https://media.seu-e.cat/acteca/827500000/2018/2babd505-8ccf-468f-ab66-f2f21e693843/ACTA%20PLE%20ORD%20GENER%20%2029012018.pdf"
 pagines: 9
 paraules: 3786

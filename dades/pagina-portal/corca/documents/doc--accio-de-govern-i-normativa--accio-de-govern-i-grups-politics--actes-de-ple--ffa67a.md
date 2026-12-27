@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705770005/2025/91311c39-324c-473e-a8fc-5bb87b56b9b5/ACTA%20PLE%20ORDINARI%2019052025%20-%20PER%20PUBLICAR.pdf"
-data: "2025"
+data: "2025-05-19"
 pdf: "https://media.seu-e.cat/acteca/1705770005/2025/91311c39-324c-473e-a8fc-5bb87b56b9b5/ACTA%20PLE%20ORDINARI%2019052025%20-%20PER%20PUBLICAR.pdf"
 pagines: 13
 paraules: 4881

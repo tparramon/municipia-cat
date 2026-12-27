@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17142"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714260009/2015/fc919828-2273-4744-9278-f07eab1cd1c0/04%20Acta%20ple%20extraordinari%20eleccion%2024052015.pdf"
-data: "2015"
+data: "2015-05-24"
 pdf: "https://media.seu-e.cat/acteca/1714260009/2015/fc919828-2273-4744-9278-f07eab1cd1c0/04%20Acta%20ple%20extraordinari%20eleccion%2024052015.pdf"
 pagines: 5
 paraules: 1213

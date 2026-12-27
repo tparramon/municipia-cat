@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808500000/2026/b020bd66-2795-480a-84a8-05e6b20c2ade/ACTA%20PLE%2024-03-26.pdf"
-data: "2024-03-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/808500000/2026/b020bd66-2795-480a-84a8-05e6b20c2ade/ACTA%20PLE%2024-03-26.pdf"
 pagines: 57
 paraules: 34958

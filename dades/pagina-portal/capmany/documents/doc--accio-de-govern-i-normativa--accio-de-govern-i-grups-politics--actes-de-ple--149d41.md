@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2024/04654ead-c899-4b35-b17c-cca02109ccd2/ACTA_PLE%20ORDINARI%2008_2024%2029082024.pdf"
-data: "2024"
+data: "2024-08-29"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2024/04654ead-c899-4b35-b17c-cca02109ccd2/ACTA_PLE%20ORDINARI%2008_2024%2029082024.pdf"
 pagines: 35
 paraules: 17843

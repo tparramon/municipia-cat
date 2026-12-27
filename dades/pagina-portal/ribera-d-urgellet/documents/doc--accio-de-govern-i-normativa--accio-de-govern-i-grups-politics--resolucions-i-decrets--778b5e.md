@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 144/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+144+INICI+VENDA+VEHICLE+30102026.pdf/ad31e6ed-6e03-4f0a-bc07-f4f8f79e69ee"
-data: "2026"
+data: "2026-10-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+144+INICI+VENDA+VEHICLE+30102026.pdf/ad31e6ed-6e03-4f0a-bc07-f4f8f79e69ee"
 pagines: 2
 paraules: 598

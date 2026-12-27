@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2022/bbf8b15e-affe-4486-afc2-30e50a3b9883/ACTA%20PEX%20NUM.%201-2022%20DE%2004-02-2022%20EXTRACTE.pdf"
-data: "2022"
+data: "2022-02-04"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2022/bbf8b15e-affe-4486-afc2-30e50a3b9883/ACTA%20PEX%20NUM.%201-2022%20DE%2004-02-2022%20EXTRACTE.pdf"
 pagines: 2
 paraules: 565

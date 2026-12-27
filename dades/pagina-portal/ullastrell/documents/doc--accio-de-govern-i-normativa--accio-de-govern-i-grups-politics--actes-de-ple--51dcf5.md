@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2011/1c632517-d6f8-4f80-8c34-874a6fdaf653/2.-%20Acta%20Ple%20sorteig%2020-01-11.pdf"
-data: "2020-01-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/829000000/2011/1c632517-d6f8-4f80-8c34-874a6fdaf653/2.-%20Acta%20Ple%20sorteig%2020-01-11.pdf"
 pagines: 1
 paraules: 372

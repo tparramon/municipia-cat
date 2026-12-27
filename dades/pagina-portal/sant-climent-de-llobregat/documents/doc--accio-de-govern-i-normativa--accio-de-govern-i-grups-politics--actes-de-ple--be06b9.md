@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08204"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820420002/2020/2133bece-e7e7-40fb-a852-e4ced630a801/Acta%20n%BA%2010%20Ple%20Extraordinari%20de%20data%2022-12-2020.pdf"
-data: "2020"
+data: "2020-12-22"
 pdf: "https://media.seu-e.cat/acteca/820420002/2020/2133bece-e7e7-40fb-a852-e4ced630a801/Acta%20n%BA%2010%20Ple%20Extraordinari%20de%20data%2022-12-2020.pdf"
 pagines: 16
 paraules: 3664

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 44/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+44+LLIC+OBRES+PERE+LOPEZ+27042022.pdf/b1db41c7-5039-4201-8e55-738c6c15dc54"
-data: "2022"
+data: "2022-04-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+44+LLIC+OBRES+PERE+LOPEZ+27042022.pdf/b1db41c7-5039-4201-8e55-738c6c15dc54"
 pagines: 2
 paraules: 563

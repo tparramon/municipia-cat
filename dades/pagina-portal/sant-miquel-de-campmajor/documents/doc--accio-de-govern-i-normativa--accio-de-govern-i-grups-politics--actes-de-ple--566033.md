@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2026/631b74d6-35c4-416e-ac90-6c2b6af767c0/ACTA%20PLE%20ORDINARI%2021052026%20SMC.pdf"
-data: "2026"
+data: "2026-05-21"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2026/631b74d6-35c4-416e-ac90-6c2b6af767c0/ACTA%20PLE%20ORDINARI%2021052026%20SMC.pdf"
 pagines: 34
 paraules: 12126

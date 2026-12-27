@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2021/b6f899b4-0913-4d6f-b917-dfbd34fb96ef/Acta%201-4-2021%20anonimitzada.pdf"
-data: "2021"
+data: "2021-04-01"
 pdf: "https://media.seu-e.cat/acteca/801800000/2021/b6f899b4-0913-4d6f-b917-dfbd34fb96ef/Acta%201-4-2021%20anonimitzada.pdf"
 pagines: 42
 paraules: 18591

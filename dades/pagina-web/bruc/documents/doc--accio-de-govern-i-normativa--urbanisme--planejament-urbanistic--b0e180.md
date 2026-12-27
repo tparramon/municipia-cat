@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08025"
 titol: "Text refós pla especial del catàleg de masies i cases rurals del terme municipal del bruc 2026"
 url: "https://www.bruc.cat/media/repository/ajuntament/urbanisme/DILIG__MAIG__3r._TEXT_REFOS_PE_CATALEG_DE_MASIES_15052026.pdf"
-data: "2026"
+data: "2026-05-15"
 pdf: "https://www.bruc.cat/media/repository/ajuntament/urbanisme/DILIG__MAIG__3r._TEXT_REFOS_PE_CATALEG_DE_MASIES_15052026.pdf"
 pagines: 310
 paraules: 60917

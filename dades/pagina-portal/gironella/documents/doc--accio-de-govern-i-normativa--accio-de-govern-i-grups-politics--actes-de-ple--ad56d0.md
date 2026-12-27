@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809240003/2019/e7b3999b-36f3-424b-85e2-9e056bb91b98/20190507_ACTA%20DEL%20PLE%202019-0003%2004-03-2019%20[Esborrany%20d%27acta].pdf"
-data: "2019"
+data: "2019-03-04"
 pdf: "https://media.seu-e.cat/acteca/809240003/2019/e7b3999b-36f3-424b-85e2-9e056bb91b98/20190507_ACTA%20DEL%20PLE%202019-0003%2004-03-2019%20[Esborrany%20d%27acta].pdf"
 pagines: 6
 paraules: 1888

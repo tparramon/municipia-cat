@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2014/9b0b268b-e426-48cf-86d3-e4e81255910e/Ple%20extrarodinari%2026-02-2014.doc"
-data: "2014"
+data: "2014-02-26"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2014/9b0b268b-e426-48cf-86d3-e4e81255910e/Ple%20extrarodinari%2026-02-2014.doc"
 pagines: 1
 paraules: 1310

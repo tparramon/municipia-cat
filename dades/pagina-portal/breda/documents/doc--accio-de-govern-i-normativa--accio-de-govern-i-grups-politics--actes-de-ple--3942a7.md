@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702740003/2025/7b8bf79f-dad9-4d0d-916a-e39615dda90a/ACTA_JGL2025000033_18082025.pdf"
-data: "2025"
+data: "2025-08-18"
 pdf: "https://media.seu-e.cat/acteca/1702740003/2025/7b8bf79f-dad9-4d0d-916a-e39615dda90a/ACTA_JGL2025000033_18082025.pdf"
 pagines: 1
 paraules: 257

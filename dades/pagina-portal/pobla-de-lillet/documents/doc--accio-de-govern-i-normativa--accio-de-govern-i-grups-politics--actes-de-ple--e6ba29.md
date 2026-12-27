@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2017/990ecad9-f0b1-4200-a948-a55067617307/ACTA%20DEL%20PLE%202017-0006%20[acta%2016102017%20rectificada].pdf"
-data: "2017"
+data: "2017-10-16"
 pdf: "https://media.seu-e.cat/acteca/816660009/2017/990ecad9-f0b1-4200-a948-a55067617307/ACTA%20DEL%20PLE%202017-0006%20[acta%2016102017%20rectificada].pdf"
 pagines: 44
 paraules: 15497

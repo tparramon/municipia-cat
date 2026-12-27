@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17105"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710580001/2023/662ee9c4-94ac-485e-aa65-4f4b7e65c82f/ACTA_ple_extraordinari_08072023_signat.pdf"
-data: "2023"
+data: "2023-07-08"
 pdf: "https://media.seu-e.cat/acteca/1710580001/2023/662ee9c4-94ac-485e-aa65-4f4b7e65c82f/ACTA_ple_extraordinari_08072023_signat.pdf"
 pagines: 2
 paraules: 478

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2012/03544353-9860-4874-be99-0ddbde9d10d4/Acta%20Ple%20n%BA3%2027-9-2012.doc"
-data: "2012"
+data: "2012-09-27"
 pdf: "https://media.seu-e.cat/acteca/804250006/2012/03544353-9860-4874-be99-0ddbde9d10d4/Acta%20Ple%20n%BA3%2027-9-2012.doc"
 pagines: 1
 paraules: 3303

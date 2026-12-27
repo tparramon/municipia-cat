@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2019/696657fa-1509-4113-8469-ea1fcb92c46f/10%20setembre%2009-09-19.pdf"
-data: "2009-09-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2019/696657fa-1509-4113-8469-ea1fcb92c46f/10%20setembre%2009-09-19.pdf"
 pagines: 56
 paraules: 22857

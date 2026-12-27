@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08145"
 titol: "Accedeix al Text Refós de les Ordenances Fiscals de l'Ajuntament per a l'any 2024."
 url: "https://seu-e.cat/documents/9592283/0/TEXT+REFOS+OOFF2024+DEFINITIU+PLE+17102023.pdf/abc2a28c-d9a0-4b6a-8e9f-acc5faf6b445"
-data: "2024"
+data: "2023-10-17"
 pdf: "https://seu-e.cat/documents/9592283/0/TEXT+REFOS+OOFF2024+DEFINITIU+PLE+17102023.pdf/abc2a28c-d9a0-4b6a-8e9f-acc5faf6b445"
 pagines: 195
 paraules: 84192

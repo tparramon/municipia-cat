@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2022/d6471d5d-fb05-4ba4-a53d-430aa94e9025/ACTA_PLE%20ORDINARI%2011_2022%2015122022.pdf"
-data: "2022"
+data: "2022-12-15"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2022/d6471d5d-fb05-4ba4-a53d-430aa94e9025/ACTA_PLE%20ORDINARI%2011_2022%2015122022.pdf"
 pagines: 12
 paraules: 6412

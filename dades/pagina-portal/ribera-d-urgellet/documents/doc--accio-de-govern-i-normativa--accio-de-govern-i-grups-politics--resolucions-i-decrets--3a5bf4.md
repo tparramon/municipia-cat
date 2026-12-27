@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 102/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+102+MODIF+OPO+26072022.pdf/21ec6ef5-1bf8-4b5a-8a15-be261f09dabc"
-data: "2022"
+data: "2022-07-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+102+MODIF+OPO+26072022.pdf/21ec6ef5-1bf8-4b5a-8a15-be261f09dabc"
 pagines: 1
 paraules: 205

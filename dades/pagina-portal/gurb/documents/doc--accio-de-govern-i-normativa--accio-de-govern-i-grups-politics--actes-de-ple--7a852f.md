@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2023/928ccb07-bb48-4af8-b02c-6c01ad5eb50c/ACTA%20DEL%20PLE%20DE%20NOVEMBRE%2013112023.pdf"
-data: "2023"
+data: "2023-11-13"
 pdf: "https://media.seu-e.cat/acteca/810000000/2023/928ccb07-bb48-4af8-b02c-6c01ad5eb50c/ACTA%20DEL%20PLE%20DE%20NOVEMBRE%2013112023.pdf"
 pagines: 18
 paraules: 6463

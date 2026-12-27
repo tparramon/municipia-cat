@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2013/1d6095d7-673b-4c3f-973d-dfe62e0824bd/11.-ACTA%20DE%20SESSIO%20EXTRAORDINARIA%20DEL%20PLE%2021-10-2013-ORDENANCES%202014%20INTERVENCIONS.docx"
-data: "2013"
+data: "2013-10-21"
 pdf: "https://media.seu-e.cat/acteca/803700000/2013/1d6095d7-673b-4c3f-973d-dfe62e0824bd/11.-ACTA%20DE%20SESSIO%20EXTRAORDINARIA%20DEL%20PLE%2021-10-2013-ORDENANCES%202014%20INTERVENCIONS.docx"
 pagines: 1
 paraules: 4183

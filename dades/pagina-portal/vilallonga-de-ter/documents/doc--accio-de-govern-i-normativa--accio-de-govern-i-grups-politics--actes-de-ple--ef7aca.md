@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2017/d5938ff5-9a91-40e5-a831-355eca1f4780/Acta%206%20Ple%2023-10-2017%20VT.pdf"
-data: "2017"
+data: "2017-10-23"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2017/d5938ff5-9a91-40e5-a831-355eca1f4780/Acta%206%20Ple%2023-10-2017%20VT.pdf"
 pagines: 4
 paraules: 1941

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 84/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+84+OLGA+LOPEZ+09092025.pdf/4890a5e2-9ccf-487a-b1ba-298c935b4d2e"
-data: "2025"
+data: "2025-09-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+84+OLGA+LOPEZ+09092025.pdf/4890a5e2-9ccf-487a-b1ba-298c935b4d2e"
 pagines: 3
 paraules: 538

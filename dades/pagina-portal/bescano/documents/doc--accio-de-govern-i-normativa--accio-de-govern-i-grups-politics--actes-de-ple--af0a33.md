@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2014/2af2bf21-7c16-4675-b025-966cfa711064/ACTA%20DE%20LA%20SESSI%d3%20ORDIN%c0RIA%2016-09-2014.pdf"
-data: "2014"
+data: "2014-09-16"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2014/2af2bf21-7c16-4675-b025-966cfa711064/ACTA%20DE%20LA%20SESSI%d3%20ORDIN%c0RIA%2016-09-2014.pdf"
 pagines: 16
 paraules: 6586

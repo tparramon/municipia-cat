@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 11. ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 27 DE NOVEMBRE DE 2019"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/11.-Sessio-2019-11-27-Ordinaria-de-Ple-Municipal-del-27-de-novembre-de-2019.pdf"
-data: "2019"
+data: "2019-11-27"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/11.-Sessio-2019-11-27-Ordinaria-de-Ple-Municipal-del-27-de-novembre-de-2019.pdf"
 pagines: 34
 paraules: 11862

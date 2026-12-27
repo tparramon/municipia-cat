@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2012/9b24ca48-e3b9-4cee-afde-7cd7fc988b1f/acta%20prov%203-2-2012.doc"
-data: "2012"
+data: "2012-02-03"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2012/9b24ca48-e3b9-4cee-afde-7cd7fc988b1f/acta%20prov%203-2-2012.doc"
 pagines: 1
 paraules: 5347

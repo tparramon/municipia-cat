@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 101/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+101+MODIF+PLANTILLA+PERSONAL+26072022.pdf/4fe1ee34-5e2e-429f-8735-650ce9ac7f15"
-data: "2022"
+data: "2022-07-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+101+MODIF+PLANTILLA+PERSONAL+26072022.pdf/4fe1ee34-5e2e-429f-8735-650ce9ac7f15"
 pagines: 1
 paraules: 219

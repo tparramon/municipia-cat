@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2015/4c158eb7-af7b-4243-a8e4-671e7f823224/4-%20ACTA%20DEL%20PLE%20EXTRAORDINARI%20I%20URGENT%20DEL%2009-06-2015.pdf"
-data: "2015"
+data: "2015-06-09"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2015/4c158eb7-af7b-4243-a8e4-671e7f823224/4-%20ACTA%20DEL%20PLE%20EXTRAORDINARI%20I%20URGENT%20DEL%2009-06-2015.pdf"
 pagines: 3
 paraules: 1011

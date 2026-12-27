@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 56/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+56+INICI+EXPEDIENT+23042026.pdf/acc983cc-4b31-429e-9631-09c4dbe52590"
-data: "2026"
+data: "2026-04-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+56+INICI+EXPEDIENT+23042026.pdf/acc983cc-4b31-429e-9631-09c4dbe52590"
 pagines: 2
 paraules: 614

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2021/52de92a9-bf5c-4a76-a733-13d8e2f14949/ACTA%20PLE%2006102021.pdf"
-data: "2021"
+data: "2021-10-06"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2021/52de92a9-bf5c-4a76-a733-13d8e2f14949/ACTA%20PLE%2006102021.pdf"
 pagines: 8
 paraules: 3047

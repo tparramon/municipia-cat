@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2018/df31f683-773c-430c-a6ce-5e6798fda176/ACTA%20DEL%20PLE%20DE%2027-11-2018_signada_Parte2.pdf"
-data: "2018"
+data: "2018-11-27"
 pdf: "https://media.seu-e.cat/acteca/826130008/2018/df31f683-773c-430c-a6ce-5e6798fda176/ACTA%20DEL%20PLE%20DE%2027-11-2018_signada_Parte2.pdf"
 pagines: 41
 paraules: 2468

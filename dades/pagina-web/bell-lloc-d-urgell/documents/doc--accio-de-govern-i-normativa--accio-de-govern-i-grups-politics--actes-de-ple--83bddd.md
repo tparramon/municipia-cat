@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25048"
 titol: "Acta sessió ordinària 6 de novembre de 2023"
 url: "https://www.bell-lloc.cat/ajuntament/plens/actes/ACTAPLE06112023.pdf"
-data: "2023"
+data: "2023-11-06"
 pdf: "https://www.bell-lloc.cat/ajuntament/plens/actes/ACTAPLE06112023.pdf"
 pagines: 47
 paraules: 20267

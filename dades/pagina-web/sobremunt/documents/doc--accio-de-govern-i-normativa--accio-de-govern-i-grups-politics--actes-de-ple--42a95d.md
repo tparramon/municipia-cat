@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "ACTA PLE EXTRAORDINARI 24 DE JULIOL DE 2018 Ajuntament de Sobremunt"
 url: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/8._acta__ple_24072018.pdf"
-data: "2018"
+data: "2018-07-24"
 pdf: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/8._acta__ple_24072018.pdf"
 pagines: 6
 paraules: 1771

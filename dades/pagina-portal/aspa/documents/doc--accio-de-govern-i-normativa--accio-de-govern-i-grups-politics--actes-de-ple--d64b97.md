@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25036"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503650006/2012/74d11a7a-fd0d-4b95-b568-45c3d93b5e74/ACTA%20PLE%20ORDINARI%20DIA%2011-05-2012.pdf"
-data: "2012"
+data: "2012-05-11"
 pdf: "https://media.seu-e.cat/acteca/2503650006/2012/74d11a7a-fd0d-4b95-b568-45c3d93b5e74/ACTA%20PLE%20ORDINARI%20DIA%2011-05-2012.pdf"
 pagines: 5
 paraules: 1410

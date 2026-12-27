@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2024/1f14a393-6b0e-45e2-a4c3-bfb3eb56c95e/ACTA%20DEL%20PLE%20OCTUBRE%2021102024.pdf"
-data: "2024"
+data: "2024-10-21"
 pdf: "https://media.seu-e.cat/acteca/810000000/2024/1f14a393-6b0e-45e2-a4c3-bfb3eb56c95e/ACTA%20DEL%20PLE%20OCTUBRE%2021102024.pdf"
 pagines: 57
 paraules: 30968

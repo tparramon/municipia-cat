@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "Acta sessió ordinària de ple d'1 d'octubre de 2026"
 url: "https://www.odena.cat/media/repository/actes_del_ple/plens_2026/20261125_Acta_Acta_ple_ACTA_DEL_PLE_MUNICIPAL_2026-0007__Acta_aprovada_Ple_01-10-2026_.pdf"
-data: "2026"
+data: "2026-10-01"
 pdf: "https://www.odena.cat/media/repository/actes_del_ple/plens_2026/20261125_Acta_Acta_ple_ACTA_DEL_PLE_MUNICIPAL_2026-0007__Acta_aprovada_Ple_01-10-2026_.pdf"
 pagines: 142
 paraules: 58043

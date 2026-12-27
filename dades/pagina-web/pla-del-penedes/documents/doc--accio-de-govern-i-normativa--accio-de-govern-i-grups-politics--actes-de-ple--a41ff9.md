@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Extraordinari del 17 de desembre del 2020"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_EXTRAORDINARI_17-12-2020.pdf"
-data: "2020"
+data: "2020-12-17"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_EXTRAORDINARI_17-12-2020.pdf"
 pagines: 14
 paraules: 4807

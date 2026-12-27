@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711220002/2018/ffe7792c-6269-4cd7-bc08-621cdf21e83b/ACTA_5_PLE_ORDINARI_06072018.pdf"
-data: "2018"
+data: "2018-07-06"
 pdf: "https://media.seu-e.cat/acteca/1711220002/2018/ffe7792c-6269-4cd7-bc08-621cdf21e83b/ACTA_5_PLE_ORDINARI_06072018.pdf"
 pagines: 10
 paraules: 4313

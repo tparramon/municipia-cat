@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713870005/2019/6dca2208-bf50-47d1-a634-a790aebeed36/ACTA%20PLE%202-2019%20EXTRAO%2001042019.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/1713870005/2019/6dca2208-bf50-47d1-a634-a790aebeed36/ACTA%20PLE%202-2019%20EXTRAO%2001042019.pdf"
 pagines: 3
 paraules: 595

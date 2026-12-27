@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2023/d4ceff4e-2723-4179-9035-fe90663c6da9/ACTA%20PLE%20EXTRAORDINARI%2026-6-2023.pdf"
-data: "2023"
+data: "2023-06-26"
 pdf: "https://media.seu-e.cat/acteca/822330008/2023/d4ceff4e-2723-4179-9035-fe90663c6da9/ACTA%20PLE%20EXTRAORDINARI%2026-6-2023.pdf"
 pagines: 26
 paraules: 10892

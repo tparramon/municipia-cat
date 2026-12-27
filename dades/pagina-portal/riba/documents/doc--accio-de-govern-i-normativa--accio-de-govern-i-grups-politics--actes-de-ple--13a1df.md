@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43124"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312480001/2022/aa82a3fe-ca99-4b3b-b1d0-38ff1f3d658c/ACTA%20PLE%204-2022%2030-08-2022.pdf"
-data: "2022"
+data: "2022-08-30"
 pdf: "https://media.seu-e.cat/acteca/4312480001/2022/aa82a3fe-ca99-4b3b-b1d0-38ff1f3d658c/ACTA%20PLE%204-2022%2030-08-2022.pdf"
 pagines: 63
 paraules: 23625

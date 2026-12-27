@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2017/02e29a28-2bda-4ece-89ab-58b235d7e6d3/117.-%20Acta%20Plenari%20extraordinari%2007-2017,%2008-08-2017.pdf"
-data: "2017"
+data: "2017-08-08"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2017/02e29a28-2bda-4ece-89ab-58b235d7e6d3/117.-%20Acta%20Plenari%20extraordinari%2007-2017,%2008-08-2017.pdf"
 pagines: 20
 paraules: 7636

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713900000/2019/aff1a955-9b95-439d-8285-fbcad54576dc/ACTA%20PLE%2007-2019%20DE%2003072019%20PUB.pdf"
-data: "2019"
+data: "2019-07-03"
 pdf: "https://media.seu-e.cat/acteca/1713900000/2019/aff1a955-9b95-439d-8285-fbcad54576dc/ACTA%20PLE%2007-2019%20DE%2003072019%20PUB.pdf"
 pagines: 24
 paraules: 10247

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2022/6e0cdcd9-00cb-4c13-abac-247945d2da8a/ACTA%20PLE%2002%2005-04-2022_abril_ordinaria.pdf"
-data: "2022"
+data: "2022-04-05"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2022/6e0cdcd9-00cb-4c13-abac-247945d2da8a/ACTA%20PLE%2002%2005-04-2022_abril_ordinaria.pdf"
 pagines: 29
 paraules: 12612

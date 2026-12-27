@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502200000/2010/9a097981-f7f5-4b6a-86d0-e8b92117742f/ACTA%20sessio%20Plenaria%2029-11-2010.doc"
-data: "2010"
+data: "2010-11-29"
 pdf: "https://media.seu-e.cat/acteca/2502200000/2010/9a097981-f7f5-4b6a-86d0-e8b92117742f/ACTA%20sessio%20Plenaria%2029-11-2010.doc"
 pagines: 1
 paraules: 580

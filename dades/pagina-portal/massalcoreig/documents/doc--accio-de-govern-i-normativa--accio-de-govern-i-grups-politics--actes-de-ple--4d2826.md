@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2020/caf4a442-9df1-4d4f-b96c-8062eeb30626/1-20%20ACTA%20SESSI%d3%20PLE%20DEL%2005-03-2020.pdf"
-data: "2020"
+data: "2020-03-05"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2020/caf4a442-9df1-4d4f-b96c-8062eeb30626/1-20%20ACTA%20SESSI%d3%20PLE%20DEL%2005-03-2020.pdf"
 pagines: 12
 paraules: 5061

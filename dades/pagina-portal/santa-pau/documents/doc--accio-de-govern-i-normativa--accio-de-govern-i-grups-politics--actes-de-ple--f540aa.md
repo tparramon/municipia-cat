@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2018/6db7e663-73d4-4e07-9735-ad7551b771df/PleExtraordinari09082018_signat.pdf"
-data: "2018"
+data: "2018-08-09"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2018/6db7e663-73d4-4e07-9735-ad7551b771df/PleExtraordinari09082018_signat.pdf"
 pagines: 6
 paraules: 2538

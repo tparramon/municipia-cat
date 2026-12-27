@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "ACTA PLE ORDINARI 25 DE SETEMBRE DE 2018 Ajuntament de Sobremunt"
 url: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/acta_ple_25092018.pdf"
-data: "2018"
+data: "2018-09-25"
 pdf: "https://www.sobremunt.cat/media/repository/ajuntament/actes_plens/plens/acta_ple_25092018.pdf"
 pagines: 7
 paraules: 2462

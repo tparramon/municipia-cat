@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808260009/2025/dc82c521-09b9-410c-8db2-2500144cdb9d/ACTA%20PLE%2009122025.pdf"
-data: "2025"
+data: "2025-12-09"
 pdf: "https://media.seu-e.cat/acteca/808260009/2025/dc82c521-09b9-410c-8db2-2500144cdb9d/ACTA%20PLE%2009122025.pdf"
 pagines: 13
 paraules: 5032

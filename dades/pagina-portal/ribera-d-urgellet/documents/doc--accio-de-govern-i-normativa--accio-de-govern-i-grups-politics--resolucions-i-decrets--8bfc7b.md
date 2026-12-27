@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 69/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+69+EXEMPCIO+ICIO+21072025+%281%29.pdf/c5626bfd-f7c7-46af-aaeb-2e0f67d6c98d"
-data: "2025"
+data: "2025-07-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+69+EXEMPCIO+ICIO+21072025+%281%29.pdf/c5626bfd-f7c7-46af-aaeb-2e0f67d6c98d"
 pagines: 2
 paraules: 633

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43032"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303260009/2011/d4d45430-2a40-4f61-8a9b-bfd16c69ac06/6-2011%20ple%20extraordinari%20de%2019%20d%27abril.pdf"
-data: "2011"
+data: "2011-06-06"
 pdf: "https://media.seu-e.cat/acteca/4303260009/2011/d4d45430-2a40-4f61-8a9b-bfd16c69ac06/6-2011%20ple%20extraordinari%20de%2019%20d%27abril.pdf"
 pagines: 6
 paraules: 4289

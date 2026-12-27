@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2015/1d32dd32-3bcd-4703-9f08-f7a080a5f190/Acta%20Ple%20Ordinari%2026-11-2015%20n%BA12.docx"
-data: "2015"
+data: "2015-11-26"
 pdf: "https://media.seu-e.cat/acteca/804250006/2015/1d32dd32-3bcd-4703-9f08-f7a080a5f190/Acta%20Ple%20Ordinari%2026-11-2015%20n%BA12.docx"
 pagines: 1
 paraules: 5056

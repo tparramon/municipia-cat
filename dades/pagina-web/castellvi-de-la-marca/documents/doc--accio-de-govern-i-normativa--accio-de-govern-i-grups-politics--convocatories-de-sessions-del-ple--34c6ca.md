@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08065"
 titol: "Convocatòria"
 url: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/actes_del_ple/2024/convocatories/CONVOCATORIA_PLE_17102024.pdf"
-data: "2024"
+data: "2024-10-17"
 pdf: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/actes_del_ple/2024/convocatories/CONVOCATORIA_PLE_17102024.pdf"
 pagines: 2
 paraules: 672

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502150006/2021/eea0bf2d-a332-4ba2-8ece-5045cf807330/JGL%2029-07-2021.pdf"
-data: "2021"
+data: "2021-07-29"
 pdf: "https://media.seu-e.cat/acteca/2502150006/2021/eea0bf2d-a332-4ba2-8ece-5045cf807330/JGL%2029-07-2021.pdf"
 pagines: 3
 paraules: 657

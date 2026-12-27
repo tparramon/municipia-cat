@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722880001/2016/012a69f3-7b18-44a3-b3a5-eb9dd2150f2e/5-%20ACTA%20ple%20extraordinari%2021-07-2016.pdf"
-data: "2016"
+data: "2016-07-21"
 pdf: "https://media.seu-e.cat/acteca/1722880001/2016/012a69f3-7b18-44a3-b3a5-eb9dd2150f2e/5-%20ACTA%20ple%20extraordinari%2021-07-2016.pdf"
 pagines: 8
 paraules: 2921

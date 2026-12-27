@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Decret d'alcaldia d'endarreriment del Ple del mes de maig"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2024/2024_04/DEC_ALC_2024_59_ENDARRERIMENT_PLE_MAIG_25042024.pdf"
-data: "2024"
+data: "2024-04-25"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2024/2024_04/DEC_ALC_2024_59_ENDARRERIMENT_PLE_MAIG_25042024.pdf"
 pagines: 1
 paraules: 310

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2024/643a315b-2da6-4286-9c4e-7ee2b4ee05b5/ACTA%20PLE%20EXTRAORDINARI%20DE%20DATA%2016042024.pdf"
-data: "2024"
+data: "2024-04-16"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2024/643a315b-2da6-4286-9c4e-7ee2b4ee05b5/ACTA%20PLE%20EXTRAORDINARI%20DE%20DATA%2016042024.pdf"
 pagines: 22
 paraules: 8589

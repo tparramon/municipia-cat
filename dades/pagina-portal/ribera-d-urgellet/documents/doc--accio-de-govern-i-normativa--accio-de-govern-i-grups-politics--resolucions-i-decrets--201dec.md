@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 63/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+63+ADJUDICACIO+SOCADE+30062025.pdf/7b4460b0-2956-4876-a517-ba0555a3ba5d"
-data: "2025"
+data: "2025-06-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+63+ADJUDICACIO+SOCADE+30062025.pdf/7b4460b0-2956-4876-a517-ba0555a3ba5d"
 pagines: 2
 paraules: 428

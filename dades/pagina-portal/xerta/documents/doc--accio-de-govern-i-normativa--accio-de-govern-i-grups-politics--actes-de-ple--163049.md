@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2015/23a2d9ce-94db-400f-b5f6-36f47fc218fd/01.%20Acta%20n%fam.%2018%20ple%20ordinari%2002-10-15.pdf"
-data: "2002-10-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2015/23a2d9ce-94db-400f-b5f6-36f47fc218fd/01.%20Acta%20n%fam.%2018%20ple%20ordinari%2002-10-15.pdf"
 pagines: 17
 paraules: 8058

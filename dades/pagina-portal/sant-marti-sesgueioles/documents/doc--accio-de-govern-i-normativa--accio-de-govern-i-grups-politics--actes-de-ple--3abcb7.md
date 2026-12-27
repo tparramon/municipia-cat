@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2012/3d78a726-2a2e-46fd-a352-45b6382790b4/Acta%20de%20la%20sessio%20ordinaria%2030-07-2012.doc"
-data: "2012"
+data: "2012-07-30"
 pdf: "https://media.seu-e.cat/acteca/822860009/2012/3d78a726-2a2e-46fd-a352-45b6382790b4/Acta%20de%20la%20sessio%20ordinaria%2030-07-2012.doc"
 pagines: 1
 paraules: 3327

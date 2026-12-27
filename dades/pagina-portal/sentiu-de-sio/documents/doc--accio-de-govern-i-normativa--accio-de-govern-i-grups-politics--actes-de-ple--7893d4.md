@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2023/5ce92fae-cdb8-4308-99dd-837d68520db1/7.-%20ACTA%20PLE%20EXTRAORDINARI%20Cartipas%2027062023.pdf"
-data: "2023"
+data: "2023-06-27"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2023/5ce92fae-cdb8-4308-99dd-837d68520db1/7.-%20ACTA%20PLE%20EXTRAORDINARI%20Cartipas%2027062023.pdf"
 pagines: 10
 paraules: 5405

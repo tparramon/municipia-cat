@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 47/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+47+MODIF+REBUTS+AIGUA+14042021.pdf/6e011615-28c3-4eec-97c8-c90950195a63"
-data: "2021"
+data: "2021-04-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+47+MODIF+REBUTS+AIGUA+14042021.pdf/6e011615-28c3-4eec-97c8-c90950195a63"
 pagines: 1
 paraules: 182

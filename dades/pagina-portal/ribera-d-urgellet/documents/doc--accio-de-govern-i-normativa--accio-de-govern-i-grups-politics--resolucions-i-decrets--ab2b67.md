@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 58/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+58+APROVA+LIQUIDACIO+2023+27032024.pdf/e5c7deb4-8ac1-4044-b980-c1b8b217752a"
-data: "2024"
+data: "2024-03-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+58+APROVA+LIQUIDACIO+2023+27032024.pdf/e5c7deb4-8ac1-4044-b980-c1b8b217752a"
 pagines: 13
 paraules: 3533

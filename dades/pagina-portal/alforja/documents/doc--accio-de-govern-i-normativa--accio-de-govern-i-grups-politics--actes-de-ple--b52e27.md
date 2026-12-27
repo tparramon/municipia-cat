@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43009"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300940003/2013/a610e7a8-a80a-4ce6-94f0-bda149f31db4/3-%20Ple%20Ordinari%2017-07-2013.doc"
-data: "2013"
+data: "2013-07-17"
 pdf: "https://media.seu-e.cat/acteca/4300940003/2013/a610e7a8-a80a-4ce6-94f0-bda149f31db4/3-%20Ple%20Ordinari%2017-07-2013.doc"
 pagines: 1
 paraules: 7819

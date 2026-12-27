@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "43044"
 titol: "Certificat acord ordenança rehabilitacio habitatges"
 url: "https://lasenia.cat/web/wp-content/uploads/2024/07/Certificat-acord-ordenanca-rehabilitacio-habitatges_Ple_26022024_compressed.pdf"
-data: "2024"
+data: "2024-02-26"
 pdf: "https://lasenia.cat/web/wp-content/uploads/2024/07/Certificat-acord-ordenanca-rehabilitacio-habitatges_Ple_26022024_compressed.pdf"
 pagines: 9
 paraules: 3376

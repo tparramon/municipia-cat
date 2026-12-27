@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2024/b4ae77ba-bd03-4335-be3d-f3b371df9461/acta%20ple%20%20SAS%2013042023.pdf"
-data: "2024"
+data: "2023-04-13"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2024/b4ae77ba-bd03-4335-be3d-f3b371df9461/acta%20ple%20%20SAS%2013042023.pdf"
 pagines: 4
 paraules: 1024

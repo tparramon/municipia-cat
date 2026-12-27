@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2019/9f5d088c-726c-4b7c-93b6-6274d10e7ead/ACTA%20PLE%20EXTRAORDINARI%201-4-2019.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2019/9f5d088c-726c-4b7c-93b6-6274d10e7ead/ACTA%20PLE%20EXTRAORDINARI%201-4-2019.pdf"
 pagines: 3
 paraules: 20

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2023/431bf602-6620-4703-a10d-342053286815/Acta%20n%BA7%20-%2026-06-2023%20-%20sorteig%20mesa%20electoral%20eleccions%20generals.pdf"
-data: "2023"
+data: "2023-06-26"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2023/431bf602-6620-4703-a10d-342053286815/Acta%20n%BA7%20-%2026-06-2023%20-%20sorteig%20mesa%20electoral%20eleccions%20generals.pdf"
 pagines: 2
 paraules: 686

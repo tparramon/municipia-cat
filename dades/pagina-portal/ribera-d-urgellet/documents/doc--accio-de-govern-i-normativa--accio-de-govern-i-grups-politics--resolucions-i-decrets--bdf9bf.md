@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 106/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+106+CONSELL+DE+DONES+13092023.pdf/4f463b45-d6ef-4327-b365-4a2c808c2c4b"
-data: "2023"
+data: "2023-09-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+106+CONSELL+DE+DONES+13092023.pdf/4f463b45-d6ef-4327-b365-4a2c808c2c4b"
 pagines: 1
 paraules: 110

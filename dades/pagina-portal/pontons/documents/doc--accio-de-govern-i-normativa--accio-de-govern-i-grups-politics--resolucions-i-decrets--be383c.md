@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08168"
 titol: "reladió Decrets Alcaldia del nº 20/2021 al nº 41/2021"
 url: "https://seu-e.cat/documents/2942637/0/relaci%C3%B3+decrets+ple+29-06-2021.pdf/bbf92fbe-192f-4c76-b955-cb9075603e7c"
-data: "2021"
+data: "2021-06-29"
 pdf: "https://seu-e.cat/documents/2942637/0/relaci%C3%B3+decrets+ple+29-06-2021.pdf/bbf92fbe-192f-4c76-b955-cb9075603e7c"
 pagines: 1
 paraules: 255

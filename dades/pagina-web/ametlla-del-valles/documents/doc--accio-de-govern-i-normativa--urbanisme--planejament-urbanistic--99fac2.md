@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08005"
 titol: "Projecte d'ampliació del pavelló municipal d'esports de l'Ametlla de Vallès"
 url: "https://www.ametlla.cat/media/repository/documents/2025/PROJECTE_AMPLIACIO_PAVELLO_AP-_DEFINITIVA_JGL_15-09-2025_.pdf"
-data: "2025"
+data: "2025-09-15"
 pdf: "https://www.ametlla.cat/media/repository/documents/2025/PROJECTE_AMPLIACIO_PAVELLO_AP-_DEFINITIVA_JGL_15-09-2025_.pdf"
 pagines: 119
 paraules: 24730

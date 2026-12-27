@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2018/7ce6729c-2293-43a1-a15a-4958e8053293/03%20ACTA%20PLE%20%20ORDINARI%2009042018.pdf"
-data: "2018"
+data: "2018-04-09"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2018/7ce6729c-2293-43a1-a15a-4958e8053293/03%20ACTA%20PLE%20%20ORDINARI%2009042018.pdf"
 pagines: 19
 paraules: 7698

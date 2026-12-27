@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808260009/2021/ac22e2a7-7a5b-4d85-8c2d-05f013ae6bed/ACTA%20PLE%2017122021.docx%20signada.pdf"
-data: "2021"
+data: "2021-12-17"
 pdf: "https://media.seu-e.cat/acteca/808260009/2021/ac22e2a7-7a5b-4d85-8c2d-05f013ae6bed/ACTA%20PLE%2017122021.docx%20signada.pdf"
 pagines: 12
 paraules: 6231

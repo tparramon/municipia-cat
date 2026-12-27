@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple dia 28 de setembre de 2020"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/Acta_Ple_28092020.pdf"
-data: "2020"
+data: "2020-09-28"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/Acta_Ple_28092020.pdf"
 pagines: 29
 paraules: 9231

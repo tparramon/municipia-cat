@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2017/011d7449-e812-4815-b591-5d7a05e7a8cd/Acta%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20Ple%20del%20dia%209-10-2017.pdf"
-data: "2017"
+data: "2017-10-09"
 pdf: "https://media.seu-e.cat/acteca/828300000/2017/011d7449-e812-4815-b591-5d7a05e7a8cd/Acta%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20Ple%20del%20dia%209-10-2017.pdf"
 pagines: 7
 paraules: 2982

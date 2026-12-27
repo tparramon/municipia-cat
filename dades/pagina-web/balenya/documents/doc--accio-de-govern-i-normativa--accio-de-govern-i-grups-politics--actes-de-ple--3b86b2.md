@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08017"
 titol: "Acta de la sessió del Ple de l'Ajuntament del dia 12 de maig de 2025"
 url: "https://www.balenya.cat/media/repository/agenda/Agenda_2023/2025/PLE2025000004_12052025.pdf"
-data: "2025"
+data: "2025-05-12"
 pdf: "https://www.balenya.cat/media/repository/agenda/Agenda_2023/2025/PLE2025000004_12052025.pdf"
 pagines: 10
 paraules: 3147

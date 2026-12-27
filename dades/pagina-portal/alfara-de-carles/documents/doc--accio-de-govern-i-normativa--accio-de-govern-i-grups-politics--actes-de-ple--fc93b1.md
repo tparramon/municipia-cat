@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2020/b678f30a-fe90-4d0d-aa8f-eaa40aa76882/6%20Acta%20ple%20extraordinari%20urgent%2024-11-2020.pdf"
-data: "2020"
+data: "2020-11-24"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2020/b678f30a-fe90-4d0d-aa8f-eaa40aa76882/6%20Acta%20ple%20extraordinari%20urgent%2024-11-2020.pdf"
 pagines: 6
 paraules: 1654

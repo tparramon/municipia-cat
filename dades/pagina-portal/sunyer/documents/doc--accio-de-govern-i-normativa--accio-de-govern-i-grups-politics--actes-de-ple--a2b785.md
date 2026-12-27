@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2020/ad2a628a-7220-4d78-b328-6ae68291e8aa/PLE%20ord.%2001-12-20.pdf"
-data: "2001-12-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2020/ad2a628a-7220-4d78-b328-6ae68291e8aa/PLE%20ord.%2001-12-20.pdf"
 pagines: 3
 paraules: 1329

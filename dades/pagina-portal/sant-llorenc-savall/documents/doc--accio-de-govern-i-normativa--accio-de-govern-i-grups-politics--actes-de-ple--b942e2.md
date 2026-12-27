@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2013/2b5b46e4-0ab5-4840-a27a-20127265c20c/C-ACTA%20ORDIN%c0RIA%2026-6-2013.doc"
-data: "2013"
+data: "2013-06-26"
 pdf: "https://media.seu-e.cat/acteca/822330008/2013/2b5b46e4-0ab5-4840-a27a-20127265c20c/C-ACTA%20ORDIN%c0RIA%2026-6-2013.doc"
 pagines: 1
 paraules: 1561

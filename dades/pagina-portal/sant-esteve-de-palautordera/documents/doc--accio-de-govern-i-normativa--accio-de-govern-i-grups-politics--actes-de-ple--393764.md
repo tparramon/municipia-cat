@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2021/cde92002-c68b-47e8-8f7f-9fca9d7ce680/Acta%20de%20Ple%20Ordinari%2030-6-2021%20amb%20modificacions%20aprovades%20sessi%f3%20Ple%2029-9-2021.pdf"
-data: "2021"
+data: "2021-06-30"
 pdf: "https://media.seu-e.cat/acteca/820740003/2021/cde92002-c68b-47e8-8f7f-9fca9d7ce680/Acta%20de%20Ple%20Ordinari%2030-6-2021%20amb%20modificacions%20aprovades%20sessi%f3%20Ple%2029-9-2021.pdf"
 pagines: 18
 paraules: 9246

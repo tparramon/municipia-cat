@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 2/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+2+CONNEXIONS+PONSA+D%27ARFA+09012023.pdf/08ec434c-dfdd-41a9-9724-47a434f3e99c"
-data: "2023"
+data: "2023-01-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+2+CONNEXIONS+PONSA+D%27ARFA+09012023.pdf/08ec434c-dfdd-41a9-9724-47a434f3e99c"
 pagines: 1
 paraules: 306

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 104/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+104+CONTRAC+CATIA+I+XENIA+21062024.pdf/2dc3c8a9-a23b-4cab-8ac7-11cfe3847a62"
-data: "2024"
+data: "2024-06-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+104+CONTRAC+CATIA+I+XENIA+21062024.pdf/2dc3c8a9-a23b-4cab-8ac7-11cfe3847a62"
 pagines: 2
 paraules: 590

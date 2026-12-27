@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acta-25: Darrera sessió del 2021"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2021/Acta_JGL_no25_29-12-2021.pdf"
-data: "2021"
+data: "2021-12-29"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2021/Acta_JGL_no25_29-12-2021.pdf"
 pagines: 20
 paraules: 4594

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08129"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812900000/2023/f37f347a-abb5-4998-aba5-cbee7d7c02be/02%20Acta%20Ple%2009-03-23.pdf"
-data: "2009-03-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/812900000/2023/f37f347a-abb5-4998-aba5-cbee7d7c02be/02%20Acta%20Ple%2009-03-23.pdf"
 pagines: 3
 paraules: 1662

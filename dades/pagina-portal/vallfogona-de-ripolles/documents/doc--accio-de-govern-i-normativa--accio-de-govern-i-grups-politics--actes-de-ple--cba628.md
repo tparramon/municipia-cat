@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717070005/2021/a7dd3779-e3c0-4db5-babb-a16e47b90c27/ACTA%20PLE%2028-01-2021.pdf"
-data: "2021"
+data: "2021-01-28"
 pdf: "https://media.seu-e.cat/acteca/1717070005/2021/a7dd3779-e3c0-4db5-babb-a16e47b90c27/ACTA%20PLE%2028-01-2021.pdf"
 pagines: 57
 paraules: 29443

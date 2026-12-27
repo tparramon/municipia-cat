@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08174"
 titol: "Decret convocatòria"
 url: "https://www.puigdalber.cat/media/repository/documents_oficials/convocatories_ple/2026/DECRET_CONVOCATORIA_21122026.PDF"
-data: "2026"
+data: "2026-12-21"
 pdf: "https://www.puigdalber.cat/media/repository/documents_oficials/convocatories_ple/2026/DECRET_CONVOCATORIA_21122026.PDF"
 pagines: 1
 paraules: 374

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2017/a5992134-3098-4668-a1b1-3bbef053cceb/Acta%20Ple%20ordinari%2027-06-2017.pdf"
-data: "2017"
+data: "2017-06-27"
 pdf: "https://media.seu-e.cat/acteca/814830008/2017/a5992134-3098-4668-a1b1-3bbef053cceb/Acta%20Ple%20ordinari%2027-06-2017.pdf"
 pagines: 54
 paraules: 20075

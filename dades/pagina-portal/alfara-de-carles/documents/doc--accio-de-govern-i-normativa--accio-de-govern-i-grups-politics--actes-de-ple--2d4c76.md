@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2019/b3cef8b2-6d4a-4d24-b213-f9f19277fcd8/1%20acta%20ple%20ordinari%2030-12-2020.pdf"
-data: "2019"
+data: "2020-12-30"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2019/b3cef8b2-6d4a-4d24-b213-f9f19277fcd8/1%20acta%20ple%20ordinari%2030-12-2020.pdf"
 pagines: 22
 paraules: 9417

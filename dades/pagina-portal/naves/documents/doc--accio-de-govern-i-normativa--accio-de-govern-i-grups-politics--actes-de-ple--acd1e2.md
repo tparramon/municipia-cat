@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2025/c69dafab-c0c9-4f3b-af73-2dc234fb3c34/Acta%203-25%20del%20ple%20extraordinari%2004-04-2025.pdf"
-data: "2025"
+data: "2025-04-04"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2025/c69dafab-c0c9-4f3b-af73-2dc234fb3c34/Acta%203-25%20del%20ple%20extraordinari%2004-04-2025.pdf"
 pagines: 2
 paraules: 416

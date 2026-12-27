@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43015"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301540003/2023/e009c4fd-f03c-4786-8f3d-ac048e7ec147/PLE%20EXTRA_16%20SETEMBRE_Acta_modificada_16092022.pdf"
-data: "2023"
+data: "2022-09-16"
 pdf: "https://media.seu-e.cat/acteca/4301540003/2023/e009c4fd-f03c-4786-8f3d-ac048e7ec147/PLE%20EXTRA_16%20SETEMBRE_Acta_modificada_16092022.pdf"
 pagines: 3
 paraules: 1135

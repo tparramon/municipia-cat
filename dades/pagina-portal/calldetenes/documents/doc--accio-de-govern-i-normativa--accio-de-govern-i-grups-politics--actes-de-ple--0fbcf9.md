@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2018/3f27feb8-1730-4b7d-9fc5-cb8f6f61bc1d/Acta%20sessi%f3%20ple%20ordinari%208-10-2018.pdf"
-data: "2018"
+data: "2018-10-08"
 pdf: "https://media.seu-e.cat/acteca/803700000/2018/3f27feb8-1730-4b7d-9fc5-cb8f6f61bc1d/Acta%20sessi%f3%20ple%20ordinari%208-10-2018.pdf"
 pagines: 28
 paraules: 1659

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08005"
 titol: "Projecte de parcel·lació de la finca PAU 2 de la modificació puntual del PGO en l'àmbit de Can Pujol aprovat definitivament per la Junta de Govern Local en sessió ordinària de 13 de setembre de"
 url: "https://www.ametlla.cat/media/repository/documents/2025/PROJECTE_REPARCEL.LACIO_AMBIT_CAN_PUJOL_AP._DEFINITVAMENT__JGL_13-09-2021_I_OPERACIo_JURDiDICA_COMPLEMENTaRIA_JGL_15-12-2025_Signat.pdf"
-data: "2025"
+data: "2021-09-13"
 pdf: "https://www.ametlla.cat/media/repository/documents/2025/PROJECTE_REPARCEL.LACIO_AMBIT_CAN_PUJOL_AP._DEFINITVAMENT__JGL_13-09-2021_I_OPERACIo_JURDiDICA_COMPLEMENTaRIA_JGL_15-12-2025_Signat.pdf"
 pagines: 122
 paraules: 24795

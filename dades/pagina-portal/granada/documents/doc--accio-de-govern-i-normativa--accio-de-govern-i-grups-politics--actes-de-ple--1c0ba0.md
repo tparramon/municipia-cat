@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2020/fa2dd49f-b526-408f-9f39-4e111d61a2e2/ACTA%20PLE%20NUM%205%20DEL%2017-9-2020.pdf"
-data: "2020"
+data: "2020-09-17"
 pdf: "https://media.seu-e.cat/acteca/809450006/2020/fa2dd49f-b526-408f-9f39-4e111d61a2e2/ACTA%20PLE%20NUM%205%20DEL%2017-9-2020.pdf"
 pagines: 4
 paraules: 1375

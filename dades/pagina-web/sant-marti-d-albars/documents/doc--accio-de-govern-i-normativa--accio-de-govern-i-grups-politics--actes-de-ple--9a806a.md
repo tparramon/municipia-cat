@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 3 de maig de 2023"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2023/3_2023_03052023/DEC_CONVOC_PLE_EXTRAORDINARI_03052023_26042023.pdf"
-data: "2023"
+data: "2023-05-03"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2023/3_2023_03052023/DEC_CONVOC_PLE_EXTRAORDINARI_03052023_26042023.pdf"
 pagines: 1
 paraules: 283

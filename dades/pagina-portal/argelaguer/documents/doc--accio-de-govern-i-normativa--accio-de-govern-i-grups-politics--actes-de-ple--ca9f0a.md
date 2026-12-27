@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2023/e29e1c47-bf7f-489f-a4ab-6ac71469771b/ACTA%20APROVADA%20PLE%20CONSTITUCIO%2017-06-2023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2023/e29e1c47-bf7f-489f-a4ab-6ac71469771b/ACTA%20APROVADA%20PLE%20CONSTITUCIO%2017-06-2023.pdf"
 pagines: 5
 paraules: 1578

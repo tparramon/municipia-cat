@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315670005/2021/81f74ddc-5650-44a6-8525-464ad100ecf8/2021_04_ActaPM03052021.pdf"
-data: "2021"
+data: "2021-05-03"
 pdf: "https://media.seu-e.cat/acteca/4315670005/2021/81f74ddc-5650-44a6-8525-464ad100ecf8/2021_04_ActaPM03052021.pdf"
 pagines: 28
 paraules: 16006

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 25/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+25+LLIC+OBRES+M+DOLORS+PASCUET+11022021.pdf/9f258d66-9524-478f-a818-9dd6ba4051e4"
-data: "2021"
+data: "2021-02-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+25+LLIC+OBRES+M+DOLORS+PASCUET+11022021.pdf/9f258d66-9524-478f-a818-9dd6ba4051e4"
 pagines: 2
 paraules: 611

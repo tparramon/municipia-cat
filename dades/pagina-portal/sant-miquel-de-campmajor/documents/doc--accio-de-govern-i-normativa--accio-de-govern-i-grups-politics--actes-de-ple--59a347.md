@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2026/771a45dc-66db-4aaa-beb3-166d3f4266d8/ACTA%20PLE%20EXTRAORDINARI%2023062026%20SMC.pdf"
-data: "2026"
+data: "2026-06-23"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2026/771a45dc-66db-4aaa-beb3-166d3f4266d8/ACTA%20PLE%20EXTRAORDINARI%2023062026%20SMC.pdf"
 pagines: 11
 paraules: 4280

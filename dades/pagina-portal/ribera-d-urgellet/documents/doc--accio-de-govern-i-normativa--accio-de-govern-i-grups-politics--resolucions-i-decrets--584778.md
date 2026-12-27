@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 91/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+91+TARGETA+JOAQUIM+CERDA+26072021.pdf/9f0ad5ac-374f-40a2-861f-4242c1c51641"
-data: "2021"
+data: "2021-07-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+91+TARGETA+JOAQUIM+CERDA+26072021.pdf/9f0ad5ac-374f-40a2-861f-4242c1c51641"
 pagines: 1
 paraules: 169

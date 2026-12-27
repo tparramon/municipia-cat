@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2016/06c4f474-1be6-4f1c-a2dd-78a43c43a7c0/01%2025-01-2016%20Esborrany%20acta%20Ple.pdf"
-data: "2016"
+data: "2016-01-25"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2016/06c4f474-1be6-4f1c-a2dd-78a43c43a7c0/01%2025-01-2016%20Esborrany%20acta%20Ple.pdf"
 pagines: 9
 paraules: 4186

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814300000/2025/45796b08-d0a3-44bb-8e27-f4f9fa97ef05/ACTA%20DEL%20PLE%20MUNICIPAL%202025-0007%20[Acta%20aprovada%20ple%2005-06-2025].pdf"
-data: "2025"
+data: "2025-06-05"
 pdf: "https://media.seu-e.cat/acteca/814300000/2025/45796b08-d0a3-44bb-8e27-f4f9fa97ef05/ACTA%20DEL%20PLE%20MUNICIPAL%202025-0007%20[Acta%20aprovada%20ple%2005-06-2025].pdf"
 pagines: 29
 paraules: 13228

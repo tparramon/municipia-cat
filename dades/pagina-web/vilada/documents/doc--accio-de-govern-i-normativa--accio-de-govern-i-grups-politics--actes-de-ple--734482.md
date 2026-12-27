@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08299"
 titol: "Ple extraordinari octubre 2025"
 url: "https://www.vilada.cat/media/repository/noticies/2024/2025_5_extraordinari_30-10-2025.pdf"
-data: "2025"
+data: "2025-10-30"
 pdf: "https://www.vilada.cat/media/repository/noticies/2024/2025_5_extraordinari_30-10-2025.pdf"
 pagines: 1
 paraules: 137

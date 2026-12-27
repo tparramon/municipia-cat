@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2025/8b757960-d816-452e-b870-1c4ea678b6b4/ACTA%20PLE%2028102025.pdf"
-data: "2025"
+data: "2025-10-28"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2025/8b757960-d816-452e-b870-1c4ea678b6b4/ACTA%20PLE%2028102025.pdf"
 pagines: 3
 paraules: 719

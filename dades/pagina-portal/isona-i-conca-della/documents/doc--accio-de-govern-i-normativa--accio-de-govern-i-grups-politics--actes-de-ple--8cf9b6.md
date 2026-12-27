@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2018/8c9a5f5c-a603-4157-8b66-0bfd67c34625/Acta%20Ple%20ordinari%20125-04%2007-06-2018.pdf"
-data: "2018"
+data: "2018-06-07"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2018/8c9a5f5c-a603-4157-8b66-0bfd67c34625/Acta%20Ple%20ordinari%20125-04%2007-06-2018.pdf"
 pagines: 9
 paraules: 3749

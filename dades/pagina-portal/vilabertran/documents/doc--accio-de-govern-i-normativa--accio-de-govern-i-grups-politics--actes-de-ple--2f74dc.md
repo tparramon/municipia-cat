@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2019/02ae73af-cf6f-4b9f-b50d-816fd261dc42/5244486_95b1e55d_8_PLE%20CONSTITUCIO%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2019/02ae73af-cf6f-4b9f-b50d-816fd261dc42/5244486_95b1e55d_8_PLE%20CONSTITUCIO%2015062019.pdf"
 pagines: 8
 paraules: 508

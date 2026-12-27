@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Ordinari del 3 de març del 2022"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA__PLE_ORDINARI__03-03-2022_.pdf"
-data: "2022"
+data: "2022-03-03"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA__PLE_ORDINARI__03-03-2022_.pdf"
 pagines: 100
 paraules: 50170

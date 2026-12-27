@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 21 d'abril de 2015"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2015/2015-04-21_0.pdf"
-data: "2015"
+data: "2015-04-21"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2015/2015-04-21_0.pdf"
 pagines: 4
 paraules: 2003

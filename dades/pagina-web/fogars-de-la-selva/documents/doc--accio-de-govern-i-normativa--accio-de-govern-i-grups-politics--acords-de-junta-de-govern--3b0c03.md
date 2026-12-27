@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08082"
 titol: "Acta Junta de Govern 26 de juny de 2025"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_de__junta/JG_2025/JG-26062025.pdf"
-data: "2025"
+data: "2025-06-26"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_de__junta/JG_2025/JG-26062025.pdf"
 pagines: 33
 paraules: 11988

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 37/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+37+ADJUDICACIO+DAVID+SERVAT+16032026.pdf/160878bf-ad20-4190-974e-d595d4741c55"
-data: "2026"
+data: "2026-03-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+37+ADJUDICACIO+DAVID+SERVAT+16032026.pdf/160878bf-ad20-4190-974e-d595d4741c55"
 pagines: 2
 paraules: 510

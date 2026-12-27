@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701230008/2026/ee1560d4-c4b5-477c-9cac-328d24d49a02/5.-%20EXTRA.%2030-07-2026.pdf"
-data: "2026"
+data: "2026-07-30"
 pdf: "https://media.seu-e.cat/acteca/1701230008/2026/ee1560d4-c4b5-477c-9cac-328d24d49a02/5.-%20EXTRA.%2030-07-2026.pdf"
 pagines: 3
 paraules: 808

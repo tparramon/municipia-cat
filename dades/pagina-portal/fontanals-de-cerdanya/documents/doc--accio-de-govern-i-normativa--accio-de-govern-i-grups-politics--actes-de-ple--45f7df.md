@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706940003/2022/b7d0d2eb-4401-41f3-a004-14410b72f2f2/ACTA%20PLE%2004%20ORDINARI%2013092022.pdf"
-data: "2022"
+data: "2022-09-13"
 pdf: "https://media.seu-e.cat/acteca/1706940003/2022/b7d0d2eb-4401-41f3-a004-14410b72f2f2/ACTA%20PLE%2004%20ORDINARI%2013092022.pdf"
 pagines: 16
 paraules: 6419

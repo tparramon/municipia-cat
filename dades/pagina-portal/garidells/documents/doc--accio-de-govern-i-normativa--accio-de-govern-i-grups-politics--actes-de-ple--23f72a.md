@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43066"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306660009/2018/8ab148da-9e10-4f0a-9d8b-5a9c567ec53f/ACTA%20PLENARI%2018-01-2018.pdf"
-data: "2018"
+data: "2018-01-18"
 pdf: "https://media.seu-e.cat/acteca/4306660009/2018/8ab148da-9e10-4f0a-9d8b-5a9c567ec53f/ACTA%20PLENARI%2018-01-2018.pdf"
 pagines: 10
 paraules: 5250

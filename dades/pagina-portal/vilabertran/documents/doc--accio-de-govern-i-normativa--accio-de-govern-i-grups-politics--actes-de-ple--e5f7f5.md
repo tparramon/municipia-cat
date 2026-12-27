@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2021/fcd9df7d-ae3a-4d40-a4bb-8c9ab647bf2c/ACTA%20PLE%208%20DEL%2028062021.pdf"
-data: "2021"
+data: "2021-06-28"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2021/fcd9df7d-ae3a-4d40-a4bb-8c9ab647bf2c/ACTA%20PLE%208%20DEL%2028062021.pdf"
 pagines: 48
 paraules: 18976

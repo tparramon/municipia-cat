@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 131/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+131+ADJUDICACI%C3%93+28092022.pdf/15c76e83-81fa-453e-ab40-5e247930c99e"
-data: "2022"
+data: "2022-09-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+131+ADJUDICACI%C3%93+28092022.pdf/15c76e83-81fa-453e-ab40-5e247930c99e"
 pagines: 1
 paraules: 301

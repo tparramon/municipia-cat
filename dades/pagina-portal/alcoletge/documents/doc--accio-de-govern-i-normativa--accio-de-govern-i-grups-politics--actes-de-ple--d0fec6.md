@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501220002/2010/f785d618-6a13-4d1a-b02a-8bf42dc1b02f/actaple29112010.ord.bin.pdf"
-data: "2010"
+data: "2010-11-29"
 pdf: "https://media.seu-e.cat/acteca/2501220002/2010/f785d618-6a13-4d1a-b02a-8bf42dc1b02f/actaple29112010.ord.bin.pdf"
 pagines: 33
 paraules: 15859

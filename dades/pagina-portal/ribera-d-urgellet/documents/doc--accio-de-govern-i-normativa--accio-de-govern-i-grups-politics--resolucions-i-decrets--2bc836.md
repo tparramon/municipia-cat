@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 71/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+71+CONNEXIONS+ECOGES+08062023.pdf/25725afc-ca5d-48a6-ad9d-353311779795"
-data: "2023"
+data: "2023-06-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+71+CONNEXIONS+ECOGES+08062023.pdf/25725afc-ca5d-48a6-ad9d-353311779795"
 pagines: 1
 paraules: 273

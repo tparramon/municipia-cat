@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702930008/2011/b9fff894-69e8-4784-8eae-de74f2b0746c/104-extra11062011.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/1702930008/2011/b9fff894-69e8-4784-8eae-de74f2b0746c/104-extra11062011.pdf"
 pagines: 3
 paraules: 1244

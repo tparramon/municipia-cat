@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2019/65571130-fd10-4e65-ad90-e7c5b390ba58/2019-04-01_ACTA%20PLE%20EXT_SORTEIG.docx"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/806920002/2019/65571130-fd10-4e65-ad90-e7c5b390ba58/2019-04-01_ACTA%20PLE%20EXT_SORTEIG.docx"
 pagines: 1
 paraules: 243

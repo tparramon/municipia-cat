@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "43144"
 titol: "Relació de les subvencions atorgades per la Diputació de Tarragona corresponents al PAM 2020-2023"
 url: "https://lasecuita.cat/wp-content/uploads/2020/11/lasecuita-PAM-2020_2023-30102020.pdf"
-data: "2020"
+data: "2020-10-30"
 pdf: "https://lasecuita.cat/wp-content/uploads/2020/11/lasecuita-PAM-2020_2023-30102020.pdf"
 pagines: 2
 paraules: 115

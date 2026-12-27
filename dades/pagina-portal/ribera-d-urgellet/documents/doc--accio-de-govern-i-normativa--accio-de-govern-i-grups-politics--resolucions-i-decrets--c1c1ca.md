@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 124/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+123+AUTORITZA+ABELLES+JULIAN+CALVET+23102023.pdf/22f56e8b-d190-4f9b-9b4a-c4f9db4ec058"
-data: "2023"
+data: "2023-10-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+123+AUTORITZA+ABELLES+JULIAN+CALVET+23102023.pdf/22f56e8b-d190-4f9b-9b4a-c4f9db4ec058"
 pagines: 1
 paraules: 181

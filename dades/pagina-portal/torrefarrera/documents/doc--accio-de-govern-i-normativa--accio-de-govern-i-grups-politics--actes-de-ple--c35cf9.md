@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2016/03e124fb-cd51-4414-b0b3-c38a309dfef2/ACTA%20sessi%f3%20exraor-Urgent%2020-1-2016.doc"
-data: "2016"
+data: "2016-01-20"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2016/03e124fb-cd51-4414-b0b3-c38a309dfef2/ACTA%20sessi%f3%20exraor-Urgent%2020-1-2016.doc"
 pagines: 1
 paraules: 596

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2021/fd5d30af-6a56-4368-9c60-710d7e9568a2/ACTA%20JG%2024-02-21.pdf"
-data: "2024-02-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/826710007/2021/fd5d30af-6a56-4368-9c60-710d7e9568a2/ACTA%20JG%2024-02-21.pdf"
 pagines: 14
 paraules: 5633

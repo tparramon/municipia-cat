@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 53/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+53+APROVA+MODIF+CONVENI+17042026.pdf/202af104-c752-4d6a-850a-38cb0aa8da34"
-data: "2026"
+data: "2026-04-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+53+APROVA+MODIF+CONVENI+17042026.pdf/202af104-c752-4d6a-850a-38cb0aa8da34"
 pagines: 5
 paraules: 1696

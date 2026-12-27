@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2021/88186d16-c1f9-48c1-92f8-748ec1d8605d/ACTA_PLE_2021_10_PLE%20EXTRAORDINARI%20URGENT_03122021.pdf"
-data: "2021"
+data: "2021-12-03"
 pdf: "https://media.seu-e.cat/acteca/800230008/2021/88186d16-c1f9-48c1-92f8-748ec1d8605d/ACTA_PLE_2021_10_PLE%20EXTRAORDINARI%20URGENT_03122021.pdf"
 pagines: 2
 paraules: 593

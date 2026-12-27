@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816530008/2026/7469c7b5-34b5-4bc9-935d-ef72855a81aa/Acta%20N.2026-1%20sessi%f3%20ordin%e0ria%20PLE%2021-01-2026.pdf"
-data: "2026"
+data: "2026-01-21"
 pdf: "https://media.seu-e.cat/acteca/816530008/2026/7469c7b5-34b5-4bc9-935d-ef72855a81aa/Acta%20N.2026-1%20sessi%f3%20ordin%e0ria%20PLE%2021-01-2026.pdf"
 pagines: 13
 paraules: 7483

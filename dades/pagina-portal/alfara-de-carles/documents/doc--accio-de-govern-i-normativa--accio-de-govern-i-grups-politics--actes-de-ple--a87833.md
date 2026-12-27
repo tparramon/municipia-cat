@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2011/0827b1d3-c2a5-4cde-a848-257b2787915f/Acta%20ordinaria%205-10-2011.pdf"
-data: "2011"
+data: "2011-10-05"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2011/0827b1d3-c2a5-4cde-a848-257b2787915f/Acta%20ordinaria%205-10-2011.pdf"
 pagines: 17
 paraules: 6691

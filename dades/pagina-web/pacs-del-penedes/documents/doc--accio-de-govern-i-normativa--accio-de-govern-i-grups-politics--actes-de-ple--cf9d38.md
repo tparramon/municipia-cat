@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 15 de novembre de 2022 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2022/Acta/07._AC.15-11-2022.SO.pdf"
-data: "2022"
+data: "2022-11-15"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2022/Acta/07._AC.15-11-2022.SO.pdf"
 pagines: 18
 paraules: 7664

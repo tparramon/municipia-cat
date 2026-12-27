@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516540003/2019/0e85e20c-3036-4b25-8bf8-e38cc0d8b494/15062019SE_CONSTITUTIVA.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/2516540003/2019/0e85e20c-3036-4b25-8bf8-e38cc0d8b494/15062019SE_CONSTITUTIVA.pdf"
 pagines: 7
 paraules: 2602

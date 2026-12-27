@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722880001/2016/6e39589a-73e7-4ff9-a308-07a7fef72640/1-%20Acta%20%20Ple%20ordinari%2022-11-16.pdf"
-data: "2022-11-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/1722880001/2016/6e39589a-73e7-4ff9-a308-07a7fef72640/1-%20Acta%20%20Ple%20ordinari%2022-11-16.pdf"
 pagines: 13
 paraules: 5025

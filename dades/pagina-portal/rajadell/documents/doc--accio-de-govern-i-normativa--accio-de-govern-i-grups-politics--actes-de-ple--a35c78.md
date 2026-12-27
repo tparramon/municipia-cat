@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2023/b2d46b9f-7b04-4b23-80f2-9b73ed0fb452/ACTA_PLE_2023_10_Extraordinari%20i%20urgent%2025-07-2023_sig.pdf"
-data: "2023"
+data: "2023-07-25"
 pdf: "https://media.seu-e.cat/acteca/817860009/2023/b2d46b9f-7b04-4b23-80f2-9b73ed0fb452/ACTA_PLE_2023_10_Extraordinari%20i%20urgent%2025-07-2023_sig.pdf"
 pagines: 6
 paraules: 1730

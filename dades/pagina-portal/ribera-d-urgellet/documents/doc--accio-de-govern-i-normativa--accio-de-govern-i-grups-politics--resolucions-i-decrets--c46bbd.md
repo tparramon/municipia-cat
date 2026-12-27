@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 7/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+7+TEMPS+X+CURES+12012023.pdf/13c4eef7-942c-415c-be06-ab758ea9b723"
-data: "2023"
+data: "2023-01-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+7+TEMPS+X+CURES+12012023.pdf/13c4eef7-942c-415c-be06-ab758ea9b723"
 pagines: 4
 paraules: 1672

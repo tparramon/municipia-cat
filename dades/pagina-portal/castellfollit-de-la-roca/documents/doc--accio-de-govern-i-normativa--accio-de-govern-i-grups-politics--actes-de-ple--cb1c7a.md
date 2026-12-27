@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704640003/2020/fb222b00-a4f2-4b42-a006-cb921897c1cb/PLE2020000006_ACTA%2021-10-2020.pdf"
-data: "2020"
+data: "2020-10-21"
 pdf: "https://media.seu-e.cat/acteca/1704640003/2020/fb222b00-a4f2-4b42-a006-cb921897c1cb/PLE2020000006_ACTA%2021-10-2020.pdf"
 pagines: 13
 paraules: 3646

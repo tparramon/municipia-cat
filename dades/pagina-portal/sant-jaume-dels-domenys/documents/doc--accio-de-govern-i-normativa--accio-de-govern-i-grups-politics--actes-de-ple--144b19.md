@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2018/5f07faa5-60fe-47bc-94c7-81a2ca82bfcd/ACTA%20DEL%20PLE%20%20ORDINARI%2020-09-2018.pdf"
-data: "2018"
+data: "2018-09-20"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2018/5f07faa5-60fe-47bc-94c7-81a2ca82bfcd/ACTA%20DEL%20PLE%20%20ORDINARI%2020-09-2018.pdf"
 pagines: 16
 paraules: 7754

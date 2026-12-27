@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17086"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708650006/2023/af707cda-9d0c-4602-aa95-35fec4daae42/ACTA_JGL%20ACTA%2003052023.pdf"
-data: "2023"
+data: "2023-05-03"
 pdf: "https://media.seu-e.cat/acteca/1708650006/2023/af707cda-9d0c-4602-aa95-35fec4daae42/ACTA_JGL%20ACTA%2003052023.pdf"
 pagines: 8
 paraules: 3244

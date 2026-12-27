@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "A3 Aprovar les modificacions de l'Acord Comú de condicions per a lesempleades i empleats públics de l'Ajuntament del Bruc (2026-2028)"
 url: "https://www.bruc.cat/media/repository/plens/2026/16092026/20260909_Resolucio_Proposta_de_resolucio_Proposta_de_Resolucio_PR_2026_199_-_Proposta_a_Ple.pdf"
-data: "2026"
+data: "2026-09-16"
 pdf: "https://www.bruc.cat/media/repository/plens/2026/16092026/20260909_Resolucio_Proposta_de_resolucio_Proposta_de_Resolucio_PR_2026_199_-_Proposta_a_Ple.pdf"
 pagines: 92
 paraules: 40489

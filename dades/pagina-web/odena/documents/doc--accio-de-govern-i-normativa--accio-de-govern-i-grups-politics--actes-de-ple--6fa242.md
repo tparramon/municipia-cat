@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "Acta de ple de 6 de febrer de 2025"
 url: "https://www.odena.cat/media/repository/actes_del_ple/plens_2025/20250311_Acta_Acta_ple_ACTA_DEL_PLE_MUNICIPAL_2025-0002_Acta_aprovada_Ple_06-02-2025.pdf"
-data: "2025"
+data: "2025-02-06"
 pdf: "https://www.odena.cat/media/repository/actes_del_ple/plens_2025/20250311_Acta_Acta_ple_ACTA_DEL_PLE_MUNICIPAL_2025-0002_Acta_aprovada_Ple_06-02-2025.pdf"
 pagines: 18
 paraules: 6482

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17075"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707540003/2019/b9ef5e34-a45f-41c4-af1a-bbc86a0135e8/aca%20ple%20ordinari%20novembre%2026112019.pdf"
-data: "2019"
+data: "2019-11-26"
 pdf: "https://media.seu-e.cat/acteca/1707540003/2019/b9ef5e34-a45f-41c4-af1a-bbc86a0135e8/aca%20ple%20ordinari%20novembre%2026112019.pdf"
 pagines: 19
 paraules: 3803

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08005"
 titol: "Projecte tècnic per a la instal·lació d'una infraestructura de telecomunicacions"
 url: "https://www.ametlla.cat/media/repository/documents/2026/territori/PROJECTE_TER-1178-2026_INFRAESTRUCTURA_DE_COMUNICACIONS_MANUEL_DE_FALLA_APROVAT_DEFINITIVAMENT_JGL_13-05-2026.pdf"
-data: "2026"
+data: "2026-05-13"
 pdf: "https://www.ametlla.cat/media/repository/documents/2026/territori/PROJECTE_TER-1178-2026_INFRAESTRUCTURA_DE_COMUNICACIONS_MANUEL_DE_FALLA_APROVAT_DEFINITIVAMENT_JGL_13-05-2026.pdf"
 pagines: 181
 paraules: 58087

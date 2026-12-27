@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple extraordinari del 14 de juliol de 2015"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2015/ple_2015-07-14_0.pdf"
-data: "2015"
+data: "2015-07-14"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2015/ple_2015-07-14_0.pdf"
 pagines: 6
 paraules: 2655

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08259"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825920002/2021/718a0076-2851-45ea-92de-fb3cf32e00cf/Ple_2021-11-25.pdf"
-data: "2021"
+data: "2021-11-25"
 pdf: "https://media.seu-e.cat/acteca/825920002/2021/718a0076-2851-45ea-92de-fb3cf32e00cf/Ple_2021-11-25.pdf"
 pagines: 9
 paraules: 4316

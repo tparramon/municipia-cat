@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2021/53afdd56-ea5c-4eb2-a15b-74aba7a68161/ACTA_PLE_2021_2_ORDINARI%2025%20MAR%c7%202021_03072021.pdf"
-data: "2021"
+data: "2021-07-03"
 pdf: "https://media.seu-e.cat/acteca/824600000/2021/53afdd56-ea5c-4eb2-a15b-74aba7a68161/ACTA_PLE_2021_2_ORDINARI%2025%20MAR%c7%202021_03072021.pdf"
 pagines: 44
 paraules: 22127

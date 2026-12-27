@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2018/074af667-ad04-45d6-aaa6-45a7d39443d0/ACTA%20PO%2025042018.pdf"
-data: "2018"
+data: "2018-04-25"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2018/074af667-ad04-45d6-aaa6-45a7d39443d0/ACTA%20PO%2025042018.pdf"
 pagines: 9
 paraules: 3675

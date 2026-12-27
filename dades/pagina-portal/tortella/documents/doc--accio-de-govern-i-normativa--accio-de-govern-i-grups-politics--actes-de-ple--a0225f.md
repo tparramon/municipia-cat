@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17200"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720010007/2021/9670db6f-33f6-42f8-873e-e3010c44b1c2/ACTA%20PLE%20ORDINARI%2027012021%20EACAT.pdf"
-data: "2021"
+data: "2021-01-27"
 pdf: "https://media.seu-e.cat/acteca/1720010007/2021/9670db6f-33f6-42f8-873e-e3010c44b1c2/ACTA%20PLE%20ORDINARI%2027012021%20EACAT.pdf"
 pagines: 28
 paraules: 9957

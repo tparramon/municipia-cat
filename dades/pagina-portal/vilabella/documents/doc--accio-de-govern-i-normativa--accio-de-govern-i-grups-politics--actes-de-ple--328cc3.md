@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316520002/2010/23ae3ed6-a321-429f-bbfd-3045ae19166c/Acta%20de%20la%20sessi%f3%20ple%20de%202010-11-02%20extr.doc"
-data: "2010"
+data: "2010-11-02"
 pdf: "https://media.seu-e.cat/acteca/4316520002/2010/23ae3ed6-a321-429f-bbfd-3045ae19166c/Acta%20de%20la%20sessi%f3%20ple%20de%202010-11-02%20extr.doc"
 pagines: 1
 paraules: 989

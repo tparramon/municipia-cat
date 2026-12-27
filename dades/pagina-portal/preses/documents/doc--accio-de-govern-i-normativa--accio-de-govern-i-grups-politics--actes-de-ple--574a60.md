@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713900000/2022/0888f3cd-5bcc-4fc2-8b39-d2dd3b622bb0/ACTA_PLE%2003_2022%2029032022.pdf"
-data: "2022"
+data: "2022-03-29"
 pdf: "https://media.seu-e.cat/acteca/1713900000/2022/0888f3cd-5bcc-4fc2-8b39-d2dd3b622bb0/ACTA_PLE%2003_2022%2029032022.pdf"
 pagines: 75
 paraules: 31040

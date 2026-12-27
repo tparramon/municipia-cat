@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 13/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+13+LLIC+OBRES+CAL+MANOLO+03022026.pdf/13e45902-2242-4c36-a841-7d02a10795bb"
-data: "2026"
+data: "2026-02-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+13+LLIC+OBRES+CAL+MANOLO+03022026.pdf/13e45902-2242-4c36-a841-7d02a10795bb"
 pagines: 6
 paraules: 1485

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08216"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821660009/2019/d0f42d34-cb3e-402c-a306-e65958b81ab1/ESBORRANY%20ACTA%20PLE%20CONSTITUCI%d3%2015-06-2019.doc"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/821660009/2019/d0f42d34-cb3e-402c-a306-e65958b81ab1/ESBORRANY%20ACTA%20PLE%20CONSTITUCI%d3%2015-06-2019.doc"
 pagines: 1
 paraules: 1630

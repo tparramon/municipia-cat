@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2019/a6af58d7-d1cd-4bdf-a420-96589e7acd75/ACTA%20PO%20NUM.1%20DE%2014-02-19%20EXTRACTE.pdf"
-data: "2014-02-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2019/a6af58d7-d1cd-4bdf-a420-96589e7acd75/ACTA%20PO%20NUM.1%20DE%2014-02-19%20EXTRACTE.pdf"
 pagines: 4
 paraules: 1005

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17191"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719100000/2024/960155f6-4da2-4d00-94d6-ac57b86d6912/ACTA%20PLE%20ORDINARI%2003-04-2024.pdf"
-data: "2024"
+data: "2024-04-03"
 pdf: "https://media.seu-e.cat/acteca/1719100000/2024/960155f6-4da2-4d00-94d6-ac57b86d6912/ACTA%20PLE%20ORDINARI%2003-04-2024.pdf"
 pagines: 23
 paraules: 10233

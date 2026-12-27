@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2014/b3a67eaf-c058-476e-99ff-3e8ec785d2da/19.Acta%20Ple%20n%BA%2019%20-%2018-12-2014%20Extra.doc"
-data: "2014"
+data: "2014-12-18"
 pdf: "https://media.seu-e.cat/acteca/804620002/2014/b3a67eaf-c058-476e-99ff-3e8ec785d2da/19.Acta%20Ple%20n%BA%2019%20-%2018-12-2014%20Extra.doc"
 pagines: 1
 paraules: 47465

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinària del ple del dia 2 de maig de 2023"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_03/ACTA_PLE_2023_3_ORDINARI_02052023.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_03/ACTA_PLE_2023_3_ORDINARI_02052023.pdf"
 pagines: 15
 paraules: 7714

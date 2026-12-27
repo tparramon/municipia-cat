@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 112/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+112+LLIC+OBRES+NEUS+RAMOS+27102025.pdf/efb53457-8e78-4e2a-8e7e-697305b20ccd"
-data: "2025"
+data: "2025-10-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+112+LLIC+OBRES+NEUS+RAMOS+27102025.pdf/efb53457-8e78-4e2a-8e7e-697305b20ccd"
 pagines: 5
 paraules: 1300

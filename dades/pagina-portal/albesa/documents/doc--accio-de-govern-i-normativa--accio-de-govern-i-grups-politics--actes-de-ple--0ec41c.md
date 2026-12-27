@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2015/ff26e9a9-4a9e-476c-b0c4-fd80a8f3b95b/10.ACTA%20DEL%20PLE%20DE%2003-08-2015.doc"
-data: "2015"
+data: "2015-08-03"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2015/ff26e9a9-4a9e-476c-b0c4-fd80a8f3b95b/10.ACTA%20DEL%20PLE%20DE%2003-08-2015.doc"
 pagines: 1
 paraules: 2687

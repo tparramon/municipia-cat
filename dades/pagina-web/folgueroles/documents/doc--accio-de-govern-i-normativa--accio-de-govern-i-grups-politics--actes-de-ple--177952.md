@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta del ple ordinari del 21 de juliol de 2026"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2026/ACTA_PLE_21072026_SIGNADA.pdf"
-data: "2026"
+data: "2026-07-21"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2026/ACTA_PLE_21072026_SIGNADA.pdf"
 pagines: 32
 paraules: 17833

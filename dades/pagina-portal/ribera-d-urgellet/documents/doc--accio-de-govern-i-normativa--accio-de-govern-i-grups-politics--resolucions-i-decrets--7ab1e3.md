@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 158/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+158+LLIC+OBRES+OSCAR+GUARDIA+18102024.pdf/6ad0de1b-417b-48dd-ae22-4db99173923a"
-data: "2024"
+data: "2024-10-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+158+LLIC+OBRES+OSCAR+GUARDIA+18102024.pdf/6ad0de1b-417b-48dd-ae22-4db99173923a"
 pagines: 5
 paraules: 1402

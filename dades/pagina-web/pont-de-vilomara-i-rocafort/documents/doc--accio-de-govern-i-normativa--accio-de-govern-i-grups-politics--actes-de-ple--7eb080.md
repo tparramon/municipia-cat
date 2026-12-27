@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple de 23 de desembre de 2024 - Extraordinari"
 url: "https://www.elpont.cat/media/repository/plens/2024/12_DESEMBRE/10-24_Convocatoria_ple_23-12-2024.pdf"
-data: "2024"
+data: "2024-12-23"
 pdf: "https://www.elpont.cat/media/repository/plens/2024/12_DESEMBRE/10-24_Convocatoria_ple_23-12-2024.pdf"
 pagines: 1
 paraules: 284

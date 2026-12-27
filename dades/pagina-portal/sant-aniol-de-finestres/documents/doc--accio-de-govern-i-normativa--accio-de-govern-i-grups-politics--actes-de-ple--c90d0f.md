@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17183"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718330008/2018/2e5a6462-573e-4481-a4ec-6e0812d27f57/Acta%204%20ple%2024102018_.pdf"
-data: "2018"
+data: "2018-10-24"
 pdf: "https://media.seu-e.cat/acteca/1718330008/2018/2e5a6462-573e-4481-a4ec-6e0812d27f57/Acta%204%20ple%2024102018_.pdf"
 pagines: 15
 paraules: 6189

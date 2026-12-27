@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08014"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801420002/2017/0a41d44c-826a-4467-8d77-2a29fa04e4c9/ACTA%20DEL%20PLE%202017-0002%20[Acta%20Ple%20Ordinari%2021-03-2017].pdf"
-data: "2017"
+data: "2017-03-21"
 pdf: "https://media.seu-e.cat/acteca/801420002/2017/0a41d44c-826a-4467-8d77-2a29fa04e4c9/ACTA%20DEL%20PLE%202017-0002%20[Acta%20Ple%20Ordinari%2021-03-2017].pdf"
 pagines: 17
 paraules: 9278

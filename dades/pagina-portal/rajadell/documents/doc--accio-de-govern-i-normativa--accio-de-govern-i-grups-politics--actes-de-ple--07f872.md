@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2022/eb0854d1-5984-42cb-9d73-2b88a96a0146/ACTA_PLE_2022_8_Acta%20del%20Ple%20Ext%20i%20Urgent%2014-12-2022_sig.pdf"
-data: "2022"
+data: "2022-12-14"
 pdf: "https://media.seu-e.cat/acteca/817860009/2022/eb0854d1-5984-42cb-9d73-2b88a96a0146/ACTA_PLE_2022_8_Acta%20del%20Ple%20Ext%20i%20Urgent%2014-12-2022_sig.pdf"
 pagines: 3
 paraules: 835

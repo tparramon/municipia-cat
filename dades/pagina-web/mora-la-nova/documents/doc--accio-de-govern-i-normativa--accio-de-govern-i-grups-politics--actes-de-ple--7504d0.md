@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43094"
 titol: "Transcripci 7 28 01 2021"
 url: "https://www.moralanova.cat/wp-content/uploads/Transcripci___7_28-01-2021.pdf"
-data: "2021"
+data: "2021-01-28"
 pdf: "https://www.moralanova.cat/wp-content/uploads/Transcripci___7_28-01-2021.pdf"
 pagines: 2
 paraules: 423

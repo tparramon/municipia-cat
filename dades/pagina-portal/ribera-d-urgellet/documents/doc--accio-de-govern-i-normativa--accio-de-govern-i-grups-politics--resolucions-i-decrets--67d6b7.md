@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 56/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+56+LLIC+OBRES+ANGEL+ESPAR+10052021.pdf/f54c60f4-2154-4e8f-9ee8-4f7b0d84c78a"
-data: "2021"
+data: "2021-05-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+56+LLIC+OBRES+ANGEL+ESPAR+10052021.pdf/f54c60f4-2154-4e8f-9ee8-4f7b0d84c78a"
 pagines: 2
 paraules: 572

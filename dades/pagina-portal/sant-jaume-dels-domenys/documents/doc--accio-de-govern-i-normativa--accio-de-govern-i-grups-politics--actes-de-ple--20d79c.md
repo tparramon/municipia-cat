@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2023/5a5915ba-b943-4bdf-827e-c49ff91308c1/ACTA%20PLE%20EXTRAORDINARI%20DE%20CONSTITUCI%d3%2017-06-2023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2023/5a5915ba-b943-4bdf-827e-c49ff91308c1/ACTA%20PLE%20EXTRAORDINARI%20DE%20CONSTITUCI%d3%2017-06-2023.pdf"
 pagines: 3
 paraules: 1535

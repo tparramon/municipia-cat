@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2025/e75d459a-fbeb-499b-9558-242a9cbd31ac/5.%20ACTA%20DEL%20PLE%202025-0005%20[Acta%20sessi%f3%20ordin%e0ria%2029-09-2025].pdf"
-data: "2025"
+data: "2025-09-29"
 pdf: "https://media.seu-e.cat/acteca/803120002/2025/e75d459a-fbeb-499b-9558-242a9cbd31ac/5.%20ACTA%20DEL%20PLE%202025-0005%20[Acta%20sessi%f3%20ordin%e0ria%2029-09-2025].pdf"
 pagines: 45
 paraules: 18581

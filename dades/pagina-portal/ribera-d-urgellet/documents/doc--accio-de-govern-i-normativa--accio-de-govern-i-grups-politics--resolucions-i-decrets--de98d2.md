@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 96/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+96+REDUCCIO+SOU+AL+50%25+02082023.pdf/31eb02c8-c7ea-42d5-a930-ed2ef460f8a9"
-data: "2023"
+data: "2023-08-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+96+REDUCCIO+SOU+AL+50%25+02082023.pdf/31eb02c8-c7ea-42d5-a930-ed2ef460f8a9"
 pagines: 1
 paraules: 333

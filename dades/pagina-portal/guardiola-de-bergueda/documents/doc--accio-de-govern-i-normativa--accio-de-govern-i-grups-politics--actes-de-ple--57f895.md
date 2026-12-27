@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2012/711228c2-4691-4a8f-99e6-2f31bfade06a/ESBORRANY%20ACTA%20PLE%20ORDINARI%2019-03-12.doc"
-data: "2019-03-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/809960009/2012/711228c2-4691-4a8f-99e6-2f31bfade06a/ESBORRANY%20ACTA%20PLE%20ORDINARI%2019-03-12.doc"
 pagines: 1
 paraules: 1799

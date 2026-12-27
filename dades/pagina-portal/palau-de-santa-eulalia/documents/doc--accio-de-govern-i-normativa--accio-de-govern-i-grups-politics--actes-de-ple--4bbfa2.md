@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711940003/2023/bb85b4da-8540-49e2-b9bb-73e7dfdcf6c7/ACTA%20DE%20PLE%2017062023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/1711940003/2023/bb85b4da-8540-49e2-b9bb-73e7dfdcf6c7/ACTA%20DE%20PLE%2017062023.pdf"
 pagines: 5
 paraules: 1660

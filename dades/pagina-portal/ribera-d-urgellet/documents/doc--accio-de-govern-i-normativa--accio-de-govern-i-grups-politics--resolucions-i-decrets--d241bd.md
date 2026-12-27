@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 160/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+160+COST+EFECTIU+SERVEIS+23102024.pdf/1d7bc98c-5b3c-4131-bd71-a30e7f508bb1"
-data: "2024"
+data: "2024-10-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+160+COST+EFECTIU+SERVEIS+23102024.pdf/1d7bc98c-5b3c-4131-bd71-a30e7f508bb1"
 pagines: 3
 paraules: 696

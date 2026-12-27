@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2012/208ffb0f-41fe-4a67-a79a-ddedfc7f1968/PLE%203-1-2012.pdf"
-data: "2012"
+data: "2012-01-03"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2012/208ffb0f-41fe-4a67-a79a-ddedfc7f1968/PLE%203-1-2012.pdf"
 pagines: 5
 paraules: 1505

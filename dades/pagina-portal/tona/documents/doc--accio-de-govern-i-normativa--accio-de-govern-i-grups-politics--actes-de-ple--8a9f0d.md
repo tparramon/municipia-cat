@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2022/1a081f70-bdf2-41c7-9077-372b1cb65a88/2022-03-10_Acta%20de%20la%20Junta%20de%20Goven%20Local_9-2022.pdf"
-data: "2022"
+data: "2022-03-10"
 pdf: "https://media.seu-e.cat/acteca/828300000/2022/1a081f70-bdf2-41c7-9077-372b1cb65a88/2022-03-10_Acta%20de%20la%20Junta%20de%20Goven%20Local_9-2022.pdf"
 pagines: 19
 paraules: 8602

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703720002/2013/74577c02-6607-49d8-9240-f011d1f01772/Acta%20%20Ple%2001%20-%20%2026022013%20Campelles.pdf"
-data: "2013"
+data: "2013-02-26"
 pdf: "https://media.seu-e.cat/acteca/1703720002/2013/74577c02-6607-49d8-9240-f011d1f01772/Acta%20%20Ple%2001%20-%20%2026022013%20Campelles.pdf"
 pagines: 11
 paraules: 4621

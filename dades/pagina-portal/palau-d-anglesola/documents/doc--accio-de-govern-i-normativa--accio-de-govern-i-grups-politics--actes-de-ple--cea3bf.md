@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2024/ea9364cc-9a40-4c4e-b381-7c5eb72ed9b9/2.Acta%20ple%20ordinari%2021-3-2024.pdf"
-data: "2024"
+data: "2024-03-21"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2024/ea9364cc-9a40-4c4e-b381-7c5eb72ed9b9/2.Acta%20ple%20ordinari%2021-3-2024.pdf"
 pagines: 33
 paraules: 12054

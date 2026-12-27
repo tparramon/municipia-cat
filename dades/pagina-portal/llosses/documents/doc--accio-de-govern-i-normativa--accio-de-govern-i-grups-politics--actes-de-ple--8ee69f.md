@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2026/ab94463e-68e7-4c28-8ca4-1e4695101a44/ACTA_PLE_5_01062026%20ORDINARI.pdf"
-data: "2026"
+data: "2026-06-01"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2026/ab94463e-68e7-4c28-8ca4-1e4695101a44/ACTA_PLE_5_01062026%20ORDINARI.pdf"
 pagines: 12
 paraules: 4369

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2012/e21f3488-d755-46c1-873b-79724305df26/ACTA%20PLE%2023-07-2012.pdf"
-data: "2012"
+data: "2012-07-23"
 pdf: "https://media.seu-e.cat/acteca/816400000/2012/e21f3488-d755-46c1-873b-79724305df26/ACTA%20PLE%2023-07-2012.pdf"
 pagines: 26
 paraules: 9245

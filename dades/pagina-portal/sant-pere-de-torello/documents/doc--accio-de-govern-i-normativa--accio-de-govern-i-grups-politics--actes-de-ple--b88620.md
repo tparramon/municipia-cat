@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2018/8e9a3d27-53d6-437d-bd4c-f405a4978f57/02-ACTAPLEMAR%c7%2005032018.doc"
-data: "2018"
+data: "2018-03-05"
 pdf: "https://media.seu-e.cat/acteca/823310007/2018/8e9a3d27-53d6-437d-bd4c-f405a4978f57/02-ACTAPLEMAR%c7%2005032018.doc"
 pagines: 1
 paraules: 3426

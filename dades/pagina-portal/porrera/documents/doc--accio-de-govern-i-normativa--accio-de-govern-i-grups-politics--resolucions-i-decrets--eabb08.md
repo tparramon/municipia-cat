@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43114"
 titol: "Decrets_27-03-2018"
 url: "https://seu-e.cat/documents/1475051/7294976/Decrets_27-03-2018/b176dfb5-9629-4ea1-8673-fc9c7a315288"
-data: "2018"
+data: "2018-03-27"
 pdf: "https://seu-e.cat/documents/1475051/7294976/Decrets_27-03-2018/b176dfb5-9629-4ea1-8673-fc9c7a315288"
 pagines: 3
 paraules: 1373

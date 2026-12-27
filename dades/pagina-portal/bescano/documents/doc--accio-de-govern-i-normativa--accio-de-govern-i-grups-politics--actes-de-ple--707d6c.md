@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2016/18483f26-1518-48ec-af29-0be0c93be765/ACTA%20PLE%2031-05-2016%20Meses%20electorals.pdf"
-data: "2016"
+data: "2016-05-31"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2016/18483f26-1518-48ec-af29-0be0c93be765/ACTA%20PLE%2031-05-2016%20Meses%20electorals.pdf"
 pagines: 4
 paraules: 1025

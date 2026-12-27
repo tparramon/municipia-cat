@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2019/c60fa824-9609-4620-92be-c3ac893448dd/ple%20odinari%208-2019%2026092019.pdf"
-data: "2019"
+data: "2019-09-26"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2019/c60fa824-9609-4620-92be-c3ac893448dd/ple%20odinari%208-2019%2026092019.pdf"
 pagines: 20
 paraules: 9400

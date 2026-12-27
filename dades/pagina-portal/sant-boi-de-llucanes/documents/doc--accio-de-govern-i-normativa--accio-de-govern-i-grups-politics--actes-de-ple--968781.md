@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2010/09486e66-9862-468a-94a7-0fa3d9f7c856/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2002-9-2010.doc"
-data: "2010"
+data: "2010-09-02"
 pdf: "https://media.seu-e.cat/acteca/820160009/2010/09486e66-9862-468a-94a7-0fa3d9f7c856/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2002-9-2010.doc"
 pagines: 1
 paraules: 995

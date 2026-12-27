@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2012/9fd13be3-e2ba-482b-bf7f-55c61b2bb12e/5-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2008-06-2012.doc"
-data: "2012"
+data: "2012-06-08"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2012/9fd13be3-e2ba-482b-bf7f-55c61b2bb12e/5-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2008-06-2012.doc"
 pagines: 1
 paraules: 3992

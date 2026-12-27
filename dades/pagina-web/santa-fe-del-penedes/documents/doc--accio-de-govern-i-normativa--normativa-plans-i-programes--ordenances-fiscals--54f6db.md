@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08249"
 titol: "Aprov. modificació ordenances fiscals 2026"
 url: "https://www.santafepenedes.cat/media/repository/documents_oficials/anuncis/ANUNCI_Publicacio_BOPB_aprovacio_provisional_03112025.pdf"
-data: "2026"
+data: "2025-11-03"
 pdf: "https://www.santafepenedes.cat/media/repository/documents_oficials/anuncis/ANUNCI_Publicacio_BOPB_aprovacio_provisional_03112025.pdf"
 pagines: 1
 paraules: 360

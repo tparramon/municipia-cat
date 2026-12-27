@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2021/6e04431a-6922-4531-b315-de37846f4fd8/1%20Acta%2008-02-21.pdf"
-data: "2008-02-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2021/6e04431a-6922-4531-b315-de37846f4fd8/1%20Acta%2008-02-21.pdf"
 pagines: 3
 paraules: 959

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2018/996f92b9-faf4-466d-9e52-fd20915c7c7f/ACORD_PLE%20ORDINARI%2018062018_signat_signat.pdf"
-data: "2018"
+data: "2018-06-18"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2018/996f92b9-faf4-466d-9e52-fd20915c7c7f/ACORD_PLE%20ORDINARI%2018062018_signat_signat.pdf"
 pagines: 7
 paraules: 4684

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2019/44af8aff-7d48-4af0-9afa-2047f71560cc/6.-%20ACTA%20PLE%20ORDINARI%2022052019.pdf"
-data: "2019"
+data: "2019-05-22"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2019/44af8aff-7d48-4af0-9afa-2047f71560cc/6.-%20ACTA%20PLE%20ORDINARI%2022052019.pdf"
 pagines: 16
 paraules: 7472

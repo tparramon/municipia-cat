@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2015/9b2926a8-53b9-4aa8-8515-2b0387255226/3-%20ACTA%20DE%20LA%20SESSI%d3%20EXTRADORDIN%c0RIA%20DEL%2027-04-2015-eleccions%20municipals.pdf"
-data: "2015"
+data: "2015-04-27"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2015/9b2926a8-53b9-4aa8-8515-2b0387255226/3-%20ACTA%20DE%20LA%20SESSI%d3%20EXTRADORDIN%c0RIA%20DEL%2027-04-2015-eleccions%20municipals.pdf"
 pagines: 2
 paraules: 396

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Acta del Ple del dia 31 de gener de 2024"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2024/1_2024_310120241/ACTA_PLE_1_2024_ORDINARI_31012024.pdf"
-data: "2024"
+data: "2024-01-31"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2024/1_2024_310120241/ACTA_PLE_1_2024_ORDINARI_31012024.pdf"
 pagines: 5
 paraules: 2077

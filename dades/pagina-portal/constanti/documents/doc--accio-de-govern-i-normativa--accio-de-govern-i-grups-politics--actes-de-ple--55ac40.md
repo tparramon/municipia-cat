@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2021/22e78500-9753-4460-b4a4-98d81a310059/ACTA%20AP%2007-21%20-%2012-08-2021.pdf"
-data: "2021"
+data: "2021-08-12"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2021/22e78500-9753-4460-b4a4-98d81a310059/ACTA%20AP%2007-21%20-%2012-08-2021.pdf"
 pagines: 29
 paraules: 12818

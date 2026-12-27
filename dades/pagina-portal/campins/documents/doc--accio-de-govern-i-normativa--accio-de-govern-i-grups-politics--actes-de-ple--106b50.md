@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2020/683454cb-0f16-4fe5-9a8b-87fce5398410/20210204_Acta_Acta%20taules_ACTA%20DEL%20PLE%202020-0008%20[Acta%20de%20Ple%20extraordinari%202-11-2020].pdf"
-data: "2020"
+data: "2020-11-02"
 pdf: "https://media.seu-e.cat/acteca/803990004/2020/683454cb-0f16-4fe5-9a8b-87fce5398410/20210204_Acta_Acta%20taules_ACTA%20DEL%20PLE%202020-0008%20[Acta%20de%20Ple%20extraordinari%202-11-2020].pdf"
 pagines: 26
 paraules: 9341

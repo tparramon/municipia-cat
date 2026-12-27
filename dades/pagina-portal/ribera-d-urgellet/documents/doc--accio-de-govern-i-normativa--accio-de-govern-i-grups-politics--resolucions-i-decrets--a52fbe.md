@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 132/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+132+AUTORITZA+CONNEXIONS+CONSPIME+08112023.pdf/deeb01c8-e3db-46e1-8abb-1fc67cbd3921"
-data: "2023"
+data: "2023-11-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+132+AUTORITZA+CONNEXIONS+CONSPIME+08112023.pdf/deeb01c8-e3db-46e1-8abb-1fc67cbd3921"
 pagines: 4
 paraules: 914

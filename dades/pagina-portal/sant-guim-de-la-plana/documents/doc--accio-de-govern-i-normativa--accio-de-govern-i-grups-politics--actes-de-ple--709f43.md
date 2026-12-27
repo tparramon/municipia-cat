@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25197"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2519770005/2020/db995d50-1b26-4584-a659-3f1fc314b553/1.-%20ACTA%20PE%20N%daM%201%2019-02-2020%20signada.pdf"
-data: "2020"
+data: "2020-02-19"
 pdf: "https://media.seu-e.cat/acteca/2519770005/2020/db995d50-1b26-4584-a659-3f1fc314b553/1.-%20ACTA%20PE%20N%daM%201%2019-02-2020%20signada.pdf"
 pagines: 6
 paraules: 1988

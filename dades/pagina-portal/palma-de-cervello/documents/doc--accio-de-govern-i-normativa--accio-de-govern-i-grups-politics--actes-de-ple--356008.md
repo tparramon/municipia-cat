@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890580001/2015/764d9b60-36dc-4c6d-8d84-b8b7017f4eb5/ACTA%20PLE%20EXTRAORDINARI,%2013-10-15.pdf"
-data: "2013-10-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/890580001/2015/764d9b60-36dc-4c6d-8d84-b8b7017f4eb5/ACTA%20PLE%20EXTRAORDINARI,%2013-10-15.pdf"
 pagines: 4
 paraules: 1699

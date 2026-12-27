@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516540003/2019/023e2922-1fa5-4d46-bfda-fb2f62e328bc/01072019SE_CARTIPAS.pdf"
-data: "2019"
+data: "2019-07-01"
 pdf: "https://media.seu-e.cat/acteca/2516540003/2019/023e2922-1fa5-4d46-bfda-fb2f62e328bc/01072019SE_CARTIPAS.pdf"
 pagines: 12
 paraules: 4044

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2014/1d6b79a8-5c3d-4692-b9cb-0613993b2174/Ple%2024-02-14.doc"
-data: "2024-02-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/806920002/2014/1d6b79a8-5c3d-4692-b9cb-0613993b2174/Ple%2024-02-14.doc"
 pagines: 1
 paraules: 4158

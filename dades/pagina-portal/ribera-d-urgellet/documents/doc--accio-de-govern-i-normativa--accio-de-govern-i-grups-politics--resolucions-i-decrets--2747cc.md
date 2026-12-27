@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 141/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+141+LLIC+OBRES+TELEFONICA+09112021.pdf/45146006-1f32-4467-83f9-ea064f3961ae"
-data: "2021"
+data: "2021-11-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+141+LLIC+OBRES+TELEFONICA+09112021.pdf/45146006-1f32-4467-83f9-ea064f3961ae"
 pagines: 2
 paraules: 562

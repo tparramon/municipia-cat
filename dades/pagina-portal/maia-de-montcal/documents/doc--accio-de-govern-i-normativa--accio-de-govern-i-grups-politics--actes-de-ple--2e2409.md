@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2012/9d47ae15-7b51-4ca9-a265-748a94f9037e/ACTA%20PLE%20EXTRA%2027-04-12.pdf"
-data: "2027-04-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2012/9d47ae15-7b51-4ca9-a265-748a94f9037e/ACTA%20PLE%20EXTRA%2027-04-12.pdf"
 pagines: 6
 paraules: 1077

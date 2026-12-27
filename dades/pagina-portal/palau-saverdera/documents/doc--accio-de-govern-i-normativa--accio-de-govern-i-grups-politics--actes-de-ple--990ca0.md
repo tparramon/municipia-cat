@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17120"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712080001/2021/d93c0d2c-f610-4304-806d-adfae2685d67/TRAMESA%20EELL%20ACTA%20PLE%2022072021.pdf"
-data: "2021"
+data: "2021-07-22"
 pdf: "https://media.seu-e.cat/acteca/1712080001/2021/d93c0d2c-f610-4304-806d-adfae2685d67/TRAMESA%20EELL%20ACTA%20PLE%2022072021.pdf"
 pagines: 2
 paraules: 527

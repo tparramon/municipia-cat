@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 127/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+127+CONTRACT+CATIA+FERREIRA+29082024.pdf/0d368bc2-d875-41ba-bbab-12db494122b9"
-data: "2024"
+data: "2024-08-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+127+CONTRACT+CATIA+FERREIRA+29082024.pdf/0d368bc2-d875-41ba-bbab-12db494122b9"
 pagines: 2
 paraules: 681

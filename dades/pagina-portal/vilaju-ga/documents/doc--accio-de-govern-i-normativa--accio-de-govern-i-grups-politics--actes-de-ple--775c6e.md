@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2014/b8efe372-80bf-47e4-90a8-ac75d3d694ab/Acta%20PE%2022-09-2014.pdf"
-data: "2014"
+data: "2014-09-22"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2014/b8efe372-80bf-47e4-90a8-ac75d3d694ab/Acta%20PE%2022-09-2014.pdf"
 pagines: 4
 paraules: 1410

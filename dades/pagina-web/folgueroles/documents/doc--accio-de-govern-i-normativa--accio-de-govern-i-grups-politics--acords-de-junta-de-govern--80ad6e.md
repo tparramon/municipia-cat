@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08083"
 titol: "Acta de la Junta de Govern Local del 6 d'agost de 2024"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_de_juntes/2024/ACTA_JGL_06082024_SIGNADA.pdf"
-data: "2024"
+data: "2024-08-06"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_de_juntes/2024/ACTA_JGL_06082024_SIGNADA.pdf"
 pagines: 30
 paraules: 15324

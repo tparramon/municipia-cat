@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2022/a14eec1e-5d08-46ac-a616-8d788e1ad252/ACTA%20PLE%2004-04-2022.pdf"
-data: "2022"
+data: "2022-04-04"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2022/a14eec1e-5d08-46ac-a616-8d788e1ad252/ACTA%20PLE%2004-04-2022.pdf"
 pagines: 53
 paraules: 19029

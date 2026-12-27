@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "08065"
 titol: "Resolució de la convocatòria i procés de selecció per concurs (Personal Laboral Temporal) en el marc del fons de prestació “Plans Locals d'ocupació” Catàleg 2024-2027"
 url: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/convocatories_personal/PEO_2025/ANUNCI_ANUNCI_2025_217_RESOL_CONVO_PEO_BRIGADA_14052025_16052025.pdf"
-data: "2024"
+data: "2025-05-14"
 pdf: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/convocatories_personal/PEO_2025/ANUNCI_ANUNCI_2025_217_RESOL_CONVO_PEO_BRIGADA_14052025_16052025.pdf"
 pagines: 2
 paraules: 933

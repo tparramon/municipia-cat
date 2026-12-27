@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17075"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707540003/2020/542a05f2-ef89-4132-b9f5-7256d21a9ce4/acta%20de%20ple%20extraordinari%2015122020.pdf"
-data: "2020"
+data: "2020-12-15"
 pdf: "https://media.seu-e.cat/acteca/1707540003/2020/542a05f2-ef89-4132-b9f5-7256d21a9ce4/acta%20de%20ple%20extraordinari%2015122020.pdf"
 pagines: 36
 paraules: 2143

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2026/edc51025-ad02-4c40-82c6-72beb0c62d76/2026-05-14_Acta%20de%20la%20sessi%f3%20de%20la%20Junta%20de%20Govern%20Local.pdf"
-data: "2026"
+data: "2026-05-14"
 pdf: "https://media.seu-e.cat/acteca/828300000/2026/edc51025-ad02-4c40-82c6-72beb0c62d76/2026-05-14_Acta%20de%20la%20sessi%f3%20de%20la%20Junta%20de%20Govern%20Local.pdf"
 pagines: 10
 paraules: 3020

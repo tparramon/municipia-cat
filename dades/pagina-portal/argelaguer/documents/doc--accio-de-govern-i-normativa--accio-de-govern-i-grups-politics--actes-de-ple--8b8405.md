@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2022/07f7fb27-7490-46dc-a2a2-8a3cc967a3d5/ACTA%20APROVADA%20PLE%208-07-2022.pdf"
-data: "2022"
+data: "2022-07-08"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2022/07f7fb27-7490-46dc-a2a2-8a3cc967a3d5/ACTA%20APROVADA%20PLE%208-07-2022.pdf"
 pagines: 4
 paraules: 1685

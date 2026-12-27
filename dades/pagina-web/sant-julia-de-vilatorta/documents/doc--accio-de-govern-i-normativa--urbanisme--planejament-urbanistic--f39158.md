@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08220"
 titol: "Modifcació puntual número 12 del Pla d'Ordenació Urbanística municipal de Sant Julià de Vilatorta: "PAU 04 EL SOLÀ""
 url: "https://www.vilatorta.cat/media/repository/urbanisme/2025/MP12_St_Juli__El_Sol__AI_esmenat_S_08032025.pdf"
-data: "2025"
+data: "2025-03-08"
 pdf: "https://www.vilatorta.cat/media/repository/urbanisme/2025/MP12_St_Juli__El_Sol__AI_esmenat_S_08032025.pdf"
 pagines: 153
 paraules: 37314

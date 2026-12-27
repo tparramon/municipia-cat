@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 67/2022"
 url: "https://seu-e.cat/documents/20195/0/DEC+67+DESESTIMACIO+RECLAMACIO+27052022.pdf/6f8fd2e8-bea6-4bae-a5ee-6d6c4c974702"
-data: "2022"
+data: "2022-05-27"
 pdf: "https://seu-e.cat/documents/20195/0/DEC+67+DESESTIMACIO+RECLAMACIO+27052022.pdf/6f8fd2e8-bea6-4bae-a5ee-6d6c4c974702"
 pagines: 2
 paraules: 487

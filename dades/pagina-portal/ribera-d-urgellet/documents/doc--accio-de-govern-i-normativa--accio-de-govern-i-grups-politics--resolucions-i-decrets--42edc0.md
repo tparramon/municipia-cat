@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 134/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+134+INICI+EXPEDIENT+19102021.pdf/db11f986-fbed-4134-98cb-23a2d1595138"
-data: "2021"
+data: "2021-10-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+134+INICI+EXPEDIENT+19102021.pdf/db11f986-fbed-4134-98cb-23a2d1595138"
 pagines: 1
 paraules: 306

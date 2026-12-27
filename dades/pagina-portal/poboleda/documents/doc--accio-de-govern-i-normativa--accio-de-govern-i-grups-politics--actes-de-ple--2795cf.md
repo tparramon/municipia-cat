@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2022/5b5320ae-f2fe-491c-b964-d9d0c7898e22/Sessio%209_Ple%20extraordinari%2012092022.pdf"
-data: "2022"
+data: "2022-09-12"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2022/5b5320ae-f2fe-491c-b964-d9d0c7898e22/Sessio%209_Ple%20extraordinari%2012092022.pdf"
 pagines: 9
 paraules: 1855

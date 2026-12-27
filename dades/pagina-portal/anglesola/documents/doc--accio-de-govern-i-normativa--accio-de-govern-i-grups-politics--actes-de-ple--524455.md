@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2022/e0686f89-c3ea-4e0e-bed3-54f5e5bdea13/10.%20Acta_ple_07072022.pdf"
-data: "2022"
+data: "2022-07-07"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2022/e0686f89-c3ea-4e0e-bed3-54f5e5bdea13/10.%20Acta_ple_07072022.pdf"
 pagines: 24
 paraules: 8978

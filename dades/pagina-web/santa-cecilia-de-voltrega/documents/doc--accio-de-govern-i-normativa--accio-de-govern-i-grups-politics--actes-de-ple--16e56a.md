@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Convocatòria del ple del dia 26 de juliol de 2022"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2022/2022_03/DEC_CONVOCATORIA_PLE_26072022_19072022.pdf"
-data: "2022"
+data: "2022-07-26"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2022/2022_03/DEC_CONVOCATORIA_PLE_26072022_19072022.pdf"
 pagines: 1
 paraules: 396

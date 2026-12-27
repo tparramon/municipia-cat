@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 89/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+89+ADJUDIC+CARLOS+GALERA+20072023.pdf/df5c01fd-1219-48b3-870c-e78cfcce9616"
-data: "2023"
+data: "2023-07-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+89+ADJUDIC+CARLOS+GALERA+20072023.pdf/df5c01fd-1219-48b3-870c-e78cfcce9616"
 pagines: 2
 paraules: 358

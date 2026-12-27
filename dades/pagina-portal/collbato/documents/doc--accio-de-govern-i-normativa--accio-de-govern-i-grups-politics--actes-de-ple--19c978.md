@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2022/7cca4707-e3df-4489-8718-89ae5e5b0808/ACTA%20SESSIO%20NUMERO%208%20DEL%20PLE%20ORDINARI%2028-11-2022.pdf"
-data: "2022"
+data: "2022-11-28"
 pdf: "https://media.seu-e.cat/acteca/806920002/2022/7cca4707-e3df-4489-8718-89ae5e5b0808/ACTA%20SESSIO%20NUMERO%208%20DEL%20PLE%20ORDINARI%2028-11-2022.pdf"
 pagines: 32
 paraules: 13258

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2022/18ecd6bb-a20c-4dd8-93aa-6a005f0ef650/acta%20ple%20extraordinari%20urgent%2027-1-2022.pdf"
-data: "2022"
+data: "2022-01-27"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2022/18ecd6bb-a20c-4dd8-93aa-6a005f0ef650/acta%20ple%20extraordinari%20urgent%2027-1-2022.pdf"
 pagines: 5
 paraules: 1523

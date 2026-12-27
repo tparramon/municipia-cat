@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302520002/2024/3d198cd8-7530-48d7-bb55-e863c29301b3/Acta_Ple_Sessio_num_08_2024_Data_20122024.pdf"
-data: "2024"
+data: "2024-12-20"
 pdf: "https://media.seu-e.cat/acteca/4302520002/2024/3d198cd8-7530-48d7-bb55-e863c29301b3/Acta_Ple_Sessio_num_08_2024_Data_20122024.pdf"
 pagines: 17
 paraules: 7252

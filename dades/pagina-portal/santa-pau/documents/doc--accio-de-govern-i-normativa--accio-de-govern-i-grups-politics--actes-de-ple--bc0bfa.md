@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2023/0c728012-6204-433c-90c4-591ac700b63d/Acta_Ple_20092023.pdf"
-data: "2023"
+data: "2023-09-20"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2023/0c728012-6204-433c-90c4-591ac700b63d/Acta_Ple_20092023.pdf"
 pagines: 26
 paraules: 13597

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 48/2021"
 url: "https://seu-e.cat/documents/1282131/0/DEC+48+LLIC+OBRES+ANGEL+ALMODOVAR+15042021.pdf/40e82a28-93cb-4bc0-befe-5eaa567b4b7b"
-data: "2021"
+data: "2021-04-15"
 pdf: "https://seu-e.cat/documents/1282131/0/DEC+48+LLIC+OBRES+ANGEL+ALMODOVAR+15042021.pdf/40e82a28-93cb-4bc0-befe-5eaa567b4b7b"
 pagines: 2
 paraules: 560

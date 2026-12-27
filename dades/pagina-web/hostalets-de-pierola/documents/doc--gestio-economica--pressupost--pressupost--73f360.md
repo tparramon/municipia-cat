@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08162"
 titol: "2021_INFORME INTERVENCIÓ ESTABILITAT PRESSUPOSTÀRIA – LIQUIDACIÓ PRESSUPOST 2021_09092022"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/2021_INFORME-INTERVENCIO-ESTABILITAT-PRESSUPOSTARIA-LIQUIDACIO-PRESSUPOST-2021_09092022.pdf"
-data: "2023"
+data: "2022-09-09"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/2021_INFORME-INTERVENCIO-ESTABILITAT-PRESSUPOSTARIA-LIQUIDACIO-PRESSUPOST-2021_09092022.pdf"
 pagines: 9
 paraules: 4030

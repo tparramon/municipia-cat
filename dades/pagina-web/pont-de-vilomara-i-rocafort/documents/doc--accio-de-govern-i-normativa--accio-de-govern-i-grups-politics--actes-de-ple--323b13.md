@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple de 16 de setembre de 2025 - Ordinari"
 url: "https://www.elpont.cat/media/repository/plens/2025/09_SETEMBRE/07-25_Convocatoria_ple_16-09-2025.pdf"
-data: "2025"
+data: "2025-09-16"
 pdf: "https://www.elpont.cat/media/repository/plens/2025/09_SETEMBRE/07-25_Convocatoria_ple_16-09-2025.pdf"
 pagines: 2
 paraules: 447

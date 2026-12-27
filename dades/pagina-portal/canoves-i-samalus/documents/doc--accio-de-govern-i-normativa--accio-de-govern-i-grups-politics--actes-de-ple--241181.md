@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2017/afec7fe2-88e6-45b6-b82b-aab7c0b39fe6/Acta%20ple%20ordinari%20n%BA1%2026-1-2017%20c.docx"
-data: "2017"
+data: "2017-01-26"
 pdf: "https://media.seu-e.cat/acteca/804250006/2017/afec7fe2-88e6-45b6-b82b-aab7c0b39fe6/Acta%20ple%20ordinari%20n%BA1%2026-1-2017%20c.docx"
 pagines: 1
 paraules: 4300

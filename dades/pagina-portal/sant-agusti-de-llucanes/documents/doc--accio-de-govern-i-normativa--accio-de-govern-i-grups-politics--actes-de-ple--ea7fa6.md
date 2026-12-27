@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08195"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819570005/2025/311a561f-d8c0-41bc-8213-c2f87199b4cf/ACTA_PLE_01-2025_25-03-2025_Firmada.pdf"
-data: "2025"
+data: "2025-03-25"
 pdf: "https://media.seu-e.cat/acteca/819570005/2025/311a561f-d8c0-41bc-8213-c2f87199b4cf/ACTA_PLE_01-2025_25-03-2025_Firmada.pdf"
 pagines: 14
 paraules: 299

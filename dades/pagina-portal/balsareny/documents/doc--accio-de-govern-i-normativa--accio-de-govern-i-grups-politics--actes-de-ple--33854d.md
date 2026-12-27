@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2024/fed4f7a4-c443-49d4-a84d-b8e8cb61ffb7/Acta%2013-12-2024%20anonimitzada.pdf"
-data: "2024"
+data: "2024-12-13"
 pdf: "https://media.seu-e.cat/acteca/801800000/2024/fed4f7a4-c443-49d4-a84d-b8e8cb61ffb7/Acta%2013-12-2024%20anonimitzada.pdf"
 pagines: 23
 paraules: 9722

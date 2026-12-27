@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2024/123097be-a6d9-4bc6-ada6-2dc9e858e541/24_14_Acta_ple_ordinari_25-10-2024.pdf"
-data: "2024"
+data: "2024-10-25"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2024/123097be-a6d9-4bc6-ada6-2dc9e858e541/24_14_Acta_ple_ordinari_25-10-2024.pdf"
 pagines: 13
 paraules: 5097

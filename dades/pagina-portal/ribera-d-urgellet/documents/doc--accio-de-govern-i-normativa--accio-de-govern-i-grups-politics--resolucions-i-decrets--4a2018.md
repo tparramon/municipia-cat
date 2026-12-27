@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 117/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+117+LLIC+OBRES+ESTER+FERNANDEZ+21092026.pdf/d44a8d95-af42-414c-ab38-3bca7cc80230"
-data: "2026"
+data: "2026-09-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+117+LLIC+OBRES+ESTER+FERNANDEZ+21092026.pdf/d44a8d95-af42-414c-ab38-3bca7cc80230"
 pagines: 6
 paraules: 1851

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2013/06a91be8-6b94-4749-83df-0897ff6e586b/Ple%2031-01-2013.docx"
-data: "2013"
+data: "2013-01-31"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2013/06a91be8-6b94-4749-83df-0897ff6e586b/Ple%2031-01-2013.docx"
 pagines: 1
 paraules: 2839

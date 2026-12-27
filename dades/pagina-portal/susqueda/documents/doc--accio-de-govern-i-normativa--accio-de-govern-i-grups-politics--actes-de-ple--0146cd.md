@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17194"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719460009/2018/a4079dcd-c0cf-471b-a346-0868465bde78/05.%20acta%20ple%2011102018.pdf"
-data: "2018"
+data: "2018-10-11"
 pdf: "https://media.seu-e.cat/acteca/1719460009/2018/a4079dcd-c0cf-471b-a346-0868465bde78/05.%20acta%20ple%2011102018.pdf"
 pagines: 4
 paraules: 1450

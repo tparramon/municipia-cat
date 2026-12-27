@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinària del ple del dia 18 de setembre de 2024"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2024/2024_06/ACTA_PLE_2024_6_ORDINARI_18092024.pdf"
-data: "2024"
+data: "2024-09-18"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2024/2024_06/ACTA_PLE_2024_6_ORDINARI_18092024.pdf"
 pagines: 111
 paraules: 70663

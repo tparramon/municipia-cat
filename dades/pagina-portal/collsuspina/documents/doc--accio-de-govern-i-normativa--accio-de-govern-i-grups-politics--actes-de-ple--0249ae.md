@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807060009/2026/df1e6c83-acbf-4865-b862-804a961730b4/ACTA%20DEL%20PLE%202026-0005%20[ACTA%20PLE%20COLLSUSPINA%20EXTRAORDINARIA%2023102026].pdf"
-data: "2026"
+data: "2026-10-23"
 pdf: "https://media.seu-e.cat/acteca/807060009/2026/df1e6c83-acbf-4865-b862-804a961730b4/ACTA%20DEL%20PLE%202026-0005%20[ACTA%20PLE%20COLLSUSPINA%20EXTRAORDINARIA%2023102026].pdf"
 pagines: 3
 paraules: 774

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314440003/2010/aa401380-a787-473d-a23c-fb0644a694f5/021%2020-09-2010.pdf"
-data: "2010"
+data: "2010-09-20"
 pdf: "https://media.seu-e.cat/acteca/4314440003/2010/aa401380-a787-473d-a23c-fb0644a694f5/021%2020-09-2010.pdf"
 pagines: 5
 paraules: 2995

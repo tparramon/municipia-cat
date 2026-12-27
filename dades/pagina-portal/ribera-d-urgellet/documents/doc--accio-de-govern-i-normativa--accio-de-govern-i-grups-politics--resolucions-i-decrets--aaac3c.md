@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 16/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+16+LLIC+OBRES+MARIA+TORRENT+05022024.pdf/8f568c3d-80ec-42e5-a180-a021613c65da"
-data: "2024"
+data: "2024-02-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+16+LLIC+OBRES+MARIA+TORRENT+05022024.pdf/8f568c3d-80ec-42e5-a180-a021613c65da"
 pagines: 5
 paraules: 1247

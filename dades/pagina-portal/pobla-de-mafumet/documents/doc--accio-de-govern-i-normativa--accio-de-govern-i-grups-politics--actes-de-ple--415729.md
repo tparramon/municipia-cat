@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43109"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310930008/2024/ceeffe15-780e-42a3-85b8-6e2684c25466/5%20Ple%20ordinari%2025-04-24.pdf"
-data: "2025-04-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/4310930008/2024/ceeffe15-780e-42a3-85b8-6e2684c25466/5%20Ple%20ordinari%2025-04-24.pdf"
 pagines: 3
 paraules: 553

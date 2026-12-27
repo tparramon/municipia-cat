@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2012/e62051c0-7e7c-4ec2-bbf0-a2ce5415fb18/Acta%20Ple%20extraord.sintetitz.%2021-12-2012.doc"
-data: "2012"
+data: "2012-12-21"
 pdf: "https://media.seu-e.cat/acteca/803120002/2012/e62051c0-7e7c-4ec2-bbf0-a2ce5415fb18/Acta%20Ple%20extraord.sintetitz.%2021-12-2012.doc"
 pagines: 1
 paraules: 1705

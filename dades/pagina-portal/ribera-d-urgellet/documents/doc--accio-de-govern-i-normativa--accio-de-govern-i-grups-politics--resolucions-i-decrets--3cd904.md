@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 136/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+136+MODIFICACIO+CREDIT+2-2026+26102026.pdf/a9104068-c0f9-46c5-866e-77aeb390daa2"
-data: "2026"
+data: "2026-10-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+136+MODIFICACIO+CREDIT+2-2026+26102026.pdf/a9104068-c0f9-46c5-866e-77aeb390daa2"
 pagines: 2
 paraules: 442

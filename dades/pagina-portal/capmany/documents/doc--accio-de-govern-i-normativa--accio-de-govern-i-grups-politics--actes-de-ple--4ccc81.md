@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2023/f260a089-2f90-44ce-9127-7b74a3e692e4/ACTA_PLE%20ORDINARI%2004_2023%2003052023.pdf"
-data: "2023"
+data: "2023-05-03"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2023/f260a089-2f90-44ce-9127-7b74a3e692e4/ACTA_PLE%20ORDINARI%2004_2023%2003052023.pdf"
 pagines: 22
 paraules: 11013

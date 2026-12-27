@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acta-15"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2022/Acta_JGL_no15_27-7-2022.pdf"
-data: "2022"
+data: "2022-07-27"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2022/Acta_JGL_no15_27-7-2022.pdf"
 pagines: 22
 paraules: 5395

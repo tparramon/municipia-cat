@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2022/4da3dd2c-53c7-423a-930c-752f6776250e/ACTA%20JGL%2005-05-2022.pdf"
-data: "2022"
+data: "2022-05-05"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2022/4da3dd2c-53c7-423a-930c-752f6776250e/ACTA%20JGL%2005-05-2022.pdf"
 pagines: 23
 paraules: 9935

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2017/d57ec56d-74fa-41c9-91ea-ef5a1e9c1cf3/03%20ACTA%20ORDINARIA%2018-04-17.pdf"
-data: "2018-04-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2017/d57ec56d-74fa-41c9-91ea-ef5a1e9c1cf3/03%20ACTA%20ORDINARIA%2018-04-17.pdf"
 pagines: 19
 paraules: 6814

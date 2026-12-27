@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2010/8380f03f-583c-41ce-8d3b-3afd101fa872/Acta%20ple%20ord.%2026-10-2010.doc"
-data: "2010"
+data: "2010-10-26"
 pdf: "https://media.seu-e.cat/acteca/822860009/2010/8380f03f-583c-41ce-8d3b-3afd101fa872/Acta%20ple%20ord.%2026-10-2010.doc"
 pagines: 1
 paraules: 26498

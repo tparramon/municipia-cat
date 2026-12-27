@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2015/daf6fc0f-173b-40f5-9d16-96701406ff97/ESBORRANY%20%20ACTA%20PLE%20EXTRAORDINARI%2029-04-2015.doc"
-data: "2015"
+data: "2015-04-29"
 pdf: "https://media.seu-e.cat/acteca/809960009/2015/daf6fc0f-173b-40f5-9d16-96701406ff97/ESBORRANY%20%20ACTA%20PLE%20EXTRAORDINARI%2029-04-2015.doc"
 pagines: 1
 paraules: 462

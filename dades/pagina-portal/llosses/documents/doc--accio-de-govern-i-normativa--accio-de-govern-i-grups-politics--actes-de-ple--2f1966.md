@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2018/29bb73aa-599f-4ef1-a684-8c56d433d929/acta%20ple%205-2018%20ordinaria%2028112018.pdf"
-data: "2018"
+data: "2018-11-28"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2018/29bb73aa-599f-4ef1-a684-8c56d433d929/acta%20ple%205-2018%20ordinaria%2028112018.pdf"
 pagines: 8
 paraules: 3980

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17091"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709110007/2023/ec63840e-154e-49ce-ae4f-f2497602ba5d/ACTA%20PLE2023000008%20ORDINARIA%2018092025.pdf"
-data: "2023"
+data: "2025-09-18"
 pdf: "https://media.seu-e.cat/acteca/1709110007/2023/ec63840e-154e-49ce-ae4f-f2497602ba5d/ACTA%20PLE2023000008%20ORDINARIA%2018092025.pdf"
 pagines: 21
 paraules: 16516

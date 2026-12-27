@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2019/ff565eae-44a5-45ab-b994-cf0238ff9c6a/13-Acta%20n%BA%2013%20-%20Ple%2028-11-2019.pdf"
-data: "2019"
+data: "2019-11-28"
 pdf: "https://media.seu-e.cat/acteca/804620002/2019/ff565eae-44a5-45ab-b994-cf0238ff9c6a/13-Acta%20n%BA%2013%20-%20Ple%2028-11-2019.pdf"
 pagines: 25
 paraules: 10316

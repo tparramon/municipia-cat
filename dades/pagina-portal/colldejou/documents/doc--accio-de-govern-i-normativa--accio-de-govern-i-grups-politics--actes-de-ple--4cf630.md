@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2017/0775ceb5-d845-43ce-9e33-c7a0d369effa/11.%20Acta%20Ple%2024-11-2017.pdf"
-data: "2017"
+data: "2017-11-24"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2017/0775ceb5-d845-43ce-9e33-c7a0d369effa/11.%20Acta%20Ple%2024-11-2017.pdf"
 pagines: 5
 paraules: 1901

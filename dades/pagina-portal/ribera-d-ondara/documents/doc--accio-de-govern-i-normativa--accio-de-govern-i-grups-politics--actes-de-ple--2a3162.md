@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2025/a6b2a10a-8079-4fb6-996a-643d08ba13d4/ACTA%20NUM%202-25-PO%2030-04-2025-%20EXTRACTE.pdf"
-data: "2025"
+data: "2025-04-30"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2025/a6b2a10a-8079-4fb6-996a-643d08ba13d4/ACTA%20NUM%202-25-PO%2030-04-2025-%20EXTRACTE.pdf"
 pagines: 9
 paraules: 2137

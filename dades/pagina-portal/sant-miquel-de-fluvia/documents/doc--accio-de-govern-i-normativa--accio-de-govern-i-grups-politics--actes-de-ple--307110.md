@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17175"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717530008/2021/9fdef0e8-a06a-495f-9f02-11aff75891f3/02.1%20sessi%f3%20ordinaria%2025012021.pdf"
-data: "2021"
+data: "2021-01-25"
 pdf: "https://media.seu-e.cat/acteca/1717530008/2021/9fdef0e8-a06a-495f-9f02-11aff75891f3/02.1%20sessi%f3%20ordinaria%2025012021.pdf"
 pagines: 4
 paraules: 1514

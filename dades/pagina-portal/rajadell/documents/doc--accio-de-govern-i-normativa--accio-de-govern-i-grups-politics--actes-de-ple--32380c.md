@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2018/7a9296f2-fa15-47ab-a18c-6b12f858302b/Acta%20del%20Ple%2003-10-2018.docx.pdf"
-data: "2018"
+data: "2018-10-03"
 pdf: "https://media.seu-e.cat/acteca/817860009/2018/7a9296f2-fa15-47ab-a18c-6b12f858302b/Acta%20del%20Ple%2003-10-2018.docx.pdf"
 pagines: 3
 paraules: 1430

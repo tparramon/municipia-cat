@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43168"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316870005/2015/964f73d7-c8a0-45e9-a4cc-355a9b45277a/1,%2027-02-2015.doc"
-data: "2015"
+data: "2015-02-27"
 pdf: "https://media.seu-e.cat/acteca/4316870005/2015/964f73d7-c8a0-45e9-a4cc-355a9b45277a/1,%2027-02-2015.doc"
 pagines: 1
 paraules: 5354

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43084"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308460009/2018/514a4ca5-84da-42c3-affa-3e3a4ff282ae/Acta_Ple_082018_de_24092018.pdf"
-data: "2018"
+data: "2018-09-24"
 pdf: "https://media.seu-e.cat/acteca/4308460009/2018/514a4ca5-84da-42c3-affa-3e3a4ff282ae/Acta_Ple_082018_de_24092018.pdf"
 pagines: 8
 paraules: 3424

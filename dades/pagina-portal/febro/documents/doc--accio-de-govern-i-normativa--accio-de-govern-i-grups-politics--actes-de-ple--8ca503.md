@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305740003/2015/e82192f7-14c4-429e-93d2-e8d9eedbee0a/ACTA%2007PE%2008-07-2015%20-%20Organitzaci%f3.pdf"
-data: "2015"
+data: "2015-07-08"
 pdf: "https://media.seu-e.cat/acteca/4305740003/2015/e82192f7-14c4-429e-93d2-e8d9eedbee0a/ACTA%2007PE%2008-07-2015%20-%20Organitzaci%f3.pdf"
 pagines: 8
 paraules: 3327

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Convocatòria del Ple del dia 2 de desembre de 2024"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/07_2024_02122024/DEC_CONVOC_PLE_ORDINARI_02122024_25112024.pdf"
-data: "2024"
+data: "2024-12-02"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/07_2024_02122024/DEC_CONVOC_PLE_ORDINARI_02122024_25112024.pdf"
 pagines: 1
 paraules: 327

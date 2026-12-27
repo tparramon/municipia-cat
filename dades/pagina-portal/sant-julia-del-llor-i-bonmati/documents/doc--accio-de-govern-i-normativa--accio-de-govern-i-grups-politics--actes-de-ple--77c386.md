@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790320002/2019/221df4c0-90e7-43eb-8687-eaea1d60f942/ACTA%20ORD%20PLE%2018092019%207-19.pdf"
-data: "2019"
+data: "2019-09-18"
 pdf: "https://media.seu-e.cat/acteca/1790320002/2019/221df4c0-90e7-43eb-8687-eaea1d60f942/ACTA%20ORD%20PLE%2018092019%207-19.pdf"
 pagines: 15
 paraules: 6172

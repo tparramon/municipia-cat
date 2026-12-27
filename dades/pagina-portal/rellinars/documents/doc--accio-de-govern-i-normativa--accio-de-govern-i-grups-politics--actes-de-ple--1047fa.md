@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2019/cb8272c1-5c95-45db-a48a-6da85f6fef90/Acta%20PLE%201%20extraordinari%20d%27organitzaci%f3%20data%2003072019.pdf"
-data: "2019"
+data: "2019-07-03"
 pdf: "https://media.seu-e.cat/acteca/817990004/2019/cb8272c1-5c95-45db-a48a-6da85f6fef90/Acta%20PLE%201%20extraordinari%20d%27organitzaci%f3%20data%2003072019.pdf"
 pagines: 10
 paraules: 3365

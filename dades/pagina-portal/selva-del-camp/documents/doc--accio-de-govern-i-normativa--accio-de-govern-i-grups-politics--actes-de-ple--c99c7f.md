@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2021/4326a270-afa9-4d60-8207-3820d6d84a84/ACTA%20Ple%203_2021-04-20_ordinari.pdf"
-data: "2021"
+data: "2021-04-20"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2021/4326a270-afa9-4d60-8207-3820d6d84a84/ACTA%20Ple%203_2021-04-20_ordinari.pdf"
 pagines: 49
 paraules: 19152

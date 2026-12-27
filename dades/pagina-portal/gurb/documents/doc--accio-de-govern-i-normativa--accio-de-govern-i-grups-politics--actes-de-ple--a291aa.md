@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2024/f4d0a0ca-82c8-48d2-9e4f-0e5fc248c14d/01%20ACTA%20DEL%20PLE%20EXTRAORDINARI%20DE%20FEBRER%2005022024.pdf"
-data: "2024"
+data: "2024-02-05"
 pdf: "https://media.seu-e.cat/acteca/810000000/2024/f4d0a0ca-82c8-48d2-9e4f-0e5fc248c14d/01%20ACTA%20DEL%20PLE%20EXTRAORDINARI%20DE%20FEBRER%2005022024.pdf"
 pagines: 5
 paraules: 1467

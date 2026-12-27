@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2021/8dc79c15-83a2-4ddd-bfe4-60a30cd6b76e/ACTA_PLE_2021_5_SESSIO%20ORDINARIA%2012%20D%27ABRIL%20DE%202021_12042021.PDF"
-data: "2021"
+data: "2021-04-12"
 pdf: "https://media.seu-e.cat/acteca/830360009/2021/8dc79c15-83a2-4ddd-bfe4-60a30cd6b76e/ACTA_PLE_2021_5_SESSIO%20ORDINARIA%2012%20D%27ABRIL%20DE%202021_12042021.PDF"
 pagines: 8
 paraules: 2801

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2021/f5b92c3c-0abf-43f3-901d-83026055af2b/ACTA%20PLE%2016-09-2021.pdf"
-data: "2021"
+data: "2021-09-16"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2021/f5b92c3c-0abf-43f3-901d-83026055af2b/ACTA%20PLE%2016-09-2021.pdf"
 pagines: 73
 paraules: 31185

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17200"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720010007/2022/241b716c-2b1d-4333-acf0-73f829aed323/ACTA%20PLE%2027102022.pdf"
-data: "2022"
+data: "2022-10-27"
 pdf: "https://media.seu-e.cat/acteca/1720010007/2022/241b716c-2b1d-4333-acf0-73f829aed323/ACTA%20PLE%2027102022.pdf"
 pagines: 35
 paraules: 7063

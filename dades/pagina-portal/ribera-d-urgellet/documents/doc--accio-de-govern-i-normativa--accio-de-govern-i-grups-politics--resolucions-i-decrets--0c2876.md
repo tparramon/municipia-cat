@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 156/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+156+BASES+espef%C3%ADciques+brigada+21122022.pdf/63e3c674-5148-4039-90b8-fafd22519cc6"
-data: "2022"
+data: "2022-12-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+156+BASES+espef%C3%ADciques+brigada+21122022.pdf/63e3c674-5148-4039-90b8-fafd22519cc6"
 pagines: 4
 paraules: 1186

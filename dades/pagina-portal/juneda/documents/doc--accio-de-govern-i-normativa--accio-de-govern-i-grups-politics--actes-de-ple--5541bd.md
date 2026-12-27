@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2019/8ba87f37-4658-48bb-9336-275793f6effe/ACTA_PLE-01042019_02_EXTRAORD.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2019/8ba87f37-4658-48bb-9336-275793f6effe/ACTA_PLE-01042019_02_EXTRAORD.pdf"
 pagines: 6
 paraules: 1607

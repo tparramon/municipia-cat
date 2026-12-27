@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2012/fb58e3aa-a486-4568-affb-bea96773dc92/12%20PLE%2020-12-12%20Extra.pdf"
-data: "2020-12-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/819950006/2012/fb58e3aa-a486-4568-affb-bea96773dc92/12%20PLE%2020-12-12%20Extra.pdf"
 pagines: 11
 paraules: 4439

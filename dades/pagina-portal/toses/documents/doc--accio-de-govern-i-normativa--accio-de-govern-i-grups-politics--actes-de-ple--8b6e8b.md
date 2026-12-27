@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2022/e2a39032-9cb7-40d6-bd3b-526b1fab8642/3.-ACTA%20PLE%2014-04-22%20extra.pdf"
-data: "2014-04-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2022/e2a39032-9cb7-40d6-bd3b-526b1fab8642/3.-ACTA%20PLE%2014-04-22%20extra.pdf"
 pagines: 21
 paraules: 8963

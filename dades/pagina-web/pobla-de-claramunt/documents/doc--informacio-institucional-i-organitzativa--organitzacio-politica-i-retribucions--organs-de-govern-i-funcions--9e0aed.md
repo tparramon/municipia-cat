@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Decret convocatòria del ple sessió ordinària de data 15 de setembre de 2021"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2021/DECRET_CONVOCATORIA_Ple_ordinari_15-09-2021.pdf"
-data: "2021"
+data: "2021-09-15"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2021/DECRET_CONVOCATORIA_Ple_ordinari_15-09-2021.pdf"
 pagines: 2
 paraules: 840

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17120"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712080001/2020/00cf5bac-1373-4d38-bc17-426d537b7355/ACTA%20PLE%2029122020.pdf"
-data: "2020"
+data: "2020-12-29"
 pdf: "https://media.seu-e.cat/acteca/1712080001/2020/00cf5bac-1373-4d38-bc17-426d537b7355/ACTA%20PLE%2029122020.pdf"
 pagines: 7
 paraules: 2887

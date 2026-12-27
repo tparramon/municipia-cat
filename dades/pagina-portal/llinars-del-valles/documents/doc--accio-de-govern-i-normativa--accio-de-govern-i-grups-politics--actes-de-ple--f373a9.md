@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2013/119b7e09-2716-4c4c-b693-63ae6c7f7dac/Acta%20num.%203%20Ple%20ordinari%2011-04-13.pdf"
-data: "2011-04-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/810690004/2013/119b7e09-2716-4c4c-b693-63ae6c7f7dac/Acta%20num.%203%20Ple%20ordinari%2011-04-13.pdf"
 pagines: 68
 paraules: 34366

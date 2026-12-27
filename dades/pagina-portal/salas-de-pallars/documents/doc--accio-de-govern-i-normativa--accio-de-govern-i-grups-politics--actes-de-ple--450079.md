@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25190"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2519020002/2023/f04635b6-2191-4d70-b119-19b24d9b1a99/ACTA%20PLE%2009%2019-09-2023%20ordinaria.pdf"
-data: "2023"
+data: "2023-09-19"
 pdf: "https://media.seu-e.cat/acteca/2519020002/2023/f04635b6-2191-4d70-b119-19b24d9b1a99/ACTA%20PLE%2009%2019-09-2023%20ordinaria.pdf"
 pagines: 40
 paraules: 21961

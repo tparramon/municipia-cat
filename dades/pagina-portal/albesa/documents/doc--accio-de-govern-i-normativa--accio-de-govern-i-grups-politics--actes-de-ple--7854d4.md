@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2021/eb3b069c-0518-4816-9904-a8729f3b5ab9/ACTA%20PLE%20EXTRAORDINARI%2009112021.pdf"
-data: "2021"
+data: "2021-11-09"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2021/eb3b069c-0518-4816-9904-a8729f3b5ab9/ACTA%20PLE%20EXTRAORDINARI%2009112021.pdf"
 pagines: 11
 paraules: 6020

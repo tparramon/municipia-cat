@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08287"
 titol: "Acta ple del 23 de gener de 2023"
 url: "https://www.torrelavit.cat/media/repository/plens_municipals/2023/01-_Acta_PLE_23-01-2023.pdf"
-data: "2023"
+data: "2023-01-23"
 pdf: "https://www.torrelavit.cat/media/repository/plens_municipals/2023/01-_Acta_PLE_23-01-2023.pdf"
 pagines: 274
 paraules: 138509

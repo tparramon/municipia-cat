@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2016/3cdd4ee7-0e20-43d9-8a46-480dfb85a872/acta%20ple%2028-10-2016%20-%20notif.docx"
-data: "2016"
+data: "2016-10-28"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2016/3cdd4ee7-0e20-43d9-8a46-480dfb85a872/acta%20ple%2028-10-2016%20-%20notif.docx"
 pagines: 1
 paraules: 11072

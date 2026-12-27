@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17154"
 titol: "Ordenança reguladora de l’impost de béns i immobles (Modificació del 2017)"
 url: "https://salesdellierca.cat/media/sites/191/BOP-208_31-10-2017.pdf"
-data: "2017"
+data: "2017-10-31"
 pdf: "https://salesdellierca.cat/media/sites/191/BOP-208_31-10-2017.pdf"
 pagines: 1
 paraules: 231

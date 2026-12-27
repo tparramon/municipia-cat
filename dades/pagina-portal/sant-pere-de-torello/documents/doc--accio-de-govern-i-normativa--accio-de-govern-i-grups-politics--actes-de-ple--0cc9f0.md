@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2019/0c574c5b-b3eb-471b-8788-5cf73fa5279f/09-ACTAPLEOCTUBRE%2007102019.doc"
-data: "2019"
+data: "2019-10-07"
 pdf: "https://media.seu-e.cat/acteca/823310007/2019/0c574c5b-b3eb-471b-8788-5cf73fa5279f/09-ACTAPLEOCTUBRE%2007102019.doc"
 pagines: 1
 paraules: 23526

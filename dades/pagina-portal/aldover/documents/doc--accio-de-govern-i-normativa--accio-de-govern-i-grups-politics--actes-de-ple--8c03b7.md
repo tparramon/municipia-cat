@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43006"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300690004/2014/1a1afdbd-1325-4f24-9337-20c4bf0bdbcd/ACPLE14112014.docx"
-data: "2014"
+data: "2014-11-14"
 pdf: "https://media.seu-e.cat/acteca/4300690004/2014/1a1afdbd-1325-4f24-9337-20c4bf0bdbcd/ACPLE14112014.docx"
 pagines: 1
 paraules: 5736

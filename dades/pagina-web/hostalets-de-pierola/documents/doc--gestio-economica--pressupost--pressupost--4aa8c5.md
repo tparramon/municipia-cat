@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08162"
 titol: "Balanç 2023"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2025/02/BALANC-2023_13092024.pdf"
-data: "2023"
+data: "2024-09-13"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2025/02/BALANC-2023_13092024.pdf"
 pagines: 1
 paraules: 748

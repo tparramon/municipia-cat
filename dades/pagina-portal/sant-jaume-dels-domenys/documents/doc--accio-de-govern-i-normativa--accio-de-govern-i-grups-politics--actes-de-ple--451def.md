@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2016/1012cfdc-0bcb-494e-8d73-810d85688206/ACTA%20DEL%20PLE%202016-0005%20[ACTA%20PLE%20ORDINARI%2028-12-2016]-1.pdf"
-data: "2016"
+data: "2016-12-28"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2016/1012cfdc-0bcb-494e-8d73-810d85688206/ACTA%20DEL%20PLE%202016-0005%20[ACTA%20PLE%20ORDINARI%2028-12-2016]-1.pdf"
 pagines: 28
 paraules: 17561

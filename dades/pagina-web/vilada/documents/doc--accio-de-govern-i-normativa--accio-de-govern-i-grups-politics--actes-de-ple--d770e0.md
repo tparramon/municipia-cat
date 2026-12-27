@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08299"
 titol: "Ple ordinari setembre 2025"
 url: "https://www.vilada.cat/media/repository/noticies/2024/2025_4_ordinari_05-09-2025.pdf"
-data: "2025"
+data: "2025-09-05"
 pdf: "https://www.vilada.cat/media/repository/noticies/2024/2025_4_ordinari_05-09-2025.pdf"
 pagines: 2
 paraules: 184

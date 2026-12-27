@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2019/f922ce35-392f-4ef4-88e9-130ac8bff0ae/acta%20ple%2013-05-19.doc"
-data: "2013-05-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2019/f922ce35-392f-4ef4-88e9-130ac8bff0ae/acta%20ple%2013-05-19.doc"
 pagines: 1
 paraules: 716

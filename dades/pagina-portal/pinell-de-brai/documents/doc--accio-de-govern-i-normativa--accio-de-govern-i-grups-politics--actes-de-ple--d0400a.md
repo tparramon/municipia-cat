@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2016/1aa7545e-8da8-4075-b693-1fa4d6f9adad/acta%20ple%2001-04-2016%20%20per%20notificar.docx"
-data: "2016"
+data: "2016-04-01"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2016/1aa7545e-8da8-4075-b693-1fa4d6f9adad/acta%20ple%2001-04-2016%20%20per%20notificar.docx"
 pagines: 1
 paraules: 4983

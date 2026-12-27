@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2014/8081f955-66a2-4c3c-80df-e89e65ae51d1/ACTA%20SESSIO%20ORDINARIA%206-2-2014.docx"
-data: "2014"
+data: "2014-02-06"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2014/8081f955-66a2-4c3c-80df-e89e65ae51d1/ACTA%20SESSIO%20ORDINARIA%206-2-2014.docx"
 pagines: 1
 paraules: 6577

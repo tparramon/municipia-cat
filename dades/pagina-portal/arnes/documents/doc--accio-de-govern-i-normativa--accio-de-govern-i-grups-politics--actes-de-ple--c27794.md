@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301890004/2017/e1f9c4c2-9441-4d8e-bec7-cdc0a994768c/1%20ACTA%20PLE%20ELECCI%d3%20NOU%20ALCALDE%2025-10-2017DEFsignat.pdf"
-data: "2017"
+data: "2017-10-25"
 pdf: "https://media.seu-e.cat/acteca/4301890004/2017/e1f9c4c2-9441-4d8e-bec7-cdc0a994768c/1%20ACTA%20PLE%20ELECCI%d3%20NOU%20ALCALDE%2025-10-2017DEFsignat.pdf"
 pagines: 4
 paraules: 1389

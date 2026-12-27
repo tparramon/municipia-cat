@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2013/47b3cb1c-16e3-4232-80bd-848b0d889cfc/03.%20Acta%20Ple%20Ordinari%2012-02-13.pdf"
-data: "2012-02-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2013/47b3cb1c-16e3-4232-80bd-848b0d889cfc/03.%20Acta%20Ple%20Ordinari%2012-02-13.pdf"
 pagines: 25
 paraules: 11805

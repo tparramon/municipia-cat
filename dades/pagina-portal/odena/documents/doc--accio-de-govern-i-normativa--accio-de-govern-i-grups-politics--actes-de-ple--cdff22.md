@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814300000/2026/fe42be87-1ed7-4315-ab44-5a300db75d46/ACTA%20DEL%20PLE%20MUNICIPAL%202026-0001%20[Acta%20aprovada%20Ple%2015-01-2026].pdf"
-data: "2026"
+data: "2026-01-15"
 pdf: "https://media.seu-e.cat/acteca/814300000/2026/fe42be87-1ed7-4315-ab44-5a300db75d46/ACTA%20DEL%20PLE%20MUNICIPAL%202026-0001%20[Acta%20aprovada%20Ple%2015-01-2026].pdf"
 pagines: 70
 paraules: 29207

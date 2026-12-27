@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 74/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+74+LLIC+OBRES+YOLANDA+RUBIO+29042024.pdf/1b8b1a95-8620-4713-985d-2ace4ca24d78"
-data: "2024"
+data: "2024-04-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+74+LLIC+OBRES+YOLANDA+RUBIO+29042024.pdf/1b8b1a95-8620-4713-985d-2ace4ca24d78"
 pagines: 5
 paraules: 1158

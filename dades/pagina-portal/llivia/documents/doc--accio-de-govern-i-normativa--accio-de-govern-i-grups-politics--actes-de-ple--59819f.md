@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2013/fc06ff4e-d67d-40b1-9a8c-7645e2d62d5c/Ple%203-2013%20de%2011-06-2013.pdf"
-data: "2013"
+data: "2013-06-11"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2013/fc06ff4e-d67d-40b1-9a8c-7645e2d62d5c/Ple%203-2013%20de%2011-06-2013.pdf"
 pagines: 10
 paraules: 3771

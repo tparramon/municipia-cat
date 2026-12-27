@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 8 de setembre de 2015"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2015/2015-09-08_0.pdf"
-data: "2015"
+data: "2015-09-08"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2015/2015-09-08_0.pdf"
 pagines: 8
 paraules: 2416

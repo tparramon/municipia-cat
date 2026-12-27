@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08236"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823620002/2025/3fac14d0-f0a1-4072-840e-7755b369ab01/8%20ACTA%20PLE%20ORD%2024-09-25.pdf"
-data: "2024-09-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/823620002/2025/3fac14d0-f0a1-4072-840e-7755b369ab01/8%20ACTA%20PLE%20ORD%2024-09-25.pdf"
 pagines: 19
 paraules: 8978

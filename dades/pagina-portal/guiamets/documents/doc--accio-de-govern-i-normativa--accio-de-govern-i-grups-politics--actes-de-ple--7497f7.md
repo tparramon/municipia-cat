@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2017/fad3ce72-493a-4b65-8d2b-c84fa50fe8dd/4%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2021-09-2017.pdf"
-data: "2017"
+data: "2017-09-21"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2017/fad3ce72-493a-4b65-8d2b-c84fa50fe8dd/4%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2021-09-2017.pdf"
 pagines: 19
 paraules: 6574

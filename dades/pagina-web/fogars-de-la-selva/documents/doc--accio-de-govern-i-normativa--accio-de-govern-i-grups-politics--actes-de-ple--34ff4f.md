@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta Ple dia 2 desembre de 2022"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2022/P-02122022.pdf"
-data: "2022"
+data: "2022-12-02"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2022/P-02122022.pdf"
 pagines: 10
 paraules: 4424

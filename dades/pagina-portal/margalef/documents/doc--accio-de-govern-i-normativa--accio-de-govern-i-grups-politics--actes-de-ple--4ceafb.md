@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43075"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307510007/2015/02792bf6-48ff-44b0-b0fc-efdf92bce217/sessio%2005112015%20extr.doc"
-data: "2015"
+data: "2015-11-05"
 pdf: "https://media.seu-e.cat/acteca/4307510007/2015/02792bf6-48ff-44b0-b0fc-efdf92bce217/sessio%2005112015%20extr.doc"
 pagines: 1
 paraules: 3867

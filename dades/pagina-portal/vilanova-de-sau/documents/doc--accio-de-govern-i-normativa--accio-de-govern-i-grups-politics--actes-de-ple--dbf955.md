@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2019/a105907a-a837-4f9e-b8c8-17fb8bfe009c/ACTA_PLE%20005%202019%20EXTR_JUNY%20CONSTITUCIO%2017062019.pdf"
-data: "2019"
+data: "2019-06-17"
 pdf: "https://media.seu-e.cat/acteca/830360009/2019/a105907a-a837-4f9e-b8c8-17fb8bfe009c/ACTA_PLE%20005%202019%20EXTR_JUNY%20CONSTITUCIO%2017062019.pdf"
 pagines: 6
 paraules: 2017

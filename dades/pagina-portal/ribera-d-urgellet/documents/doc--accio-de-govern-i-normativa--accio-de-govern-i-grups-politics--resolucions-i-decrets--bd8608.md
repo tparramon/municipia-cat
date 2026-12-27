@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 88/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+88+ADJUDICACI%C3%93+01072022.pdf/867c51a4-fdb3-4d70-80d4-d9624baed345"
-data: "2022"
+data: "2022-07-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+88+ADJUDICACI%C3%93+01072022.pdf/867c51a4-fdb3-4d70-80d4-d9624baed345"
 pagines: 1
 paraules: 320

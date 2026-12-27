@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08193"
 titol: "Enllaç acta"
 url: "https://www.seu-e.cat/documents/3453157/14569821/17_ACTA_SO_03-10-2022/dca72bd3-5e49-4ffc-911b-d55fa4ca3280"
-data: "2022"
+data: "2022-10-03"
 pdf: "https://www.seu-e.cat/documents/3453157/14569821/17_ACTA_SO_03-10-2022/dca72bd3-5e49-4ffc-911b-d55fa4ca3280"
 pagines: 5
 paraules: 1998

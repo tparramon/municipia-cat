@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43109"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310930008/2023/e8fc021f-988a-4121-91d9-fd63053e5709/10.%20Ple%2024-07-23.pdf"
-data: "2024-07-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/4310930008/2023/e8fc021f-988a-4121-91d9-fd63053e5709/10.%20Ple%2024-07-23.pdf"
 pagines: 20
 paraules: 7790

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2019/498cb784-e60a-42fc-9707-135196c6ed7a/9-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2019-12-2019.pdf"
-data: "2019"
+data: "2019-12-19"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2019/498cb784-e60a-42fc-9707-135196c6ed7a/9-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2019-12-2019.pdf"
 pagines: 24
 paraules: 7911

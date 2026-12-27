@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple ordinari 5 d'octubre de 2020"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2020/ACTA_PLE_20204_PLE_ORDINARI_05102020.pdf"
-data: "2020"
+data: "2020-10-05"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2020/ACTA_PLE_20204_PLE_ORDINARI_05102020.pdf"
 pagines: 20
 paraules: 467

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2023/5268cf0e-4adb-4aa9-a845-9b9ffc2f9c37/ACTA%20PLE%2001_2023%20SESSIO%20ORDINARIA%2010032023.pdf"
-data: "2023"
+data: "2023-03-10"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2023/5268cf0e-4adb-4aa9-a845-9b9ffc2f9c37/ACTA%20PLE%2001_2023%20SESSIO%20ORDINARIA%2010032023.pdf"
 pagines: 94
 paraules: 47677

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2022/aca7ab86-5a2a-4f95-9c52-e67a713f8071/2022-10-06_Acta%20de%20la%20Junta%20de%20Goven%20Local_34-2022.pdf"
-data: "2022"
+data: "2022-10-06"
 pdf: "https://media.seu-e.cat/acteca/828300000/2022/aca7ab86-5a2a-4f95-9c52-e67a713f8071/2022-10-06_Acta%20de%20la%20Junta%20de%20Goven%20Local_34-2022.pdf"
 pagines: 22
 paraules: 9849

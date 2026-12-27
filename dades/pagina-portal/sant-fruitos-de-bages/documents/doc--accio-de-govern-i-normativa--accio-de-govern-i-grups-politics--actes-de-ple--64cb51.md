@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2015/52c8c2ca-ae50-4821-bc6e-2d75022fcf65/20151211%20%20ACTA%20def%20PE%2025-11-15%20x%20adm-signat.pdf"
-data: "2025-11-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/821350006/2015/52c8c2ca-ae50-4821-bc6e-2d75022fcf65/20151211%20%20ACTA%20def%20PE%2025-11-15%20x%20adm-signat.pdf"
 pagines: 20
 paraules: 5092

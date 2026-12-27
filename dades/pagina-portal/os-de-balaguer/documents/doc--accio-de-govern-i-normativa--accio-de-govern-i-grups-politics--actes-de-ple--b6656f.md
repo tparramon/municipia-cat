@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2017/fba20931-3c7e-4038-bdd3-2323c44738e1/ACTA%20PLE16%205-06-2017%20ordinari.pdf"
-data: "2017"
+data: "2017-06-05"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2017/fba20931-3c7e-4038-bdd3-2323c44738e1/ACTA%20PLE16%205-06-2017%20ordinari.pdf"
 pagines: 9
 paraules: 5481

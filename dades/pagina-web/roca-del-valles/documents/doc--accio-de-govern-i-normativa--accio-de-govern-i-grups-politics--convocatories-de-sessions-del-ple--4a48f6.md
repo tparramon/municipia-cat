@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08181"
 titol: "Edicte aprovació convocatòria premi 2025"
 url: "http://www.laroca.cat/media/repository//documents_oficials/Premi_Roma_Planas/2025-05-21_Edicte_publicacio_convocatoria_premi_2025.pdf"
-data: "2025"
+data: "2025-05-21"
 pdf: "http://www.laroca.cat/media/repository//documents_oficials/Premi_Roma_Planas/2025-05-21_Edicte_publicacio_convocatoria_premi_2025.pdf"
 pagines: 1
 paraules: 413

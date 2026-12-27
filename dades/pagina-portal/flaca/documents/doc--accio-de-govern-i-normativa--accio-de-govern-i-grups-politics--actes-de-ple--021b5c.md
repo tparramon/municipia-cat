@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2020/85e88b8c-9833-48b8-bde7-b6b0a32a043c/04%20PLE%20EXTRAORDINARI%20%2022-06-2020.pdf"
-data: "2020"
+data: "2020-06-22"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2020/85e88b8c-9833-48b8-bde7-b6b0a32a043c/04%20PLE%20EXTRAORDINARI%20%2022-06-2020.pdf"
 pagines: 7
 paraules: 3060

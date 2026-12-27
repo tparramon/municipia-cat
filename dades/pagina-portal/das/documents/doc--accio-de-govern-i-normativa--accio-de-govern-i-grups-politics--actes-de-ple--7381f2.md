@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2022/dac8a655-06ac-4271-82b7-856e6e7b0d16/Acta%20num.3%20Ple%20extraordinari%2028-4-2022.pdf"
-data: "2022"
+data: "2022-04-28"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2022/dac8a655-06ac-4271-82b7-856e6e7b0d16/Acta%20num.3%20Ple%20extraordinari%2028-4-2022.pdf"
 pagines: 7
 paraules: 2609

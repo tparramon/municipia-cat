@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25094"
 titol: "DOGC NÚM. 5441-12.8.2009"
 url: "https://www.foradada.cat/ajuntament/informacio-urbanistica/normes-subsidiaries-de-planejament/dogc-num-5441-12-8-2009.pdf/@@download/file"
-data: "2009"
+data: "2009-08-12"
 pdf: "https://www.foradada.cat/ajuntament/informacio-urbanistica/normes-subsidiaries-de-planejament/dogc-num-5441-12-8-2009.pdf/@@download/file"
 pagines: 2
 paraules: 529

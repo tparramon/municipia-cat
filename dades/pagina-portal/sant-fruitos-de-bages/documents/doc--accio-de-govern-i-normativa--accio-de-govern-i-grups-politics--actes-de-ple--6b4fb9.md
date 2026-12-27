@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2011/3cea046e-ff8f-44e5-9bbe-715fd7bc6b2f/1213.03.015%20Ple%20ordinari%2014-12-11%20TRANSCRIPCI%d3.pdf"
-data: "2014-12-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/821350006/2011/3cea046e-ff8f-44e5-9bbe-715fd7bc6b2f/1213.03.015%20Ple%20ordinari%2014-12-11%20TRANSCRIPCI%d3.pdf"
 pagines: 49
 paraules: 24629

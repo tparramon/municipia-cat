@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511160009/2017/4f71766f-7e90-482c-b675-9538dde27acf/ACTA%209%2019-10-17.pdf"
-data: "2019-10-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/2511160009/2017/4f71766f-7e90-482c-b675-9538dde27acf/ACTA%209%2019-10-17.pdf"
 pagines: 6
 paraules: 2296
@@ -197,7 +197,8 @@ A proposta de l’alcalde i per unanimitat dels membres presents, s’ **ACORDA*
 
 Es procedeix a donar lectura dels Decrets aprovats: 
 
-|**DECRET**<br>|**DESCRIPCIÓ   DECRET**<br>**DATA**|
+|**DECRET**<br>|**DESCRIPCIÓ 
+  DECRET**<br>**DATA**|
 |---|---|
 |81 2017|<sup>PAGAMENT FACTURA ACLARIDA MUNTANYETA (GFS ANNEX</sup><br>4) / HASSAN<br>06/10/17|
 |82 2017<br>|<sup>PAGAMENT FACTURA MANTENIMENT DE VIALS (GFS ANNEX</sup><br>5) / CAOPSA, S.L.<br>11/10/17<br>|

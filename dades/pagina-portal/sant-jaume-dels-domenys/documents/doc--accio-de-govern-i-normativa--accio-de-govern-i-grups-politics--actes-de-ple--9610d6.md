@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2024/dcd88d56-acda-4d29-a72a-c86c8eb85554/ACTA%20PLE%20OR.%2020-06-2024.pdf"
-data: "2024"
+data: "2024-06-20"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2024/dcd88d56-acda-4d29-a72a-c86c8eb85554/ACTA%20PLE%20OR.%2020-06-2024.pdf"
 pagines: 25
 paraules: 15369

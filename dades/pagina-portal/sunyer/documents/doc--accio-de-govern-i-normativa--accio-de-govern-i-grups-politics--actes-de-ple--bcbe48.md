@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2023/167d1742-106b-4e3c-859a-f2146fde033f/Ple%20ord.%2016-05-23%20signat.pdf"
-data: "2016-05-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2023/167d1742-106b-4e3c-859a-f2146fde033f/Ple%20ord.%2016-05-23%20signat.pdf"
 pagines: 5
 paraules: 1932

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2019/8ddb6cce-cb53-447e-930a-2579a0fd818c/ACTA%20PLE%20EXT.%2004-12-2019.pdf"
-data: "2019"
+data: "2019-12-04"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2019/8ddb6cce-cb53-447e-930a-2579a0fd818c/ACTA%20PLE%20EXT.%2004-12-2019.pdf"
 pagines: 24
 paraules: 8734

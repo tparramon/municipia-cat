@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08286"
 titol: "2024. Dictamen de la Comissió especial de Comptes de La Torre de Claramunt"
 url: "https://www.latorredeclaramunt.cat/media/repository/documents_oficials/economics/ACTA_DICTAMEN_DE_LA_SESSIO_CELEBRADA_PER_LA_COMISSIO_ESPECIAL_DE_COMPTES_2025_11072024_12062025.PDF"
-data: "2024"
+data: "2024-07-11"
 pdf: "https://www.latorredeclaramunt.cat/media/repository/documents_oficials/economics/ACTA_DICTAMEN_DE_LA_SESSIO_CELEBRADA_PER_LA_COMISSIO_ESPECIAL_DE_COMPTES_2025_11072024_12062025.PDF"
 pagines: 2
 paraules: 515

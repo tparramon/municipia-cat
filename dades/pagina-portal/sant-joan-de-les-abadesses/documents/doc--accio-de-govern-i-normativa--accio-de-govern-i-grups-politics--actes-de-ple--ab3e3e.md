@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2016/08540efc-226d-49e3-a9b8-15e9a890818c/ACTA%20PLE%20DE%2025-11-2016.pdf"
-data: "2016"
+data: "2016-11-25"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2016/08540efc-226d-49e3-a9b8-15e9a890818c/ACTA%20PLE%20DE%2025-11-2016.pdf"
 pagines: 23
 paraules: 10026

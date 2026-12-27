@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "Acta Ple Extraordinari de 27 de febrer de 2026"
 url: "https://www.sentiu.cat/ajuntament/actes-de-plens/2-acta-ple-extraordinari-27022026.pdf/view"
-data: "2026"
+data: "2026-02-27"
 pdf: "https://www.sentiu.cat/ajuntament/actes-de-plens/2-acta-ple-extraordinari-27022026.pdf/view"
 pagines: 7
 paraules: 872

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 84/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+84+LLIC+OBRES+CAL+MASOLES+13072026.pdf/a43a71b4-83fa-4484-9949-80073f28b0af"
-data: "2026"
+data: "2026-07-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+84+LLIC+OBRES+CAL+MASOLES+13072026.pdf/a43a71b4-83fa-4484-9949-80073f28b0af"
 pagines: 5
 paraules: 1454

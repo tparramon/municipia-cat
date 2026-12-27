@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507720002/2024/30cb22e3-c236-444f-9d86-57535e097fc7/ACTA25012024.pdf"
-data: "2024"
+data: "2024-01-25"
 pdf: "https://media.seu-e.cat/acteca/2507720002/2024/30cb22e3-c236-444f-9d86-57535e097fc7/ACTA25012024.pdf"
 pagines: 27
 paraules: 11119

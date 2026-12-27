@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "17163"
 titol: "Edicte d'aprovació de les Bases Generals"
 url: "https://seu-e.cat/documents/1430575/4003938/4-2-Edicte+x+BOP%2BeTAULER+Bases+grals+estabilitzacio+2019-2020_16122019.pdf/674c495b-4bfd-485f-88b0-58dc130f08a5"
-data: "2019"
+data: "2019-12-16"
 pdf: "https://seu-e.cat/documents/1430575/4003938/4-2-Edicte+x+BOP%2BeTAULER+Bases+grals+estabilitzacio+2019-2020_16122019.pdf/674c495b-4bfd-485f-88b0-58dc130f08a5"
 pagines: 12
 paraules: 405

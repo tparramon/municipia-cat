@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Anunci"
 url: "https://www.jorba.cat/media/repository/anuncis/2025/ANUNCI_USOS_PROVISIONALS_CAL_ROSSINYOL_02042025.PDF"
-data: "2025"
+data: "2025-04-02"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2025/ANUNCI_USOS_PROVISIONALS_CAL_ROSSINYOL_02042025.PDF"
 pagines: 1
 paraules: 337

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2018/93168e66-f3ab-48b1-9534-e0f20d284ff1/4%20Acta%2003-09-18.pdf"
-data: "2003-09-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2018/93168e66-f3ab-48b1-9534-e0f20d284ff1/4%20Acta%2003-09-18.pdf"
 pagines: 2
 paraules: 685

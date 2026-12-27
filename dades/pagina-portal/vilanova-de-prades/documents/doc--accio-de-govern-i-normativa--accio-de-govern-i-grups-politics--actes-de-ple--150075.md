@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43168"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316870005/2017/bf12823b-970d-42d7-8107-3b20269927a2/5-2017%20Acta%2024%20de%20novembre.docx"
-data: "2017"
+data: "2017-05-02"
 pdf: "https://media.seu-e.cat/acteca/4316870005/2017/bf12823b-970d-42d7-8107-3b20269927a2/5-2017%20Acta%2024%20de%20novembre.docx"
 pagines: 1
 paraules: 447

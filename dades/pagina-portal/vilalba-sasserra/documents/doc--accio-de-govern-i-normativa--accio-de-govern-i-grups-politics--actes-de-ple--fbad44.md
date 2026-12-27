@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2012/5fc0d5bd-8336-4c90-9b7d-77356f090eff/Acta%20ordin%e0ria%2016-10-2012.pdf"
-data: "2012"
+data: "2012-10-16"
 pdf: "https://media.seu-e.cat/acteca/830670005/2012/5fc0d5bd-8336-4c90-9b7d-77356f090eff/Acta%20ordin%e0ria%2016-10-2012.pdf"
 pagines: 13
 paraules: 6018

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2017/cafa306d-c466-463c-a8b2-b4c16583abd7/ACTA%20A110%20PLE%20EXTR%2027-10-17%20ratificada.pdf"
-data: "2027-10-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2017/cafa306d-c466-463c-a8b2-b4c16583abd7/ACTA%20A110%20PLE%20EXTR%2027-10-17%20ratificada.pdf"
 pagines: 6
 paraules: 2585

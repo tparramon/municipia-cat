@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2025/3526047a-2bd5-4a5c-a30b-8754ac347c10/20250305_Acta_Acta%20ple_ACTA%20PLE%202025-0001%20[Acta%20sessi%f3%20extraordin%e0ria%20Ple%2031-1-2025].pdf"
-data: "2025"
+data: "2025-01-31"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2025/3526047a-2bd5-4a5c-a30b-8754ac347c10/20250305_Acta_Acta%20ple_ACTA%20PLE%202025-0001%20[Acta%20sessi%f3%20extraordin%e0ria%20Ple%2031-1-2025].pdf"
 pagines: 5
 paraules: 1169

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2012/c448427e-fb90-4f1f-b709-68174904d2d1/Ple%2031-05-2012.docx"
-data: "2012"
+data: "2012-05-31"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2012/c448427e-fb90-4f1f-b709-68174904d2d1/Ple%2031-05-2012.docx"
 pagines: 1
 paraules: 4105

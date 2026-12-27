@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2024/2b8142be-906b-42b4-8b02-8e50472f390f/20241120%20tramesa%20ACTA%2012%202024%20PLE%2010-10-24.pdf"
-data: "2010-10-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/821350006/2024/2b8142be-906b-42b4-8b02-8e50472f390f/20241120%20tramesa%20ACTA%2012%202024%20PLE%2010-10-24.pdf"
 pagines: 1
 paraules: 64

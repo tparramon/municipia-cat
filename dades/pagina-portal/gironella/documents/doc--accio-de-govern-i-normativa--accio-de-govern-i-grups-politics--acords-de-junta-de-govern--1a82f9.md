@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08092"
 titol: "Acta Junta de Govern Local 2026-0037"
 url: "https://seu-e.cat/documents/2875785/5056184/ACTA_JGL_0037+%5BJGL+2026-11-24%5D.pdf/d8462068-c644-45cb-9bbf-ab2c99846362"
-data: "2026"
+data: "2026-11-24"
 pdf: "https://seu-e.cat/documents/2875785/5056184/ACTA_JGL_0037+%5BJGL+2026-11-24%5D.pdf/d8462068-c644-45cb-9bbf-ab2c99846362"
 pagines: 39
 paraules: 9950

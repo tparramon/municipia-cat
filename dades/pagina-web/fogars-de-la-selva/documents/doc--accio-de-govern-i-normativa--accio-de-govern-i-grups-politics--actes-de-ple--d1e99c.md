@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple dia 23 de març de 2018"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/P-23032018.pdf"
-data: "2018"
+data: "2018-03-23"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/P-23032018.pdf"
 pagines: 27
 paraules: 9402

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2020/1fd9f785-f6ff-467a-b4a6-085ca1b7e58f/20200206_Acta_Acta%20ple_ACTA%20DEL%20PLE%202020-0001%20[ACTA%20PLE%20ORDINARI%2003-02-20].pdf"
-data: "2003-02-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2020/1fd9f785-f6ff-467a-b4a6-085ca1b7e58f/20200206_Acta_Acta%20ple_ACTA%20DEL%20PLE%202020-0001%20[ACTA%20PLE%20ORDINARI%2003-02-20].pdf"
 pagines: 6
 paraules: 2383

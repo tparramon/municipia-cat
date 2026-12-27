@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2026/6daaf400-a3e8-4ae2-8327-6eb91f716a2a/Acta%20Ple%20ordinari%2023-03-2026.pdf"
-data: "2026"
+data: "2026-03-23"
 pdf: "https://media.seu-e.cat/acteca/810690004/2026/6daaf400-a3e8-4ae2-8327-6eb91f716a2a/Acta%20Ple%20ordinari%2023-03-2026.pdf"
 pagines: 44
 paraules: 18299

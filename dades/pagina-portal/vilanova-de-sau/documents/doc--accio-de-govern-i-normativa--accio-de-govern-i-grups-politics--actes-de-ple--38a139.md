@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2018/e1774c29-63ed-450c-9e4a-c0b6fceee80e/ACTA_PLE%20007%202018%20ORD_NOVEMBRE%2026112018.pdf"
-data: "2018"
+data: "2018-11-26"
 pdf: "https://media.seu-e.cat/acteca/830360009/2018/e1774c29-63ed-450c-9e4a-c0b6fceee80e/ACTA_PLE%20007%202018%20ORD_NOVEMBRE%2026112018.pdf"
 pagines: 6
 paraules: 1867

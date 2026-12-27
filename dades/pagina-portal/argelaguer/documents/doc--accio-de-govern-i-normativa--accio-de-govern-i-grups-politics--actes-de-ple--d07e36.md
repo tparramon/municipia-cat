@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2012/5810fefd-33a3-4465-ae6f-1ecb366e7c75/Ple%2023-05-2012.pdf"
-data: "2012"
+data: "2012-05-23"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2012/5810fefd-33a3-4465-ae6f-1ecb366e7c75/Ple%2023-05-2012.pdf"
 pagines: 11
 paraules: 2615

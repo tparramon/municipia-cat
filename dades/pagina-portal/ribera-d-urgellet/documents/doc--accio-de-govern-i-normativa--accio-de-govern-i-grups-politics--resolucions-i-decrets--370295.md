@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 96/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+96+LLIC+OBRES+MONTSERRAT+ESCALES+04062024%5D.pdf/929638df-1ade-484f-a989-b89096d9e301"
-data: "2024"
+data: "2024-06-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+96+LLIC+OBRES+MONTSERRAT+ESCALES+04062024%5D.pdf/929638df-1ade-484f-a989-b89096d9e301"
 pagines: 8
 paraules: 1757

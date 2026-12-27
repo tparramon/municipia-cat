@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2019/a4b924bc-d17a-40db-b105-50bf14c5fa4d/08.%20ACTA%20PLE%20MUNICIPAL%2013122019.pdf"
-data: "2019"
+data: "2019-12-13"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2019/a4b924bc-d17a-40db-b105-50bf14c5fa4d/08.%20ACTA%20PLE%20MUNICIPAL%2013122019.pdf"
 pagines: 16
 paraules: 5716

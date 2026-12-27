@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Convocatòria Ple ordinari 22 de novembre del 2023"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2023/Decret_Convocatoria_Ple_Ordinari_22-11-2023.pdf"
-data: "2023"
+data: "2023-11-22"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2023/Decret_Convocatoria_Ple_Ordinari_22-11-2023.pdf"
 pagines: 3
 paraules: 930

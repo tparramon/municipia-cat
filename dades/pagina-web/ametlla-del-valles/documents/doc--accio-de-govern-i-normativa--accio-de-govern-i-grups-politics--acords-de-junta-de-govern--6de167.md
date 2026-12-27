@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 6 de febrer de 2023"
 url: "https://www.ametlla.cat/media/repository/jgl/2023/FEBRER/ACORDS_APROVATS_A_LA_JGL_DE_DATA_6-2-2023.pdf"
-data: "2023"
+data: "2023-02-06"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2023/FEBRER/ACORDS_APROVATS_A_LA_JGL_DE_DATA_6-2-2023.pdf"
 pagines: 2
 paraules: 545

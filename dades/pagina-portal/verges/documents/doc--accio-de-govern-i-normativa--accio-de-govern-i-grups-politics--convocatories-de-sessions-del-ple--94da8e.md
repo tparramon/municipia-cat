@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17211"
 titol: "Convocatòria de Ple de 30 de març de 2017"
 url: "http://www.seu-e.cat/documents/2279800/6957767/Convocat%C3%B2ria+PO+30032017.pdf/17fc6ccf-dd5b-4e00-bc74-4c7724ad94a9"
-data: "2017"
+data: "2017-03-30"
 pdf: "http://www.seu-e.cat/documents/2279800/6957767/Convocat%C3%B2ria+PO+30032017.pdf/17fc6ccf-dd5b-4e00-bc74-4c7724ad94a9"
 pagines: 1
 paraules: 216

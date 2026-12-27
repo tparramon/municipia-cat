@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 43/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+43+LLIC+OBRES+EDUARD+CERQUEDA+27042022.pdf/e37134e2-f949-4793-89d5-5f0ed9a7a9c3"
-data: "2022"
+data: "2022-04-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+43+LLIC+OBRES+EDUARD+CERQUEDA+27042022.pdf/e37134e2-f949-4793-89d5-5f0ed9a7a9c3"
 pagines: 2
 paraules: 558

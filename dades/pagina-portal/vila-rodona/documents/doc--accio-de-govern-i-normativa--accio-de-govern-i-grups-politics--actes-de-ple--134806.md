@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2019/efee77af-a659-422f-a656-9322ffa5b78a/20191106_ACTA%20DEL%20PLE%202019-0011%20[ACTA%2021-10-19].pdf"
-data: "2021-10-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2019/efee77af-a659-422f-a656-9322ffa5b78a/20191106_ACTA%20DEL%20PLE%202019-0011%20[ACTA%2021-10-19].pdf"
 pagines: 9
 paraules: 3167

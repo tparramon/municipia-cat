@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2023/5e75d300-9c0e-4e4b-bc85-51dd7bbeedf0/Acta%20Ple%20ordinari%2023-01-2023.pdf"
-data: "2023"
+data: "2023-01-23"
 pdf: "https://media.seu-e.cat/acteca/822860009/2023/5e75d300-9c0e-4e4b-bc85-51dd7bbeedf0/Acta%20Ple%20ordinari%2023-01-2023.pdf"
 pagines: 18
 paraules: 8573

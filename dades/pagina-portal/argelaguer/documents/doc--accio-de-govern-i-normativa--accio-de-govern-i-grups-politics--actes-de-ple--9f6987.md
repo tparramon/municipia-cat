@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2024/e110e762-ff41-4155-95db-ab83ff6dd480/ACTA%20PLE%20APROVADA%2029052024.pdf"
-data: "2024"
+data: "2024-05-29"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2024/e110e762-ff41-4155-95db-ab83ff6dd480/ACTA%20PLE%20APROVADA%2029052024.pdf"
 pagines: 11
 paraules: 3361

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2025/b977647f-3ec4-468e-bebe-9ccdc37a4216/11%20-%20Acta%20n%BA%2011%20-%20Ple%2030-10-2025.pdf"
-data: "2025"
+data: "2025-10-30"
 pdf: "https://media.seu-e.cat/acteca/804620002/2025/b977647f-3ec4-468e-bebe-9ccdc37a4216/11%20-%20Acta%20n%BA%2011%20-%20Ple%2030-10-2025.pdf"
 pagines: 256
 paraules: 97924

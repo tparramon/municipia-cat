@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 04. ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 28 D´ABRIL DE 2021"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/0A4.-Sessio-2021-04-28-Ordinaria-de-Ple-Municipal-del-28-dabril-de-20210A.pdf"
-data: "2021"
+data: "2021-04-28"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/0A4.-Sessio-2021-04-28-Ordinaria-de-Ple-Municipal-del-28-dabril-de-20210A.pdf"
 pagines: 17
 paraules: 6772

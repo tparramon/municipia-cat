@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple dia 21 de setembre de 2018"
 url: "https://www.fogarsdelaselva.cat/media/repository/import/documents/documents/21092018.pdf"
-data: "2018"
+data: "2018-09-21"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/import/documents/documents/21092018.pdf"
 pagines: 20
 paraules: 5741

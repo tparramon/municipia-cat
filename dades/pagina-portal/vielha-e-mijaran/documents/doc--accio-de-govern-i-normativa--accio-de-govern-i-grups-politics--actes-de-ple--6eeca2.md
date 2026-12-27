@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25243"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524300000/2020/d108b5eb-f032-4ec8-9e68-f4efe4cd01e8/CTA%20DEL%20PLE%202020-0004%20de%2030-9-2020.pdf"
-data: "2020"
+data: "2020-09-30"
 pdf: "https://media.seu-e.cat/acteca/2524300000/2020/d108b5eb-f032-4ec8-9e68-f4efe4cd01e8/CTA%20DEL%20PLE%202020-0004%20de%2030-9-2020.pdf"
 pagines: 16
 paraules: 6045

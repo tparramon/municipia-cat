@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Acta del Ple del dia 13 de maig de 2024"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/03_2024_13052024/ACTA_PLE_3_2024_EXTRAORDINARI_13052024.pdf"
-data: "2024"
+data: "2024-05-13"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/03_2024_13052024/ACTA_PLE_3_2024_EXTRAORDINARI_13052024.pdf"
 pagines: 3
 paraules: 919

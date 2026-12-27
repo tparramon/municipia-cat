@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43097"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309760009/2016/d0a15395-5ec9-460c-8505-dde0f408672b/05.-%20Acta%20Ple%20ord%2003-06-2016.pdf"
-data: "2016"
+data: "2016-06-03"
 pdf: "https://media.seu-e.cat/acteca/4309760009/2016/d0a15395-5ec9-460c-8505-dde0f408672b/05.-%20Acta%20Ple%20ord%2003-06-2016.pdf"
 pagines: 8
 paraules: 1851

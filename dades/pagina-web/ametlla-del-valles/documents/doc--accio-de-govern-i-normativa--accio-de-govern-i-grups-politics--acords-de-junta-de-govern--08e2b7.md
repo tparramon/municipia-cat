@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 29 de juny de 2020"
 url: "https://www.ametlla.cat/media/repository/jgl/2020/juny/JGL_29062020.pdf"
-data: "2020"
+data: "2020-06-29"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2020/juny/JGL_29062020.pdf"
 pagines: 1
 paraules: 312

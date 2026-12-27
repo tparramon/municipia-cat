@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 132/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+132+LLIC+OBRES+JOSEP+ESCALES+09092024.pdf/0b62e89d-6937-4009-baf1-249df9d3ddc7"
-data: "2024"
+data: "2024-09-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+132+LLIC+OBRES+JOSEP+ESCALES+09092024.pdf/0b62e89d-6937-4009-baf1-249df9d3ddc7"
 pagines: 6
 paraules: 1368

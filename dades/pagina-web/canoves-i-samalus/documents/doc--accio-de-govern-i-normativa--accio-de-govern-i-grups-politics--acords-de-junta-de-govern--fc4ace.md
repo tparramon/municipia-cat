@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acta-11_Darrera Sessió legislatura 2015-19. Tancament"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2019/acta_jgl_no11_11-6-2019_tancament.pdf"
-data: "2015"
+data: "2019-06-11"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2019/acta_jgl_no11_11-6-2019_tancament.pdf"
 pagines: 1
 paraules: 200

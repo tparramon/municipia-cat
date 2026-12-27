@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2016/9e0e0c9e-2f38-4328-8705-a1cb43ddff83/9.-%20Acta%20ple%20ordinari%2010-11-2016-1.pdf"
-data: "2016"
+data: "2016-11-10"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2016/9e0e0c9e-2f38-4328-8705-a1cb43ddff83/9.-%20Acta%20ple%20ordinari%2010-11-2016-1.pdf"
 pagines: 9
 paraules: 2646

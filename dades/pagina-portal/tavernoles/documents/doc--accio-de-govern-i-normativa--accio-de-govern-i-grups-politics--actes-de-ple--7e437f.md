@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2020/e569c806-d3e8-49fb-a45b-971baee5c0a1/ACTA%20SESSIO%20EXTRAORDINARIA%2003072020.pdf"
-data: "2020"
+data: "2020-07-03"
 pdf: "https://media.seu-e.cat/acteca/827500000/2020/e569c806-d3e8-49fb-a45b-971baee5c0a1/ACTA%20SESSIO%20EXTRAORDINARIA%2003072020.pdf"
 pagines: 18
 paraules: 1116

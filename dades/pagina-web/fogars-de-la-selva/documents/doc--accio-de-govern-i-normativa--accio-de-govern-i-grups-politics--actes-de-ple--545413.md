@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Convocatòria Ple dia 21 de desembre de 2023"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2023/ORDRE_DEL_DIA_P-21122023.pdf"
-data: "2023"
+data: "2023-12-21"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2023/ORDRE_DEL_DIA_P-21122023.pdf"
 pagines: 1
 paraules: 248

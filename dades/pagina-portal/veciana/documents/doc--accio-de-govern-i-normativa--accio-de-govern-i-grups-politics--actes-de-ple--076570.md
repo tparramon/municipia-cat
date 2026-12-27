@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08297"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829750006/2018/fe82ee7e-8b9a-435f-a9ca-f4c57a1d9840/acta%20ple%20de%2030-10-2018_DEFINITIVA.docx"
-data: "2018"
+data: "2018-10-30"
 pdf: "https://media.seu-e.cat/acteca/829750006/2018/fe82ee7e-8b9a-435f-a9ca-f4c57a1d9840/acta%20ple%20de%2030-10-2018_DEFINITIVA.docx"
 pagines: 1
 paraules: 3431

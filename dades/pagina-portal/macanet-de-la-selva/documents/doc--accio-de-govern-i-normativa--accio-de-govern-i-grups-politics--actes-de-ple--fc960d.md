@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710300000/2021/255ce440-709a-4fb4-b31f-a971400e2d30/ACTA_PLE_EXTRAORDINARI_14_30122021.pdf"
-data: "2021"
+data: "2021-12-30"
 pdf: "https://media.seu-e.cat/acteca/1710300000/2021/255ce440-709a-4fb4-b31f-a971400e2d30/ACTA_PLE_EXTRAORDINARI_14_30122021.pdf"
 pagines: 8
 paraules: 2953

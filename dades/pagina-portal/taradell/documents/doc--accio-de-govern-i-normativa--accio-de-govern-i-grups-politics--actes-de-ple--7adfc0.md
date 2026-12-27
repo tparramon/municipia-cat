@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2011/8bb53690-f754-4246-994a-11e5a036850f/Ple%2002%202011-02-17,%20febrer.doc"
-data: "2011"
+data: "2011-02-17"
 pdf: "https://media.seu-e.cat/acteca/827850006/2011/8bb53690-f754-4246-994a-11e5a036850f/Ple%2002%202011-02-17,%20febrer.doc"
 pagines: 1
 paraules: 20090

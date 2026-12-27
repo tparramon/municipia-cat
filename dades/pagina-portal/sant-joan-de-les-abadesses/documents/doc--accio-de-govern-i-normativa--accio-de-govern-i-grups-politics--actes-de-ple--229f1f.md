@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2017/be13db7c-d5c3-4df9-b63e-014632c44ded/ACTA%20PLE%20EXTRAORDINARI%20I%20URGENT%20DE%2017072017.docx"
-data: "2017"
+data: "2017-07-17"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2017/be13db7c-d5c3-4df9-b63e-014632c44ded/ACTA%20PLE%20EXTRAORDINARI%20I%20URGENT%20DE%2017072017.docx"
 pagines: 1
 paraules: 851

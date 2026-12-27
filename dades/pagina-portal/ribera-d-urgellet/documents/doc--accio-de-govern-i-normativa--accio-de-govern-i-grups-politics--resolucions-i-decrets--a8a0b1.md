@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 111/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+111+ADJUDICACI%C3%93+SERVAT+02092021.pdf/eb90924b-77e3-47ab-930f-d6424aa06458"
-data: "2021"
+data: "2021-09-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+111+ADJUDICACI%C3%93+SERVAT+02092021.pdf/eb90924b-77e3-47ab-930f-d6424aa06458"
 pagines: 1
 paraules: 315

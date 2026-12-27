@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711220002/2021/701c3377-a8b9-4856-acd8-f32d960b5372/ACTA%20PLE%202-2021%2018032021.pdf"
-data: "2021"
+data: "2021-03-18"
 pdf: "https://media.seu-e.cat/acteca/1711220002/2021/701c3377-a8b9-4856-acd8-f32d960b5372/ACTA%20PLE%202-2021%2018032021.pdf"
 pagines: 16
 paraules: 8171

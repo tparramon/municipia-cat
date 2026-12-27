@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 114/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+114+LLIC+OBRES+PONSA+ARFA+13092021.pdf/8b5be393-51ae-4f03-a1e0-e3fc4e54c428"
-data: "2021"
+data: "2021-09-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+114+LLIC+OBRES+PONSA+ARFA+13092021.pdf/8b5be393-51ae-4f03-a1e0-e3fc4e54c428"
 pagines: 2
 paraules: 585

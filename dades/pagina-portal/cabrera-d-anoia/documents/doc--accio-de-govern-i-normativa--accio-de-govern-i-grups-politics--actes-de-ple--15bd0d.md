@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802880001/2026/908ee0f2-4e66-4b6b-8250-df3b6195705c/05%20-%2002.11.26%20Acta%20ple%20extraordinari%2002-11-2026_.pdf"
-data: "2026"
+data: "2026-11-02"
 pdf: "https://media.seu-e.cat/acteca/802880001/2026/908ee0f2-4e66-4b6b-8250-df3b6195705c/05%20-%2002.11.26%20Acta%20ple%20extraordinari%2002-11-2026_.pdf"
 pagines: 6
 paraules: 2438

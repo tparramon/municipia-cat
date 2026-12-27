@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2024/0ba612c7-b09e-418e-8feb-d2a12f08617b/2024-03-07__Acta%20de%20la%20Junta%20de%20Goven%20Local_8-2024.pdf"
-data: "2024"
+data: "2024-03-07"
 pdf: "https://media.seu-e.cat/acteca/828300000/2024/0ba612c7-b09e-418e-8feb-d2a12f08617b/2024-03-07__Acta%20de%20la%20Junta%20de%20Goven%20Local_8-2024.pdf"
 pagines: 8
 paraules: 3170

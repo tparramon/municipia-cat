@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta Ple Extraordinari dia 16 d'abril de 2024"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2024/PE-16042024.pdf"
-data: "2024"
+data: "2024-04-16"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2024/PE-16042024.pdf"
 pagines: 16
 paraules: 4461

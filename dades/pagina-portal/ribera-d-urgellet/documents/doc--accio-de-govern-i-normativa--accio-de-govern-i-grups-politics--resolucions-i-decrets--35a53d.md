@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 66/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+66+ASSABENTAT+ADELA+TRAVE+28052026.pdf/3effe81e-b649-496f-8f95-c576b6700e3b"
-data: "2026"
+data: "2026-05-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+66+ASSABENTAT+ADELA+TRAVE+28052026.pdf/3effe81e-b649-496f-8f95-c576b6700e3b"
 pagines: 4
 paraules: 1251

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2011/75f52a67-25f6-4073-a381-f6a8ba87854c/PLE%2004072011%20ORGANITZACIO.pdf"
-data: "2011"
+data: "2011-07-04"
 pdf: "https://media.seu-e.cat/acteca/823970005/2011/75f52a67-25f6-4073-a381-f6a8ba87854c/PLE%2004072011%20ORGANITZACIO.pdf"
 pagines: 11
 paraules: 3838

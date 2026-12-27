@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2019/5e02fa73-2f70-4d3c-9559-3a7583dea077/Acta%201%20ordinaria%20de%2027-02-2019.pdf"
-data: "2019"
+data: "2019-02-27"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2019/5e02fa73-2f70-4d3c-9559-3a7583dea077/Acta%201%20ordinaria%20de%2027-02-2019.pdf"
 pagines: 5
 paraules: 1433

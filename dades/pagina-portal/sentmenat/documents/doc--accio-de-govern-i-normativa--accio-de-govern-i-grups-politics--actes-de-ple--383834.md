@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2024/205bf556-dad1-491c-9cec-dc2bcc0c2332/20240603_ACTA%20DEL%20PLE%202024-0004%20[ACTA%20PLE%2017-04-24%20EXTRAORDINARI].pdf"
-data: "2017-04-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/826710007/2024/205bf556-dad1-491c-9cec-dc2bcc0c2332/20240603_ACTA%20DEL%20PLE%202024-0004%20[ACTA%20PLE%2017-04-24%20EXTRAORDINARI].pdf"
 pagines: 2
 paraules: 320

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2020/195c7e12-b891-400c-8801-6d954680b07e/Acta%20Ple%20ordinari%2027-07-2020.pdf"
-data: "2020"
+data: "2020-07-27"
 pdf: "https://media.seu-e.cat/acteca/810690004/2020/195c7e12-b891-400c-8801-6d954680b07e/Acta%20Ple%20ordinari%2027-07-2020.pdf"
 pagines: 41
 paraules: 16011

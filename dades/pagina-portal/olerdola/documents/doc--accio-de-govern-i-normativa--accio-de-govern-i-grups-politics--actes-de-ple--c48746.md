@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2019/6a07788b-c4ca-4d99-9793-c1eaed7fe926/ACTA%20PLE%20ORD%2021102019.pdf"
-data: "2019"
+data: "2019-10-21"
 pdf: "https://media.seu-e.cat/acteca/814580001/2019/6a07788b-c4ca-4d99-9793-c1eaed7fe926/ACTA%20PLE%20ORD%2021102019.pdf"
 pagines: 44
 paraules: 2948

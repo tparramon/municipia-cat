@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809610007/2024/deb1ec6c-f5bc-4c81-95e2-3835d26cfd90/Acta%20Ple%2023-07-2024.pdf"
-data: "2024"
+data: "2024-07-23"
 pdf: "https://media.seu-e.cat/acteca/809610007/2024/deb1ec6c-f5bc-4c81-95e2-3835d26cfd90/Acta%20Ple%2023-07-2024.pdf"
 pagines: 31
 paraules: 14610

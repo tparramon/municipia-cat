@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2026/e9395403-5eb5-4ad8-9eed-f7711aea37c1/ACTA%20ANONI%20JGL%20ORD%2005102026.pdf"
-data: "2026"
+data: "2026-10-05"
 pdf: "https://media.seu-e.cat/acteca/814580001/2026/e9395403-5eb5-4ad8-9eed-f7711aea37c1/ACTA%20ANONI%20JGL%20ORD%2005102026.pdf"
 pagines: 52
 paraules: 21207

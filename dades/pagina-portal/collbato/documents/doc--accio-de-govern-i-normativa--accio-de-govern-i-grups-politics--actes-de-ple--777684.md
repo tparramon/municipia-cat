@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2021/35fff81f-2cbe-436f-8c92-24046b84a509/2021-03-15_%20ACTA_PLE_SESSIO%203%20NUMERADA_10032021.pdf"
-data: "2021"
+data: "2021-03-10"
 pdf: "https://media.seu-e.cat/acteca/806920002/2021/35fff81f-2cbe-436f-8c92-24046b84a509/2021-03-15_%20ACTA_PLE_SESSIO%203%20NUMERADA_10032021.pdf"
 pagines: 62
 paraules: 32253

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2024/e83dec4e-f652-4149-90b3-39bb9dcfdf39/2%20ACTA%20SO%2008-04-2024.pdf"
-data: "2024"
+data: "2024-04-08"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2024/e83dec4e-f652-4149-90b3-39bb9dcfdf39/2%20ACTA%20SO%2008-04-2024.pdf"
 pagines: 28
 paraules: 15394

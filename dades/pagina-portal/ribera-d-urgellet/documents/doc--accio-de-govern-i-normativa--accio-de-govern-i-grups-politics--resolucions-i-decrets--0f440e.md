@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 133/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+133+APROVA+BASES+09102026.pdf/32486514-bf66-456e-a858-6deab671d35c"
-data: "2026"
+data: "2026-10-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+133+APROVA+BASES+09102026.pdf/32486514-bf66-456e-a858-6deab671d35c"
 pagines: 2
 paraules: 334

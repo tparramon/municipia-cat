@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2022/09e2ecf0-c8cc-403b-8fbc-b803a3f2ab50/Acta%20ple%20extraordinari%2016-06-2022.pdf"
-data: "2022"
+data: "2022-06-16"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2022/09e2ecf0-c8cc-403b-8fbc-b803a3f2ab50/Acta%20ple%20extraordinari%2016-06-2022.pdf"
 pagines: 12
 paraules: 5069

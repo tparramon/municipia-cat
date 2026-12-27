@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2019/b6f8ec3a-2404-45da-89ef-8b85c63f2191/acte%20JG%2013-12-2019%20Num.%2033.pdf"
-data: "2019"
+data: "2019-12-13"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2019/b6f8ec3a-2404-45da-89ef-8b85c63f2191/acte%20JG%2013-12-2019%20Num.%2033.pdf"
 pagines: 4
 paraules: 1336

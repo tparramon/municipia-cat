@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507720002/2018/4bf36146-832f-4026-90bd-9a1a73c90a71/ACTA%20PLE%2004-05-2018.pdf"
-data: "2018"
+data: "2018-05-04"
 pdf: "https://media.seu-e.cat/acteca/2507720002/2018/4bf36146-832f-4026-90bd-9a1a73c90a71/ACTA%20PLE%2004-05-2018.pdf"
 pagines: 16
 paraules: 4818

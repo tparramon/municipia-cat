@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2020/72d2816d-78a5-4a80-891a-1d7e8b0b2fc5/Acta%20Ple%20ordinari%2030-12-2020.pdf"
-data: "2020"
+data: "2020-12-30"
 pdf: "https://media.seu-e.cat/acteca/820740003/2020/72d2816d-78a5-4a80-891a-1d7e8b0b2fc5/Acta%20Ple%20ordinari%2030-12-2020.pdf"
 pagines: 12
 paraules: 3833

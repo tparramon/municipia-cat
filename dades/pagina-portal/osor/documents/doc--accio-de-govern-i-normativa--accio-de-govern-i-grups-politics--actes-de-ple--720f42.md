@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2019/1a99ea1c-b038-4189-bdad-1857f7fd70c6/Acta%2010-2019%20PO%2030-09-2019.pdf"
-data: "2019"
+data: "2019-09-30"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2019/1a99ea1c-b038-4189-bdad-1857f7fd70c6/Acta%2010-2019%20PO%2030-09-2019.pdf"
 pagines: 8
 paraules: 2615

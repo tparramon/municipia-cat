@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2021/174c0f4e-6d8e-4bee-959a-15d624026396/02%20ACTA%20PLE%2020-01-2021%20EXTRAORDINARIA%20URGENT.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2021/174c0f4e-6d8e-4bee-959a-15d624026396/02%20ACTA%20PLE%2020-01-2021%20EXTRAORDINARIA%20URGENT.pdf"
 pagines: 3
 paraules: 1038

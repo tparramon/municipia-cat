@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2023/427fd8f8-b35f-4d1e-b77f-ae325a2adbc8/ACTA_PLE_2023_5_PLE%20DEL%20DIA%2022%20DE%20MAIG%20DE%202023_25052023.pdf"
-data: "2023"
+data: "2023-05-25"
 pdf: "https://media.seu-e.cat/acteca/800230008/2023/427fd8f8-b35f-4d1e-b77f-ae325a2adbc8/ACTA_PLE_2023_5_PLE%20DEL%20DIA%2022%20DE%20MAIG%20DE%202023_25052023.pdf"
 pagines: 11
 paraules: 3422

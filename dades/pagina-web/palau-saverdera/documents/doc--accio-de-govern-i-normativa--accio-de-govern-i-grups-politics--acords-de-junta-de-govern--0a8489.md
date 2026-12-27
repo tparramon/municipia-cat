@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17120"
 titol: "EXTRACTE JGL 26102020 ok"
 url: "https://www.palau-saverdera.cat/wp-content/uploads/2020/11/EXTRACTE-JGL-26102020_ok.pdf"
-data: "2020"
+data: "2020-10-26"
 pdf: "https://www.palau-saverdera.cat/wp-content/uploads/2020/11/EXTRACTE-JGL-26102020_ok.pdf"
 pagines: 5
 paraules: 254

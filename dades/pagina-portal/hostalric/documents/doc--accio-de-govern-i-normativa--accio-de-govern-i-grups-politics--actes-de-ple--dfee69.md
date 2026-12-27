@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17083"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708340003/2021/851528e5-76de-4c2a-86ba-af50c8591cc0/4.%20ACTA%20PLEO%2024052021.pdf"
-data: "2021"
+data: "2021-05-24"
 pdf: "https://media.seu-e.cat/acteca/1708340003/2021/851528e5-76de-4c2a-86ba-af50c8591cc0/4.%20ACTA%20PLEO%2024052021.pdf"
 pagines: 28
 paraules: 14453

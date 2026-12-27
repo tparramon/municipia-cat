@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2022/01940d46-a667-4dd2-9035-2acb9c2b8c37/Acta%207-7-2022%20anonimitzada.pdf"
-data: "2022"
+data: "2022-07-07"
 pdf: "https://media.seu-e.cat/acteca/801800000/2022/01940d46-a667-4dd2-9035-2acb9c2b8c37/Acta%207-7-2022%20anonimitzada.pdf"
 pagines: 14
 paraules: 5942

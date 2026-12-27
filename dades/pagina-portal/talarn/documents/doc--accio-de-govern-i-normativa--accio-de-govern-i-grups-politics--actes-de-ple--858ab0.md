@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2022/9a0478af-c774-43d2-a9ef-04a56e580933/ACTA%20PLE%2004%2007-06-2022_juny_ordinaria.pdf"
-data: "2022"
+data: "2022-06-07"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2022/9a0478af-c774-43d2-a9ef-04a56e580933/ACTA%20PLE%2004%2007-06-2022_juny_ordinaria.pdf"
 pagines: 22
 paraules: 10355

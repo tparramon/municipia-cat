@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08034"
 titol: "Acta de la Junta de Govern Local del dia 18 de maig 2026"
 url: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2026/5._Acta_JGL_dia_18-05-2026.pdf"
-data: "2026"
+data: "2026-05-18"
 pdf: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2026/5._Acta_JGL_dia_18-05-2026.pdf"
 pagines: 12
 paraules: 5147

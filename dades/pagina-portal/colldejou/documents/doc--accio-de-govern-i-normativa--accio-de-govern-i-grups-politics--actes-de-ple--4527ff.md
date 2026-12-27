@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2015/6c6eed70-6cad-497f-94ba-684cf8fba8a4/Acta%2027-11-2015.pdf"
-data: "2015"
+data: "2015-11-27"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2015/6c6eed70-6cad-497f-94ba-684cf8fba8a4/Acta%2027-11-2015.pdf"
 pagines: 10
 paraules: 4596

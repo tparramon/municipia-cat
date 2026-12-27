@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2020/50c46f72-39dd-4531-a56c-6ca5992dcef2/ACTA%20DE%20SESSI%d3%20DEL%20PLE%2030102020.pdf"
-data: "2020"
+data: "2020-10-30"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2020/50c46f72-39dd-4531-a56c-6ca5992dcef2/ACTA%20DE%20SESSI%d3%20DEL%20PLE%2030102020.pdf"
 pagines: 10
 paraules: 3174

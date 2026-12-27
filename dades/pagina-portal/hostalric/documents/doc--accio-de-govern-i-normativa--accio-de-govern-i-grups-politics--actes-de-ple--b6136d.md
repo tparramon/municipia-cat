@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17083"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708340003/2021/37f08562-b751-421d-bbc5-f6f0b8e31dc5/PLE%20EXT%2020012021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/1708340003/2021/37f08562-b751-421d-bbc5-f6f0b8e31dc5/PLE%20EXT%2020012021.pdf"
 pagines: 3
 paraules: 770

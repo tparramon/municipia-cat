@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08141"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814190004/2016/24ac5810-aa71-49e5-814e-43051d96e927/ACTA%20DEL%20PLE%202016-0008%20[Acta%20Ple%2021-11-16%20ordinari].pdf"
-data: "2021-11-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/814190004/2016/24ac5810-aa71-49e5-814e-43051d96e927/ACTA%20DEL%20PLE%202016-0008%20[Acta%20Ple%2021-11-16%20ordinari].pdf"
 pagines: 37
 paraules: 16361

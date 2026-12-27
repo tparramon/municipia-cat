@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2023/ad7a8cab-cf65-4f2b-8494-714b1bcce7f9/SESSIO%20EXTRAORDINARIA%2002052023.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/827500000/2023/ad7a8cab-cf65-4f2b-8494-714b1bcce7f9/SESSIO%20EXTRAORDINARIA%2002052023.pdf"
 pagines: 16
 paraules: 7742

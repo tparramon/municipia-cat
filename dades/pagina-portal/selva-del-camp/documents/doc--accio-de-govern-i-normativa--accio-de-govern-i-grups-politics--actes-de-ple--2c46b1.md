@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2014/d2f6f8ba-5896-49e5-993d-1af14c90191c/acta%20Ple%202014-11-10.pdf"
-data: "2014"
+data: "2014-11-10"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2014/d2f6f8ba-5896-49e5-993d-1af14c90191c/acta%20Ple%202014-11-10.pdf"
 pagines: 47
 paraules: 17499

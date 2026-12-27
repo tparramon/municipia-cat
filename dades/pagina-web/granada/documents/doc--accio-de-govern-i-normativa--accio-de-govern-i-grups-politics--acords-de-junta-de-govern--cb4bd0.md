@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08094"
 titol: "Acta de la junta"
 url: "https://www.lagranada.cat/media/repository/documents_oficials/juntes_govern/ACTA_JGL_NUM_1_DEL_19-1-2026.pdf"
-data: "2026"
+data: "2026-01-19"
 pdf: "https://www.lagranada.cat/media/repository/documents_oficials/juntes_govern/ACTA_JGL_NUM_1_DEL_19-1-2026.pdf"
 pagines: 43
 paraules: 18836

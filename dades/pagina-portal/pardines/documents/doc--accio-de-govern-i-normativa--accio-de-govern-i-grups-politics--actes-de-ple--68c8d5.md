@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712540003/2017/63d98b07-eb82-488b-831d-5f0d9c36a362/Acta%207%20Ple%2023-11-2017%20Pardines.pdf"
-data: "2017"
+data: "2017-11-23"
 pdf: "https://media.seu-e.cat/acteca/1712540003/2017/63d98b07-eb82-488b-831d-5f0d9c36a362/Acta%207%20Ple%2023-11-2017%20Pardines.pdf"
 pagines: 17
 paraules: 8538

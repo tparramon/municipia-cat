@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2012/38b5acf4-ee37-420c-9c43-6387f5303215/Ple08%2014-05-2012%20extraordinaria.pdf"
-data: "2012"
+data: "2012-05-14"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2012/38b5acf4-ee37-420c-9c43-6387f5303215/Ple08%2014-05-2012%20extraordinaria.pdf"
 pagines: 1
 paraules: 1040

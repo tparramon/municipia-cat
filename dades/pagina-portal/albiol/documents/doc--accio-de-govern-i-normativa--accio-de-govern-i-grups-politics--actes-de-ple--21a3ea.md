@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2024/d06b15fd-75dd-4bd6-9372-a47e91b0c7d1/ACTA%20DE%20PLE%20DE%203-4-2024.pdf"
-data: "2024"
+data: "2024-04-03"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2024/d06b15fd-75dd-4bd6-9372-a47e91b0c7d1/ACTA%20DE%20PLE%20DE%203-4-2024.pdf"
 pagines: 13
 paraules: 5246

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2022/0b2f0fd5-0c8c-4426-a69d-c15f51fc6c3a/ACTA%20PLE%20ORDINARI%2024-2-2022.pdf"
-data: "2022"
+data: "2022-02-24"
 pdf: "https://media.seu-e.cat/acteca/822330008/2022/0b2f0fd5-0c8c-4426-a69d-c15f51fc6c3a/ACTA%20PLE%20ORDINARI%2024-2-2022.pdf"
 pagines: 10
 paraules: 4597

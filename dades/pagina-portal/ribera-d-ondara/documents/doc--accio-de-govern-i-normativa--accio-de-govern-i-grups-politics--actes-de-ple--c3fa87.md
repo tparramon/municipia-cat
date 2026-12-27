@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2019/167f2353-e828-4e79-9dd3-d0ef48905138/ACTA%20PEUX%20NUM.%209-2019%20DE%2015-10-19%20EXTRACTE.pdf"
-data: "2015-10-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2019/167f2353-e828-4e79-9dd3-d0ef48905138/ACTA%20PEUX%20NUM.%209-2019%20DE%2015-10-19%20EXTRACTE.pdf"
 pagines: 1
 paraules: 414

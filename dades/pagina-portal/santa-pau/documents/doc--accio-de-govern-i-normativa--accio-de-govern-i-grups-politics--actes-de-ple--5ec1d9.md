@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2019/de52aac1-a681-473e-a4f7-6fb2bfd2b231/ACTAPLE_23102019_Sig.pdf"
-data: "2019"
+data: "2019-10-23"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2019/de52aac1-a681-473e-a4f7-6fb2bfd2b231/ACTAPLE_23102019_Sig.pdf"
 pagines: 7
 paraules: 2393

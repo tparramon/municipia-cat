@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2014/805aeb29-e301-4dce-af1d-03ae757a3558/6%20-%20ACTA%20PLE%20extraordinari%2005-11-2014.pdf"
-data: "2014"
+data: "2014-11-05"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2014/805aeb29-e301-4dce-af1d-03ae757a3558/6%20-%20ACTA%20PLE%20extraordinari%2005-11-2014.pdf"
 pagines: 25
 paraules: 9947

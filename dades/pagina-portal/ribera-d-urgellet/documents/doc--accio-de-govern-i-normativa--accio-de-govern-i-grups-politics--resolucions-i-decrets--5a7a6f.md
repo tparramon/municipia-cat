@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 103/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+103+CONTRACT+MONITORA+MENJADOR+01092026.pdf/0654575e-6eec-440d-9fcc-a886c4a2ab19"
-data: "2026"
+data: "2026-09-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+103+CONTRACT+MONITORA+MENJADOR+01092026.pdf/0654575e-6eec-440d-9fcc-a886c4a2ab19"
 pagines: 4
 paraules: 1138

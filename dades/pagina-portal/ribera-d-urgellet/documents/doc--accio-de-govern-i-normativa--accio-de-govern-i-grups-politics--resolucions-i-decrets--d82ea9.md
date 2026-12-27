@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 134/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+134+LLIC+OBRES+AEAU+10102022.pdf/35d283cd-acd2-45d5-b9c3-29b43203ef14"
-data: "2022"
+data: "2022-10-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+134+LLIC+OBRES+AEAU+10102022.pdf/35d283cd-acd2-45d5-b9c3-29b43203ef14"
 pagines: 2
 paraules: 581

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2020/356877e6-ca2e-4b30-bf62-bea5069f32b5/Acta%20Ple%20ordinari%202020-12-22.pdf"
-data: "2020"
+data: "2020-12-22"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2020/356877e6-ca2e-4b30-bf62-bea5069f32b5/Acta%20Ple%20ordinari%202020-12-22.pdf"
 pagines: 58
 paraules: 22417

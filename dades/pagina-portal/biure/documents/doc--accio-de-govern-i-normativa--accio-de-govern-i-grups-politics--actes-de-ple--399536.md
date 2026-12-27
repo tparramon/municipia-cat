@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17234"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723480001/2023/dbf37402-89f7-4794-9a23-f0e7f771ecab/acta%20ple%20ordinari%2030112023.pdf"
-data: "2023"
+data: "2023-11-30"
 pdf: "https://media.seu-e.cat/acteca/1723480001/2023/dbf37402-89f7-4794-9a23-f0e7f771ecab/acta%20ple%20ordinari%2030112023.pdf"
 pagines: 64
 paraules: 23974

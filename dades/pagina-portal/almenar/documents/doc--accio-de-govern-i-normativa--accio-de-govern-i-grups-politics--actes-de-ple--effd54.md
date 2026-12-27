@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502150006/2020/749c22d9-dfd3-469b-9964-d2c199c74ce3/PLE%2030-12-2020.pdf"
-data: "2020"
+data: "2020-12-30"
 pdf: "https://media.seu-e.cat/acteca/2502150006/2020/749c22d9-dfd3-469b-9964-d2c199c74ce3/PLE%2030-12-2020.pdf"
 pagines: 14
 paraules: 4616

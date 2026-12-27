@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 67/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+67+CONTRACTACIO+26052023.pdf/31244fba-a076-4b73-b687-56da47f19a8b"
-data: "2023"
+data: "2023-05-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+67+CONTRACTACIO+26052023.pdf/31244fba-a076-4b73-b687-56da47f19a8b"
 pagines: 2
 paraules: 460

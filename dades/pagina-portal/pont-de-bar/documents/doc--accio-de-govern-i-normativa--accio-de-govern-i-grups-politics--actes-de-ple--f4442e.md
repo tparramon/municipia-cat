@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25030"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503060009/2013/9ea53a4b-2a37-4d02-9a14-7ebecd1b3b89/Esborrany%20acta%20Ple%20dia%2001-10-2013,%20n%fam%205-2013.pdf"
-data: "2013"
+data: "2013-10-01"
 pdf: "https://media.seu-e.cat/acteca/2503060009/2013/9ea53a4b-2a37-4d02-9a14-7ebecd1b3b89/Esborrany%20acta%20Ple%20dia%2001-10-2013,%20n%fam%205-2013.pdf"
 pagines: 4
 paraules: 1743

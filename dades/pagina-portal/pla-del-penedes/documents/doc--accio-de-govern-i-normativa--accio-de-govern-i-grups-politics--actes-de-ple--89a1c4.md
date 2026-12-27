@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2025/59d30a8f-2d4a-4991-95d1-d6fbbe423e15/ACTA%20PE%2030-12-2025.%20pdf.pdf"
-data: "2025"
+data: "2025-12-30"
 pdf: "https://media.seu-e.cat/acteca/816400000/2025/59d30a8f-2d4a-4991-95d1-d6fbbe423e15/ACTA%20PE%2030-12-2025.%20pdf.pdf"
 pagines: 7
 paraules: 2977

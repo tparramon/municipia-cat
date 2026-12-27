@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "Ple de data 19 de desembre de 2024 - Ple Ordinari (11)"
 url: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2024/ANUNCI_PLE_19-12-2024.pdf"
-data: "2024"
+data: "2024-12-19"
 pdf: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2024/ANUNCI_PLE_19-12-2024.pdf"
 pagines: 1
 paraules: 464

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43019"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301920002/2019/457e7048-6006-43fd-b223-7086a0e6f027/PLE%2015-03-2019.pdf"
-data: "2019"
+data: "2019-03-15"
 pdf: "https://media.seu-e.cat/acteca/4301920002/2019/457e7048-6006-43fd-b223-7086a0e6f027/PLE%2015-03-2019.pdf"
 pagines: 38
 paraules: 22013

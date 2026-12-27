@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 105/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+105+APROV+PROVISIONAL+ADMESOS+I+EXCLOSOS+13092023.pdf/b1305083-4954-46a6-82c7-0e9a699a7c67"
-data: "2023"
+data: "2023-09-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+105+APROV+PROVISIONAL+ADMESOS+I+EXCLOSOS+13092023.pdf/b1305083-4954-46a6-82c7-0e9a699a7c67"
 pagines: 2
 paraules: 362

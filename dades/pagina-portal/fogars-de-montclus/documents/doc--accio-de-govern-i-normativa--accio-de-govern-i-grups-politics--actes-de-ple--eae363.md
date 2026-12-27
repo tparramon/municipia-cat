@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2012/f9940495-92f0-4527-abd4-b1c3c9a9e0f9/Acta%20Ple%20Extraordin%e0ria%2017-01-2012.rtf"
-data: "2012"
+data: "2012-01-17"
 pdf: "https://media.seu-e.cat/acteca/808110007/2012/f9940495-92f0-4527-abd4-b1c3c9a9e0f9/Acta%20Ple%20Extraordin%e0ria%2017-01-2012.rtf"
 pagines: 1
 paraules: 418

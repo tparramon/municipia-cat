@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08236"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823620002/2026/cc2181bf-4a35-4b9b-b962-fde2ca22dc0e/7%20ACTA%20PLE%20EXTRAORD%2021-10-26.pdf"
-data: "2021-10-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/823620002/2026/cc2181bf-4a35-4b9b-b962-fde2ca22dc0e/7%20ACTA%20PLE%20EXTRAORD%2021-10-26.pdf"
 pagines: 19
 paraules: 9746

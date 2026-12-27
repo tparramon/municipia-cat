@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2014/007aac10-3543-4556-9b3a-20e62c7e6df4/acta%20extraordinaria%20urgent%2028-7-2014.pdf"
-data: "2014"
+data: "2014-07-28"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2014/007aac10-3543-4556-9b3a-20e62c7e6df4/acta%20extraordinaria%20urgent%2028-7-2014.pdf"
 pagines: 3
 paraules: 806

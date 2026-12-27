@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2016/143e987e-f13a-413a-aa0a-3798d3c960f3/ACTA%20ORDIN%c0RIA%2030-11-2016.pdf"
-data: "2016"
+data: "2016-11-30"
 pdf: "https://media.seu-e.cat/acteca/822330008/2016/143e987e-f13a-413a-aa0a-3798d3c960f3/ACTA%20ORDIN%c0RIA%2030-11-2016.pdf"
 pagines: 18
 paraules: 9060

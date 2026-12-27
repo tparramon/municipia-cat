@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2020/9c245dc0-2a60-4207-82be-d7430ac8a8eb/ACTA%20SESSIO%20ORDINARIA%2026102020.pdf"
-data: "2020"
+data: "2020-10-26"
 pdf: "https://media.seu-e.cat/acteca/827500000/2020/9c245dc0-2a60-4207-82be-d7430ac8a8eb/ACTA%20SESSIO%20ORDINARIA%2026102020.pdf"
 pagines: 9
 paraules: 561

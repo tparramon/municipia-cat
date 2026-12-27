@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812870005/2015/e6bd014e-ae1c-4067-9607-5e44de230073/07-2015%20ACAT%20PLE%2030-06-2015%20del%20cartipas%20.pdf"
-data: "2015"
+data: "2015-06-30"
 pdf: "https://media.seu-e.cat/acteca/812870005/2015/e6bd014e-ae1c-4067-9607-5e44de230073/07-2015%20ACAT%20PLE%2030-06-2015%20del%20cartipas%20.pdf"
 pagines: 25
 paraules: 10798

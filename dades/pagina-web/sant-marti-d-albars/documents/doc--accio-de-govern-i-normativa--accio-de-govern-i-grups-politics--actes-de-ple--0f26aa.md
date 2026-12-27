@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 17 d'abril de 2024"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2024/3_2024_170420242/DEC_PLE_EXTRAORDINARI_17042024_12042024.pdf"
-data: "2024"
+data: "2024-04-17"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2024/3_2024_170420242/DEC_PLE_EXTRAORDINARI_17042024_12042024.pdf"
 pagines: 1
 paraules: 330

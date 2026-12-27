@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2021/c7c2e837-3d04-4897-8ff0-6dfb2141c84f/ACTA_PLE%20ORDINARI%20JUNY%2007_2021%2025062021.pdf"
-data: "2021"
+data: "2021-06-25"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2021/c7c2e837-3d04-4897-8ff0-6dfb2141c84f/ACTA_PLE%20ORDINARI%20JUNY%2007_2021%2025062021.pdf"
 pagines: 38
 paraules: 22804

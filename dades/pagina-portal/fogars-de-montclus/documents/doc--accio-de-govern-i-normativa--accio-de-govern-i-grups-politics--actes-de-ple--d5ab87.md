@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2017/b6e7b6f6-fb7d-486f-a391-b6896505f70b/Acta%20ple%20Serveis%20Municipals%20Fogars%2009052017.pdf"
-data: "2017"
+data: "2017-05-09"
 pdf: "https://media.seu-e.cat/acteca/808110007/2017/b6e7b6f6-fb7d-486f-a391-b6896505f70b/Acta%20ple%20Serveis%20Municipals%20Fogars%2009052017.pdf"
 pagines: 4
 paraules: 950

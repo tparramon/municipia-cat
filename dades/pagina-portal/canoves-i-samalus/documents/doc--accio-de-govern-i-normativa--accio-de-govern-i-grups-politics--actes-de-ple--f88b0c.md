@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2015/2ca0daa0-1822-4496-85bc-19e9e682cdb2/Acta%20Ple%20n%BA5%2013-6-2015%20Constituci%f3%20nou%20Ajuntament.docx"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/804250006/2015/2ca0daa0-1822-4496-85bc-19e9e682cdb2/Acta%20Ple%20n%BA5%2013-6-2015%20Constituci%f3%20nou%20Ajuntament.docx"
 pagines: 1
 paraules: 1911

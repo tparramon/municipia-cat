@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 27/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+27+JULI%C3%80+REQUENA+18022021.pdf/9ec561b4-a869-4154-bf0a-48252aa9b0fb"
-data: "2021"
+data: "2021-02-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+27+JULI%C3%80+REQUENA+18022021.pdf/9ec561b4-a869-4154-bf0a-48252aa9b0fb"
 pagines: 1
 paraules: 191

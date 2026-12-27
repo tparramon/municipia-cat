@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313460009/2024/2045c03c-778a-4082-aa2f-0e759bfb0221/27022024PLEO.pdf"
-data: "2024"
+data: "2024-02-27"
 pdf: "https://media.seu-e.cat/acteca/4313460009/2024/2045c03c-778a-4082-aa2f-0e759bfb0221/27022024PLEO.pdf"
 pagines: 21
 paraules: 8791

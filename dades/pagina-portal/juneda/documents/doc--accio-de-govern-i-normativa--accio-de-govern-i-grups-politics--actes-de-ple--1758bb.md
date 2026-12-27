@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2018/62fbd6b8-8696-4d06-a34e-617c791c75f8/ACTA_PLE_18122018_08_ORD.pdf"
-data: "2018"
+data: "2018-12-18"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2018/62fbd6b8-8696-4d06-a34e-617c791c75f8/ACTA_PLE_18122018_08_ORD.pdf"
 pagines: 13
 paraules: 4648

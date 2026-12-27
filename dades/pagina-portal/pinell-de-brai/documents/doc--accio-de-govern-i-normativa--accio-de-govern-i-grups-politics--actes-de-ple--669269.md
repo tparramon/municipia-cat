@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2013/53eaa6e4-1fcc-4ea8-9f88-a6810a046ca0/acta%20%2024-04-2013%20definitiva.doc"
-data: "2013"
+data: "2013-04-24"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2013/53eaa6e4-1fcc-4ea8-9f88-a6810a046ca0/acta%20%2024-04-2013%20definitiva.doc"
 pagines: 1
 paraules: 21278

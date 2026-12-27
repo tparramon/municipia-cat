@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 20 de setembre de 2022"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2022/17_ACTA_JGL_20-09-2022.pdf"
-data: "2022"
+data: "2022-09-20"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2022/17_ACTA_JGL_20-09-2022.pdf"
 pagines: 29
 paraules: 15468

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2022/4be85fd6-eb81-4c7f-9e7d-1bd90fe980ef/ACTA%20PLE%20MAR%c7%2016032022%2013042022.pdf"
-data: "2022"
+data: "2022-03-16"
 pdf: "https://media.seu-e.cat/acteca/802530008/2022/4be85fd6-eb81-4c7f-9e7d-1bd90fe980ef/ACTA%20PLE%20MAR%c7%2016032022%2013042022.pdf"
 pagines: 22
 paraules: 9031

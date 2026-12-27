@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2022/d5415433-8909-4159-8e1e-74d04f459b00/1%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2031-3-2022.pdf"
-data: "2022"
+data: "2022-03-31"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2022/d5415433-8909-4159-8e1e-74d04f459b00/1%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2031-3-2022.pdf"
 pagines: 27
 paraules: 16696

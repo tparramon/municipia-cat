@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 57/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+57++LLIC+OBRES+LAURA+FUSTER+16052022.pdf/f500e715-b309-40e0-bcba-c9c25cf65fc1"
-data: "2022"
+data: "2022-05-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+57++LLIC+OBRES+LAURA+FUSTER+16052022.pdf/f500e715-b309-40e0-bcba-c9c25cf65fc1"
 pagines: 2
 paraules: 554

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 25/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+25+EXCEDENCIA+IGNASI+05032026.pdf/501a16a5-d23a-439c-ada3-790ec9cbabe4"
-data: "2026"
+data: "2026-03-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+25+EXCEDENCIA+IGNASI+05032026.pdf/501a16a5-d23a-439c-ada3-790ec9cbabe4"
 pagines: 2
 paraules: 554

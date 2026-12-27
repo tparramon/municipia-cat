@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni Consorci Normalització lingüística"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_CONSORCI-NORMALITZACIO-LINGUISTICA_17042023.pdf"
-data: "2024"
+data: "2023-04-17"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_CONSORCI-NORMALITZACIO-LINGUISTICA_17042023.pdf"
 pagines: 6
 paraules: 2450

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2019/6b5aa837-38bb-4cf4-8848-8d87cbe02223/ACTA%20SESSIO%20EXTR%20URGENT%2018102019.pdf"
-data: "2019"
+data: "2019-10-18"
 pdf: "https://media.seu-e.cat/acteca/827500000/2019/6b5aa837-38bb-4cf4-8848-8d87cbe02223/ACTA%20SESSIO%20EXTR%20URGENT%2018102019.pdf"
 pagines: 4
 paraules: 268

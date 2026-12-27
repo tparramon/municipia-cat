@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2018/fd4cd919-4c46-4592-8ec8-b9d061796bb0/ACTA%20PO%2029-5-2018%20amb%20dilig%e8ncia_signed.pdf"
-data: "2018"
+data: "2018-05-29"
 pdf: "https://media.seu-e.cat/acteca/826130008/2018/fd4cd919-4c46-4592-8ec8-b9d061796bb0/ACTA%20PO%2029-5-2018%20amb%20dilig%e8ncia_signed.pdf"
 pagines: 30
 paraules: 8816

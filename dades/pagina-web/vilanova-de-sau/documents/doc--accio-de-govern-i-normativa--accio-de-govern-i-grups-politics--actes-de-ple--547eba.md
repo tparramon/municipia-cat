@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta sessió 6 de febrer de 2023"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/Ple_2023/ACTA_PLE_2023_2_SESSIO_ORDINARIA_06022023.PDF"
-data: "2023"
+data: "2023-02-06"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/Ple_2023/ACTA_PLE_2023_2_SESSIO_ORDINARIA_06022023.PDF"
 pagines: 11
 paraules: 4963

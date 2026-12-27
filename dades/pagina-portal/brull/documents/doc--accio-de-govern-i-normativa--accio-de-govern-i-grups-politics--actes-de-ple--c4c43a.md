@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802660009/2019/4b9e6522-c22a-4311-b483-8b64a4331eb1/101%2001%2003%2004%2000%2034%202019%20ACTA_PLE%20_09_%2002072019%20CARTIPAS_signat_signat.pdf"
-data: "2019"
+data: "2019-07-02"
 pdf: "https://media.seu-e.cat/acteca/802660009/2019/4b9e6522-c22a-4311-b483-8b64a4331eb1/101%2001%2003%2004%2000%2034%202019%20ACTA_PLE%20_09_%2002072019%20CARTIPAS_signat_signat.pdf"
 pagines: 6
 paraules: 1414

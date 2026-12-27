@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2017/b96da4d2-7f08-44f1-88b8-21ba45ed8f01/ACTA_PLE%2004102017.pdf"
-data: "2017"
+data: "2017-10-04"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2017/b96da4d2-7f08-44f1-88b8-21ba45ed8f01/ACTA_PLE%2004102017.pdf"
 pagines: 11
 paraules: 578

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 105/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+105+SARA+EROLA+21102025.pdf/272a7e09-8f4c-4c12-845e-1834439218b5"
-data: "2025"
+data: "2025-10-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+105+SARA+EROLA+21102025.pdf/272a7e09-8f4c-4c12-845e-1834439218b5"
 pagines: 2
 paraules: 550

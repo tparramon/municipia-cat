@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta del Ple ordinari 19.07.2022"
 url: "https://www.calders.cat/media/repository/Plens/plens_2022/6._Acta_PO_dia_19-07-2022_Censurado.pdf"
-data: "2022"
+data: "2022-07-19"
 pdf: "https://www.calders.cat/media/repository/Plens/plens_2022/6._Acta_PO_dia_19-07-2022_Censurado.pdf"
 pagines: 55
 paraules: 20229

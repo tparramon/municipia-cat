@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2017/4f5fe122-9192-47ee-ac25-87663f31fc21/5.%20Acta%20Ple%2002-06-2017.pdf"
-data: "2017"
+data: "2017-06-02"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2017/4f5fe122-9192-47ee-ac25-87663f31fc21/5.%20Acta%20Ple%2002-06-2017.pdf"
 pagines: 6
 paraules: 2252

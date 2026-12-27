@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305740003/2015/28839380-8c9d-4990-a836-3e67f0a51261/ACTA%2006PE%2013-06-2015%20-%20Constituci%f3.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/4305740003/2015/28839380-8c9d-4990-a836-3e67f0a51261/ACTA%2006PE%2013-06-2015%20-%20Constituci%f3.pdf"
 pagines: 3
 paraules: 1015

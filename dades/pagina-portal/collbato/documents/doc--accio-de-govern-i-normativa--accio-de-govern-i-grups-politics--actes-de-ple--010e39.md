@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2025/9129f26f-b051-4bd6-9071-076d046caa85/ACTADELASESSIODEPLEDELDIA25092025videoacta_signada.pdf"
-data: "2025"
+data: "2025-09-25"
 pdf: "https://media.seu-e.cat/acteca/806920002/2025/9129f26f-b051-4bd6-9071-076d046caa85/ACTADELASESSIODEPLEDELDIA25092025videoacta_signada.pdf"
 pagines: 390
 paraules: 183517

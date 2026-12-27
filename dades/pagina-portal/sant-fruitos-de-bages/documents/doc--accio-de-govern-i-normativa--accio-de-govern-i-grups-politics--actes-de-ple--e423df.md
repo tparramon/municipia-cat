@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2012/70b11302-916f-4f21-87c0-82bad29bf45d/1213.03.003%20Ple%20ordinari%208-2-2012%20%20x%20enviar.pdf"
-data: "2012"
+data: "2012-02-08"
 pdf: "https://media.seu-e.cat/acteca/821350006/2012/70b11302-916f-4f21-87c0-82bad29bf45d/1213.03.003%20Ple%20ordinari%208-2-2012%20%20x%20enviar.pdf"
 pagines: 23
 paraules: 10112

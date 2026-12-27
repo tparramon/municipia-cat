@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2012/00a6dc49-7524-4240-aa2d-001378a1ba91/ACTA%20DEL%20PLE%20DE%2030-4-2012.doc"
-data: "2012"
+data: "2012-04-30"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2012/00a6dc49-7524-4240-aa2d-001378a1ba91/ACTA%20DEL%20PLE%20DE%2030-4-2012.doc"
 pagines: 1
 paraules: 2253

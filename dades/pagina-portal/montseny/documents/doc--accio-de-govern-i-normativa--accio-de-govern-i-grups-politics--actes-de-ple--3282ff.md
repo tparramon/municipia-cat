@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2026/0fdfb08f-e261-40fa-9c48-3ad29908ec62/Acta%20Ple%20Extraodinari%20ESA%20Montseny%2027072026.pdf"
-data: "2026"
+data: "2026-07-27"
 pdf: "https://media.seu-e.cat/acteca/813790004/2026/0fdfb08f-e261-40fa-9c48-3ad29908ec62/Acta%20Ple%20Extraodinari%20ESA%20Montseny%2027072026.pdf"
 pagines: 5
 paraules: 1315

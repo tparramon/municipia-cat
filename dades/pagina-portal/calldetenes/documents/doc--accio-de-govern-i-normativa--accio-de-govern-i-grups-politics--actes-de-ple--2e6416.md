@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2015/b09f4003-c4a8-4a1e-9946-80399243524f/5.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%204-05-2015%20VOTACIONS.docx"
-data: "2015"
+data: "2015-05-04"
 pdf: "https://media.seu-e.cat/acteca/803700000/2015/b09f4003-c4a8-4a1e-9946-80399243524f/5.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%204-05-2015%20VOTACIONS.docx"
 pagines: 1
 paraules: 4451

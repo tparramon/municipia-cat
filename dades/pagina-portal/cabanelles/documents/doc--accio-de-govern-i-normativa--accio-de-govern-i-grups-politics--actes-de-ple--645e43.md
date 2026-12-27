@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2019/764bd4bb-16e2-4ebb-affa-e4efd15c1e36/ACTA_PLE%2012.2019%2006112019%20ORDINARI%2010122019%20.pdf"
-data: "2019"
+data: "2019-11-06"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2019/764bd4bb-16e2-4ebb-affa-e4efd15c1e36/ACTA_PLE%2012.2019%2006112019%20ORDINARI%2010122019%20.pdf"
 pagines: 4
 paraules: 272

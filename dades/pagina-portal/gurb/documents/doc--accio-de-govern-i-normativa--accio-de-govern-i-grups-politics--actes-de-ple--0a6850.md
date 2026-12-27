@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2025/50439c23-7bfd-4fc9-ada7-b6a39d49d9da/ACTA%20DEL%20PLE%20DE%20JULIOL%20DE%202025%2014072025.pdf"
-data: "2025"
+data: "2025-07-14"
 pdf: "https://media.seu-e.cat/acteca/810000000/2025/50439c23-7bfd-4fc9-ada7-b6a39d49d9da/ACTA%20DEL%20PLE%20DE%20JULIOL%20DE%202025%2014072025.pdf"
 pagines: 19
 paraules: 6495

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2021/a8592f0c-3102-47ad-96fc-ece350539531/ACTA%20PLE%20ORDINARI%20OCUTBRE%2024112021.pdf"
-data: "2021"
+data: "2021-11-24"
 pdf: "https://media.seu-e.cat/acteca/810000000/2021/a8592f0c-3102-47ad-96fc-ece350539531/ACTA%20PLE%20ORDINARI%20OCUTBRE%2024112021.pdf"
 pagines: 63
 paraules: 43166

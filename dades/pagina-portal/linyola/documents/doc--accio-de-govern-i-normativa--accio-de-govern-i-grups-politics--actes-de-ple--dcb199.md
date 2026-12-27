@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2026/aada80e8-024e-4deb-bef2-ff4a5b622fff/8%20-%20Edicte%20-%20Convocatoria%20Ple%20Ordinari%2026-11-2026.pdf"
-data: "2026"
+data: "2026-11-26"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2026/aada80e8-024e-4deb-bef2-ff4a5b622fff/8%20-%20Edicte%20-%20Convocatoria%20Ple%20Ordinari%2026-11-2026.pdf"
 pagines: 1
 paraules: 435

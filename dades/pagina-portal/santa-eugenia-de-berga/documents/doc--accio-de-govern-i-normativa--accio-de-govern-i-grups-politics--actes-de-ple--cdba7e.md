@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2016/2c9c3518-0f97-4941-812a-1ee49a2898c6/Acta%2006%2027-10-2016.pdf"
-data: "2016"
+data: "2016-10-27"
 pdf: "https://media.seu-e.cat/acteca/824600000/2016/2c9c3518-0f97-4941-812a-1ee49a2898c6/Acta%2006%2027-10-2016.pdf"
 pagines: 8
 paraules: 2743

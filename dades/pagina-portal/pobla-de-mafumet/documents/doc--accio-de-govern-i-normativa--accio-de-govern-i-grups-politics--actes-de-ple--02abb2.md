@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43109"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310930008/2024/94172a66-edd9-4331-8ecc-f4687d6433d7/10%20Ple%20extraordin%e0ria%2026-09-24.pdf"
-data: "2026-09-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/4310930008/2024/94172a66-edd9-4331-8ecc-f4687d6433d7/10%20Ple%20extraordin%e0ria%2026-09-24.pdf"
 pagines: 37
 paraules: 12058

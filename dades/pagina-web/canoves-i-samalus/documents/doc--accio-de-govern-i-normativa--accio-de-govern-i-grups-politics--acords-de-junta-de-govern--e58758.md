@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acta-5"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2026/Acta5_12-03-2026.pdf"
-data: "2026"
+data: "2026-03-12"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2026/Acta5_12-03-2026.pdf"
 pagines: 37
 paraules: 12163

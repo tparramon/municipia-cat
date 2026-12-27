@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2020/e2849854-b639-4187-956c-5382b34971b5/Ple%20extraordinari%2010%202020-10-29.pdf"
-data: "2020"
+data: "2020-10-29"
 pdf: "https://media.seu-e.cat/acteca/827850006/2020/e2849854-b639-4187-956c-5382b34971b5/Ple%20extraordinari%2010%202020-10-29.pdf"
 pagines: 77
 paraules: 31423

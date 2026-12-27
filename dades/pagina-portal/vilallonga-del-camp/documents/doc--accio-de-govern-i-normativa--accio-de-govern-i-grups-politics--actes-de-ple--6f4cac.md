@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2015/ac837ae4-b600-4f02-9b0b-8f484b72f723/ACTA%20SESS.%20EXT.%2015-10-2015%20%20%20%201.docx"
-data: "2015"
+data: "2015-10-15"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2015/ac837ae4-b600-4f02-9b0b-8f484b72f723/ACTA%20SESS.%20EXT.%2015-10-2015%20%20%20%201.docx"
 pagines: 1
 paraules: 1474

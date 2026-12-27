@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple 19 de maig de 2026 - Ordinari"
 url: "https://www.elpont.cat/media/repository/plens/2026/05_MAIG/04-26_Convocatoria_ple_19-05-2026.pdf"
-data: "2026"
+data: "2026-05-19"
 pdf: "https://www.elpont.cat/media/repository/plens/2026/05_MAIG/04-26_Convocatoria_ple_19-05-2026.pdf"
 pagines: 2
 paraules: 502

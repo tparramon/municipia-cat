@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08141"
 titol: "Ple municipal ordinari 2022 nº1 (17/01/22)"
 url: "https://seu-e.cat/documents/13767832/0/Ple+municipal+ordinari+2022+n%C2%BA1+%2817-01-2022%29.pdf/3a666d5b-40d3-4c95-b24b-838ce5ab8653"
-data: "2022"
+data: "2022-01-17"
 pdf: "https://seu-e.cat/documents/13767832/0/Ple+municipal+ordinari+2022+n%C2%BA1+%2817-01-2022%29.pdf/3a666d5b-40d3-4c95-b24b-838ce5ab8653"
 pagines: 1
 paraules: 171

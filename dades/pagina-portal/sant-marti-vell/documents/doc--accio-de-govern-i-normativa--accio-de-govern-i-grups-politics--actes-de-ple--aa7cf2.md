@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2015/6b466c92-ffbf-4765-bd44-4d1501adaf33/4.-%20Acta%20sessi%f3%20constituci%f3%20AJUNTAMENT%2013-06-15.pdf"
-data: "2013-06-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2015/6b466c92-ffbf-4765-bd44-4d1501adaf33/4.-%20Acta%20sessi%f3%20constituci%f3%20AJUNTAMENT%2013-06-15.pdf"
 pagines: 4
 paraules: 1674

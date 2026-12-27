@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2021/890f20b3-105c-46f2-8fd8-bae4599a8742/ACTA%20PLE%2003%2008-02-2021_febrer_extraordinaria.pdf"
-data: "2021"
+data: "2021-02-08"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2021/890f20b3-105c-46f2-8fd8-bae4599a8742/ACTA%20PLE%2003%2008-02-2021_febrer_extraordinaria.pdf"
 pagines: 2
 paraules: 402

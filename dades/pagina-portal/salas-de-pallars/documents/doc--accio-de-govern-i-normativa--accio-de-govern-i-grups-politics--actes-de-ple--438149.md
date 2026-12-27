@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25190"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2519020002/2020/fd05483b-4961-49bf-8b57-c1544c2c8820/ACTA%20PLE%2002%2003-07-20.pdf"
-data: "2003-07-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/2519020002/2020/fd05483b-4961-49bf-8b57-c1544c2c8820/ACTA%20PLE%2002%2003-07-20.pdf"
 pagines: 4
 paraules: 2165

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2024/212f0f11-fece-4f63-8838-59ff32afb694/ACTA_PLE%20ORDINARI%20JULIOL%2007_2024%2025072024.pdf"
-data: "2024"
+data: "2024-07-25"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2024/212f0f11-fece-4f63-8838-59ff32afb694/ACTA_PLE%20ORDINARI%20JULIOL%2007_2024%2025072024.pdf"
 pagines: 14
 paraules: 7348

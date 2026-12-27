@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2013/09b87642-0269-4264-a1c0-9841ccf3f7a3/ACTA%2024-04-13.pdf"
-data: "2024-04-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/829000000/2013/09b87642-0269-4264-a1c0-9841ccf3f7a3/ACTA%2024-04-13.pdf"
 pagines: 23
 paraules: 8336

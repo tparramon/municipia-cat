@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2018/3153f1d6-f4e5-48be-926a-c6a86f2359b4/ACTA%20PLE%20ORDINARI%20DE%20DATA%2012032018.pdf"
-data: "2018"
+data: "2018-03-12"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2018/3153f1d6-f4e5-48be-926a-c6a86f2359b4/ACTA%20PLE%20ORDINARI%20DE%20DATA%2012032018.pdf"
 pagines: 81
 paraules: 20636

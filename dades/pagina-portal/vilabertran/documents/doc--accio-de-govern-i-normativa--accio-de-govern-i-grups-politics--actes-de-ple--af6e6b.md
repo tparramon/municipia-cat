@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2015/d0f7eb37-855b-4274-9ed9-d070488ac06e/11%20ACTA_SESSI%d3%20EXT_25112015.doc"
-data: "2015"
+data: "2015-11-25"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2015/d0f7eb37-855b-4274-9ed9-d070488ac06e/11%20ACTA_SESSI%d3%20EXT_25112015.doc"
 pagines: 1
 paraules: 406

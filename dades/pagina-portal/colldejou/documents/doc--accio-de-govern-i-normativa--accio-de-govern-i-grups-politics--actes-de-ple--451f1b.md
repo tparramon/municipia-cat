@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2014/a73bfb64-7f19-47c5-87f0-7bd8d10dee7a/Acta%2028-03-2014.pdf"
-data: "2014"
+data: "2014-03-28"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2014/a73bfb64-7f19-47c5-87f0-7bd8d10dee7a/Acta%2028-03-2014.pdf"
 pagines: 6
 paraules: 2663

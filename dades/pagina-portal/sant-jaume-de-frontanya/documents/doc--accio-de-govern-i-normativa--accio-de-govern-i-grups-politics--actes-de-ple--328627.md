@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08216"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821660009/2020/4f40ac1a-accb-4c94-96ff-bd07e96a8815/05-2020-ACTA%20DEL%20PLE%20ORDINARI%2008-09-2020.pdf"
-data: "2020"
+data: "2020-09-08"
 pdf: "https://media.seu-e.cat/acteca/821660009/2020/4f40ac1a-accb-4c94-96ff-bd07e96a8815/05-2020-ACTA%20DEL%20PLE%20ORDINARI%2008-09-2020.pdf"
 pagines: 17
 paraules: 8774

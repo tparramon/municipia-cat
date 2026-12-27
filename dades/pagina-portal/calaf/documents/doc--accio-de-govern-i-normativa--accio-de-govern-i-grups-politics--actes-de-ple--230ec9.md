@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2016/8f6984e9-1208-4b3c-b374-fe40dc055d1f/ACTA%20PO%2010-10-2016.docx"
-data: "2016"
+data: "2016-10-10"
 pdf: "https://media.seu-e.cat/acteca/803120002/2016/8f6984e9-1208-4b3c-b374-fe40dc055d1f/ACTA%20PO%2010-10-2016.docx"
 pagines: 1
 paraules: 3966

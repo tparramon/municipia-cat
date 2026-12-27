@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2023/d277e9a8-5293-4827-b2a0-b8e4e7432058/10.%20APEX03072023_Cartipas_sgt.pdf"
-data: "2023"
+data: "2023-07-03"
 pdf: "https://media.seu-e.cat/acteca/826130008/2023/d277e9a8-5293-4827-b2a0-b8e4e7432058/10.%20APEX03072023_Cartipas_sgt.pdf"
 pagines: 33
 paraules: 13136

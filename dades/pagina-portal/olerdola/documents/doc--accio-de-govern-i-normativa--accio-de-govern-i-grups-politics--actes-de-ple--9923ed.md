@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2022/85774f3a-eba4-46b1-83c9-78c7f19eca7c/ACTA%20PLE%20ORD%2007062022.pdf"
-data: "2022"
+data: "2022-06-07"
 pdf: "https://media.seu-e.cat/acteca/814580001/2022/85774f3a-eba4-46b1-83c9-78c7f19eca7c/ACTA%20PLE%20ORD%2007062022.pdf"
 pagines: 94
 paraules: 35556

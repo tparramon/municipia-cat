@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2018/5b2461bf-20ed-4fb5-8b98-98f673f3af65/Acta%20de%20la%20sessi%f3%20del%20Ple%20del%20dia%204-04-2018.pdf"
-data: "2018"
+data: "2018-04-04"
 pdf: "https://media.seu-e.cat/acteca/828300000/2018/5b2461bf-20ed-4fb5-8b98-98f673f3af65/Acta%20de%20la%20sessi%f3%20del%20Ple%20del%20dia%204-04-2018.pdf"
 pagines: 40
 paraules: 15226

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta de la Comissió de Govern del dia 14 de juliol de 2020"
 url: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2020/6-acta-cg-14-07-2020.pdf"
-data: "2020"
+data: "2020-07-14"
 pdf: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2020/6-acta-cg-14-07-2020.pdf"
 pagines: 15
 paraules: 6931

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2023/b766c14f-ac93-4159-98d4-7412b9a71116/1.ACTA%20PLE%2024-01-2023%20ordinari.pdf"
-data: "2023"
+data: "2023-01-24"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2023/b766c14f-ac93-4159-98d4-7412b9a71116/1.ACTA%20PLE%2024-01-2023%20ordinari.pdf"
 pagines: 27
 paraules: 11438

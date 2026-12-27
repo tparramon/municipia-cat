@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2011/af738b8c-0f8c-43bf-a1c8-fae8472391b5/6.-%2001-07-2011.Extraordinaria.docx"
-data: "2011"
+data: "2011-07-01"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2011/af738b8c-0f8c-43bf-a1c8-fae8472391b5/6.-%2001-07-2011.Extraordinaria.docx"
 pagines: 1
 paraules: 2389

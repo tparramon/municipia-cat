@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2019/3b55f415-dbf7-4932-b71f-102fd1f28b1e/20190613_Acta_Acta%20ple_ACTA%20DEL%20PLE%202019-0002%20[ACTA%20PLE%20EXTRAORDINARI%2003-04-2019].pdf"
-data: "2019"
+data: "2019-04-03"
 pdf: "https://media.seu-e.cat/acteca/809960009/2019/3b55f415-dbf7-4932-b71f-102fd1f28b1e/20190613_Acta_Acta%20ple_ACTA%20DEL%20PLE%202019-0002%20[ACTA%20PLE%20EXTRAORDINARI%2003-04-2019].pdf"
 pagines: 2
 paraules: 380

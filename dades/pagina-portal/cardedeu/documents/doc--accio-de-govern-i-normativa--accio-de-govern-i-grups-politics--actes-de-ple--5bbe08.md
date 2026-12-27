@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2015/6fa4c1d4-1931-426d-af07-584c10b2746c/09.%20Acta%20Ple%20constituci%f3%20-%2013-6-2015.doc.doc"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/804620002/2015/6fa4c1d4-1931-426d-af07-584c10b2746c/09.%20Acta%20Ple%20constituci%f3%20-%2013-6-2015.doc.doc"
 pagines: 1
 paraules: 9342

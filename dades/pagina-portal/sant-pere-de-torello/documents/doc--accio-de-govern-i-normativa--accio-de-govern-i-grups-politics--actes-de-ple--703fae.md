@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2022/6da49d29-7d98-4db2-b680-cf999142f252/acta%20jgl%2014032022.pdf"
-data: "2022"
+data: "2022-03-14"
 pdf: "https://media.seu-e.cat/acteca/823310007/2022/6da49d29-7d98-4db2-b680-cf999142f252/acta%20jgl%2014032022.pdf"
 pagines: 38
 paraules: 16059

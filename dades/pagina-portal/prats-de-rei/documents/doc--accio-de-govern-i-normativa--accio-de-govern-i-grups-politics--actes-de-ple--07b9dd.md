@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817050006/2024/1c42febb-af95-414c-810d-829e120c53c0/ACTA_PLE_2024_11_SESSIO%20ORDINARIA%2011_2024%20DEL%203_09_2024_26102024.pdf"
-data: "2024"
+data: "2024-10-26"
 pdf: "https://media.seu-e.cat/acteca/817050006/2024/1c42febb-af95-414c-810d-829e120c53c0/ACTA_PLE_2024_11_SESSIO%20ORDINARIA%2011_2024%20DEL%203_09_2024_26102024.pdf"
 pagines: 21
 paraules: 7283

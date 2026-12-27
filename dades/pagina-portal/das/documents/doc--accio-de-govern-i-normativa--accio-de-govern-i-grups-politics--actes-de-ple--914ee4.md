@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2021/72f20fa5-39b4-4e07-93f3-e4026aad4e65/Acta%20n%BA%204%20-%20Ple%20extraordinari%20i%20urgent%20-%2028-04-2021.pdf"
-data: "2021"
+data: "2021-04-28"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2021/72f20fa5-39b4-4e07-93f3-e4026aad4e65/Acta%20n%BA%204%20-%20Ple%20extraordinari%20i%20urgent%20-%2028-04-2021.pdf"
 pagines: 23
 paraules: 8259

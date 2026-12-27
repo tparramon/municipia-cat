@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinària del ple del dia 1 d'octubre de 2025"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2025/05/ACTA_PLE_2025_5_ORDINARI_01102025.pdf"
-data: "2025"
+data: "2025-10-01"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2025/05/ACTA_PLE_2025_5_ORDINARI_01102025.pdf"
 pagines: 16
 paraules: 7635

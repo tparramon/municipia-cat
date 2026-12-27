@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 30 de setembre de 2026"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2026/05_2026_30092026/DEC_CONVOCATORIA_PLE_ORDINARI_30092026_25092026.pdf"
-data: "2026"
+data: "2026-09-30"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2026/05_2026_30092026/DEC_CONVOCATORIA_PLE_ORDINARI_30092026_25092026.pdf"
 pagines: 1
 paraules: 354

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507720002/2014/a4a6861d-2a6d-4542-81fd-8f4e64854bd4/3.ACTA%20PLE%2028-4-2014.DOC"
-data: "2014"
+data: "2014-04-28"
 pdf: "https://media.seu-e.cat/acteca/2507720002/2014/a4a6861d-2a6d-4542-81fd-8f4e64854bd4/3.ACTA%20PLE%2028-4-2014.DOC"
 pagines: 1
 paraules: 823

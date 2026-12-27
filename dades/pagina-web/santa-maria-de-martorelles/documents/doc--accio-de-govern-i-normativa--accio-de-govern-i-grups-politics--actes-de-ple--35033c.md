@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08256"
 titol: "Convocatòria de ple extraordinari el 24 d'abril Ajuntament de Santa Maria de Martorelles"
 url: "https://www.santamariademartorelles.cat/media/repository/agenda/Ple_extraordinari_24-04-2024.pdf"
-data: "2024"
+data: "2024-04-24"
 pdf: "https://www.santamariademartorelles.cat/media/repository/agenda/Ple_extraordinari_24-04-2024.pdf"
 pagines: 2
 paraules: 329

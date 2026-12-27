@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2026/6cf63af7-e7c7-4360-a89b-02f7cf5901c8/Acta%20Ple%20extraordinari%2026-06%20de%20data%202-11-2026%20aprovada.pdf"
-data: "2026"
+data: "2026-11-02"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2026/6cf63af7-e7c7-4360-a89b-02f7cf5901c8/Acta%20Ple%20extraordinari%2026-06%20de%20data%202-11-2026%20aprovada.pdf"
 pagines: 3
 paraules: 809

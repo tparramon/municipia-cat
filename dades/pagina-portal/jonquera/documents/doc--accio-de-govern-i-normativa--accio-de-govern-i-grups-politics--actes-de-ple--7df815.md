@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17086"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708650006/2022/d64d8ce8-dc2f-4aa6-afa3-e98af019f294/PLE_ACTA%2027012022.pdf"
-data: "2022"
+data: "2022-01-27"
 pdf: "https://media.seu-e.cat/acteca/1708650006/2022/d64d8ce8-dc2f-4aa6-afa3-e98af019f294/PLE_ACTA%2027012022.pdf"
 pagines: 16
 paraules: 9302

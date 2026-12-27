@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Ordenança esmenada"
 url: "https://www.jorba.cat/media/repository/anuncis/2025/ORDEN_ESMENADA_PRESTACIO_PATRIMONIAL_SUBMINISTRAMENT_AIGUA_23072025.PDF"
-data: "2025"
+data: "2025-07-23"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2025/ORDEN_ESMENADA_PRESTACIO_PATRIMONIAL_SUBMINISTRAMENT_AIGUA_23072025.PDF"
 pagines: 4
 paraules: 1451

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802880001/2026/353851ee-671e-4e43-ae82-7e323941ab60/01-%2002-03%20Acta%20ple%20ordinari%2002-03-2026.pdf"
-data: "2026"
+data: "2026-03-02"
 pdf: "https://media.seu-e.cat/acteca/802880001/2026/353851ee-671e-4e43-ae82-7e323941ab60/01-%2002-03%20Acta%20ple%20ordinari%2002-03-2026.pdf"
 pagines: 14
 paraules: 7255

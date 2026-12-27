@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2011/e5e865e9-58bc-40ba-b5e6-a72101b17d16/acta%20prov%2025-11-2011.doc"
-data: "2011"
+data: "2011-11-25"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2011/e5e865e9-58bc-40ba-b5e6-a72101b17d16/acta%20prov%2025-11-2011.doc"
 pagines: 1
 paraules: 5737

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2021/68320bac-8a2e-4bae-a023-296b12a7726b/ACTA%20PL-202101%2007-01-2021%20EXTRAORDIN%c0RIA%20I%20URGENT.pdf"
-data: "2021"
+data: "2021-01-07"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2021/68320bac-8a2e-4bae-a023-296b12a7726b/ACTA%20PL-202101%2007-01-2021%20EXTRAORDIN%c0RIA%20I%20URGENT.pdf"
 pagines: 5
 paraules: 1887

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2015/3a5024b1-7182-4cf2-acc0-bd30b30368b5/Esborrany%20acta%20Ple%20002-2015%20de%2026-02-2015.pdf"
-data: "2015"
+data: "2015-02-26"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2015/3a5024b1-7182-4cf2-acc0-bd30b30368b5/Esborrany%20acta%20Ple%20002-2015%20de%2026-02-2015.pdf"
 pagines: 12
 paraules: 5211

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Endarreriment Ple setembre"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2025/05/DEC_ALC_2025_126_SEGON_ENDARRERIMENT_PLE_SETEMBRE_19082025.pdf"
-data: "2025"
+data: "2025-08-19"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2025/05/DEC_ALC_2025_126_SEGON_ENDARRERIMENT_PLE_SETEMBRE_19082025.pdf"
 pagines: 1
 paraules: 289

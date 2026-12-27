@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2022/cd31c376-000d-4ffb-a971-c3a2df30acdb/04-PLE%20EXTRAORDINARI%2028-06-2022%20SUSP%c8S.pdf"
-data: "2022"
+data: "2022-06-28"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2022/cd31c376-000d-4ffb-a971-c3a2df30acdb/04-PLE%20EXTRAORDINARI%2028-06-2022%20SUSP%c8S.pdf"
 pagines: 1
 paraules: 96

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43150"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315080001/2013/3661e53a-1cc3-4bf4-9ddd-efdf2b702204/acta%2028-11-2013%20Ple%20extraordinari.pdf"
-data: "2013"
+data: "2013-11-28"
 pdf: "https://media.seu-e.cat/acteca/4315080001/2013/3661e53a-1cc3-4bf4-9ddd-efdf2b702204/acta%2028-11-2013%20Ple%20extraordinari.pdf"
 pagines: 19
 paraules: 8809

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43093"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309390004/2023/22bafe95-80b3-45f5-9cfe-2ad44da8d740/Acta%2010%20PLE%2026-10-23.pdf"
-data: "2026-10-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/4309390004/2023/22bafe95-80b3-45f5-9cfe-2ad44da8d740/Acta%2010%20PLE%2026-10-23.pdf"
 pagines: 43
 paraules: 18134

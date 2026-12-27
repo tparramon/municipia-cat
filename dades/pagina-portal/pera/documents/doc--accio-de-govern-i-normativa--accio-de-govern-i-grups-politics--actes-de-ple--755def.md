@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17130"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713060009/2016/33d490d2-b57e-48f2-8906-d0ba7a1cc8dc/acta%202-05-2016%20per%20penjar%20web.pdf"
-data: "2016"
+data: "2016-05-02"
 pdf: "https://media.seu-e.cat/acteca/1713060009/2016/33d490d2-b57e-48f2-8906-d0ba7a1cc8dc/acta%202-05-2016%20per%20penjar%20web.pdf"
 pagines: 6
 paraules: 2012

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2012/9bfe9466-0473-4f3f-8e78-15a9ead9f500/ACTA%2027-02-2012.tramesa%20telem%e0tica.doc"
-data: "2012"
+data: "2012-02-27"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2012/9bfe9466-0473-4f3f-8e78-15a9ead9f500/ACTA%2027-02-2012.tramesa%20telem%e0tica.doc"
 pagines: 1
 paraules: 8893

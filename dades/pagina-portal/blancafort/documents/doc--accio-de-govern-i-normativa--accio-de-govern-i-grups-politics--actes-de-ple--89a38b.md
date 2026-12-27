@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302900000/2020/13d4c4c9-b8ee-40c0-b5f0-a207ed82b764/ACTA%20PLE%202020-8%20Sessi%f3%20extraordin%e0ria_12-11-2020.pdf"
-data: "2020"
+data: "2020-11-12"
 pdf: "https://media.seu-e.cat/acteca/4302900000/2020/13d4c4c9-b8ee-40c0-b5f0-a207ed82b764/ACTA%20PLE%202020-8%20Sessi%f3%20extraordin%e0ria_12-11-2020.pdf"
 pagines: 7
 paraules: 1950

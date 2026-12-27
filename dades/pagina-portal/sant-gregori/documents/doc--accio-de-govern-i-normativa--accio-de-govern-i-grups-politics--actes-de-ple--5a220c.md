@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2015/65fb3bab-bcae-4552-bdcf-cab6235324a2/15%20novembre%2009-11-2015.pdf"
-data: "2015"
+data: "2015-11-09"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2015/65fb3bab-bcae-4552-bdcf-cab6235324a2/15%20novembre%2009-11-2015.pdf"
 pagines: 21
 paraules: 9229

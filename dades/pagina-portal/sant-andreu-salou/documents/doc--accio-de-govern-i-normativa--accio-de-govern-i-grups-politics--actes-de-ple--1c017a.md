@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2023/8b83c73f-681e-4570-b268-baf2f8a260fe/ACTA%20PLE%20EXTRAORDINARI%20DESEMBRE%2001122023.pdf"
-data: "2023"
+data: "2023-12-01"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2023/8b83c73f-681e-4570-b268-baf2f8a260fe/ACTA%20PLE%20EXTRAORDINARI%20DESEMBRE%2001122023.pdf"
 pagines: 18
 paraules: 4614

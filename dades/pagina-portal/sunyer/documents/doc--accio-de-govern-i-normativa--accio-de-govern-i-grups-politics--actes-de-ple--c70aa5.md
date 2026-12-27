@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2023/14ee269a-208e-450d-b1a5-483c2773b730/Ple%20ord.%2014-06-23%20signat.pdf"
-data: "2014-06-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2023/14ee269a-208e-450d-b1a5-483c2773b730/Ple%20ord.%2014-06-23%20signat.pdf"
 pagines: 1
 paraules: 239

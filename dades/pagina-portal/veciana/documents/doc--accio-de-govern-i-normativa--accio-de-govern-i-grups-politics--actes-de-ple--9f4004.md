@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08297"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829750006/2011/707e9e16-6a2f-4ba0-8d39-86794727af1a/acta%20ple%2024-10-2011.pdf"
-data: "2011"
+data: "2011-10-24"
 pdf: "https://media.seu-e.cat/acteca/829750006/2011/707e9e16-6a2f-4ba0-8d39-86794727af1a/acta%20ple%2024-10-2011.pdf"
 pagines: 15
 paraules: 7180

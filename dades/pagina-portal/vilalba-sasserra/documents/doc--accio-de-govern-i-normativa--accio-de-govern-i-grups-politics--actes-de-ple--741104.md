@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2014/c8a896f9-f321-4df0-923f-b5a378490bdc/02%20Acta%20Extraordinaria%20Ple%2004-03-2014.pdf"
-data: "2014"
+data: "2014-03-04"
 pdf: "https://media.seu-e.cat/acteca/830670005/2014/c8a896f9-f321-4df0-923f-b5a378490bdc/02%20Acta%20Extraordinaria%20Ple%2004-03-2014.pdf"
 pagines: 37
 paraules: 11460

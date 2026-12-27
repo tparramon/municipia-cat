@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2011/08068061-e4fc-403e-9524-65eb863ba96f/ACTA%2028-12-2011.doc"
-data: "2011"
+data: "2011-12-28"
 pdf: "https://media.seu-e.cat/acteca/822330008/2011/08068061-e4fc-403e-9524-65eb863ba96f/ACTA%2028-12-2011.doc"
 pagines: 1
 paraules: 1195

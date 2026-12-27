@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25243"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524300000/2021/06ecc832-023f-431f-a94a-05e7bdddcc89/20210518_Acta_ACTA%20DEL%20PLE%202021-0002%20[Session%20ordinaria%2031-03-2021].pdf"
-data: "2021"
+data: "2021-03-31"
 pdf: "https://media.seu-e.cat/acteca/2524300000/2021/06ecc832-023f-431f-a94a-05e7bdddcc89/20210518_Acta_ACTA%20DEL%20PLE%202021-0002%20[Session%20ordinaria%2031-03-2021].pdf"
 pagines: 18
 paraules: 6518

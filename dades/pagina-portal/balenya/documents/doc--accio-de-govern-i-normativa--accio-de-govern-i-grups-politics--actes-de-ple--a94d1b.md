@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801740003/2018/e6be7b97-47e7-4d43-96f0-afe7861d0d91/ACTA%20PLE%2031072018.pdf"
-data: "2018"
+data: "2018-07-31"
 pdf: "https://media.seu-e.cat/acteca/801740003/2018/e6be7b97-47e7-4d43-96f0-afe7861d0d91/ACTA%20PLE%2031072018.pdf"
 pagines: 34
 paraules: 1834

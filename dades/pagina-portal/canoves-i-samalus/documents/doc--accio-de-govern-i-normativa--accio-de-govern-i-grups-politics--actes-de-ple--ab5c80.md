@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2025/938e8b62-7602-413b-b16e-06200cd8891b/acta%20extra%20urgent%20desembre%2023-12-2025.pdf"
-data: "2025"
+data: "2025-12-23"
 pdf: "https://media.seu-e.cat/acteca/804250006/2025/938e8b62-7602-413b-b16e-06200cd8891b/acta%20extra%20urgent%20desembre%2023-12-2025.pdf"
 pagines: 2
 paraules: 301

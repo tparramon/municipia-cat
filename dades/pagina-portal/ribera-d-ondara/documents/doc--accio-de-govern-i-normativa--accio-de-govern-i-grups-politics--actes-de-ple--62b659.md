@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2021/28b97be0-e5a2-407f-a2f0-6fb9b0a1d34a/ACTA%20PEX%20NUM.%204-2021%20DE%2016-07-2021%20PUBLICAR.pdf"
-data: "2021"
+data: "2021-07-16"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2021/28b97be0-e5a2-407f-a2f0-6fb9b0a1d34a/ACTA%20PEX%20NUM.%204-2021%20DE%2016-07-2021%20PUBLICAR.pdf"
 pagines: 4
 paraules: 1314

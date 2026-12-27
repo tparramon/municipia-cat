@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 177/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+177+ADJUDICA+CAMI+ESCLOSES+ARFA+26112024.pdf/dc61323b-c13f-493e-a392-5febe9f4fcc7"
-data: "2024"
+data: "2024-11-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+177+ADJUDICA+CAMI+ESCLOSES+ARFA+26112024.pdf/dc61323b-c13f-493e-a392-5febe9f4fcc7"
 pagines: 2
 paraules: 501

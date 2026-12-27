@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2024/8509bb27-fdb5-45af-91e6-f3c34847f90f/ACTA%20PLE%20ORDINARI%2029072024.pdf"
-data: "2024"
+data: "2024-07-29"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2024/8509bb27-fdb5-45af-91e6-f3c34847f90f/ACTA%20PLE%20ORDINARI%2029072024.pdf"
 pagines: 26
 paraules: 10405

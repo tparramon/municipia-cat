@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2016/78073a70-2dd1-4005-980b-b2092557e480/Esborrany%20Acta%20del%20Ple%204-2016%20de%2028-04-2016.pdf"
-data: "2016"
+data: "2016-04-28"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2016/78073a70-2dd1-4005-980b-b2092557e480/Esborrany%20Acta%20del%20Ple%204-2016%20de%2028-04-2016.pdf"
 pagines: 20
 paraules: 8409

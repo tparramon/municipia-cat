@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08216"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821660009/2018/a540f21f-99f7-45c9-acb8-d06a3eeac2fd/02-2018-ACTA%20PLE%20ORDINARI%2013-03-2018.pdf"
-data: "2018"
+data: "2018-03-13"
 pdf: "https://media.seu-e.cat/acteca/821660009/2018/a540f21f-99f7-45c9-acb8-d06a3eeac2fd/02-2018-ACTA%20PLE%20ORDINARI%2013-03-2018.pdf"
 pagines: 20
 paraules: 10363

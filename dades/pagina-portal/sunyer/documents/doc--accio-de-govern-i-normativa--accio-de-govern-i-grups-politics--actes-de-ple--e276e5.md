@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2019/6d4fcc0e-5910-4647-8da9-fe62bd45a11b/PLE%20extraordinari%2012-12-19.pdf"
-data: "2012-12-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2019/6d4fcc0e-5910-4647-8da9-fe62bd45a11b/PLE%20extraordinari%2012-12-19.pdf"
 pagines: 4
 paraules: 1483

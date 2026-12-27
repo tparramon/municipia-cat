@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08259"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825920002/2026/8b32ddaa-d512-4ecf-8365-a28c0f8b8f1e/2.%20Acta%202-2026,%20ple%20de%2026-03-2026%20ratificada.pdf"
-data: "2026"
+data: "2026-03-26"
 pdf: "https://media.seu-e.cat/acteca/825920002/2026/8b32ddaa-d512-4ecf-8365-a28c0f8b8f1e/2.%20Acta%202-2026,%20ple%20de%2026-03-2026%20ratificada.pdf"
 pagines: 15
 paraules: 6998

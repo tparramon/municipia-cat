@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2021/10fb64f7-3282-40f3-b58e-5d092c2ac8cc/PLE%20EXTRA%20URGENT%2020012021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/823970005/2021/10fb64f7-3282-40f3-b58e-5d092c2ac8cc/PLE%20EXTRA%20URGENT%2020012021.pdf"
 pagines: 4
 paraules: 1597

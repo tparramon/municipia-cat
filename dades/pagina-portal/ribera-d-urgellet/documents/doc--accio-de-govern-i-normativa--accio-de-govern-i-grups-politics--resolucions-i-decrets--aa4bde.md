@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 45/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+45+INICI+EXPEDIENT+07032024.pdf/d228097c-f338-44ef-b526-9171fa79e73d"
-data: "2024"
+data: "2024-03-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+45+INICI+EXPEDIENT+07032024.pdf/d228097c-f338-44ef-b526-9171fa79e73d"
 pagines: 2
 paraules: 389

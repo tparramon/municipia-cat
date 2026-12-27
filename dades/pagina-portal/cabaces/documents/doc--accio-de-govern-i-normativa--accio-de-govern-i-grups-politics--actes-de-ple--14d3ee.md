@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2013/59e78b17-21a7-4128-a2d0-c946e679548c/ACTA%20%2029-4-2013.pdf"
-data: "2013"
+data: "2013-04-29"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2013/59e78b17-21a7-4128-a2d0-c946e679548c/ACTA%20%2029-4-2013.pdf"
 pagines: 12
 paraules: 5317

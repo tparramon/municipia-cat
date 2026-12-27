@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25094"
 titol: "DOGC NÚM. 4851-28.3.2007"
 url: "https://www.foradada.cat/ajuntament/informacio-urbanistica/normes-subsidiaries-de-planejament/dogc-num-4851-28-3-2007.pdf/@@download/file"
-data: "2007"
+data: "2007-03-28"
 pdf: "https://www.foradada.cat/ajuntament/informacio-urbanistica/normes-subsidiaries-de-planejament/dogc-num-4851-28-3-2007.pdf/@@download/file"
 pagines: 2
 paraules: 919

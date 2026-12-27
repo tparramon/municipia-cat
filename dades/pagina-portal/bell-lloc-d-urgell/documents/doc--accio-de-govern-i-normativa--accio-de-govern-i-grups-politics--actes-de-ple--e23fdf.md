@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25048"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2504850006/2021/af6491b0-fdd5-4aa8-8c74-3381c6356274/ACTA%20PLE%2002-02-2021.pdf"
-data: "2021"
+data: "2021-02-02"
 pdf: "https://media.seu-e.cat/acteca/2504850006/2021/af6491b0-fdd5-4aa8-8c74-3381c6356274/ACTA%20PLE%2002-02-2021.pdf"
 pagines: 4
 paraules: 1097

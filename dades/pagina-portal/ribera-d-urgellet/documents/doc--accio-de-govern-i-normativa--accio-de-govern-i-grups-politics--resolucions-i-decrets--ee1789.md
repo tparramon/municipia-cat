@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 60/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+60+LLIC+OBRES+PABLO+COSIO+08052023.pdf/814d0fbe-6896-42d6-84a2-e60b03292220"
-data: "2023"
+data: "2023-05-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+60+LLIC+OBRES+PABLO+COSIO+08052023.pdf/814d0fbe-6896-42d6-84a2-e60b03292220"
 pagines: 2
 paraules: 568

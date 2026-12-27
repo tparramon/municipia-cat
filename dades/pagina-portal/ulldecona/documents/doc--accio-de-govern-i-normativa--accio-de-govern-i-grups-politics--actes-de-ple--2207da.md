@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315670005/2022/52afa120-9f9b-4208-bb53-5f00e183effd/2022_06_ActaPM05092022.pdf"
-data: "2022"
+data: "2022-09-05"
 pdf: "https://media.seu-e.cat/acteca/4315670005/2022/52afa120-9f9b-4208-bb53-5f00e183effd/2022_06_ActaPM05092022.pdf"
 pagines: 42
 paraules: 24241

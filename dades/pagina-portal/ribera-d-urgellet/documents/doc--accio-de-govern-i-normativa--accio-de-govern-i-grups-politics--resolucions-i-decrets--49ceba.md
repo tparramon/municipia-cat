@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 131/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+131+PRORROGA+ANA+ESTANY+05102021.pdf/185a43ea-96e2-4a17-b776-ca22408ac411"
-data: "2021"
+data: "2021-10-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+131+PRORROGA+ANA+ESTANY+05102021.pdf/185a43ea-96e2-4a17-b776-ca22408ac411"
 pagines: 1
 paraules: 301

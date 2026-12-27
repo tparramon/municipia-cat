@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Acta Ple municipal 8 de juliol de 2021 - Ordinari"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2021/ACTA_PLE_4-2021_ORDNARI_08072021.pdf"
-data: "2021"
+data: "2021-07-08"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2021/ACTA_PLE_4-2021_ORDNARI_08072021.pdf"
 pagines: 4
 paraules: 1245

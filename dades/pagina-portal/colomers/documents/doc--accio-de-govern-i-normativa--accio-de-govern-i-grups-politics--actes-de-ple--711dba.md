@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17055"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705580001/2026/7e98e106-01ed-43fd-9835-a14b04ba74e7/Acta%20Ple%20Ordinari%2023-07-26.pdf"
-data: "2023-07-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/1705580001/2026/7e98e106-01ed-43fd-9835-a14b04ba74e7/Acta%20Ple%20Ordinari%2023-07-26.pdf"
 pagines: 81
 paraules: 32369

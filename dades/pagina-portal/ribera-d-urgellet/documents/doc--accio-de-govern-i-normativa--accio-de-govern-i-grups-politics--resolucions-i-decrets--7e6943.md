@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 142/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+142+LLIC+OBRES+JOAN+CERDA%C3%91A+09112021.pdf/c03b20d9-b63e-4969-9681-1a46df1d1bde"
-data: "2021"
+data: "2021-11-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+142+LLIC+OBRES+JOAN+CERDA%C3%91A+09112021.pdf/c03b20d9-b63e-4969-9681-1a46df1d1bde"
 pagines: 2
 paraules: 568

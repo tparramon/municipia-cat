@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2014/4bbd0032-34f9-4113-aeb7-c40a51961035/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%20I%20URGENT%20de%2024-02-14.pdf"
-data: "2024-02-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2014/4bbd0032-34f9-4113-aeb7-c40a51961035/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%20I%20URGENT%20de%2024-02-14.pdf"
 pagines: 6
 paraules: 4111

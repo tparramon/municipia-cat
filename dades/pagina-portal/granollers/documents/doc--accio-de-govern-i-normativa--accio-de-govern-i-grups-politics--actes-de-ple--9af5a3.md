@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809610007/2023/26fac560-e627-4be5-a22c-0f25193ae764/Acta%20Ple%2010-07-2023%20Cartip%e0s.pdf"
-data: "2023"
+data: "2023-07-10"
 pdf: "https://media.seu-e.cat/acteca/809610007/2023/26fac560-e627-4be5-a22c-0f25193ae764/Acta%20Ple%2010-07-2023%20Cartip%e0s.pdf"
 pagines: 42
 paraules: 16278

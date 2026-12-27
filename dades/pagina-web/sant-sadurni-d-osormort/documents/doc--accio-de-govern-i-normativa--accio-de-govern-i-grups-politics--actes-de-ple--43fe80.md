@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Acta del Ple del dia 1 de juny de 2026"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/03_2026/ACTA_PLE_3_2026_ORDINARI_01062026.pdf"
-data: "2026"
+data: "2026-06-01"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/03_2026/ACTA_PLE_3_2026_ORDINARI_01062026.pdf"
 pagines: 6
 paraules: 2795

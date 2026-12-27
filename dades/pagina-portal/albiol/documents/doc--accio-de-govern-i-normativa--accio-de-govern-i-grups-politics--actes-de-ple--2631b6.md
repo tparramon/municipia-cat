@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2011/7729a1e7-176d-4676-b988-1404e9fc92ac/ACTA%206-%2013-09-11.doc"
-data: "2013-09-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2011/7729a1e7-176d-4676-b988-1404e9fc92ac/ACTA%206-%2013-09-11.doc"
 pagines: 1
 paraules: 2146

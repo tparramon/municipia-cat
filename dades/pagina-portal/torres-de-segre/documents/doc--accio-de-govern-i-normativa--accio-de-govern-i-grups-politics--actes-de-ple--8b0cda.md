@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2012/99275f4d-540d-4b49-9f4d-c10c792fee2c/PLE%202013%2018%20ORDINARIA%202013-01-14.pdf"
-data: "2012"
+data: "2013-01-14"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2012/99275f4d-540d-4b49-9f4d-c10c792fee2c/PLE%202013%2018%20ORDINARIA%202013-01-14.pdf"
 pagines: 22
 paraules: 17188

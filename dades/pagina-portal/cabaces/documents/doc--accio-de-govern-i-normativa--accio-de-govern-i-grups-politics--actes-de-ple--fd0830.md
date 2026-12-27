@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2013/502d66e2-03ac-4f8e-bbfa-56a16356623a/ACTA%201-3-2013.pdf"
-data: "2013"
+data: "2013-03-01"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2013/502d66e2-03ac-4f8e-bbfa-56a16356623a/ACTA%201-3-2013.pdf"
 pagines: 15
 paraules: 9366

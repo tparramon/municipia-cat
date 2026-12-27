@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2013/beb36d58-ad5b-4529-ae4c-4f74eeb1a32e/Acta%20n%fam.5_SO_Ple%2023072013.pdf"
-data: "2013"
+data: "2013-07-23"
 pdf: "https://media.seu-e.cat/acteca/825890004/2013/beb36d58-ad5b-4529-ae4c-4f74eeb1a32e/Acta%20n%fam.5_SO_Ple%2023072013.pdf"
 pagines: 15
 paraules: 8408

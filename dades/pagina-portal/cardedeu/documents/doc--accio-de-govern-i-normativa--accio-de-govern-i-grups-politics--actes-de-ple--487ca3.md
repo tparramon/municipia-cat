@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2022/15051391-d666-4cce-a5f2-aae4bda9d6c8/11%20-%20Acta%20n%BA%2011%20-%20Ple%2027-10-2022.pdf"
-data: "2022"
+data: "2022-10-27"
 pdf: "https://media.seu-e.cat/acteca/804620002/2022/15051391-d666-4cce-a5f2-aae4bda9d6c8/11%20-%20Acta%20n%BA%2011%20-%20Ple%2027-10-2022.pdf"
 pagines: 312
 paraules: 130358

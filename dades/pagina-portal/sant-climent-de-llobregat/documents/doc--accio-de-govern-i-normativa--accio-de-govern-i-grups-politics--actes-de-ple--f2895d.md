@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08204"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820420002/2019/272cc7a8-0a3e-4aff-8e2e-8aae201b26bf/Acta%20Ple%2028-11-2019_Ordin%e0ria.pdf"
-data: "2019"
+data: "2019-11-28"
 pdf: "https://media.seu-e.cat/acteca/820420002/2019/272cc7a8-0a3e-4aff-8e2e-8aae201b26bf/Acta%20Ple%2028-11-2019_Ordin%e0ria.pdf"
 pagines: 41
 paraules: 18172

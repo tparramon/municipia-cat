@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17183"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718330008/2020/e4ae2e61-e75e-4df0-88a4-09623a11fc3b/PLE%2026102020.pdf"
-data: "2020"
+data: "2020-10-26"
 pdf: "https://media.seu-e.cat/acteca/1718330008/2020/e4ae2e61-e75e-4df0-88a4-09623a11fc3b/PLE%2026102020.pdf"
 pagines: 51
 paraules: 17960

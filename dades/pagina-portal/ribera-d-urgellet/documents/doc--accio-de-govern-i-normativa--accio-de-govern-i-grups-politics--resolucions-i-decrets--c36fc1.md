@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 108/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+108+LLIC+OBRES+CTTI+07092026.pdf/3324c8ad-4da7-45d6-8673-fa8051f64dcc"
-data: "2026"
+data: "2026-09-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+108+LLIC+OBRES+CTTI+07092026.pdf/3324c8ad-4da7-45d6-8673-fa8051f64dcc"
 pagines: 4
 paraules: 1333

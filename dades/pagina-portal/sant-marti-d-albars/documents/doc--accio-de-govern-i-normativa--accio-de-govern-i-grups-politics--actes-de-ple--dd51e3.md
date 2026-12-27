@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822510007/2020/b6eca51f-6504-4b37-84f5-dedb163bdbe3/ACTA_PLE%204-2020%20ORDINARI%2029072020.pdf"
-data: "2020"
+data: "2020-07-29"
 pdf: "https://media.seu-e.cat/acteca/822510007/2020/b6eca51f-6504-4b37-84f5-dedb163bdbe3/ACTA_PLE%204-2020%20ORDINARI%2029072020.pdf"
 pagines: 5
 paraules: 335

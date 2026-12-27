@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2014/7ccd4ee9-da29-41b0-af5c-11257b81df56/7%20-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL30-12-2014.pdf"
-data: "2014"
+data: "2014-12-30"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2014/7ccd4ee9-da29-41b0-af5c-11257b81df56/7%20-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL30-12-2014.pdf"
 pagines: 9
 paraules: 1641

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25050"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2505010007/2017/4e7e51d7-ebfe-4726-9e72-82e5473639b3/ACTAPLEORDINARI2017-07-26.docx.pdf"
-data: "2017"
+data: "2017-07-26"
 pdf: "https://media.seu-e.cat/acteca/2505010007/2017/4e7e51d7-ebfe-4726-9e72-82e5473639b3/ACTAPLEORDINARI2017-07-26.docx.pdf"
 pagines: 7
 paraules: 5288

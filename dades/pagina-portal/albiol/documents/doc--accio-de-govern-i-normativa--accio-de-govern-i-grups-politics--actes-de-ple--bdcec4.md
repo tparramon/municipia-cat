@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2018/66a1d689-b1ad-4c60-b1e4-93b0d22c706f/ACTA%203_2018_EXTRAORDINARI_%2014-9-2018.pdf"
-data: "2018"
+data: "2018-09-14"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2018/66a1d689-b1ad-4c60-b1e4-93b0d22c706f/ACTA%203_2018_EXTRAORDINARI_%2014-9-2018.pdf"
 pagines: 2
 paraules: 575

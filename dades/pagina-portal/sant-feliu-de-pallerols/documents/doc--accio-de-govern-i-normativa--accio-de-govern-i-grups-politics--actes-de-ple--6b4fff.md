@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17161"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716160009/2021/57b82b84-1307-4e58-afc8-aa2f2eda839f/Acta_sense_dades_personals_ple_O25112021.pdf"
-data: "2021"
+data: "2021-11-25"
 pdf: "https://media.seu-e.cat/acteca/1716160009/2021/57b82b84-1307-4e58-afc8-aa2f2eda839f/Acta_sense_dades_personals_ple_O25112021.pdf"
 pagines: 93
 paraules: 22325

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2019/1821208e-3c61-45bb-b61a-e31697d5dfde/N%BA11%20Acta%20Ple%20Ext.%20urgent%2014-10-2019.docx"
-data: "2019"
+data: "2019-10-14"
 pdf: "https://media.seu-e.cat/acteca/804250006/2019/1821208e-3c61-45bb-b61a-e31697d5dfde/N%BA11%20Acta%20Ple%20Ext.%20urgent%2014-10-2019.docx"
 pagines: 1
 paraules: 1579

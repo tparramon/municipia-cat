@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17211"
 titol: "Convocatòria de Ple de 18 de maig de 2017"
 url: "http://www.seu-e.cat/documents/2279800/6957767/Convocat%C3%B2ria+PO+18052017.pdf/66cef297-2434-4c4e-86c6-8b9596f1284a"
-data: "2017"
+data: "2017-05-18"
 pdf: "http://www.seu-e.cat/documents/2279800/6957767/Convocat%C3%B2ria+PO+18052017.pdf/66cef297-2434-4c4e-86c6-8b9596f1284a"
 pagines: 1
 paraules: 244

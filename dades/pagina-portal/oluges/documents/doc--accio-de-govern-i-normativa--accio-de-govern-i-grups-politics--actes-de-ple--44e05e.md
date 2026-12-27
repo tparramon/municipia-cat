@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25152"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515220002/2020/d8c0fb2f-06d9-49b9-9b51-3f6de2c20935/1.-Acta%20Ple%20Ordinari%2031-1-2020.pdf"
-data: "2020"
+data: "2020-01-31"
 pdf: "https://media.seu-e.cat/acteca/2515220002/2020/d8c0fb2f-06d9-49b9-9b51-3f6de2c20935/1.-Acta%20Ple%20Ordinari%2031-1-2020.pdf"
 pagines: 17
 paraules: 1278

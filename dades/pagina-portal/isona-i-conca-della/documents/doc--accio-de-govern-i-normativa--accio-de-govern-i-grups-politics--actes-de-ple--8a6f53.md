@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2014/054a58b3-2584-4822-9a69-8aae49afb6ce/87.-%20Acta%20Plenari%20Ordinari%2003-2014%2003-04-14.pdf"
-data: "2003-04-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2014/054a58b3-2584-4822-9a69-8aae49afb6ce/87.-%20Acta%20Plenari%20Ordinari%2003-2014%2003-04-14.pdf"
 pagines: 21
 paraules: 8835

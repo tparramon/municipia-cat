@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 140/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+140+DESPRECINTAR+COMPTADOR+SOTA+VILA+5+29102021.pdf/e4fd9672-b456-4172-9e0d-8609aa8e74b8"
-data: "2021"
+data: "2021-10-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+140+DESPRECINTAR+COMPTADOR+SOTA+VILA+5+29102021.pdf/e4fd9672-b456-4172-9e0d-8609aa8e74b8"
 pagines: 1
 paraules: 130

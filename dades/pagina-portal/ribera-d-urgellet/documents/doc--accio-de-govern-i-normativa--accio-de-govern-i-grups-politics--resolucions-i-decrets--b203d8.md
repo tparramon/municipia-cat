@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 182/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+182+PRORROGA+LLIC+OBRES+MANEL+PINO+10122024.pdf/14d37977-75ea-4aa4-b764-b367420edd35"
-data: "2024"
+data: "2024-12-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+182+PRORROGA+LLIC+OBRES+MANEL+PINO+10122024.pdf/14d37977-75ea-4aa4-b764-b367420edd35"
 pagines: 5
 paraules: 1317

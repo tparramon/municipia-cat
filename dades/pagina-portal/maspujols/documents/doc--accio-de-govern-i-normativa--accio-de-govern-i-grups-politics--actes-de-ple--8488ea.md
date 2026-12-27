@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308100000/2019/4d054505-bcb8-45b1-b903-0188eae25446/2.%20Ple%20extraordinari%20urgent%2020-12-19.pdf"
-data: "2020-12-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4308100000/2019/4d054505-bcb8-45b1-b903-0188eae25446/2.%20Ple%20extraordinari%20urgent%2020-12-19.pdf"
 pagines: 8
 paraules: 2927

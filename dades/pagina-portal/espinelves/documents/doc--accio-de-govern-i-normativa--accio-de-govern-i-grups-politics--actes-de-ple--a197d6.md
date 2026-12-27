@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2024/8c2967a3-0ce5-4d80-8281-4ab9b2b3c7d7/acta%20ple%20ordinari%2024042024.pdf"
-data: "2024"
+data: "2024-04-24"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2024/8c2967a3-0ce5-4d80-8281-4ab9b2b3c7d7/acta%20ple%20ordinari%2024042024.pdf"
 pagines: 16
 paraules: 6538

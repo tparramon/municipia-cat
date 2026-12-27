@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2024/923df5b7-455c-414b-86fd-4b5099f1d68d/PleOrdinari_24012024.pdf"
-data: "2024"
+data: "2024-01-24"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2024/923df5b7-455c-414b-86fd-4b5099f1d68d/PleOrdinari_24012024.pdf"
 pagines: 25
 paraules: 12557

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704120002/2014/b0268d6e-a7ae-4cdb-8d78-ae077c755a21/04.%20PLE%20EXTRAORDINARI%20I%20URGENT%2029-04-2014.PDF"
-data: "2014"
+data: "2014-04-29"
 pdf: "https://media.seu-e.cat/acteca/1704120002/2014/b0268d6e-a7ae-4cdb-8d78-ae077c755a21/04.%20PLE%20EXTRAORDINARI%20I%20URGENT%2029-04-2014.PDF"
 pagines: 7
 paraules: 2166

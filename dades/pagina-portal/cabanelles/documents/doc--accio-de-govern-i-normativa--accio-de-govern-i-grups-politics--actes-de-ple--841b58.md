@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2022/b4ae65fd-6b44-46f1-994f-3f21c8c5395e/Acta%20ple%202.2022%20ordinari%20mar%e7%2009032022.pdf"
-data: "2022"
+data: "2022-03-09"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2022/b4ae65fd-6b44-46f1-994f-3f21c8c5395e/Acta%20ple%202.2022%20ordinari%20mar%e7%2009032022.pdf"
 pagines: 30
 paraules: 12203

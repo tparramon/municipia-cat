@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Modificació de pressupost 07/2022"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2022/decret-2022decr000234-modificaciode-pressupost-07_2022-per-generacio-de-credits-02052022.pdf/view"
-data: "2022"
+data: "2022-05-02"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2022/decret-2022decr000234-modificaciode-pressupost-07_2022-per-generacio-de-credits-02052022.pdf/view"
 pagines: 5
 paraules: 653

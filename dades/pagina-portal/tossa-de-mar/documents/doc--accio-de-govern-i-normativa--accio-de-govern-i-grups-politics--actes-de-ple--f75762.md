@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17202"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720230008/2025/0c01658c-94ff-4f21-84e7-4c043907235f/Acta%20ple_ACTA%20DEL%20PLENO%202025-0006%20[Acta%20de%20la%20sessi%f3%2018-09-2025].pdf"
-data: "2025"
+data: "2025-09-18"
 pdf: "https://media.seu-e.cat/acteca/1720230008/2025/0c01658c-94ff-4f21-84e7-4c043907235f/Acta%20ple_ACTA%20DEL%20PLENO%202025-0006%20[Acta%20de%20la%20sessi%f3%2018-09-2025].pdf"
 pagines: 48
 paraules: 13309

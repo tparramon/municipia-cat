@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2021/3c8c42af-ec7e-438d-b072-7bef0f6553db/ACTA%20SESSIO%20NUMERO%204%20DEL%20PLE%20ORDINARI%2025-05-2021.pdf"
-data: "2021"
+data: "2021-05-25"
 pdf: "https://media.seu-e.cat/acteca/806920002/2021/3c8c42af-ec7e-438d-b072-7bef0f6553db/ACTA%20SESSIO%20NUMERO%204%20DEL%20PLE%20ORDINARI%2025-05-2021.pdf"
 pagines: 67
 paraules: 32722

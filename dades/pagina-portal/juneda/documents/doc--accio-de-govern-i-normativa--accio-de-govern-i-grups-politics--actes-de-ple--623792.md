@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2024/3ac94ea2-87cd-4129-879d-5170c0089b61/Acta-JGL-2023-19_2024-0001_%20JGL%209-1-2024.pdf"
-data: "2024"
+data: "2024-01-09"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2024/3ac94ea2-87cd-4129-879d-5170c0089b61/Acta-JGL-2023-19_2024-0001_%20JGL%209-1-2024.pdf"
 pagines: 5
 paraules: 1210

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2022/3b521c5d-c1e2-4ab1-b71d-efb067e97124/3-22%20ACTA%20SESSI%d3%20PLE%20DEL%2001-12-2022.pdf"
-data: "2022"
+data: "2022-12-01"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2022/3b521c5d-c1e2-4ab1-b71d-efb067e97124/3-22%20ACTA%20SESSI%d3%20PLE%20DEL%2001-12-2022.pdf"
 pagines: 25
 paraules: 11360

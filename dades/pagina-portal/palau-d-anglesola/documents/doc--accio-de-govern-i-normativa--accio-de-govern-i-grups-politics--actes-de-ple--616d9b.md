@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2019/a84d3e1d-f52c-4d96-ace6-dc4aed50bf8d/8.-%20Certificat%20membres%20Meses%2015-10-19.pdf"
-data: "2015-10-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2019/a84d3e1d-f52c-4d96-ace6-dc4aed50bf8d/8.-%20Certificat%20membres%20Meses%2015-10-19.pdf"
 pagines: 3
 paraules: 776

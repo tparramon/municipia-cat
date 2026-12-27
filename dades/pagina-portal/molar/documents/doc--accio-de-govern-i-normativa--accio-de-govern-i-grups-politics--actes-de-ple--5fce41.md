@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308590004/2012/7760a102-e055-4c6b-aab5-04c1b555b63b/acta%2013-01-2012.doc"
-data: "2012"
+data: "2012-01-13"
 pdf: "https://media.seu-e.cat/acteca/4308590004/2012/7760a102-e055-4c6b-aab5-04c1b555b63b/acta%2013-01-2012.doc"
 pagines: 1
 paraules: 832

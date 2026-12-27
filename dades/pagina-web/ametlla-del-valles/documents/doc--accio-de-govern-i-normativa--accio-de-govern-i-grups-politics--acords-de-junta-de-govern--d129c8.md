@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 9 de setembre de 2024"
 url: "https://www.ametlla.cat/media/repository/jgl/2024/SETEMBRE/ACORDS_APROVATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_09-09-2024.pdf"
-data: "2024"
+data: "2024-09-09"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2024/SETEMBRE/ACORDS_APROVATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_09-09-2024.pdf"
 pagines: 1
 paraules: 377

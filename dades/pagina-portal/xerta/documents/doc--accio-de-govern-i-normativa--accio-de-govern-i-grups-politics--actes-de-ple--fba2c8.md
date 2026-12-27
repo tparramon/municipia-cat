@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2015/89860659-a9ea-45b2-a47c-5c05f3a98ba0/09.%20Acta%20del%20ple%20extraordinari%20urgent%2022-05-15.pdf"
-data: "2022-05-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2015/89860659-a9ea-45b2-a47c-5c05f3a98ba0/09.%20Acta%20del%20ple%20extraordinari%20urgent%2022-05-15.pdf"
 pagines: 3
 paraules: 834

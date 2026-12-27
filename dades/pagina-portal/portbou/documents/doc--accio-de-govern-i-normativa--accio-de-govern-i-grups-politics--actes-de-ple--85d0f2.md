@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713870005/2010/7f515031-1dd6-4434-a518-f7f225b0c485/Acta%2011%20de%202-11-2010.doc"
-data: "2010"
+data: "2010-11-02"
 pdf: "https://media.seu-e.cat/acteca/1713870005/2010/7f515031-1dd6-4434-a518-f7f225b0c485/Acta%2011%20de%202-11-2010.doc"
 pagines: 1
 paraules: 486

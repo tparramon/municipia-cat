@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824760009/2012/84bf8c90-feb6-452a-8866-24edad2dd80a/Acta%20ordinaria%2024-09-2012%20per%20enviar.pdf"
-data: "2012"
+data: "2012-09-24"
 pdf: "https://media.seu-e.cat/acteca/824760009/2012/84bf8c90-feb6-452a-8866-24edad2dd80a/Acta%20ordinaria%2024-09-2012%20per%20enviar.pdf"
 pagines: 16
 paraules: 7374

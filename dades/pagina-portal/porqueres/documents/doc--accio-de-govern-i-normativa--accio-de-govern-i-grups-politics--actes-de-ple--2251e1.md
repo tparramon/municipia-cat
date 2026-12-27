@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2026/4818995a-0e13-410d-8573-62727c9ac682/ACTA%20JGL%2017072026.pdf"
-data: "2026"
+data: "2026-07-17"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2026/4818995a-0e13-410d-8573-62727c9ac682/ACTA%20JGL%2017072026.pdf"
 pagines: 8
 paraules: 3125

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple de 18 de març de 2025 - Ordinari"
 url: "https://www.elpont.cat/media/repository/plens/2025/03_MARc/02-25_Convocatoria_ple_18-03-2025.pdf"
-data: "2025"
+data: "2025-03-18"
 pdf: "https://www.elpont.cat/media/repository/plens/2025/03_MARc/02-25_Convocatoria_ple_18-03-2025.pdf"
 pagines: 2
 paraules: 616

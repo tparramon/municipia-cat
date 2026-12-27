@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17118"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711810007/2019/22d42802-c17f-4d97-9fe0-f892147abb6e/Acta_Ple_01-15-01-2019_S.pdf"
-data: "2019"
+data: "2019-01-15"
 pdf: "https://media.seu-e.cat/acteca/1711810007/2019/22d42802-c17f-4d97-9fe0-f892147abb6e/Acta_Ple_01-15-01-2019_S.pdf"
 pagines: 3
 paraules: 650

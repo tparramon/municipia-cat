@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08014"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801420002/2017/de9cb795-4d6b-4043-ab33-34a124264838/ACTA%20DE%20JUNTA%20DE%20GOVERN%202017-0021%20[Acta%2021%20JGL%2014-11-2017].pdf"
-data: "2017"
+data: "2017-11-14"
 pdf: "https://media.seu-e.cat/acteca/801420002/2017/de9cb795-4d6b-4043-ab33-34a124264838/ACTA%20DE%20JUNTA%20DE%20GOVERN%202017-0021%20[Acta%2021%20JGL%2014-11-2017].pdf"
 pagines: 20
 paraules: 7607

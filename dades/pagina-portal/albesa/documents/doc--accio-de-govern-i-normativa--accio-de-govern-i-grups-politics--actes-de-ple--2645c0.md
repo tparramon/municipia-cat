@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2014/82b1a102-b3c3-4e9d-93fa-62f3fcbb148f/ACTA%2002%20DEL%20PLE%20DE%2024-02-2014.doc"
-data: "2014"
+data: "2014-02-24"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2014/82b1a102-b3c3-4e9d-93fa-62f3fcbb148f/ACTA%2002%20DEL%20PLE%20DE%2024-02-2014.doc"
 pagines: 1
 paraules: 839

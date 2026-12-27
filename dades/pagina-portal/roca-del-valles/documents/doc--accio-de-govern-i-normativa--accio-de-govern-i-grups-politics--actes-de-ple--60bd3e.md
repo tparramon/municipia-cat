@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08181"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818100000/2012/999fe190-842a-477d-bc1e-6adddc715804/acta%20ple%20ordinari%2028-03-2012.pdf"
-data: "2012"
+data: "2012-03-28"
 pdf: "https://media.seu-e.cat/acteca/818100000/2012/999fe190-842a-477d-bc1e-6adddc715804/acta%20ple%20ordinari%2028-03-2012.pdf"
 pagines: 46
 paraules: 31138

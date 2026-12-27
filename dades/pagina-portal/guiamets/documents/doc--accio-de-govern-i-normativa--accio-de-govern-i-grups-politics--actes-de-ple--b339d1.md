@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2020/a75a8feb-0142-4351-9e53-64d6c70b7f77/8-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2025-11-2020.pdf"
-data: "2020"
+data: "2020-11-25"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2020/a75a8feb-0142-4351-9e53-64d6c70b7f77/8-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2025-11-2020.pdf"
 pagines: 10
 paraules: 2993

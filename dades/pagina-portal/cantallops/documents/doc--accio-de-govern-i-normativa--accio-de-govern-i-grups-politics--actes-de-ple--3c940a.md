@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704120002/2011/c065a481-e954-421e-911e-559882394d6e/ple%2030%2021-03-11.pdf"
-data: "2021-03-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/1704120002/2011/c065a481-e954-421e-911e-559882394d6e/ple%2030%2021-03-11.pdf"
 pagines: 7
 paraules: 2235

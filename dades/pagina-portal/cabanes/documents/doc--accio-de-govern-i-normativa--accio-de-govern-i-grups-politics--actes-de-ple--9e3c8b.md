@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17030"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703070005/2017/ddded554-8bd8-4cdf-ae97-7857e999105a/ACTA%20PLE%20N%daM%2007%20SESSI%d3%20ORDIN%c0RIA%2019%20OCTUBRE%2010102018_.pdf"
-data: "2017"
+data: "2018-10-10"
 pdf: "https://media.seu-e.cat/acteca/1703070005/2017/ddded554-8bd8-4cdf-ae97-7857e999105a/ACTA%20PLE%20N%daM%2007%20SESSI%d3%20ORDIN%c0RIA%2019%20OCTUBRE%2010102018_.pdf"
 pagines: 31
 paraules: 12203

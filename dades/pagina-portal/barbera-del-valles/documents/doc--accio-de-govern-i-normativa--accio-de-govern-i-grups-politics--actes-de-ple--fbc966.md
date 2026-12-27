@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08252"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825200000/2011/dad0839b-7bd8-4052-aeed-f180a2ec268e/5%20Acta%20ple%20CAT%2027-04-11.pdf_signat.pdf"
-data: "2027-04-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/825200000/2011/dad0839b-7bd8-4052-aeed-f180a2ec268e/5%20Acta%20ple%20CAT%2027-04-11.pdf_signat.pdf"
 pagines: 16
 paraules: 5168

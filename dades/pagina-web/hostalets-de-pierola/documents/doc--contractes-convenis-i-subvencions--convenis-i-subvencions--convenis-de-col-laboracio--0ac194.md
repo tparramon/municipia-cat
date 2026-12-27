@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni compensació econòmica Ecoparc"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_AMB-COMPENSACIO-ECONOMICA-ECOPARC-4-ANY-2023_21112023.pdf"
-data: "2024"
+data: "2023-11-21"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_AMB-COMPENSACIO-ECONOMICA-ECOPARC-4-ANY-2023_21112023.pdf"
 pagines: 7
 paraules: 2012

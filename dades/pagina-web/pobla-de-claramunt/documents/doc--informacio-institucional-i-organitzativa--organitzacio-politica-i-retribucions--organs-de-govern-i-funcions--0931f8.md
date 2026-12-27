@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "DECRET CONVOCATÒRIA Ple extraordinari 15 de desembre del 2022"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2022/DECRET_CONVOCATORIA_Ple_extraordinari_15-12-2022_.pdf"
-data: "2022"
+data: "2022-12-15"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2022/DECRET_CONVOCATORIA_Ple_extraordinari_15-12-2022_.pdf"
 pagines: 2
 paraules: 686

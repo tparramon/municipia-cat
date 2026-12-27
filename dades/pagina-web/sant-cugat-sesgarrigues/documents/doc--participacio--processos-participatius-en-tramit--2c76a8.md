@@ -6,7 +6,7 @@ seccio: "participacio/processos-participatius-en-tramit"
 municipi: "08206"
 titol: "Acta 6a sessió - abril 2022"
 url: "https://www.santcugatsesgarrigues.cat/media/repository/Consell_infants/Curs_2021-2022/ACTA_REUNIO_ABRIL_25042022.pdf"
-data: "2022"
+data: "2022-04-25"
 pdf: "https://www.santcugatsesgarrigues.cat/media/repository/Consell_infants/Curs_2021-2022/ACTA_REUNIO_ABRIL_25042022.pdf"
 pagines: 5
 paraules: 1021

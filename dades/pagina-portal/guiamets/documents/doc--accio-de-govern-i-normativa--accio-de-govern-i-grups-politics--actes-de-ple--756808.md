@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2025/1d6c037c-a31c-4baa-b338-03c4e66d4bfc/9-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2006-11-2025.pdf"
-data: "2025"
+data: "2025-11-06"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2025/1d6c037c-a31c-4baa-b338-03c4e66d4bfc/9-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2006-11-2025.pdf"
 pagines: 30
 paraules: 11498

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2020/dbbaeaa2-6b72-4230-948a-fb3517d4a1bb/4%20ACTA%20PLE%2018122020.pdf"
-data: "2020"
+data: "2020-12-18"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2020/dbbaeaa2-6b72-4230-948a-fb3517d4a1bb/4%20ACTA%20PLE%2018122020.pdf"
 pagines: 4
 paraules: 933

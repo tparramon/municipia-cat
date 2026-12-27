@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 76/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+76+JOSEP+M+PLANAVILA+15062021.pdf/22c74342-c34e-4bb2-800d-07a9b05c8c50"
-data: "2021"
+data: "2021-06-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+76+JOSEP+M+PLANAVILA+15062021.pdf/22c74342-c34e-4bb2-800d-07a9b05c8c50"
 pagines: 2
 paraules: 578

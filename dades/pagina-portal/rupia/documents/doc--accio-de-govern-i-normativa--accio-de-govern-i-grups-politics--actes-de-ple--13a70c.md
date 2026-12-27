@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2013/9c6fa2c0-ca94-467f-be94-cae19c41b15f/Acta%20Ple%20Ordinari%2026032013.pdf"
-data: "2013"
+data: "2013-03-26"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2013/9c6fa2c0-ca94-467f-be94-cae19c41b15f/Acta%20Ple%20Ordinari%2026032013.pdf"
 pagines: 12
 paraules: 4259

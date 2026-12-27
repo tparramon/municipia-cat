@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821070005/2017/21427bc1-d53a-4071-979b-45e2d6a17c2e/ACTA%20DEL%20PLE%202017-0005%20[Acta%20del%20Ple%2027-10-2017].pdf"
-data: "2017"
+data: "2017-10-27"
 pdf: "https://media.seu-e.cat/acteca/821070005/2017/21427bc1-d53a-4071-979b-45e2d6a17c2e/ACTA%20DEL%20PLE%202017-0005%20[Acta%20del%20Ple%2027-10-2017].pdf"
 pagines: 4
 paraules: 1828

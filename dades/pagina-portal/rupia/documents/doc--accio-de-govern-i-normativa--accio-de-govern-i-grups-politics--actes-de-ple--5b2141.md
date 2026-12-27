@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2019/b406aa41-486a-4c0d-a6cc-0b675f74ddf4/10%20ACTA%20OCTUBRE%20EXTRAORDINAR%2025102019.pdf"
-data: "2019"
+data: "2019-10-25"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2019/b406aa41-486a-4c0d-a6cc-0b675f74ddf4/10%20ACTA%20OCTUBRE%20EXTRAORDINAR%2025102019.pdf"
 pagines: 3
 paraules: 1167

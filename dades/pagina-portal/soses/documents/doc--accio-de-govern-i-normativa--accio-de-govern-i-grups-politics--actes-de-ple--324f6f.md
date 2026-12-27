@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2012/047b7969-fce9-4dc5-95bb-576b9082239f/08-%20Ple%2030-10-2012%20Ordinari.pdf"
-data: "2012"
+data: "2012-10-30"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2012/047b7969-fce9-4dc5-95bb-576b9082239f/08-%20Ple%2030-10-2012%20Ordinari.pdf"
 pagines: 30
 paraules: 10145

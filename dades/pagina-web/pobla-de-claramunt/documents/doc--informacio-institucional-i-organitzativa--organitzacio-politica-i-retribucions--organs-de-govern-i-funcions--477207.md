@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "Edicte Ple ordinari del 20 de gener de 2021"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2021/EDICTE_Ple_sessio_ordinaria_20-01-2021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2021/EDICTE_Ple_sessio_ordinaria_20-01-2021.pdf"
 pagines: 2
 paraules: 658

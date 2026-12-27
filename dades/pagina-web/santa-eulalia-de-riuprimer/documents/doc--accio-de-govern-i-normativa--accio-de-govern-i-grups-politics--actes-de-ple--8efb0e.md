@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple ordinari 30 de novembre de 2020"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2020/ACTA_PLE_ORD_30112020.pdf"
-data: "2020"
+data: "2020-11-30"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2020/ACTA_PLE_ORD_30112020.pdf"
 pagines: 10
 paraules: 4461

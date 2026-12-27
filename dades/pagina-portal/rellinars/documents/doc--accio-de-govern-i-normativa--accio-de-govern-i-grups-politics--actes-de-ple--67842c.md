@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2018/0386206b-baa9-4918-adbb-132cf3b76db0/Acta%20PLE%205%20extraordinari%20urgent%20data%2031102018.pdf"
-data: "2018"
+data: "2018-10-31"
 pdf: "https://media.seu-e.cat/acteca/817990004/2018/0386206b-baa9-4918-adbb-132cf3b76db0/Acta%20PLE%205%20extraordinari%20urgent%20data%2031102018.pdf"
 pagines: 16
 paraules: 956

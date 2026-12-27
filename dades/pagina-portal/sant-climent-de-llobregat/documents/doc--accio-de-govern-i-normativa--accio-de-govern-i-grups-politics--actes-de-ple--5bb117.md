@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08204"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820420002/2019/74dc3c23-23b2-4cc8-9bc1-8f38016f1667/20191205_ACTA%20DEL%20PLE%202019-0011%20[Acta%20N%BA%2010-2019%20de%20data%20%2026-9-2019].pdf"
-data: "2019"
+data: "2019-09-26"
 pdf: "https://media.seu-e.cat/acteca/820420002/2019/74dc3c23-23b2-4cc8-9bc1-8f38016f1667/20191205_ACTA%20DEL%20PLE%202019-0011%20[Acta%20N%BA%2010-2019%20de%20data%20%2026-9-2019].pdf"
 pagines: 51
 paraules: 20042

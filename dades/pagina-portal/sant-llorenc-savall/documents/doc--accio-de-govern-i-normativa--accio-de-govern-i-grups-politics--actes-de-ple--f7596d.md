@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2018/f46c846b-b57d-46cc-a79d-1c927e0c7313/ACTA%20PLE%20MUNICIPAL%2029-11-2018.pdf"
-data: "2018"
+data: "2018-11-29"
 pdf: "https://media.seu-e.cat/acteca/822330008/2018/f46c846b-b57d-46cc-a79d-1c927e0c7313/ACTA%20PLE%20MUNICIPAL%2029-11-2018.pdf"
 pagines: 26
 paraules: 10660

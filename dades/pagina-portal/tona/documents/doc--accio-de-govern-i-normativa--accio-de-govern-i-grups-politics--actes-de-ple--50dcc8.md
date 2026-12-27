@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2017/fb66278f-7975-43a4-9ed8-8a004b4f0336/Acta%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20Ple%20del%20dia%2018-10-2017.pdf"
-data: "2017"
+data: "2017-10-18"
 pdf: "https://media.seu-e.cat/acteca/828300000/2017/fb66278f-7975-43a4-9ed8-8a004b4f0336/Acta%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20Ple%20del%20dia%2018-10-2017.pdf"
 pagines: 8
 paraules: 3040

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 109/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+109+LLIC+OBRES+FERNANDO+DE+JESUS+09072024+%281%29.pdf/39e81516-6332-4c31-b753-f9147f5fb3e2"
-data: "2024"
+data: "2024-07-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+109+LLIC+OBRES+FERNANDO+DE+JESUS+09072024+%281%29.pdf/39e81516-6332-4c31-b753-f9147f5fb3e2"
 pagines: 7
 paraules: 2003

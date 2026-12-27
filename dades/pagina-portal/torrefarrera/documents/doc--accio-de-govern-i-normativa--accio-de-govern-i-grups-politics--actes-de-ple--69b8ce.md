@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2021/745b773a-d3f5-4805-a5ab-cd46ffcb7a3d/Acta%20Ple%208-11-2021.pdf"
-data: "2021"
+data: "2021-11-08"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2021/745b773a-d3f5-4805-a5ab-cd46ffcb7a3d/Acta%20Ple%208-11-2021.pdf"
 pagines: 40
 paraules: 19401

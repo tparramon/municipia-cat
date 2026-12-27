@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814960009/2021/5f1bed03-f9e5-4029-ad00-2054a960b570/ACTA%20PLE%2019052021.pdf"
-data: "2021"
+data: "2021-05-19"
 pdf: "https://media.seu-e.cat/acteca/814960009/2021/5f1bed03-f9e5-4029-ad00-2054a960b570/ACTA%20PLE%2019052021.pdf"
 pagines: 19
 paraules: 6278

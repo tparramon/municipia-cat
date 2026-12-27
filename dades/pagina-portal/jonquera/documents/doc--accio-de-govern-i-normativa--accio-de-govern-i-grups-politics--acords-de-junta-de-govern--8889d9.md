@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17086"
 titol: "24 04 2024"
 url: "https://www.seu-e.cat/documents/1679215/16943818/24-04-2024+la+jonquera.pdf/5990fc41-8d05-47f4-ba6a-1cb1bb99a17e"
-data: "2024"
+data: "2024-04-24"
 pdf: "https://www.seu-e.cat/documents/1679215/16943818/24-04-2024+la+jonquera.pdf/5990fc41-8d05-47f4-ba6a-1cb1bb99a17e"
 pagines: 2
 paraules: 388

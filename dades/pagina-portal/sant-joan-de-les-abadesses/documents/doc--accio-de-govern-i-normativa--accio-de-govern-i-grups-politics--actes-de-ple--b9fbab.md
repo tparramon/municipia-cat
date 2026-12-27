@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2018/7a79efa1-da16-4e8f-8dcb-d12e1bc35786/ACTA%20PLE%20DE%2013042018%20SIGNADA.pdf"
-data: "2018"
+data: "2018-04-13"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2018/7a79efa1-da16-4e8f-8dcb-d12e1bc35786/ACTA%20PLE%20DE%2013042018%20SIGNADA.pdf"
 pagines: 42
 paraules: 2566

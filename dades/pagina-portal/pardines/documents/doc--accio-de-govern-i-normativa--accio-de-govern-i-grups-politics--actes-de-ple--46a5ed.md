@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712540003/2013/e983442c-a541-4be0-9955-bd50ad2217fd/ACTA%20PLE%201-2-2013.doc"
-data: "2013"
+data: "2013-02-01"
 pdf: "https://media.seu-e.cat/acteca/1712540003/2013/e983442c-a541-4be0-9955-bd50ad2217fd/ACTA%20PLE%201-2-2013.doc"
 pagines: 1
 paraules: 3162

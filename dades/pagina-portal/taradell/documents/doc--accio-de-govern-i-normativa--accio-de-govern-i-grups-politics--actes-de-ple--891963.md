@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2016/16bcd106-c974-47b2-a248-c852f3d99a35/JGL%2017%202016-05-02.pdf"
-data: "2016"
+data: "2016-05-02"
 pdf: "https://media.seu-e.cat/acteca/827850006/2016/16bcd106-c974-47b2-a248-c852f3d99a35/JGL%2017%202016-05-02.pdf"
 pagines: 10
 paraules: 3943

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2019/687ab6f6-e186-4e78-8612-e921d441dad4/ACTA%20PE%2016052019.pdf"
-data: "2019"
+data: "2019-05-16"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2019/687ab6f6-e186-4e78-8612-e921d441dad4/ACTA%20PE%2016052019.pdf"
 pagines: 13
 paraules: 3848

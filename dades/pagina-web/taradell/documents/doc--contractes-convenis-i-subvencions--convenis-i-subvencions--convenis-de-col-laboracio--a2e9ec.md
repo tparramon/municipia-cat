@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08278"
 titol: "Aprovació del conveni de col·laboració amb l'entitat Naise Barcelona Football 2023"
 url: "https://www.taradell.cat/documents/aprovacio-dels-convenis-de-collaboracio-esportius-i-abt-2023-12122023-124032.pdf"
-data: "2023"
+data: "2023-12-12"
 pdf: "https://www.taradell.cat/documents/aprovacio-dels-convenis-de-collaboracio-esportius-i-abt-2023-12122023-124032.pdf"
 pagines: 2
 paraules: 474

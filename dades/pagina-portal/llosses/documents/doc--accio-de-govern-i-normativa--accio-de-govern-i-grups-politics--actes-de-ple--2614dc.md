@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2022/94c95a0a-d4d2-43a7-a469-696c504a6fb7/PLE_6_03112022_SESSI%d3_EXTRAORDIN%c0RIA.pdf"
-data: "2022"
+data: "2022-11-03"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2022/94c95a0a-d4d2-43a7-a469-696c504a6fb7/PLE_6_03112022_SESSI%d3_EXTRAORDIN%c0RIA.pdf"
 pagines: 36
 paraules: 17303

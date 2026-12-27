@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08145"
 titol: "ACORD DEL PLE DE DATA 14 DE JULIOL DE 2023 D'ESTABLIMENT DE LES DEDICACIONS, RETRIBUCIONS I ASSISTENCIES"
 url: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/els-regidors-del-consistori-en-el-mandat-municipal-2015-2019/retribucions-i-bens-patrimonials-dels-carrecs-electes-municipals/retribucions-dels-carrecs-electes/acord_ple-prop-establiment-de-les-dedicacions-retribucions-i-assistencies-14072023.pdf/view"
-data: "2023"
+data: "2023-07-14"
 pdf: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/els-regidors-del-consistori-en-el-mandat-municipal-2015-2019/retribucions-i-bens-patrimonials-dels-carrecs-electes-municipals/retribucions-dels-carrecs-electes/acord_ple-prop-establiment-de-les-dedicacions-retribucions-i-assistencies-14072023.pdf/view"
 pagines: 5
 paraules: 692

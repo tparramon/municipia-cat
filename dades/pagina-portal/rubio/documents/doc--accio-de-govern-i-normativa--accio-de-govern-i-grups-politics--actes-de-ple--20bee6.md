@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818590004/2012/81a185a7-1771-4033-ae11-26cc7760e26b/Acta%20ple%20urgent%2007-02-2012.pdf"
-data: "2012"
+data: "2012-02-07"
 pdf: "https://media.seu-e.cat/acteca/818590004/2012/81a185a7-1771-4033-ae11-26cc7760e26b/Acta%20ple%20urgent%2007-02-2012.pdf"
 pagines: 4
 paraules: 1979

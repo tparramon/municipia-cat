@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 49/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+49+LLIC+OBRES+TELEFONICA+02052022.pdf/4d304e94-280e-4049-8d2d-db914c0ddfb2"
-data: "2022"
+data: "2022-05-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+49+LLIC+OBRES+TELEFONICA+02052022.pdf/4d304e94-280e-4049-8d2d-db914c0ddfb2"
 pagines: 2
 paraules: 549

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2019/9d0b61f6-8780-415d-8b4d-d36f3ed5e812/10-Acta%20n%BA%2010%20-%20Ple%2003-10-2019.pdf"
-data: "2019"
+data: "2019-10-03"
 pdf: "https://media.seu-e.cat/acteca/804620002/2019/9d0b61f6-8780-415d-8b4d-d36f3ed5e812/10-Acta%20n%BA%2010%20-%20Ple%2003-10-2019.pdf"
 pagines: 14
 paraules: 7046

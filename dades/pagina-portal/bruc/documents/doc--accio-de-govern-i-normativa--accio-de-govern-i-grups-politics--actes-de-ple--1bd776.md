@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2023/0fd5d8a7-86a6-480f-9427-df10e95b0295/ACTA%20PLE%20FEBRERpostJP08032023.pdf"
-data: "2023"
+data: "2023-03-08"
 pdf: "https://media.seu-e.cat/acteca/802530008/2023/0fd5d8a7-86a6-480f-9427-df10e95b0295/ACTA%20PLE%20FEBRERpostJP08032023.pdf"
 pagines: 25
 paraules: 9221

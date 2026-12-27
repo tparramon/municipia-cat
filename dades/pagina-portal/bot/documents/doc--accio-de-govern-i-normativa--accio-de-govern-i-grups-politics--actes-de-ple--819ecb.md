@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43032"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303260009/2018/0deaa29d-e1aa-4647-81e2-93e6125a3990/ACTA%20PLE%20ORD%206%20%2025-10-18%20DEF%201signat.pdf"
-data: "2025-10-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/4303260009/2018/0deaa29d-e1aa-4647-81e2-93e6125a3990/ACTA%20PLE%20ORD%206%20%2025-10-18%20DEF%201signat.pdf"
 pagines: 5
 paraules: 1667

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2025/391f56dc-f4ac-43c8-b826-c87f3fa4a5aa/ACTA%20PLE%20ORDINARI%2025042025.pdf"
-data: "2025"
+data: "2025-04-25"
 pdf: "https://media.seu-e.cat/acteca/823970005/2025/391f56dc-f4ac-43c8-b826-c87f3fa4a5aa/ACTA%20PLE%20ORDINARI%2025042025.pdf"
 pagines: 14
 paraules: 6024

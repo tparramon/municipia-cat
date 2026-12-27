@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2019/c1d05215-9652-4d8b-b687-4539970f00ef/2-ACTA%20SESSI%d3%20DEL%20%20PLE%20DE%2008072019.pdf"
-data: "2019"
+data: "2019-07-08"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2019/c1d05215-9652-4d8b-b687-4539970f00ef/2-ACTA%20SESSI%d3%20DEL%20%20PLE%20DE%2008072019.pdf"
 pagines: 8
 paraules: 2294

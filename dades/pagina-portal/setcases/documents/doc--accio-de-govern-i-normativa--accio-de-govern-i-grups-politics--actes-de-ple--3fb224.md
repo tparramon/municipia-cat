@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2024/68ddf9e4-c74a-4716-9a47-f0dd526d3447/ACTA%20PLE%20ORDINARI%20DE%20DATA%2012032024_compressed.pdf"
-data: "2024"
+data: "2024-03-12"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2024/68ddf9e4-c74a-4716-9a47-f0dd526d3447/ACTA%20PLE%20ORDINARI%20DE%20DATA%2012032024_compressed.pdf"
 pagines: 117
 paraules: 38081

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2015/7d6279f0-8523-4d06-91f4-e63b7af9eda1/Acta%205%20Ple%2025042015%20extra.pdf"
-data: "2015"
+data: "2015-04-25"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2015/7d6279f0-8523-4d06-91f4-e63b7af9eda1/Acta%205%20Ple%2025042015%20extra.pdf"
 pagines: 2
 paraules: 457

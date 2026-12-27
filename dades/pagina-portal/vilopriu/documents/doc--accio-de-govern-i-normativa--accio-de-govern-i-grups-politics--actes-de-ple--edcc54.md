@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2019/061d83a8-4913-4185-9cc1-fd0624f8f014/3%20Acta%2020-05-19.pdf"
-data: "2020-05-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2019/061d83a8-4913-4185-9cc1-fd0624f8f014/3%20Acta%2020-05-19.pdf"
 pagines: 2
 paraules: 429

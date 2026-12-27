@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2015/c11c6e86-93c7-438d-a49a-ae0f1892554f/11-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2014-12-2015.pdf"
-data: "2015"
+data: "2015-12-14"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2015/c11c6e86-93c7-438d-a49a-ae0f1892554f/11-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2014-12-2015.pdf"
 pagines: 6
 paraules: 1546

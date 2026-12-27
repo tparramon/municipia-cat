@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17198"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719840003/2012/8cc981d2-3d5a-4667-b951-0d1ec6e0a94b/ACTA%2018-07-2012.docx"
-data: "2012"
+data: "2012-07-18"
 pdf: "https://media.seu-e.cat/acteca/1719840003/2012/8cc981d2-3d5a-4667-b951-0d1ec6e0a94b/ACTA%2018-07-2012.docx"
 pagines: 1
 paraules: 1123

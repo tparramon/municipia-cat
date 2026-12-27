@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2021/dc8aed6b-0c09-47f7-afb1-fe592fadf72a/08-PLE%20ORDINARI%2028-09-2021.pdf"
-data: "2021"
+data: "2021-09-28"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2021/dc8aed6b-0c09-47f7-afb1-fe592fadf72a/08-PLE%20ORDINARI%2028-09-2021.pdf"
 pagines: 6
 paraules: 2341

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple de constitució del nou ajuntament del 13 de juny de 2015"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2015/ple_2015-06-13_0.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2015/ple_2015-06-13_0.pdf"
 pagines: 1
 paraules: 68

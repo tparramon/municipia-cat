@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08227"
 titol: "Llegir l'ordre del dia."
 url: "https://www.santmartisarroca.cat/media/repository/2025/Documents/Ordre_dia_Ple_2025-07-02.pdf"
-data: "2025"
+data: "2025-07-02"
 pdf: "https://www.santmartisarroca.cat/media/repository/2025/Documents/Ordre_dia_Ple_2025-07-02.pdf"
 pagines: 1
 paraules: 313

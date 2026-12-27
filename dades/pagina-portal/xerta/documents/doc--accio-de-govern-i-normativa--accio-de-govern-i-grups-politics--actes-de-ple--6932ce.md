@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2014/3fd091f7-6a28-4fd8-a8d6-4adaa7588eba/15.%20Acta%20del%20ple%20ordinari%20de%2012-12-14.pdf"
-data: "2012-12-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2014/3fd091f7-6a28-4fd8-a8d6-4adaa7588eba/15.%20Acta%20del%20ple%20ordinari%20de%2012-12-14.pdf"
 pagines: 26
 paraules: 10269

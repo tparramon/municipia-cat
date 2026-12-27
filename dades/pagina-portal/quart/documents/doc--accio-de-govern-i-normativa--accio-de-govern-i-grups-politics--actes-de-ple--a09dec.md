@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17142"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714260009/2013/4e6d3ee3-f595-4992-9112-cdf24500bb11/01%20Acta%20Ple%20Extraordinari%2019122013.docx"
-data: "2013"
+data: "2013-12-19"
 pdf: "https://media.seu-e.cat/acteca/1714260009/2013/4e6d3ee3-f595-4992-9112-cdf24500bb11/01%20Acta%20Ple%20Extraordinari%2019122013.docx"
 pagines: 1
 paraules: 5781

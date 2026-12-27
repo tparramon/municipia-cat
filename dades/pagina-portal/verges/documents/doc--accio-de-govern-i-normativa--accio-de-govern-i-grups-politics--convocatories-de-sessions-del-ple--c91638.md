@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17211"
 titol: "Convocatòria de Ple de 02 de febrer de 2017"
 url: "http://www.seu-e.cat/documents/2279800/6957767/Convocat%C3%B2ria+PO+02022017.pdf/e5665d67-4557-4da6-99fa-27ae4af39670"
-data: "2017"
+data: "2017-02-02"
 pdf: "http://www.seu-e.cat/documents/2279800/6957767/Convocat%C3%B2ria+PO+02022017.pdf/e5665d67-4557-4da6-99fa-27ae4af39670"
 pagines: 1
 paraules: 243

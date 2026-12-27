@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 125/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+125+LLIC+OBRES+MERCE+ESCALES+23102023.pdf/498e5967-e378-4247-a195-b761725a5633"
-data: "2023"
+data: "2023-10-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+125+LLIC+OBRES+MERCE+ESCALES+23102023.pdf/498e5967-e378-4247-a195-b761725a5633"
 pagines: 5
 paraules: 1213

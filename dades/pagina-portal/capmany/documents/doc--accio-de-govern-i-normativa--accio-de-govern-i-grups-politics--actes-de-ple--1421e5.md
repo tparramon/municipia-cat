@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2021/75f89c9e-f958-4f1a-8a56-102568fc5669/ACTA_PLE%20ORDINARI%20GENER%2002_2021%2028012021.pdf"
-data: "2021"
+data: "2021-01-28"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2021/75f89c9e-f958-4f1a-8a56-102568fc5669/ACTA_PLE%20ORDINARI%20GENER%2002_2021%2028012021.pdf"
 pagines: 20
 paraules: 1249

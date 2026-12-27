@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 115/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+115+PAGAMENTS+JULIOL+16072024.pdf/489ff689-3c6b-4ea4-a69f-98554afff86e"
-data: "2024"
+data: "2024-07-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+115+PAGAMENTS+JULIOL+16072024.pdf/489ff689-3c6b-4ea4-a69f-98554afff86e"
 pagines: 2
 paraules: 380

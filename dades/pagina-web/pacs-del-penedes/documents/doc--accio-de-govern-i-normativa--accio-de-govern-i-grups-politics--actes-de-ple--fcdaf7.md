@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 29 d'abril de 2019 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/05.AC-29-04-2019.SO.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/05.AC-29-04-2019.SO.pdf"
 pagines: 26
 paraules: 8838

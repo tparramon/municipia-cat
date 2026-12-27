@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17204"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720440003/2017/a527a80a-8e10-47c6-a829-88d234897474/sessi%f3%2026-07-2017.pdf"
-data: "2017"
+data: "2017-07-26"
 pdf: "https://media.seu-e.cat/acteca/1720440003/2017/a527a80a-8e10-47c6-a829-88d234897474/sessi%f3%2026-07-2017.pdf"
 pagines: 6
 paraules: 2302

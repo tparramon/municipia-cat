@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507720002/2018/4bfc39d4-67af-4c11-98ee-75583a8f88ea/2.-ACTA%20PLE%207-12-2018..pdf"
-data: "2018"
+data: "2018-12-07"
 pdf: "https://media.seu-e.cat/acteca/2507720002/2018/4bfc39d4-67af-4c11-98ee-75583a8f88ea/2.-ACTA%20PLE%207-12-2018..pdf"
 pagines: 25
 paraules: 9100

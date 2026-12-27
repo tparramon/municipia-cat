@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25172"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2517280001/2022/11fbdb99-b7ff-4ad3-8a74-1da814fdf915/ACTA%20DEL%20PLE%202022-0008%20[ACTA%20PLE%20ORDINARI%2030092022].pdf"
-data: "2022"
+data: "2022-09-30"
 pdf: "https://media.seu-e.cat/acteca/2517280001/2022/11fbdb99-b7ff-4ad3-8a74-1da814fdf915/ACTA%20DEL%20PLE%202022-0008%20[ACTA%20PLE%20ORDINARI%2030092022].pdf"
 pagines: 95
 paraules: 36061

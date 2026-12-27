@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390390004/2019/92d8999d-d1a5-46d5-b623-d7212aedbf4a/12-Ple%2022-10-2019.pdf"
-data: "2019"
+data: "2019-10-22"
 pdf: "https://media.seu-e.cat/acteca/4390390004/2019/92d8999d-d1a5-46d5-b623-d7212aedbf4a/12-Ple%2022-10-2019.pdf"
 pagines: 78
 paraules: 45759

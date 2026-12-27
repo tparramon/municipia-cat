@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica
 municipi: "17120"
 titol: "Contracte"
 url: "https://www.palau-saverdera.cat/wp-content/uploads/2025/09/CONTRACTE-24072025_DP.pdf"
-data: "2025"
+data: "2025-07-24"
 pdf: "https://www.palau-saverdera.cat/wp-content/uploads/2025/09/CONTRACTE-24072025_DP.pdf"
 pagines: 2
 paraules: 680

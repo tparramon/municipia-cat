@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 21/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+21+LLIC+OBRES+TELEFONICA+14022023.pdf/da3c11c0-c1bc-4381-b087-b2f07588c805"
-data: "2023"
+data: "2023-02-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+21+LLIC+OBRES+TELEFONICA+14022023.pdf/da3c11c0-c1bc-4381-b087-b2f07588c805"
 pagines: 2
 paraules: 559

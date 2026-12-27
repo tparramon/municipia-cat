@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i
 municipi: "17150"
 titol: "Moció Lluís Motjé i Costa: naturalista i ornitòleg (16 d'abril de 2024)"
 url: "https://media.seu-e.cat/acteca/1715010007/2024/71ee1e17-7c64-4c76-8c4e-30ca5c4cf118/ACTA%20PLE%2016042024.pdf#page=6"
-data: "2024"
+data: "2024-04-16"
 pdf: "https://media.seu-e.cat/acteca/1715010007/2024/71ee1e17-7c64-4c76-8c4e-30ca5c4cf118/ACTA%20PLE%2016042024.pdf#page=6"
 pagines: 8
 paraules: 1852

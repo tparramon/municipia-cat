@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2018/dd56d8d6-fcc9-464a-9777-2e2252cf8f99/ACTA%20DEL%20PLE%202018-0001%20[acta%2014022018].pdf"
-data: "2018"
+data: "2018-02-14"
 pdf: "https://media.seu-e.cat/acteca/816660009/2018/dd56d8d6-fcc9-464a-9777-2e2252cf8f99/ACTA%20DEL%20PLE%202018-0001%20[acta%2014022018].pdf"
 pagines: 20
 paraules: 7398

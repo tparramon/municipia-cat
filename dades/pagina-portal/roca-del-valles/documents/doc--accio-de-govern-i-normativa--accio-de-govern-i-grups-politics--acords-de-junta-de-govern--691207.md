@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-7: 10 d'abril de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-04-10-Exp205446R.pdf/ab1dd4aa-a0e9-4330-a738-37d401867516"
-data: "2026"
+data: "2026-04-10"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-04-10-Exp205446R.pdf/ab1dd4aa-a0e9-4330-a738-37d401867516"
 pagines: 1
 paraules: 242

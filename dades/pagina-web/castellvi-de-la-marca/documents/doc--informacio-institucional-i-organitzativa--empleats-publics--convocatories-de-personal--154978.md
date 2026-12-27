@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "08065"
 titol: "Acta del Tribunal Qualificador - Entrevista personal i valoració mèrits"
 url: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/convocatories_personal/peo_2024/9._ACTA_TRIBUNAL_04-06-2024.pdf"
-data: "2024"
+data: "2024-06-04"
 pdf: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/convocatories_personal/peo_2024/9._ACTA_TRIBUNAL_04-06-2024.pdf"
 pagines: 2
 paraules: 826

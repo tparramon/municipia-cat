@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2015/680ab0fd-4a89-4beb-ab64-a57d03bea5eb/ACTA%2029-01-2015.pdf"
-data: "2015"
+data: "2015-01-29"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2015/680ab0fd-4a89-4beb-ab64-a57d03bea5eb/ACTA%2029-01-2015.pdf"
 pagines: 13
 paraules: 4268

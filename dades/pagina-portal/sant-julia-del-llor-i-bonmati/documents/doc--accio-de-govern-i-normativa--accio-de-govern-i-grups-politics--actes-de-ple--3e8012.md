@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790320002/2019/4c37f881-8e07-4648-a82a-17fa0be0929d/ACTA%20PLE%20EXTRA%2024072019%206-19%20BIS.pdf"
-data: "2019"
+data: "2019-07-24"
 pdf: "https://media.seu-e.cat/acteca/1790320002/2019/4c37f881-8e07-4648-a82a-17fa0be0929d/ACTA%20PLE%20EXTRA%2024072019%206-19%20BIS.pdf"
 pagines: 10
 paraules: 690

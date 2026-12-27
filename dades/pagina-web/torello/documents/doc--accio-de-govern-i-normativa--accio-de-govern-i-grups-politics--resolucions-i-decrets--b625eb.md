@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08285"
 titol: "Decrets (fins març 2022)"
 url: "https://torello.cat/wp-content/uploads/2022/03/DECRETS-PLE-31032022.pdf"
-data: "2022"
+data: "2022-03-31"
 pdf: "https://torello.cat/wp-content/uploads/2022/03/DECRETS-PLE-31032022.pdf"
 pagines: 12
 paraules: 4435

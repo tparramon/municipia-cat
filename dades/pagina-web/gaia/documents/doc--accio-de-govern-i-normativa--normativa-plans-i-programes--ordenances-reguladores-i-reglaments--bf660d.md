@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08090"
 titol: "INFORME 9/2025, COMPTE GENERAL CORORACIONS LOCALS 2023"
 url: "https://www.gaia.cat/media/repository/INF_INFORME_9_2025__COMPTE_GENERAL_CORORACIONS_LOCALS_2025_24092025.PDF"
-data: "2025"
+data: "2025-09-24"
 pdf: "https://www.gaia.cat/media/repository/INF_INFORME_9_2025__COMPTE_GENERAL_CORORACIONS_LOCALS_2025_24092025.PDF"
 pagines: 144
 paraules: 44215

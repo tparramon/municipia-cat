@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2013/6f2a1b94-ceac-45d0-a06c-9940c9bd0c14/ACTA%20S.%20EXT.%2025-2-2013.docx"
-data: "2013"
+data: "2013-02-25"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2013/6f2a1b94-ceac-45d0-a06c-9940c9bd0c14/ACTA%20S.%20EXT.%2025-2-2013.docx"
 pagines: 1
 paraules: 1786

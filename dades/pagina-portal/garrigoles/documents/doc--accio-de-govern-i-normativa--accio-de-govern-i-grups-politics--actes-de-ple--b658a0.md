@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707670005/2018/8a04736b-1b38-42d1-9361-e123189dcc95/Acta%20Ple%2018-10-2018.pdf"
-data: "2018"
+data: "2018-10-18"
 pdf: "https://media.seu-e.cat/acteca/1707670005/2018/8a04736b-1b38-42d1-9361-e123189dcc95/Acta%20Ple%2018-10-2018.pdf"
 pagines: 2
 paraules: 645

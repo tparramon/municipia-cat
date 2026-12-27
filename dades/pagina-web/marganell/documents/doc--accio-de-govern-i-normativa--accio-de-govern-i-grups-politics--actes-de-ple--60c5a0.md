@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "Acta del Ple municipal del 10 de gener de 2022"
 url: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA_NuM._1_PLE__10012022.pdf"
-data: "2022"
+data: "2022-01-10"
 pdf: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA_NuM._1_PLE__10012022.pdf"
 pagines: 19
 paraules: 9405

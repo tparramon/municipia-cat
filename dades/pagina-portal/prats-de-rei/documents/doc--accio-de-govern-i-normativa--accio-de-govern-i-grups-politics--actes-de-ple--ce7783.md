@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817050006/2025/1153cbb2-87ac-4604-afde-b64ca4d66578/ACTA_PLE__ACTA%20PLE%20ORDINARI%201.2025%20DEL%2028.01.2025_21022025.DOCX"
-data: "2025"
+data: "2025-02-21"
 pdf: "https://media.seu-e.cat/acteca/817050006/2025/1153cbb2-87ac-4604-afde-b64ca4d66578/ACTA_PLE__ACTA%20PLE%20ORDINARI%201.2025%20DEL%2028.01.2025_21022025.DOCX"
 pagines: 1
 paraules: 3800

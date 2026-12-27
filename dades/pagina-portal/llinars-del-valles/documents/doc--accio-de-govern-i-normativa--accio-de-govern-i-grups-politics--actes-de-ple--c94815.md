@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2011/ea6ae7dc-6d07-4939-a858-e788af318db5/Acta%20Ple%20extraordinari%2026-04-11.pdf"
-data: "2026-04-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/810690004/2011/ea6ae7dc-6d07-4939-a858-e788af318db5/Acta%20Ple%20extraordinari%2026-04-11.pdf"
 pagines: 7
 paraules: 3310

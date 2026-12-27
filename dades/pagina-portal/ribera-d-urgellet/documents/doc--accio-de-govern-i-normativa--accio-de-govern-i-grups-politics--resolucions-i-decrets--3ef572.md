@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 65/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+65+PRORROGA+OBRES+PERE+ALBOS+22052023.pdf/9c88fa7d-57b4-4d75-8b57-afd37aa38760"
-data: "2023"
+data: "2023-05-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+65+PRORROGA+OBRES+PERE+ALBOS+22052023.pdf/9c88fa7d-57b4-4d75-8b57-afd37aa38760"
 pagines: 2
 paraules: 564

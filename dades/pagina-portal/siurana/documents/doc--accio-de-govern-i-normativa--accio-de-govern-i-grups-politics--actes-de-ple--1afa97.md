@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705240003/2025/28ddcc91-bc8b-4178-a211-e1278dd83599/PLE%20ORD%2028032025.pdf"
-data: "2025"
+data: "2025-03-28"
 pdf: "https://media.seu-e.cat/acteca/1705240003/2025/28ddcc91-bc8b-4178-a211-e1278dd83599/PLE%20ORD%2028032025.pdf"
 pagines: 34
 paraules: 15544

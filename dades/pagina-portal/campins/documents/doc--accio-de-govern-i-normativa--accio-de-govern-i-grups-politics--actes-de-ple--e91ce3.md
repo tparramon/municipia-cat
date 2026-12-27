@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2026/88a380dd-fb41-4a27-a3ad-a505619d1029/ACTA%20DEL%20PLE%202026-0003%20[Acta%2018-5-2026].pdf"
-data: "2026"
+data: "2026-05-18"
 pdf: "https://media.seu-e.cat/acteca/803990004/2026/88a380dd-fb41-4a27-a3ad-a505619d1029/ACTA%20DEL%20PLE%202026-0003%20[Acta%2018-5-2026].pdf"
 pagines: 20
 paraules: 7200

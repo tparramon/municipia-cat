@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2023/88e2a480-bf50-41be-8156-9bb3f1bec284/Acta%20n.%209%20de%20JGL%20DE%2005-06-2023.pdf"
-data: "2023"
+data: "2023-06-05"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2023/88e2a480-bf50-41be-8156-9bb3f1bec284/Acta%20n.%209%20de%20JGL%20DE%2005-06-2023.pdf"
 pagines: 19
 paraules: 9931

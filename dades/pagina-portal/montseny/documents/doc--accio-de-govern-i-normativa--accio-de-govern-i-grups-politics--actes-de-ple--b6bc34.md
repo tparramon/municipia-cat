@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2021/d5859698-0351-427d-88e5-6cab2c830199/Acta%20Ple%20Extraordinari%2029122021.pdf"
-data: "2021"
+data: "2021-12-29"
 pdf: "https://media.seu-e.cat/acteca/813790004/2021/d5859698-0351-427d-88e5-6cab2c830199/Acta%20Ple%20Extraordinari%2029122021.pdf"
 pagines: 35
 paraules: 20787

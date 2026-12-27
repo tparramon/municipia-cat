@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2015/4a9ef08b-01ef-4f9c-ac0d-250440b9f642/ACTA%20PLE%20DE%2024-07-15.pdf"
-data: "2024-07-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2015/4a9ef08b-01ef-4f9c-ac0d-250440b9f642/ACTA%20PLE%20DE%2024-07-15.pdf"
 pagines: 21
 paraules: 8995

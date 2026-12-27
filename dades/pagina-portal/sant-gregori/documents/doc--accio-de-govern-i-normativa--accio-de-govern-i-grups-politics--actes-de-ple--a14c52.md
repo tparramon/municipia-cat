@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2020/f644db17-1ab0-4783-ad50-edc36e53c464/2-Mar%e7%2009-03-2020_ACTA.docx"
-data: "2020"
+data: "2020-03-09"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2020/f644db17-1ab0-4783-ad50-edc36e53c464/2-Mar%e7%2009-03-2020_ACTA.docx"
 pagines: 1
 paraules: 15992

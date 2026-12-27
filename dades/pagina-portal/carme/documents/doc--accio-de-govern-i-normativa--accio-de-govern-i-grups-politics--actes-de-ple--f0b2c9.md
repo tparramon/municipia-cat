@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08048"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804840003/2025/06d68b0a-d9ad-4924-82f8-231f13468bfe/ACTA_PLE_Acta%20ple%20ext.%20urgent%2016%20de%20juny_18072025.pdf"
-data: "2025"
+data: "2025-07-18"
 pdf: "https://media.seu-e.cat/acteca/804840003/2025/06d68b0a-d9ad-4924-82f8-231f13468bfe/ACTA_PLE_Acta%20ple%20ext.%20urgent%2016%20de%20juny_18072025.pdf"
 pagines: 11
 paraules: 4785

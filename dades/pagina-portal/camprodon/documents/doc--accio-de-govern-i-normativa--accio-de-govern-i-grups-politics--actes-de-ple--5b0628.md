@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703910007/2019/1988da77-d58d-4466-92ca-5043812576b7/Acta%20Ple%20del%20dia%2012-06-2019%20Final%20de%20mandat.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/1703910007/2019/1988da77-d58d-4466-92ca-5043812576b7/Acta%20Ple%20del%20dia%2012-06-2019%20Final%20de%20mandat.pdf"
 pagines: 3
 paraules: 899

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2024/76dcf64c-48fa-4557-9f44-e823099fb67c/acta%20ple%20so%202.2024%2020032024.pdf"
-data: "2024"
+data: "2024-03-20"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2024/76dcf64c-48fa-4557-9f44-e823099fb67c/acta%20ple%20so%202.2024%2020032024.pdf"
 pagines: 57
 paraules: 18192

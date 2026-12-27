@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2024/d4041436-b987-4451-916f-0cc4977ea395/ACTAPLE2024-0006_ActaPleSessioOrdinaria12092024.pdf"
-data: "2024"
+data: "2024-09-12"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2024/d4041436-b987-4451-916f-0cc4977ea395/ACTAPLE2024-0006_ActaPleSessioOrdinaria12092024.pdf"
 pagines: 20
 paraules: 7037

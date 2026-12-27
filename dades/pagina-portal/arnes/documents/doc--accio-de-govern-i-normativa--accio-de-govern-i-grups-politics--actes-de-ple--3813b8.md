@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301890004/2015/36ff8c0c-676e-405b-9f42-6b2e661aa421/Acta%20Ple%202-9-2015_signat_signat.pdf"
-data: "2015"
+data: "2015-09-02"
 pdf: "https://media.seu-e.cat/acteca/4301890004/2015/36ff8c0c-676e-405b-9f42-6b2e661aa421/Acta%20Ple%202-9-2015_signat_signat.pdf"
 pagines: 4
 paraules: 1303

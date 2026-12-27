@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 64/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+64++PAGAMENTS+MAIG%2Cweb+18052023.pdf/b865af62-bf63-41e3-b09a-488ae52733a9"
-data: "2023"
+data: "2023-05-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+64++PAGAMENTS+MAIG%2Cweb+18052023.pdf/b865af62-bf63-41e3-b09a-488ae52733a9"
 pagines: 1
 paraules: 131

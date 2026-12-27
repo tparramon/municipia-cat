@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Acta del Ple del dia 26 de novembre de 2025"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2025/06_2025_26112025/ACTA_PLE_6_2025_ORDINARI_26112025.pdf"
-data: "2025"
+data: "2025-11-26"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2025/06_2025_26112025/ACTA_PLE_6_2025_ORDINARI_26112025.pdf"
 pagines: 10
 paraules: 6079

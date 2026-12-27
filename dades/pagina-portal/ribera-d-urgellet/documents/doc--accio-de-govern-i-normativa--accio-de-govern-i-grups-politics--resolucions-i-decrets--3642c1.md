@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 115/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+115+SOL+SUBVENCIO+CONSELL+CATALA+ESPORT+17112025.pdf/c3acafb9-202c-4c84-8876-9e35350cf6cd"
-data: "2025"
+data: "2025-11-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+115+SOL+SUBVENCIO+CONSELL+CATALA+ESPORT+17112025.pdf/c3acafb9-202c-4c84-8876-9e35350cf6cd"
 pagines: 2
 paraules: 455

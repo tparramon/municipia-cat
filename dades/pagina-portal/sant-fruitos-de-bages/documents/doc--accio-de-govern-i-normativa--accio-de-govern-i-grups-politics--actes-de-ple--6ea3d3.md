@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2016/73f26b9f-62e6-401d-a05b-78eab70d85f0/20161214%20%20ACTA%20def%20PO%2012-12-16%20X%20ADM-signat.pdf"
-data: "2012-12-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/821350006/2016/73f26b9f-62e6-401d-a05b-78eab70d85f0/20161214%20%20ACTA%20def%20PO%2012-12-16%20X%20ADM-signat.pdf"
 pagines: 135
 paraules: 36839

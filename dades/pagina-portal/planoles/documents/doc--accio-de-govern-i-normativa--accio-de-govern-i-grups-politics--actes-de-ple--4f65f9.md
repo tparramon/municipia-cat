@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2019/edc03927-4ee1-43e2-aa2f-7aadec115291/3.ACTA%2001-04-19%20extra.pdf"
-data: "2001-04-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2019/edc03927-4ee1-43e2-aa2f-7aadec115291/3.ACTA%2001-04-19%20extra.pdf"
 pagines: 3
 paraules: 201

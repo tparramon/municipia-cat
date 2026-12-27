@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2021/07be90be-e606-4a29-8bb1-3c89e779706b/ACTA%20JGL%2005112021%20EXT.pdf"
-data: "2021"
+data: "2021-11-05"
 pdf: "https://media.seu-e.cat/acteca/823310007/2021/07be90be-e606-4a29-8bb1-3c89e779706b/ACTA%20JGL%2005112021%20EXT.pdf"
 pagines: 7
 paraules: 2656

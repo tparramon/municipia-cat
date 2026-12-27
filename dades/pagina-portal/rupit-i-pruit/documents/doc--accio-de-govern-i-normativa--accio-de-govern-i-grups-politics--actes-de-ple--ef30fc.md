@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2020/49a4b7cd-4bd8-4a05-8cdb-d5eabf26bc29/ACTA%2029092020%20%20EXTRAORDINARIA.pdf"
-data: "2020"
+data: "2020-09-29"
 pdf: "https://media.seu-e.cat/acteca/890190004/2020/49a4b7cd-4bd8-4a05-8cdb-d5eabf26bc29/ACTA%2029092020%20%20EXTRAORDINARIA.pdf"
 pagines: 3
 paraules: 1351

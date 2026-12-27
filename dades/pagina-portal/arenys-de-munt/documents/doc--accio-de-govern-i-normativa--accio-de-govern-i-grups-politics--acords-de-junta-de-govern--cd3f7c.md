@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08007"
 titol: "Junta de Govern de 25 de gener de 2016"
 url: "https://seu-e.cat/documents/2474803/3390323/ACORDS+JUNTA+25012016.pdf/fce39c71-0cf4-42c5-8e0e-8007d5648652"
-data: "2016"
+data: "2016-01-25"
 pdf: "https://seu-e.cat/documents/2474803/3390323/ACORDS+JUNTA+25012016.pdf/fce39c71-0cf4-42c5-8e0e-8007d5648652"
 pagines: 21
 paraules: 9690

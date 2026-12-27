@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2025/d601a9e2-0c93-49d2-b2a6-8fdaddccdc55/5%2005082025%20Ple%20extraordinari%20urgent.pdf"
-data: "2025"
+data: "2025-08-05"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2025/d601a9e2-0c93-49d2-b2a6-8fdaddccdc55/5%2005082025%20Ple%20extraordinari%20urgent.pdf"
 pagines: 6
 paraules: 1327

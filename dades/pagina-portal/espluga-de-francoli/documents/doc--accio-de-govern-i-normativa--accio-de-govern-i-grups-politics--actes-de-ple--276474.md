@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2016/a8e53e56-f194-4f15-a7db-f50f00fb952d/Esborrany%20Acta%20del%20Ple%208-2016%20de%2004-08-2016.pdf"
-data: "2016"
+data: "2016-08-04"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2016/a8e53e56-f194-4f15-a7db-f50f00fb952d/Esborrany%20Acta%20del%20Ple%208-2016%20de%2004-08-2016.pdf"
 pagines: 12
 paraules: 5076

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 46/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+46+CAMINS+TRADICIONALS+02052022.pdf/48d9bea2-e6e3-4331-94be-b8a6f01d362e"
-data: "2022"
+data: "2022-05-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+46+CAMINS+TRADICIONALS+02052022.pdf/48d9bea2-e6e3-4331-94be-b8a6f01d362e"
 pagines: 2
 paraules: 730

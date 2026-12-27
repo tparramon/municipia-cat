@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43060"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306070005/2023/1079617b-17e5-4cb4-b58b-f3ce1ef3034a/20231219Acta%20de%20Ple%20de%203-11-2023.pdf"
-data: "2023"
+data: "2023-11-03"
 pdf: "https://media.seu-e.cat/acteca/4306070005/2023/1079617b-17e5-4cb4-b58b-f3ce1ef3034a/20231219Acta%20de%20Ple%20de%203-11-2023.pdf"
 pagines: 118
 paraules: 43345

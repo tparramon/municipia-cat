@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta de ple ordinari del dia 23 de març de 2021"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_23032021_SIGNADA.pdf"
-data: "2021"
+data: "2021-03-23"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_23032021_SIGNADA.pdf"
 pagines: 49
 paraules: 23808

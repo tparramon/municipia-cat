@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2024/3946616d-adb7-4de8-84fc-be43909bb40b/ACTA%20PO%20N%daM.%201-2024%20DE%2002-02-2024%20extracte.pdf"
-data: "2024"
+data: "2024-02-02"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2024/3946616d-adb7-4de8-84fc-be43909bb40b/ACTA%20PO%20N%daM.%201-2024%20DE%2002-02-2024%20extracte.pdf"
 pagines: 8
 paraules: 1823

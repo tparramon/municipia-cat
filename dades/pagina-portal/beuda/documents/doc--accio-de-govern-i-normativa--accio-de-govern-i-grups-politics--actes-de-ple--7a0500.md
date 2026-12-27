@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702160009/2024/9ddd36e5-7bbe-48b6-b53d-e47253d9d10a/ACTA%20EXTRAORDINARIA%2012%202024%20DEL%2027122024.pdf"
-data: "2024"
+data: "2024-12-27"
 pdf: "https://media.seu-e.cat/acteca/1702160009/2024/9ddd36e5-7bbe-48b6-b53d-e47253d9d10a/ACTA%20EXTRAORDINARIA%2012%202024%20DEL%2027122024.pdf"
 pagines: 14
 paraules: 5833

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2017/06482f63-9c55-4ffa-8499-8a12778fa3ff/ACTA%20PLE%20DE%2026-05-2017.docx"
-data: "2017"
+data: "2017-05-26"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2017/06482f63-9c55-4ffa-8499-8a12778fa3ff/ACTA%20PLE%20DE%2026-05-2017.docx"
 pagines: 1
 paraules: 8811

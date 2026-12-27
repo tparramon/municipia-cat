@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2024/63d16e3d-f521-4d0d-8cd7-99bf2dbf2e98/ACTA_PLE_2024_13_PLE%20NUM%2013%20SESSIO%20ORDINARIA%2025112024.pdf"
-data: "2024"
+data: "2024-11-25"
 pdf: "https://media.seu-e.cat/acteca/822860009/2024/63d16e3d-f521-4d0d-8cd7-99bf2dbf2e98/ACTA_PLE_2024_13_PLE%20NUM%2013%20SESSIO%20ORDINARIA%2025112024.pdf"
 pagines: 13
 paraules: 4962

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17194"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719460009/2025/834da377-0497-45af-8938-e9660da89578/ACTA_PLE_EXTRAORDINARI_15102025.pdf"
-data: "2025"
+data: "2025-10-15"
 pdf: "https://media.seu-e.cat/acteca/1719460009/2025/834da377-0497-45af-8938-e9660da89578/ACTA_PLE_EXTRAORDINARI_15102025.pdf"
 pagines: 7
 paraules: 2077

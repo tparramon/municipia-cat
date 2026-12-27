@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2023/12d707bf-5744-4df6-a8c9-0210055ceb73/Acta%20Ple%2017-06-2023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/825360009/2023/12d707bf-5744-4df6-a8c9-0210055ceb73/Acta%20Ple%2017-06-2023.pdf"
 pagines: 7
 paraules: 2417

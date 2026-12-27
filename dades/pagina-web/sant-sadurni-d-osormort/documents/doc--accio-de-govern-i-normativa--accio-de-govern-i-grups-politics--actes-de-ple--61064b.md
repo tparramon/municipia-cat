@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Acta del Ple del dia 26 d'agost de 2024"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/05_2024_26082024/ACTA_PLE_5_2024_EXTRAORDINARI_26082024.pdf"
-data: "2024"
+data: "2024-08-26"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/05_2024_26082024/ACTA_PLE_5_2024_EXTRAORDINARI_26082024.pdf"
 pagines: 76
 paraules: 52664

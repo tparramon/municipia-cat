@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 125/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+125+ADJUDICACIO+JOAN+MARQUET+28112025.pdf/b6f8d902-7521-42bd-aac5-db28602c89da"
-data: "2025"
+data: "2025-11-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+125+ADJUDICACIO+JOAN+MARQUET+28112025.pdf/b6f8d902-7521-42bd-aac5-db28602c89da"
 pagines: 3
 paraules: 642

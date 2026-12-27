@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2020/0649f28e-132b-45f7-84dd-7a1aeea4dc33/04%20ACTA%20PLE%2023-06-2020%20EXTRAORDINARIA.pdf"
-data: "2020"
+data: "2020-06-23"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2020/0649f28e-132b-45f7-84dd-7a1aeea4dc33/04%20ACTA%20PLE%2023-06-2020%20EXTRAORDINARIA.pdf"
 pagines: 15
 paraules: 8173

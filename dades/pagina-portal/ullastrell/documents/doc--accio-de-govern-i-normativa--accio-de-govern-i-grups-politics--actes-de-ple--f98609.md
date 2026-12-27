@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2012/de7759b2-dcd9-4ca5-86d9-f28bc207525e/ACTA%20PLE%20EXTRAOR.%20URGENT%2026-09-12.pdf"
-data: "2026-09-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/829000000/2012/de7759b2-dcd9-4ca5-86d9-f28bc207525e/ACTA%20PLE%20EXTRAOR.%20URGENT%2026-09-12.pdf"
 pagines: 2
 paraules: 576

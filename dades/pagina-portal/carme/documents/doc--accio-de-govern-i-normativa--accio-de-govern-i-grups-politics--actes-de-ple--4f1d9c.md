@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08048"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804840003/2024/e95d1e2f-1572-48cf-8dbb-32a5938de21e/ACTA_PLE_2024%2010_Acta%20ple%20ordinari%203%20de%20juny%20de%202024_29072024.pdf"
-data: "2024"
+data: "2024-07-29"
 pdf: "https://media.seu-e.cat/acteca/804840003/2024/e95d1e2f-1572-48cf-8dbb-32a5938de21e/ACTA_PLE_2024%2010_Acta%20ple%20ordinari%203%20de%20juny%20de%202024_29072024.pdf"
 pagines: 13
 paraules: 5371

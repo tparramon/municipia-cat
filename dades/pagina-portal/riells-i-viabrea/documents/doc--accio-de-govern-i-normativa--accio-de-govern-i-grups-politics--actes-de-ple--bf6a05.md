@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2012/2939c904-e396-406f-8e0a-70322923f770/ACTA%2030-10-2012.TRAMESA%20TELEM%c0TICA.doc"
-data: "2012"
+data: "2012-10-30"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2012/2939c904-e396-406f-8e0a-70322923f770/ACTA%2030-10-2012.TRAMESA%20TELEM%c0TICA.doc"
 pagines: 1
 paraules: 3331

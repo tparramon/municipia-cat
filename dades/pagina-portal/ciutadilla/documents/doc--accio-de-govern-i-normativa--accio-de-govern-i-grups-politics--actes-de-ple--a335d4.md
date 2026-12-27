@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25074"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507400000/2022/d514c256-d6f7-4e4c-a03f-7934df0b725f/3.ACTA%20PLE%20ORDINARI%2024032022b%20sig.pdf"
-data: "2022"
+data: "2022-03-24"
 pdf: "https://media.seu-e.cat/acteca/2507400000/2022/d514c256-d6f7-4e4c-a03f-7934df0b725f/3.ACTA%20PLE%20ORDINARI%2024032022b%20sig.pdf"
 pagines: 39
 paraules: 14694

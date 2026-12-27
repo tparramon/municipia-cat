@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 120/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+120+1A+OCUPACIO+C%29MAJOR+10%2CARFA+28092026.pdf/9f8e7a31-65f1-44f5-842c-ec41ad24465b"
-data: "2026"
+data: "2026-09-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+120+1A+OCUPACIO+C%29MAJOR+10%2CARFA+28092026.pdf/9f8e7a31-65f1-44f5-842c-ec41ad24465b"
 pagines: 5
 paraules: 1071

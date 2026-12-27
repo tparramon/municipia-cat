@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2011/840e453b-6bc2-404b-8402-4867985b35f8/ACTA%20PLE%20ORDINARI%2019-1-2011.doc"
-data: "2011"
+data: "2011-01-19"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2011/840e453b-6bc2-404b-8402-4867985b35f8/ACTA%20PLE%20ORDINARI%2019-1-2011.doc"
 pagines: 1
 paraules: 6257

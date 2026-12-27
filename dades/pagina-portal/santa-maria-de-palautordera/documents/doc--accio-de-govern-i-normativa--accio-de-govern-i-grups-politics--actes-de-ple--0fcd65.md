@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08259"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825920002/2025/7e3ff341-9a7f-4f3f-b67b-b899dc88a8aa/ACTA%20PLE%20NUMERO%209-2025%20RATIFICADA%20DE%20SESSIO%2027-11-2025.pdf"
-data: "2025"
+data: "2025-11-27"
 pdf: "https://media.seu-e.cat/acteca/825920002/2025/7e3ff341-9a7f-4f3f-b67b-b899dc88a8aa/ACTA%20PLE%20NUMERO%209-2025%20RATIFICADA%20DE%20SESSIO%2027-11-2025.pdf"
 pagines: 11
 paraules: 4849

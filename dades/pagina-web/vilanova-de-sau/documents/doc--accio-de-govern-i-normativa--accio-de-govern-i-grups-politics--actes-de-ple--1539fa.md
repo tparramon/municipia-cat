@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta sessió ordinària 13 de juny de 2022"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2022/ACTA_PLE_2022_4_SESSIO_ORDINARIA_13_DE_JUNY_DE_2022_13062022.PDF"
-data: "2022"
+data: "2022-06-13"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2022/ACTA_PLE_2022_4_SESSIO_ORDINARIA_13_DE_JUNY_DE_2022_13062022.PDF"
 pagines: 11
 paraules: 3790

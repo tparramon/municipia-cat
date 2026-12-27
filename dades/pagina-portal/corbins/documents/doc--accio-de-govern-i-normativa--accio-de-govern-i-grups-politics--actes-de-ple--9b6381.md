@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507880001/2024/415ba37c-4a45-4015-add8-48db1de72d3d/ACTA%20SS%20PLE%202024-0006%2029072024.pdf"
-data: "2024"
+data: "2024-07-29"
 pdf: "https://media.seu-e.cat/acteca/2507880001/2024/415ba37c-4a45-4015-add8-48db1de72d3d/ACTA%20SS%20PLE%202024-0006%2029072024.pdf"
 pagines: 9
 paraules: 2874

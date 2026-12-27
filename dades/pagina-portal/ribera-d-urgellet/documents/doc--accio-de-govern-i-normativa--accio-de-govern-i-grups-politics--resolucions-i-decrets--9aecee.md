@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 43/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+43+ADJUDICA+ALBERT+ARAJOL+25032026.pdf/c0bee87b-b927-4b22-b874-599d02a76ca9"
-data: "2026"
+data: "2026-03-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+43+ADJUDICA+ALBERT+ARAJOL+25032026.pdf/c0bee87b-b927-4b22-b874-599d02a76ca9"
 pagines: 2
 paraules: 419

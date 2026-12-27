@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2023/816049fa-78ba-4f3e-8e9f-e19ed0bfb31e/PleOrdinari_22112023.pdf"
-data: "2023"
+data: "2023-11-22"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2023/816049fa-78ba-4f3e-8e9f-e19ed0bfb31e/PleOrdinari_22112023.pdf"
 pagines: 18
 paraules: 10849

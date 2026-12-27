@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 28 d'agost de 2019 - Extraordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/10._AC-28-08-2019.SE.pdf"
-data: "2019"
+data: "2019-08-28"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/10._AC-28-08-2019.SE.pdf"
 pagines: 5
 paraules: 1561

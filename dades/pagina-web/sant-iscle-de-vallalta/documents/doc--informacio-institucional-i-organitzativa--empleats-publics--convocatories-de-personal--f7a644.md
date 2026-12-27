@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "08193"
 titol: "9. Resultats de la prova teòrica i la prova pràctica de la fase d'oposició."
 url: "https://www.santiscle.cat/media/repository/documents_oficials/Anuncis_oferta_publica/2022/Educador_a_social/9._ANUNCI_009-2024_RESULTATS_PROVES_OPO_001L_EDUCADOR_SOCIAL_08-02-2024.pdf"
-data: "2022"
+data: "2024-02-08"
 pdf: "https://www.santiscle.cat/media/repository/documents_oficials/Anuncis_oferta_publica/2022/Educador_a_social/9._ANUNCI_009-2024_RESULTATS_PROVES_OPO_001L_EDUCADOR_SOCIAL_08-02-2024.pdf"
 pagines: 2
 paraules: 458

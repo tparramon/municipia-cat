@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2022/de3ce861-1120-4dde-9b33-0b9f88a2e365/11-JGLO%2014-06-2022.pdf"
-data: "2022"
+data: "2022-06-14"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2022/de3ce861-1120-4dde-9b33-0b9f88a2e365/11-JGLO%2014-06-2022.pdf"
 pagines: 10
 paraules: 4543

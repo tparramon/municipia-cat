@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08189"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818970005/2024/ff4dd42d-1d37-4ec9-bbba-4dd16a354c10/Acta%20sessi%f3%2014-24,%2011-12-24%20pressupost%2025.pdf"
-data: "2011-12-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/818970005/2024/ff4dd42d-1d37-4ec9-bbba-4dd16a354c10/Acta%20sessi%f3%2014-24,%2011-12-24%20pressupost%2025.pdf"
 pagines: 3
 paraules: 1278

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2020/8c94fc43-78a7-4674-92fa-38c78c337890/ACTA%20PL-202003%2013-10-2020%20ORDIN%c0RIA.pdf"
-data: "2020"
+data: "2020-10-13"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2020/8c94fc43-78a7-4674-92fa-38c78c337890/ACTA%20PL-202003%2013-10-2020%20ORDIN%c0RIA.pdf"
 pagines: 25
 paraules: 16333

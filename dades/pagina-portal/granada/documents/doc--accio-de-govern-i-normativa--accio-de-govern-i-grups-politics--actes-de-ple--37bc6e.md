@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2022/cc3778fd-f17f-4a60-bb81-aaf71cf1d0e5/ACTA%20PLE%20EXTRAORDINARI%20NUM%205%20DEL%204-11-2022.pdf"
-data: "2022"
+data: "2022-11-04"
 pdf: "https://media.seu-e.cat/acteca/809450006/2022/cc3778fd-f17f-4a60-bb81-aaf71cf1d0e5/ACTA%20PLE%20EXTRAORDINARI%20NUM%205%20DEL%204-11-2022.pdf"
 pagines: 11
 paraules: 4222

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2013/73385c61-3ec7-4cea-8854-4fc563449cd1/PLE%202013%2024%20EXTRAORDINARIA%202013-12-02.pdf"
-data: "2013"
+data: "2013-12-02"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2013/73385c61-3ec7-4cea-8854-4fc563449cd1/PLE%202013%2024%20EXTRAORDINARIA%202013-12-02.pdf"
 pagines: 4
 paraules: 1451

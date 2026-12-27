@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2019/499cbd29-2b6a-4df0-b5d4-58d7b1275652/8.-%20ACTA%20PLE%20EXTRAORDINARI%20Nou%20Ajunt%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2019/499cbd29-2b6a-4df0-b5d4-58d7b1275652/8.-%20ACTA%20PLE%20EXTRAORDINARI%20Nou%20Ajunt%2015062019.pdf"
 pagines: 4
 paraules: 1886

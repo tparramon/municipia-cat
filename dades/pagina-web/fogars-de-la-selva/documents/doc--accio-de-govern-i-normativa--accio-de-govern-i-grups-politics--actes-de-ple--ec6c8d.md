@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta del Ple Extraordinari de data 26 de novembre de 2021"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2021/P-26112021.pdf"
-data: "2021"
+data: "2021-11-26"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2021/P-26112021.pdf"
 pagines: 20
 paraules: 8215

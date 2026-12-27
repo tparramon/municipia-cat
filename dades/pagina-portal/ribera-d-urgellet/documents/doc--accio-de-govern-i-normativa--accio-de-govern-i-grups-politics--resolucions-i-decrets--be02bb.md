@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 144/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+144+LLIC+OBRES+JOSEP+COROMINA+08112022.pdf/0aade2fb-0a9b-4a22-bda3-cc321e80877e"
-data: "2022"
+data: "2022-11-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+144+LLIC+OBRES+JOSEP+COROMINA+08112022.pdf/0aade2fb-0a9b-4a22-bda3-cc321e80877e"
 pagines: 2
 paraules: 560

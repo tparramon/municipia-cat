@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2025/5285223e-6c9b-4f59-a791-c99267247190/03-PLE%2012-05-2025%20ACTA%20signada.pdf"
-data: "2025"
+data: "2025-05-12"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2025/5285223e-6c9b-4f59-a791-c99267247190/03-PLE%2012-05-2025%20ACTA%20signada.pdf"
 pagines: 13
 paraules: 5094

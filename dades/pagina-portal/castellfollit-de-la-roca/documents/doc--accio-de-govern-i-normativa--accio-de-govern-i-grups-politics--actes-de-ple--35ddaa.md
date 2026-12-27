@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704640003/2019/2e8f872e-f197-4fc3-bd0a-6e7d4dbc11b9/ACTA_PLE_DISSOLUCIO_12062019_v2.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/1704640003/2019/2e8f872e-f197-4fc3-bd0a-6e7d4dbc11b9/ACTA_PLE_DISSOLUCIO_12062019_v2.pdf"
 pagines: 2
 paraules: 600

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314950006/2023/bd7e035d-f5ff-499e-b3e2-804f5f0c5d46/Acta%20Ple%20sessi%f3%2014-06-2023.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/4314950006/2023/bd7e035d-f5ff-499e-b3e2-804f5f0c5d46/Acta%20Ple%20sessi%f3%2014-06-2023.pdf"
 pagines: 3
 paraules: 656

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Proposta acord bases i convocatòria ajudes escolarització 2022-23"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/PROP_ACORD_APROVACIO-BASES-I-CONVOCATORIA-AJUDES-ESCOLARITZACIO-22-23_09112022.pdf"
-data: "2022"
+data: "2022-11-09"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/PROP_ACORD_APROVACIO-BASES-I-CONVOCATORIA-AJUDES-ESCOLARITZACIO-22-23_09112022.pdf"
 pagines: 10
 paraules: 4370

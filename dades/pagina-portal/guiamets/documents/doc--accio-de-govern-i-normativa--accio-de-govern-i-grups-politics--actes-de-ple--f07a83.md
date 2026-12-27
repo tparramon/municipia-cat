@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2018/0c656e37-08ca-4425-82cb-31e09675c21d/6-%20ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2022-11-2018.pdf"
-data: "2018"
+data: "2018-11-22"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2018/0c656e37-08ca-4425-82cb-31e09675c21d/6-%20ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2022-11-2018.pdf"
 pagines: 3
 paraules: 411

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 14 de febrer de 2024 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2024/ACTA/02.AC.14-02-2024.SO.pdf"
-data: "2024"
+data: "2024-02-14"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2024/ACTA/02.AC.14-02-2024.SO.pdf"
 pagines: 45
 paraules: 19333

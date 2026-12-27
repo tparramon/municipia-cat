@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2024/2089651a-704d-40e4-a90a-0a1ce442df7c/ACTA%20APROVADA%2012-05-2024.pdf"
-data: "2024"
+data: "2024-05-12"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2024/2089651a-704d-40e4-a90a-0a1ce442df7c/ACTA%20APROVADA%2012-05-2024.pdf"
 pagines: 3
 paraules: 864

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 28/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+28+LLIC+OBRES+LASEUPORC+21022024.pdf/f10e261f-c8a4-48c8-8d11-55deb604c835"
-data: "2024"
+data: "2024-02-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+28+LLIC+OBRES+LASEUPORC+21022024.pdf/f10e261f-c8a4-48c8-8d11-55deb604c835"
 pagines: 5
 paraules: 1057

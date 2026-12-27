@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2013/8275ecd4-2574-43b3-9c90-22f560677658/4.-%20ACTA%20PLE%20ORDINARI%2023-09-2013%20definitva.pdf"
-data: "2013"
+data: "2013-09-23"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2013/8275ecd4-2574-43b3-9c90-22f560677658/4.-%20ACTA%20PLE%20ORDINARI%2023-09-2013%20definitva.pdf"
 pagines: 15
 paraules: 5442

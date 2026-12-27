@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314440003/2017/a2cf70f5-7e8f-4f8c-84d3-23df04a02180/16%20%20Ple%20%2024-10-2017.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/4314440003/2017/a2cf70f5-7e8f-4f8c-84d3-23df04a02180/16%20%20Ple%20%2024-10-2017.pdf"
 pagines: 3
 paraules: 1527

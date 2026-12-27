@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1700310007/2025/e9955f6a-24f7-4f92-81ac-ecd163c2fc21/ACTA%20PLE%20ORDINARI%2027-11-2025.pdf"
-data: "2025"
+data: "2025-11-27"
 pdf: "https://media.seu-e.cat/acteca/1700310007/2025/e9955f6a-24f7-4f92-81ac-ecd163c2fc21/ACTA%20PLE%20ORDINARI%2027-11-2025.pdf"
 pagines: 12
 paraules: 3661

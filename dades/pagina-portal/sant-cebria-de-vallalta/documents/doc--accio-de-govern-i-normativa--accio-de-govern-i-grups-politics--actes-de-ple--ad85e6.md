@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08203"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820370005/2014/c7fbf785-e16e-452f-b4b7-8a5774ced71b/04.%20Acta%20del%20Ple%20extraordin%e0ri%20del%2028-04-2014..doc"
-data: "2014"
+data: "2014-04-28"
 pdf: "https://media.seu-e.cat/acteca/820370005/2014/c7fbf785-e16e-452f-b4b7-8a5774ced71b/04.%20Acta%20del%20Ple%20extraordin%e0ri%20del%2028-04-2014..doc"
 pagines: 1
 paraules: 4581

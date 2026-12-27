@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806360009/2019/e6e07226-a1d4-4b8d-97fb-6eefe1c1b861/ESBORRANY%20ACTA_PLE%2022102019%20SIGNAT.pdf"
-data: "2019"
+data: "2019-10-22"
 pdf: "https://media.seu-e.cat/acteca/806360009/2019/e6e07226-a1d4-4b8d-97fb-6eefe1c1b861/ESBORRANY%20ACTA_PLE%2022102019%20SIGNAT.pdf"
 pagines: 67
 paraules: 31921

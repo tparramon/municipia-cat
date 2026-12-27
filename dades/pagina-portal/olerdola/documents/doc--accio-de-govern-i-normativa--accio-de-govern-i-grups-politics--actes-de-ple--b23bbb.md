@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2016/760cceaf-5c98-41ea-8008-1c134f1cb5a6/ACTA_PLE_26092016.doc"
-data: "2016"
+data: "2016-09-26"
 pdf: "https://media.seu-e.cat/acteca/814580001/2016/760cceaf-5c98-41ea-8008-1c134f1cb5a6/ACTA_PLE_26092016.doc"
 pagines: 1
 paraules: 19571

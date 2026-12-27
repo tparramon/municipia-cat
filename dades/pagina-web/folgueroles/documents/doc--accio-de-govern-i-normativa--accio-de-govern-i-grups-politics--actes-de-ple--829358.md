@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Ple extraordinari del 13 de maig de 2024"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2024/convoc_ple_13052024.pdf"
-data: "2024"
+data: "2024-05-13"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2024/convoc_ple_13052024.pdf"
 pagines: 1
 paraules: 321

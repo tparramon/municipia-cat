@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08152"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/815210007/2024/d9b5ba50-67b3-4172-a0aa-90f3ee8f094d/ACTA%20009%2013052024%20PLE%20EXTRAORDINARI%20AJ_ORPI.pdf"
-data: "2024"
+data: "2024-05-13"
 pdf: "https://media.seu-e.cat/acteca/815210007/2024/d9b5ba50-67b3-4172-a0aa-90f3ee8f094d/ACTA%20009%2013052024%20PLE%20EXTRAORDINARI%20AJ_ORPI.pdf"
 pagines: 2
 paraules: 661

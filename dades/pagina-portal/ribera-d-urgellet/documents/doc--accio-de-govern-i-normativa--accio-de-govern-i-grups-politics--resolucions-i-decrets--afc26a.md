@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 127/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+127+CONTRAC+ANNA+JORDANA+03122025+%281%29.pdf/a7f65f34-7350-4368-9c0c-79e58a67c0d5"
-data: "2025"
+data: "2025-12-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+127+CONTRAC+ANNA+JORDANA+03122025+%281%29.pdf/a7f65f34-7350-4368-9c0c-79e58a67c0d5"
 pagines: 3
 paraules: 824

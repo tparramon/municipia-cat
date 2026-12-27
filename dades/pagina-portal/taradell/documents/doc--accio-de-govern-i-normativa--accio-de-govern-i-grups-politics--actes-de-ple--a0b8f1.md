@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2012/135ea136-e6d9-4ac3-a8b6-16d3ac526202/Acta%20Ple%2031-10-2012,%20extra.pdf"
-data: "2012"
+data: "2012-10-31"
 pdf: "https://media.seu-e.cat/acteca/827850006/2012/135ea136-e6d9-4ac3-a8b6-16d3ac526202/Acta%20Ple%2031-10-2012,%20extra.pdf"
 pagines: 11
 paraules: 3746

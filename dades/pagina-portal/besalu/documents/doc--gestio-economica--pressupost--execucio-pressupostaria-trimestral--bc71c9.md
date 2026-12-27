@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17019"
 titol: "Estat d'execució 3r trimestre 2021"
 url: "https://www.seu-e.cat/documents/27723/12439929/estejefresgasing+30-09-2021/8c7a852f-eff8-4577-a1f5-522efb3e3237"
-data: "2021"
+data: "2021-09-30"
 pdf: "https://www.seu-e.cat/documents/27723/12439929/estejefresgasing+30-09-2021/8c7a852f-eff8-4577-a1f5-522efb3e3237"
 pagines: 1
 paraules: 543

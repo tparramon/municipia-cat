@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-8: 24 d'abril de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-04-24.pdf/5b164089-eaa3-4fb0-b72a-f0ee09f3ec59"
-data: "2026"
+data: "2026-04-24"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-04-24.pdf/5b164089-eaa3-4fb0-b72a-f0ee09f3ec59"
 pagines: 1
 paraules: 371

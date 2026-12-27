@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2020/5d06a7d3-2c9c-4a90-b207-bdb16fa78ade/ACTA%20PLE%20DE%2025112020.pdf"
-data: "2020"
+data: "2020-11-25"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2020/5d06a7d3-2c9c-4a90-b207-bdb16fa78ade/ACTA%20PLE%20DE%2025112020.pdf"
 pagines: 56
 paraules: 3588

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 71/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+71+LLIC+OBRES+PEUSA+07062021.pdf/c4d9bb36-6ab9-4ce4-8a88-4043aec5963d"
-data: "2021"
+data: "2021-06-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+71+LLIC+OBRES+PEUSA+07062021.pdf/c4d9bb36-6ab9-4ce4-8a88-4043aec5963d"
 pagines: 2
 paraules: 575

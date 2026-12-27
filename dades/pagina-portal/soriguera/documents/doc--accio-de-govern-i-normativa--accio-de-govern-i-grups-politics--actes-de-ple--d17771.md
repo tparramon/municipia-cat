@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2520810007/2012/a99faec8-b3c3-45db-a073-be375623acef/Acta%2003-12,%2027-03-12.doc"
-data: "2027-03-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/2520810007/2012/a99faec8-b3c3-45db-a073-be375623acef/Acta%2003-12,%2027-03-12.doc"
 pagines: 1
 paraules: 9366

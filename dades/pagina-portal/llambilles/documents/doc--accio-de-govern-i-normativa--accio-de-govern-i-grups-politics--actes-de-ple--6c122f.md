@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2018/8e6490b1-2fc6-4347-b4f5-bff5c92352c9/PLE%2018-12-2018%20ORDINARI.pdf"
-data: "2018"
+data: "2018-12-18"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2018/8e6490b1-2fc6-4347-b4f5-bff5c92352c9/PLE%2018-12-2018%20ORDINARI.pdf"
 pagines: 13
 paraules: 430

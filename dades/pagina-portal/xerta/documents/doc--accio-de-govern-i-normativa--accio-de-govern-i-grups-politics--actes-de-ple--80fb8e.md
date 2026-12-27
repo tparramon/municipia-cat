@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2025/1eb40a77-9d25-4a11-8b7b-906f79540833/25_11_Acta_Ple_extraordinari_11-09-2025.pdf"
-data: "2025"
+data: "2025-09-11"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2025/1eb40a77-9d25-4a11-8b7b-906f79540833/25_11_Acta_Ple_extraordinari_11-09-2025.pdf"
 pagines: 179
 paraules: 56302

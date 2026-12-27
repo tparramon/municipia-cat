@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2024/c82435f6-82d1-458b-8c98-2b5abf1dd1f7/ACTA%20PLE%20EXTRAORDINARI%2004_02052024.pdf"
-data: "2024"
+data: "2024-05-02"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2024/c82435f6-82d1-458b-8c98-2b5abf1dd1f7/ACTA%20PLE%20EXTRAORDINARI%2004_02052024.pdf"
 pagines: 5
 paraules: 1191

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814960009/2019/93bb0bd7-977a-44cb-9c94-da368e0f798e/ACTA%20PLE%20ORDINARI%2018092019.pdf"
-data: "2019"
+data: "2019-09-18"
 pdf: "https://media.seu-e.cat/acteca/814960009/2019/93bb0bd7-977a-44cb-9c94-da368e0f798e/ACTA%20PLE%20ORDINARI%2018092019.pdf"
 pagines: 18
 paraules: 7185

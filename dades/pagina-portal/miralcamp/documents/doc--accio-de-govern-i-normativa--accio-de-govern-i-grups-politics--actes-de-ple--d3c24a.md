@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513510007/2023/36fd035b-85c7-4be5-9cba-074ba9cac066/20231010_Acta_Acta%20ple_ACTA%20PLE%20EXTR.%2026-06-2023%20ELECCIONS%20GENERALS%20MESES%202023.pdf"
-data: "2023"
+data: "2023-06-26"
 pdf: "https://media.seu-e.cat/acteca/2513510007/2023/36fd035b-85c7-4be5-9cba-074ba9cac066/20231010_Acta_Acta%20ple_ACTA%20PLE%20EXTR.%2026-06-2023%20ELECCIONS%20GENERALS%20MESES%202023.pdf"
 pagines: 3
 paraules: 725

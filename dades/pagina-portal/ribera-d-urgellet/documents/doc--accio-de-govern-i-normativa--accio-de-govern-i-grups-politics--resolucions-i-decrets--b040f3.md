@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 139/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+139+LLIC+OBRES+BERNARD+RUDI+LLOBUICK+26102026.pdf/282e0231-109f-454a-93c0-89821cb71fe5"
-data: "2026"
+data: "2026-10-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+139+LLIC+OBRES+BERNARD+RUDI+LLOBUICK+26102026.pdf/282e0231-109f-454a-93c0-89821cb71fe5"
 pagines: 5
 paraules: 1491

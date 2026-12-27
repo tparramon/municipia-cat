@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2025/452f1a31-092c-496d-a841-7adc1b5d7c99/ACTA%20ANONI%20PLE%20ORD%2001042025.pdf"
-data: "2025"
+data: "2025-04-01"
 pdf: "https://media.seu-e.cat/acteca/814580001/2025/452f1a31-092c-496d-a841-7adc1b5d7c99/ACTA%20ANONI%20PLE%20ORD%2001042025.pdf"
 pagines: 153
 paraules: 68338

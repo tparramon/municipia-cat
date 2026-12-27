@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2014/cd2cffe3-e5c2-4d8a-b80c-f73fe9242ce1/Acta%20Ple%20Ordinari_042012%20de%2026072012.pdf"
-data: "2014"
+data: "2012-07-26"
 pdf: "https://media.seu-e.cat/acteca/825890004/2014/cd2cffe3-e5c2-4d8a-b80c-f73fe9242ce1/Acta%20Ple%20Ordinari_042012%20de%2026072012.pdf"
 pagines: 26
 paraules: 11870

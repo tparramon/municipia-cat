@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 40/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+40+RETIRADA+SEAT+MIRAFIORI+20032023.pdf/9522ac6c-2e85-477e-8a6e-126e64130440"
-data: "2023"
+data: "2023-03-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+40+RETIRADA+SEAT+MIRAFIORI+20032023.pdf/9522ac6c-2e85-477e-8a6e-126e64130440"
 pagines: 1
 paraules: 216

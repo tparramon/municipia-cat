@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 151/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+151+LLIC+OBRES+ANNA+M+EZQUERRA+09112026.pdf/333b3a1b-de27-457a-a7bc-e04dc51389c1"
-data: "2026"
+data: "2026-11-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+151+LLIC+OBRES+ANNA+M+EZQUERRA+09112026.pdf/333b3a1b-de27-457a-a7bc-e04dc51389c1"
 pagines: 5
 paraules: 1259

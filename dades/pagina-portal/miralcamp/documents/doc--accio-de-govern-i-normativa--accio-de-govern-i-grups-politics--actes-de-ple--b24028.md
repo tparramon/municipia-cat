@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513510007/2022/6c9e0fff-dd3e-4259-88cb-214935126aef/20221025_Acta%202-22_Acta%20ple_ACTA%20PLE%2031-03-2022.pdf"
-data: "2022"
+data: "2022-03-31"
 pdf: "https://media.seu-e.cat/acteca/2513510007/2022/6c9e0fff-dd3e-4259-88cb-214935126aef/20221025_Acta%202-22_Acta%20ple_ACTA%20PLE%2031-03-2022.pdf"
 pagines: 23
 paraules: 12123

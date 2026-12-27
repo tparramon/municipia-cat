@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Acta del Ple del 24 de novembre de 2021"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2021/PLE_07_2021/ACTA_PLE_7_2021_ORDINARI_24112021.pdf"
-data: "2021"
+data: "2021-11-24"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2021/PLE_07_2021/ACTA_PLE_7_2021_ORDINARI_24112021.pdf"
 pagines: 17
 paraules: 10284

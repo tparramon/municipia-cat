@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2025/2492b958-766a-4cc0-92a4-1a1eb4ec5d3e/25_10_Acta_Ple_extraordinari_urgent_07-08-2025.pdf"
-data: "2025"
+data: "2025-08-07"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2025/2492b958-766a-4cc0-92a4-1a1eb4ec5d3e/25_10_Acta_Ple_extraordinari_urgent_07-08-2025.pdf"
 pagines: 18
 paraules: 6016

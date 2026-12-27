@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2025/5e729932-7b5b-4513-a998-b355c352180c/ACTA%20PL-2025-9%20de%2003-07-25%20ANON.pdf"
-data: "2003-07-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/802290004/2025/5e729932-7b5b-4513-a998-b355c352180c/ACTA%20PL-2025-9%20de%2003-07-25%20ANON.pdf"
 pagines: 38
 paraules: 16384

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17027"
 titol: "Acord de la CTU de 16.11.2020"
 url: "https://seu-e.cat/documents/2739283/15432056/Acord_CTUG_2020-11-16._Aprovar_definitivament-1.pdf/b9d67857-809d-4ca0-9233-e9c07e002fd0"
-data: "2020"
+data: "2020-11-16"
 pdf: "https://seu-e.cat/documents/2739283/15432056/Acord_CTUG_2020-11-16._Aprovar_definitivament-1.pdf/b9d67857-809d-4ca0-9233-e9c07e002fd0"
 pagines: 4
 paraules: 1456

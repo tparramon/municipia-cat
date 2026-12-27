@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2017/994c2915-597c-4288-b941-e6dfdec8b25a/ACTA%20PLE%205_%2025-08-17-.pdf"
-data: "2025-08-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2017/994c2915-597c-4288-b941-e6dfdec8b25a/ACTA%20PLE%205_%2025-08-17-.pdf"
 pagines: 15
 paraules: 5410

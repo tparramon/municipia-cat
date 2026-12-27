@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710190004/2019/a76c2377-9ea1-4a41-84ca-3e3b4f2ebb78/ACTA%205%20PLE%20EXTRA%20I%20URG%2014102019.pdf"
-data: "2019"
+data: "2019-10-14"
 pdf: "https://media.seu-e.cat/acteca/1710190004/2019/a76c2377-9ea1-4a41-84ca-3e3b4f2ebb78/ACTA%205%20PLE%20EXTRA%20I%20URG%2014102019.pdf"
 pagines: 4
 paraules: 1509

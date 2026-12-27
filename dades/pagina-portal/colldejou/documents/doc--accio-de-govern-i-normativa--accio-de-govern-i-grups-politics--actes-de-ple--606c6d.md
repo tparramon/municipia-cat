@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2014/ab2c7726-8294-4b12-a554-43d33472fde6/Acta%20Extraordin.%2022-09-2014.pdf"
-data: "2014"
+data: "2014-09-22"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2014/ab2c7726-8294-4b12-a554-43d33472fde6/Acta%20Extraordin.%2022-09-2014.pdf"
 pagines: 2
 paraules: 1175

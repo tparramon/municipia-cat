@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 132/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+132+TARGETA+RAMON+ALBOS+06102021.pdf/7775a9c9-4f00-4bd7-a974-f254b4efdc92"
-data: "2021"
+data: "2021-10-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+132+TARGETA+RAMON+ALBOS+06102021.pdf/7775a9c9-4f00-4bd7-a974-f254b4efdc92"
 pagines: 1
 paraules: 169

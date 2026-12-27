@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507880001/2023/0ebd2f2d-b165-4fca-b57e-a439db8c7665/ACTA%20CARTIPAS%2019062023.pdf"
-data: "2023"
+data: "2023-06-19"
 pdf: "https://media.seu-e.cat/acteca/2507880001/2023/0ebd2f2d-b165-4fca-b57e-a439db8c7665/ACTA%20CARTIPAS%2019062023.pdf"
 pagines: 31
 paraules: 11911

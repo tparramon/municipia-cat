@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713900000/2019/9299eed7-c4f0-4c3e-bd91-50b36c508bc0/ACTA%20PLE%2003-2019%20DE%2030042019%20PUB.pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://media.seu-e.cat/acteca/1713900000/2019/9299eed7-c4f0-4c3e-bd91-50b36c508bc0/ACTA%20PLE%2003-2019%20DE%2030042019%20PUB.pdf"
 pagines: 15
 paraules: 6590

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2013/872ab70e-6b58-43b6-a3ea-ad0b7404489e/01.-%2006.%20Acta%20Ple%20Ordinari%2002-04-13.pdf"
-data: "2002-04-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2013/872ab70e-6b58-43b6-a3ea-ad0b7404489e/01.-%2006.%20Acta%20Ple%20Ordinari%2002-04-13.pdf"
 pagines: 11
 paraules: 4973

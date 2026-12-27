@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2022/510aad96-25bd-487f-9368-f37c125250b5/ACTA%20%20SO%2011-04-2022.pdf"
-data: "2022"
+data: "2022-04-11"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2022/510aad96-25bd-487f-9368-f37c125250b5/ACTA%20%20SO%2011-04-2022.pdf"
 pagines: 65
 paraules: 34287

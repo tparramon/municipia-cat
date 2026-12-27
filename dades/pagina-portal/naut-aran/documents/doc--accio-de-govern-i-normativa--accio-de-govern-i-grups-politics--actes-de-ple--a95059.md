@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502540003/2018/8f935d4b-ffee-4bae-9e71-169674e1f0d5/Acta%20del%20Ple%20ordinari%20de%20data%2015-03-2018-signat.pdf"
-data: "2018"
+data: "2018-03-15"
 pdf: "https://media.seu-e.cat/acteca/2502540003/2018/8f935d4b-ffee-4bae-9e71-169674e1f0d5/Acta%20del%20Ple%20ordinari%20de%20data%2015-03-2018-signat.pdf"
 pagines: 26
 paraules: 14600

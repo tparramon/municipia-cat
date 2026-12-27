@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43076"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307640003/2022/04cd347e-7b61-4fd7-b829-9861f366e98f/acta%2028112022.pdf"
-data: "2022"
+data: "2022-11-28"
 pdf: "https://media.seu-e.cat/acteca/4307640003/2022/04cd347e-7b61-4fd7-b829-9861f366e98f/acta%2028112022.pdf"
 pagines: 8
 paraules: 3027

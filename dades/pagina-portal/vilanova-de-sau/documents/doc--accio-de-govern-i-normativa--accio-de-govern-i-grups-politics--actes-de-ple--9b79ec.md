@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2018/2e2a483e-7564-44c2-8d28-cfcf00bb57ed/ACTA_PLE%20001%202018%20ORD_FEBRER%2005022018.pdf"
-data: "2018"
+data: "2018-02-05"
 pdf: "https://media.seu-e.cat/acteca/830360009/2018/2e2a483e-7564-44c2-8d28-cfcf00bb57ed/ACTA_PLE%20001%202018%20ORD_FEBRER%2005022018.pdf"
 pagines: 7
 paraules: 2914

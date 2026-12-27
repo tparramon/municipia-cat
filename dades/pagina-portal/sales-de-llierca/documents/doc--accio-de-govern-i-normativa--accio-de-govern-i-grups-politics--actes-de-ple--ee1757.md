@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2019/e668c0b8-c093-48f5-95c7-abf70856cd9e/ACTA%20PLE%2028032019.pdf"
-data: "2019"
+data: "2019-03-28"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2019/e668c0b8-c093-48f5-95c7-abf70856cd9e/ACTA%20PLE%2028032019.pdf"
 pagines: 9
 paraules: 2617

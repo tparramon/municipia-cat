@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2019/4b8020b5-9450-442a-b048-23f13496bebd/Acta%20Ple%20extraordinari%2012062019.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2019/4b8020b5-9450-442a-b048-23f13496bebd/Acta%20Ple%20extraordinari%2012062019.pdf"
 pagines: 1
 paraules: 367

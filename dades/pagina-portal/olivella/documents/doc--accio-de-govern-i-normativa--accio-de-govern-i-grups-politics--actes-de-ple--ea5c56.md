@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2011/23801944-55b6-4671-9718-5c9998c5fbf5/acta%20ple%2026-04-11%20SENSE%20CONTR.pdf"
-data: "2026-04-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/814830008/2011/23801944-55b6-4671-9718-5c9998c5fbf5/acta%20ple%2026-04-11%20SENSE%20CONTR.pdf"
 pagines: 34
 paraules: 10728

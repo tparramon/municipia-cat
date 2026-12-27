@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2024/c25230fe-bffa-4ee9-9259-d9276e55ebef/ACTA%20SESSIO%20ORDINARIA%2003%2018032024.pdf"
-data: "2024"
+data: "2024-03-18"
 pdf: "https://media.seu-e.cat/acteca/822860009/2024/c25230fe-bffa-4ee9-9259-d9276e55ebef/ACTA%20SESSIO%20ORDINARIA%2003%2018032024.pdf"
 pagines: 15
 paraules: 7086

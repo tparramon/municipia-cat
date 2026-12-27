@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300750006/2019/28924e4e-1512-449b-bc2c-611dfc69fb09/7.%20Acta%20ordinari%2012-12-19.pdf"
-data: "2012-12-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4300750006/2019/28924e4e-1512-449b-bc2c-611dfc69fb09/7.%20Acta%20ordinari%2012-12-19.pdf"
 pagines: 1
 paraules: 74

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 84/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+84+APROVACIO+INICIAL+MV+08072021.pdf/6e592d41-a246-4247-9b0f-1748fd8f32d9"
-data: "2021"
+data: "2021-07-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+84+APROVACIO+INICIAL+MV+08072021.pdf/6e592d41-a246-4247-9b0f-1748fd8f32d9"
 pagines: 1
 paraules: 251

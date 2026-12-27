@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 8/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+8+SOL+SUBVENCIO+17012023.pdf/63ccdaf0-6b35-4017-81b6-43a7e5e07f96"
-data: "2023"
+data: "2023-01-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+8+SOL+SUBVENCIO+17012023.pdf/63ccdaf0-6b35-4017-81b6-43a7e5e07f96"
 pagines: 2
 paraules: 462

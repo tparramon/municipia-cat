@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 88/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+88+ADJUDICACIO+DIPOSIT+KARTING+PLA+22052024.pdf/2ed05fe2-baba-4808-88c0-e0801a4f6648"
-data: "2024"
+data: "2024-05-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+88+ADJUDICACIO+DIPOSIT+KARTING+PLA+22052024.pdf/2ed05fe2-baba-4808-88c0-e0801a4f6648"
 pagines: 3
 paraules: 616

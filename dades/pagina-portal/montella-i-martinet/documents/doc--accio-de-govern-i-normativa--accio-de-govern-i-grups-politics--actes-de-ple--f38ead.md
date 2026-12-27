@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2019/c9fa47f9-6275-43fc-a21a-ca80d6226417/03%2029-04-2019%20Esborrany%20acta%20Ple.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2019/c9fa47f9-6275-43fc-a21a-ca80d6226417/03%2029-04-2019%20Esborrany%20acta%20Ple.pdf"
 pagines: 3
 paraules: 564

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311660009/2015/7c8f99ee-6a08-42f0-8670-d77e98287321/ACTA%2014PE%2030-10-2015.pdf"
-data: "2015"
+data: "2015-10-30"
 pdf: "https://media.seu-e.cat/acteca/4311660009/2015/7c8f99ee-6a08-42f0-8670-d77e98287321/ACTA%2014PE%2030-10-2015.pdf"
 pagines: 4
 paraules: 1841

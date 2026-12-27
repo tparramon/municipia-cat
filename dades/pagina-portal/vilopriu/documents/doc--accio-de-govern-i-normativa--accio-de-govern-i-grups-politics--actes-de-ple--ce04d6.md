@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2015/95da3194-0323-4716-8d90-b57392933448/5%20Sessio%20ACTE%20D%27ORGANITZACI%d3%2013-06-15.pdf"
-data: "2013-06-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2015/95da3194-0323-4716-8d90-b57392933448/5%20Sessio%20ACTE%20D%27ORGANITZACI%d3%2013-06-15.pdf"
 pagines: 5
 paraules: 1740

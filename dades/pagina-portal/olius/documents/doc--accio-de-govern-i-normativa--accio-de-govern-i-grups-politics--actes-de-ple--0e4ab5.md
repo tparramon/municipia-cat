@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25151"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515170005/2024/a912547f-f2e0-4d50-bc92-f69129b39bd8/ACTA%20PLE%20ORDINARI%2011%202024%2026112024_SIG.pdf"
-data: "2024"
+data: "2024-11-26"
 pdf: "https://media.seu-e.cat/acteca/2515170005/2024/a912547f-f2e0-4d50-bc92-f69129b39bd8/ACTA%20PLE%20ORDINARI%2011%202024%2026112024_SIG.pdf"
 pagines: 140
 paraules: 49537

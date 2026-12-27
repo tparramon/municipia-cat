@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Acta del Ple del dia 24 d'octubre de 2023"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2023/06_24102023/ACTA_PLE_6_2023_ORDINARIA_24102023.pdf"
-data: "2023"
+data: "2023-10-24"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2023/06_24102023/ACTA_PLE_6_2023_ORDINARIA_24102023.pdf"
 pagines: 15
 paraules: 7372

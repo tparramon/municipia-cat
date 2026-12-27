@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2020/ab1f2d57-02a2-4414-86f5-315e0891f8d3/08%20PLE%20ORDINARI%20%2022-09-2020.pdf"
-data: "2020"
+data: "2020-09-22"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2020/ab1f2d57-02a2-4414-86f5-315e0891f8d3/08%20PLE%20ORDINARI%20%2022-09-2020.pdf"
 pagines: 7
 paraules: 3124

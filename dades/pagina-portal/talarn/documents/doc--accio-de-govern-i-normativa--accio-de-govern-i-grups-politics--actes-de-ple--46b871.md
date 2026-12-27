@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2023/93a01260-64d9-449d-b322-4bbd1d2b2ff2/ACTA%20PLE%2001%2014-02-2023_febrer_ordinaria.pdf"
-data: "2023"
+data: "2023-02-14"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2023/93a01260-64d9-449d-b322-4bbd1d2b2ff2/ACTA%20PLE%2001%2014-02-2023_febrer_ordinaria.pdf"
 pagines: 18
 paraules: 7934

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17091"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709110007/2023/eee32df2-2e85-41c4-9aa4-8e3edd8e5559/ACTA%20PLE2023000011%20ORDIARI%2018122023.pdf"
-data: "2023"
+data: "2023-12-18"
 pdf: "https://media.seu-e.cat/acteca/1709110007/2023/eee32df2-2e85-41c4-9aa4-8e3edd8e5559/ACTA%20PLE2023000011%20ORDIARI%2018122023.pdf"
 pagines: 20
 paraules: 8441

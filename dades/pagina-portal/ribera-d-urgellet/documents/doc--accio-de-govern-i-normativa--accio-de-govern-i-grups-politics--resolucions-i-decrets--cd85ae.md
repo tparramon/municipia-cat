@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 35/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+35+PALA+TRACTOR+09042025.pdf/16d017c6-eacb-4c54-a4ae-6d9bfbc49ef9"
-data: "2025"
+data: "2025-04-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+35+PALA+TRACTOR+09042025.pdf/16d017c6-eacb-4c54-a4ae-6d9bfbc49ef9"
 pagines: 2
 paraules: 363

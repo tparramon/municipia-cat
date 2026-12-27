@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2021/b7a9e193-0d1e-4875-bef9-5b0a6b656dd7/ACTA%20PLE%20DE%2031032021.pdf"
-data: "2021"
+data: "2021-03-31"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2021/b7a9e193-0d1e-4875-bef9-5b0a6b656dd7/ACTA%20PLE%20DE%2031032021.pdf"
 pagines: 70
 paraules: 33944

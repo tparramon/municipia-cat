@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813850006/2011/6535f573-062d-4268-b9ed-919879d88811/7-ACTA%2022-06-2011-%20CARTIP%c0S.doc"
-data: "2011"
+data: "2011-06-22"
 pdf: "https://media.seu-e.cat/acteca/813850006/2011/6535f573-062d-4268-b9ed-919879d88811/7-ACTA%2022-06-2011-%20CARTIP%c0S.doc"
 pagines: 1
 paraules: 1790

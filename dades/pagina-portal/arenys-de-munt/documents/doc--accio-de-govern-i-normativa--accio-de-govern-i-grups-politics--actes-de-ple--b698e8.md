@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2020/801b2844-8989-41d3-9e64-cc570773e6b4/09.%20Ple%2022-10-2020.pdf"
-data: "2020"
+data: "2020-10-22"
 pdf: "https://media.seu-e.cat/acteca/800760009/2020/801b2844-8989-41d3-9e64-cc570773e6b4/09.%20Ple%2022-10-2020.pdf"
 pagines: 62
 paraules: 24660

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2017/ae0cdbfe-4cff-4d23-b12e-0e39cb842671/Acta%20Ple%2003-04-2017.pdf"
-data: "2017"
+data: "2017-04-03"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2017/ae0cdbfe-4cff-4d23-b12e-0e39cb842671/Acta%20Ple%2003-04-2017.pdf"
 pagines: 27
 paraules: 14186

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "Convocatòria"
 url: "https://www.arenysdemunt.cat/media/repository/anys/2023/secretaria/Convocatoria_Ple_extraordinari_14-6-2023.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://www.arenysdemunt.cat/media/repository/anys/2023/secretaria/Convocatoria_Ple_extraordinari_14-6-2023.pdf"
 pagines: 1
 paraules: 181

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2021/282e184f-f3d4-4383-aa26-5d64b223f1d8/Acta%20Ple%20ext.%2025-11-21.pdf"
-data: "2025-11-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2021/282e184f-f3d4-4383-aa26-5d64b223f1d8/Acta%20Ple%20ext.%2025-11-21.pdf"
 pagines: 6
 paraules: 1896

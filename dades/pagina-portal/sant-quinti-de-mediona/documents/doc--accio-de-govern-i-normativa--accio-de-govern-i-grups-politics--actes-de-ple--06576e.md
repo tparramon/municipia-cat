@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08236"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823620002/2025/072b132b-f65f-4936-9116-5a779a8e1d38/2%20ACTA%20PLE%20ord%2019-02-2025.pdf"
-data: "2025"
+data: "2025-02-19"
 pdf: "https://media.seu-e.cat/acteca/823620002/2025/072b132b-f65f-4936-9116-5a779a8e1d38/2%20ACTA%20PLE%20ord%2019-02-2025.pdf"
 pagines: 22
 paraules: 9449

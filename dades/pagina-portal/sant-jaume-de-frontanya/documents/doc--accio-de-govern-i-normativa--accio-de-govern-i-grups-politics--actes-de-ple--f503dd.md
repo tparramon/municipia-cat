@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08216"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821660009/2016/b424537f-ae9d-463c-a41a-7e3a177d03a4/02-2016-ACTA%20PLE%20EXTRAORDINARI%2004-05-2016.pdf"
-data: "2016"
+data: "2016-02-04"
 pdf: "https://media.seu-e.cat/acteca/821660009/2016/b424537f-ae9d-463c-a41a-7e3a177d03a4/02-2016-ACTA%20PLE%20EXTRAORDINARI%2004-05-2016.pdf"
 pagines: 5
 paraules: 2532

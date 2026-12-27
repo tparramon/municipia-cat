@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2016/baae80d2-6dea-4297-9dd7-70b8b28e071d/109.-%20Acta%20plenari%20extraordinari%2006-2016,%2024-11-2016.pdf"
-data: "2016"
+data: "2016-11-24"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2016/baae80d2-6dea-4297-9dd7-70b8b28e071d/109.-%20Acta%20plenari%20extraordinari%2006-2016,%2024-11-2016.pdf"
 pagines: 15
 paraules: 5703

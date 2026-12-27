@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "Ordre del dia"
 url: "https://www.arenysdemunt.cat/media/repository/anys/2020/secretaria/Cartell_Ple_ordinari_19-11-2020.pdf"
-data: "2020"
+data: "2020-11-19"
 pdf: "https://www.arenysdemunt.cat/media/repository/anys/2020/secretaria/Cartell_Ple_ordinari_19-11-2020.pdf"
 pagines: 1
 paraules: 404

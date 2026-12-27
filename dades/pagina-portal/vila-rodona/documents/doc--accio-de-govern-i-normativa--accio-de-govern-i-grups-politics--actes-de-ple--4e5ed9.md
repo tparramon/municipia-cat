@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2019/162dcb13-4e3e-4446-91c1-91f33916c176/20191015_ACTA%20DEL%20PLE%202019-0009%20[ACTA%20PLE%20ORDINARI%2007-10-19].pdf"
-data: "2007-10-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2019/162dcb13-4e3e-4446-91c1-91f33916c176/20191015_ACTA%20DEL%20PLE%202019-0009%20[ACTA%20PLE%20ORDINARI%2007-10-19].pdf"
 pagines: 19
 paraules: 6676

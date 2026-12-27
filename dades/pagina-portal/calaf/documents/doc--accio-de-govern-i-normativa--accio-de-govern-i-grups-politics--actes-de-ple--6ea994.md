@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2018/fc5f961c-840d-46d3-95e1-d709234c1d8f/1.%20Acta%20PE%2015-01-18.docx"
-data: "2015-01-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/803120002/2018/fc5f961c-840d-46d3-95e1-d709234c1d8f/1.%20Acta%20PE%2015-01-18.docx"
 pagines: 1
 paraules: 6491

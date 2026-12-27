@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43907"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390760009/2018/5aca111b-2bcc-4c53-9a85-6d772e7b604b/01.-%20ACTA%20ple%20ordinari%201-2-2018.pdf"
-data: "2018"
+data: "2018-02-01"
 pdf: "https://media.seu-e.cat/acteca/4390760009/2018/5aca111b-2bcc-4c53-9a85-6d772e7b604b/01.-%20ACTA%20ple%20ordinari%201-2-2018.pdf"
 pagines: 12
 paraules: 5501

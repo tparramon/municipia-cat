@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 22/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+22+AUTORITZA+CLUB+CICLISTA+ARFA+09032022.pdf/dea01a6f-451b-4bd0-beae-de45a6150516"
-data: "2022"
+data: "2022-03-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+22+AUTORITZA+CLUB+CICLISTA+ARFA+09032022.pdf/dea01a6f-451b-4bd0-beae-de45a6150516"
 pagines: 1
 paraules: 161

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2011/3064fe7f-bc59-461a-9324-1ec9919cb7b3/15.-%20ACTA%20Ple%20Extraordinari%2026-10-11.pdf"
-data: "2026-10-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2011/3064fe7f-bc59-461a-9324-1ec9919cb7b3/15.-%20ACTA%20Ple%20Extraordinari%2026-10-11.pdf"
 pagines: 4
 paraules: 1382

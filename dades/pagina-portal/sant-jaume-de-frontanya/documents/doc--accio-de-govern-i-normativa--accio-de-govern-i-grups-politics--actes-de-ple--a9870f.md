@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08216"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821660009/2020/dbebdca1-a1fd-4af9-ab5e-2e5c0091223e/07-2020-ACTA%20PLE%20ORDINARI%2001-12-2020.pdf"
-data: "2020"
+data: "2020-12-01"
 pdf: "https://media.seu-e.cat/acteca/821660009/2020/dbebdca1-a1fd-4af9-ab5e-2e5c0091223e/07-2020-ACTA%20PLE%20ORDINARI%2001-12-2020.pdf"
 pagines: 41
 paraules: 24842

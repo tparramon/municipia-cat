@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2022/422196c1-b35c-461c-b5ba-c00b61822667/ACTA%20PLE%2019-09-2022%20ORDINARI.pdf"
-data: "2022"
+data: "2022-09-19"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2022/422196c1-b35c-461c-b5ba-c00b61822667/ACTA%20PLE%2019-09-2022%20ORDINARI.pdf"
 pagines: 39
 paraules: 22327

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17120"
 titol: "Extracte acta jgl 22062020"
 url: "https://www.palau-saverdera.cat/wp-content/uploads/2020/07/extracte_acta_jgl_22062020.pdf"
-data: "2020"
+data: "2020-06-22"
 pdf: "https://www.palau-saverdera.cat/wp-content/uploads/2020/07/extracte_acta_jgl_22062020.pdf"
 pagines: 6
 paraules: 308

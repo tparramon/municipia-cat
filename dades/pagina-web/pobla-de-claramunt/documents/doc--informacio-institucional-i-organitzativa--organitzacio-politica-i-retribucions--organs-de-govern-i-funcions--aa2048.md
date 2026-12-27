@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "DECRET CONVOCATÒRIA Ple ordinari 16 de novembre del 2022"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2022/DECRET_CONVOCATORIA_Ple_ordinari_16-11-2022.pdf"
-data: "2022"
+data: "2022-11-16"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2022/DECRET_CONVOCATORIA_Ple_ordinari_16-11-2022.pdf"
 pagines: 2
 paraules: 763

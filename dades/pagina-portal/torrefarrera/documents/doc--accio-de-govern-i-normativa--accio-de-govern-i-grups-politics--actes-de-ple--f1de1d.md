@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2019/830e285b-eb35-458a-8776-76fd3ea10518/ACTA%20PLE%2017-10-2019.docx.pdf"
-data: "2019"
+data: "2019-10-17"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2019/830e285b-eb35-458a-8776-76fd3ea10518/ACTA%20PLE%2017-10-2019.docx.pdf"
 pagines: 4
 paraules: 378

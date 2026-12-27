@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713900000/2016/95d208dd-9885-4212-ba35-f9a51858b5cb/ACTA_PLE%202016_06%2005102016.pdf"
-data: "2016"
+data: "2016-10-05"
 pdf: "https://media.seu-e.cat/acteca/1713900000/2016/95d208dd-9885-4212-ba35-f9a51858b5cb/ACTA_PLE%202016_06%2005102016.pdf"
 pagines: 10
 paraules: 4254

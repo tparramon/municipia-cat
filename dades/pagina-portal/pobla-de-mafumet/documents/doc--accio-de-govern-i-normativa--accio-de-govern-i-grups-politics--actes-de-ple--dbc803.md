@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43109"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310930008/2024/510f4ffe-6746-40e7-a151-354dce60b2a2/9%20Ple%20ordinari%2001-08-24.pdf"
-data: "2001-08-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/4310930008/2024/510f4ffe-6746-40e7-a151-354dce60b2a2/9%20Ple%20ordinari%2001-08-24.pdf"
 pagines: 12
 paraules: 3424

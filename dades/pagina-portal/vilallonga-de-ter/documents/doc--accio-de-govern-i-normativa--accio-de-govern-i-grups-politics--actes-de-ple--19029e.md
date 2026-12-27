@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2013/65bc1796-0bbf-48d9-b953-54ec83a2950b/Acta%202%20Ple%20extr.%2025022013.pdf"
-data: "2013"
+data: "2013-02-25"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2013/65bc1796-0bbf-48d9-b953-54ec83a2950b/Acta%202%20Ple%20extr.%2025022013.pdf"
 pagines: 4
 paraules: 1569

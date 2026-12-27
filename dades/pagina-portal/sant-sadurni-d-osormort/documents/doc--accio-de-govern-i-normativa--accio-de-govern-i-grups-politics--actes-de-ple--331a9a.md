@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824180001/2017/a37fecbf-d6c3-4d2e-bd26-7259fdce1a81/ACTA_PLE%20EXTRAORDINARI%20URGENT%2024102017.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/824180001/2017/a37fecbf-d6c3-4d2e-bd26-7259fdce1a81/ACTA_PLE%20EXTRAORDINARI%20URGENT%2024102017.pdf"
 pagines: 3
 paraules: 186

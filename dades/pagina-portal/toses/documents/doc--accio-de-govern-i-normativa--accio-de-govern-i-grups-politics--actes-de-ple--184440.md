@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2023/993dcbf3-3eaa-495c-a251-74180702139f/6.ACTA%20PLE%2027-06-23%20extra%20organitzacio-eleccions-altres.pdf"
-data: "2027-06-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2023/993dcbf3-3eaa-495c-a251-74180702139f/6.ACTA%20PLE%2027-06-23%20extra%20organitzacio-eleccions-altres.pdf"
 pagines: 36
 paraules: 12525

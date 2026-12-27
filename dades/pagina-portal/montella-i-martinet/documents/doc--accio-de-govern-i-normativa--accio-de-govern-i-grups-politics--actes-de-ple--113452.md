@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2023/ea4e0e25-7c18-47fe-b67d-30a442b49270/04%2017-06-2023%20-Constituc%20i%20elec%20alcaldia-.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2023/ea4e0e25-7c18-47fe-b67d-30a442b49270/04%2017-06-2023%20-Constituc%20i%20elec%20alcaldia-.pdf"
 pagines: 4
 paraules: 1536

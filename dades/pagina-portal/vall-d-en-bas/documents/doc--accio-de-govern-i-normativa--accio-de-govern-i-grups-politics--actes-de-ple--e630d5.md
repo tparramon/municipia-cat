@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2022/26838b56-cf2d-484f-a96c-0d14288a90cb/PLE%20EXTRAORDINARI%20OCTUBRE%2025-10-2022.pdf"
-data: "2022"
+data: "2022-10-25"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2022/26838b56-cf2d-484f-a96c-0d14288a90cb/PLE%20EXTRAORDINARI%20OCTUBRE%2025-10-2022.pdf"
 pagines: 67
 paraules: 27414

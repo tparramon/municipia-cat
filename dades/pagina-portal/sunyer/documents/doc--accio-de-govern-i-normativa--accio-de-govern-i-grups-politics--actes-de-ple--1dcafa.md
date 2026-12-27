@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2019/fcab0bba-500b-4305-8d6d-2db8c2b5a1e0/PLE%20ordinari%2003-12-19.pdf"
-data: "2003-12-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2019/fcab0bba-500b-4305-8d6d-2db8c2b5a1e0/PLE%20ordinari%2003-12-19.pdf"
 pagines: 4
 paraules: 1880

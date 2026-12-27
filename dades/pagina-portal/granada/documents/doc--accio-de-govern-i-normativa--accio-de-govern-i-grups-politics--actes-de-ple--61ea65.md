@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2021/7126b0ff-fb22-4f2d-97fa-c0ee5b3295c3/ACTA%20PLE%20NUM%204%20DEL%2017-6-2021.pdf"
-data: "2021"
+data: "2021-06-17"
 pdf: "https://media.seu-e.cat/acteca/809450006/2021/7126b0ff-fb22-4f2d-97fa-c0ee5b3295c3/ACTA%20PLE%20NUM%204%20DEL%2017-6-2021.pdf"
 pagines: 14
 paraules: 6313

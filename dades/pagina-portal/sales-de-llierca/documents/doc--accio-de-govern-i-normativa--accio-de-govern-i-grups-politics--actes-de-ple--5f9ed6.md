@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2013/ddef05e6-ce3b-4729-a41b-c6c642c97fbd/Ple%2028-11-2013.docx"
-data: "2013"
+data: "2013-11-28"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2013/ddef05e6-ce3b-4729-a41b-c6c642c97fbd/Ple%2028-11-2013.docx"
 pagines: 1
 paraules: 2004

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "Ple de data 6 de març de 2025 - Ple Extraordinari (2)"
 url: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2025/BAN_PLE_EXTRAORDINARI_06032025.pdf"
-data: "2025"
+data: "2025-03-06"
 pdf: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2025/BAN_PLE_EXTRAORDINARI_06032025.pdf"
 pagines: 1
 paraules: 286

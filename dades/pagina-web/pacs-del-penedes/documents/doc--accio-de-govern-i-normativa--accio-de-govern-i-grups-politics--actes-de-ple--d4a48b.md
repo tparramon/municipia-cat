@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 15 de gener de 2025 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2025/ACTA/02.AC.12-02-2025.SO.pdf"
-data: "2025"
+data: "2025-02-12"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2025/ACTA/02.AC.12-02-2025.SO.pdf"
 pagines: 31
 paraules: 16781

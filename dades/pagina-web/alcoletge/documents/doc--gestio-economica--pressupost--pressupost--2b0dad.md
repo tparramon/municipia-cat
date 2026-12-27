@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "25012"
 titol: "Acta Ple ordinari març 2022"
 url: "https://www.alcoletge.cat/ajuntament/informacio-economica/2022/pressupost-2022/acta-ple-ordinari-29-03-2022.pdf/view"
-data: "2022"
+data: "2022-03-29"
 pdf: "https://www.alcoletge.cat/ajuntament/informacio-economica/2022/pressupost-2022/acta-ple-ordinari-29-03-2022.pdf/view"
 pagines: 7
 paraules: 994

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17030"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703070005/2017/d2672b3e-3842-427b-ac27-765e78e508a1/ACTA%20PLE%20N%daM%2010%20SESSI%d3%20EXTRAORDIN%c0RIA%20DE%2019%20DE%20DESEMBRE%2010102018.pdf"
-data: "2017"
+data: "2018-10-10"
 pdf: "https://media.seu-e.cat/acteca/1703070005/2017/d2672b3e-3842-427b-ac27-765e78e508a1/ACTA%20PLE%20N%daM%2010%20SESSI%d3%20EXTRAORDIN%c0RIA%20DE%2019%20DE%20DESEMBRE%2010102018.pdf"
 pagines: 11
 paraules: 3638

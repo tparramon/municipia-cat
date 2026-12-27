@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2022/60d21faa-d273-4cd9-a1e8-76c739258555/07%20Ple%2016-06-2022.pdf"
-data: "2022"
+data: "2022-06-16"
 pdf: "https://media.seu-e.cat/acteca/800760009/2022/60d21faa-d273-4cd9-a1e8-76c739258555/07%20Ple%2016-06-2022.pdf"
 pagines: 29
 paraules: 9783

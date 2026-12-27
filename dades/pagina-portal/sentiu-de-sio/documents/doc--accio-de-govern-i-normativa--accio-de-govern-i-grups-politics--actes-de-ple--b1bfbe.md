@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2022/c70c9bf9-a0ff-41ae-bbe0-b5235f68921d/8.-%20ACTA%20PLE%20ORDINARI%2014092022.pdf"
-data: "2022"
+data: "2022-09-14"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2022/c70c9bf9-a0ff-41ae-bbe0-b5235f68921d/8.-%20ACTA%20PLE%20ORDINARI%2014092022.pdf"
 pagines: 21
 paraules: 10094

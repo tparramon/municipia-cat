@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2012/6e39da73-87fe-4ef2-b4bb-dbcd65ae628f/8.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%207-05-2012.docx"
-data: "2012"
+data: "2012-05-07"
 pdf: "https://media.seu-e.cat/acteca/803700000/2012/6e39da73-87fe-4ef2-b4bb-dbcd65ae628f/8.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%207-05-2012.docx"
 pagines: 1
 paraules: 8943

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08118"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811890004/2025/d376f3db-900c-40f6-a030-bcce9ac2be4a/Extractes%20Ple%2016102025.pdf"
-data: "2025"
+data: "2025-10-16"
 pdf: "https://media.seu-e.cat/acteca/811890004/2025/d376f3db-900c-40f6-a030-bcce9ac2be4a/Extractes%20Ple%2016102025.pdf"
 pagines: 2
 paraules: 445

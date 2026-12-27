@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2016/3760c893-bd3e-45e0-8af5-164512353204/11%20PLE%20extra-ORDINARI%20%2020-12-2016.pdf"
-data: "2016"
+data: "2016-12-20"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2016/3760c893-bd3e-45e0-8af5-164512353204/11%20PLE%20extra-ORDINARI%20%2020-12-2016.pdf"
 pagines: 6
 paraules: 2337

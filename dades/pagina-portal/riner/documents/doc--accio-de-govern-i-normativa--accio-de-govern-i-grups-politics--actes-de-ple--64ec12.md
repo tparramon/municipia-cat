@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2518630008/2019/fad3f559-921a-4924-bb4b-44f11ca15165/Acta%209%20CONSTITUCIO%2015-06-2019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/2518630008/2019/fad3f559-921a-4924-bb4b-44f11ca15165/Acta%209%20CONSTITUCIO%2015-06-2019.pdf"
 pagines: 4
 paraules: 1291

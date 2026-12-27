@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2015/5b81f50b-e2ee-4889-9f5c-fbaec7774f15/ACTA%2029-12-2015.pdf"
-data: "2015"
+data: "2015-12-29"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2015/5b81f50b-e2ee-4889-9f5c-fbaec7774f15/ACTA%2029-12-2015.pdf"
 pagines: 6
 paraules: 1899

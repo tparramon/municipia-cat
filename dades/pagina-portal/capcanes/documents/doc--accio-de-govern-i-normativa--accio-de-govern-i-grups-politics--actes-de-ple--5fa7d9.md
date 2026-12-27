@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43040"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304020002/2016/28018a49-d999-418b-a498-234d34398f5e/5%20-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2006-07-2016.pdf"
-data: "2016"
+data: "2016-07-06"
 pdf: "https://media.seu-e.cat/acteca/4304020002/2016/28018a49-d999-418b-a498-234d34398f5e/5%20-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2006-07-2016.pdf"
 pagines: 6
 paraules: 1642

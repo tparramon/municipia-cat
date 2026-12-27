@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2023/8385c38d-fc39-4808-9cee-5cb5d96aad23/ACTA%20PLE%2028-04-2023.pdf"
-data: "2023"
+data: "2023-04-28"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2023/8385c38d-fc39-4808-9cee-5cb5d96aad23/ACTA%20PLE%2028-04-2023.pdf"
 pagines: 2
 paraules: 758

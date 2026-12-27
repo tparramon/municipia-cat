@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08297"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829750006/2012/c9b3dbe9-bffd-44db-bcd9-950e2b5a6153/acta%20ple%20ordinari%2031-10-2012.pdf"
-data: "2012"
+data: "2012-10-31"
 pdf: "https://media.seu-e.cat/acteca/829750006/2012/c9b3dbe9-bffd-44db-bcd9-950e2b5a6153/acta%20ple%20ordinari%2031-10-2012.pdf"
 pagines: 10
 paraules: 5403

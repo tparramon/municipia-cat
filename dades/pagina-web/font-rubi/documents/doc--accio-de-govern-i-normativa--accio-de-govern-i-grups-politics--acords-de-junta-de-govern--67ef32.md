@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Sessió constitutiva de la Junta de Govern Local de 23 de juny de 2015"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2015/2015-06-23_0.pdf"
-data: "2015"
+data: "2015-06-23"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2015/2015-06-23_0.pdf"
 pagines: 1
 paraules: 51

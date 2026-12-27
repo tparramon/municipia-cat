@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25234"
 titol: "2023: Consulta el text de les ordenances fiscals"
 url: "https://www.ajuntamentdetremp.cat/ajuntament/documents/ordenances-2023-22032023.pdf"
-data: "2023"
+data: "2023-03-22"
 pdf: "https://www.ajuntamentdetremp.cat/ajuntament/documents/ordenances-2023-22032023.pdf"
 pagines: 139
 paraules: 69267

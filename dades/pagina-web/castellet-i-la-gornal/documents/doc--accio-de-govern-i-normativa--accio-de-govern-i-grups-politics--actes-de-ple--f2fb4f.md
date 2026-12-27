@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "Ban convocatoria ple ordinari de data 30 d'abril de 2026"
 url: "https://www.castelletilagornal.cat/media/repository/documents_oficials/actes_del_ple/28042026_BAN_PLE_ORD.pdf"
-data: "2026"
+data: "2026-04-28"
 pdf: "https://www.castelletilagornal.cat/media/repository/documents_oficials/actes_del_ple/28042026_BAN_PLE_ORD.pdf"
 pagines: 1
 paraules: 456

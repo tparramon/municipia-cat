@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311530008/2016/3a85f7f1-49a8-43e8-9a79-7997dbdb09cd/3_2016%20ACTA%20PLE%20ORDINARI%2031052016.pdf"
-data: "2016"
+data: "2016-05-31"
 pdf: "https://media.seu-e.cat/acteca/4311530008/2016/3a85f7f1-49a8-43e8-9a79-7997dbdb09cd/3_2016%20ACTA%20PLE%20ORDINARI%2031052016.pdf"
 pagines: 6
 paraules: 2021

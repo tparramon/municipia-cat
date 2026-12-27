@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25205"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2520560009/2012/2c816da3-fcc5-4169-917d-4fdbaaf92d47/acta%20ple%2030042012.doc"
-data: "2012"
+data: "2012-04-30"
 pdf: "https://media.seu-e.cat/acteca/2520560009/2012/2c816da3-fcc5-4169-917d-4fdbaaf92d47/acta%20ple%2030042012.doc"
 pagines: 1
 paraules: 1477

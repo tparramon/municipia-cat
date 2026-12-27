@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2018/1f31f114-981c-45bd-bd63-d6d5b5b1ed24/ACTA%20PEX%20NUM%207-2018%20DE%2014-11-18%20EXTRACTE.pdf"
-data: "2014-11-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2018/1f31f114-981c-45bd-bd63-d6d5b5b1ed24/ACTA%20PEX%20NUM%207-2018%20DE%2014-11-18%20EXTRACTE.pdf"
 pagines: 2
 paraules: 479

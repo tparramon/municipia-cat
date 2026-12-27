@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43053"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305370005/2024/e1a57694-3154-4ab9-b1ef-c6d2a27e2345/Pleext13122024.pdf"
-data: "2024"
+data: "2024-12-13"
 pdf: "https://media.seu-e.cat/acteca/4305370005/2024/e1a57694-3154-4ab9-b1ef-c6d2a27e2345/Pleext13122024.pdf"
 pagines: 3
 paraules: 891

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17133"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713340003/2017/431f80c8-fb3c-407b-9ebc-0da17d9a9eee/8-ACTA%2030112017%20ple%20extraordin%e0ri%20Cassandra%20Sampaio.pdf"
-data: "2017"
+data: "2017-11-30"
 pdf: "https://media.seu-e.cat/acteca/1713340003/2017/431f80c8-fb3c-407b-9ebc-0da17d9a9eee/8-ACTA%2030112017%20ple%20extraordin%e0ri%20Cassandra%20Sampaio.pdf"
 pagines: 2
 paraules: 556

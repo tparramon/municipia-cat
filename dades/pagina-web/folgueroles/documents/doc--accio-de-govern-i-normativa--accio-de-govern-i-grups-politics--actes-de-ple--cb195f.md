@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta del ple ordinari del 16 de juliol de 2024"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2024/ACTA_PLE_16072024_SIGNADA.pdf"
-data: "2024"
+data: "2024-07-16"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2024/ACTA_PLE_16072024_SIGNADA.pdf"
 pagines: 75
 paraules: 36906

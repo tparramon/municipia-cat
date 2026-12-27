@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 113/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+113+LLIC+AMBIENTAL+HELITRANS+07092021.pdf/306b7de9-2669-413f-b116-daf82b760562"
-data: "2021"
+data: "2021-09-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+113+LLIC+AMBIENTAL+HELITRANS+07092021.pdf/306b7de9-2669-413f-b116-daf82b760562"
 pagines: 3
 paraules: 1089

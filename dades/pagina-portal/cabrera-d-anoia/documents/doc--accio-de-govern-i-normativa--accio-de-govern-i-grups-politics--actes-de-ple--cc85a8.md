@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802880001/2025/d3433aaf-27cb-42e4-96e9-6303b0a5138e/01-%2003-03%20Acta%20ple%20ordinari%2003-03-2025_.pdf"
-data: "2025"
+data: "2025-03-03"
 pdf: "https://media.seu-e.cat/acteca/802880001/2025/d3433aaf-27cb-42e4-96e9-6303b0a5138e/01-%2003-03%20Acta%20ple%20ordinari%2003-03-2025_.pdf"
 pagines: 4
 paraules: 1022

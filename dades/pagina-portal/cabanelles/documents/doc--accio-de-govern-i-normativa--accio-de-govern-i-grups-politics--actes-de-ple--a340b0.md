@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2022/ca1efbf0-86f0-4026-9288-7ef1cb76a2e2/acta%20ple%20ordinari%20Cabanelles%20s.6.2022%20de%2009112022.pdf"
-data: "2022"
+data: "2022-11-09"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2022/ca1efbf0-86f0-4026-9288-7ef1cb76a2e2/acta%20ple%20ordinari%20Cabanelles%20s.6.2022%20de%2009112022.pdf"
 pagines: 18
 paraules: 6947

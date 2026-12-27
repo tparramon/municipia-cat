@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315410007/2022/bbd359e2-0ea3-4081-b62e-600f7de70982/Acta%20Ple%2013-04-2022.pdf"
-data: "2022"
+data: "2022-04-13"
 pdf: "https://media.seu-e.cat/acteca/4315410007/2022/bbd359e2-0ea3-4081-b62e-600f7de70982/Acta%20Ple%2013-04-2022.pdf"
 pagines: 20
 paraules: 9674

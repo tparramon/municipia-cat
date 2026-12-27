@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2020/78bf8722-35f1-4b3f-96a9-f116802dfe59/Acta%206%20ordinaria%20de%20%2028-10-2020.pdf"
-data: "2020"
+data: "2020-10-28"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2020/78bf8722-35f1-4b3f-96a9-f116802dfe59/Acta%206%20ordinaria%20de%20%2028-10-2020.pdf"
 pagines: 11
 paraules: 3085

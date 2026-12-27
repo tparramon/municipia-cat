@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2025/7bf86468-bcbf-4b7a-9018-ba079a801e73/ACTA%20PLE%20EXTRAORDINARI%20PE%2031032025%20-%204%20-.pdf"
-data: "2025"
+data: "2025-03-31"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2025/7bf86468-bcbf-4b7a-9018-ba079a801e73/ACTA%20PLE%20EXTRAORDINARI%20PE%2031032025%20-%204%20-.pdf"
 pagines: 8
 paraules: 3200

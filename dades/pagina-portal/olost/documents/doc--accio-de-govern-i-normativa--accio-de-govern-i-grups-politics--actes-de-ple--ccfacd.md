@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814960009/2020/3cac7879-b6b1-43b1-8404-ed423887bed0/ACTA%20PLE%2023122020.pdf"
-data: "2020"
+data: "2020-12-23"
 pdf: "https://media.seu-e.cat/acteca/814960009/2020/3cac7879-b6b1-43b1-8404-ed423887bed0/ACTA%20PLE%2023122020.pdf"
 pagines: 28
 paraules: 9895

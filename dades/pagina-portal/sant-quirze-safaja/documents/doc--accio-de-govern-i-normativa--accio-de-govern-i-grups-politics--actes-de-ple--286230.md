@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2020/889b6ac9-67db-4168-a72c-4881df262d9d/PLE%20ORDINARI%2018122020.pdf"
-data: "2020"
+data: "2020-12-18"
 pdf: "https://media.seu-e.cat/acteca/823970005/2020/889b6ac9-67db-4168-a72c-4881df262d9d/PLE%20ORDINARI%2018122020.pdf"
 pagines: 30
 paraules: 16548

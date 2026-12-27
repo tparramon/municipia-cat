@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08281"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828190004/2013/baab4511-70bd-4497-8d58-1b185b4586c0/7-PLE2013-10-29-Extraordinari.pdf"
-data: "2013"
+data: "2013-10-29"
 pdf: "https://media.seu-e.cat/acteca/828190004/2013/baab4511-70bd-4497-8d58-1b185b4586c0/7-PLE2013-10-29-Extraordinari.pdf"
 pagines: 20
 paraules: 9067

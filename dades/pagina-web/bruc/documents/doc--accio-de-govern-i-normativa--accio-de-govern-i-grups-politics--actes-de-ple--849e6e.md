@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "A2 Aprovar el Compte General corresponent a l’exercici 2025"
 url: "https://www.bruc.cat/media/repository/plens/2026/16092026/20260910_PR_2026_205_-_Proposta_a_Ple_compte_general_2025.pdf"
-data: "2025"
+data: "2026-09-16"
 pdf: "https://www.bruc.cat/media/repository/plens/2026/16092026/20260910_PR_2026_205_-_Proposta_a_Ple_compte_general_2025.pdf"
 pagines: 2
 paraules: 621

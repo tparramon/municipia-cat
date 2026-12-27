@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2021/3599f3d1-06d9-4c38-8672-552bef81f1a1/Acta%20JGL%20ordin%e0ria%20del%2020-9-2021.pdf"
-data: "2021"
+data: "2021-09-20"
 pdf: "https://media.seu-e.cat/acteca/822330008/2021/3599f3d1-06d9-4c38-8672-552bef81f1a1/Acta%20JGL%20ordin%e0ria%20del%2020-9-2021.pdf"
 pagines: 14
 paraules: 6224

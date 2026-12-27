@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2012/5aae4d90-57f6-4616-ae95-7eab63485f55/PLE%2031-1-2012%20EACAT.doc"
-data: "2012"
+data: "2012-01-31"
 pdf: "https://media.seu-e.cat/acteca/809450006/2012/5aae4d90-57f6-4616-ae95-7eab63485f55/PLE%2031-1-2012%20EACAT.doc"
 pagines: 1
 paraules: 3556

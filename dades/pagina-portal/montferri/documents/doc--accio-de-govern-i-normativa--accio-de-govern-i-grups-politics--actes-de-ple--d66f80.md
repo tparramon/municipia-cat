@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43089"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308970005/2018/9c0aced3-8e9a-460c-918b-3c8908c13743/acta%2027122018%20ordinaria.pdf"
-data: "2018"
+data: "2018-12-27"
 pdf: "https://media.seu-e.cat/acteca/4308970005/2018/9c0aced3-8e9a-460c-918b-3c8908c13743/acta%2027122018%20ordinaria.pdf"
 pagines: 31
 paraules: 15612

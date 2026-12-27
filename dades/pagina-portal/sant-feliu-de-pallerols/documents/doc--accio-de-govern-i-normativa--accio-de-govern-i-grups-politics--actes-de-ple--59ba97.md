@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17161"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716160009/2021/ad70adb9-5775-4cdd-812a-90c3fbd4bcdf/ACTA_dades_personals_PLE_EXTRAORDINARI_21062021.pdf"
-data: "2021"
+data: "2021-06-21"
 pdf: "https://media.seu-e.cat/acteca/1716160009/2021/ad70adb9-5775-4cdd-812a-90c3fbd4bcdf/ACTA_dades_personals_PLE_EXTRAORDINARI_21062021.pdf"
 pagines: 10
 paraules: 3630

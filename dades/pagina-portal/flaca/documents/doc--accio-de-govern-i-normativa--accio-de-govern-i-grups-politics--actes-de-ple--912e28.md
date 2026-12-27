@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2018/79482c64-af45-472d-9e4f-f5331395335d/08%20PLE%20ORDINARI%20%2027-11-2018.pdf"
-data: "2018"
+data: "2018-11-27"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2018/79482c64-af45-472d-9e4f-f5331395335d/08%20PLE%20ORDINARI%20%2027-11-2018.pdf"
 pagines: 4
 paraules: 718

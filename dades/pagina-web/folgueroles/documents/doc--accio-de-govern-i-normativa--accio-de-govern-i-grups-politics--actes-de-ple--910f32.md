@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta del ple ordinadi del dia 24 d'octubre de 2023"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2023/ACTA_PLE_24102023_SIGNADA.pdf"
-data: "2023"
+data: "2023-10-24"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2023/ACTA_PLE_24102023_SIGNADA.pdf"
 pagines: 21
 paraules: 11270

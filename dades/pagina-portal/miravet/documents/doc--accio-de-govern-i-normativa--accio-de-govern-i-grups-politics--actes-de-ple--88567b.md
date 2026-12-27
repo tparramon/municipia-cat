@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43084"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308460009/2010/d86b0481-2865-4fb7-85b7-6267f46f6bac/ACTA_PLE_08.2010_22122010_signada.pdf"
-data: "2010"
+data: "2010-12-22"
 pdf: "https://media.seu-e.cat/acteca/4308460009/2010/d86b0481-2865-4fb7-85b7-6267f46f6bac/ACTA_PLE_08.2010_22122010_signada.pdf"
 pagines: 11
 paraules: 3214

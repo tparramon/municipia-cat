@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2022/373aaec7-0b0f-4c4f-9fee-57df869d0692/ACTA%205%20PLE%2027-09-2022%20ordinari.pdf"
-data: "2022"
+data: "2022-09-27"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2022/373aaec7-0b0f-4c4f-9fee-57df869d0692/ACTA%205%20PLE%2027-09-2022%20ordinari.pdf"
 pagines: 8
 paraules: 3169

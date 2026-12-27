@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2022/622ad617-a4a3-4cc1-8479-b5e8d5bc416c/08%20-%20Acta%20n%BA%208%20-%20Ple%2012-07-2022%20extraordinari.pdf"
-data: "2022"
+data: "2022-07-12"
 pdf: "https://media.seu-e.cat/acteca/804620002/2022/622ad617-a4a3-4cc1-8479-b5e8d5bc416c/08%20-%20Acta%20n%BA%208%20-%20Ple%2012-07-2022%20extraordinari.pdf"
 pagines: 4
 paraules: 987

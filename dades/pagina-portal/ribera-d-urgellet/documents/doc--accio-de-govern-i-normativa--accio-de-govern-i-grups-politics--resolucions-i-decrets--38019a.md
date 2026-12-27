@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 70/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+70+CHLOE+NARGEOLET+07062021.pdf/e02adb34-0396-4640-b345-3eb662b6cf64"
-data: "2021"
+data: "2021-06-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+70+CHLOE+NARGEOLET+07062021.pdf/e02adb34-0396-4640-b345-3eb662b6cf64"
 pagines: 1
 paraules: 231

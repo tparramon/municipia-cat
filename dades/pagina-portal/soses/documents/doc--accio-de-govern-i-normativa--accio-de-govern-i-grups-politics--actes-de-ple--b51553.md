@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2012/07b8705a-348d-46fb-b96c-2fb9f73cb53c/Ple%2012-01-2012%20Ordinari.pdf"
-data: "2012"
+data: "2012-01-12"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2012/07b8705a-348d-46fb-b96c-2fb9f73cb53c/Ple%2012-01-2012%20Ordinari.pdf"
 pagines: 13
 paraules: 5077

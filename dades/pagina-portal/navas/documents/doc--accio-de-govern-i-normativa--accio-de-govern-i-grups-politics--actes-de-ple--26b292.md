@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08141"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814190004/2017/46e29b30-494c-4b6e-9ce4-1fb4e81dd981/ACTA%20DEL%20PLE%202017-0008%20[Acta%20Ple%2016-10-17].pdf"
-data: "2016-10-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/814190004/2017/46e29b30-494c-4b6e-9ce4-1fb4e81dd981/ACTA%20DEL%20PLE%202017-0008%20[Acta%20Ple%2016-10-17].pdf"
 pagines: 25
 paraules: 11921

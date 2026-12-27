@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 20/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+20+LLIC+OBRES+PERE+ALBOS+07032022.pdf/0bbddbd2-5a35-403d-bcc1-dd1aea6c7601"
-data: "2022"
+data: "2022-03-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+20+LLIC+OBRES+PERE+ALBOS+07032022.pdf/0bbddbd2-5a35-403d-bcc1-dd1aea6c7601"
 pagines: 2
 paraules: 557

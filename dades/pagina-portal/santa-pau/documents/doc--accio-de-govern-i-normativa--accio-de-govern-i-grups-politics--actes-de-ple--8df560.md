@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2026/4309576c-f3e7-44a2-81d8-3c5f48716b9e/JGL_03062026.pdf"
-data: "2026"
+data: "2026-06-03"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2026/4309576c-f3e7-44a2-81d8-3c5f48716b9e/JGL_03062026.pdf"
 pagines: 2
 paraules: 522

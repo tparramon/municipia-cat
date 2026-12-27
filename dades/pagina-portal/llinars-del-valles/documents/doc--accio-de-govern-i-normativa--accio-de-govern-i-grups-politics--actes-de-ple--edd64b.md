@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2021/0c3ecfdc-daf6-437e-80f7-371f9b8ffd22/Acta%20Ple%20extraordinari%2013-10-2021.pdf"
-data: "2021"
+data: "2021-10-13"
 pdf: "https://media.seu-e.cat/acteca/810690004/2021/0c3ecfdc-daf6-437e-80f7-371f9b8ffd22/Acta%20Ple%20extraordinari%2013-10-2021.pdf"
 pagines: 4
 paraules: 1264

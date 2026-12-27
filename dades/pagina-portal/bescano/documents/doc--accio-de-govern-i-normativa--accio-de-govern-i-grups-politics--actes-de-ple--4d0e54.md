@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2019/9564c077-17fc-4afd-8902-50138a726574/PLE%2021-05-2019.pdf"
-data: "2019"
+data: "2019-05-21"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2019/9564c077-17fc-4afd-8902-50138a726574/PLE%2021-05-2019.pdf"
 pagines: 27
 paraules: 7523

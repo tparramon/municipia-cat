@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08201"
 titol: "Document Word ORDEN_F50_PREU PUBLIC PUNT RECARREGA VEHICLES ELECTRICS"
 url: "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2025/ORDEN_F50_PREU_PUBLIC_PUNT_RECARREGA_VEHICLES_ELECTRICS_12032025.doc"
-data: "2025"
+data: "2025-03-12"
 pdf: "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2025/ORDEN_F50_PREU_PUBLIC_PUNT_RECARREGA_VEHICLES_ELECTRICS_12032025.doc"
 pagines: 1
 paraules: 773

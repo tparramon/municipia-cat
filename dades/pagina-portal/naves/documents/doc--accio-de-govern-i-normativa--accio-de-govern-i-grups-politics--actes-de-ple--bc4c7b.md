@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2019/2ad52923-57f2-407b-a087-2115cb6fae09/Acta%209%20extraordinaria%20urgent%20de%2015-10-2019.pdf"
-data: "2019"
+data: "2019-10-15"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2019/2ad52923-57f2-407b-a087-2115cb6fae09/Acta%209%20extraordinaria%20urgent%20de%2015-10-2019.pdf"
 pagines: 6
 paraules: 1756

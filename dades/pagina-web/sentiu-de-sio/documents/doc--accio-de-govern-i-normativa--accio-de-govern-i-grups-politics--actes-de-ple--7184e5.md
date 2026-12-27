@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "Acta Ple Ordinari de l'11 de març de 2025"
 url: "https://www.sentiu.cat/ajuntament/actes-de-plens/2-acta-ple-ordinari-11032025.pdf/view"
-data: "2025"
+data: "2025-03-11"
 pdf: "https://www.sentiu.cat/ajuntament/actes-de-plens/2-acta-ple-ordinari-11032025.pdf/view"
 pagines: 7
 paraules: 874

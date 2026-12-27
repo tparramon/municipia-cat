@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2024/fa9c7aae-fa8d-448a-9e53-f3e6c2bc48ca/ACTA_PLE%20ORDINARI_MAIG%2005_2024%2015052024.pdf"
-data: "2024"
+data: "2024-05-15"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2024/fa9c7aae-fa8d-448a-9e53-f3e6c2bc48ca/ACTA_PLE%20ORDINARI_MAIG%2005_2024%2015052024.pdf"
 pagines: 14
 paraules: 6353

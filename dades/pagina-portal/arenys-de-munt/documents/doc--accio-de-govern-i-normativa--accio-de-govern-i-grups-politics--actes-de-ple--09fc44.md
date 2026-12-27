@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2024/a28ec42e-3d8d-44b4-bb3a-ae8258362c27/04%20Ple%2018-04-2024.pdf"
-data: "2024"
+data: "2024-04-18"
 pdf: "https://media.seu-e.cat/acteca/800760009/2024/a28ec42e-3d8d-44b4-bb3a-ae8258362c27/04%20Ple%2018-04-2024.pdf"
 pagines: 39
 paraules: 12116

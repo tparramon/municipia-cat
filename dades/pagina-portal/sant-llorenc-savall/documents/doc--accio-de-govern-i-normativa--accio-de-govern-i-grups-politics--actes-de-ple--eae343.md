@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2012/1833689a-6911-4c2f-ad3b-97f2fd2a6c1b/ACTA%2025-4-2012.doc"
-data: "2012"
+data: "2012-04-25"
 pdf: "https://media.seu-e.cat/acteca/822330008/2012/1833689a-6911-4c2f-ad3b-97f2fd2a6c1b/ACTA%2025-4-2012.doc"
 pagines: 1
 paraules: 2682

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17105"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710580001/2022/7c320704-f09f-47d3-88ed-db630b017f71/Acta_Ple_ordinari_28092022_.pdf"
-data: "2022"
+data: "2022-09-28"
 pdf: "https://media.seu-e.cat/acteca/1710580001/2022/7c320704-f09f-47d3-88ed-db630b017f71/Acta_Ple_ordinari_28092022_.pdf"
 pagines: 52
 paraules: 18807

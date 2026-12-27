@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2023/78cd305a-6f96-4a39-b8e3-e1e548473c5f/Acta%20Ple%20del%20Cartip%e0s%2004-07-2023.pdf"
-data: "2023"
+data: "2023-07-04"
 pdf: "https://media.seu-e.cat/acteca/810690004/2023/78cd305a-6f96-4a39-b8e3-e1e548473c5f/Acta%20Ple%20del%20Cartip%e0s%2004-07-2023.pdf"
 pagines: 29
 paraules: 12435

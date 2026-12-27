@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2010/25857849-a263-4ac6-94bc-50900e559231/9%20novembre%2022-11-2010.pdf"
-data: "2010"
+data: "2010-11-22"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2010/25857849-a263-4ac6-94bc-50900e559231/9%20novembre%2022-11-2010.pdf"
 pagines: 23
 paraules: 9803

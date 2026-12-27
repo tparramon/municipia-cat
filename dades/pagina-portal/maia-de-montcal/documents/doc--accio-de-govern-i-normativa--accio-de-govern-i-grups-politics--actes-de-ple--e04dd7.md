@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2025/4583d714-8642-4f51-bf45-cf73281f667f/Acta_07_2025_Ple_ORD_06112025_Annex_3_protocols.pdf"
-data: "2025"
+data: "2025-11-06"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2025/4583d714-8642-4f51-bf45-cf73281f667f/Acta_07_2025_Ple_ORD_06112025_Annex_3_protocols.pdf"
 pagines: 148
 paraules: 58868

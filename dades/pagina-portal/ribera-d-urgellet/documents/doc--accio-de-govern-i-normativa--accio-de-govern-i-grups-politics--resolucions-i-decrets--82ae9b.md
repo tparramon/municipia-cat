@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 103/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+103+LLIC+OBRES+AURORA+VAZQUEZ+26072022.pdf/a09015b0-7d46-4eb9-8997-4b67beba36c9"
-data: "2022"
+data: "2022-07-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+103+LLIC+OBRES+AURORA+VAZQUEZ+26072022.pdf/a09015b0-7d46-4eb9-8997-4b67beba36c9"
 pagines: 2
 paraules: 560

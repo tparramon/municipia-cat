@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315410007/2023/23d82067-4e20-4bf8-bf94-fdc17f0a9ffb/Acta%20Ple%2002-05-2023.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/4315410007/2023/23d82067-4e20-4bf8-bf94-fdc17f0a9ffb/Acta%20Ple%2002-05-2023.pdf"
 pagines: 5
 paraules: 1817

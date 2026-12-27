@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801740003/2018/00980e6a-ab96-4b84-bd7f-c5cd52476a82/ACTA%20PLE%2029052018.pdf"
-data: "2018"
+data: "2018-05-29"
 pdf: "https://media.seu-e.cat/acteca/801740003/2018/00980e6a-ab96-4b84-bd7f-c5cd52476a82/ACTA%20PLE%2029052018.pdf"
 pagines: 7
 paraules: 387

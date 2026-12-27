@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704120002/2012/993c7d10-01f8-4593-a2c3-89c33ab09e4d/8.-%20PLE%20ORD.%2028-09-2012.PDF"
-data: "2012"
+data: "2012-09-28"
 pdf: "https://media.seu-e.cat/acteca/1704120002/2012/993c7d10-01f8-4593-a2c3-89c33ab09e4d/8.-%20PLE%20ORD.%2028-09-2012.PDF"
 pagines: 5
 paraules: 2093

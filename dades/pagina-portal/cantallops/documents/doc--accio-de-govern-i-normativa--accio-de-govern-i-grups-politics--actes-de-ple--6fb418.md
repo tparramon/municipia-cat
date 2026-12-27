@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704120002/2013/628e2f18-e5c7-4a65-8243-5898862a5a74/06.-%20PLE%20EXTRAORDIN%c0RI%2020-06-13.PDF"
-data: "2020-06-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/1704120002/2013/628e2f18-e5c7-4a65-8243-5898862a5a74/06.-%20PLE%20EXTRAORDIN%c0RI%2020-06-13.PDF"
 pagines: 7
 paraules: 1741

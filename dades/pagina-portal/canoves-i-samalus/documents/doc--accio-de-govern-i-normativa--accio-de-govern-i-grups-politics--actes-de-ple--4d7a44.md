@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2021/203045cf-aa4c-4c1e-b674-c24370ea6a99/ACTA%2029-7-2021.pdf"
-data: "2021"
+data: "2021-07-29"
 pdf: "https://media.seu-e.cat/acteca/804250006/2021/203045cf-aa4c-4c1e-b674-c24370ea6a99/ACTA%2029-7-2021.pdf"
 pagines: 6
 paraules: 1779

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2020/c8aba297-9141-40c7-9606-70bb6cd71d0f/ACTA%20DEL%20PLE%20GENER%2027012020-41-58.pdf"
-data: "2020"
+data: "2020-01-27"
 pdf: "https://media.seu-e.cat/acteca/810000000/2020/c8aba297-9141-40c7-9606-70bb6cd71d0f/ACTA%20DEL%20PLE%20GENER%2027012020-41-58.pdf"
 pagines: 18
 paraules: 1172

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310090004/2020/c38b0fb7-274d-4bad-a7bb-8831bd683912/acta%20ple%20ordinari%2028-05-2020.pdf"
-data: "2020"
+data: "2020-05-28"
 pdf: "https://media.seu-e.cat/acteca/4310090004/2020/c38b0fb7-274d-4bad-a7bb-8831bd683912/acta%20ple%20ordinari%2028-05-2020.pdf"
 pagines: 12
 paraules: 4056

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08062"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806200000/2022/e937e4fa-243e-4f27-9049-d2673ecb7d62/ACTA%20DEL%20PLE%202022-0004%20[Acta%20Ple%2010-05-22].pdf"
-data: "2010-05-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/806200000/2022/e937e4fa-243e-4f27-9049-d2673ecb7d62/ACTA%20DEL%20PLE%202022-0004%20[Acta%20Ple%2010-05-22].pdf"
 pagines: 27
 paraules: 8640

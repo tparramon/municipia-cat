@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2011/07c04f79-0d43-4142-bc3f-0459115eb1dd/1213.03.012%20Ple%20ordinari%2019-10-11%20%20per%20GENCAT.pdf"
-data: "2019-10-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/821350006/2011/07c04f79-0d43-4142-bc3f-0459115eb1dd/1213.03.012%20Ple%20ordinari%2019-10-11%20%20per%20GENCAT.pdf"
 pagines: 37
 paraules: 17459

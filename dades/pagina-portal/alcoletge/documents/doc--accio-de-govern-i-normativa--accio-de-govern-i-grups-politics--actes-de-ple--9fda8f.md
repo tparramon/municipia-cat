@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501220002/2011/3a88e8c2-41b4-4f81-823f-447320be528d/ACTAPLE11062011.constituci%f3%20ajuntament..pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/2501220002/2011/3a88e8c2-41b4-4f81-823f-447320be528d/ACTAPLE11062011.constituci%f3%20ajuntament..pdf"
 pagines: 8
 paraules: 3245

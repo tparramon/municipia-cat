@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Modificació de pressupost 16/2020"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2020/decret-2020decr000600-modificacio-16_2020-generacio-16102020.pdf/view"
-data: "2020"
+data: "2020-10-16"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2020/decret-2020decr000600-modificacio-16_2020-generacio-16102020.pdf/view"
 pagines: 5
 paraules: 649

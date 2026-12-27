@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2022/ccf542ba-56eb-4821-9740-2274340c57bb/10.%20ACTA%20DEL%20PLE%202022-0010%20[Acta%20sessi%f3%20ordin%e0ria%2024-10-2022].pdf"
-data: "2022"
+data: "2022-10-24"
 pdf: "https://media.seu-e.cat/acteca/803120002/2022/ccf542ba-56eb-4821-9740-2274340c57bb/10.%20ACTA%20DEL%20PLE%202022-0010%20[Acta%20sessi%f3%20ordin%e0ria%2024-10-2022].pdf"
 pagines: 16
 paraules: 5863

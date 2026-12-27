@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2012/59fcfb11-6790-47eb-a6ef-5c9a7cfd8439/acta%20definitiva%2020-01-12.doc"
-data: "2020-01-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2012/59fcfb11-6790-47eb-a6ef-5c9a7cfd8439/acta%20definitiva%2020-01-12.doc"
 pagines: 1
 paraules: 9575

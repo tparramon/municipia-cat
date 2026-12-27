@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08095"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809580001/2020/0e4b3906-1a43-4f27-a37e-d761897fa180/ACTA%20PLE%20SESSI%d3%20ORDIN%c0RIA%2029012020.pdf"
-data: "2020"
+data: "2020-01-29"
 pdf: "https://media.seu-e.cat/acteca/809580001/2020/0e4b3906-1a43-4f27-a37e-d761897fa180/ACTA%20PLE%20SESSI%d3%20ORDIN%c0RIA%2029012020.pdf"
 pagines: 30
 paraules: 1898

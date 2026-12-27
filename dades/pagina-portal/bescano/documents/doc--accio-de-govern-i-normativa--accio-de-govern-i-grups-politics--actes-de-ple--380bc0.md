@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2017/4e91b6a1-b879-458a-aac9-c1aea4cb28ab/ACTA%20PLE%2025-04-2017.pdf"
-data: "2017"
+data: "2017-04-25"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2017/4e91b6a1-b879-458a-aac9-c1aea4cb28ab/ACTA%20PLE%2025-04-2017.pdf"
 pagines: 4
 paraules: 1695

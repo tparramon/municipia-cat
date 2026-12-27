@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43091"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309180001/2019/d83e2a7a-346b-43a6-9a72-9acfa0f31dcd/13.%20Acta%2020122019.pdf"
-data: "2019"
+data: "2019-12-20"
 pdf: "https://media.seu-e.cat/acteca/4309180001/2019/d83e2a7a-346b-43a6-9a72-9acfa0f31dcd/13.%20Acta%2020122019.pdf"
 pagines: 8
 paraules: 2390

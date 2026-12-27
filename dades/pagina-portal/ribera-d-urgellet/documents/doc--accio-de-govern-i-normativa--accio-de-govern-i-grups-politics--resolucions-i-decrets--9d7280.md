@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 42/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+42+ADJUDICA+ALBERT+ARAJOL+25032026.pdf/586b08a8-5f2d-4306-b462-c68de0a5f17c"
-data: "2026"
+data: "2026-03-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+42+ADJUDICA+ALBERT+ARAJOL+25032026.pdf/586b08a8-5f2d-4306-b462-c68de0a5f17c"
 pagines: 2
 paraules: 405

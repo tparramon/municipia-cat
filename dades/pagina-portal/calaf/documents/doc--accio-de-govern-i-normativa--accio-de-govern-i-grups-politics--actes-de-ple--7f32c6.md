@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2020/9c31138d-6f88-4e4f-a77d-659f22ed9dca/1.%20Acta%20PO%2010-02-2020.pdf"
-data: "2020"
+data: "2020-02-10"
 pdf: "https://media.seu-e.cat/acteca/803120002/2020/9c31138d-6f88-4e4f-a77d-659f22ed9dca/1.%20Acta%20PO%2010-02-2020.pdf"
 pagines: 33
 paraules: 12479

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2021/de6b187e-6047-4607-91a6-b16a7d1f21e8/ACTA%20PLE%20ORDINARI%2028-01-2021.pdf"
-data: "2021"
+data: "2021-01-28"
 pdf: "https://media.seu-e.cat/acteca/816400000/2021/de6b187e-6047-4607-91a6-b16a7d1f21e8/ACTA%20PLE%20ORDINARI%2028-01-2021.pdf"
 pagines: 25
 paraules: 10284

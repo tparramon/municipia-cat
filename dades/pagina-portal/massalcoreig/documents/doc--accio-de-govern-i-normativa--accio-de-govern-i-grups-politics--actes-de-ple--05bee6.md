@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2019/9881a1d3-bf3f-43fd-a67c-a1b252727632/9-19%20ACTA%20SESSI%d3%20PLE%20DE%2014-10-2019.pdf"
-data: "2019"
+data: "2019-10-14"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2019/9881a1d3-bf3f-43fd-a67c-a1b252727632/9-19%20ACTA%20SESSI%d3%20PLE%20DE%2014-10-2019.pdf"
 pagines: 5
 paraules: 2077

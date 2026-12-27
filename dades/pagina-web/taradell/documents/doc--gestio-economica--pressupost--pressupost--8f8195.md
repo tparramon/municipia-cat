@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08278"
 titol: "Informe d'avaluació del compliment de l'objectiu d'estabilitat del pressupost inicial 2025"
 url: "https://www.taradell.cat/documents/informe-davaluacio-del-compliment-de-lobjectiu-destabilitat-del-pressupost-inicial-2025-11022025-162817.pdf"
-data: "2025"
+data: "2025-02-11"
 pdf: "https://www.taradell.cat/documents/informe-davaluacio-del-compliment-de-lobjectiu-destabilitat-del-pressupost-inicial-2025-11022025-162817.pdf"
 pagines: 5
 paraules: 1287

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2023/5adb0cd8-4f4d-42f1-a793-9f8679f56f44/ACTA%20PLE%20SE%2023-10-2023.pdf"
-data: "2023"
+data: "2023-10-23"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2023/5adb0cd8-4f4d-42f1-a793-9f8679f56f44/ACTA%20PLE%20SE%2023-10-2023.pdf"
 pagines: 11
 paraules: 4790

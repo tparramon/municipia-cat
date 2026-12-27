@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2025/6d33187f-fc43-4f84-85c9-ff1bb57a3c03/Acta%20Ple%20ordinari%2026-05-2025.pdf"
-data: "2025"
+data: "2025-05-26"
 pdf: "https://media.seu-e.cat/acteca/810690004/2025/6d33187f-fc43-4f84-85c9-ff1bb57a3c03/Acta%20Ple%20ordinari%2026-05-2025.pdf"
 pagines: 43
 paraules: 17501

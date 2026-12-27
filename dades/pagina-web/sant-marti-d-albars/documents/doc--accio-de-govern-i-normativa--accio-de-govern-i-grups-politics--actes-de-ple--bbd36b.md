@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del 26 de maig de 2021"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2021/PLE_04_2021/DEC_CONVOC_PLE_ORDINARI_26052021_21052021.pdf"
-data: "2021"
+data: "2021-05-26"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2021/PLE_04_2021/DEC_CONVOC_PLE_ORDINARI_26052021_21052021.pdf"
 pagines: 1
 paraules: 326

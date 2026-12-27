@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813850006/2010/e48e47a8-2e28-4e67-8c3b-0e1acbf65b20/13-ACTA%2022-12-2010.doc"
-data: "2010"
+data: "2010-12-22"
 pdf: "https://media.seu-e.cat/acteca/813850006/2010/e48e47a8-2e28-4e67-8c3b-0e1acbf65b20/13-ACTA%2022-12-2010.doc"
 pagines: 1
 paraules: 43095

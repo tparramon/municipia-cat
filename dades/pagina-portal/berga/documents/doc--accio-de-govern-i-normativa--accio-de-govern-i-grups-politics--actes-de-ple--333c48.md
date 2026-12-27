@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2024/ce7265dc-e5f9-4245-98b9-5fb85acae330/ACTA%20PLE%202024-13%2003-10-24%20ANONIMITZADA.pdf"
-data: "2003-10-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/802290004/2024/ce7265dc-e5f9-4245-98b9-5fb85acae330/ACTA%20PLE%202024-13%2003-10-24%20ANONIMITZADA.pdf"
 pagines: 65
 paraules: 30375

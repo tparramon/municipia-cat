@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 18/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+18+1A+OCUPACIO+CTRA+LLEIDA+31%2CADRALL+23022026.pdf/008572b7-be3a-4be5-b69d-439ebee9d005"
-data: "2026"
+data: "2026-02-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+18+1A+OCUPACIO+CTRA+LLEIDA+31%2CADRALL+23022026.pdf/008572b7-be3a-4be5-b69d-439ebee9d005"
 pagines: 5
 paraules: 1165

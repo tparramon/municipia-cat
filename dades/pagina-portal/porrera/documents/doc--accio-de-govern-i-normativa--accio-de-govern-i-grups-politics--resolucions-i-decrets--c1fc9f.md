@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43114"
 titol: "Decrets_20-12-2018"
 url: "https://seu-e.cat/documents/1475051/7294976/Decrets_20-12-2018/aa5475d0-c862-45f2-ab9c-515fc1d57063"
-data: "2018"
+data: "2018-12-20"
 pdf: "https://seu-e.cat/documents/1475051/7294976/Decrets_20-12-2018/aa5475d0-c862-45f2-ab9c-515fc1d57063"
 pagines: 3
 paraules: 1024

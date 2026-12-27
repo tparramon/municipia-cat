@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43907"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390760009/2016/09a1cbe0-f62f-400f-875e-9d512822705d/01.-%20ACTA%20ple%20ordinari%2028-1-2016.pdf"
-data: "2016"
+data: "2016-01-28"
 pdf: "https://media.seu-e.cat/acteca/4390760009/2016/09a1cbe0-f62f-400f-875e-9d512822705d/01.-%20ACTA%20ple%20ordinari%2028-1-2016.pdf"
 pagines: 28
 paraules: 13953

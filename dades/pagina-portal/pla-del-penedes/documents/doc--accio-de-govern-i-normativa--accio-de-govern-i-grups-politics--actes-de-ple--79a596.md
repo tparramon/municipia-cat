@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2012/154cc644-fda9-451d-92a3-9dc3e7460e68/PLE%20%2026-03-2012.pdf"
-data: "2012"
+data: "2012-03-26"
 pdf: "https://media.seu-e.cat/acteca/816400000/2012/154cc644-fda9-451d-92a3-9dc3e7460e68/PLE%20%2026-03-2012.pdf"
 pagines: 15
 paraules: 6382

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306910007/2014/a105302f-6b78-48f5-ab3f-da478c7aee81/acta%2028042014.pdf"
-data: "2014"
+data: "2014-04-28"
 pdf: "https://media.seu-e.cat/acteca/4306910007/2014/a105302f-6b78-48f5-ab3f-da478c7aee81/acta%2028042014.pdf"
 pagines: 3
 paraules: 546

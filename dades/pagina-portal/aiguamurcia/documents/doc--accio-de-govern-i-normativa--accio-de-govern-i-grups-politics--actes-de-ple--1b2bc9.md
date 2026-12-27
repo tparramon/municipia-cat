@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2026/318191b5-5f1d-4c63-8a68-6e249c3a92d9/ACTA%20SE%203-3-2026.pdf"
-data: "2026"
+data: "2026-03-03"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2026/318191b5-5f1d-4c63-8a68-6e249c3a92d9/ACTA%20SE%203-3-2026.pdf"
 pagines: 18
 paraules: 8252

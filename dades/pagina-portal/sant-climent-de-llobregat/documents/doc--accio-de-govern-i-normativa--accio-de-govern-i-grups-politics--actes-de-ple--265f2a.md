@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08204"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820420002/2020/f2f9e11e-424a-428e-aa06-dd5eb98a32c8/ACTA%20DEL%20PLE%202020-0002%20[Acta%20Ple%20Extraordinari%20i%20urgent%20n%fam.%202-2020%20de%20data%2028-4-2020].pdf"
-data: "2020"
+data: "2020-04-28"
 pdf: "https://media.seu-e.cat/acteca/820420002/2020/f2f9e11e-424a-428e-aa06-dd5eb98a32c8/ACTA%20DEL%20PLE%202020-0002%20[Acta%20Ple%20Extraordinari%20i%20urgent%20n%fam.%202-2020%20de%20data%2028-4-2020].pdf"
 pagines: 40
 paraules: 10304

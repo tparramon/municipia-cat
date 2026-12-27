@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08202"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820210007/2024/d52d2913-c848-4bc3-8870-6f6b64fc191d/Acta%20JGL%2027112024.pdf"
-data: "2024"
+data: "2024-11-27"
 pdf: "https://media.seu-e.cat/acteca/820210007/2024/d52d2913-c848-4bc3-8870-6f6b64fc191d/Acta%20JGL%2027112024.pdf"
 pagines: 133
 paraules: 77491

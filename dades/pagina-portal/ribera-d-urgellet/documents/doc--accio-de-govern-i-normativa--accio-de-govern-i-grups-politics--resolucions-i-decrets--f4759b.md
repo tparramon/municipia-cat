@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 71/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+71+PRORROGA+RAMON+HUGUET+08062022.pdf/6036f958-3172-45f6-882d-3043cfc496fb"
-data: "2022"
+data: "2022-06-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+71+PRORROGA+RAMON+HUGUET+08062022.pdf/6036f958-3172-45f6-882d-3043cfc496fb"
 pagines: 1
 paraules: 258

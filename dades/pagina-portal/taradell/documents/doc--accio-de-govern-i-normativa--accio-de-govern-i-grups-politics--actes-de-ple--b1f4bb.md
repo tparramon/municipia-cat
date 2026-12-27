@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2019/2b1dce8b-c499-4f8d-a400-203072721e1e/Ple%2008%202019-06-15%20EXTRA%20CONSTITUTIU.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/827850006/2019/2b1dce8b-c499-4f8d-a400-203072721e1e/Ple%2008%202019-06-15%20EXTRA%20CONSTITUTIU.pdf"
 pagines: 9
 paraules: 3551

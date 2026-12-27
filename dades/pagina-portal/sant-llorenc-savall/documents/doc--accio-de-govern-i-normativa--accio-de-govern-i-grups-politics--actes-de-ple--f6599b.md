@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2015/7907b31e-7fca-4891-a2b9-4a5d25bd270b/ACTA%20ORDIN%c0RIA%2031-8-2015.pdf"
-data: "2015"
+data: "2015-08-31"
 pdf: "https://media.seu-e.cat/acteca/822330008/2015/7907b31e-7fca-4891-a2b9-4a5d25bd270b/ACTA%20ORDIN%c0RIA%2031-8-2015.pdf"
 pagines: 5
 paraules: 612

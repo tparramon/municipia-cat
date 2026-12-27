@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2018/beb65f59-0f81-4257-ad71-51e612d1c959/Acta%20Ple%20ordinari%2004122018.pdf"
-data: "2018"
+data: "2018-12-04"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2018/beb65f59-0f81-4257-ad71-51e612d1c959/Acta%20Ple%20ordinari%2004122018.pdf"
 pagines: 12
 paraules: 5714

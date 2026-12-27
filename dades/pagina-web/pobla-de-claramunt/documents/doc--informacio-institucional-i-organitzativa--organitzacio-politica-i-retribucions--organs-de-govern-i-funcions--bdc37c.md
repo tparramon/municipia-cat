@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08165"
 titol: "DECRET CONVOCATÒRIA Ple ordinari 18 de gener del 2023"
 url: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2023/2023_24_DECRET_CONVOCATORIA_Ple_ordinari_18-01-2023.pdf"
-data: "2023"
+data: "2023-01-18"
 pdf: "https://www.lapobladeclaramunt.cat/media/repository/Plens_i_juntes/plens/plens_2023/2023_24_DECRET_CONVOCATORIA_Ple_ordinari_18-01-2023.pdf"
 pagines: 2
 paraules: 896

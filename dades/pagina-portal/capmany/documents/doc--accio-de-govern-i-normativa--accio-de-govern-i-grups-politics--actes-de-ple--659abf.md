@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2018/5476f0ca-b912-4901-8afb-7e66bfb5da68/ACTA%20PLE%20JUNY%2006_18%2028062018.pdf"
-data: "2018"
+data: "2018-06-28"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2018/5476f0ca-b912-4901-8afb-7e66bfb5da68/ACTA%20PLE%20JUNY%2006_18%2028062018.pdf"
 pagines: 5
 paraules: 326

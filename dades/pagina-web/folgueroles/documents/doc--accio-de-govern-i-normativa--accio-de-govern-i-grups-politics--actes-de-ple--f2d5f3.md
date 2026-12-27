@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Convocatòria ple extraordinari del 17 de febrer de 2026"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2026/convoc_ple_17022026.pdf"
-data: "2026"
+data: "2026-02-17"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2026/convoc_ple_17022026.pdf"
 pagines: 1
 paraules: 419

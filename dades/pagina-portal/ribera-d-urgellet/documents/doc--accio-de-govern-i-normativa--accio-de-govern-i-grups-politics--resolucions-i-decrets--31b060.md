@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 85/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+85+SOL+SUBVENCIO+DACAAR+08072021.pdf/ae2a722d-f89f-4bd9-9ab1-05e2a3f83cc6"
-data: "2021"
+data: "2021-07-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+85+SOL+SUBVENCIO+DACAAR+08072021.pdf/ae2a722d-f89f-4bd9-9ab1-05e2a3f83cc6"
 pagines: 1
 paraules: 318

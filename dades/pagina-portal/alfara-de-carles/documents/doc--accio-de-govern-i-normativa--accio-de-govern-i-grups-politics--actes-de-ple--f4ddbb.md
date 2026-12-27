@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2022/96ac1716-b2cd-447f-bfd6-1817b218adfc/acta%20ple%20extraordinari%20urgent%203-3-2022.pdf"
-data: "2022"
+data: "2022-03-03"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2022/96ac1716-b2cd-447f-bfd6-1817b218adfc/acta%20ple%20extraordinari%20urgent%203-3-2022.pdf"
 pagines: 7
 paraules: 2227

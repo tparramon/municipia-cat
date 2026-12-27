@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2022/1c1eb0f6-470d-470e-914c-01acadfb4fcd/ACTA%20PEXT%2025052022.pdf"
-data: "2022"
+data: "2022-05-25"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2022/1c1eb0f6-470d-470e-914c-01acadfb4fcd/ACTA%20PEXT%2025052022.pdf"
 pagines: 11
 paraules: 4227

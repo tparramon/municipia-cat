@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2012/247d4e62-32d5-4921-a8c0-7821265cf833/ACTA%20Ple%20ord%2001-08-2012.pdf"
-data: "2012"
+data: "2012-08-01"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2012/247d4e62-32d5-4921-a8c0-7821265cf833/ACTA%20Ple%20ord%2001-08-2012.pdf"
 pagines: 23
 paraules: 11151

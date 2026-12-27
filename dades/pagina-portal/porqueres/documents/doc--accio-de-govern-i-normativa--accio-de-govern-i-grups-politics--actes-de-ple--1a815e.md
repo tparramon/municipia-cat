@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2021/0a4390b3-69fe-4d92-a9ff-05e069fd46b7/ACTA%20PLE%20EXTRAORDINARI%2023122021.pdf"
-data: "2021"
+data: "2021-12-23"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2021/0a4390b3-69fe-4d92-a9ff-05e069fd46b7/ACTA%20PLE%20EXTRAORDINARI%2023122021.pdf"
 pagines: 8
 paraules: 2957

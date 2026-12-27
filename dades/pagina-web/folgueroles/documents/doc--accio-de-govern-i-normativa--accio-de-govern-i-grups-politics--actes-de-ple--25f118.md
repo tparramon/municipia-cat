@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta del Ple ordinari de 25 de gener de 2022"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2022/ACTA_PLE_25012022_SIGNAT.pdf"
-data: "2022"
+data: "2022-01-25"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2022/ACTA_PLE_25012022_SIGNAT.pdf"
 pagines: 24
 paraules: 13394

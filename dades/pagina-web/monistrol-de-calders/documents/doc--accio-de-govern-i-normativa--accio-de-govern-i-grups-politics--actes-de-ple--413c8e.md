@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "Convocatòria"
 url: "https://www.monistroldecalders.cat/media/repository/documents_oficials/convocatories_pie/convocatoria_ple_30-08-2019.pdf"
-data: "2019"
+data: "2019-08-30"
 pdf: "https://www.monistroldecalders.cat/media/repository/documents_oficials/convocatories_pie/convocatoria_ple_30-08-2019.pdf"
 pagines: 1
 paraules: 316

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821530008/2010/b06d5773-5a62-4d08-ac7a-b05ba9f50b66/ACTA%20N%BA%205%20de%209-09-2010%20ORDINARI.doc"
-data: "2010"
+data: "2010-09-09"
 pdf: "https://media.seu-e.cat/acteca/821530008/2010/b06d5773-5a62-4d08-ac7a-b05ba9f50b66/ACTA%20N%BA%205%20de%209-09-2010%20ORDINARI.doc"
 pagines: 1
 paraules: 5613

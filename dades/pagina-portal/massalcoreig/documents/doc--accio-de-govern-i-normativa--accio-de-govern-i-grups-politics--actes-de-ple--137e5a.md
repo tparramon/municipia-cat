@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2024/159bad99-56f1-4ecb-ba12-5ae73cee124b/2024-2.%20Acta%20de%20la%20sessi%f3%20del%20Ple%20del%2017-04-2024.pdf"
-data: "2024"
+data: "2024-04-17"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2024/159bad99-56f1-4ecb-ba12-5ae73cee124b/2024-2.%20Acta%20de%20la%20sessi%f3%20del%20Ple%20del%2017-04-2024.pdf"
 pagines: 11
 paraules: 3570

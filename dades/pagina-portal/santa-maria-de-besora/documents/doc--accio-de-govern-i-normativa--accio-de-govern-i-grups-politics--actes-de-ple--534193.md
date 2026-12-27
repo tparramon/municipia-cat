@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2017/9294ffce-201a-4cc8-8d81-8b280f56c6f9/11-ACTA%2022-11-17.pdf"
-data: "2022-11-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/825360009/2017/9294ffce-201a-4cc8-8d81-8b280f56c6f9/11-ACTA%2022-11-17.pdf"
 pagines: 2
 paraules: 401

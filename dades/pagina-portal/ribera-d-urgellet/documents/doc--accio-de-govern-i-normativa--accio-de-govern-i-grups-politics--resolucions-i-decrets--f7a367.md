@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 103/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+103+RESPOSTA+A+PERE+MILL+19062024.pdf/8b8319bd-db1c-45e4-8ec3-560608303744"
-data: "2024"
+data: "2024-06-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+103+RESPOSTA+A+PERE+MILL+19062024.pdf/8b8319bd-db1c-45e4-8ec3-560608303744"
 pagines: 1
 paraules: 246

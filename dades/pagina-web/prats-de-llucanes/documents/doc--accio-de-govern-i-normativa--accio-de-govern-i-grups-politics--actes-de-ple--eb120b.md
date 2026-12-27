@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08171"
 titol: "16112022O"
 url: "https://pratsdellucanes.cat/wp-content/uploads/2023/01/16112022O.pdf"
-data: "2023"
+data: "2022-11-16"
 pdf: "https://pratsdellucanes.cat/wp-content/uploads/2023/01/16112022O.pdf"
 pagines: 24
 paraules: 10669

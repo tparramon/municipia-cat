@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2023/28218510-e9ee-4ea7-8009-888a62e02558/ACTA%20PLE%20EXTRAORDINARI%20URGENT%20D%27ORGANITZACI%d3%2026-06-2023.pdf"
-data: "2023"
+data: "2023-06-26"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2023/28218510-e9ee-4ea7-8009-888a62e02558/ACTA%20PLE%20EXTRAORDINARI%20URGENT%20D%27ORGANITZACI%d3%2026-06-2023.pdf"
 pagines: 17
 paraules: 7417

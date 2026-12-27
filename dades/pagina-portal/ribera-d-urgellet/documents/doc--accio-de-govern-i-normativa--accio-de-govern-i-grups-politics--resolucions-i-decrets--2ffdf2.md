@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 146/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+146+LLIC+OBRES+JUAN+GABRIEL+VARGAS+02112026.pdf/7034bcde-adc1-4548-b60f-1315f5c8e189"
-data: "2026"
+data: "2026-11-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+146+LLIC+OBRES+JUAN+GABRIEL+VARGAS+02112026.pdf/7034bcde-adc1-4548-b60f-1315f5c8e189"
 pagines: 5
 paraules: 1470

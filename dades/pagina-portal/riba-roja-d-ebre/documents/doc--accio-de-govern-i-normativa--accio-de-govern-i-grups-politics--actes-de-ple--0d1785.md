@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312510007/2024/a23277be-af4e-489a-9a37-9bad8402df5e/Acta%2011%20Ple%20extraordinari%2003-12-2024.pdf"
-data: "2024"
+data: "2024-12-03"
 pdf: "https://media.seu-e.cat/acteca/4312510007/2024/a23277be-af4e-489a-9a37-9bad8402df5e/Acta%2011%20Ple%20extraordinari%2003-12-2024.pdf"
 pagines: 23
 paraules: 6890

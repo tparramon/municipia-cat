@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2023/2543433f-82b3-414e-b092-ed9174a7e0b0/ACTA%203%2022-05-2023%20extraordinari.pdf"
-data: "2023"
+data: "2023-05-22"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2023/2543433f-82b3-414e-b092-ed9174a7e0b0/ACTA%203%2022-05-2023%20extraordinari.pdf"
 pagines: 1
 paraules: 337

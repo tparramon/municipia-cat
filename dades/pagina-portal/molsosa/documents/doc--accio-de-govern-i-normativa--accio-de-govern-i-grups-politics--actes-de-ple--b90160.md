@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2018/081c8118-f57b-4acd-95ae-81923d0675b7/ACTA08-01-2018.pdf"
-data: "2018"
+data: "2018-01-08"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2018/081c8118-f57b-4acd-95ae-81923d0675b7/ACTA08-01-2018.pdf"
 pagines: 2
 paraules: 1113

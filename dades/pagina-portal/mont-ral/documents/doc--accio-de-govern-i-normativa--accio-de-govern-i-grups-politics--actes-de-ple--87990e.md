@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43091"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309180001/2020/1d42093d-a686-4eba-8f6e-88f244e7ed40/Acta%2007012020.pdf"
-data: "2020"
+data: "2020-01-07"
 pdf: "https://media.seu-e.cat/acteca/4309180001/2020/1d42093d-a686-4eba-8f6e-88f244e7ed40/Acta%2007012020.pdf"
 pagines: 5
 paraules: 2022

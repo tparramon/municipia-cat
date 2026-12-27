@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2015/f97be952-5ba5-472e-a9b3-718c2037a9bf/ACTA%2026-10-15.pdf"
-data: "2026-10-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/825360009/2015/f97be952-5ba5-472e-a9b3-718c2037a9bf/ACTA%2026-10-15.pdf"
 pagines: 6
 paraules: 2035

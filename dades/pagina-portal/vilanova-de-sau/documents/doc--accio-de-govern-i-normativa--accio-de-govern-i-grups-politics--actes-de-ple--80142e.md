@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2020/176a8688-f799-4077-b15e-29bd8c5b3967/ACTA_PLE_2020_1_SESSIO%20ORDINARIA%203%20DE%20FEBRER%20DE%202020_04022020.PDF"
-data: "2020"
+data: "2020-02-04"
 pdf: "https://media.seu-e.cat/acteca/830360009/2020/176a8688-f799-4077-b15e-29bd8c5b3967/ACTA_PLE_2020_1_SESSIO%20ORDINARIA%203%20DE%20FEBRER%20DE%202020_04022020.PDF"
 pagines: 14
 paraules: 6187

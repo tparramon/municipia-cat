@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43138"
 titol: "[27.02.2025] Acta Ple Ordinària - Ajuntament de Santa Bàrbara"
 url: "https://media.seu-e.cat/acteca/4313840003/2025/1331673c-ba43-4084-a850-2ea0a82183af/27-02-2025%20ple%20ordinari.pdf"
-data: "2025"
+data: "2025-02-27"
 pdf: "https://media.seu-e.cat/acteca/4313840003/2025/1331673c-ba43-4084-a850-2ea0a82183af/27-02-2025%20ple%20ordinari.pdf"
 pagines: 36
 paraules: 19894

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2025/890a2741-3bcc-48ea-9004-e63de23ced20/01%20-%20Acta%20n%BA%201%20-%20Ple%2023-01-2025%20extraordin%e0ria.pdf"
-data: "2025"
+data: "2025-01-23"
 pdf: "https://media.seu-e.cat/acteca/804620002/2025/890a2741-3bcc-48ea-9004-e63de23ced20/01%20-%20Acta%20n%BA%201%20-%20Ple%2023-01-2025%20extraordin%e0ria.pdf"
 pagines: 3
 paraules: 912

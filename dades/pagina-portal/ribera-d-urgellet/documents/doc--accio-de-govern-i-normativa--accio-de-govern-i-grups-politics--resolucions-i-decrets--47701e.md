@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 73/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+73+SALVADOR+MORANTE+07062021.pdf/4e67394e-67f0-4eca-b5fe-2f21ea914433"
-data: "2021"
+data: "2021-06-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+73+SALVADOR+MORANTE+07062021.pdf/4e67394e-67f0-4eca-b5fe-2f21ea914433"
 pagines: 2
 paraules: 562

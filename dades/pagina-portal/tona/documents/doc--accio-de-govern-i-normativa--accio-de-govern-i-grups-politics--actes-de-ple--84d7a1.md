@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2020/a4ef247d-c577-4880-b371-3555a0729908/2020-09-17_Acta%20de%20la%20sesso%f3%20de%20la%20Junta%20de%20Govern%20Local_18-2020.pdf"
-data: "2020"
+data: "2020-09-17"
 pdf: "https://media.seu-e.cat/acteca/828300000/2020/a4ef247d-c577-4880-b371-3555a0729908/2020-09-17_Acta%20de%20la%20sesso%f3%20de%20la%20Junta%20de%20Govern%20Local_18-2020.pdf"
 pagines: 7
 paraules: 2578

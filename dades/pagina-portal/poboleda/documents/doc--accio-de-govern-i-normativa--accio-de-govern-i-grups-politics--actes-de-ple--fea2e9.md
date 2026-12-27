@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2025/0f87fed8-2d26-408d-af90-719f8b01874a/Acta%2021112025%20extraordinari%20urgent.pdf"
-data: "2025"
+data: "2025-11-21"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2025/0f87fed8-2d26-408d-af90-719f8b01874a/Acta%2021112025%20extraordinari%20urgent.pdf"
 pagines: 5
 paraules: 2384

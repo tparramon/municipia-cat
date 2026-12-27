@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25019"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501940003/2021/f3e5a47e-4269-4760-8078-bc70915c616e/Certificat%20ren%fancia%20alcalde%20Ple%2015-11-2021.pdf"
-data: "2021"
+data: "2021-11-15"
 pdf: "https://media.seu-e.cat/acteca/2501940003/2021/f3e5a47e-4269-4760-8078-bc70915c616e/Certificat%20ren%fancia%20alcalde%20Ple%2015-11-2021.pdf"
 pagines: 3
 paraules: 977

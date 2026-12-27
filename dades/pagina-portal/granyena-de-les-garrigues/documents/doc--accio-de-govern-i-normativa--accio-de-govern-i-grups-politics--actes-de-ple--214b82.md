@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25105"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2510570005/2011/59af9dce-0442-487b-982e-558ded7b2e62/ACTA%20Ple%2002-03-2011.doc"
-data: "2011"
+data: "2011-03-02"
 pdf: "https://media.seu-e.cat/acteca/2510570005/2011/59af9dce-0442-487b-982e-558ded7b2e62/ACTA%20Ple%2002-03-2011.doc"
 pagines: 1
 paraules: 297

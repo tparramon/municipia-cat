@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2017/c7e56ad9-afe4-4743-84bc-62013c3b479c/ACTA%20PLE%20817%20DE%20DATA%2001122017.pdf"
-data: "2017"
+data: "2017-12-01"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2017/c7e56ad9-afe4-4743-84bc-62013c3b479c/ACTA%20PLE%20817%20DE%20DATA%2001122017.pdf"
 pagines: 6
 paraules: 2928

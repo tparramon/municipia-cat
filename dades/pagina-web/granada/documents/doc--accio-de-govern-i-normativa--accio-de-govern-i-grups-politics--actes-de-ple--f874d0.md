@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "Acta del ple del 22 d'octubre de 2026"
 url: "https://www.lagranada.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_NUM_4_DEL_22-10-2026.pdf"
-data: "2026"
+data: "2026-10-22"
 pdf: "https://www.lagranada.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_NUM_4_DEL_22-10-2026.pdf"
 pagines: 15
 paraules: 6249

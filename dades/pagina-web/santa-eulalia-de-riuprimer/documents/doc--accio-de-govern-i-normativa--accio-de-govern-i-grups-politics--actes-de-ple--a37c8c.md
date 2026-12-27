@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple ordinari 13 de maig de 2019"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2019/acta_ple_ordinari_13-05-2019.pdf"
-data: "2019"
+data: "2019-05-13"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2019/acta_ple_ordinari_13-05-2019.pdf"
 pagines: 5
 paraules: 197

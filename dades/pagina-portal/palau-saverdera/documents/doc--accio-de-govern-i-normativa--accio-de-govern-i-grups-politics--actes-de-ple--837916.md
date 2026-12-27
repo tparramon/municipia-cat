@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17120"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712080001/2021/3b258890-3c25-4d9e-8fa9-126f6d9578d9/PLE%2025-11-2021.pdf"
-data: "2021"
+data: "2021-11-25"
 pdf: "https://media.seu-e.cat/acteca/1712080001/2021/3b258890-3c25-4d9e-8fa9-126f6d9578d9/PLE%2025-11-2021.pdf"
 pagines: 44
 paraules: 22060

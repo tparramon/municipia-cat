@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08236"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823620002/2019/8ea758a7-8d0b-455f-9368-97c957dfcf8a/ACTA%209-10-2019.pdf"
-data: "2019"
+data: "2019-10-09"
 pdf: "https://media.seu-e.cat/acteca/823620002/2019/8ea758a7-8d0b-455f-9368-97c957dfcf8a/ACTA%209-10-2019.pdf"
 pagines: 38
 paraules: 841

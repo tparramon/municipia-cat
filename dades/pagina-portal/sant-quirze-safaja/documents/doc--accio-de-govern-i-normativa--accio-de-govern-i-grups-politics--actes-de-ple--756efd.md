@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2023/07002ca5-e09a-4693-90f5-5f62a54887fb/ACTA%20PLE%20EXTRA%20ORGANITZACIO%2013072023.pdf"
-data: "2023"
+data: "2023-07-13"
 pdf: "https://media.seu-e.cat/acteca/823970005/2023/07002ca5-e09a-4693-90f5-5f62a54887fb/ACTA%20PLE%20EXTRA%20ORGANITZACIO%2013072023.pdf"
 pagines: 22
 paraules: 9592

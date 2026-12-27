@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 7 de març de 2017"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2017/2017-03-07_0.pdf"
-data: "2017"
+data: "2017-03-07"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2017/2017-03-07_0.pdf"
 pagines: 27
 paraules: 10377

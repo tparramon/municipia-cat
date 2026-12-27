@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 20/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+20+JUAN+PUIT+LLENYA+24022026.pdf/b3a67c8d-9790-4d49-b0d4-86341b6457d5"
-data: "2026"
+data: "2026-02-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+20+JUAN+PUIT+LLENYA+24022026.pdf/b3a67c8d-9790-4d49-b0d4-86341b6457d5"
 pagines: 1
 paraules: 328

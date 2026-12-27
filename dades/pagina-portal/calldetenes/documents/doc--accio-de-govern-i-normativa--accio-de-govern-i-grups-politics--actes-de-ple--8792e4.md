@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2011/20c7e0db-6d9c-4504-b513-5d43639ae5b2/13.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%2012-12-2011.docx"
-data: "2011"
+data: "2011-12-12"
 pdf: "https://media.seu-e.cat/acteca/803700000/2011/20c7e0db-6d9c-4504-b513-5d43639ae5b2/13.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%2012-12-2011.docx"
 pagines: 1
 paraules: 9577

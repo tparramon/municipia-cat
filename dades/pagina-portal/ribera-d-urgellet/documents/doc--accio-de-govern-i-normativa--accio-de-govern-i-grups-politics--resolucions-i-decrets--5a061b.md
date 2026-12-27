@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 40/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+40+LLIC+OBRES+CAL+MIQUEL%C3%93+04032024.pdf/472ca705-4472-4fe5-bca9-41141356af57"
-data: "2024"
+data: "2024-03-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+40+LLIC+OBRES+CAL+MIQUEL%C3%93+04032024.pdf/472ca705-4472-4fe5-bca9-41141356af57"
 pagines: 4
 paraules: 1218

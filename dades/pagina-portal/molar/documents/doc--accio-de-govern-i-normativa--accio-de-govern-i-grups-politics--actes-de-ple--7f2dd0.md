@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308590004/2014/d33d64a9-03d7-4a54-8315-441a8b093ad6/acta%20estraoridnaria%2019-12-14.doc"
-data: "2019-12-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/4308590004/2014/d33d64a9-03d7-4a54-8315-441a8b093ad6/acta%20estraoridnaria%2019-12-14.doc"
 pagines: 1
 paraules: 409

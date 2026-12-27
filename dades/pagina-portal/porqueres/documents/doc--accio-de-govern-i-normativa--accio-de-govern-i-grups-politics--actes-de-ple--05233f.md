@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2025/494f0feb-d7ab-4673-9b23-ee69ad5fc95c/ACTA%20PLE%20EXTRAORDINARI%2024112025.pdf"
-data: "2025"
+data: "2025-11-24"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2025/494f0feb-d7ab-4673-9b23-ee69ad5fc95c/ACTA%20PLE%20EXTRAORDINARI%2024112025.pdf"
 pagines: 7
 paraules: 2141

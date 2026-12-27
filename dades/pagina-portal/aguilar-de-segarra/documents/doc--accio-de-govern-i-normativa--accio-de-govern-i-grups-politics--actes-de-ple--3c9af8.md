@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2022/8ec1bb0f-4c6d-4bd0-86c3-dd3fc609076a/Acta%20Ple%20Extraordinari%2025-04-2022.pdf"
-data: "2022"
+data: "2022-04-25"
 pdf: "https://media.seu-e.cat/acteca/800230008/2022/8ec1bb0f-4c6d-4bd0-86c3-dd3fc609076a/Acta%20Ple%20Extraordinari%2025-04-2022.pdf"
 pagines: 2
 paraules: 591

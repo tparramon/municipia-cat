@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2016/9b19a35d-2d4d-48cc-b456-b1d800cfc0da/1.-%20Acta%20Ple%2011-02-16.pdf"
-data: "2011-02-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2016/9b19a35d-2d4d-48cc-b456-b1d800cfc0da/1.-%20Acta%20Ple%2011-02-16.pdf"
 pagines: 19
 paraules: 7972

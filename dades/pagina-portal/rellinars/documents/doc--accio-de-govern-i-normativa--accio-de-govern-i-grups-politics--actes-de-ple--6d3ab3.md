@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2017/a502e740-b7a7-4a16-956a-4c1dd7af7879/ACTA%20PLE%204%20ORDINARI%20DATA%2026072017%2019082055.pdf"
-data: "2017"
+data: "2017-07-26"
 pdf: "https://media.seu-e.cat/acteca/817990004/2017/a502e740-b7a7-4a16-956a-4c1dd7af7879/ACTA%20PLE%204%20ORDINARI%20DATA%2026072017%2019082055.pdf"
 pagines: 9
 paraules: 294

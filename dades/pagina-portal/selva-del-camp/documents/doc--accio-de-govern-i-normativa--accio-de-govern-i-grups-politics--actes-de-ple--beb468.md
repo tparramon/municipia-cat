@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2024/9b0893be-9a7f-474c-ba31-2d48be54db6e/4-ACTA_PLE_21-05-2024_Extraordinaria_urgent_modificacio_bases_urbanisme_signat.pdf"
-data: "2024"
+data: "2024-05-21"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2024/9b0893be-9a7f-474c-ba31-2d48be54db6e/4-ACTA_PLE_21-05-2024_Extraordinaria_urgent_modificacio_bases_urbanisme_signat.pdf"
 pagines: 33
 paraules: 14893

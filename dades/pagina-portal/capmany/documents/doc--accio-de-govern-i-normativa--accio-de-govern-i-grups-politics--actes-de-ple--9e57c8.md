@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2025/61144c1e-8472-4578-b023-5c78414def67/12_Acta_Ple_Ordinari_26112025.pdf"
-data: "2025"
+data: "2025-11-26"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2025/61144c1e-8472-4578-b023-5c78414def67/12_Acta_Ple_Ordinari_26112025.pdf"
 pagines: 9
 paraules: 3157

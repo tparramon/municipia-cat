@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25019"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501940003/2026/bf80a1e1-e9c0-4b0a-87ff-4e005176182d/5.%20Acta%20ple%20ordinari%20%2022-06-2026.pdf"
-data: "2026"
+data: "2026-06-22"
 pdf: "https://media.seu-e.cat/acteca/2501940003/2026/bf80a1e1-e9c0-4b0a-87ff-4e005176182d/5.%20Acta%20ple%20ordinari%20%2022-06-2026.pdf"
 pagines: 43
 paraules: 14111

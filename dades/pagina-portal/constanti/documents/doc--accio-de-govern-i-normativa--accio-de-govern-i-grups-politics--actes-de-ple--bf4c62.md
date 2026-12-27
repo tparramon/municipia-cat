@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2017/3769fbf9-0843-4364-9555-5fd023733198/ACTA%201025%20-%207%20-%2025-10-17%20ex%20urg.pdf"
-data: "2025-10-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2017/3769fbf9-0843-4364-9555-5fd023733198/ACTA%201025%20-%207%20-%2025-10-17%20ex%20urg.pdf"
 pagines: 6
 paraules: 2606

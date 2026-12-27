@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824180001/2021/7454ae76-2161-4ca6-a822-a4ea487a9936/ACTA_PLE%201-2020%20ORDINARI%2018012021.pdf"
-data: "2021"
+data: "2021-01-18"
 pdf: "https://media.seu-e.cat/acteca/824180001/2021/7454ae76-2161-4ca6-a822-a4ea487a9936/ACTA_PLE%201-2020%20ORDINARI%2018012021.pdf"
 pagines: 6
 paraules: 2714

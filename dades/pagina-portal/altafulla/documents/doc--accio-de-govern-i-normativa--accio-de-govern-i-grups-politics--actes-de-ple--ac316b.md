@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301200000/2022/aa0fcf88-c3b8-4c5b-ac24-592b6fe32cc9/Acta%20Ple%202022-09-26.pdf"
-data: "2022"
+data: "2022-09-26"
 pdf: "https://media.seu-e.cat/acteca/4301200000/2022/aa0fcf88-c3b8-4c5b-ac24-592b6fe32cc9/Acta%20Ple%202022-09-26.pdf"
 pagines: 62
 paraules: 34227

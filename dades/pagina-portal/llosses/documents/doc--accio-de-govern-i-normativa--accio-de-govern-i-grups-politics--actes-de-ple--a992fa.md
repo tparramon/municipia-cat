@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2017/c019cdd7-a349-45cf-a54f-96404f58e8e3/Acta%208%2022-11-2017%20les%20Llosses.pdf"
-data: "2017"
+data: "2017-11-22"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2017/c019cdd7-a349-45cf-a54f-96404f58e8e3/Acta%208%2022-11-2017%20les%20Llosses.pdf"
 pagines: 2
 paraules: 395

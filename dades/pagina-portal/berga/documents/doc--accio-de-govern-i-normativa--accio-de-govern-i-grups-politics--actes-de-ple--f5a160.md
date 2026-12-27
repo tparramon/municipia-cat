@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2026/2caa3127-ec87-4ac1-b988-d5c858ff396f/ACTA%20PL_2026_10%20de%2019-08-26%20ANON.pdf"
-data: "2019-08-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/802290004/2026/2caa3127-ec87-4ac1-b988-d5c858ff396f/ACTA%20PL_2026_10%20de%2019-08-26%20ANON.pdf"
 pagines: 4
 paraules: 1100

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304190004/2010/f28b8525-d483-4dcf-8639-5cf1c2f9fcf6/Acta%20Ple%2002-11-2010.pdf"
-data: "2010"
+data: "2010-11-02"
 pdf: "https://media.seu-e.cat/acteca/4304190004/2010/f28b8525-d483-4dcf-8639-5cf1c2f9fcf6/Acta%20Ple%2002-11-2010.pdf"
 pagines: 23
 paraules: 9565

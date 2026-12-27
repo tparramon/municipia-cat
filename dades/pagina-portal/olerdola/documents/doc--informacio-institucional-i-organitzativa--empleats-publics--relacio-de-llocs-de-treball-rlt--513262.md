@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "08145"
 titol: "Accés a la RLT 2021"
 url: "https://seu-e.cat/documents/9592283/0/RELACIO+DE+LLOCS+DE+TREBALL+PER+A+2021+PLE+17112020.pdf/70fec9ee-7f08-4696-838b-1f8d13d466ae"
-data: "2021"
+data: "2020-11-17"
 pdf: "https://seu-e.cat/documents/9592283/0/RELACIO+DE+LLOCS+DE+TREBALL+PER+A+2021+PLE+17112020.pdf/70fec9ee-7f08-4696-838b-1f8d13d466ae"
 pagines: 1
 paraules: 1172

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17175"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717530008/2023/53c00b68-a82b-42c3-811b-cf913550a6ce/03.%20sessi%f3%20ordinaria%2022022021.pdf"
-data: "2023"
+data: "2021-02-22"
 pdf: "https://media.seu-e.cat/acteca/1717530008/2023/53c00b68-a82b-42c3-811b-cf913550a6ce/03.%20sessi%f3%20ordinaria%2022022021.pdf"
 pagines: 8
 paraules: 2775

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2020/e266e466-4605-4eed-abd8-0ef08bea7414/ACTA%20AP%2004-20%20-%2008-10-20.pdf"
-data: "2008-10-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2020/e266e466-4605-4eed-abd8-0ef08bea7414/ACTA%20AP%2004-20%20-%2008-10-20.pdf"
 pagines: 34
 paraules: 19449

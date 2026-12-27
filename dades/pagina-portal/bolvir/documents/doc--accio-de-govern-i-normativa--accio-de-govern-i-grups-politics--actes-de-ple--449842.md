@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17024"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702420002/2017/1fb05622-55ca-45b1-b23d-926ddd6287f1/5-2017%20ACTA%20PLE%20ORDINARI%20DE%2013072017.pdf"
-data: "2017"
+data: "2017-05-01"
 pdf: "https://media.seu-e.cat/acteca/1702420002/2017/1fb05622-55ca-45b1-b23d-926ddd6287f1/5-2017%20ACTA%20PLE%20ORDINARI%20DE%2013072017.pdf"
 pagines: 26
 paraules: 1001

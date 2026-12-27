@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2011/1ba59299-6faf-4b87-b1d1-c5b7261b8276/Ple%2007%202011-05-19,%20maig,%20EXTRA.doc"
-data: "2011"
+data: "2011-05-19"
 pdf: "https://media.seu-e.cat/acteca/827850006/2011/1ba59299-6faf-4b87-b1d1-c5b7261b8276/Ple%2007%202011-05-19,%20maig,%20EXTRA.doc"
 pagines: 1
 paraules: 423

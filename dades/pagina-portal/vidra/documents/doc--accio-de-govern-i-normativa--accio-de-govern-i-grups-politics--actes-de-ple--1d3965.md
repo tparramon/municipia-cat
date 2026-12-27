@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721210007/2019/ab97efc9-626b-44c6-b683-5cf0654b68b2/Acta%2025022019.pdf"
-data: "2019"
+data: "2019-02-25"
 pdf: "https://media.seu-e.cat/acteca/1721210007/2019/ab97efc9-626b-44c6-b683-5cf0654b68b2/Acta%2025022019.pdf"
 pagines: 9
 paraules: 588

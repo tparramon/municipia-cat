@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2021/7d8391f4-03c8-49c9-ace9-f9d12db5f3f6/ACTA_PLE_2021_9_PLE%20DEL%20DIA%2022%20DE%20NOVEMBRE%20DE%202021_10012022.pdf"
-data: "2021"
+data: "2022-01-10"
 pdf: "https://media.seu-e.cat/acteca/800230008/2021/7d8391f4-03c8-49c9-ace9-f9d12db5f3f6/ACTA_PLE_2021_9_PLE%20DEL%20DIA%2022%20DE%20NOVEMBRE%20DE%202021_10012022.pdf"
 pagines: 20
 paraules: 5752

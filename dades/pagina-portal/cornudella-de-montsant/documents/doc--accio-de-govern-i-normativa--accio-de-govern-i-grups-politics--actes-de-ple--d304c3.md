@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43049"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304960009/2011/f996ccee-3375-4e86-a6d0-152dde17bd21/03-2011_PLE%202011_03_24%20ORDINARIA.pdf"
-data: "2011"
+data: "2011-03-21"
 pdf: "https://media.seu-e.cat/acteca/4304960009/2011/f996ccee-3375-4e86-a6d0-152dde17bd21/03-2011_PLE%202011_03_24%20ORDINARIA.pdf"
 pagines: 15
 paraules: 7564

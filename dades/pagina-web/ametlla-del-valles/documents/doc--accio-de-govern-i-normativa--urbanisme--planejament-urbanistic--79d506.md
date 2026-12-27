@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08005"
 titol: "Aprovació inicial de la modificació del Pla de Millora Urbana (PEMU) de la Carretera de Sant Feliu AC-10 – Expedient 3317/2025"
 url: "https://www.ametlla.cat/media/repository/documents/2026/territori/anonimitzat_PROJECTE_3317-2025_APROVAT_INICIALMENT_JGL_02-07-2026_Signat.pdf"
-data: "2025"
+data: "2026-07-02"
 pdf: "https://www.ametlla.cat/media/repository/documents/2026/territori/anonimitzat_PROJECTE_3317-2025_APROVAT_INICIALMENT_JGL_02-07-2026_Signat.pdf"
 pagines: 46
 paraules: 13774

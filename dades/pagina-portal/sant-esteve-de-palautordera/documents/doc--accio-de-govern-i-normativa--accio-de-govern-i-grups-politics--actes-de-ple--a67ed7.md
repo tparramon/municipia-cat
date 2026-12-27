@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2025/4a788530-e771-4427-9d67-4bf12d9c32b8/Acta%20sessi%f3%20ordin%e0ria%20de%20Ple%2019-3-2025.pdf"
-data: "2025"
+data: "2025-03-19"
 pdf: "https://media.seu-e.cat/acteca/820740003/2025/4a788530-e771-4427-9d67-4bf12d9c32b8/Acta%20sessi%f3%20ordin%e0ria%20de%20Ple%2019-3-2025.pdf"
 pagines: 22
 paraules: 6958

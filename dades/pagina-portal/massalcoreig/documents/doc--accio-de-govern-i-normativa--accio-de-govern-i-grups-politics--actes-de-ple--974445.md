@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2020/4984ebee-6c50-49fc-9a0f-c303c1d1599a/7-20%20ACTA%20SESSI%d3%20PLE%20DEL%2029-12-2020.pdf"
-data: "2020"
+data: "2020-12-29"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2020/4984ebee-6c50-49fc-9a0f-c303c1d1599a/7-20%20ACTA%20SESSI%d3%20PLE%20DEL%2029-12-2020.pdf"
 pagines: 13
 paraules: 5228

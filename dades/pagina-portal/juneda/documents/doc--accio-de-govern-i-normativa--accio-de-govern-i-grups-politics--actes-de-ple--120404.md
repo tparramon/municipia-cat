@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2025/225d7468-84d5-4014-b2d3-857a00f654e2/20250829_Acta_Acta%20ple_ACTA%20PLE%202025-0005%20[Acta%20sessi%f3%20extraordin%e0ria%20ple%2024-7-2025].pdf"
-data: "2025"
+data: "2025-07-24"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2025/225d7468-84d5-4014-b2d3-857a00f654e2/20250829_Acta_Acta%20ple_ACTA%20PLE%202025-0005%20[Acta%20sessi%f3%20extraordin%e0ria%20ple%2024-7-2025].pdf"
 pagines: 4
 paraules: 647

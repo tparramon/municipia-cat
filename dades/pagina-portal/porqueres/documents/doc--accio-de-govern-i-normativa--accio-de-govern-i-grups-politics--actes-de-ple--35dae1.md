@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2023/c74bb5b4-15a0-4f84-ab69-1cfac408afc7/ACTA%20PLE%20EXTRAORDINARI%20URGENT%2020112023.pdf"
-data: "2023"
+data: "2023-11-20"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2023/c74bb5b4-15a0-4f84-ab69-1cfac408afc7/ACTA%20PLE%20EXTRAORDINARI%20URGENT%2020112023.pdf"
 pagines: 8
 paraules: 2929

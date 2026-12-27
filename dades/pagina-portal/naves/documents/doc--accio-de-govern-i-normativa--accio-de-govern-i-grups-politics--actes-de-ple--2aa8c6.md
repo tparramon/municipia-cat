@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2019/d04dfa47-4346-46c8-b0b8-08c744029d6f/Acta%203%20extraordinaria%20de%2029-04-2019.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2019/d04dfa47-4346-46c8-b0b8-08c744029d6f/Acta%203%20extraordinaria%20de%2029-04-2019.pdf"
 pagines: 2
 paraules: 458

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707670005/2016/c6b2e2ce-91b6-4509-9c27-4887660996c6/Acta%20Ple%2021-12-2016.pdf"
-data: "2016"
+data: "2016-12-21"
 pdf: "https://media.seu-e.cat/acteca/1707670005/2016/c6b2e2ce-91b6-4509-9c27-4887660996c6/Acta%20Ple%2021-12-2016.pdf"
 pagines: 4
 paraules: 1692

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2011/12380a68-def4-4000-b8d7-ee0a00143020/ACTA%20DEL%20DIA%2026-04-2011.doc"
-data: "2011"
+data: "2011-04-26"
 pdf: "https://media.seu-e.cat/acteca/820160009/2011/12380a68-def4-4000-b8d7-ee0a00143020/ACTA%20DEL%20DIA%2026-04-2011.doc"
 pagines: 1
 paraules: 330

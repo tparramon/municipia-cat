@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 92/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+92+ADJUDICACIO+MUR+PANTALLA+30052024.pdf/83349c30-59fd-4b0f-95b1-fbc6fdd31987"
-data: "2024"
+data: "2024-05-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+92+ADJUDICACIO+MUR+PANTALLA+30052024.pdf/83349c30-59fd-4b0f-95b1-fbc6fdd31987"
 pagines: 2
 paraules: 520

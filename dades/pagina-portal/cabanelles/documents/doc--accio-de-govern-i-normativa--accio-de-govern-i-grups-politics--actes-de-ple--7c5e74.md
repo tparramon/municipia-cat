@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2021/5d785cd3-0580-4bd5-b845-a6c8abd2eaec/ACTA%20PLE%20MAIG%20CABANELLES%2020052021.pdf"
-data: "2021"
+data: "2021-05-20"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2021/5d785cd3-0580-4bd5-b845-a6c8abd2eaec/ACTA%20PLE%20MAIG%20CABANELLES%2020052021.pdf"
 pagines: 44
 paraules: 13979

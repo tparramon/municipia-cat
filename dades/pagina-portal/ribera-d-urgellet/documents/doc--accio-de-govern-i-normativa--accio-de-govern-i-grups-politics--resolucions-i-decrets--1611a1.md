@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 43/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+43+LLIC+OBRES+ENERGIES+RENOVABLES+12052025.pdf/0416a50d-71a0-454c-89b3-16294db1c46b"
-data: "2025"
+data: "2025-05-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+43+LLIC+OBRES+ENERGIES+RENOVABLES+12052025.pdf/0416a50d-71a0-454c-89b3-16294db1c46b"
 pagines: 6
 paraules: 1576

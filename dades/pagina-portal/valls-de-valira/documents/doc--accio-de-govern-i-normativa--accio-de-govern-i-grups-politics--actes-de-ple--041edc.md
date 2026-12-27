@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523980001/2018/b0cc1671-1b56-4b0b-8300-6a6b4d7badc2/2-ACTA%20PLE%2027-03-2018.pdf"
-data: "2018"
+data: "2018-03-27"
 pdf: "https://media.seu-e.cat/acteca/2523980001/2018/b0cc1671-1b56-4b0b-8300-6a6b4d7badc2/2-ACTA%20PLE%2027-03-2018.pdf"
 pagines: 7
 paraules: 3091

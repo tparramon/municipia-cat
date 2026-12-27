@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2018/8683fde7-4fd6-44fc-ace7-5e5b6e3541f7/Acta%20Ple%20n%BA5%2013-9-2018%20EXT%20c.docx"
-data: "2018"
+data: "2018-09-13"
 pdf: "https://media.seu-e.cat/acteca/804250006/2018/8683fde7-4fd6-44fc-ace7-5e5b6e3541f7/Acta%20Ple%20n%BA5%2013-9-2018%20EXT%20c.docx"
 pagines: 1
 paraules: 10703

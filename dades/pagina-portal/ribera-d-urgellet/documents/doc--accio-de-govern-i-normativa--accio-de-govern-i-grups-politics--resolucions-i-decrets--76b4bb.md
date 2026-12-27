@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 148/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+148+ECOGES+1A+OCUPACIO+LLOC+14+A+2N2a+i+2n3a+02122021.pdf/f85a8832-87fd-40ce-85f2-65760c5d7a5c"
-data: "2021"
+data: "2021-12-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+148+ECOGES+1A+OCUPACIO+LLOC+14+A+2N2a+i+2n3a+02122021.pdf/f85a8832-87fd-40ce-85f2-65760c5d7a5c"
 pagines: 1
 paraules: 198

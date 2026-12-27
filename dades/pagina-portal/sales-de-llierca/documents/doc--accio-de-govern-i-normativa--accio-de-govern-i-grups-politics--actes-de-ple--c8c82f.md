@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2016/9f27523e-d4e7-4253-87c8-7f391e45b612/ACTA%20PLE%2029092016.pdf"
-data: "2016"
+data: "2016-09-29"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2016/9f27523e-d4e7-4253-87c8-7f391e45b612/ACTA%20PLE%2029092016.pdf"
 pagines: 13
 paraules: 3904

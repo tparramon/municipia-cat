@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 10 de desembre de 2013"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2013/2013-12-10_0.pdf"
-data: "2013"
+data: "2013-12-10"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2013/2013-12-10_0.pdf"
 pagines: 4
 paraules: 1676

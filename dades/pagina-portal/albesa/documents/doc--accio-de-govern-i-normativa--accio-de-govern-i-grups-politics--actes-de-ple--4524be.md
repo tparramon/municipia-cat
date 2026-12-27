@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2020/798bc7f8-a6f4-48ff-8e85-1ac9fd286b40/05%20ACTA%20PLE%2013-07-2020%20ORDINARIA.pdf"
-data: "2020"
+data: "2020-07-13"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2020/798bc7f8-a6f4-48ff-8e85-1ac9fd286b40/05%20ACTA%20PLE%2013-07-2020%20ORDINARIA.pdf"
 pagines: 11
 paraules: 6430

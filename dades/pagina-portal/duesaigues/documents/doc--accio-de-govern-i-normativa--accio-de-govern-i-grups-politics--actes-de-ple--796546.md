@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43053"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305370005/2013/73890e0d-4e26-45ba-86bd-861a910e986c/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%20DEL%20PLE%2008-07-13.pdf"
-data: "2008-07-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/4305370005/2013/73890e0d-4e26-45ba-86bd-861a910e986c/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%20DEL%20PLE%2008-07-13.pdf"
 pagines: 5
 paraules: 2093

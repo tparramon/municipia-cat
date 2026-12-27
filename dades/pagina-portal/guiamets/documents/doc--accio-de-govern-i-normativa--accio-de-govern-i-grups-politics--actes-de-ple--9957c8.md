@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2016/6fffda7c-b500-40d7-a10e-5ad622baa52a/6%20-%20ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2011-08-2016.pdf"
-data: "2016"
+data: "2016-08-11"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2016/6fffda7c-b500-40d7-a10e-5ad622baa52a/6%20-%20ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2011-08-2016.pdf"
 pagines: 16
 paraules: 4244

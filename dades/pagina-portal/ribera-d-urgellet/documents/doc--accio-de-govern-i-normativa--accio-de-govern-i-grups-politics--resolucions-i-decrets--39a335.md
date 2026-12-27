@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 141/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+141+DELEGACIO+CELEBRACIO+27112023.pdf/8d89eb3c-039f-4cef-9739-d106effc9b92"
-data: "2023"
+data: "2023-11-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+141+DELEGACIO+CELEBRACIO+27112023.pdf/8d89eb3c-039f-4cef-9739-d106effc9b92"
 pagines: 2
 paraules: 456

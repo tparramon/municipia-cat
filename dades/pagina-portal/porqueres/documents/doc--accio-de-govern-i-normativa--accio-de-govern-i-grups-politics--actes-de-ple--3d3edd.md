@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2024/51c42d36-6b69-4f7d-b191-93ad9fd1eba6/ACTA%20PLE%20ORINARI%2007102024.pdf"
-data: "2024"
+data: "2024-10-07"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2024/51c42d36-6b69-4f7d-b191-93ad9fd1eba6/ACTA%20PLE%20ORINARI%2007102024.pdf"
 pagines: 20
 paraules: 9391

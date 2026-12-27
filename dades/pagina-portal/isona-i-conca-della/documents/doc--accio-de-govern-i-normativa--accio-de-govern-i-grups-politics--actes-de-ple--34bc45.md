@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2013/703044c7-1440-4014-94f4-d514650820cb/81.-%20Acta%20plenari%20ordinari%2007-2013%2001-08-2013.pdf"
-data: "2013"
+data: "2013-08-01"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2013/703044c7-1440-4014-94f4-d514650820cb/81.-%20Acta%20plenari%20ordinari%2007-2013%2001-08-2013.pdf"
 pagines: 21
 paraules: 9338

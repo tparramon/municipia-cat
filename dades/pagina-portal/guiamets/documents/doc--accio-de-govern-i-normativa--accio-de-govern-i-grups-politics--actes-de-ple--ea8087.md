@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2019/0a58fd44-2d64-4bc8-a23f-0487fb095efa/3%20-ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2030-04-2019.pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2019/0a58fd44-2d64-4bc8-a23f-0487fb095efa/3%20-ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2030-04-2019.pdf"
 pagines: 11
 paraules: 3153

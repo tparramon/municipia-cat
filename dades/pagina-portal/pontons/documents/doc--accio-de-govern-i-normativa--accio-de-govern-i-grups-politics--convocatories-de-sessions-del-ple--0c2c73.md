@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08168"
 titol: "ordre del dia ple ordinari 28 de setembre de 2021"
 url: "https://seu-e.cat/documents/2942637/0/convocatoria+i+ordre+del+dia+29-09-2021.pdf/04258b12-00b7-40ce-851e-1b5c2c31499c"
-data: "2021"
+data: "2021-09-29"
 pdf: "https://seu-e.cat/documents/2942637/0/convocatoria+i+ordre+del+dia+29-09-2021.pdf/04258b12-00b7-40ce-851e-1b5c2c31499c"
 pagines: 1
 paraules: 185

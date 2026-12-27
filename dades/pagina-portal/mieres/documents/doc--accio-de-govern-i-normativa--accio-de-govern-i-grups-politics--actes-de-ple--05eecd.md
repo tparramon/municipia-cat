@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17105"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710580001/2022/be94bf36-691c-4a9f-9cc6-80c70a1daca7/Acta_Ple_ordinari_26102022_.pdf"
-data: "2022"
+data: "2022-10-26"
 pdf: "https://media.seu-e.cat/acteca/1710580001/2022/be94bf36-691c-4a9f-9cc6-80c70a1daca7/Acta_Ple_ordinari_26102022_.pdf"
 pagines: 50
 paraules: 17399

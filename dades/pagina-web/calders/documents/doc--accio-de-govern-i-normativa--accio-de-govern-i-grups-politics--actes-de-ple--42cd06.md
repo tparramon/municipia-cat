@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta del Ple extraordinari 12.08.2022"
 url: "https://www.calders.cat/media/repository/Plens/plens_2022/Acta_Ple_Extraordinari_12-08-2022.pdf"
-data: "2022"
+data: "2022-08-12"
 pdf: "https://www.calders.cat/media/repository/Plens/plens_2022/Acta_Ple_Extraordinari_12-08-2022.pdf"
 pagines: 9
 paraules: 3174

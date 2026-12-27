@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni Dep. Educació Programa Educació PTT"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_DEPARTAMENT-EDUCACIO-GENE-I-AJUNTAMENTS-ANOIA-SUD-PROGRAMA-PTT_26092023.pdf"
-data: "2024"
+data: "2023-09-26"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_DEPARTAMENT-EDUCACIO-GENE-I-AJUNTAMENTS-ANOIA-SUD-PROGRAMA-PTT_26092023.pdf"
 pagines: 15
 paraules: 6088

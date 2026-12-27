@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2018/fcf3dcbe-d930-4e65-94df-b03abfaa2893/04%20ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2017042018.pdf"
-data: "2018"
+data: "2018-04-17"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2018/fcf3dcbe-d930-4e65-94df-b03abfaa2893/04%20ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2017042018.pdf"
 pagines: 10
 paraules: 643

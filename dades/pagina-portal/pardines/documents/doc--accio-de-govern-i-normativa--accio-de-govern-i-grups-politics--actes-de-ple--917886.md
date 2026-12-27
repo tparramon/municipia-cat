@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712540003/2012/344f72cc-1010-4ce1-8ead-3ef326c5b170/ACTA%20PLE%2011-10-2012.doc"
-data: "2012"
+data: "2012-10-11"
 pdf: "https://media.seu-e.cat/acteca/1712540003/2012/344f72cc-1010-4ce1-8ead-3ef326c5b170/ACTA%20PLE%2011-10-2012.doc"
 pagines: 1
 paraules: 3627

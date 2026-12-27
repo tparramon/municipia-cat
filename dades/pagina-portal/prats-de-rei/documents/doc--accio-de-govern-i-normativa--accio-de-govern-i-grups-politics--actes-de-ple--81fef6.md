@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817050006/2024/a7422a76-35d7-455f-a183-8cd750740bdf/ACTA%20PLE%20ORDINARI%209_2024%2018062024.pdf"
-data: "2024"
+data: "2024-06-18"
 pdf: "https://media.seu-e.cat/acteca/817050006/2024/a7422a76-35d7-455f-a183-8cd750740bdf/ACTA%20PLE%20ORDINARI%209_2024%2018062024.pdf"
 pagines: 21
 paraules: 8774

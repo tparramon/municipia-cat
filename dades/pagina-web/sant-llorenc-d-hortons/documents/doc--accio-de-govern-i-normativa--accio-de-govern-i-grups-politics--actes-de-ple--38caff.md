@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08222"
 titol: "ACTA DE LA SESSIÓ DEL PLE ORDINARI DE DATA 2 D´ABRIL DE 2025"
 url: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2025/ACTA_02_PLE_ORDINARI_02042025.pdf"
-data: "2025"
+data: "2025-04-02"
 pdf: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2025/ACTA_02_PLE_ORDINARI_02042025.pdf"
 pagines: 96
 paraules: 55089

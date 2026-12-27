@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 141/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+141+COST+EFECTIU+SERVEIS+27102022+.pdf/0349f822-f539-497e-896f-674b533fdba4"
-data: "2022"
+data: "2022-10-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+141+COST+EFECTIU+SERVEIS+27102022+.pdf/0349f822-f539-497e-896f-674b533fdba4"
 pagines: 3
 paraules: 632

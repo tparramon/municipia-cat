@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2020/27d1b7e2-7ed1-4c37-9f07-e35d3a3657a8/Acta_Ple_ordinari_24112020.pdf"
-data: "2020"
+data: "2020-11-24"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2020/27d1b7e2-7ed1-4c37-9f07-e35d3a3657a8/Acta_Ple_ordinari_24112020.pdf"
 pagines: 38
 paraules: 16310

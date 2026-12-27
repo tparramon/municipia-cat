@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 26/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+26+AMPLIACIO+TERMINI+CERT+TRIBUTARI+16022021.pdf/bd37dd29-c639-4aee-a582-939aa393c3f1"
-data: "2021"
+data: "2021-02-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+26+AMPLIACIO+TERMINI+CERT+TRIBUTARI+16022021.pdf/bd37dd29-c639-4aee-a582-939aa393c3f1"
 pagines: 1
 paraules: 195

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824180001/2011/d206ee4c-b510-44c1-b831-c612d837aff8/1-Acta%20PLE%20EXTRAORDINARI%2017-02-2011-FETA.doc"
-data: "2011"
+data: "2011-02-17"
 pdf: "https://media.seu-e.cat/acteca/824180001/2011/d206ee4c-b510-44c1-b831-c612d837aff8/1-Acta%20PLE%20EXTRAORDINARI%2017-02-2011-FETA.doc"
 pagines: 1
 paraules: 3269

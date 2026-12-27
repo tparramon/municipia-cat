@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2024/4bd9b99c-4893-4c2d-beed-d4d0c2c890d9/ACTA%2005-11-24.pdf"
-data: "2005-11-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2024/4bd9b99c-4893-4c2d-beed-d4d0c2c890d9/ACTA%2005-11-24.pdf"
 pagines: 5
 paraules: 1383

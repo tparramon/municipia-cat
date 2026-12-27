@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2021/38cbee03-a5f6-4928-90bc-a02f07c31373/ACTA_PLE%20ORDINARI%20FEBRER%2003_2021%2018022021.pdf"
-data: "2021"
+data: "2021-02-18"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2021/38cbee03-a5f6-4928-90bc-a02f07c31373/ACTA_PLE%20ORDINARI%20FEBRER%2003_2021%2018022021.pdf"
 pagines: 53
 paraules: 30245

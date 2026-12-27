@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2025/4f72f592-8c63-4a03-9a1a-cfa681b8c187/ACTA%20SO%2026-8-2025.pdf"
-data: "2025"
+data: "2025-08-26"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2025/4f72f592-8c63-4a03-9a1a-cfa681b8c187/ACTA%20SO%2026-8-2025.pdf"
 pagines: 22
 paraules: 6830

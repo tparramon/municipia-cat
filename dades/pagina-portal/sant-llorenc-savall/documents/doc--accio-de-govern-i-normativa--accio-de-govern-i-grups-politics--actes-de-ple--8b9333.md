@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2020/308222c1-901f-47f7-8876-5468c880ee54/ACTA%20PLE%20ORDINARI%20TELEM%c0TIC%2026-11-2020.pdf"
-data: "2020"
+data: "2020-11-26"
 pdf: "https://media.seu-e.cat/acteca/822330008/2020/308222c1-901f-47f7-8876-5468c880ee54/ACTA%20PLE%20ORDINARI%20TELEM%c0TIC%2026-11-2020.pdf"
 pagines: 11
 paraules: 4103

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43084"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308460009/2016/7549690c-01e1-42d3-b750-06d4c0269664/PLE_062016_05082016_signada.pdf"
-data: "2016"
+data: "2016-08-05"
 pdf: "https://media.seu-e.cat/acteca/4308460009/2016/7549690c-01e1-42d3-b750-06d4c0269664/PLE_062016_05082016_signada.pdf"
 pagines: 12
 paraules: 3845

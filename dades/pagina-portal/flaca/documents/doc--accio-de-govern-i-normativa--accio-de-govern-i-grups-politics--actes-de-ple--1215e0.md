@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2017/f7e6cd0a-32ca-432e-8048-04cc48130f2b/2017-03%20PLE%20ORDINARI%2023-05-2017.pdf"
-data: "2017"
+data: "2017-05-23"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2017/f7e6cd0a-32ca-432e-8048-04cc48130f2b/2017-03%20PLE%20ORDINARI%2023-05-2017.pdf"
 pagines: 19
 paraules: 7957

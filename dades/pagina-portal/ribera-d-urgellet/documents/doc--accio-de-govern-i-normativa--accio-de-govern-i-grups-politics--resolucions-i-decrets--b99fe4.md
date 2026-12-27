@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 2/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+2+LLIC+JOSEP+M+SALES+07012021.pdf/0af0ffcd-095c-48ac-8b59-184495052dff"
-data: "2021"
+data: "2021-01-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+2+LLIC+JOSEP+M+SALES+07012021.pdf/0af0ffcd-095c-48ac-8b59-184495052dff"
 pagines: 2
 paraules: 565

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43084"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308460009/2010/843df161-7ef6-4efc-9a0d-54bbd4211e4c/Ple_06.2010_10092010_.pdf"
-data: "2010"
+data: "2010-09-10"
 pdf: "https://media.seu-e.cat/acteca/4308460009/2010/843df161-7ef6-4efc-9a0d-54bbd4211e4c/Ple_06.2010_10092010_.pdf"
 pagines: 10
 paraules: 2866

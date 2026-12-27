@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2019/28c41437-d515-473d-88f6-2434cc37d162/3.ACTA%2002-04-2019%20extra%20eleccions.pdf"
-data: "2019"
+data: "2019-04-02"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2019/28c41437-d515-473d-88f6-2434cc37d162/3.ACTA%2002-04-2019%20extra%20eleccions.pdf"
 pagines: 2
 paraules: 130

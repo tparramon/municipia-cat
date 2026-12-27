@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25238"
 titol: "Document reunió 18.01.2021"
 url: "https://www.vallbonadelesmonges.cat/ajuntament/informacio-urbanistica/parc-eolic-cobertran/document-reunio-18-01-2021.pdf/view"
-data: "2021"
+data: "2021-01-18"
 pdf: "https://www.vallbonadelesmonges.cat/ajuntament/informacio-urbanistica/parc-eolic-cobertran/document-reunio-18-01-2021.pdf/view"
 pagines: 5
 paraules: 658

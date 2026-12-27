@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705770005/2025/17c775aa-053d-4a71-9dec-8150f6f67e38/ACTA%20PLE%20ORDINARI%2027012025%20-%20PER%20PUBLICAR.pdf"
-data: "2025"
+data: "2025-01-27"
 pdf: "https://media.seu-e.cat/acteca/1705770005/2025/17c775aa-053d-4a71-9dec-8150f6f67e38/ACTA%20PLE%20ORDINARI%2027012025%20-%20PER%20PUBLICAR.pdf"
 pagines: 14
 paraules: 5084

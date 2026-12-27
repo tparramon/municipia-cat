@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Modificació de pressupost 09/2019"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2019/modificacio-pressupost-09_2019-ple-12042019.pdf/view"
-data: "2019"
+data: "2019-04-12"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2019/modificacio-pressupost-09_2019-ple-12042019.pdf/view"
 pagines: 5
 paraules: 646

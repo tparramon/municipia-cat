@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2023/a1f6cabe-e01c-49c7-98c7-dbed8ff2a116/ACTA_PLE%20ORDINARI%20NOVEMBRE%2013_2023%2016112023.pdf"
-data: "2023"
+data: "2023-11-16"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2023/a1f6cabe-e01c-49c7-98c7-dbed8ff2a116/ACTA_PLE%20ORDINARI%20NOVEMBRE%2013_2023%2016112023.pdf"
 pagines: 38
 paraules: 19353

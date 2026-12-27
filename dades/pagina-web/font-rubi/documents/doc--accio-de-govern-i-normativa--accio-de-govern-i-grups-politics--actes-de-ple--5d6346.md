@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple ordinari del 25 de juny de 2013"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2013/ple_2013-06-25.pdf"
-data: "2013"
+data: "2013-06-25"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2013/ple_2013-06-25.pdf"
 pagines: 3
 paraules: 1157

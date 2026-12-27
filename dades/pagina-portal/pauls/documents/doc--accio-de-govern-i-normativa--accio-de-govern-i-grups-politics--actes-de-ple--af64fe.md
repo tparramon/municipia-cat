@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43102"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310210007/2014/321a1d10-99b6-430b-9faa-2052e8615e14/acta%2006-03-2014.doc"
-data: "2014"
+data: "2014-03-06"
 pdf: "https://media.seu-e.cat/acteca/4310210007/2014/321a1d10-99b6-430b-9faa-2052e8615e14/acta%2006-03-2014.doc"
 pagines: 1
 paraules: 334

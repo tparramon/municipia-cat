@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta Ple dia 11 d'octubre de 2024"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2024/P-11102024.pdf"
-data: "2024"
+data: "2024-10-11"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2024/P-11102024.pdf"
 pagines: 16
 paraules: 6962

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Acta del Ple del dia 3 d'agost de 2026"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/04-_2026/ACTA_PLE_4_2026_EXTRAORDINARIA_03082026.pdf"
-data: "2026"
+data: "2026-08-03"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/04-_2026/ACTA_PLE_4_2026_EXTRAORDINARIA_03082026.pdf"
 pagines: 67
 paraules: 40201

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-21: 04 de desembre de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-12-04.pdf/8a508232-6a51-48ef-ac3d-81095cf8409a"
-data: "2026"
+data: "2026-12-04"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-12-04.pdf/8a508232-6a51-48ef-ac3d-81095cf8409a"
 pagines: 1
 paraules: 226

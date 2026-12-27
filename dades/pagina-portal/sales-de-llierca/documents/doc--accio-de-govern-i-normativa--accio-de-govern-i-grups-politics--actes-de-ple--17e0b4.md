@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2014/a2c0bf84-5252-4b8c-8999-53698506cfcc/ACTA%20PLE%2025-09-2014.pdf"
-data: "2014"
+data: "2014-09-25"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2014/a2c0bf84-5252-4b8c-8999-53698506cfcc/ACTA%20PLE%2025-09-2014.pdf"
 pagines: 14
 paraules: 4716

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17168"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716800000/2019/99ffb3da-5a21-445c-9127-9210b2cdfae1/ACTA%20PLE_EXTRAORDINARI_I%20URGENT_21%2016122019.pdf"
-data: "2019"
+data: "2019-12-16"
 pdf: "https://media.seu-e.cat/acteca/1716800000/2019/99ffb3da-5a21-445c-9127-9210b2cdfae1/ACTA%20PLE_EXTRAORDINARI_I%20URGENT_21%2016122019.pdf"
 pagines: 3
 paraules: 961

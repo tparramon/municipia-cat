@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2011/7496324b-ab46-464a-a240-7de981d066cf/Sessi%f3%2003-10-2011.pdf"
-data: "2011"
+data: "2011-10-03"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2011/7496324b-ab46-464a-a240-7de981d066cf/Sessi%f3%2003-10-2011.pdf"
 pagines: 3
 paraules: 754

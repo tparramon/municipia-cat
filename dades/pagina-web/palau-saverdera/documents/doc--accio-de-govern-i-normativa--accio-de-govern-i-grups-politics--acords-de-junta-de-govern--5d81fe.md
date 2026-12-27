@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17120"
 titol: "l’acord pres a la sessió de 25 de novembre de 2024"
 url: "https://www.palau-saverdera.cat/wp-content/uploads/2024/11/ACORD-DELEGACIO-PLE-A-JUNTA-25112024.pdf"
-data: "2024"
+data: "2024-11-25"
 pdf: "https://www.palau-saverdera.cat/wp-content/uploads/2024/11/ACORD-DELEGACIO-PLE-A-JUNTA-25112024.pdf"
 pagines: 3
 paraules: 1111

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2021/2d7e4a92-dd19-4f8c-b9ed-337089f33aa5/ACTASESSIOORDINARIA25102021.pdf"
-data: "2021"
+data: "2021-10-25"
 pdf: "https://media.seu-e.cat/acteca/822860009/2021/2d7e4a92-dd19-4f8c-b9ed-337089f33aa5/ACTASESSIOORDINARIA25102021.pdf"
 pagines: 13
 paraules: 4765

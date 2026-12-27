@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08086"
 titol: "Enllaç"
 url: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/13._Recurs_de_queixa_6_2021_-_17-02-2022.pdf"
-data: "2021"
+data: "2022-02-17"
 pdf: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/13._Recurs_de_queixa_6_2021_-_17-02-2022.pdf"
 pagines: 6
 paraules: 1284

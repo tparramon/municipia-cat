@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2012/adf02f10-f427-42ea-b805-0a76b0936bad/acta%20ordianria%2028-6-2012.pdf"
-data: "2012"
+data: "2012-06-28"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2012/adf02f10-f427-42ea-b805-0a76b0936bad/acta%20ordianria%2028-6-2012.pdf"
 pagines: 26
 paraules: 9674

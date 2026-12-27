@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2026/cf7fadcc-eace-4d42-9883-6b44f1ff847f/04-PLE%20ORD%2024-03-2026.pdf"
-data: "2026"
+data: "2026-03-24"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2026/cf7fadcc-eace-4d42-9883-6b44f1ff847f/04-PLE%20ORD%2024-03-2026.pdf"
 pagines: 14
 paraules: 4785

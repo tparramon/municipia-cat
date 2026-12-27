@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17191"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719100000/2010/08796c23-92dc-4d80-be7e-fd01245cbb27/ACTA%2022-09-2010.pdf"
-data: "2010"
+data: "2010-09-22"
 pdf: "https://media.seu-e.cat/acteca/1719100000/2010/08796c23-92dc-4d80-be7e-fd01245cbb27/ACTA%2022-09-2010.pdf"
 pagines: 3
 paraules: 680

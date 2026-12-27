@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2026/ff55b272-32a6-4d32-b449-120b70ee4196/ACTA%20PL_2026_2%20de%2006-02-26%20ANON%20-provisional%20pendent%20aprovaci%f3.pdf"
-data: "2006-02-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/802290004/2026/ff55b272-32a6-4d32-b449-120b70ee4196/ACTA%20PL_2026_2%20de%2006-02-26%20ANON%20-provisional%20pendent%20aprovaci%f3.pdf"
 pagines: 17
 paraules: 4821

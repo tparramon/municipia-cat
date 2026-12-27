@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2021/b56eb7ee-562a-4bae-b971-233004bfa7d5/ACTA%20PEXT%2026012021.pdf"
-data: "2021"
+data: "2021-01-26"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2021/b56eb7ee-562a-4bae-b971-233004bfa7d5/ACTA%20PEXT%2026012021.pdf"
 pagines: 1
 paraules: 74

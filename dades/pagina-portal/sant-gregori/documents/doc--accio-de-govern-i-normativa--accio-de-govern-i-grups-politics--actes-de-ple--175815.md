@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2026/326b8d9e-ddce-482c-917a-9c20e8b7c9ef/03-PLE%2020-04-2026%20ACTA%20extraord%20signada.pdf"
-data: "2026"
+data: "2026-04-20"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2026/326b8d9e-ddce-482c-917a-9c20e8b7c9ef/03-PLE%2020-04-2026%20ACTA%20extraord%20signada.pdf"
 pagines: 4
 paraules: 1409

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811670005/2018/adeeb71f-5372-4ac2-984c-4bbd97bf2f2c/2018_10145_ACTA%20PLE%20EXTRA%20OCT%205_18%2022_10%2016102018.pdf_signat.pdf_signat.pdf"
-data: "2018"
+data: "2018-10-16"
 pdf: "https://media.seu-e.cat/acteca/811670005/2018/adeeb71f-5372-4ac2-984c-4bbd97bf2f2c/2018_10145_ACTA%20PLE%20EXTRA%20OCT%205_18%2022_10%2016102018.pdf_signat.pdf_signat.pdf"
 pagines: 6
 paraules: 1931

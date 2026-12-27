@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2022/2502f3c4-5d34-4e05-b9b1-4503a32cb44e/Acta%20Ple%2024-01-2022.pdf"
-data: "2022"
+data: "2022-01-24"
 pdf: "https://media.seu-e.cat/acteca/800230008/2022/2502f3c4-5d34-4e05-b9b1-4503a32cb44e/Acta%20Ple%2024-01-2022.pdf"
 pagines: 11
 paraules: 3751

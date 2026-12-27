@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 54/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+54++PAGAMENTS+ABRIL%2Cweb+24032023.pdf/e44e0c1a-312c-4ec4-b2b1-24e4a07cc2d1"
-data: "2023"
+data: "2023-03-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+54++PAGAMENTS+ABRIL%2Cweb+24032023.pdf/e44e0c1a-312c-4ec4-b2b1-24e4a07cc2d1"
 pagines: 1
 paraules: 132

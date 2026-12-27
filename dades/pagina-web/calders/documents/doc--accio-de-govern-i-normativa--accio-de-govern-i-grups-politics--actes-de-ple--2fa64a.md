@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Comissió de Govern del dia 14 de desembre de 2020"
 url: "https://www.calders.cat/media/repository/11._Acta_CG_14-12-2020.pdf"
-data: "2020"
+data: "2020-12-14"
 pdf: "https://www.calders.cat/media/repository/11._Acta_CG_14-12-2020.pdf"
 pagines: 8
 paraules: 4089

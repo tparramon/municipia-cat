@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2023/3103a6b9-cfcc-4df2-91d3-a495545ddc13/ACTA%20PLE%20EXTRA_MESES%2006_27062023.pdf"
-data: "2023"
+data: "2023-06-27"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2023/3103a6b9-cfcc-4df2-91d3-a495545ddc13/ACTA%20PLE%20EXTRA_MESES%2006_27062023.pdf"
 pagines: 3
 paraules: 483

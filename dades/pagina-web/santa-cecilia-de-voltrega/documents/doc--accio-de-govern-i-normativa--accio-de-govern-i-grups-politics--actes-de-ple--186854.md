@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Convocatòria del Ple ordinari del dia 29 d'octubre de 2024"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2024/5_2024_29102024/DEC_CONVOC_PLE_29102024_22102024.pdf"
-data: "2024"
+data: "2024-10-29"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2024/5_2024_29102024/DEC_CONVOC_PLE_29102024_22102024.pdf"
 pagines: 1
 paraules: 368

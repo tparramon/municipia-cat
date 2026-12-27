@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2014/dee0b7d0-ec2a-4d1d-b520-e941d2cfff08/ACTA%2005%20ORD%2026-09-2014_001.pdf"
-data: "2014"
+data: "2014-09-26"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2014/dee0b7d0-ec2a-4d1d-b520-e941d2cfff08/ACTA%2005%20ORD%2026-09-2014_001.pdf"
 pagines: 23
 paraules: 8524

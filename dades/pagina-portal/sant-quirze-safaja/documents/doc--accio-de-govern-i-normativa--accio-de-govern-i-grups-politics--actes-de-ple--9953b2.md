@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2019/297181aa-f278-4ade-beb6-3414a5755854/PLE%20ORDINARI%2020122019.pdf"
-data: "2019"
+data: "2019-12-20"
 pdf: "https://media.seu-e.cat/acteca/823970005/2019/297181aa-f278-4ade-beb6-3414a5755854/PLE%20ORDINARI%2020122019.pdf"
 pagines: 22
 paraules: 1544

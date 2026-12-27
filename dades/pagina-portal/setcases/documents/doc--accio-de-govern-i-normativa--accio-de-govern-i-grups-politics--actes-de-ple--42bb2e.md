@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2019/b0132b4e-5695-4e5a-bc06-ff2a52f062e7/PLE%20EXTRAORDINARI%2019112019.pdf"
-data: "2019"
+data: "2019-11-19"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2019/b0132b4e-5695-4e5a-bc06-ff2a52f062e7/PLE%20EXTRAORDINARI%2019112019.pdf"
 pagines: 6
 paraules: 1748

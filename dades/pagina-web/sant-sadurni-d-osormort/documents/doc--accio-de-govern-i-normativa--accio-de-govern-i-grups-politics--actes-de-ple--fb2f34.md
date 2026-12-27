@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Convocatòria del Ple del dia 13 d'abril de 2026"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/02_2026/DEC_CONVOCATORIA_PLE_ORDINARI_13042026_30032026.pdf"
-data: "2026"
+data: "2026-04-13"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/02_2026/DEC_CONVOCATORIA_PLE_ORDINARI_13042026_30032026.pdf"
 pagines: 1
 paraules: 367

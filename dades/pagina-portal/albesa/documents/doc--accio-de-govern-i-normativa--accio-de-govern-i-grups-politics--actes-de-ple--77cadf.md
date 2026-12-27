@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2012/a9a9d367-83b3-429d-9849-54b7e96bb056/ACTA%20%20DEL%20PLE%20DE%2031-07-2012.doc"
-data: "2012"
+data: "2012-07-31"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2012/a9a9d367-83b3-429d-9849-54b7e96bb056/ACTA%20%20DEL%20PLE%20DE%2031-07-2012.doc"
 pagines: 1
 paraules: 942

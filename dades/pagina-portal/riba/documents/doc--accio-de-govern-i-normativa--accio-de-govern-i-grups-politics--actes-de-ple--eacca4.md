@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43124"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312480001/2022/b978a6c0-744b-4fdb-ba9d-18cae78a28d1/ACTA%20PLE%206-2022%2013-12-2022.pdf"
-data: "2022"
+data: "2022-12-13"
 pdf: "https://media.seu-e.cat/acteca/4312480001/2022/b978a6c0-744b-4fdb-ba9d-18cae78a28d1/ACTA%20PLE%206-2022%2013-12-2022.pdf"
 pagines: 73
 paraules: 22036

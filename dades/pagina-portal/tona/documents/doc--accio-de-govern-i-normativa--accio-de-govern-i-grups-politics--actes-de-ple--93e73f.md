@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2020/a255436c-b4f1-44d6-af9b-10f9cad46ee5/2020-09-10_Acta%20de%20la%20sessi%f3%20de%20la%20Junta%20de%20Govern%20Local_17-2020.pdf"
-data: "2020"
+data: "2020-09-10"
 pdf: "https://media.seu-e.cat/acteca/828300000/2020/a255436c-b4f1-44d6-af9b-10f9cad46ee5/2020-09-10_Acta%20de%20la%20sessi%f3%20de%20la%20Junta%20de%20Govern%20Local_17-2020.pdf"
 pagines: 20
 paraules: 8278

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2023/719aaff8-71b7-485d-8349-d5f447586efa/7.ACTA%20PLE%2025-07-23%20ordinari.pdf"
-data: "2025-07-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2023/719aaff8-71b7-485d-8349-d5f447586efa/7.ACTA%20PLE%2025-07-23%20ordinari.pdf"
 pagines: 7
 paraules: 2338

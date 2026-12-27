@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716420002/2020/63c7b19a-2779-4971-8cfd-06a02e288fee/ACTA%20PLE%20N%202%20%2026032020.pdf"
-data: "2020"
+data: "2020-03-26"
 pdf: "https://media.seu-e.cat/acteca/1716420002/2020/63c7b19a-2779-4971-8cfd-06a02e288fee/ACTA%20PLE%20N%202%20%2026032020.pdf"
 pagines: 15
 paraules: 1005

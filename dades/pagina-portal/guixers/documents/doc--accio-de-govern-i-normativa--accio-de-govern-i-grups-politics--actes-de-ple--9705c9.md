@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511160009/2010/120bba39-709c-4791-a630-927c2a6cd905/Acta%2015%205-11-2010.doc"
-data: "2010"
+data: "2010-11-05"
 pdf: "https://media.seu-e.cat/acteca/2511160009/2010/120bba39-709c-4791-a630-927c2a6cd905/Acta%2015%205-11-2010.doc"
 pagines: 1
 paraules: 326

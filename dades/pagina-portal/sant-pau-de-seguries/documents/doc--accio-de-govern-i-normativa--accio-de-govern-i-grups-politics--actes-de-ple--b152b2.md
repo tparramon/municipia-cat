@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2013/e110cf43-ea33-4a80-8f63-7ce31b7dca68/Ac.07-2013%20ple%202013-12-18%20Aprovada.pdf"
-data: "2013"
+data: "2013-12-18"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2013/e110cf43-ea33-4a80-8f63-7ce31b7dca68/Ac.07-2013%20ple%202013-12-18%20Aprovada.pdf"
 pagines: 6
 paraules: 2916

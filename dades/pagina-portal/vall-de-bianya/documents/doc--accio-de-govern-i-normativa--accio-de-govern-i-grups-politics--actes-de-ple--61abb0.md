@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2017/53be94a7-f1c5-4434-b916-2aac46805b07/PLE%20EXTRA%20JULIOL%2014072017.pdf"
-data: "2017"
+data: "2017-07-14"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2017/53be94a7-f1c5-4434-b916-2aac46805b07/PLE%20EXTRA%20JULIOL%2014072017.pdf"
 pagines: 4
 paraules: 1204

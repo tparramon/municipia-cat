@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2013/25146fa4-07a7-4d5f-a370-43912eb5b073/acta%2022-11-2013%20-%20BONA.doc"
-data: "2013"
+data: "2013-11-22"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2013/25146fa4-07a7-4d5f-a370-43912eb5b073/acta%2022-11-2013%20-%20BONA.doc"
 pagines: 1
 paraules: 22517

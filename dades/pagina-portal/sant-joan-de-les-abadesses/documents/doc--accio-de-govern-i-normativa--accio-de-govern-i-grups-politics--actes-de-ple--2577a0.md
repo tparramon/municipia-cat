@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2010/0d900bab-2b41-494d-9cc3-45febbb67f9e/PLE%20DE%2024-09-10.DOC"
-data: "2024-09-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2010/0d900bab-2b41-494d-9cc3-45febbb67f9e/PLE%20DE%2024-09-10.DOC"
 pagines: 1
 paraules: 6408

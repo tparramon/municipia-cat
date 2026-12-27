@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813110007/2018/5f557805-fa17-44d8-abbb-7edff4f99383/20190227_ACTA%20DEL%20PLE%202018-0004%20[20181025_20181025_1-Acta%20ple%20Montesquiu%2017-07-2018].pdf"
-data: "2018"
+data: "2018-07-17"
 pdf: "https://media.seu-e.cat/acteca/813110007/2018/5f557805-fa17-44d8-abbb-7edff4f99383/20190227_ACTA%20DEL%20PLE%202018-0004%20[20181025_20181025_1-Acta%20ple%20Montesquiu%2017-07-2018].pdf"
 pagines: 52
 paraules: 21988

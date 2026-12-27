@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2024/2a52c200-6abc-4ec1-ab00-2ac963f45bb6/ACTA%20PLE%20EXTRAORDINARIA%2023092024.pdf"
-data: "2024"
+data: "2024-09-23"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2024/2a52c200-6abc-4ec1-ab00-2ac963f45bb6/ACTA%20PLE%20EXTRAORDINARIA%2023092024.pdf"
 pagines: 15
 paraules: 5961

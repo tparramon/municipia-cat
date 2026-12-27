@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806360009/2020/0bd16aac-6f02-47d1-b934-27757b41fc66/ACTA%204%20PLE%2017092020%20SIGNAT.pdf"
-data: "2020"
+data: "2020-09-17"
 pdf: "https://media.seu-e.cat/acteca/806360009/2020/0bd16aac-6f02-47d1-b934-27757b41fc66/ACTA%204%20PLE%2017092020%20SIGNAT.pdf"
 pagines: 14
 paraules: 6430

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2017/5200fdb1-36d6-439a-85f1-f6b22fc96acf/2%20-ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2004-05-2017.pdf"
-data: "2017"
+data: "2017-05-04"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2017/5200fdb1-36d6-439a-85f1-f6b22fc96acf/2%20-ACTA%20DEL%20PLE%20EXTRAORDINARI%20DEL%2004-05-2017.pdf"
 pagines: 10
 paraules: 2773

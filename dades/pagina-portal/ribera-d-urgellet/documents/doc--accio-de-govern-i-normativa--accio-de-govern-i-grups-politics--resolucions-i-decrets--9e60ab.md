@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 81/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+81+EDISTRIBUCION+13052024.pdf/4d52f3dc-7c7f-41dc-91bc-f26288b08e05"
-data: "2024"
+data: "2024-05-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+81+EDISTRIBUCION+13052024.pdf/4d52f3dc-7c7f-41dc-91bc-f26288b08e05"
 pagines: 5
 paraules: 1501

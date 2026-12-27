@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2015/1e1d5f6a-779e-4e5d-b48c-b71c9055bff7/5-%20darrera%20acta%20ajuntament%2010-06-2015.pdf"
-data: "2015"
+data: "2015-06-10"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2015/1e1d5f6a-779e-4e5d-b48c-b71c9055bff7/5-%20darrera%20acta%20ajuntament%2010-06-2015.pdf"
 pagines: 1
 paraules: 277

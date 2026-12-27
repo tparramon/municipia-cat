@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 159/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+159+LLISTA+PROVISIONAL+ADMESOS+I+EXCLOSOS+21102024.pdf/e57950e6-a9c4-4578-8de1-d7cae4ddd039"
-data: "2024"
+data: "2024-10-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+159+LLISTA+PROVISIONAL+ADMESOS+I+EXCLOSOS+21102024.pdf/e57950e6-a9c4-4578-8de1-d7cae4ddd039"
 pagines: 3
 paraules: 672

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 28 de gener de 2014"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2014/2014-01-28_0.pdf"
-data: "2014"
+data: "2014-01-28"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2014/2014-01-28_0.pdf"
 pagines: 5
 paraules: 2140

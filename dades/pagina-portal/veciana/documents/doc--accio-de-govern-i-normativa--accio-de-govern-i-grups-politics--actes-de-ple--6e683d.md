@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08297"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829750006/2012/df361e51-1ce7-4e2a-9f61-98be9384fdc2/acta%20ple%20extraordinari%2012-9-2012.pdf"
-data: "2012"
+data: "2012-09-12"
 pdf: "https://media.seu-e.cat/acteca/829750006/2012/df361e51-1ce7-4e2a-9f61-98be9384fdc2/acta%20ple%20extraordinari%2012-9-2012.pdf"
 pagines: 4
 paraules: 2394

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17150"
 titol: "Llibre Ordenances fiscals 2025"
 url: "https://seu-e.cat/documents/28820/6311968/Llibre+Ordenances+fiscals+2025+12032026/bc89e068-f50e-4a70-b4c7-5aaeaa855c94"
-data: "2025"
+data: "2026-03-12"
 pdf: "https://seu-e.cat/documents/28820/6311968/Llibre+Ordenances+fiscals+2025+12032026/bc89e068-f50e-4a70-b4c7-5aaeaa855c94"
 pagines: 154
 paraules: 55882

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "Acte del ple del 19 de desembre de 2017"
 url: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2017/2017-12-19_acta.pdf"
-data: "2017"
+data: "2017-12-19"
 pdf: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2017/2017-12-19_acta.pdf"
 pagines: 5
 paraules: 1578

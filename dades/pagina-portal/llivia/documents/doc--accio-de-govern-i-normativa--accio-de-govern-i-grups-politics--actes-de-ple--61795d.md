@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2016/6ded6c0b-b8a7-4315-9c98-6f64c44140b3/Esborrany%20acta%20sessi%f3%20ordin%e0ria%20ple%202-2016,%201-6-2016.pdf"
-data: "2016"
+data: "2016-06-01"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2016/6ded6c0b-b8a7-4315-9c98-6f64c44140b3/Esborrany%20acta%20sessi%f3%20ordin%e0ria%20ple%202-2016,%201-6-2016.pdf"
 pagines: 12
 paraules: 4044

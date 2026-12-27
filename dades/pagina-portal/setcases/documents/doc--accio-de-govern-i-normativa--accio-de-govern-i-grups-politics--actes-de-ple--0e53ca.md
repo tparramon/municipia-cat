@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2011/bc18071d-bb1a-404b-b0e3-30f8a1363144/ACTA%202%2010022011.pdf"
-data: "2011"
+data: "2011-02-10"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2011/bc18071d-bb1a-404b-b0e3-30f8a1363144/ACTA%202%2010022011.pdf"
 pagines: 5
 paraules: 1440

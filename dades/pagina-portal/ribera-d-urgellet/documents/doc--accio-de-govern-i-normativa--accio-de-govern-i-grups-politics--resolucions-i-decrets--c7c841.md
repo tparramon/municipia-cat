@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 12/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+12+CONFORMITAT+INFORME+SINISTRE+25012021.pdf/7a89da79-a7f7-40cc-a513-38063cf2128e"
-data: "2021"
+data: "2021-01-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+12+CONFORMITAT+INFORME+SINISTRE+25012021.pdf/7a89da79-a7f7-40cc-a513-38063cf2128e"
 pagines: 1
 paraules: 141

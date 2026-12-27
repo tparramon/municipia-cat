@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2018/6003b3e5-093b-4b3a-9d2d-bcc4509a2bdd/Acta%20ordin%e0ria%20Ple%20Muncipal%2020-9-2018.pdf"
-data: "2018"
+data: "2018-09-20"
 pdf: "https://media.seu-e.cat/acteca/822330008/2018/6003b3e5-093b-4b3a-9d2d-bcc4509a2bdd/Acta%20ordin%e0ria%20Ple%20Muncipal%2020-9-2018.pdf"
 pagines: 11
 paraules: 5147

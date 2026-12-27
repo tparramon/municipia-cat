@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 46/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+46+LLIC+OBRES+DANIEL+TUCA+31032026.pdf/2ec32427-022a-4eb7-8c9b-914326b3c3f8"
-data: "2026"
+data: "2026-03-31"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+46+LLIC+OBRES+DANIEL+TUCA+31032026.pdf/2ec32427-022a-4eb7-8c9b-914326b3c3f8"
 pagines: 6
 paraules: 1455

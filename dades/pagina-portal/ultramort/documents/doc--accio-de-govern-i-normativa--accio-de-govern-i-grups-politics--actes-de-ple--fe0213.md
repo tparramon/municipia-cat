@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17203"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720390004/2012/5ae0819f-6ca2-4ad3-81d1-c077cdf266e7/9-2012%20ACTA%20PLE%20ORDINARI%20%206%20DE%20SETEMBRE%20DE%202012.doc"
-data: "2012"
+data: "2012-09-07"
 pdf: "https://media.seu-e.cat/acteca/1720390004/2012/5ae0819f-6ca2-4ad3-81d1-c077cdf266e7/9-2012%20ACTA%20PLE%20ORDINARI%20%206%20DE%20SETEMBRE%20DE%202012.doc"
 pagines: 1
 paraules: 1149

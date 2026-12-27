@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704120002/2014/953b3e32-f8d7-417b-9df9-cc0b7477e2de/08.%20PLE%20EXTRAORDINARI%2022-09-14.PDF"
-data: "2022-09-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/1704120002/2014/953b3e32-f8d7-417b-9df9-cc0b7477e2de/08.%20PLE%20EXTRAORDINARI%2022-09-14.PDF"
 pagines: 3
 paraules: 1390

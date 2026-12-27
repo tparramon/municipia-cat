@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2014/8fd43813-1314-462b-b97a-691a6967c236/01.05.-%20Acta%20Ple%20Extraordinari%2001-04-2014.pdf"
-data: "2014"
+data: "2014-04-01"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2014/8fd43813-1314-462b-b97a-691a6967c236/01.05.-%20Acta%20Ple%20Extraordinari%2001-04-2014.pdf"
 pagines: 8
 paraules: 4166

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 95/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+95+CONTRAC+CATIA+FERREIRA+03062024.pdf/c2a80493-0a8b-4421-94e7-e496661965d0"
-data: "2024"
+data: "2024-06-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+95+CONTRAC+CATIA+FERREIRA+03062024.pdf/c2a80493-0a8b-4421-94e7-e496661965d0"
 pagines: 2
 paraules: 621

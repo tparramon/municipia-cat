@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2019/b2f898b9-6a84-4829-b337-dcd05737f73e/7.-19%20ACTA%20SESSI%d3%20PLE%20DE%2018-07-2019.pdf"
-data: "2019"
+data: "2019-07-18"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2019/b2f898b9-6a84-4829-b337-dcd05737f73e/7.-19%20ACTA%20SESSI%d3%20PLE%20DE%2018-07-2019.pdf"
 pagines: 13
 paraules: 4874

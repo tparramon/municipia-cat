@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2020/726698af-d08f-43f8-9fb5-f3304f15e84e/ACTA%20PL-202002%2029-06-2020%20ORDIN%c0RIA.pdf"
-data: "2020"
+data: "2020-06-29"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2020/726698af-d08f-43f8-9fb5-f3304f15e84e/ACTA%20PL-202002%2029-06-2020%20ORDIN%c0RIA.pdf"
 pagines: 31
 paraules: 15474

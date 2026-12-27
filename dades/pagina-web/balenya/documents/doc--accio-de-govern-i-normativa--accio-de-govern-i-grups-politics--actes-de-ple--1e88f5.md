@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08017"
 titol: "Acta de la sessió del Ple de l'Ajuntament del dia 27 d'octubre de 2025"
 url: "https://www.balenya.cat/media/repository/noticies/2024/PLE2025000007_27102025.pdf"
-data: "2025"
+data: "2025-10-27"
 pdf: "https://www.balenya.cat/media/repository/noticies/2024/PLE2025000007_27102025.pdf"
 pagines: 17
 paraules: 5825

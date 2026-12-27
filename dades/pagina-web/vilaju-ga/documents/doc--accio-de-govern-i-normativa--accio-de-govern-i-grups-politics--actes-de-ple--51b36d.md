@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Convotactòria Ple Extraordinari (9 de juliol de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/7-decret-convocatoria-pe-09-07-2019-1153829.pdf"
-data: "2019"
+data: "2019-07-09"
 pdf: "https://docs.hoobaweb.com/2063/7-decret-convocatoria-pe-09-07-2019-1153829.pdf"
 pagines: 2
 paraules: 106

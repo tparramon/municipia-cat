@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2012/3c23c6bb-d74f-4375-b494-1535f3696ae8/ACTA%20DEL%20PLE%20DE%2013-02-2012.doc"
-data: "2012"
+data: "2012-02-13"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2012/3c23c6bb-d74f-4375-b494-1535f3696ae8/ACTA%20DEL%20PLE%20DE%2013-02-2012.doc"
 pagines: 1
 paraules: 3886

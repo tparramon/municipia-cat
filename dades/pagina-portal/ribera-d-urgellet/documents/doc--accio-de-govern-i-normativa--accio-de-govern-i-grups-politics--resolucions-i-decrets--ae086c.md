@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 116/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+116+LLIC+OBRES+JOAN+GUILLO+20092021.pdf/5a7bb226-f241-4cea-9ea5-067cf3ef3c65"
-data: "2021"
+data: "2021-09-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+116+LLIC+OBRES+JOAN+GUILLO+20092021.pdf/5a7bb226-f241-4cea-9ea5-067cf3ef3c65"
 pagines: 2
 paraules: 578

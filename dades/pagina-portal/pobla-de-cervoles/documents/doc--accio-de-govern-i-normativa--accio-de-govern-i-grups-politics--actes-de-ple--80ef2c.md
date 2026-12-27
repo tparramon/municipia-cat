@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25169"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516920002/2021/bfc9cb18-7649-4b44-ae08-e2f39704d2b2/ACTA%20PLE%2029102021.pdf"
-data: "2021"
+data: "2021-10-29"
 pdf: "https://media.seu-e.cat/acteca/2516920002/2021/bfc9cb18-7649-4b44-ae08-e2f39704d2b2/ACTA%20PLE%2029102021.pdf"
 pagines: 6
 paraules: 1410

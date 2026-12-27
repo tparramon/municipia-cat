@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 11/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+11+CONNEXIONS+FS+NEW+DEVELOPMENTS+10022022.pdf/c635f25f-5e09-47d9-b5c9-bf87fb5cf871"
-data: "2022"
+data: "2022-02-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+11+CONNEXIONS+FS+NEW+DEVELOPMENTS+10022022.pdf/c635f25f-5e09-47d9-b5c9-bf87fb5cf871"
 pagines: 1
 paraules: 270

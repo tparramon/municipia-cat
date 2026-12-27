@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2019/54a8ebf6-5d59-4942-890f-fad8cf88a049/PLE%20EXTRA.%2025-06-19%20Cartipas.pdf"
-data: "2025-06-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2019/54a8ebf6-5d59-4942-890f-fad8cf88a049/PLE%20EXTRA.%2025-06-19%20Cartipas.pdf"
 pagines: 2
 paraules: 850

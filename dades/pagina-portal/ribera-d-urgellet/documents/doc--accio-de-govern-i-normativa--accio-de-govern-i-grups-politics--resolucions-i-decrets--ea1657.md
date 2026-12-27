@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 4/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+4+LLIC+OBRES+ANTONIO+CERQUEIRA+12012026.pdf/6c01aa3e-b608-4f84-af91-b5f0308380c6"
-data: "2026"
+data: "2026-01-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+4+LLIC+OBRES+ANTONIO+CERQUEIRA+12012026.pdf/6c01aa3e-b608-4f84-af91-b5f0308380c6"
 pagines: 8
 paraules: 1964

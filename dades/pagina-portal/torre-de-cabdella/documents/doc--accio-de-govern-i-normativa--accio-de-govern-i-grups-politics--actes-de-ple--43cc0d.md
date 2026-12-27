@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2012/0caa1e72-d6a6-4f9d-9b02-089f20433d34/CERTIFICAT%20acta%2029-10-2012.pdf"
-data: "2012"
+data: "2012-10-29"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2012/0caa1e72-d6a6-4f9d-9b02-089f20433d34/CERTIFICAT%20acta%2029-10-2012.pdf"
 pagines: 23
 paraules: 8813

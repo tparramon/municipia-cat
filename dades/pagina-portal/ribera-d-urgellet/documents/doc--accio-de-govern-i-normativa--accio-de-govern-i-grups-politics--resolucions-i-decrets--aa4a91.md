@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 112/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+112+ADJUDICACI%C3%93+CAL+TONI+SANTACREU+03092021.pdf/407f5924-ab82-494d-9011-ee02f312bc6d"
-data: "2021"
+data: "2021-09-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+112+ADJUDICACI%C3%93+CAL+TONI+SANTACREU+03092021.pdf/407f5924-ab82-494d-9011-ee02f312bc6d"
 pagines: 1
 paraules: 347

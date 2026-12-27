@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2018/156cab3f-cd5b-451d-8b49-08ceceb00ab1/ACTA%20PLE%20DE%2028092018.pdf"
-data: "2018"
+data: "2018-09-28"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2018/156cab3f-cd5b-451d-8b49-08ceceb00ab1/ACTA%20PLE%20DE%2028092018.pdf"
 pagines: 17
 paraules: 1041

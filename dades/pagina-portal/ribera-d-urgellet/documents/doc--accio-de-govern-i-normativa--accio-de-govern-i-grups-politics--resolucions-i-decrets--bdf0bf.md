@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 41/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+41+LLIC+OBRES+PEUSA+24032021.pdf/c573bc25-292f-41fc-8cff-8f603810377f"
-data: "2021"
+data: "2021-03-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+41+LLIC+OBRES+PEUSA+24032021.pdf/c573bc25-292f-41fc-8cff-8f603810377f"
 pagines: 2
 paraules: 565

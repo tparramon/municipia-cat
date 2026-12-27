@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-19: 30 d'octubre de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-10-30.pdf/af5d680b-1c87-4c4d-ae62-60b4e91f233d"
-data: "2026"
+data: "2026-10-30"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-10-30.pdf/af5d680b-1c87-4c4d-ae62-60b4e91f233d"
 pagines: 1
 paraules: 278

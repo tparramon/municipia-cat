@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43029"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302900000/2020/ff2bbda2-a36a-4bec-b456-0aff93665715/ACTA%20PLE%202020-6%20Sessi%f3%20Extraordin%e0ria%2002-10-2020.pdf"
-data: "2020"
+data: "2020-10-02"
 pdf: "https://media.seu-e.cat/acteca/4302900000/2020/ff2bbda2-a36a-4bec-b456-0aff93665715/ACTA%20PLE%202020-6%20Sessi%f3%20Extraordin%e0ria%2002-10-2020.pdf"
 pagines: 3
 paraules: 999

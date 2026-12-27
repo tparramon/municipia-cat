@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 118/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+118+LLIC+OBRES+MANUEL+PINO+12092022.pdf/8c4b57d3-b965-4d0a-9910-adfd80c4dae7"
-data: "2022"
+data: "2022-09-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+118+LLIC+OBRES+MANUEL+PINO+12092022.pdf/8c4b57d3-b965-4d0a-9910-adfd80c4dae7"
 pagines: 2
 paraules: 564

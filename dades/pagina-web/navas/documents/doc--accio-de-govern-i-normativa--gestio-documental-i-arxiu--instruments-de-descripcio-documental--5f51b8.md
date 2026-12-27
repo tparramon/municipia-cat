@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-de
 municipi: "08141"
 titol: "TANCAMENT DE L’ÀREA D’EMERGÈNCIA"
 url: "https://www.navas.cat/wp-content/uploads/2021/06/Declaració-responsable-excel_v7_28-06-2021.pdf"
-data: "2021"
+data: "2021-06-28"
 pdf: "https://www.navas.cat/wp-content/uploads/2021/06/Declaració-responsable-excel_v7_28-06-2021.pdf"
 pagines: 1
 paraules: 598

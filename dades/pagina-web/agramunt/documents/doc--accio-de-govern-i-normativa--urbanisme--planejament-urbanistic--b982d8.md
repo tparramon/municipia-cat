@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25003"
 titol: "11.Certificat acord_aprovacio_provisional_30.10.2025"
 url: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/pla-de-millora-urbana-per-regular-la-composicio-volumetrica-del-pati-interior-dilla-carretera-tarrega-9-exp-1291-2025/11-certificat-acord_aprovacio_provisional_30-10-2025.pdf/view"
-data: "2025"
+data: "2025-10-30"
 pdf: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/pla-de-millora-urbana-per-regular-la-composicio-volumetrica-del-pati-interior-dilla-carretera-tarrega-9-exp-1291-2025/11-certificat-acord_aprovacio_provisional_30-10-2025.pdf/view"
 pagines: 6
 paraules: 678

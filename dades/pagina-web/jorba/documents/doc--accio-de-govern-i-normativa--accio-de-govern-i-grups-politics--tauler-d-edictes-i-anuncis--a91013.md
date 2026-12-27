@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Decret d'aprovació de les bases i la convocatòria"
 url: "https://www.jorba.cat/media/repository/anuncis/2024/DEC_117_2024_APROV_BASES_CONVOC_SELEC_PLANS_OCUPACIO_2024_04062024.pdf"
-data: "2024"
+data: "2024-06-04"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2024/DEC_117_2024_APROV_BASES_CONVOC_SELEC_PLANS_OCUPACIO_2024_04062024.pdf"
 pagines: 6
 paraules: 2723

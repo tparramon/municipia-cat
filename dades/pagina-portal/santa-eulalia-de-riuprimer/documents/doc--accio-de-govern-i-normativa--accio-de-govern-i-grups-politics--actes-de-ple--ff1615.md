@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824760009/2025/9611657b-9766-41ca-a4cc-34e17fba9f0e/Acta%20ple%20extraordinari%2024-02-2025.pdf"
-data: "2025"
+data: "2025-02-24"
 pdf: "https://media.seu-e.cat/acteca/824760009/2025/9611657b-9766-41ca-a4cc-34e17fba9f0e/Acta%20ple%20extraordinari%2024-02-2025.pdf"
 pagines: 13
 paraules: 6768

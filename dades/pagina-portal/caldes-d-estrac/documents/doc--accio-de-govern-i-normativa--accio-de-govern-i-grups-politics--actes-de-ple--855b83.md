@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08032"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803270005/2014/dd096b33-2fd4-4259-b5c6-08c681a9d42f/ACTA%20JGL%2029-01-2014.pdf"
-data: "2014"
+data: "2014-01-29"
 pdf: "https://media.seu-e.cat/acteca/803270005/2014/dd096b33-2fd4-4259-b5c6-08c681a9d42f/ACTA%20JGL%2029-01-2014.pdf"
 pagines: 30
 paraules: 13802

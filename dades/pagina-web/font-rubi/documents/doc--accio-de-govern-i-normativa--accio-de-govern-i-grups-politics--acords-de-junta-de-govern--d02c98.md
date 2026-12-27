@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 30 de març de 2021"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/6_ACTA_JGL_30-03-2021.pdf"
-data: "2021"
+data: "2021-03-30"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/6_ACTA_JGL_30-03-2021.pdf"
 pagines: 20
 paraules: 10561

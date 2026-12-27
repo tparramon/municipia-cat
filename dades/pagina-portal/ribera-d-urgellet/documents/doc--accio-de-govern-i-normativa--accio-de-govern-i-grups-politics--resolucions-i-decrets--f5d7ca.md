@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 45/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+45+DELEGA+TINENT+ALCALDE+26032026.pdf/40790f8c-bd15-46c1-bd8d-307b3fef2088"
-data: "2026"
+data: "2026-03-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+45+DELEGA+TINENT+ALCALDE+26032026.pdf/40790f8c-bd15-46c1-bd8d-307b3fef2088"
 pagines: 1
 paraules: 237

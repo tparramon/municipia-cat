@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2020/65dfe383-0a32-468b-9411-41ee75aafa90/ACTA%20PLE%2010-06-2020.pdf"
-data: "2020"
+data: "2020-06-10"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2020/65dfe383-0a32-468b-9411-41ee75aafa90/ACTA%20PLE%2010-06-2020.pdf"
 pagines: 10
 paraules: 4889

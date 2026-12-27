@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Ordinari del 15 d'octubre del 2020"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE__ORDINARI_15-10-2020.pdf"
-data: "2020"
+data: "2020-10-15"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE__ORDINARI_15-10-2020.pdf"
 pagines: 9
 paraules: 3207

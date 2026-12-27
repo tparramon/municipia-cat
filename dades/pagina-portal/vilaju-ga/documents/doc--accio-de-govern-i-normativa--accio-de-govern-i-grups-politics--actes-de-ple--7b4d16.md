@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2017/1084c310-b528-4549-88e8-1ddc42e86ad6/ACTA%20PLE%20EXT.%204-05-2017.pdf"
-data: "2017"
+data: "2017-05-04"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2017/1084c310-b528-4549-88e8-1ddc42e86ad6/ACTA%20PLE%20EXT.%204-05-2017.pdf"
 pagines: 7
 paraules: 2639

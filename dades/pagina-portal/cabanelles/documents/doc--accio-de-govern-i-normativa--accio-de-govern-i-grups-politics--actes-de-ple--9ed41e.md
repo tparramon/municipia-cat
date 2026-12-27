@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2019/862857c9-33c6-4964-b437-85a8c7732355/ACTA_PLE%205.2019%20290420169%20ORDINARI%2008052019.pdf"
-data: "2019"
+data: "2019-05-08"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2019/862857c9-33c6-4964-b437-85a8c7732355/ACTA_PLE%205.2019%20290420169%20ORDINARI%2008052019.pdf"
 pagines: 4
 paraules: 276

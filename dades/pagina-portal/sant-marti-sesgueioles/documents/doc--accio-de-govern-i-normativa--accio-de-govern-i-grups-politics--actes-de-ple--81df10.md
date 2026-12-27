@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2011/a6da8e78-b4d7-4587-9f70-d04f0b9a8685/Esborrany%20acta%20ple%20extra.%2020-06-2011.doc"
-data: "2011"
+data: "2011-06-20"
 pdf: "https://media.seu-e.cat/acteca/822860009/2011/a6da8e78-b4d7-4587-9f70-d04f0b9a8685/Esborrany%20acta%20ple%20extra.%2020-06-2011.doc"
 pagines: 1
 paraules: 3946

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 101/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+101+LLIC+OBRES+XOC+01092026.pdf/a5da5442-357a-465b-affa-fc5ce0925d81"
-data: "2026"
+data: "2026-09-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+101+LLIC+OBRES+XOC+01092026.pdf/a5da5442-357a-465b-affa-fc5ce0925d81"
 pagines: 6
 paraules: 1847

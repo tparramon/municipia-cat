@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2025/909f729c-0aba-43f0-806a-8e3b52809ee7/ACTA%20DEL%20PLE%202025-0003%20[ACTA%20PLE%20EXTRAORDINARI%2016-10-2025].pdf"
-data: "2025"
+data: "2025-10-16"
 pdf: "https://media.seu-e.cat/acteca/809960009/2025/909f729c-0aba-43f0-806a-8e3b52809ee7/ACTA%20DEL%20PLE%202025-0003%20[ACTA%20PLE%20EXTRAORDINARI%2016-10-2025].pdf"
 pagines: 4
 paraules: 1717

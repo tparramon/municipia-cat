@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316710007/2016/634568da-234e-42a9-bb10-dd532f93823d/1.%20ACTA%20PLE%2011-02-2016.pdf"
-data: "2016"
+data: "2016-02-11"
 pdf: "https://media.seu-e.cat/acteca/4316710007/2016/634568da-234e-42a9-bb10-dd532f93823d/1.%20ACTA%20PLE%2011-02-2016.pdf"
 pagines: 9
 paraules: 3697

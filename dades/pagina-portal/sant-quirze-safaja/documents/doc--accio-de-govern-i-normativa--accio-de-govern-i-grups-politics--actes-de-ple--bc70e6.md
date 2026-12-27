@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2016/3ca4710a-4e8c-4838-a673-7d98dd37b4a1/ACTA%20PLE%20EXTRA%2005122016.pdf"
-data: "2016"
+data: "2016-12-05"
 pdf: "https://media.seu-e.cat/acteca/823970005/2016/3ca4710a-4e8c-4838-a673-7d98dd37b4a1/ACTA%20PLE%20EXTRA%2005122016.pdf"
 pagines: 6
 paraules: 290

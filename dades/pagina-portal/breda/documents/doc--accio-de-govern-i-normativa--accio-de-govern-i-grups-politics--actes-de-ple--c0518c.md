@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702740003/2021/20a8bdd8-26f1-4a16-8b54-6381eec09f64/ACTA_PLE2021000008_08112021.pdf"
-data: "2021"
+data: "2021-11-08"
 pdf: "https://media.seu-e.cat/acteca/1702740003/2021/20a8bdd8-26f1-4a16-8b54-6381eec09f64/ACTA_PLE2021000008_08112021.pdf"
 pagines: 12
 paraules: 8070

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 100/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+100+APROV+INICIAL+PROJECTE+12062024.pdf/eb3a0c73-3584-4204-b0e8-a2dfcb34265f"
-data: "2024"
+data: "2024-06-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+100+APROV+INICIAL+PROJECTE+12062024.pdf/eb3a0c73-3584-4204-b0e8-a2dfcb34265f"
 pagines: 2
 paraules: 303

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2015/a64440ff-2cdf-405a-8afc-7de6bc07d863/ACTA%20PLE%20ORGANITZACIO%2001-7-2015%20ratificada.pdf"
-data: "2015"
+data: "2015-07-01"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2015/a64440ff-2cdf-405a-8afc-7de6bc07d863/ACTA%20PLE%20ORGANITZACIO%2001-7-2015%20ratificada.pdf"
 pagines: 25
 paraules: 8971

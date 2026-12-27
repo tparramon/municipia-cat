@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08152"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/815210007/2023/d6d4c533-f955-4ee0-a519-6f0eaa802d21/ACTA%2025092023%20PLE%20EXTRAORDINARI%20AJ_ORPI.pdf"
-data: "2023"
+data: "2023-09-25"
 pdf: "https://media.seu-e.cat/acteca/815210007/2023/d6d4c533-f955-4ee0-a519-6f0eaa802d21/ACTA%2025092023%20PLE%20EXTRAORDINARI%20AJ_ORPI.pdf"
 pagines: 4
 paraules: 1193

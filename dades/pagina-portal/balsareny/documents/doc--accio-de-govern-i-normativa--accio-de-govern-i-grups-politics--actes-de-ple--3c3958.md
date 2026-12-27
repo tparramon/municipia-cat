@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2022/cbfe2eb9-04c2-4d65-9546-cea957ce4fcb/11.%20Acta%2026-5-2022%20anonimitzada.pdf"
-data: "2022"
+data: "2022-05-26"
 pdf: "https://media.seu-e.cat/acteca/801800000/2022/cbfe2eb9-04c2-4d65-9546-cea957ce4fcb/11.%20Acta%2026-5-2022%20anonimitzada.pdf"
 pagines: 49
 paraules: 19402

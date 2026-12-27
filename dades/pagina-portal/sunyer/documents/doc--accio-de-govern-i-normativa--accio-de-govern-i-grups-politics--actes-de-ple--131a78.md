@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2026/e8b6c82f-60d8-497a-bbac-330cdaee44c2/ACTA%20Ple%20extraordinari%2028-09-2026.pdf"
-data: "2026"
+data: "2026-09-28"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2026/e8b6c82f-60d8-497a-bbac-330cdaee44c2/ACTA%20Ple%20extraordinari%2028-09-2026.pdf"
 pagines: 10
 paraules: 3065

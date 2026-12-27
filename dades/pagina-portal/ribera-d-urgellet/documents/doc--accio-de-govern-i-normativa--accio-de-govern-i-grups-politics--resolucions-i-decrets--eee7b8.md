@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 9/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+9+LLIC+OBRES+RED+ELECTRICA+22012026.pdf/e9af6344-c11c-4a8a-b80f-43d66c0e45ba"
-data: "2026"
+data: "2026-01-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+9+LLIC+OBRES+RED+ELECTRICA+22012026.pdf/e9af6344-c11c-4a8a-b80f-43d66c0e45ba"
 pagines: 9
 paraules: 3573

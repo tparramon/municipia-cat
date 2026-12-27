@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2019/7b7802e2-12de-4d6f-958e-16bdc489848e/ACTA%20PLE%20ORDINARI%2011032019.pdf"
-data: "2019"
+data: "2019-03-11"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2019/7b7802e2-12de-4d6f-958e-16bdc489848e/ACTA%20PLE%20ORDINARI%2011032019.pdf"
 pagines: 41
 paraules: 14669

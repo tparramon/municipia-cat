@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 146/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+146+LLIC+OBRES+JOAN+GUILLO+30092024.pdf/7af839f0-c4b1-4fa6-bcb6-bb08952a7c52"
-data: "2024"
+data: "2024-09-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+146+LLIC+OBRES+JOAN+GUILLO+30092024.pdf/7af839f0-c4b1-4fa6-bcb6-bb08952a7c52"
 pagines: 6
 paraules: 1422

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08303"
 titol: "Estat d'execució 4r.trimestre 2019"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/documents_oficials/estat_execucio/2019/llistats_execucio_pressupost_27012020.pdf"
-data: "2019"
+data: "2020-01-27"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/documents_oficials/estat_execucio/2019/llistats_execucio_pressupost_27012020.pdf"
 pagines: 10
 paraules: 5048

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2010/84615d67-728d-49b3-85ce-a136a328b60b/ACTA%20PLE%20ORDINARI%206%20DE%2030-09-2010%20AJUNTAMENT%20DE%20TONA.doc"
-data: "2010"
+data: "2010-09-30"
 pdf: "https://media.seu-e.cat/acteca/828300000/2010/84615d67-728d-49b3-85ce-a136a328b60b/ACTA%20PLE%20ORDINARI%206%20DE%2030-09-2010%20AJUNTAMENT%20DE%20TONA.doc"
 pagines: 1
 paraules: 16463

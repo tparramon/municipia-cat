@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2019/356d0924-30b1-43d1-b68f-a3385eaae302/Acta%2002-2019%20PO27-03-2019.pdf"
-data: "2019"
+data: "2019-03-27"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2019/356d0924-30b1-43d1-b68f-a3385eaae302/Acta%2002-2019%20PO27-03-2019.pdf"
 pagines: 15
 paraules: 4858

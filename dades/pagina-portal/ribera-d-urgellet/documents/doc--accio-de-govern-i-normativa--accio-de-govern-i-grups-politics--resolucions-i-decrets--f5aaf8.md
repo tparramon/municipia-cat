@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 153/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+153+EDISTRIBUCION+05122022.pdf/ea77dd7a-d423-4906-b861-796b97f6154a"
-data: "2022"
+data: "2022-12-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+153+EDISTRIBUCION+05122022.pdf/ea77dd7a-d423-4906-b861-796b97f6154a"
 pagines: 2
 paraules: 599

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2021/b3a7d436-fb3f-445e-8a5d-b7a2ecc4bb71/05%20ACTA%20PLE%2012-04-2021%20ORDINARI.pdf"
-data: "2021"
+data: "2021-04-12"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2021/b3a7d436-fb3f-445e-8a5d-b7a2ecc4bb71/05%20ACTA%20PLE%2012-04-2021%20ORDINARI.pdf"
 pagines: 47
 paraules: 27101

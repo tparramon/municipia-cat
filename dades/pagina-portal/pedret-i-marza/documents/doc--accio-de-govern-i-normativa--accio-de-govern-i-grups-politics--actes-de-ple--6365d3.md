@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17129"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712920002/2023/631cce38-e21e-4e7c-88ca-6a727c24721a/acta%20sessi%f3%20extraordin%e0ria%2003052023.pdf"
-data: "2023"
+data: "2023-05-03"
 pdf: "https://media.seu-e.cat/acteca/1712920002/2023/631cce38-e21e-4e7c-88ca-6a727c24721a/acta%20sessi%f3%20extraordin%e0ria%2003052023.pdf"
 pagines: 4
 paraules: 1287

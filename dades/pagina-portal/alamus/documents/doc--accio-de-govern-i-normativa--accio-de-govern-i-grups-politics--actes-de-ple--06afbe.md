@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500450006/2012/18d5120d-bb40-4bd4-8edb-dda479ff2b84/acta%2010-05-12.doc"
-data: "2010-05-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/2500450006/2012/18d5120d-bb40-4bd4-8edb-dda479ff2b84/acta%2010-05-12.doc"
 pagines: 1
 paraules: 4118

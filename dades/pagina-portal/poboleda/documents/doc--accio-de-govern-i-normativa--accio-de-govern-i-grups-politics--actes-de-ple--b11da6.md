@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2026/bda9d199-7b82-4418-9443-c9c3bea40324/Acta%2014042026%20ordinari.pdf"
-data: "2026"
+data: "2026-04-14"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2026/bda9d199-7b82-4418-9443-c9c3bea40324/Acta%2014042026%20ordinari.pdf"
 pagines: 81
 paraules: 23804

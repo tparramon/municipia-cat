@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2012/9b28b645-79c5-41bc-94f0-3c6e22f8fdf1/05.%20Acta%20Ple%20Ordinari%2016-05-12.pdf"
-data: "2016-05-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2012/9b28b645-79c5-41bc-94f0-3c6e22f8fdf1/05.%20Acta%20Ple%20Ordinari%2016-05-12.pdf"
 pagines: 11
 paraules: 5009

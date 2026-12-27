@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2018/aa5ec2dc-235a-4d15-bf15-4da044a1a3ed/ACTA%20PLE%20ORD%20ABRIL%2024042018.pdf"
-data: "2018"
+data: "2018-04-24"
 pdf: "https://media.seu-e.cat/acteca/827500000/2018/aa5ec2dc-235a-4d15-bf15-4da044a1a3ed/ACTA%20PLE%20ORD%20ABRIL%2024042018.pdf"
 pagines: 19
 paraules: 1148

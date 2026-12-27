@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2013/d4ee5836-5b13-443d-9b29-85d4d2c1035a/8-2013%20ACTA%20correcte%20PLE%20EXTRA%2008-11-13.pdf"
-data: "2008-11-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2013/d4ee5836-5b13-443d-9b29-85d4d2c1035a/8-2013%20ACTA%20correcte%20PLE%20EXTRA%2008-11-13.pdf"
 pagines: 16
 paraules: 4465

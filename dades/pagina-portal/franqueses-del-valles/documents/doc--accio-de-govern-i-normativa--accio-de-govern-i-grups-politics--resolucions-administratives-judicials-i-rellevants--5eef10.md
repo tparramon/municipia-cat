@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08086"
 titol: "Enllaç"
 url: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/03._Sentencia_497_2019_-_14-06-2019.pdf"
-data: "2019"
+data: "2019-06-14"
 pdf: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/03._Sentencia_497_2019_-_14-06-2019.pdf"
 pagines: 5
 paraules: 1786

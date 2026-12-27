@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 98/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+98+CONTRACTACIO+MONITORA+07062024.pdf/14a9713c-4f6c-44e8-8440-5233597c80d3"
-data: "2024"
+data: "2024-06-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+98+CONTRACTACIO+MONITORA+07062024.pdf/14a9713c-4f6c-44e8-8440-5233597c80d3"
 pagines: 3
 paraules: 767

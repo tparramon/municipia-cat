@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08267"
 titol: "Estatuts"
 url: "https://www.sentmenat.cat/media/repository/Repositori_hemeroteca/2015-ordenances-i-reglaments/0002-estatuts/Reglament_Consell_Escolar_BOPB_19-10-2023_aprovacio_definitiva.pdf"
-data: "2015"
+data: "2023-10-19"
 pdf: "https://www.sentmenat.cat/media/repository/Repositori_hemeroteca/2015-ordenances-i-reglaments/0002-estatuts/Reglament_Consell_Escolar_BOPB_19-10-2023_aprovacio_definitiva.pdf"
 pagines: 9
 paraules: 3334

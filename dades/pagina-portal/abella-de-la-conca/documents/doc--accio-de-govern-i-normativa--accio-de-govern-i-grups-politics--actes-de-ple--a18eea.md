@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500190004/2017/59dd2540-aa0f-47e1-8311-dad1631a23b4/acta%2020-1-2017..2.pdf"
-data: "2017"
+data: "2017-01-20"
 pdf: "https://media.seu-e.cat/acteca/2500190004/2017/59dd2540-aa0f-47e1-8311-dad1631a23b4/acta%2020-1-2017..2.pdf"
 pagines: 2
 paraules: 468

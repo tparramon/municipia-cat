@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2021/721816f1-5793-45b3-9f92-07c9b12a395d/ACTA%20PLE%20ORDINARI%20%2027012021.pdf"
-data: "2021"
+data: "2021-01-27"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2021/721816f1-5793-45b3-9f92-07c9b12a395d/ACTA%20PLE%20ORDINARI%20%2027012021.pdf"
 pagines: 5
 paraules: 1548

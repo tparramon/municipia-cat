@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 19 de gener de 2021 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2021/Acta/02.AC.19-01-2021.SO.pdf"
-data: "2021"
+data: "2021-01-19"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2021/Acta/02.AC.19-01-2021.SO.pdf"
 pagines: 23
 paraules: 10719

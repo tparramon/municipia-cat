@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17195"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719590004/2018/0d0631ea-51fb-44eb-a6a6-70963f241aca/ACTA%20JUNTA%20GOVERN%2008-05-2018.pdf"
-data: "2018"
+data: "2018-05-08"
 pdf: "https://media.seu-e.cat/acteca/1719590004/2018/0d0631ea-51fb-44eb-a6a6-70963f241aca/ACTA%20JUNTA%20GOVERN%2008-05-2018.pdf"
 pagines: 6
 paraules: 1953

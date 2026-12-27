@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2015/77027aac-555f-4bd2-8ae3-0da8f298d0fd/13%20ACTA_SESSI%d3%20ORD_24122015.doc"
-data: "2015"
+data: "2015-12-24"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2015/77027aac-555f-4bd2-8ae3-0da8f298d0fd/13%20ACTA_SESSI%d3%20ORD_24122015.doc"
 pagines: 1
 paraules: 1913

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 26/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+26+CANVI+ORIENTACIO+19032025.pdf/1310230a-ce32-4f8f-a57e-82ce5517792c"
-data: "2025"
+data: "2025-03-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+26+CANVI+ORIENTACIO+19032025.pdf/1310230a-ce32-4f8f-a57e-82ce5517792c"
 pagines: 2
 paraules: 548

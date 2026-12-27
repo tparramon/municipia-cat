@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2011/8e0e3093-4a2d-49b8-ad11-faec6a25a92a/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%20DEL%20PLE%2028-11-2011.doc"
-data: "2011"
+data: "2011-11-28"
 pdf: "https://media.seu-e.cat/acteca/822860009/2011/8e0e3093-4a2d-49b8-ad11-faec6a25a92a/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%20DEL%20PLE%2028-11-2011.doc"
 pagines: 1
 paraules: 1927

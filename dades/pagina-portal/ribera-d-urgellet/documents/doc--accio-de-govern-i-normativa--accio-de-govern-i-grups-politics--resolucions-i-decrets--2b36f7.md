@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 29/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+29+AUTORITZA+CLUB+CICLISTA+ARFA+24032025.pdf/17b1e32c-566b-4ab6-b6ec-ac5d9318969d"
-data: "2025"
+data: "2025-03-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+29+AUTORITZA+CLUB+CICLISTA+ARFA+24032025.pdf/17b1e32c-566b-4ab6-b6ec-ac5d9318969d"
 pagines: 2
 paraules: 398

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25048"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2504850006/2021/63673bc1-a14b-49fb-bece-a58f898339a6/ACTA%20PLE%2020-01-2021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/2504850006/2021/63673bc1-a14b-49fb-bece-a58f898339a6/ACTA%20PLE%2020-01-2021.pdf"
 pagines: 3
 paraules: 757

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2026/786c5027-ec1a-4ebc-857f-55f179248e7c/ACTA%205%20ORD%2025052026.pdf"
-data: "2026"
+data: "2026-05-25"
 pdf: "https://media.seu-e.cat/acteca/822860009/2026/786c5027-ec1a-4ebc-857f-55f179248e7c/ACTA%205%20ORD%2025052026.pdf"
 pagines: 20
 paraules: 7040

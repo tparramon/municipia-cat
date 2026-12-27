@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17194"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719460009/2025/08d62997-9312-4855-a968-9a36ed10a007/signatacta_ple_ext_urg_05022025.pdf"
-data: "2025"
+data: "2025-02-05"
 pdf: "https://media.seu-e.cat/acteca/1719460009/2025/08d62997-9312-4855-a968-9a36ed10a007/signatacta_ple_ext_urg_05022025.pdf"
 pagines: 3
 paraules: 748

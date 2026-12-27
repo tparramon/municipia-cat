@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717070005/2011/8adefac2-2ea8-496e-a655-da9f67d91315/15-acta%20ple%20extraordinari%2025-10-11.pdf"
-data: "2025-10-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/1717070005/2011/8adefac2-2ea8-496e-a655-da9f67d91315/15-acta%20ple%20extraordinari%2025-10-11.pdf"
 pagines: 3
 paraules: 271

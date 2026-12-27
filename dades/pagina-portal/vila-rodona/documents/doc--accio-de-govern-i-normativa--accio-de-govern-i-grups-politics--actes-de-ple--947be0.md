@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2021/d4c34233-b67f-4260-a4d1-daaeeedaefe1/ACTA%20PLE%20ORDINARI%2007-06-21.pdf"
-data: "2007-06-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2021/d4c34233-b67f-4260-a4d1-daaeeedaefe1/ACTA%20PLE%20ORDINARI%2007-06-21.pdf"
 pagines: 22
 paraules: 7978

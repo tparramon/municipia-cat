@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718640003/2026/ac752beb-e335-46eb-94a4-cc79ff0b2a8b/acta%20Ple%2009%2022092026.pdf"
-data: "2026"
+data: "2026-09-22"
 pdf: "https://media.seu-e.cat/acteca/1718640003/2026/ac752beb-e335-46eb-94a4-cc79ff0b2a8b/acta%20Ple%2009%2022092026.pdf"
 pagines: 16
 paraules: 5657

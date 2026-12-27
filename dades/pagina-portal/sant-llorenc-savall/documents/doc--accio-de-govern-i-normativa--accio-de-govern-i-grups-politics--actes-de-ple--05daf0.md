@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2022/737c0b54-ae1d-4180-8291-68395d853240/ACTA%20PLE%20MUNICIPAL%2028-4-2022.pdf"
-data: "2022"
+data: "2022-04-28"
 pdf: "https://media.seu-e.cat/acteca/822330008/2022/737c0b54-ae1d-4180-8291-68395d853240/ACTA%20PLE%20MUNICIPAL%2028-4-2022.pdf"
 pagines: 63
 paraules: 28925

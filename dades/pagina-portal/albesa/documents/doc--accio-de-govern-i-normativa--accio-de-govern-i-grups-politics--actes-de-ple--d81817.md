@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2022/02125ea6-196a-4994-9b23-2ddfc507186b/ACTA%203%20PLE%20ORDINARI%2027042022.pdf"
-data: "2022"
+data: "2022-04-27"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2022/02125ea6-196a-4994-9b23-2ddfc507186b/ACTA%203%20PLE%20ORDINARI%2027042022.pdf"
 pagines: 36
 paraules: 17509

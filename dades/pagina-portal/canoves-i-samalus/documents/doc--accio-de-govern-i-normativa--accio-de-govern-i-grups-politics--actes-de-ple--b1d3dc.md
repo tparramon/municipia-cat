@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2023/97440934-1a37-4a69-a0ad-a1bd703395aa/Acta%20n%BA10%2012-7-2023%20Ext.%20Urgent.pdf"
-data: "2023"
+data: "2023-07-12"
 pdf: "https://media.seu-e.cat/acteca/804250006/2023/97440934-1a37-4a69-a0ad-a1bd703395aa/Acta%20n%BA10%2012-7-2023%20Ext.%20Urgent.pdf"
 pagines: 2
 paraules: 374

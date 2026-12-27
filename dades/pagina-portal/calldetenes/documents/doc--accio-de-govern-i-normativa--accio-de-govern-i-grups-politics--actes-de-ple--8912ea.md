@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2014/a37941a9-31f7-4b00-bbc5-0741ce1d654a/4.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%20%207-04-2014-INTERVENCIONS%20DEFINITIU.docx"
-data: "2014"
+data: "2014-04-07"
 pdf: "https://media.seu-e.cat/acteca/803700000/2014/a37941a9-31f7-4b00-bbc5-0741ce1d654a/4.-ACTA%20DE%20SESSI%d3%20ORDINARIA%20DEL%20PLE%20%20DE%20%207-04-2014-INTERVENCIONS%20DEFINITIU.docx"
 pagines: 1
 paraules: 7591

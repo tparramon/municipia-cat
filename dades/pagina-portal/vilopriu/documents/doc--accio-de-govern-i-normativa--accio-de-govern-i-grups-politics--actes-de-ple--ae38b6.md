@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2021/13ac7f61-8a49-4486-ba6a-5ea6f3668af6/3%20Acta%2009-08-21.pdf"
-data: "2009-08-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2021/13ac7f61-8a49-4486-ba6a-5ea6f3668af6/3%20Acta%2009-08-21.pdf"
 pagines: 5
 paraules: 1880

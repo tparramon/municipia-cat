@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701820002/2021/17c50bb9-5d39-4fdc-993b-446858b236c2/ACTA%20PLE%20ORDINARI%2029032021.pdf"
-data: "2021"
+data: "2021-03-29"
 pdf: "https://media.seu-e.cat/acteca/1701820002/2021/17c50bb9-5d39-4fdc-993b-446858b236c2/ACTA%20PLE%20ORDINARI%2029032021.pdf"
 pagines: 36
 paraules: 9464

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2019/093facd0-2424-4865-87a0-e3b43e9edea8/13%20-%20PLE%20SE%2023-10-2019.pdf"
-data: "2019"
+data: "2019-10-23"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2019/093facd0-2424-4865-87a0-e3b43e9edea8/13%20-%20PLE%20SE%2023-10-2019.pdf"
 pagines: 13
 paraules: 6408

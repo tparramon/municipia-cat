@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08065"
 titol: "Convocatòria"
 url: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/actes_del_ple/2022/convocatories/CONVOCATORIA_PLE_15092022.pdf"
-data: "2022"
+data: "2022-09-15"
 pdf: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/actes_del_ple/2022/convocatories/CONVOCATORIA_PLE_15092022.pdf"
 pagines: 2
 paraules: 304

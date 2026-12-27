@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2020/d484e092-c5ca-4001-9af0-6fdb96b89df7/20210122_ACTA%20DEL%20PLE%202020-0007%20[Acta%20de%20sessi%f3_Acta%20Ple%20extraordinari%2021-12-2020].pdf"
-data: "2020"
+data: "2020-12-21"
 pdf: "https://media.seu-e.cat/acteca/816660009/2020/d484e092-c5ca-4001-9af0-6fdb96b89df7/20210122_ACTA%20DEL%20PLE%202020-0007%20[Acta%20de%20sessi%f3_Acta%20Ple%20extraordinari%2021-12-2020].pdf"
 pagines: 24
 paraules: 9824

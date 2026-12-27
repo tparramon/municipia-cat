@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2023/cd04ade3-f205-4827-b890-04f672c039c3/Acta%20Ple%2002-223_O_30032023.pdf"
-data: "2023"
+data: "2023-03-30"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2023/cd04ade3-f205-4827-b890-04f672c039c3/Acta%20Ple%2002-223_O_30032023.pdf"
 pagines: 45
 paraules: 22165

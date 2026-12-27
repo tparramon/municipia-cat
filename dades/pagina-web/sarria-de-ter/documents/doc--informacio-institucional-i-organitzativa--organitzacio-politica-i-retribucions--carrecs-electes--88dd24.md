@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 12. ACTA DE LA SESSIÓ DEL PLE DE L'AJUNTAMENT DEL DIA 2 DE DESEMBRE DE 2020"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/0A12.1.-Sessio-2020-12-02-Ordinaria-de-Ple-Municipal-del-2-de-desembre-de-20200A.pdf"
-data: "2020"
+data: "2020-12-02"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/0A12.1.-Sessio-2020-12-02-Ordinaria-de-Ple-Municipal-del-2-de-desembre-de-20200A.pdf"
 pagines: 14
 paraules: 5178

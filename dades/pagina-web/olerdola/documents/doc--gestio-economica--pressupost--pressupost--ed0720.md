@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Modificació de pressupost 05/2022"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2022/modificacio-05_2022-acord-del-ple-de-data-05042022.pdf/view"
-data: "2022"
+data: "2022-04-05"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2022/modificacio-05_2022-acord-del-ple-de-data-05042022.pdf/view"
 pagines: 5
 paraules: 651

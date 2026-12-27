@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2015/a9a1f38a-2ef6-40df-a26d-cd69f361b923/Acta%2012%20Ple%2024-09-15%20Les%20Llosses.pdf"
-data: "2024-09-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2015/a9a1f38a-2ef6-40df-a26d-cd69f361b923/Acta%2012%20Ple%2024-09-15%20Les%20Llosses.pdf"
 pagines: 7
 paraules: 3152

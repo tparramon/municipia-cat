@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17120"
 titol: "Extracte acta jgl22022022"
 url: "https://www.palau-saverdera.cat/wp-content/uploads/2022/03/extracte_acta_jgl22022022.pdf"
-data: "2022"
+data: "2022-02-22"
 pdf: "https://www.palau-saverdera.cat/wp-content/uploads/2022/03/extracte_acta_jgl22022022.pdf"
 pagines: 8
 paraules: 3589

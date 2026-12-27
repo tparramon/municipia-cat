@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2019/6640b625-1cba-4086-9d2a-8ef14f5aaa29/10.%20Acta%20del%20Ple%20Cartip%e0s%2009072019_signada.pdf"
-data: "2019"
+data: "2019-07-09"
 pdf: "https://media.seu-e.cat/acteca/826130008/2019/6640b625-1cba-4086-9d2a-8ef14f5aaa29/10.%20Acta%20del%20Ple%20Cartip%e0s%2009072019_signada.pdf"
 pagines: 26
 paraules: 1594

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25172"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2517280001/2022/1ee3e82a-c209-4855-849d-06c933863cd8/ACTA%20DEL%20PLE%202022-0009%20[ACTA%20PLE%20EXTRAORDINARI%2028102022].pdf"
-data: "2022"
+data: "2022-10-28"
 pdf: "https://media.seu-e.cat/acteca/2517280001/2022/1ee3e82a-c209-4855-849d-06c933863cd8/ACTA%20DEL%20PLE%202022-0009%20[ACTA%20PLE%20EXTRAORDINARI%2028102022].pdf"
 pagines: 57
 paraules: 24958

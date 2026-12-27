@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 22/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+22+ANDREU+MARSA+24022026.pdf/9d2f72be-72c6-4a18-a14c-7a4b35c44594"
-data: "2026"
+data: "2026-02-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+22+ANDREU+MARSA+24022026.pdf/9d2f72be-72c6-4a18-a14c-7a4b35c44594"
 pagines: 2
 paraules: 409

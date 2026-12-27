@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2019/c179d94f-0ed6-4d26-9269-f4c4e3633386/20191114_ACTA%20DEL%20PLE%202019-0010%20[Acta%20ple%2007-11-2019].pdf"
-data: "2019"
+data: "2019-11-07"
 pdf: "https://media.seu-e.cat/acteca/816660009/2019/c179d94f-0ed6-4d26-9269-f4c4e3633386/20191114_ACTA%20DEL%20PLE%202019-0010%20[Acta%20ple%2007-11-2019].pdf"
 pagines: 7
 paraules: 2493

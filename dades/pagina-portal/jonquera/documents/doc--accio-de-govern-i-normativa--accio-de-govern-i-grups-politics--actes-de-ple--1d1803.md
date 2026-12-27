@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17086"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708650006/2020/435d3665-61b6-4c10-a2c9-2bf4e606c09a/PLE%20ACTA%2022062020.pdf"
-data: "2020"
+data: "2020-06-22"
 pdf: "https://media.seu-e.cat/acteca/1708650006/2020/435d3665-61b6-4c10-a2c9-2bf4e606c09a/PLE%20ACTA%2022062020.pdf"
 pagines: 16
 paraules: 7312

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 98/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+98+LLIC+OBRES+BORDA+DEL+RIU+18072022.pdf/242d69fd-3b73-4e63-a02a-b28e8409d6e1"
-data: "2022"
+data: "2022-07-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+98+LLIC+OBRES+BORDA+DEL+RIU+18072022.pdf/242d69fd-3b73-4e63-a02a-b28e8409d6e1"
 pagines: 2
 paraules: 589

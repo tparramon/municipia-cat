@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2024/eb681421-3c3c-4486-adea-ccdda63f8902/2024-8%20Acta%20de%20la%20sessi%f3%20del%20Ple%20del%2021-10-2024.pdf"
-data: "2024"
+data: "2024-10-21"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2024/eb681421-3c3c-4486-adea-ccdda63f8902/2024-8%20Acta%20de%20la%20sessi%f3%20del%20Ple%20del%2021-10-2024.pdf"
 pagines: 7
 paraules: 2294

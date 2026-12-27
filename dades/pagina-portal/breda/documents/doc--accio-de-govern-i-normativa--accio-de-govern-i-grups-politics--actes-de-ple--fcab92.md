@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702740003/2019/858e2e5a-787d-4499-9131-ec929d1a92f6/ACTA%20PLEE%2001%2001042019.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/1702740003/2019/858e2e5a-787d-4499-9131-ec929d1a92f6/ACTA%20PLEE%2001%2001042019.pdf"
 pagines: 2
 paraules: 144

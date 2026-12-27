@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 21/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+21+DESIGNA+REPRESENTANT+AUGEMA+15022024.pdf/8ef39adb-434b-466b-8dd4-ee0a91553313"
-data: "2024"
+data: "2024-02-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+21+DESIGNA+REPRESENTANT+AUGEMA+15022024.pdf/8ef39adb-434b-466b-8dd4-ee0a91553313"
 pagines: 1
 paraules: 111

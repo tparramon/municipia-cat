@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2018/33c80010-12c1-458e-8480-c01ff0449ad7/Acta%20Ple%20extraordinari%2015-6-2018.pdf"
-data: "2018"
+data: "2018-06-15"
 pdf: "https://media.seu-e.cat/acteca/810690004/2018/33c80010-12c1-458e-8480-c01ff0449ad7/Acta%20Ple%20extraordinari%2015-6-2018.pdf"
 pagines: 3
 paraules: 778

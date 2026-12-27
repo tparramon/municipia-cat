@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2013/15178129-5bc1-4daf-ad6f-fe38c1b57c83/C-ACTA%20EXTRAORDIN%c0RIA%20I%20URGENT%207-11-2013.doc"
-data: "2013"
+data: "2013-11-07"
 pdf: "https://media.seu-e.cat/acteca/822330008/2013/15178129-5bc1-4daf-ad6f-fe38c1b57c83/C-ACTA%20EXTRAORDIN%c0RIA%20I%20URGENT%207-11-2013.doc"
 pagines: 1
 paraules: 1517

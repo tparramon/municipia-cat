@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2020/076f7f6d-7bd3-49ec-b659-0f8233ab9ee8/ACTA%20PLE%20ORDINARI%2029052020.pdf"
-data: "2020"
+data: "2020-05-29"
 pdf: "https://media.seu-e.cat/acteca/823970005/2020/076f7f6d-7bd3-49ec-b659-0f8233ab9ee8/ACTA%20PLE%20ORDINARI%2029052020.pdf"
 pagines: 35
 paraules: 2450

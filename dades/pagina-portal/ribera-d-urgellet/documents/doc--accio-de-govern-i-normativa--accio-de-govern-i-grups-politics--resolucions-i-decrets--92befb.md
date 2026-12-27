@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 80/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+80+LLIC+OBRES+JOSEP+MARIA+SUBILS+03072023.pdf/37f4444c-1af5-44bc-a781-fde664f415db"
-data: "2023"
+data: "2023-07-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+80+LLIC+OBRES+JOSEP+MARIA+SUBILS+03072023.pdf/37f4444c-1af5-44bc-a781-fde664f415db"
 pagines: 2
 paraules: 564

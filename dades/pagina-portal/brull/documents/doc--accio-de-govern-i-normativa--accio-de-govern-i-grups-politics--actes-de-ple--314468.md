@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802660009/2012/62088e12-6150-4837-b660-d68ec347348b/6.-%2023-04-2012.pdf"
-data: "2012"
+data: "2012-04-23"
 pdf: "https://media.seu-e.cat/acteca/802660009/2012/62088e12-6150-4837-b660-d68ec347348b/6.-%2023-04-2012.pdf"
 pagines: 4
 paraules: 1113

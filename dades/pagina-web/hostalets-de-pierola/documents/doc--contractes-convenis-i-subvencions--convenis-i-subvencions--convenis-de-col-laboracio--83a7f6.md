@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni Dispiera"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_DISPIERA-2023_SIGNATS-TOTS_05022024.pdf"
-data: "2024"
+data: "2024-02-05"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_DISPIERA-2023_SIGNATS-TOTS_05022024.pdf"
 pagines: 5
 paraules: 1992

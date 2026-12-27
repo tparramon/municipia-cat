@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806360009/2019/77a0f484-f4e8-4430-be88-c51ce691edea/ACTA%20EXTRAORDINARI%2015062019%20CONSTITUCIO%20SIGNAT.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/806360009/2019/77a0f484-f4e8-4430-be88-c51ce691edea/ACTA%20EXTRAORDINARI%2015062019%20CONSTITUCIO%20SIGNAT.pdf"
 pagines: 7
 paraules: 2978

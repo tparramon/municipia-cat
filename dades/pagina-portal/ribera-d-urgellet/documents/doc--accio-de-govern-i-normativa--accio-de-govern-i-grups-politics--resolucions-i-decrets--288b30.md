@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 139/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+139+PAGAMENTS+OCTUBRE+web+19102022.pdf/258e0fa7-68df-4d9d-a372-0c1d0c1c1fca"
-data: "2022"
+data: "2022-10-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+139+PAGAMENTS+OCTUBRE+web+19102022.pdf/258e0fa7-68df-4d9d-a372-0c1d0c1c1fca"
 pagines: 1
 paraules: 132

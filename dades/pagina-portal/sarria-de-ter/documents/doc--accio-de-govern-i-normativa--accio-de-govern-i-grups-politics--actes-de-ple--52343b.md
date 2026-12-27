@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718640003/2020/d9f71b0d-d0b3-40ee-a08b-2c75c50e915d/PLE%20MUNICIPAL%20-%20ORDINARI%20-%20DESEMBRE%20-%2002122020.pdf"
-data: "2020"
+data: "2020-12-02"
 pdf: "https://media.seu-e.cat/acteca/1718640003/2020/d9f71b0d-d0b3-40ee-a08b-2c75c50e915d/PLE%20MUNICIPAL%20-%20ORDINARI%20-%20DESEMBRE%20-%2002122020.pdf"
 pagines: 14
 paraules: 5139

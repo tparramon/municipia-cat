@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2022/7f1d69b7-d8ab-432b-b954-a58a807d1c5a/acta%20ple%20ordinari%2013102022%20sessio%207.pdf"
-data: "2022"
+data: "2022-10-13"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2022/7f1d69b7-d8ab-432b-b954-a58a807d1c5a/acta%20ple%20ordinari%2013102022%20sessio%207.pdf"
 pagines: 83
 paraules: 34426

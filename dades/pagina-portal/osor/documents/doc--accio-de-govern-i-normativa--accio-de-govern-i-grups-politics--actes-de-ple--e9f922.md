@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2024/c373a95c-c5e5-4ed0-bebf-a3aed43a33f6/Acta%2004-2024%20PE%2015-04-2024.pdf"
-data: "2024"
+data: "2024-04-15"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2024/c373a95c-c5e5-4ed0-bebf-a3aed43a33f6/Acta%2004-2024%20PE%2015-04-2024.pdf"
 pagines: 5
 paraules: 1005

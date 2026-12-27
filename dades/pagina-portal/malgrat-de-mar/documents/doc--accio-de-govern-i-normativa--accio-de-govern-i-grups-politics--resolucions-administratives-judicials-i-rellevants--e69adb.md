@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08110"
 titol: "Document"
 url: "https://seu-e.cat/documents/804755/20288420/06_Sent%C3%A8ncia+30-2025+de+06-02-2025_MARCOS+VALIENTE+GOMEZ_anonimitzada.pdf/1c37c5d3-018a-4565-9e30-dd2f4c377fca"
-data: "2025"
+data: "2025-02-06"
 pdf: "https://seu-e.cat/documents/804755/20288420/06_Sent%C3%A8ncia+30-2025+de+06-02-2025_MARCOS+VALIENTE+GOMEZ_anonimitzada.pdf/1c37c5d3-018a-4565-9e30-dd2f4c377fca"
 pagines: 4
 paraules: 300

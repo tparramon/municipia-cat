@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722880001/2017/159649ee-10c0-4e8f-adbe-27bbb266673b/ACTA%20ple%20extraordinari%2009-02-2017.pdf"
-data: "2017"
+data: "2017-02-09"
 pdf: "https://media.seu-e.cat/acteca/1722880001/2017/159649ee-10c0-4e8f-adbe-27bbb266673b/ACTA%20ple%20extraordinari%2009-02-2017.pdf"
 pagines: 12
 paraules: 4293

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824180001/2019/aeb983e1-f191-49e9-a6c0-9de75f27bc4b/ACTA_PLE%207-2019%20EXTRA%20CONSTITUCIO%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/824180001/2019/aeb983e1-f191-49e9-a6c0-9de75f27bc4b/ACTA_PLE%207-2019%20EXTRA%20CONSTITUCIO%2015062019.pdf"
 pagines: 4
 paraules: 252

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2016/d5bbc603-6781-4d77-a013-dbd8b6585df9/Acta%20Ple%20del%2024-2-2016.pdf"
-data: "2016"
+data: "2016-02-24"
 pdf: "https://media.seu-e.cat/acteca/822330008/2016/d5bbc603-6781-4d77-a013-dbd8b6585df9/Acta%20Ple%20del%2024-2-2016.pdf"
 pagines: 10
 paraules: 4559

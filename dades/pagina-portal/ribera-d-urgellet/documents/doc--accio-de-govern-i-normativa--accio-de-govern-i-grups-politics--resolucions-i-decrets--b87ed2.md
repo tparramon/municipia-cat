@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 68/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+68+CONVOCA+DARRER+PLE+06062023.pdf/b365dcbf-ce44-4603-80ba-1c98d62772cc"
-data: "2023"
+data: "2023-06-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+68+CONVOCA+DARRER+PLE+06062023.pdf/b365dcbf-ce44-4603-80ba-1c98d62772cc"
 pagines: 1
 paraules: 224

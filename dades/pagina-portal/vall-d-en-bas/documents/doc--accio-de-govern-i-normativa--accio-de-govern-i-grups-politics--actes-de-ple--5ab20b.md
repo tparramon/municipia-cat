@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2024/7d564cc7-b906-4448-ad5e-940cd41df40c/Acta%20Ple%20Consell%20dels%20Infants%2010122024.pdf"
-data: "2024"
+data: "2024-12-10"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2024/7d564cc7-b906-4448-ad5e-940cd41df40c/Acta%20Ple%20Consell%20dels%20Infants%2010122024.pdf"
 pagines: 10
 paraules: 4230

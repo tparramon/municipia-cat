@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704640003/2021/42920187-5424-4db9-adc3-00de6619634a/Ple%2015-9-2021.pdf"
-data: "2021"
+data: "2021-09-15"
 pdf: "https://media.seu-e.cat/acteca/1704640003/2021/42920187-5424-4db9-adc3-00de6619634a/Ple%2015-9-2021.pdf"
 pagines: 13
 paraules: 3881

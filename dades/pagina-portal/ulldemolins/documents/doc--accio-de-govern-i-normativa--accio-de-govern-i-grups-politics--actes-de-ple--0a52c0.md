@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2024/dbaf6828-4736-4cb6-aa14-0c6889256021/10%2019112024%20Ple%20extraordinari%20ugent.pdf"
-data: "2024"
+data: "2024-11-19"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2024/dbaf6828-4736-4cb6-aa14-0c6889256021/10%2019112024%20Ple%20extraordinari%20ugent.pdf"
 pagines: 28
 paraules: 11366

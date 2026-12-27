@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08086"
 titol: "Enllaç"
 url: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/15._Sentencia_151_2022_-_17-05-2022.pdf"
-data: "2022"
+data: "2022-05-17"
 pdf: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/15._Sentencia_151_2022_-_17-05-2022.pdf"
 pagines: 8
 paraules: 2500

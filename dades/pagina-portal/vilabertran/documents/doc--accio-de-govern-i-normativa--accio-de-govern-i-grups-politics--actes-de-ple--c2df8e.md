@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2024/69a70f78-581d-48c0-81ba-34a907773a2f/JUNTA%2010%2014-05-2024.pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2024/69a70f78-581d-48c0-81ba-34a907773a2f/JUNTA%2010%2014-05-2024.pdf"
 pagines: 8
 paraules: 2774

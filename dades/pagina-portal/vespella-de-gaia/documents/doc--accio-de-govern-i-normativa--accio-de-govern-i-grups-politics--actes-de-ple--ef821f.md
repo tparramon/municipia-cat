@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316490004/2023/ee9acde1-39df-4b0c-a987-9393ba0aa96d/SESSI%d3%20EXTRAORDIN%c0RIA%20URGENT%2003-5-2023.pdf"
-data: "2023"
+data: "2023-05-03"
 pdf: "https://media.seu-e.cat/acteca/4316490004/2023/ee9acde1-39df-4b0c-a987-9393ba0aa96d/SESSI%d3%20EXTRAORDIN%c0RIA%20URGENT%2003-5-2023.pdf"
 pagines: 3
 paraules: 1207

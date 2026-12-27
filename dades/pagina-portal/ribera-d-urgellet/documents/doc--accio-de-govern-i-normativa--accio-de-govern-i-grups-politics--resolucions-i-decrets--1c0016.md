@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 126/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+126+ADJUDICACIO+JOSEP+ANTON+BREGOLAT+02122025.pdf/90f725d1-cfc7-4653-aaa3-bed2cdb2785a"
-data: "2025"
+data: "2025-12-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+126+ADJUDICACIO+JOSEP+ANTON+BREGOLAT+02122025.pdf/90f725d1-cfc7-4653-aaa3-bed2cdb2785a"
 pagines: 2
 paraules: 508

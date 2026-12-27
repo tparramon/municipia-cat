@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2014/f1a73bde-2f4e-4eae-b941-9fad48400e1d/85.-%20Acta%20plenari%20extraordinari%2001-2014%2030-01-2014.pdf"
-data: "2014"
+data: "2014-01-30"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2014/f1a73bde-2f4e-4eae-b941-9fad48400e1d/85.-%20Acta%20plenari%20extraordinari%2001-2014%2030-01-2014.pdf"
 pagines: 23
 paraules: 9209

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2025/3b754767-e2f0-482a-bf7c-3683cbc90833/ACTA%20DEL%20PLE%202025-0001%20[Acta%20Ple%2030-01-2025].pdf"
-data: "2025"
+data: "2025-01-30"
 pdf: "https://media.seu-e.cat/acteca/816660009/2025/3b754767-e2f0-482a-bf7c-3683cbc90833/ACTA%20DEL%20PLE%202025-0001%20[Acta%20Ple%2030-01-2025].pdf"
 pagines: 29
 paraules: 13877

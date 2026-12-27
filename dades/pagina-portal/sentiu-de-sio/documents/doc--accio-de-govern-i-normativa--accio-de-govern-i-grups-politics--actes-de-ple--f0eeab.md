@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503520002/2019/b7b4256e-9eae-4e6c-8028-e8318f8affd4/3.-%20ACTA%20PLE%20ORDINARI%2011032019.pdf"
-data: "2019"
+data: "2019-03-11"
 pdf: "https://media.seu-e.cat/acteca/2503520002/2019/b7b4256e-9eae-4e6c-8028-e8318f8affd4/3.-%20ACTA%20PLE%20ORDINARI%2011032019.pdf"
 pagines: 12
 paraules: 5180

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08189"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818970005/2025/9f597dd4-8b91-4507-97aa-fe68df5c68c1/Acta%20ple%2011-25%20de%2017-12-25.pdf"
-data: "2017-12-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/818970005/2025/9f597dd4-8b91-4507-97aa-fe68df5c68c1/Acta%20ple%2011-25%20de%2017-12-25.pdf"
 pagines: 8
 paraules: 3708

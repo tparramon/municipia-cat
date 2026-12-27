@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2019/8d76f513-6270-4a65-80e2-d01e175347a0/04.%20ACTA_PLE_31072019.pdf"
-data: "2019"
+data: "2019-07-31"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2019/8d76f513-6270-4a65-80e2-d01e175347a0/04.%20ACTA_PLE_31072019.pdf"
 pagines: 9
 paraules: 2845

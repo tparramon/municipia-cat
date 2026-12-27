@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Decret d'alcaldia d'endarreriment del Ple ordinari del mes d'abril"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/02_2024_15082024/DEC_ENDARRERIMENT_PLE_ABRIL_02042024.pdf"
-data: "2024"
+data: "2024-08-15"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/02_2024_15082024/DEC_ENDARRERIMENT_PLE_ABRIL_02042024.pdf"
 pagines: 1
 paraules: 343

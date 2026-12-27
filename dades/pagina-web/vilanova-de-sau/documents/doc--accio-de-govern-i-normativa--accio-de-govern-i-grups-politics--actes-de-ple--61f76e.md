@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta sessió extraordinària 22 de març de 2021"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2021/ACTA_PLE_2021_4_ACTA_PLE__SESSIO_EXTRAORDINARIA_22_DE_MARc_DE_2021_15032021_15032021.PDF"
-data: "2021"
+data: "2021-03-15"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2021/ACTA_PLE_2021_4_ACTA_PLE__SESSIO_EXTRAORDINARIA_22_DE_MARc_DE_2021_15032021_15032021.PDF"
 pagines: 17
 paraules: 7204

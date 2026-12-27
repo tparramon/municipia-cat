@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 154/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+154+ADJUDICADIO+CONTRACTE+28122021.pdf/73dc7457-d93e-4805-a0dd-ae8dc67e7584"
-data: "2021"
+data: "2021-12-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+154+ADJUDICADIO+CONTRACTE+28122021.pdf/73dc7457-d93e-4805-a0dd-ae8dc67e7584"
 pagines: 2
 paraules: 407

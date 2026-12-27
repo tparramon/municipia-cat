@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 22 d'octubre de 2025 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2025/ACTA/09.AC.22-10-2025.SO.pdf"
-data: "2025"
+data: "2025-10-22"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2025/ACTA/09.AC.22-10-2025.SO.pdf"
 pagines: 49
 paraules: 23664

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2019/bbe7f816-ec5b-4414-ae57-0de271c08586/01%2008%20002%20047%202019%20ACTA%20SESSIO%20EX%2025032019.pdf"
-data: "2019"
+data: "2019-03-25"
 pdf: "https://media.seu-e.cat/acteca/822860009/2019/bbe7f816-ec5b-4414-ae57-0de271c08586/01%2008%20002%20047%202019%20ACTA%20SESSIO%20EX%2025032019.pdf"
 pagines: 4
 paraules: 1370

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2011/350ff717-d307-4e54-b629-7129462b0ada/ACTA%20SESSI%d3%2006-06-2011.doc"
-data: "2011"
+data: "2011-06-06"
 pdf: "https://media.seu-e.cat/acteca/800230008/2011/350ff717-d307-4e54-b629-7129462b0ada/ACTA%20SESSI%d3%2006-06-2011.doc"
 pagines: 1
 paraules: 227

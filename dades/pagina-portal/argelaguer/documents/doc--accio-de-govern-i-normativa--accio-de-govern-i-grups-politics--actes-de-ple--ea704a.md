@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2017/df7871e7-4906-45e0-b844-e37cc97d385f/ACTA%20PLE%2025-10-2017%20APROVADA.pdf"
-data: "2017"
+data: "2017-10-25"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2017/df7871e7-4906-45e0-b844-e37cc97d385f/ACTA%20PLE%2025-10-2017%20APROVADA.pdf"
 pagines: 5
 paraules: 2051

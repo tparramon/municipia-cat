@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2019/80c66f0f-cd73-4a7b-990e-829cbdc12ba1/ACTA_PLE%2013032019%20ACTA%202.2019%2015032019.pdf"
-data: "2019"
+data: "2019-03-13"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2019/80c66f0f-cd73-4a7b-990e-829cbdc12ba1/ACTA_PLE%2013032019%20ACTA%202.2019%2015032019.pdf"
 pagines: 12
 paraules: 816

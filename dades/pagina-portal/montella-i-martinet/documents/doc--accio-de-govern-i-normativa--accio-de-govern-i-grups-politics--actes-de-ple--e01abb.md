@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2026/6ed7963e-acd9-41e6-b431-83e3c89b602b/02%2027-03-2026%20-Esborrany%20acta%20Ple.pdf"
-data: "2026"
+data: "2026-03-27"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2026/6ed7963e-acd9-41e6-b431-83e3c89b602b/02%2027-03-2026%20-Esborrany%20acta%20Ple.pdf"
 pagines: 5
 paraules: 2010

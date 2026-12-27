@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2024/125412ad-8394-41d1-86fd-75fb240b1ce3/ACTA%20PLE%20EXTRA%20URGENT%2025112024.pdf"
-data: "2024"
+data: "2024-11-25"
 pdf: "https://media.seu-e.cat/acteca/823970005/2024/125412ad-8394-41d1-86fd-75fb240b1ce3/ACTA%20PLE%20EXTRA%20URGENT%2025112024.pdf"
 pagines: 12
 paraules: 5189

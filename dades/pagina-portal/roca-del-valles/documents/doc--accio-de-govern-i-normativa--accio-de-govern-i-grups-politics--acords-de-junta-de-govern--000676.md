@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-13: 17 de juliol de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-07-17.pdf/0a2825e1-7e9c-49cd-9ad9-551e81ecccbe"
-data: "2026"
+data: "2026-07-17"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-07-17.pdf/0a2825e1-7e9c-49cd-9ad9-551e81ecccbe"
 pagines: 1
 paraules: 273

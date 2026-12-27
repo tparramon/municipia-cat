@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802140003/2010/1623791d-eca2-49c1-9688-e53c1a839127/Ple%20ordinari%2023-10-2010.%20v%e0lida.doc"
-data: "2010"
+data: "2010-10-23"
 pdf: "https://media.seu-e.cat/acteca/802140003/2010/1623791d-eca2-49c1-9688-e53c1a839127/Ple%20ordinari%2023-10-2010.%20v%e0lida.doc"
 pagines: 1
 paraules: 822

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25013"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501380001/2017/20a87315-c316-413e-9553-08464a9e8003/Acta%2012-9-2017.pdf"
-data: "2017"
+data: "2017-09-12"
 pdf: "https://media.seu-e.cat/acteca/2501380001/2017/20a87315-c316-413e-9553-08464a9e8003/Acta%2012-9-2017.pdf"
 pagines: 36
 paraules: 21400

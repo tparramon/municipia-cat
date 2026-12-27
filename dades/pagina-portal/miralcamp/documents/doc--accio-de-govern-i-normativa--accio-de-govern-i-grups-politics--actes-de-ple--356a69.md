@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513510007/2025/21e7b2ac-cd1b-4c47-a81a-51271124c738/10-ACTA%20ple%20extraordinari%207-11-2025.pdf"
-data: "2025"
+data: "2025-11-07"
 pdf: "https://media.seu-e.cat/acteca/2513510007/2025/21e7b2ac-cd1b-4c47-a81a-51271124c738/10-ACTA%20ple%20extraordinari%207-11-2025.pdf"
 pagines: 6
 paraules: 1036

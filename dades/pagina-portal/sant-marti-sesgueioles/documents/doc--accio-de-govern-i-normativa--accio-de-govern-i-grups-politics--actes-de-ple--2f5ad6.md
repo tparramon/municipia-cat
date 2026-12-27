@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2017/501b3f60-6f29-46b9-8efe-1bdd8e178a51/Acta%20sessi%f3%20extraordin%e0ria%2023-11-2017.pdf"
-data: "2017"
+data: "2017-11-23"
 pdf: "https://media.seu-e.cat/acteca/822860009/2017/501b3f60-6f29-46b9-8efe-1bdd8e178a51/Acta%20sessi%f3%20extraordin%e0ria%2023-11-2017.pdf"
 pagines: 2
 paraules: 345

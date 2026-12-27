@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807060009/2021/2539a6fb-d4b5-408d-9045-30d359712f5d/ACTA_PLE_2021_1_DEFINITIVA%20PLE%20EXTRAORDINARI%20URGENT%2020%20GENER%202021_26032021.PDF"
-data: "2021"
+data: "2021-03-26"
 pdf: "https://media.seu-e.cat/acteca/807060009/2021/2539a6fb-d4b5-408d-9045-30d359712f5d/ACTA_PLE_2021_1_DEFINITIVA%20PLE%20EXTRAORDINARI%20URGENT%2020%20GENER%202021_26032021.PDF"
 pagines: 2
 paraules: 543

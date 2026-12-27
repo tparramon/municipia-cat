@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25050"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2505010007/2023/ca3f0b5c-0691-459e-b293-acbda0538700/20231218%20PLE%200010-2023%2018-12-2023.pdf"
-data: "2023"
+data: "2023-12-18"
 pdf: "https://media.seu-e.cat/acteca/2505010007/2023/ca3f0b5c-0691-459e-b293-acbda0538700/20231218%20PLE%200010-2023%2018-12-2023.pdf"
 pagines: 15
 paraules: 8812

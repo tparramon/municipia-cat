@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2020/0d5293d5-44bc-4c72-9a46-1db8ec91f9f4/6-2020-%20ORDINARI%2028%20DE%20DESEMBRE.pdf"
-data: "2020"
+data: "2020-06-04"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2020/0d5293d5-44bc-4c72-9a46-1db8ec91f9f4/6-2020-%20ORDINARI%2028%20DE%20DESEMBRE.pdf"
 pagines: 28
 paraules: 9315

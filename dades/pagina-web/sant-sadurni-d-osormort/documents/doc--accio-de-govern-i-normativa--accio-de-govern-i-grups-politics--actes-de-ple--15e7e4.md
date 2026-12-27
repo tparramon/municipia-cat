@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Acta del Ple del dia 2 de desembre de 2024"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/07_2024_02122024/ACTA_PLE_7_2024_ORDINARI_02122024.pdf"
-data: "2024"
+data: "2024-12-02"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/07_2024_02122024/ACTA_PLE_7_2024_ORDINARI_02122024.pdf"
 pagines: 4
 paraules: 1316

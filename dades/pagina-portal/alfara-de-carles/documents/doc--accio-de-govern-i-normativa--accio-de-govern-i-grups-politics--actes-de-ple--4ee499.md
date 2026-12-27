@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2012/c1bbfd2f-0772-4c9a-a2f0-25c6be22f0ea/acta%20extraordianria%2016-4-2012.pdf"
-data: "2012"
+data: "2012-04-16"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2012/c1bbfd2f-0772-4c9a-a2f0-25c6be22f0ea/acta%20extraordianria%2016-4-2012.pdf"
 pagines: 7
 paraules: 2232

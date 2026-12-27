@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 101/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+101+LLIC+OBRES+XAVIER+FERRER+28082023.pdf/c4dc7cfa-e1bc-4191-ab41-10814c961a5f"
-data: "2023"
+data: "2023-08-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+101+LLIC+OBRES+XAVIER+FERRER+28082023.pdf/c4dc7cfa-e1bc-4191-ab41-10814c961a5f"
 pagines: 2
 paraules: 554

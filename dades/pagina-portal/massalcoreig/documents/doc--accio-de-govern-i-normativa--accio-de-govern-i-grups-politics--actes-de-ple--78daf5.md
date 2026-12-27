@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2021/5e72e568-b828-4aa7-8bbb-4784e5ddec2d/3-21%20ACTA%20SESSI%d3%20PLE%20DEL%2010-08-2021.pdf"
-data: "2021"
+data: "2021-08-10"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2021/5e72e568-b828-4aa7-8bbb-4784e5ddec2d/3-21%20ACTA%20SESSI%d3%20PLE%20DEL%2010-08-2021.pdf"
 pagines: 38
 paraules: 17185

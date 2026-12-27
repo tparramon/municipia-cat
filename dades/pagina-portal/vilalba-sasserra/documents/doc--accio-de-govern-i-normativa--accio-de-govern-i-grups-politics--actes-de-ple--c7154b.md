@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2013/b6c04308-f1b9-4346-ac8a-3aa5c1beeb40/Acta%20extraordin%e0ria%2019-02-2013.pdf"
-data: "2013"
+data: "2013-02-19"
 pdf: "https://media.seu-e.cat/acteca/830670005/2013/b6c04308-f1b9-4346-ac8a-3aa5c1beeb40/Acta%20extraordin%e0ria%2019-02-2013.pdf"
 pagines: 3
 paraules: 932

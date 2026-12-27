@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 77/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+77+APROV+MEM+VALORADA+CAMI+CEMENTIRI+PLA+16062021.pdf/8d629430-3656-4c04-943c-fcfd4025a638"
-data: "2021"
+data: "2021-06-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+77+APROV+MEM+VALORADA+CAMI+CEMENTIRI+PLA+16062021.pdf/8d629430-3656-4c04-943c-fcfd4025a638"
 pagines: 1
 paraules: 248

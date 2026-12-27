@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722880001/2017/f24ce959-ce7f-4e3d-b59e-4295aa9c7d68/Acta%20%20Ple%20extraordinari%20i%20urgent%2006-11-17.docx"
-data: "2006-11-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/1722880001/2017/f24ce959-ce7f-4e3d-b59e-4295aa9c7d68/Acta%20%20Ple%20extraordinari%20i%20urgent%2006-11-17.docx"
 pagines: 1
 paraules: 2798

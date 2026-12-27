@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43097"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309760009/2016/77ac8e0d-4717-4369-a320-c15d71374b4c/02.-%20Acta%20Ple%2011-03-2016%20ord.pdf"
-data: "2016"
+data: "2016-03-11"
 pdf: "https://media.seu-e.cat/acteca/4309760009/2016/77ac8e0d-4717-4369-a320-c15d71374b4c/02.-%20Acta%20Ple%2011-03-2016%20ord.pdf"
 pagines: 6
 paraules: 1648

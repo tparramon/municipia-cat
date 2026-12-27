@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507880001/2022/59acc034-3058-43f6-adcc-25a6c4412564/ACTA%20PLE%20EXTRAORDINARI%2028-04-2022%20SS.pdf"
-data: "2022"
+data: "2022-04-28"
 pdf: "https://media.seu-e.cat/acteca/2507880001/2022/59acc034-3058-43f6-adcc-25a6c4412564/ACTA%20PLE%20EXTRAORDINARI%2028-04-2022%20SS.pdf"
 pagines: 36
 paraules: 15011

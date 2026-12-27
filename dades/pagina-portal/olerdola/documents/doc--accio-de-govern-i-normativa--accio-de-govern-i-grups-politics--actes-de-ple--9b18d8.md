@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2016/43b77fcf-b6fc-495e-a921-2a9793476c5c/101%2001%2002%2001%2001%20PREACTA_PLE%20EXTRAORDINARI%2031052016.doc"
-data: "2016"
+data: "2016-05-31"
 pdf: "https://media.seu-e.cat/acteca/814580001/2016/43b77fcf-b6fc-495e-a921-2a9793476c5c/101%2001%2002%2001%2001%20PREACTA_PLE%20EXTRAORDINARI%2031052016.doc"
 pagines: 1
 paraules: 9146

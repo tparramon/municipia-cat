@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2019/ac62794e-ca02-4096-a8de-8cfbdcf248de/01%2008%20002%20047%202019%20ACTA%20SESSIO%20ORDINARIA%2028%20DE%20GENER%20DE%202019%2005032019.pdf"
-data: "2019"
+data: "2019-03-05"
 pdf: "https://media.seu-e.cat/acteca/822860009/2019/ac62794e-ca02-4096-a8de-8cfbdcf248de/01%2008%20002%20047%202019%20ACTA%20SESSIO%20ORDINARIA%2028%20DE%20GENER%20DE%202019%2005032019.pdf"
 pagines: 7
 paraules: 2615

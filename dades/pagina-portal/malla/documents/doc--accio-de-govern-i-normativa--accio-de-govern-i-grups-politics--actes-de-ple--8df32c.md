@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811150006/2010/82a51a42-ab56-400c-9fa2-f7097a8158bb/10-Acta%20PLE%20ORDINARI%2028-10-2010-APROVADA.doc"
-data: "2010"
+data: "2010-10-28"
 pdf: "https://media.seu-e.cat/acteca/811150006/2010/82a51a42-ab56-400c-9fa2-f7097a8158bb/10-Acta%20PLE%20ORDINARI%2028-10-2010-APROVADA.doc"
 pagines: 1
 paraules: 4954

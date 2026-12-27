@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-1: 16 de gener de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-01-16.pdf/255d2ba0-b6b4-40c5-b041-609ed79ec1c8"
-data: "2026"
+data: "2026-01-16"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-01-16.pdf/255d2ba0-b6b4-40c5-b041-609ed79ec1c8"
 pagines: 2
 paraules: 484

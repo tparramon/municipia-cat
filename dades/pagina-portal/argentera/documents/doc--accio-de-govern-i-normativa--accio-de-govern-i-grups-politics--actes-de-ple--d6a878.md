@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301730008/2015/6ed340e0-a42d-4938-81f6-2f9dc9409f67/Acta%20Ple%20Cosntituci%f3%2013-06-2015.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/4301730008/2015/6ed340e0-a42d-4938-81f6-2f9dc9409f67/Acta%20Ple%20Cosntituci%f3%2013-06-2015.pdf"
 pagines: 7
 paraules: 2757

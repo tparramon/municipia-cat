@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2023/2e23946f-878d-41b7-b59d-12044c8b7021/Acta%20Ple%20extraordinari%2002-05-2023.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/810690004/2023/2e23946f-878d-41b7-b59d-12044c8b7021/Acta%20Ple%20extraordinari%2002-05-2023.pdf"
 pagines: 3
 paraules: 514

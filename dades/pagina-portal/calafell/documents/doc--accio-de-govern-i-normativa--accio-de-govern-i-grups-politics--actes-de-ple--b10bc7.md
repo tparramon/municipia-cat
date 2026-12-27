@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303790004/2019/de49a2f8-729a-4568-a63a-ecb2a6f53b95/ACTA%20PLE%20N%daM%205%2001042019.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/4303790004/2019/de49a2f8-729a-4568-a63a-ecb2a6f53b95/ACTA%20PLE%20N%daM%205%2001042019.pdf"
 pagines: 40
 paraules: 18950

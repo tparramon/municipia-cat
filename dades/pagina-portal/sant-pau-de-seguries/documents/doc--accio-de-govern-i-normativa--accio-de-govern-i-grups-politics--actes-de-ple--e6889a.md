@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2017/23028e75-6764-432c-a233-38c75b561ee9/Acta%206%20Ple%2023-10-17%20STPAU%20Extra%20i%20urgent.pdf"
-data: "2023-10-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2017/23028e75-6764-432c-a233-38c75b561ee9/Acta%206%20Ple%2023-10-17%20STPAU%20Extra%20i%20urgent.pdf"
 pagines: 2
 paraules: 953

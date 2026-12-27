@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Convocatòria del Ple ordinari del dia 28 de juliol de 2026"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2026/3_2026_28072026/DEC_CONVOCATORIA_PLE_ORDINARI_28072026_21072026.pdf"
-data: "2026"
+data: "2026-07-28"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2026/3_2026_28072026/DEC_CONVOCATORIA_PLE_ORDINARI_28072026_21072026.pdf"
 pagines: 1
 paraules: 349

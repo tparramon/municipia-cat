@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2017/03033e61-ebd5-48d1-858f-d4d03de183b9/ACTA%20PLE19%2023-10-2017%20extraordinari.pdf"
-data: "2017"
+data: "2017-10-23"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2017/03033e61-ebd5-48d1-858f-d4d03de183b9/ACTA%20PLE19%2023-10-2017%20extraordinari.pdf"
 pagines: 3
 paraules: 1963

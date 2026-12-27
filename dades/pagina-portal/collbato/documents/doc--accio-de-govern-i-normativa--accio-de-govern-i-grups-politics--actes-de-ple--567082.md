@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2021/d3681d36-cd91-4d89-85ba-1ce85e2283a2/ACTA%20SESSIO%20NUMERO%208%20DEL%20PLE%20ORDINARI%2029-11-2021.pdf"
-data: "2021"
+data: "2021-11-29"
 pdf: "https://media.seu-e.cat/acteca/806920002/2021/d3681d36-cd91-4d89-85ba-1ce85e2283a2/ACTA%20SESSIO%20NUMERO%208%20DEL%20PLE%20ORDINARI%2029-11-2021.pdf"
 pagines: 64
 paraules: 31503

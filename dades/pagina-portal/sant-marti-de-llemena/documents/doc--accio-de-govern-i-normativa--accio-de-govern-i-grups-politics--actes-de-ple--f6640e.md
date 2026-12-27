@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17172"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717290004/2025/41465a80-9429-4836-8dcf-8578f92eae5b/Acta_Ple_Extraord_10-11-2025.pdf"
-data: "2025"
+data: "2025-11-10"
 pdf: "https://media.seu-e.cat/acteca/1717290004/2025/41465a80-9429-4836-8dcf-8578f92eae5b/Acta_Ple_Extraord_10-11-2025.pdf"
 pagines: 24
 paraules: 5291

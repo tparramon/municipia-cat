@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713900000/2015/4d96bab4-19de-4f37-9520-de8226dbe195/11%20ACTA%20PLE%20EXT%20URG%2024-11-15%20APROVADA_PUB.pdf"
-data: "2024-11-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1713900000/2015/4d96bab4-19de-4f37-9520-de8226dbe195/11%20ACTA%20PLE%20EXT%20URG%2024-11-15%20APROVADA_PUB.pdf"
 pagines: 10
 paraules: 4017

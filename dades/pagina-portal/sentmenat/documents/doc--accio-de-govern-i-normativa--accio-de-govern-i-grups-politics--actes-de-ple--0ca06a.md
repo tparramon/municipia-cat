@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2025/e44e67d0-68f7-4aca-b20c-c76e384a980c/ACTA%20DEL%20PLE%202025-0010%20[ACTA%20PLE%2027-11-25].pdf"
-data: "2027-11-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/826710007/2025/e44e67d0-68f7-4aca-b20c-c76e384a980c/ACTA%20DEL%20PLE%202025-0010%20[ACTA%20PLE%2027-11-25].pdf"
 pagines: 36
 paraules: 13468

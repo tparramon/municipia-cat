@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43097"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309760009/2016/245036cc-bfe8-4615-9d49-a6e850215597/06.-%20acta%20ple%20extra%2006-07-2016.pdf"
-data: "2016"
+data: "2016-07-06"
 pdf: "https://media.seu-e.cat/acteca/4309760009/2016/245036cc-bfe8-4615-9d49-a6e850215597/06.-%20acta%20ple%20extra%2006-07-2016.pdf"
 pagines: 3
 paraules: 1224

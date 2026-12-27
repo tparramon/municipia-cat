@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2023/6991c9ba-7ef6-423c-827c-f6848fcdf6b1/Ple%20ord.%2008-02-23%20signat.pdf"
-data: "2008-02-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2023/6991c9ba-7ef6-423c-827c-f6848fcdf6b1/Ple%20ord.%2008-02-23%20signat.pdf"
 pagines: 8
 paraules: 2965

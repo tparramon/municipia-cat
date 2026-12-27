@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2020/94a59dc5-8c55-4b13-bfb7-c507d254b610/Acta%20de%20Ple%20sessi%f3%20extraordin%e0ria%204-3-2020.pdf"
-data: "2020"
+data: "2020-03-04"
 pdf: "https://media.seu-e.cat/acteca/820740003/2020/94a59dc5-8c55-4b13-bfb7-c507d254b610/Acta%20de%20Ple%20sessi%f3%20extraordin%e0ria%204-3-2020.pdf"
 pagines: 5
 paraules: 1406

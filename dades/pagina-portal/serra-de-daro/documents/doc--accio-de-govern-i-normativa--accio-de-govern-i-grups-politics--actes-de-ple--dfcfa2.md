@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17191"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719100000/2024/24aecd2b-0ef6-4c07-aca2-5acb1876ad85/ACTA%20PLE%20ORDINARI%2008-05-2024.pdf"
-data: "2024"
+data: "2024-05-08"
 pdf: "https://media.seu-e.cat/acteca/1719100000/2024/24aecd2b-0ef6-4c07-aca2-5acb1876ad85/ACTA%20PLE%20ORDINARI%2008-05-2024.pdf"
 pagines: 32
 paraules: 16065

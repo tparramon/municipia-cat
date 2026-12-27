@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2020/1d92eb72-8550-42fc-9362-0fc7223bfa76/ACTA%20PLE%20ORDINARI%2028022020.pdf"
-data: "2020"
+data: "2020-02-28"
 pdf: "https://media.seu-e.cat/acteca/823970005/2020/1d92eb72-8550-42fc-9362-0fc7223bfa76/ACTA%20PLE%20ORDINARI%2028022020.pdf"
 pagines: 51
 paraules: 3366

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2012/a2d0313c-11ac-444a-8356-d808bc6e7c68/1-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2020-01-2012.doc"
-data: "2012"
+data: "2012-01-20"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2012/a2d0313c-11ac-444a-8356-d808bc6e7c68/1-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2020-01-2012.doc"
 pagines: 1
 paraules: 8547

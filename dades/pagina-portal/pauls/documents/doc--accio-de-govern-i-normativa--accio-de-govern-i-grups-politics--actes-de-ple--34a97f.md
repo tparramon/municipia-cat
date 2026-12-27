@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43102"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310210007/2013/b215edc7-6c07-484a-ba1e-54ab613b24a6/ACTA%20PLE%2028-05-2013.docx"
-data: "2013"
+data: "2013-05-28"
 pdf: "https://media.seu-e.cat/acteca/4310210007/2013/b215edc7-6c07-484a-ba1e-54ab613b24a6/ACTA%20PLE%2028-05-2013.docx"
 pagines: 1
 paraules: 387

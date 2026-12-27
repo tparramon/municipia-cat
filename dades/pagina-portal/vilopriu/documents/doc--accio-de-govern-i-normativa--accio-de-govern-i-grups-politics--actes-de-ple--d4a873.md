@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2014/a9565e7f-a2a9-4907-8f51-6f91424891cb/Sessi%f3%2022-09-2014.pdf"
-data: "2014"
+data: "2014-09-22"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2014/a9565e7f-a2a9-4907-8f51-6f91424891cb/Sessi%f3%2022-09-2014.pdf"
 pagines: 2
 paraules: 501

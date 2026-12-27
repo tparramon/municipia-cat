@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 118/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+118+APROV+LINIES+PRESSUPOST+22+22092021.pdf/d4fff4ca-47d0-48b7-a29c-360f19867d8a"
-data: "2021"
+data: "2021-09-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+118+APROV+LINIES+PRESSUPOST+22+22092021.pdf/d4fff4ca-47d0-48b7-a29c-360f19867d8a"
 pagines: 4
 paraules: 1101

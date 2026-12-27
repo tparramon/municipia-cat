@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25113"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511370005/2011/c8c9f289-5618-4aff-8617-c59e07412884/acta%20%208-6-2011.pdf"
-data: "2011"
+data: "2011-06-08"
 pdf: "https://media.seu-e.cat/acteca/2511370005/2011/c8c9f289-5618-4aff-8617-c59e07412884/acta%20%208-6-2011.pdf"
 pagines: 2
 paraules: 461

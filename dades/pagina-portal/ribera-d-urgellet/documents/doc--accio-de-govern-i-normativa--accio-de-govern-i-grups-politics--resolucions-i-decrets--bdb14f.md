@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 134/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+134+BAIXA+COMPTADOR+JOSE+COROMINA+15102026.pdf/e08fa1d3-b1a6-4711-875b-40005cc614fc"
-data: "2026"
+data: "2026-10-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+134+BAIXA+COMPTADOR+JOSE+COROMINA+15102026.pdf/e08fa1d3-b1a6-4711-875b-40005cc614fc"
 pagines: 2
 paraules: 352

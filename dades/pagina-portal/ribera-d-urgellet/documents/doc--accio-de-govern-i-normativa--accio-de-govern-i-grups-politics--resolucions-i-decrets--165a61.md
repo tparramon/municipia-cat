@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 40/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+40+LLIC+OBRES+PONSA+D%27ARFA+07052025.pdf/8e385b71-e7db-4564-9120-72a9ddf85dbe"
-data: "2025"
+data: "2025-05-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+40+LLIC+OBRES+PONSA+D%27ARFA+07052025.pdf/8e385b71-e7db-4564-9120-72a9ddf85dbe"
 pagines: 5
 paraules: 1184

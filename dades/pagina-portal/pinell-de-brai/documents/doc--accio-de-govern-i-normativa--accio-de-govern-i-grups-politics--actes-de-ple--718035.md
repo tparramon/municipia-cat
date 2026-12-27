@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2017/3ac3109f-95ff-40df-b961-961c6ba609e0/acta%20ple%2012-06-2017%20-notif.docx"
-data: "2017"
+data: "2017-06-12"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2017/3ac3109f-95ff-40df-b961-961c6ba609e0/acta%20ple%2012-06-2017%20-notif.docx"
 pagines: 1
 paraules: 18272

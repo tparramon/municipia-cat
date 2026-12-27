@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25205"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2520560009/2012/4b27cf10-e6f1-4c1a-a996-da8054440035/ACTA%2017072012.doc"
-data: "2012"
+data: "2012-07-17"
 pdf: "https://media.seu-e.cat/acteca/2520560009/2012/4b27cf10-e6f1-4c1a-a996-da8054440035/ACTA%2017072012.doc"
 pagines: 1
 paraules: 2515

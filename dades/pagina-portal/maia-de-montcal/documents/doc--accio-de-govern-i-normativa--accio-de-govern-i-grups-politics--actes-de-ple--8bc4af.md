@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2019/7869d53e-99ea-45c7-8dbc-7712bf45c6a8/9_ACTA%20CONSTITUCIO%20AJUNT%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2019/7869d53e-99ea-45c7-8dbc-7712bf45c6a8/9_ACTA%20CONSTITUCIO%20AJUNT%2015062019.pdf"
 pagines: 5
 paraules: 322

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2026/cd7d96f1-0c12-4cae-b5f0-938dc92ee249/4_Acta_ple_Ordinari_29042026.pdf"
-data: "2026"
+data: "2026-04-29"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2026/cd7d96f1-0c12-4cae-b5f0-938dc92ee249/4_Acta_ple_Ordinari_29042026.pdf"
 pagines: 81
 paraules: 32206

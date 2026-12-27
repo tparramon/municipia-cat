@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 83/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+83+PAGAMENTS+JULIOL+08072026.pdf/08284cf6-f9bb-4530-a40d-317657cebd6a"
-data: "2026"
+data: "2026-07-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+83+PAGAMENTS+JULIOL+08072026.pdf/08284cf6-f9bb-4530-a40d-317657cebd6a"
 pagines: 4
 paraules: 975

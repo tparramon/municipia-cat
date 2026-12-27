@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43109"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310930008/2023/c7f54e62-b1ab-4be7-b65e-003bee93e7de/9.%20Ple%2012-07-23.pdf"
-data: "2012-07-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/4310930008/2023/c7f54e62-b1ab-4be7-b65e-003bee93e7de/9.%20Ple%2012-07-23.pdf"
 pagines: 2
 paraules: 393

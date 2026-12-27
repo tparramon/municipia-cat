@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507720002/2016/0a339a06-deec-4b9e-9bcb-1ab3b3f7d510/6.%20ACTA%20PLE%203-6-2016-1.docx"
-data: "2016"
+data: "2016-06-03"
 pdf: "https://media.seu-e.cat/acteca/2507720002/2016/0a339a06-deec-4b9e-9bcb-1ab3b3f7d510/6.%20ACTA%20PLE%203-6-2016-1.docx"
 pagines: 1
 paraules: 19940

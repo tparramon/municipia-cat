@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08087"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808790004/2011/a76a85f4-1ed5-4e91-b37b-d23c6bad3dca/PLE%2026012011.doc"
-data: "2011"
+data: "2011-01-26"
 pdf: "https://media.seu-e.cat/acteca/808790004/2011/a76a85f4-1ed5-4e91-b37b-d23c6bad3dca/PLE%2026012011.doc"
 pagines: 1
 paraules: 1853

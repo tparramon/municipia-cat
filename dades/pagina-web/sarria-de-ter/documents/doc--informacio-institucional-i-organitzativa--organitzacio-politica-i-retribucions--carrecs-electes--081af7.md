@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 01. ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 25 DE GENER DE 2023"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2023/07/25-01-2023.pdf"
-data: "2023"
+data: "2023-01-25"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2023/07/25-01-2023.pdf"
 pagines: 27
 paraules: 8851

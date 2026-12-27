@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810170005/2011/164f8769-881c-462d-8bb0-0d75c847fe1f/EXTRACTES%20PLE%202011-11-29.pdf"
-data: "2011"
+data: "2011-11-29"
 pdf: "https://media.seu-e.cat/acteca/810170005/2011/164f8769-881c-462d-8bb0-0d75c847fe1f/EXTRACTES%20PLE%202011-11-29.pdf"
 pagines: 7
 paraules: 1108

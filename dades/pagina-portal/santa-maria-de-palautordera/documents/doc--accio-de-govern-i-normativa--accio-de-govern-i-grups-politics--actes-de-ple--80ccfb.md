@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08259"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825920002/2026/da99fac0-1067-4744-becc-792e167196ab/1.%20Acta%201-2026,%20ple%20de%2029-01-2026%20ratificada.pdf"
-data: "2026"
+data: "2026-01-29"
 pdf: "https://media.seu-e.cat/acteca/825920002/2026/da99fac0-1067-4744-becc-792e167196ab/1.%20Acta%201-2026,%20ple%20de%2029-01-2026%20ratificada.pdf"
 pagines: 26
 paraules: 11132

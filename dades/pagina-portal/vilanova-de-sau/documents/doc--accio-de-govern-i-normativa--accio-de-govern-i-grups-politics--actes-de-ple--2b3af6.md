@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2015/33e1271b-287c-47f9-87c9-fb7e275325f6/ACTA%20PLE_ORDINARIA%20%2005102015.pdf"
-data: "2015"
+data: "2015-10-05"
 pdf: "https://media.seu-e.cat/acteca/830360009/2015/33e1271b-287c-47f9-87c9-fb7e275325f6/ACTA%20PLE_ORDINARIA%20%2005102015.pdf"
 pagines: 5
 paraules: 2139

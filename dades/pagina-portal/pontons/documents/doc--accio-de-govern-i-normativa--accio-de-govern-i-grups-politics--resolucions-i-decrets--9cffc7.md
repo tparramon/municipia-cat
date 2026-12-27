@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08168"
 titol: "relació Decrets alcaldia del nº 48/2020 al 72/2020"
 url: "https://seu-e.cat/documents/2942637/0/relaci%C3%B3+decrets+ple+22-12-2020.pdf/47f78ad0-49ab-43d2-9db1-0420ecabd135"
-data: "2020"
+data: "2020-12-22"
 pdf: "https://seu-e.cat/documents/2942637/0/relaci%C3%B3+decrets+ple+22-12-2020.pdf/47f78ad0-49ab-43d2-9db1-0420ecabd135"
 pagines: 1
 paraules: 303

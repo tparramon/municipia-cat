@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "Ordre del dia"
 url: "https://www.arenysdemunt.cat/media/repository/anys/2025/secretaria/Cartell_Ple_ordinari_17-03-2026.pdf"
-data: "2025"
+data: "2026-03-17"
 pdf: "https://www.arenysdemunt.cat/media/repository/anys/2025/secretaria/Cartell_Ple_ordinari_17-03-2026.pdf"
 pagines: 1
 paraules: 446

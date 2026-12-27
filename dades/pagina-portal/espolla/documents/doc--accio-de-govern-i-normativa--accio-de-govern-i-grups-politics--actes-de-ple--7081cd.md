@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2017/60d0b8c6-7c45-42f5-b38e-06f778922954/ACTA_PLE%20ORDI%2019122017.pdf"
-data: "2017"
+data: "2017-12-19"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2017/60d0b8c6-7c45-42f5-b38e-06f778922954/ACTA_PLE%20ORDI%2019122017.pdf"
 pagines: 13
 paraules: 686

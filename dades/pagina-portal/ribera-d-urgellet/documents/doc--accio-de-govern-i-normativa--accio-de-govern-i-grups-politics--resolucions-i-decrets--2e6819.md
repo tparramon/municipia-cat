@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 90/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+90+YOLANDA+RUBIO+24052024.pdf/cfbed662-fef1-4f39-85e3-9c609d426f31"
-data: "2024"
+data: "2024-05-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+90+YOLANDA+RUBIO+24052024.pdf/cfbed662-fef1-4f39-85e3-9c609d426f31"
 pagines: 2
 paraules: 392

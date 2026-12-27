@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710190004/2021/40a5c2ee-393f-417b-8af9-e8629a49b91c/ACTA%20PLE%20EXTRA%20I%20URGENT%20SORTEIG%2020012021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/1710190004/2021/40a5c2ee-393f-417b-8af9-e8629a49b91c/ACTA%20PLE%20EXTRA%20I%20URGENT%20SORTEIG%2020012021.pdf"
 pagines: 4
 paraules: 1324

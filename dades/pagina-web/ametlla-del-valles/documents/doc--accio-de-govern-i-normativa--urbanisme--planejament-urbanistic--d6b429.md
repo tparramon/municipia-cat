@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08005"
 titol: "Aprovació inicial de la modificació puntual del PGOU en l'àmbit del carrer Sant Pere"
 url: "https://www.ametlla.cat/media/repository/documents/2026/territori/anonimitzat_4336-2024_APROVAT_INICIALMENT_PLE_29-06-2026_Signat.pdf"
-data: "2026"
+data: "2026-06-29"
 pdf: "https://www.ametlla.cat/media/repository/documents/2026/territori/anonimitzat_4336-2024_APROVAT_INICIALMENT_PLE_29-06-2026_Signat.pdf"
 pagines: 104
 paraules: 40933

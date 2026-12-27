@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "Acta del ple del 13 de març de 2018"
 url: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2018/2018-03-13_acta.pdf"
-data: "2018"
+data: "2018-03-13"
 pdf: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2018/2018-03-13_acta.pdf"
 pagines: 26
 paraules: 10388

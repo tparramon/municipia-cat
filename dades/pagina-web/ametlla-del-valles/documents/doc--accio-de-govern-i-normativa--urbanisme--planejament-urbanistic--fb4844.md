@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08005"
 titol: "Modificació puntual del Pla General d'Ordenació Municipal a la zona 7b del PERI Mas Dorca"
 url: "https://www.ametlla.cat/media/repository/documents/2025/PROJECTE_MODIF.PARAMETRES_CLAU_7B_APROVAT_DEFINITIVAMENT_CTUB_14-10-2025_Signat.pdf"
-data: "2025"
+data: "2025-10-14"
 pdf: "https://www.ametlla.cat/media/repository/documents/2025/PROJECTE_MODIF.PARAMETRES_CLAU_7B_APROVAT_DEFINITIVAMENT_CTUB_14-10-2025_Signat.pdf"
 pagines: 35
 paraules: 9863

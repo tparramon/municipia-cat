@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08014"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801420002/2017/c890987b-3329-4699-8552-0bc42259cfce/ACTA%20DE%20JUNTA%20DE%20GOVERN%202017-0020%20[Acta%2020%20JGL%2031-10-2017].pdf"
-data: "2017"
+data: "2017-10-31"
 pdf: "https://media.seu-e.cat/acteca/801420002/2017/c890987b-3329-4699-8552-0bc42259cfce/ACTA%20DE%20JUNTA%20DE%20GOVERN%202017-0020%20[Acta%2020%20JGL%2031-10-2017].pdf"
 pagines: 23
 paraules: 9096

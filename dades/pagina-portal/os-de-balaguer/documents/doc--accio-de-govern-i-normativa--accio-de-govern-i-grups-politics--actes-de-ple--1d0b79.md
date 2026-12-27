@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2014/19aefd90-0d4e-4bd1-9aef-4dc1b52f6cc2/Ple22%2022-09-2014%20extraordinari_moci%f3%20suport%20consulta%209N.pdf"
-data: "2014"
+data: "2014-09-22"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2014/19aefd90-0d4e-4bd1-9aef-4dc1b52f6cc2/Ple22%2022-09-2014%20extraordinari_moci%f3%20suport%20consulta%209N.pdf"
 pagines: 2
 paraules: 1543

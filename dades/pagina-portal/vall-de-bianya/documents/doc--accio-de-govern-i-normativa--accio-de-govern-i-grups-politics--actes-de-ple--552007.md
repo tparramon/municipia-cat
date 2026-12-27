@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2018/827c099a-a050-4f25-b86a-697ab8574a26/ACTA_PLE%20GENER%20ORDINARIA%2005032018.pdf"
-data: "2018"
+data: "2018-03-05"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2018/827c099a-a050-4f25-b86a-697ab8574a26/ACTA_PLE%20GENER%20ORDINARIA%2005032018.pdf"
 pagines: 7
 paraules: 2392

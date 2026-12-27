@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni CCA Servei Ocupació"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_SERVEI-LOCAL-DE-OCUPACIO-CCA-2023_07032023.pdf"
-data: "2024"
+data: "2023-03-07"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_SERVEI-LOCAL-DE-OCUPACIO-CCA-2023_07032023.pdf"
 pagines: 5
 paraules: 2041

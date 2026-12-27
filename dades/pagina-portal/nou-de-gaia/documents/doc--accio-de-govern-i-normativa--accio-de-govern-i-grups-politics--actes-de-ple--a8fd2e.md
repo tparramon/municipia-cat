@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43097"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309760009/2019/665f4814-b76d-4e10-8005-b189814f6980/05%20Ple%20Extraordinari%2015-06-2019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/4309760009/2019/665f4814-b76d-4e10-8005-b189814f6980/05%20Ple%20Extraordinari%2015-06-2019.pdf"
 pagines: 10
 paraules: 3563

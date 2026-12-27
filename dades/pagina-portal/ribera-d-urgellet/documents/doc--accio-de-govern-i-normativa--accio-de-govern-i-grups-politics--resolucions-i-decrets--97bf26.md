@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 105/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+105+LLIC+OBRES+DANIEL+TUCA+16082021.pdf/5afc8d1f-8c55-4e32-b37f-4887e925b3a0"
-data: "2021"
+data: "2021-08-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+105+LLIC+OBRES+DANIEL+TUCA+16082021.pdf/5afc8d1f-8c55-4e32-b37f-4887e925b3a0"
 pagines: 2
 paraules: 567

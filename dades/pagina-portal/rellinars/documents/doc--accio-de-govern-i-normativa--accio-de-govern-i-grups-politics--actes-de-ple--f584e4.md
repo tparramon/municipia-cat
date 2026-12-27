@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2016/132088d8-dc54-4cc0-b6c9-4c24bd9b9044/X2016000287%20ACTA%20PLE%207%202016%20ORDINARI%20DATA%2026102016.pdf"
-data: "2016"
+data: "2016-10-26"
 pdf: "https://media.seu-e.cat/acteca/817990004/2016/132088d8-dc54-4cc0-b6c9-4c24bd9b9044/X2016000287%20ACTA%20PLE%207%202016%20ORDINARI%20DATA%2026102016.pdf"
 pagines: 6
 paraules: 348

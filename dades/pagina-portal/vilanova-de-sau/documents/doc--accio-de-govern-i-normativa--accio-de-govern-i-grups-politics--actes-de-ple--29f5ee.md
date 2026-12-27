@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2015/75d5fc47-2ac0-4465-896e-c478044abde4/ACTA%20PLE_EXTRAORDINARIA%2019102015%20.pdf"
-data: "2015"
+data: "2015-10-19"
 pdf: "https://media.seu-e.cat/acteca/830360009/2015/75d5fc47-2ac0-4465-896e-c478044abde4/ACTA%20PLE_EXTRAORDINARIA%2019102015%20.pdf"
 pagines: 5
 paraules: 1980

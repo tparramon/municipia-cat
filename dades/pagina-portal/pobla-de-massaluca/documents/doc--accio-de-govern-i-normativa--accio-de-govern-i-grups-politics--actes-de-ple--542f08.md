@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43110"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311070005/2011/b28610ce-c7cd-43aa-bda5-ea64fc265482/Acta%20sessi%f3%2020-09-2011.pdf"
-data: "2011"
+data: "2011-09-20"
 pdf: "https://media.seu-e.cat/acteca/4311070005/2011/b28610ce-c7cd-43aa-bda5-ea64fc265482/Acta%20sessi%f3%2020-09-2011.pdf"
 pagines: 19
 paraules: 7020

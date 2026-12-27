@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 110/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+110+ADJUDICACI%C3%93+25082021.pdf/0acf1240-efbb-4fa2-8613-08fbf0efc85e"
-data: "2021"
+data: "2021-08-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+110+ADJUDICACI%C3%93+25082021.pdf/0acf1240-efbb-4fa2-8613-08fbf0efc85e"
 pagines: 1
 paraules: 327

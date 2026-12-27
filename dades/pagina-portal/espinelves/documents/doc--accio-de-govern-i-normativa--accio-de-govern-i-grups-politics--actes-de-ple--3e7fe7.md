@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2024/a93ff94f-fb6b-475e-be4d-929beee01cb0/PO%2024042024.pdf"
-data: "2024"
+data: "2024-04-24"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2024/a93ff94f-fb6b-475e-be4d-929beee01cb0/PO%2024042024.pdf"
 pagines: 16
 paraules: 6538

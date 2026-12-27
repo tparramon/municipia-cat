@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2013/caf8209c-328f-4b48-87dd-81605b1a5808/Ac.PLE%202013-05-29%20N%2002%20AprovadaSignada.pdf"
-data: "2013"
+data: "2013-05-29"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2013/caf8209c-328f-4b48-87dd-81605b1a5808/Ac.PLE%202013-05-29%20N%2002%20AprovadaSignada.pdf"
 pagines: 9
 paraules: 4861

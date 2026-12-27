@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "Acta"
 url: "https://www.arenysdemunt.cat/media/repository/anys/2023/secretaria/Acta_Ple_17-6-2023__Constitucio_nou_Ajuntament_.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://www.arenysdemunt.cat/media/repository/anys/2023/secretaria/Acta_Ple_17-6-2023__Constitucio_nou_Ajuntament_.pdf"
 pagines: 7
 paraules: 1727

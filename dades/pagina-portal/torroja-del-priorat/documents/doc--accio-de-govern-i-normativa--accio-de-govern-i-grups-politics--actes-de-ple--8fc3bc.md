@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315410007/2021/d7b58c92-2f05-48d6-809b-8f8b7abfb728/Acta%20Ple%2021-04-2021.pdf"
-data: "2021"
+data: "2021-04-21"
 pdf: "https://media.seu-e.cat/acteca/4315410007/2021/d7b58c92-2f05-48d6-809b-8f8b7abfb728/Acta%20Ple%2021-04-2021.pdf"
 pagines: 8
 paraules: 2924

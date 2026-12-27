@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2025/fb4fc8fb-7b53-457b-abea-316ec35118ef/ACTA%20DEL%20PLE%20D%27ABRIL%20DE%202025%2007042025.pdf"
-data: "2025"
+data: "2025-04-07"
 pdf: "https://media.seu-e.cat/acteca/810000000/2025/fb4fc8fb-7b53-457b-abea-316ec35118ef/ACTA%20DEL%20PLE%20D%27ABRIL%20DE%202025%2007042025.pdf"
 pagines: 44
 paraules: 23763

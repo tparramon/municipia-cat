@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2021/8c8a3b5c-7c6d-42a2-94e7-29d56a321535/Acta%20Ple%206%20-%202021-10-05_Ordinari.pdf"
-data: "2021"
+data: "2021-10-05"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2021/8c8a3b5c-7c6d-42a2-94e7-29d56a321535/Acta%20Ple%206%20-%202021-10-05_Ordinari.pdf"
 pagines: 51
 paraules: 21813

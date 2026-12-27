@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 74/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+75+PAGAMENTS+JULIOL+24072025.pdf/e164e8b3-799e-42f7-9f19-cd08641174e0"
-data: "2025"
+data: "2025-07-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+75+PAGAMENTS+JULIOL+24072025.pdf/e164e8b3-799e-42f7-9f19-cd08641174e0"
 pagines: 3
 paraules: 680

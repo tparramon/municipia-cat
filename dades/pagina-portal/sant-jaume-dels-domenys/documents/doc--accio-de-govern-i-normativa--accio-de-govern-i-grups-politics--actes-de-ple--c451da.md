@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2017/fb345dde-de3c-4f4b-aa95-0da5b0715a29/ACTA%20DEL%20PLE%202017-0004%20[ACTA%20PLE%20EXTRAORDNIARI%2008-10-2017].pdf"
-data: "2017"
+data: "2017-10-08"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2017/fb345dde-de3c-4f4b-aa95-0da5b0715a29/ACTA%20DEL%20PLE%202017-0004%20[ACTA%20PLE%20EXTRAORDNIARI%2008-10-2017].pdf"
 pagines: 8
 paraules: 4225

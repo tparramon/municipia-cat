@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08278"
 titol: "Atorgament de subvencions de concurrència competitiva per a entitats 2024"
 url: "https://www.taradell.cat/documents/atorgament-de-subvencions-de-concurrencia-competitiva-per-a-entitats-2024-12072024-113059.pdf"
-data: "2024"
+data: "2024-07-12"
 pdf: "https://www.taradell.cat/documents/atorgament-de-subvencions-de-concurrencia-competitiva-per-a-entitats-2024-12072024-113059.pdf"
 pagines: 3
 paraules: 818

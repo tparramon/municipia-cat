@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301730008/2015/4b7a3cb5-1f47-4c7e-9a2a-59469fb9964f/Acta%20Ple%20organitzaci%f3%2019-06-2015.pdf"
-data: "2015"
+data: "2015-06-19"
 pdf: "https://media.seu-e.cat/acteca/4301730008/2015/4b7a3cb5-1f47-4c7e-9a2a-59469fb9964f/Acta%20Ple%20organitzaci%f3%2019-06-2015.pdf"
 pagines: 4
 paraules: 1616

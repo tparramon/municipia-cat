@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17183"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718330008/2022/1d137184-d6f7-4916-a021-de8a5bd27bc0/ACTA%20PLE%2025042022.pdf"
-data: "2022"
+data: "2022-04-25"
 pdf: "https://media.seu-e.cat/acteca/1718330008/2022/1d137184-d6f7-4916-a021-de8a5bd27bc0/ACTA%20PLE%2025042022.pdf"
 pagines: 71
 paraules: 36136

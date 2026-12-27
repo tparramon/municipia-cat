@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25110"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511090004/2017/106eb988-8184-46e1-8ab9-412c202f0571/Ple23112017.pdf"
-data: "2017"
+data: "2017-11-23"
 pdf: "https://media.seu-e.cat/acteca/2511090004/2017/106eb988-8184-46e1-8ab9-412c202f0571/Ple23112017.pdf"
 pagines: 3
 paraules: 626

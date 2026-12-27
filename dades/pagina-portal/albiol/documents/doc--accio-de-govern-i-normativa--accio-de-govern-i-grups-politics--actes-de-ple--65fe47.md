@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2020/ce432609-b77b-4e88-b695-9c99de59221b/2-acta%20ple%2017-7-2020.pdf"
-data: "2020"
+data: "2020-07-17"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2020/ce432609-b77b-4e88-b695-9c99de59221b/2-acta%20ple%2017-7-2020.pdf"
 pagines: 26
 paraules: 13276

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 28 de desembre de 2021"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/24_ACTA_JGL_28-12-2021.pdf"
-data: "2021"
+data: "2021-12-28"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/24_ACTA_JGL_28-12-2021.pdf"
 pagines: 14
 paraules: 7035

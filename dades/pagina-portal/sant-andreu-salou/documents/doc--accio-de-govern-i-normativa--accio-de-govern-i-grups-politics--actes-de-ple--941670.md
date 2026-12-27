@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2021/4622e862-6f06-4454-b0cb-e1a32ca24b89/acta%20ple%20ordinari%20sas%2027102021.pdf"
-data: "2021"
+data: "2021-10-27"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2021/4622e862-6f06-4454-b0cb-e1a32ca24b89/acta%20ple%20ordinari%20sas%2027102021.pdf"
 pagines: 15
 paraules: 6661

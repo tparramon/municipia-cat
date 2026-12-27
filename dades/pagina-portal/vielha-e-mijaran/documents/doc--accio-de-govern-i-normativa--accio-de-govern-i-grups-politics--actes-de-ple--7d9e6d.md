@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25243"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524300000/2023/c1535a5c-397f-4e94-a5c3-6d0991edde9a/ACTA%20DEL%20PLE%202023-0002%20[Acta%20session%20ordinaria%2029-3-2023].pdf"
-data: "2023"
+data: "2023-03-29"
 pdf: "https://media.seu-e.cat/acteca/2524300000/2023/c1535a5c-397f-4e94-a5c3-6d0991edde9a/ACTA%20DEL%20PLE%202023-0002%20[Acta%20session%20ordinaria%2029-3-2023].pdf"
 pagines: 20
 paraules: 8041

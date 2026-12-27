@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 179/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+179+LLIC+OBRES+CAL+MORA+02122024.pdf/f9c01828-fcce-4d82-86c0-9d55634ca744"
-data: "2024"
+data: "2024-12-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+179+LLIC+OBRES+CAL+MORA+02122024.pdf/f9c01828-fcce-4d82-86c0-9d55634ca744"
 pagines: 5
 paraules: 1351

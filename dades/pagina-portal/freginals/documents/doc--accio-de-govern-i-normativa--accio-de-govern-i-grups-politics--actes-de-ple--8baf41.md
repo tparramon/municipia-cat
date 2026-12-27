@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43062"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306290004/2020/b88e81dc-07f9-4f52-881d-2fa89a6382a2/Ple%20ordinari%2025-06-2020.pdf"
-data: "2020"
+data: "2020-06-25"
 pdf: "https://media.seu-e.cat/acteca/4306290004/2020/b88e81dc-07f9-4f52-881d-2fa89a6382a2/Ple%20ordinari%2025-06-2020.pdf"
 pagines: 83
 paraules: 34191

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2021/f41c61be-c309-4491-a64a-e61945b16327/9.-ACTA%2026-07-2021.pdf"
-data: "2021"
+data: "2021-07-26"
 pdf: "https://media.seu-e.cat/acteca/825360009/2021/f41c61be-c309-4491-a64a-e61945b16327/9.-ACTA%2026-07-2021.pdf"
 pagines: 9
 paraules: 2908

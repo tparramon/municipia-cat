@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08095"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809580001/2019/2fa32b84-a208-41d3-994d-3d396cd4b281/ACTA%20PLE%20SESSI%d3%20EXTRAORDIN%c0RIA%2030042020.pdf"
-data: "2019"
+data: "2020-04-30"
 pdf: "https://media.seu-e.cat/acteca/809580001/2019/2fa32b84-a208-41d3-994d-3d396cd4b281/ACTA%20PLE%20SESSI%d3%20EXTRAORDIN%c0RIA%2030042020.pdf"
 pagines: 3
 paraules: 198

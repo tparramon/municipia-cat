@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2012/fea89bf2-3c70-499c-bb7d-de519241d223/Acta%20ple%20ordinari%2030-01-2012.doc"
-data: "2012"
+data: "2012-01-30"
 pdf: "https://media.seu-e.cat/acteca/822860009/2012/fea89bf2-3c70-499c-bb7d-de519241d223/Acta%20ple%20ordinari%2030-01-2012.doc"
 pagines: 1
 paraules: 3450

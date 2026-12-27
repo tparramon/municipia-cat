@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711940003/2022/a21684bb-2224-4992-8815-0cd085445330/ACTA%20DE%20PLE%2026072022.pdf"
-data: "2022"
+data: "2022-07-26"
 pdf: "https://media.seu-e.cat/acteca/1711940003/2022/a21684bb-2224-4992-8815-0cd085445330/ACTA%20DE%20PLE%2026072022.pdf"
 pagines: 53
 paraules: 19290

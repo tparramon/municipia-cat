@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2023/d393eeef-6f53-406a-8f47-87ab196fc8d0/Acta%208-2023%20del%2027-10-2023.pdf"
-data: "2023"
+data: "2023-10-27"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2023/d393eeef-6f53-406a-8f47-87ab196fc8d0/Acta%208-2023%20del%2027-10-2023.pdf"
 pagines: 5
 paraules: 1507

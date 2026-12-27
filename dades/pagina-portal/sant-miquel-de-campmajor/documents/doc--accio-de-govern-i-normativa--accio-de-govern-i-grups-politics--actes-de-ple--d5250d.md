@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2026/2d2a62cf-97bc-4786-9c05-bbd93f9ebde6/ACTA%20PLE%20ORDINARI%2017092026.pdf"
-data: "2026"
+data: "2026-09-17"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2026/2d2a62cf-97bc-4786-9c05-bbd93f9ebde6/ACTA%20PLE%20ORDINARI%2017092026.pdf"
 pagines: 21
 paraules: 7716

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716550006/2018/71eff8b8-afd4-46a5-95eb-d6dcab3e3b1c/Acta%20sessi%f3%20Ple%2024052018.pdf"
-data: "2018"
+data: "2018-05-24"
 pdf: "https://media.seu-e.cat/acteca/1716550006/2018/71eff8b8-afd4-46a5-95eb-d6dcab3e3b1c/Acta%20sessi%f3%20Ple%2024052018.pdf"
 pagines: 30
 paraules: 1870

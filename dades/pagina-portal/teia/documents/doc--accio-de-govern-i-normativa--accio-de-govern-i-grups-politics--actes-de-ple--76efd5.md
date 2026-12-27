@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08281"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828190004/2015/4432d1cf-4174-47b7-aca2-33a2cd428d64/A3%20ACTA%20PLE2015-03-19.pdf"
-data: "2015"
+data: "2015-03-19"
 pdf: "https://media.seu-e.cat/acteca/828190004/2015/4432d1cf-4174-47b7-aca2-33a2cd428d64/A3%20ACTA%20PLE2015-03-19.pdf"
 pagines: 48
 paraules: 25390

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2019/08a8858f-06be-42fd-85a6-2f8f9ce022ac/20190306_Acta_ACTA%20DEL%20PLE%202019-0001%20[ACTA%20PLE%20EXTRAORDINA%20URGENT%2013-02-2019].pdf"
-data: "2019"
+data: "2019-02-13"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2019/08a8858f-06be-42fd-85a6-2f8f9ce022ac/20190306_Acta_ACTA%20DEL%20PLE%202019-0001%20[ACTA%20PLE%20EXTRAORDINA%20URGENT%2013-02-2019].pdf"
 pagines: 7
 paraules: 3161

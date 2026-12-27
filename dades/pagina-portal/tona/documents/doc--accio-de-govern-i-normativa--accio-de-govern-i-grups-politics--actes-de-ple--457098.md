@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2017/97f70629-292f-455a-a52a-4cd39a054b2f/Acta%20de%20la%20sessi%f3%20de%20la%20Junta%20de%20Govern%20Local%20del%20dia%2027-11-2017.pdf"
-data: "2017"
+data: "2017-11-27"
 pdf: "https://media.seu-e.cat/acteca/828300000/2017/97f70629-292f-455a-a52a-4cd39a054b2f/Acta%20de%20la%20sessi%f3%20de%20la%20Junta%20de%20Govern%20Local%20del%20dia%2027-11-2017.pdf"
 pagines: 14
 paraules: 5329

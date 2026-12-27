@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2015/833c66fb-4e5f-4f4e-875b-bf6cefe6d1e8/ACTA%20PLE%2020-07-2015.pdf"
-data: "2015"
+data: "2015-07-20"
 pdf: "https://media.seu-e.cat/acteca/816400000/2015/833c66fb-4e5f-4f4e-875b-bf6cefe6d1e8/ACTA%20PLE%2020-07-2015.pdf"
 pagines: 16
 paraules: 6128

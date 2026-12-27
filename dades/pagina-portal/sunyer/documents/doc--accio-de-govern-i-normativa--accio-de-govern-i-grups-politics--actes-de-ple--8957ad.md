@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2018/55e98ad5-a402-44f4-baa4-af39e2e95b47/PLE%20ordinari%2026-01-18.pdf"
-data: "2026-01-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2018/55e98ad5-a402-44f4-baa4-af39e2e95b47/PLE%20ordinari%2026-01-18.pdf"
 pagines: 11
 paraules: 5351

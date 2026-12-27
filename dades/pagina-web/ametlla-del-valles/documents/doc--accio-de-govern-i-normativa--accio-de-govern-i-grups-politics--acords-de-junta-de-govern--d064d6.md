@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 16 de novembre de 2020"
 url: "https://www.ametlla.cat/media/repository/jgl/2020/NOVEMBRE/JGL_16112020.pdf"
-data: "2020"
+data: "2020-11-16"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2020/NOVEMBRE/JGL_16112020.pdf"
 pagines: 2
 paraules: 497

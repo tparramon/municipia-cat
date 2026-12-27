@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "Convocatòria del Ple del 18 de setembre de 2018"
 url: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2018/2018-09-18_convocatoria.pdf"
-data: "2018"
+data: "2018-09-18"
 pdf: "https://www.perafita.cat/media/repository/documents_oficials/actes_del_ple/2018/2018-09-18_convocatoria.pdf"
 pagines: 1
 paraules: 294

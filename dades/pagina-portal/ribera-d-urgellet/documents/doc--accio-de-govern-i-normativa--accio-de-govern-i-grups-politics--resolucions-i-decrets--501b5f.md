@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 97/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+97+LLIC+OBRES+TELEFONICA+06102025.pdf/d64c0cfb-4927-458e-b85e-a8c52713bdcb"
-data: "2025"
+data: "2025-10-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+97+LLIC+OBRES+TELEFONICA+06102025.pdf/d64c0cfb-4927-458e-b85e-a8c52713bdcb"
 pagines: 5
 paraules: 1322

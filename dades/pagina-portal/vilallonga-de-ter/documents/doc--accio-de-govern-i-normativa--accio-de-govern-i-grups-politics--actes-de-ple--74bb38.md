@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2022/429ec5dc-d6db-4904-9220-b0a85a13bbba/ACTA%203%20PLE%2021062022%20ORDINARI.pdf"
-data: "2022"
+data: "2022-06-21"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2022/429ec5dc-d6db-4904-9220-b0a85a13bbba/ACTA%203%20PLE%2021062022%20ORDINARI.pdf"
 pagines: 40
 paraules: 13594

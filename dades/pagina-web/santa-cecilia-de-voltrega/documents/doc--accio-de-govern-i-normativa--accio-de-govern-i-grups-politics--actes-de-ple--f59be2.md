@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Convocatòria del Ple ordinari del dia 27 de gener de 2026"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2026/1_2026_27012026/DEC_CONVOCATORIA_PLE_ORDINARI_27012026_20012026.pdf"
-data: "2026"
+data: "2026-01-27"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2026/1_2026_27012026/DEC_CONVOCATORIA_PLE_ORDINARI_27012026_20012026.pdf"
 pagines: 1
 paraules: 392

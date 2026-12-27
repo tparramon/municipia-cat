@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "25067"
 titol: "2025/03/31"
 url: "https://seu-e.cat/documents/29339/18666742/31-03-2025/ef74965b-4581-458d-b3e8-ed1cd9cfbbf1"
-data: "2025"
+data: "2025-03-31"
 pdf: "https://seu-e.cat/documents/29339/18666742/31-03-2025/ef74965b-4581-458d-b3e8-ed1cd9cfbbf1"
 pagines: 13
 paraules: 6015

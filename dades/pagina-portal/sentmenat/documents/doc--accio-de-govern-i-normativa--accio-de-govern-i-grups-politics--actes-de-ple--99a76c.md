@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2024/969d7f7b-58a0-4cc0-9408-1cd8ffb2bf19/ACTA%20DEL%20PLE%202024-0003%20[ACTA%20PLE%2004-04-24].pdf"
-data: "2004-04-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/826710007/2024/969d7f7b-58a0-4cc0-9408-1cd8ffb2bf19/ACTA%20DEL%20PLE%202024-0003%20[ACTA%20PLE%2004-04-24].pdf"
 pagines: 17
 paraules: 6717

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2021/6e3efe18-de5d-4b08-8c49-e1d4673aefd1/ACTA_PLE%2001_2020%20EXTRA_URGENT%2020012021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2021/6e3efe18-de5d-4b08-8c49-e1d4673aefd1/ACTA_PLE%2001_2020%20EXTRA_URGENT%2020012021.pdf"
 pagines: 5
 paraules: 316

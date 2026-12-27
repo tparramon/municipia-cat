@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2506420002/2010/12ad7b75-1457-4d6c-ba39-717594068cb4/Acta8%20ORDINARIA%2013-10-2010.doc"
-data: "2010"
+data: "2010-10-13"
 pdf: "https://media.seu-e.cat/acteca/2506420002/2010/12ad7b75-1457-4d6c-ba39-717594068cb4/Acta8%20ORDINARIA%2013-10-2010.doc"
 pagines: 1
 paraules: 1978

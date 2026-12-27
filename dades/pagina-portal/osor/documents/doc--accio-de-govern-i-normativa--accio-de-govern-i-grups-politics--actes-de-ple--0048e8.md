@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2019/750863d3-2012-4502-a29f-d6a46c944921/Acta%2008-2019%20PE%20%2009-07-2019%20organitzacio%20i%20funcionament.pdf"
-data: "2019"
+data: "2019-07-09"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2019/750863d3-2012-4502-a29f-d6a46c944921/Acta%2008-2019%20PE%20%2009-07-2019%20organitzacio%20i%20funcionament.pdf"
 pagines: 12
 paraules: 4508

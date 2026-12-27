@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2022/f527c96b-7f3d-409b-a07c-dc22a80bada3/3.ACTA%20PLE%2013-04-22%20extraordinaria.pdf"
-data: "2013-04-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2022/f527c96b-7f3d-409b-a07c-dc22a80bada3/3.ACTA%20PLE%2013-04-22%20extraordinaria.pdf"
 pagines: 26
 paraules: 11945

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715820002/2014/479b3df8-12fb-46f6-85cc-a2a9f9a37bda/Acta%202014-11-28.pdf"
-data: "2014"
+data: "2014-11-28"
 pdf: "https://media.seu-e.cat/acteca/1715820002/2014/479b3df8-12fb-46f6-85cc-a2a9f9a37bda/Acta%202014-11-28.pdf"
 pagines: 14
 paraules: 6174

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2016/0801ac41-24b3-41a8-bc34-0757e31940d0/ACTA%20PLE%20EX.%2020-10-2016.pdf"
-data: "2016"
+data: "2016-10-20"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2016/0801ac41-24b3-41a8-bc34-0757e31940d0/ACTA%20PLE%20EX.%2020-10-2016.pdf"
 pagines: 4
 paraules: 2033

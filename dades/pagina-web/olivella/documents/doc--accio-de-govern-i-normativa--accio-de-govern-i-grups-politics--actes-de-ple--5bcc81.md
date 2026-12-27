@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "Convocatòria ple ordinari 30 d'abril 2024"
 url: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_30-04-2024/decretconvocatoriapleabril2024.pdf"
-data: "2024"
+data: "2024-04-30"
 pdf: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_30-04-2024/decretconvocatoriapleabril2024.pdf"
 pagines: 3
 paraules: 1349

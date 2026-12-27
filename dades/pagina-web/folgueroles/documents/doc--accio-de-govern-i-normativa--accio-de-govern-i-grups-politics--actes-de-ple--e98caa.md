@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta del ple ordinari del 30 d'abril de 2024"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2024/ACTA_PLE_30042024_SIGNADA.pdf"
-data: "2024"
+data: "2024-04-30"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2024/ACTA_PLE_30042024_SIGNADA.pdf"
 pagines: 22
 paraules: 10674

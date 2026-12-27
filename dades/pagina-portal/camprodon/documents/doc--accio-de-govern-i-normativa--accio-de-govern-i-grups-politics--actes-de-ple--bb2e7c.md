@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703910007/2019/bab6e996-1457-4568-a335-1e12a74ccf05/Acta%20Ple%2026-03-2019%20-%20O.pdf"
-data: "2019"
+data: "2019-03-26"
 pdf: "https://media.seu-e.cat/acteca/1703910007/2019/bab6e996-1457-4568-a335-1e12a74ccf05/Acta%20Ple%2026-03-2019%20-%20O.pdf"
 pagines: 21
 paraules: 7799

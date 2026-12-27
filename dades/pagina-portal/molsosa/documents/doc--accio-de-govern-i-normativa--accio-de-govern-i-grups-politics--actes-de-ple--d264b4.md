@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2012/83010a7f-1d15-4b58-b4b7-db2477babc3f/ACTA28-12-2012.doc"
-data: "2012"
+data: "2012-12-28"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2012/83010a7f-1d15-4b58-b4b7-db2477babc3f/ACTA28-12-2012.doc"
 pagines: 1
 paraules: 1849

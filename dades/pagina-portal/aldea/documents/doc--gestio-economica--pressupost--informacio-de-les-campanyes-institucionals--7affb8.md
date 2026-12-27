@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
 municipi: "43904"
 titol: "Publicitat 2021"
 url: "https://www.seu-e.cat/documents/28831/11205545/publicitat+a+20-12-2021.pdf/ec452e24-e180-41e5-97a8-cf45f02ad942"
-data: "2021"
+data: "2021-12-20"
 pdf: "https://www.seu-e.cat/documents/28831/11205545/publicitat+a+20-12-2021.pdf/ec452e24-e180-41e5-97a8-cf45f02ad942"
 pagines: 4
 paraules: 891

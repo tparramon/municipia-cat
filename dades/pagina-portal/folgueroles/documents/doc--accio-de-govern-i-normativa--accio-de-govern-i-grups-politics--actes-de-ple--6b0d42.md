@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808320002/2024/30c96df7-7ec9-473e-868a-605b20cf7e61/ACORDS%20ADOPTATS%20PLE%2013052024.pdf"
-data: "2024"
+data: "2024-05-13"
 pdf: "https://media.seu-e.cat/acteca/808320002/2024/30c96df7-7ec9-473e-868a-605b20cf7e61/ACORDS%20ADOPTATS%20PLE%2013052024.pdf"
 pagines: 4
 paraules: 1117

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2017/c414beda-7bbd-4101-b66e-7838351af504/ACTA%20DEL%20PLE%202017-0009%20[ACTA%20PLE%20ORDINARI%2022-12-2017].pdf"
-data: "2017"
+data: "2017-12-22"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2017/c414beda-7bbd-4101-b66e-7838351af504/ACTA%20DEL%20PLE%202017-0009%20[ACTA%20PLE%20ORDINARI%2022-12-2017].pdf"
 pagines: 35
 paraules: 17982

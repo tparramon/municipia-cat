@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2011/8c9a30aa-928e-4a7c-bde3-bbd0578fbb0f/ACTA%20PLE%20ORDINARI%2027-07-11.pdf"
-data: "2027-07-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/829000000/2011/8c9a30aa-928e-4a7c-bde3-bbd0578fbb0f/ACTA%20PLE%20ORDINARI%2027-07-11.pdf"
 pagines: 8
 paraules: 3622

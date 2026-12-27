@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2012/62885eb0-e794-4eb2-9093-f5095691211a/Acta%20ple%20extra.%2018-06-2012.doc"
-data: "2012"
+data: "2012-06-18"
 pdf: "https://media.seu-e.cat/acteca/822860009/2012/62885eb0-e794-4eb2-9093-f5095691211a/Acta%20ple%20extra.%2018-06-2012.doc"
 pagines: 1
 paraules: 6125

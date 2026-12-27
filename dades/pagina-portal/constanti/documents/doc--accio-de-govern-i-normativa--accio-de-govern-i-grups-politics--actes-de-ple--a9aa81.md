@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2021/d24c7b3e-073f-48a2-b1f5-fa40f2c0e334/ACTA%20AP%2008-21%20-%2014-10-21.pdf"
-data: "2014-10-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2021/d24c7b3e-073f-48a2-b1f5-fa40f2c0e334/ACTA%20AP%2008-21%20-%2014-10-21.pdf"
 pagines: 34
 paraules: 14651

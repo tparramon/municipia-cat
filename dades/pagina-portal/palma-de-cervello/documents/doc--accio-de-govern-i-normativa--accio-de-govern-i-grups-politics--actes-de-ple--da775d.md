@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890580001/2013/1bf53e6e-b7c9-4d89-994d-804c39a2b88d/ACTA%20PLE%20NUM.%205,%2013-09-2013.pdf"
-data: "2013"
+data: "2013-09-13"
 pdf: "https://media.seu-e.cat/acteca/890580001/2013/1bf53e6e-b7c9-4d89-994d-804c39a2b88d/ACTA%20PLE%20NUM.%205,%2013-09-2013.pdf"
 pagines: 5
 paraules: 1838

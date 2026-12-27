@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 135/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+135+PRIMERA+OCUPACIO+ANGELA+VILARRUBLA+C%29LLOC+6+ADRALL+16092024.pdf/a1edc0ac-3b88-4216-8bcd-30684cc076c7"
-data: "2024"
+data: "2024-09-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+135+PRIMERA+OCUPACIO+ANGELA+VILARRUBLA+C%29LLOC+6+ADRALL+16092024.pdf/a1edc0ac-3b88-4216-8bcd-30684cc076c7"
 pagines: 4
 paraules: 771

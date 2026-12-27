@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2026/bdfb8afc-0998-4c6b-9389-c1317acb38b2/Acta%20Ple%20ordinari%2003-07-2026.pdf"
-data: "2026"
+data: "2026-07-03"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2026/bdfb8afc-0998-4c6b-9389-c1317acb38b2/Acta%20Ple%20ordinari%2003-07-2026.pdf"
 pagines: 14
 paraules: 3621

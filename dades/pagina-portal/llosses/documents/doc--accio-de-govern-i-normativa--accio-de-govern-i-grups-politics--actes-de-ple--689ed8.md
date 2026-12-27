@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2025/be2babf3-416a-4792-a86d-58780ab731e0/ACTA_PLE_9_03122025_EXTRAORDINARI_URGENT_AN..pdf"
-data: "2025"
+data: "2025-12-03"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2025/be2babf3-416a-4792-a86d-58780ab731e0/ACTA_PLE_9_03122025_EXTRAORDINARI_URGENT_AN..pdf"
 pagines: 4
 paraules: 2098

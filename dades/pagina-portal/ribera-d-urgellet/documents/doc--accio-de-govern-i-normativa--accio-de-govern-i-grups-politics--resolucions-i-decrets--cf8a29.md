@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 25/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+25+LLIC+OBRES+CAL+MARQUES+NAU+1+19022024.pdf/8f5e0052-8db3-41da-9f82-75ac32a0b263"
-data: "2024"
+data: "2024-02-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+25+LLIC+OBRES+CAL+MARQUES+NAU+1+19022024.pdf/8f5e0052-8db3-41da-9f82-75ac32a0b263"
 pagines: 5
 paraules: 1091

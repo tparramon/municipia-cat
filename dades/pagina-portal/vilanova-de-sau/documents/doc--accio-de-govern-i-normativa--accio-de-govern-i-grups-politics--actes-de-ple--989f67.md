@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2021/e45ca5a6-6231-4ec5-b0ef-3f2ff4ff8c97/ACTA_PLE_2021_9_SESSIO%20EXTRAORDINARIA%2022%20DE%20NOVEMBRE%20DE%202021_15112021.pdf"
-data: "2021"
+data: "2021-11-15"
 pdf: "https://media.seu-e.cat/acteca/830360009/2021/e45ca5a6-6231-4ec5-b0ef-3f2ff4ff8c97/ACTA_PLE_2021_9_SESSIO%20EXTRAORDINARIA%2022%20DE%20NOVEMBRE%20DE%202021_15112021.pdf"
 pagines: 16
 paraules: 7178

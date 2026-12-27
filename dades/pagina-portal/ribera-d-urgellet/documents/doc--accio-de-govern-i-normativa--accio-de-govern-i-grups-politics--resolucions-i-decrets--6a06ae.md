@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 104/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+104+IVAN+BERNADO+21102025.pdf/9ab9f6f0-f7a2-414e-8f3e-a39e181c6de3"
-data: "2025"
+data: "2025-10-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+104+IVAN+BERNADO+21102025.pdf/9ab9f6f0-f7a2-414e-8f3e-a39e181c6de3"
 pagines: 2
 paraules: 547

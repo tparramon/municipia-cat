@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824180001/2023/5b91e187-265d-43cc-9026-63b1920d61ae/ACTA_PLE%201_2023%20ORDINARI%2013022023.pdf"
-data: "2023"
+data: "2023-02-13"
 pdf: "https://media.seu-e.cat/acteca/824180001/2023/5b91e187-265d-43cc-9026-63b1920d61ae/ACTA_PLE%201_2023%20ORDINARI%2013022023.pdf"
 pagines: 4
 paraules: 1684

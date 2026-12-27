@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Modificació de pressupost 16/2022"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2022/decret-2022decr000634-modificaciode-pressupost-16_2022-per-transferencia-de-credits-03112022.pdf/view"
-data: "2022"
+data: "2022-11-03"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2022/decret-2022decr000634-modificaciode-pressupost-16_2022-per-transferencia-de-credits-03112022.pdf/view"
 pagines: 5
 paraules: 653

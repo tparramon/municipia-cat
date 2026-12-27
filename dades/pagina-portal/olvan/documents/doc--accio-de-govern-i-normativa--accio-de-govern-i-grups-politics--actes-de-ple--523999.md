@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814450006/2018/d677e752-cb77-4ec7-963c-fc3757c23446/ACTA%20PLE%208-10-2018%20ANONIMITZADA.pdf"
-data: "2018"
+data: "2018-10-08"
 pdf: "https://media.seu-e.cat/acteca/814450006/2018/d677e752-cb77-4ec7-963c-fc3757c23446/ACTA%20PLE%208-10-2018%20ANONIMITZADA.pdf"
 pagines: 25
 paraules: 11471

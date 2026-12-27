@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2022/80298dc3-92c2-4e14-b4cb-1b14746bd492/ACTA%20PLE%2001%2008-02-2022_febrer_ordinaria.pdf"
-data: "2022"
+data: "2022-02-08"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2022/80298dc3-92c2-4e14-b4cb-1b14746bd492/ACTA%20PLE%2001%2008-02-2022_febrer_ordinaria.pdf"
 pagines: 16
 paraules: 7005

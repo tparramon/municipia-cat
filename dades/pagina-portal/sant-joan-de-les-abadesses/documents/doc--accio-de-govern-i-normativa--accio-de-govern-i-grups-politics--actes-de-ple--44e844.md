@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2017/8a317ae3-03a0-4d29-8400-9165563ff1a1/ACTAS%20PLE%20DE%2025102017%20SIGNADA.pdf"
-data: "2017"
+data: "2017-10-25"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2017/8a317ae3-03a0-4d29-8400-9165563ff1a1/ACTAS%20PLE%20DE%2025102017%20SIGNADA.pdf"
 pagines: 6
 paraules: 354

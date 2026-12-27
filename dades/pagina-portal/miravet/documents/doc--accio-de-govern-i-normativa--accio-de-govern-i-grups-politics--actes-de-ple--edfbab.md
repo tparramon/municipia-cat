@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43084"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308460009/2013/b5332062-6758-4a52-b7f2-6800ad983008/PLE_012013_13032013_signat.pdf"
-data: "2013"
+data: "2013-03-13"
 pdf: "https://media.seu-e.cat/acteca/4308460009/2013/b5332062-6758-4a52-b7f2-6800ad983008/PLE_012013_13032013_signat.pdf"
 pagines: 13
 paraules: 4971

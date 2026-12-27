@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2023/6b0be530-de1d-4f90-89cb-81ae2f559ea7/ACTA_PLE_2023_4_PLE%20EXTRAORDINARI%20I%20URGENT%20DEL%20DIA%202%20DE%20MAIG%20DE%202023_02052023.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/800230008/2023/6b0be530-de1d-4f90-89cb-81ae2f559ea7/ACTA_PLE_2023_4_PLE%20EXTRAORDINARI%20I%20URGENT%20DEL%20DIA%202%20DE%20MAIG%20DE%202023_02052023.pdf"
 pagines: 2
 paraules: 360

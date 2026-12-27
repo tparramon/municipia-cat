@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinaria del Ple del dia 3 de maig de 2022"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_03/ACTA_PLE_2022_3_ORDINARI_03052022.pdf"
-data: "2022"
+data: "2022-05-03"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2022/2022_03/ACTA_PLE_2022_3_ORDINARI_03052022.pdf"
 pagines: 13
 paraules: 5780

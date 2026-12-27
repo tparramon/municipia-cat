@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2019/2866492c-19c9-4bd5-82e7-65a1e769781e/6-ACTA%20DE%20SESSI%d3%20DEL%20PLE%20DE%2004122019.pdf"
-data: "2019"
+data: "2019-12-04"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2019/2866492c-19c9-4bd5-82e7-65a1e769781e/6-ACTA%20DE%20SESSI%d3%20DEL%20PLE%20DE%2004122019.pdf"
 pagines: 4
 paraules: 734

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2024/a51d55d8-95f5-4d38-83e7-15c97d0045f1/6-ACTA_PLE-05-09-2024_SIGNAT.pdf"
-data: "2024"
+data: "2024-09-05"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2024/a51d55d8-95f5-4d38-83e7-15c97d0045f1/6-ACTA_PLE-05-09-2024_SIGNAT.pdf"
 pagines: 10
 paraules: 2387

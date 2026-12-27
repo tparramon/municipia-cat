@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08271"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827110007/2011/5aef7365-2617-4a7f-9877-88a1b3417381/acta%2006062011%20aprov.%208062011.pdf"
-data: "2011"
+data: "2011-06-06"
 pdf: "https://media.seu-e.cat/acteca/827110007/2011/5aef7365-2617-4a7f-9877-88a1b3417381/acta%2006062011%20aprov.%208062011.pdf"
 pagines: 6
 paraules: 1967

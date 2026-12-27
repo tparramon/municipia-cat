@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2019/f05902f3-3aff-43df-bed3-2fbad587e231/ACTA_PLE%20ORDINARI%20OCTUBRE%2003102019.pdf"
-data: "2019"
+data: "2019-10-03"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2019/f05902f3-3aff-43df-bed3-2fbad587e231/ACTA_PLE%20ORDINARI%20OCTUBRE%2003102019.pdf"
 pagines: 15
 paraules: 1039

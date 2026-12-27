@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2015/1aa7eb04-7fe0-43a0-8b24-8e1a343f34c7/Acta%20del%20Ple%207-2015%20de%2007-07-2015.pdf"
-data: "2015"
+data: "2015-07-07"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2015/1aa7eb04-7fe0-43a0-8b24-8e1a343f34c7/Acta%20del%20Ple%207-2015%20de%2007-07-2015.pdf"
 pagines: 10
 paraules: 3488

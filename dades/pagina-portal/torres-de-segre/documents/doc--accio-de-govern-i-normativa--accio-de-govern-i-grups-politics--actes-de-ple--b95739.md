@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2013/7c928b68-a6b3-4e82-92d7-f2a94993db35/PLE%202013%2020%20ORDINARIA%202013-03-25.pdf"
-data: "2013"
+data: "2013-03-25"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2013/7c928b68-a6b3-4e82-92d7-f2a94993db35/PLE%202013%2020%20ORDINARIA%202013-03-25.pdf"
 pagines: 17
 paraules: 12858

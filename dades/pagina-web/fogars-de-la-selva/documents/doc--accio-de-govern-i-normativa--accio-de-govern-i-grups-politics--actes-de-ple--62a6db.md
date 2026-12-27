@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Convocatòria Ple dia 08 de març de 2024"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2024/CONVOCATORI_PLE_08032024.pdf"
-data: "2024"
+data: "2024-03-08"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2024/CONVOCATORI_PLE_08032024.pdf"
 pagines: 1
 paraules: 164

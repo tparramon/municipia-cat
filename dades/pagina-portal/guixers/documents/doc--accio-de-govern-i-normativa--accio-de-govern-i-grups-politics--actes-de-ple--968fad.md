@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511160009/2017/248d0b9e-d9a6-47dd-995b-2bc01367425c/ACTA%207%2027-07-17.pdf"
-data: "2027-07-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/2511160009/2017/248d0b9e-d9a6-47dd-995b-2bc01367425c/ACTA%207%2027-07-17.pdf"
 pagines: 30
 paraules: 14182

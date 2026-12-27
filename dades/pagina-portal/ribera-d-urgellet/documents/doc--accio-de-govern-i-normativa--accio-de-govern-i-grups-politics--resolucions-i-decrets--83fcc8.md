@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 121/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+121+SOL+SUBVENCIO+FRANGES+INCENDIS+28092026.pdf/9f4ae1f9-59bd-4df8-a428-30479b1930ff"
-data: "2026"
+data: "2026-09-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+121+SOL+SUBVENCIO+FRANGES+INCENDIS+28092026.pdf/9f4ae1f9-59bd-4df8-a428-30479b1930ff"
 pagines: 2
 paraules: 440

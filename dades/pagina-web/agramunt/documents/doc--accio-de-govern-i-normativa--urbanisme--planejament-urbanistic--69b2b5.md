@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "25003"
 titol: "3. Certficat Ple-Aprov. provisional POUM - 20.03.2023"
 url: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/poum/documentacio-administrativa/3-certficat-ple-aprov-provisional-poum-20-03-2023.pdf/@@download/file"
-data: "2023"
+data: "2023-03-20"
 pdf: "https://www.agramunt.cat/ajuntament/reglaments-i-normatives/urbanisme/poum/documentacio-administrativa/3-certficat-ple-aprov-provisional-poum-20-03-2023.pdf/@@download/file"
 pagines: 17
 paraules: 10023

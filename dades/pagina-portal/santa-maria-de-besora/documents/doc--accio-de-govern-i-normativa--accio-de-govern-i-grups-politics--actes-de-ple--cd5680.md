@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2016/24e2dd49-2dfd-4596-ae0f-0edf72ede8f3/ACTA%2026-09-16.pdf"
-data: "2026-09-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/825360009/2016/24e2dd49-2dfd-4596-ae0f-0edf72ede8f3/ACTA%2026-09-16.pdf"
 pagines: 4
 paraules: 942

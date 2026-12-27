@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2020/3a70ba3b-9c97-4018-9449-747e5a35c70d/07-%20Acta%20n%BA%207%20-%20Ple%2024-09-2020.pdf"
-data: "2020"
+data: "2020-09-24"
 pdf: "https://media.seu-e.cat/acteca/804620002/2020/3a70ba3b-9c97-4018-9449-747e5a35c70d/07-%20Acta%20n%BA%207%20-%20Ple%2024-09-2020.pdf"
 pagines: 34
 paraules: 15954

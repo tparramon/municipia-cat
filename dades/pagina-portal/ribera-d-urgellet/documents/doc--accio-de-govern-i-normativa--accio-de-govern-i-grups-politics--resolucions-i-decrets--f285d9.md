@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 37/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+37+APROV+INICIAL+PROJECTE+16032023.pdf/d57a14cc-2c65-4d23-ae53-f2b51d63b920"
-data: "2023"
+data: "2023-03-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+37+APROV+INICIAL+PROJECTE+16032023.pdf/d57a14cc-2c65-4d23-ae53-f2b51d63b920"
 pagines: 1
 paraules: 277

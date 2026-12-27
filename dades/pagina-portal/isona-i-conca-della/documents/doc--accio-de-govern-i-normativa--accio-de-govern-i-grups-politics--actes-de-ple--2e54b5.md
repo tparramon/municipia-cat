@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2011/3c10fe35-062d-404b-b1d7-44e62f76f7c4/63.-%20Acta%20Plenari%20Ordinari%2009-2011,%2007-12-11.pdf"
-data: "2007-12-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2011/3c10fe35-062d-404b-b1d7-44e62f76f7c4/63.-%20Acta%20Plenari%20Ordinari%2009-2011,%2007-12-11.pdf"
 pagines: 26
 paraules: 9593

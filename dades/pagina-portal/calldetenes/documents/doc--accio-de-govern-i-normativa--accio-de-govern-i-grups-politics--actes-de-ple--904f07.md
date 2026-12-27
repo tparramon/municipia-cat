@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2014/9a48da5c-3540-4583-ba11-7add17e155e0/9.-ACTA%20DE%20SESSI%d3%20EXTRAORDINARIA%20DEL%20PLE%20%20DE%2022-09-2014.docx"
-data: "2014"
+data: "2014-09-22"
 pdf: "https://media.seu-e.cat/acteca/803700000/2014/9a48da5c-3540-4583-ba11-7add17e155e0/9.-ACTA%20DE%20SESSI%d3%20EXTRAORDINARIA%20DEL%20PLE%20%20DE%2022-09-2014.docx"
 pagines: 1
 paraules: 1508

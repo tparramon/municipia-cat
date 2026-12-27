@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Memòria modificacions"
 url: "https://www.jorba.cat/media/repository/documents_oficials/2026/MEM_MODIFICACIONS_06082025.PDF"
-data: "2026"
+data: "2025-08-06"
 pdf: "https://www.jorba.cat/media/repository/documents_oficials/2026/MEM_MODIFICACIONS_06082025.PDF"
 pagines: 42
 paraules: 12380

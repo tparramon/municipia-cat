@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2012/1a1aa1b3-8487-4b8a-a0e5-7c320e95d279/ACTA%20PLE%2015-05-2012%20APROVADA%2029-05-12.pdf"
-data: "2012"
+data: "2012-05-15"
 pdf: "https://media.seu-e.cat/acteca/814830008/2012/1a1aa1b3-8487-4b8a-a0e5-7c320e95d279/ACTA%20PLE%2015-05-2012%20APROVADA%2029-05-12.pdf"
 pagines: 7
 paraules: 3083

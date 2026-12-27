@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 27 de novembre de 2024"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2024/7_2024_27112024/DEC_CONVOC_PLE_ORDINARI_27112024_22112024.pdf"
-data: "2024"
+data: "2024-11-27"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2024/7_2024_27112024/DEC_CONVOC_PLE_ORDINARI_27112024_22112024.pdf"
 pagines: 1
 paraules: 391

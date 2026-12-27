@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303790004/2012/e6fe1391-84f9-4d98-80d2-0731d270d108/ACTA%2026042012.pdf"
-data: "2012"
+data: "2012-04-26"
 pdf: "https://media.seu-e.cat/acteca/4303790004/2012/e6fe1391-84f9-4d98-80d2-0731d270d108/ACTA%2026042012.pdf"
 pagines: 112
 paraules: 58332

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Memòria tècnica d'ús/obra provisional."
 url: "https://www.jorba.cat/media/repository/anuncis/2025/MEM_1998-ACTIVITAT-CAN_ROSSINYOL.pdf_17012025.PDF"
-data: "2025"
+data: "2025-01-17"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2025/MEM_1998-ACTIVITAT-CAN_ROSSINYOL.pdf_17012025.PDF"
 pagines: 36
 paraules: 5697

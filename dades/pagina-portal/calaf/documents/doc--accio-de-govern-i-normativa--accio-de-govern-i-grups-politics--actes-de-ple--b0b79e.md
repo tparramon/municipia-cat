@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2012/a7dfe3b0-befd-4b32-814a-79a8614de7db/ACTA%20PLE%20ORDINARI%2019-10-12%20VERSI%d3%20sintetitzada.doc"
-data: "2019-10-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/803120002/2012/a7dfe3b0-befd-4b32-814a-79a8614de7db/ACTA%20PLE%20ORDINARI%2019-10-12%20VERSI%d3%20sintetitzada.doc"
 pagines: 1
 paraules: 5370

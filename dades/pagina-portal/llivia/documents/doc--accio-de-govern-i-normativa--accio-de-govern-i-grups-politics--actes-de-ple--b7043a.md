@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2014/2e5ab813-5cdb-401e-a988-e5929be5458e/Acta%20Ple%203-2014%20de%2029-04-2014.pdf"
-data: "2014"
+data: "2014-04-29"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2014/2e5ab813-5cdb-401e-a988-e5929be5458e/Acta%20Ple%203-2014%20de%2029-04-2014.pdf"
 pagines: 4
 paraules: 1246

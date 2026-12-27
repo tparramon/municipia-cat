@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 123/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+123+ADJUDICACIO+TONI+SANTACREU+26112025.pdf/c6e5a672-2e47-435f-9ab7-21cd3c7731ca"
-data: "2025"
+data: "2025-11-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+123+ADJUDICACIO+TONI+SANTACREU+26112025.pdf/c6e5a672-2e47-435f-9ab7-21cd3c7731ca"
 pagines: 2
 paraules: 486

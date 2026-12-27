@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 24 de setembre de 2019 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/11.AC-24-09-2019.SO_RECT.pdf"
-data: "2019"
+data: "2019-09-24"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/11.AC-24-09-2019.SO_RECT.pdf"
 pagines: 15
 paraules: 5552

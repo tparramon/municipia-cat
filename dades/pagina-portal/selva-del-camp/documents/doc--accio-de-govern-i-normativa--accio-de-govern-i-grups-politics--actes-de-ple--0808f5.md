@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2011/5487eea2-9908-496f-90e1-dc0e7f532d26/acta%2012-4-2011-ok.pdf"
-data: "2011"
+data: "2011-04-12"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2011/5487eea2-9908-496f-90e1-dc0e7f532d26/acta%2012-4-2011-ok.pdf"
 pagines: 18
 paraules: 7981

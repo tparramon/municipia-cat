@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Acta del Ple del dia 3 de febrer de 2025"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2025/01_2025/ACTA_PLE_1_2025_ORDINARI_03022025.pdf"
-data: "2025"
+data: "2025-02-03"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2025/01_2025/ACTA_PLE_1_2025_ORDINARI_03022025.pdf"
 pagines: 2
 paraules: 700

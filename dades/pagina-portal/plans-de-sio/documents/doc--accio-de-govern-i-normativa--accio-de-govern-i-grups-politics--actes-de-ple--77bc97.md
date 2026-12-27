@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25911"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591180001/2014/006cd6a8-c116-4e88-bb65-294fea450417/ACTA%2004-12-14%20ordinaria.doc"
-data: "2004-12-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/2591180001/2014/006cd6a8-c116-4e88-bb65-294fea450417/ACTA%2004-12-14%20ordinaria.doc"
 pagines: 1
 paraules: 1699

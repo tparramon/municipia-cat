@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08201"
 titol: "Document Word OF24_TAXA ESCOLA BRESSOL, TELECENTRE I LUDOTECA"
 url: "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_F24_TAXA_ESCOLA_BRESSOL_TELECENTRE_I_LUDOTECA_04012024.DOCX"
-data: "2024"
+data: "2024-01-04"
 pdf: "https://www.santboidellucanes.cat/media/repository/documents_oficials/normativa_fiscal/2024/ORDEN_F24_TAXA_ESCOLA_BRESSOL_TELECENTRE_I_LUDOTECA_04012024.DOCX"
 pagines: 1
 paraules: 970

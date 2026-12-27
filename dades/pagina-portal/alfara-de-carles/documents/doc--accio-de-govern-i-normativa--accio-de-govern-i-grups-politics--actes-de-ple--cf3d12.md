@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2014/fe5fa47d-c6f4-4fc3-9137-a0d0d68a14a3/acta%20extraordinaria%206-3-2014.pdf"
-data: "2014"
+data: "2014-03-06"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2014/fe5fa47d-c6f4-4fc3-9137-a0d0d68a14a3/acta%20extraordinaria%206-3-2014.pdf"
 pagines: 34
 paraules: 12513

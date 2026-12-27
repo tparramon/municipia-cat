@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2021/8bc9b2b9-a4bb-4d5b-a0f0-bf1351173bcb/ActaPle%2011-02-2021.doc"
-data: "2021"
+data: "2021-02-11"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2021/8bc9b2b9-a4bb-4d5b-a0f0-bf1351173bcb/ActaPle%2011-02-2021.doc"
 pagines: 1
 paraules: 12068

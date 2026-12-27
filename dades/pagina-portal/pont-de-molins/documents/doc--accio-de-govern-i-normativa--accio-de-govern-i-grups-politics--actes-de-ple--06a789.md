@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2018/ed18b84b-a7f2-49b8-bae4-479f47813587/Acta%20PO%2004-01-2018.pdf"
-data: "2018"
+data: "2018-01-04"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2018/ed18b84b-a7f2-49b8-bae4-479f47813587/Acta%20PO%2004-01-2018.pdf"
 pagines: 16
 paraules: 5667

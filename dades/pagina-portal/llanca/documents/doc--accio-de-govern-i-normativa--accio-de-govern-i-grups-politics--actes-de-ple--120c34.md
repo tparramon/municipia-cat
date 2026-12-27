@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2011/7f838fcd-a739-4501-ae66-76472d38f878/06%20ACTA%20DE%20LA%20SESSI%d3%20CONSTITUCI%d3%2011-6-2011.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2011/7f838fcd-a739-4501-ae66-76472d38f878/06%20ACTA%20DE%20LA%20SESSI%d3%20CONSTITUCI%d3%2011-6-2011.pdf"
 pagines: 8
 paraules: 3715

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2011/9aa740d5-a7e7-4d31-a10f-387dfe706a1a/APOR%203-2-2011%20baixa%20res.pdf"
-data: "2011"
+data: "2011-02-03"
 pdf: "https://media.seu-e.cat/acteca/826130008/2011/9aa740d5-a7e7-4d31-a10f-387dfe706a1a/APOR%203-2-2011%20baixa%20res.pdf"
 pagines: 54
 paraules: 25706

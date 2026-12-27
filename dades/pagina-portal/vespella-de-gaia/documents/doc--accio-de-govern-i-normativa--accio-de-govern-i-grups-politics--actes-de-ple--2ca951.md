@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316490004/2024/2ad896ee-4a59-43f9-a609-6648e4e88acd/Acta%20ple%20ordinari%2031-07-2024.pdf"
-data: "2024"
+data: "2024-07-31"
 pdf: "https://media.seu-e.cat/acteca/4316490004/2024/2ad896ee-4a59-43f9-a609-6648e4e88acd/Acta%20ple%20ordinari%2031-07-2024.pdf"
 pagines: 47
 paraules: 18472

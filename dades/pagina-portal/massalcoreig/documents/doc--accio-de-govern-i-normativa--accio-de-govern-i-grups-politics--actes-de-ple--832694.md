@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2022/558a77f9-bf9a-465a-88c7-dfe1d9482ef1/2-22%20ACTA%20SESSI%d3%20PLE%20DEL%2027-06-2022.pdf"
-data: "2022"
+data: "2022-06-27"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2022/558a77f9-bf9a-465a-88c7-dfe1d9482ef1/2-22%20ACTA%20SESSI%d3%20PLE%20DEL%2027-06-2022.pdf"
 pagines: 65
 paraules: 29127

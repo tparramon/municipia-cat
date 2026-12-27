@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43066"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306660009/2011/c32f8360-97da-4320-bcc2-7f8c2c6e2b01/10-2011%20extraordinaria%2012%20juliol%202011.pdf"
-data: "2011"
+data: "2011-10-01"
 pdf: "https://media.seu-e.cat/acteca/4306660009/2011/c32f8360-97da-4320-bcc2-7f8c2c6e2b01/10-2011%20extraordinaria%2012%20juliol%202011.pdf"
 pagines: 2
 paraules: 362

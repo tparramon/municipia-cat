@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2019/086ea91e-383a-43f9-82bc-4d8e3f8c4cdc/20190513_Acta_Acta%20ple_ACTA%20DEL%20PLE%202019-0003%20[ACTA%20PLE%20EXTRAORDINARI%2030-04-2019]-1.pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2019/086ea91e-383a-43f9-82bc-4d8e3f8c4cdc/20190513_Acta_Acta%20ple_ACTA%20DEL%20PLE%202019-0003%20[ACTA%20PLE%20EXTRAORDINARI%2030-04-2019]-1.pdf"
 pagines: 6
 paraules: 1411

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-docu
 municipi: "08181"
 titol: "4.- Anunci_DOGC_07-04-2026"
 url: "https://seu-e.cat/documents/4198878/21879342/4.-+Anunci_DOGC_07-04-2026.pdf/d14aeb6c-0043-4a9a-a918-30d242b44e3c"
-data: "2026"
+data: "2026-04-07"
 pdf: "https://seu-e.cat/documents/4198878/21879342/4.-+Anunci_DOGC_07-04-2026.pdf/d14aeb6c-0043-4a9a-a918-30d242b44e3c"
 pagines: 1
 paraules: 352

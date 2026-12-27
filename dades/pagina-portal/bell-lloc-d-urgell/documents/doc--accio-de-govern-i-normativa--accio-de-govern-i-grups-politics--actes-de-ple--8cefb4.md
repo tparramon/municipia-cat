@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25048"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2504850006/2020/981e26d8-1013-474c-a663-e55c0c59a855/20210111_Acta_Acta%20ple_ACTES%20DE%20PLENS%202020%202020-0004%20[ACTA%20PLE%2003-12-2020].pdf"
-data: "2020"
+data: "2020-12-03"
 pdf: "https://media.seu-e.cat/acteca/2504850006/2020/981e26d8-1013-474c-a663-e55c0c59a855/20210111_Acta_Acta%20ple_ACTES%20DE%20PLENS%202020%202020-0004%20[ACTA%20PLE%2003-12-2020].pdf"
 pagines: 7
 paraules: 2834

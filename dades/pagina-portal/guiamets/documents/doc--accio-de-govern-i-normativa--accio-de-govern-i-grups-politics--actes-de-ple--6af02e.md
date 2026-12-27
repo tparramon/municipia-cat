@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2017/f96bd7ad-ab04-4ef9-a244-95b85808885f/1%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2002-03-2017.pdf"
-data: "2017"
+data: "2017-03-02"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2017/f96bd7ad-ab04-4ef9-a244-95b85808885f/1%20-ACTA%20DEL%20PLE%20ORDINARI%20DEL%2002-03-2017.pdf"
 pagines: 12
 paraules: 3205

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria ple de 31 de març de 2021"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2021/PLE_03_2021/DEC_CONVOCATORIA_PLE_31032021.pdf"
-data: "2021"
+data: "2021-03-31"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2021/PLE_03_2021/DEC_CONVOCATORIA_PLE_31032021.pdf"
 pagines: 1
 paraules: 433

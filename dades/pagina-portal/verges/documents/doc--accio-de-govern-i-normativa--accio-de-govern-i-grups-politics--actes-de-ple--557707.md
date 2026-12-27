@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17211"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721160009/2021/712dc0bf-3efa-4cc6-b2b4-383ee4e85a2f/Ple%20Extraordianri%2028102021.pdf"
-data: "2021"
+data: "2021-10-28"
 pdf: "https://media.seu-e.cat/acteca/1721160009/2021/712dc0bf-3efa-4cc6-b2b4-383ee4e85a2f/Ple%20Extraordianri%2028102021.pdf"
 pagines: 9
 paraules: 3984

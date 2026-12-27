@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2020/862a0be0-a241-410d-a661-be7e1703caaf/8.%20Acta%20PO%2023-11-2020.pdf"
-data: "2020"
+data: "2020-11-23"
 pdf: "https://media.seu-e.cat/acteca/803120002/2020/862a0be0-a241-410d-a661-be7e1703caaf/8.%20Acta%20PO%2023-11-2020.pdf"
 pagines: 27
 paraules: 9517

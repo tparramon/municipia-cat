@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2018/86f7f912-3357-474f-a712-046f505072e2/20180928_ACTA%20DEL%20PLE%202018-0006%20[ACTA%20EXTRAORDINARIA%20URGENT%2006-09-18].pdf"
-data: "2006-09-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2018/86f7f912-3357-474f-a712-046f505072e2/20180928_ACTA%20DEL%20PLE%202018-0006%20[ACTA%20EXTRAORDINARIA%20URGENT%2006-09-18].pdf"
 pagines: 41
 paraules: 15300

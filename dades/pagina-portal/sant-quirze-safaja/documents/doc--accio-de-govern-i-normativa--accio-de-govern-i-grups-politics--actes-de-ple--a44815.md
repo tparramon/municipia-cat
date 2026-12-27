@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2020/f5447921-d0ed-41cd-8218-cc6f4e1aeee9/PLE%20EXTRA%20URGENT%2029122020.pdf"
-data: "2020"
+data: "2020-12-29"
 pdf: "https://media.seu-e.cat/acteca/823970005/2020/f5447921-d0ed-41cd-8218-cc6f4e1aeee9/PLE%20EXTRA%20URGENT%2029122020.pdf"
 pagines: 14
 paraules: 8250

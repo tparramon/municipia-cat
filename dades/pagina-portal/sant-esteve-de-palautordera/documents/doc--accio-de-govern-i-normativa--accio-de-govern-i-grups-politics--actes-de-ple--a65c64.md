@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2021/b328de7c-4761-4043-8f79-4efcdaad82b6/Acta%20sessi%f3%20ordin%e0ria%20Ple%201-3-2021%20amb%20modificacions%20aprovada%20al%20Ple%20de%2028-4-2021.pdf"
-data: "2021"
+data: "2021-03-01"
 pdf: "https://media.seu-e.cat/acteca/820740003/2021/b328de7c-4761-4043-8f79-4efcdaad82b6/Acta%20sessi%f3%20ordin%e0ria%20Ple%201-3-2021%20amb%20modificacions%20aprovada%20al%20Ple%20de%2028-4-2021.pdf"
 pagines: 24
 paraules: 9956

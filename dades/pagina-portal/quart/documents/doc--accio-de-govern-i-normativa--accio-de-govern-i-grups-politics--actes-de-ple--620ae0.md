@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17142"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714260009/2013/d24f96d9-8adb-4960-93f5-f3c06888daf7/01%20Acta%20Ple%20Ordinari%2012092013.docx"
-data: "2013"
+data: "2013-09-12"
 pdf: "https://media.seu-e.cat/acteca/1714260009/2013/d24f96d9-8adb-4960-93f5-f3c06888daf7/01%20Acta%20Ple%20Ordinari%2012092013.docx"
 pagines: 1
 paraules: 7976

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2016/2bdf23ae-0ae6-4e84-a946-aa8d3030170a/X2016000148%20ACTA%20PLE%203%202016%20EXTRAORDINARI%20DATA%2009062016.pdf"
-data: "2016"
+data: "2016-06-09"
 pdf: "https://media.seu-e.cat/acteca/817990004/2016/2bdf23ae-0ae6-4e84-a946-aa8d3030170a/X2016000148%20ACTA%20PLE%203%202016%20EXTRAORDINARI%20DATA%2009062016.pdf"
 pagines: 7
 paraules: 398

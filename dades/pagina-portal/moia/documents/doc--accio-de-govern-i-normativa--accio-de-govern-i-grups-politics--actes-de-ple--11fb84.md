@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813850006/2012/31f34dc6-a9c7-404d-bdab-34b306934884/3-ACTA%20PLE%2014-02-2012.doc"
-data: "2012"
+data: "2012-02-14"
 pdf: "https://media.seu-e.cat/acteca/813850006/2012/31f34dc6-a9c7-404d-bdab-34b306934884/3-ACTA%20PLE%2014-02-2012.doc"
 pagines: 1
 paraules: 1125

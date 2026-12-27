@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2021/7f616a30-9b63-4700-bff1-a4c4226daf87/ACTA%20PLE%20ORDINARI%2012-04-21.pdf"
-data: "2012-04-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2021/7f616a30-9b63-4700-bff1-a4c4226daf87/ACTA%20PLE%20ORDINARI%2012-04-21.pdf"
 pagines: 37
 paraules: 13400

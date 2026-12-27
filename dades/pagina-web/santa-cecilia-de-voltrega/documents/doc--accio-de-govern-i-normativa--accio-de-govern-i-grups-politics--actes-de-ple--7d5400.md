@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Convocatòria del Ple extraordinari del dia 14 de maig de 2024"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2024/3_2024_14052024/DEC_CONVOC_PLE_EXTRAORDINARI_14052024_07052024.pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2024/3_2024_14052024/DEC_CONVOC_PLE_EXTRAORDINARI_14052024_07052024.pdf"
 pagines: 1
 paraules: 328

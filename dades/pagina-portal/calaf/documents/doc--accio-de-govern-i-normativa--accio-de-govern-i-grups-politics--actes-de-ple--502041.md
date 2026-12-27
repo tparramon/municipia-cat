@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2020/f14a5bcc-6307-4a8b-8375-9568f97183f2/7.%20Acta%20PO%2026-10-2020.pdf"
-data: "2020"
+data: "2020-10-26"
 pdf: "https://media.seu-e.cat/acteca/803120002/2020/f14a5bcc-6307-4a8b-8375-9568f97183f2/7.%20Acta%20PO%2026-10-2020.pdf"
 pagines: 73
 paraules: 35181

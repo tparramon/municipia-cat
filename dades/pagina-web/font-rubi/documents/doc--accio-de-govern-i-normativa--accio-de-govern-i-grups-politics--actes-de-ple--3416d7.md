@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple ordinari del 25 de setembre de 2012"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2012/ple_2012-09-25_0.pdf"
-data: "2012"
+data: "2012-09-25"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2012/ple_2012-09-25_0.pdf"
 pagines: 6
 paraules: 2334

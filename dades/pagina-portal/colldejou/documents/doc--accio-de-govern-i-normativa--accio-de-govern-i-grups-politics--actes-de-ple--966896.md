@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2020/204a05fe-93b3-46c3-80c2-9534be08e040/Acta%2031-07-2020.pdf"
-data: "2020"
+data: "2020-07-31"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2020/204a05fe-93b3-46c3-80c2-9534be08e040/Acta%2031-07-2020.pdf"
 pagines: 5
 paraules: 1795

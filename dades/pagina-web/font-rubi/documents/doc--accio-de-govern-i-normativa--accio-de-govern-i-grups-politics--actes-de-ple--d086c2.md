@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple ordinari del 25 de juliol de 2017"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2017/ple__2017-07-25_0.pdf"
-data: "2017"
+data: "2017-07-25"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2017/ple__2017-07-25_0.pdf"
 pagines: 25
 paraules: 10473

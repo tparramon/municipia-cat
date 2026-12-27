@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 145/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+145+LLIC+OBRES+RAMON+GIRO+30092024.pdf/503c0a40-2af3-4939-9bd7-a81a98f78267"
-data: "2024"
+data: "2024-09-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+145+LLIC+OBRES+RAMON+GIRO+30092024.pdf/503c0a40-2af3-4939-9bd7-a81a98f78267"
 pagines: 6
 paraules: 1329

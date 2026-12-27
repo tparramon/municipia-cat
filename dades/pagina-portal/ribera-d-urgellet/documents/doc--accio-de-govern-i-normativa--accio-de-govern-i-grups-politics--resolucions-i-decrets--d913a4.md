@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 110/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+110+SOL+CANVI+DESTINACIO+02082022.pdf/72f594be-38b7-4fd4-acd2-7a7732c72fe2"
-data: "2022"
+data: "2022-08-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+110+SOL+CANVI+DESTINACIO+02082022.pdf/72f594be-38b7-4fd4-acd2-7a7732c72fe2"
 pagines: 1
 paraules: 186

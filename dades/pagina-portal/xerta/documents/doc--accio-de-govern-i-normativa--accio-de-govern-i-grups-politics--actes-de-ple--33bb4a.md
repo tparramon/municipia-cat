@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2013/1b443d94-db2b-498c-bd5a-a7a40c3421e8/01.%20Acta%20Ple%20Extraordinari%20Urgent%2008-01-13.pdf"
-data: "2008-01-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2013/1b443d94-db2b-498c-bd5a-a7a40c3421e8/01.%20Acta%20Ple%20Extraordinari%20Urgent%2008-01-13.pdf"
 pagines: 2
 paraules: 806

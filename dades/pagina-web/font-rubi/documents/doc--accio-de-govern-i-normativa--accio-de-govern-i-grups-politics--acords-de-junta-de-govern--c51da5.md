@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 7 de maig de 2024"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2024/10_ACTA_JGL_07-05-2024.pdf"
-data: "2024"
+data: "2024-05-07"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2024/10_ACTA_JGL_07-05-2024.pdf"
 pagines: 18
 paraules: 8160

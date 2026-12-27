@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17024"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702420002/2017/08758584-912a-4261-ad5f-9009b01b4540/9-2017%20PLE%20EXTRAORDINARI%20ACTA%2022-11-2017.pdf"
-data: "2017"
+data: "2017-11-22"
 pdf: "https://media.seu-e.cat/acteca/1702420002/2017/08758584-912a-4261-ad5f-9009b01b4540/9-2017%20PLE%20EXTRAORDINARI%20ACTA%2022-11-2017.pdf"
 pagines: 5
 paraules: 1593

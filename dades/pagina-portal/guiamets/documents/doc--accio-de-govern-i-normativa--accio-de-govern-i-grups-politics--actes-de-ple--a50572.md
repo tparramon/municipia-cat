@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2020/9598735a-8626-455d-be96-0dcc53fba38a/3-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2014-05-2020.pdf"
-data: "2020"
+data: "2020-05-14"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2020/9598735a-8626-455d-be96-0dcc53fba38a/3-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2014-05-2020.pdf"
 pagines: 24
 paraules: 7865

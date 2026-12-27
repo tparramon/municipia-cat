@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08179"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817990004/2021/0ef8b26a-0279-450f-9ef9-a529f273fcac/Acta%20ple%206%20extraordinari%20de%20data%2015122021.pdf"
-data: "2021"
+data: "2021-12-15"
 pdf: "https://media.seu-e.cat/acteca/817990004/2021/0ef8b26a-0279-450f-9ef9-a529f273fcac/Acta%20ple%206%20extraordinari%20de%20data%2015122021.pdf"
 pagines: 12
 paraules: 3660

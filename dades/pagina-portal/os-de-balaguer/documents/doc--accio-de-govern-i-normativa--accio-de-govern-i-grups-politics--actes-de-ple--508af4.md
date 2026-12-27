@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2014/8069e451-ac99-40a8-b8e0-82f0727743f8/Ple19%2030-04-2014%20extraordinari_taula%20eleccions.pdf"
-data: "2014"
+data: "2014-04-30"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2014/8069e451-ac99-40a8-b8e0-82f0727743f8/Ple19%2030-04-2014%20extraordinari_taula%20eleccions.pdf"
 pagines: 2
 paraules: 1264

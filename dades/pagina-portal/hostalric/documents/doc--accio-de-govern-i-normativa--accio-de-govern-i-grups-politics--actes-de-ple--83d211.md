@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17083"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708340003/2025/1f6620fa-6a25-4353-afba-ed29cc07be87/1.%20PLE%2003022025.pdf"
-data: "2025"
+data: "2025-02-03"
 pdf: "https://media.seu-e.cat/acteca/1708340003/2025/1f6620fa-6a25-4353-afba-ed29cc07be87/1.%20PLE%2003022025.pdf"
 pagines: 23
 paraules: 9346

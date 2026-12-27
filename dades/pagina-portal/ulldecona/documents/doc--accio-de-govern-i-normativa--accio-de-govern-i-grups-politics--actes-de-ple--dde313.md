@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315670005/2017/1271b0ef-8c3d-4d90-be4c-081fe0aad4c1/07_ActaPM06112017.pdf"
-data: "2017"
+data: "2017-11-06"
 pdf: "https://media.seu-e.cat/acteca/4315670005/2017/1271b0ef-8c3d-4d90-be4c-081fe0aad4c1/07_ActaPM06112017.pdf"
 pagines: 9
 paraules: 3930

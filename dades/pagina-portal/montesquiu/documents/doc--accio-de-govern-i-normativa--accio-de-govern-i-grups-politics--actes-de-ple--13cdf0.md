@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813110007/2017/33311bac-76a4-4bdd-bddf-b56616a713d9/ACTA%20DEL%20PLE%202017-0010%20[Ple%20extraordinari%2023-11-17].pdf"
-data: "2023-11-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/813110007/2017/33311bac-76a4-4bdd-bddf-b56616a713d9/ACTA%20DEL%20PLE%202017-0010%20[Ple%20extraordinari%2023-11-17].pdf"
 pagines: 6
 paraules: 1728

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2013/6c157aa5-2889-48db-a0f6-812657c11519/8ACTA%20DEL%20PLE%20DE%2004-11-2013.doc"
-data: "2013"
+data: "2013-11-04"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2013/6c157aa5-2889-48db-a0f6-812657c11519/8ACTA%20DEL%20PLE%20DE%2004-11-2013.doc"
 pagines: 1
 paraules: 4501

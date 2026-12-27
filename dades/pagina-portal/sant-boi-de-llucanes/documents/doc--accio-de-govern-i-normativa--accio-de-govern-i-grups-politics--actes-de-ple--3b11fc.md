@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2017/b9e484f3-6f1e-40ee-9192-363c12a6f484/Acta%20Ple%20ordinari%2027-04-2017.doc"
-data: "2017"
+data: "2017-04-27"
 pdf: "https://media.seu-e.cat/acteca/820160009/2017/b9e484f3-6f1e-40ee-9192-363c12a6f484/Acta%20Ple%20ordinari%2027-04-2017.doc"
 pagines: 1
 paraules: 5590

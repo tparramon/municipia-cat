@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701230008/2017/72520e21-ed85-44dd-ba42-4651dac6f14e/7.SEXT.urgent%2025-10-17.doc"
-data: "2025-10-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/1701230008/2017/72520e21-ed85-44dd-ba42-4651dac6f14e/7.SEXT.urgent%2025-10-17.doc"
 pagines: 1
 paraules: 2186

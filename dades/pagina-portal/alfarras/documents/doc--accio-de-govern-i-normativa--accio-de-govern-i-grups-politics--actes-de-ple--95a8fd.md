@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25013"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501380001/2017/015ab5d0-0ab7-454d-ae03-abf183aa482f/Acta%202-10-2017_signat.pdf"
-data: "2017"
+data: "2017-10-02"
 pdf: "https://media.seu-e.cat/acteca/2501380001/2017/015ab5d0-0ab7-454d-ae03-abf183aa482f/Acta%202-10-2017_signat.pdf"
 pagines: 7
 paraules: 2897

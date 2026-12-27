@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2025/9fc95d5e-5894-4007-a680-c5bf707fbd6c/02-PLE%2010-02-2025%20ACTA%20signada.pdf"
-data: "2025"
+data: "2025-02-10"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2025/9fc95d5e-5894-4007-a680-c5bf707fbd6c/02-PLE%2010-02-2025%20ACTA%20signada.pdf"
 pagines: 24
 paraules: 10435

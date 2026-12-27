@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 91/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+91+LLIC+OBRES+RAFAEL+SANCHEZ+30092025.pdf/2db6bf14-b8e9-4072-afbf-b1f08d491848"
-data: "2025"
+data: "2025-09-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+91+LLIC+OBRES+RAFAEL+SANCHEZ+30092025.pdf/2db6bf14-b8e9-4072-afbf-b1f08d491848"
 pagines: 3
 paraules: 639

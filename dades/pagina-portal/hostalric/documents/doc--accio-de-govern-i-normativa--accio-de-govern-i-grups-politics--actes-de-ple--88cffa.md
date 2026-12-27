@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17083"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708340003/2021/8af1253f-2624-42d5-b708-040df4ed40c2/PLE%20O%2011012021.pdf"
-data: "2021"
+data: "2021-01-11"
 pdf: "https://media.seu-e.cat/acteca/1708340003/2021/8af1253f-2624-42d5-b708-040df4ed40c2/PLE%20O%2011012021.pdf"
 pagines: 18
 paraules: 9771

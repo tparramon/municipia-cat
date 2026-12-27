@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08062"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806200000/2018/1abb5c12-2a91-449e-a101-2b294b1fa1a1/ACTA%20DEL%20PLE%202018-0006%20[ACTA%20PLE%20EXTRAORDINARI%2010-04-18]-2.pdf"
-data: "2010-04-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/806200000/2018/1abb5c12-2a91-449e-a101-2b294b1fa1a1/ACTA%20DEL%20PLE%202018-0006%20[ACTA%20PLE%20EXTRAORDINARI%2010-04-18]-2.pdf"
 pagines: 8
 paraules: 2372

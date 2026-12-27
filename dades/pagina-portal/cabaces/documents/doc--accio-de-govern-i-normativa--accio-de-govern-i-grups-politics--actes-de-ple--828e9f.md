@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2019/2fe89969-0a4c-4576-bf5e-1bb28c469b8f/ACTA%2017-10-2019%20EXTRAORDINARI.pdf"
-data: "2019"
+data: "2019-10-17"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2019/2fe89969-0a4c-4576-bf5e-1bb28c469b8f/ACTA%2017-10-2019%20EXTRAORDINARI.pdf"
 pagines: 3
 paraules: 780

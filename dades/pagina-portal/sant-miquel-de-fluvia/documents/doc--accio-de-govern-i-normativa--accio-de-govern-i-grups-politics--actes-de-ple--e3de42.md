@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17175"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717530008/2022/069b0d95-07b6-4a18-a6ac-ea7df3fdcff0/12.%20sessio%20extraordinaria%2024102022.pdf"
-data: "2022"
+data: "2022-10-24"
 pdf: "https://media.seu-e.cat/acteca/1717530008/2022/069b0d95-07b6-4a18-a6ac-ea7df3fdcff0/12.%20sessio%20extraordinaria%2024102022.pdf"
 pagines: 4
 paraules: 1342

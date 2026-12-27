@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25074"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507400000/2019/e8ebb56b-2d40-4d16-94cd-fc86494fd866/4.%20acta%2003-04-2019_ordinari%20signat.pdf"
-data: "2019"
+data: "2019-04-03"
 pdf: "https://media.seu-e.cat/acteca/2507400000/2019/e8ebb56b-2d40-4d16-94cd-fc86494fd866/4.%20acta%2003-04-2019_ordinari%20signat.pdf"
 pagines: 11
 paraules: 3655

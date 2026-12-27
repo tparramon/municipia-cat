@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2025/b7e44cb6-9340-45c8-b150-82cce53fd760/ACTA%20DEL%20PLE%202025-0004%20[ACTA%20PLE%20ORDINARI%20%2023-09-2025].pdf"
-data: "2025"
+data: "2025-09-23"
 pdf: "https://media.seu-e.cat/acteca/809960009/2025/b7e44cb6-9340-45c8-b150-82cce53fd760/ACTA%20DEL%20PLE%202025-0004%20[ACTA%20PLE%20ORDINARI%20%2023-09-2025].pdf"
 pagines: 17
 paraules: 9757

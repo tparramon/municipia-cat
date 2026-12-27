@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2023/e637ba66-9dad-421d-b1bc-12a8e7d9a809/ACTA_PLE_2023_12_DEL%20DIA%2012%20DE%20SETEMBRE%20DE%202023_14092023.PDF"
-data: "2023"
+data: "2023-09-14"
 pdf: "https://media.seu-e.cat/acteca/800230008/2023/e637ba66-9dad-421d-b1bc-12a8e7d9a809/ACTA_PLE_2023_12_DEL%20DIA%2012%20DE%20SETEMBRE%20DE%202023_14092023.PDF"
 pagines: 9
 paraules: 2545

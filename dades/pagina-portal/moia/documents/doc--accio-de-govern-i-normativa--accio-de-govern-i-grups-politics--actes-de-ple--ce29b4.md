@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813850006/2010/91b9cc57-4c94-4f17-a790-587ca9be9471/9-ACTA%20PLE%2030-09-2010.doc"
-data: "2010"
+data: "2010-09-30"
 pdf: "https://media.seu-e.cat/acteca/813850006/2010/91b9cc57-4c94-4f17-a790-587ca9be9471/9-ACTA%20PLE%2030-09-2010.doc"
 pagines: 1
 paraules: 6504

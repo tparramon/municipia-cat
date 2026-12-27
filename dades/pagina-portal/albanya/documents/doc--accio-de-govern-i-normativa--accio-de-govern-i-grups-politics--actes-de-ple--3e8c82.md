@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1700310007/2025/42e63095-ea08-4e44-a7d0-b394a21f1018/ACTA_PLE_ORDINARI_28-08-2025.pdf"
-data: "2025"
+data: "2025-08-28"
 pdf: "https://media.seu-e.cat/acteca/1700310007/2025/42e63095-ea08-4e44-a7d0-b394a21f1018/ACTA_PLE_ORDINARI_28-08-2025.pdf"
 pagines: 4
 paraules: 1516

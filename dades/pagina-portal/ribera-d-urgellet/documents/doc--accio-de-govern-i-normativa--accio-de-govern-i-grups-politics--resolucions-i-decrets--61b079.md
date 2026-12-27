@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 33/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+33+ADJUDIC+DEFINITIVA+05032021.pdf/0d347e88-77de-490f-8c2b-00deb25fe568"
-data: "2021"
+data: "2021-03-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+33+ADJUDIC+DEFINITIVA+05032021.pdf/0d347e88-77de-490f-8c2b-00deb25fe568"
 pagines: 2
 paraules: 606

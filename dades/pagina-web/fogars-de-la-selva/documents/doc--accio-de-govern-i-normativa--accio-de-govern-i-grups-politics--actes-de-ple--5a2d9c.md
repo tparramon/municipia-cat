@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "Acta Ple Extraordinari dia 6 de maig de 2022"
 url: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2022/PE-06052022.pdf"
-data: "2022"
+data: "2022-05-06"
 pdf: "https://www.fogarsdelaselva.cat/media/repository/documents_oficials/actes_del_ple/2022/PE-06052022.pdf"
 pagines: 12
 paraules: 5409

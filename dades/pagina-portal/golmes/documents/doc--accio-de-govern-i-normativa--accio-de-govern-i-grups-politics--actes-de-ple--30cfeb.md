@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2023/ed990769-65f4-4490-88cf-66f90ccf76a4/ACTA%20PLE%20ORDINARI%2001_29032023.pdf"
-data: "2023"
+data: "2023-03-29"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2023/ed990769-65f4-4490-88cf-66f90ccf76a4/ACTA%20PLE%20ORDINARI%2001_29032023.pdf"
 pagines: 15
 paraules: 5668

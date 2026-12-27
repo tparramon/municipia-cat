@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2011/7fc37a83-a349-4068-bb27-b530dd3046a3/Acta%20del%20Ple%2023-02-2011.doc"
-data: "2011"
+data: "2011-02-23"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2011/7fc37a83-a349-4068-bb27-b530dd3046a3/Acta%20del%20Ple%2023-02-2011.doc"
 pagines: 1
 paraules: 494

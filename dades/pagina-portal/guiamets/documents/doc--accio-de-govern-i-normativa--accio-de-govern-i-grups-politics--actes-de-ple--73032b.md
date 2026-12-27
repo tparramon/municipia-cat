@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2011/2df59dcc-07a9-4515-a33c-f08aaca79f8b/4-%20ACTA%20del%20%20darrer%20ple%20de%20l%27ajuntament%2003-06-2011.doc"
-data: "2011"
+data: "2011-06-03"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2011/2df59dcc-07a9-4515-a33c-f08aaca79f8b/4-%20ACTA%20del%20%20darrer%20ple%20de%20l%27ajuntament%2003-06-2011.doc"
 pagines: 1
 paraules: 249

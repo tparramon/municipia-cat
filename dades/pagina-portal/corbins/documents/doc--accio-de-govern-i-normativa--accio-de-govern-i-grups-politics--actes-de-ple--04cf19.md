@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507880001/2023/320c0011-6a10-4cfb-86b8-2fdbecf07227/ACTA%20SS%20PLE%2012-06-2023.pdf"
-data: "2023"
+data: "2023-06-12"
 pdf: "https://media.seu-e.cat/acteca/2507880001/2023/320c0011-6a10-4cfb-86b8-2fdbecf07227/ACTA%20SS%20PLE%2012-06-2023.pdf"
 pagines: 1
 paraules: 301

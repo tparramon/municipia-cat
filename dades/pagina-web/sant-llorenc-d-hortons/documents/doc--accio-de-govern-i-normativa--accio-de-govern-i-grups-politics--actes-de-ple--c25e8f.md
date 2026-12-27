@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08222"
 titol: "ACTA DE LA SESSIÓ DEL PLE ORDINARI DE DATA 6 D´AGOST DE 2025"
 url: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/NewFolder/060825/ACTA_06_PLE_ORDINARI_06082025.pdf"
-data: "2025"
+data: "2025-08-06"
 pdf: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/NewFolder/060825/ACTA_06_PLE_ORDINARI_06082025.pdf"
 pagines: 46
 paraules: 21282

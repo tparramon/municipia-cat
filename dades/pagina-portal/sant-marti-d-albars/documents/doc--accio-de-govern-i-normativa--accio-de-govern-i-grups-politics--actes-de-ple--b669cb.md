@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822510007/2018/a05f8d8f-3da2-4cce-8336-c79146dacfda/ACTA_PLE%20ORDINARI%2027092018.pdf"
-data: "2018"
+data: "2018-09-27"
 pdf: "https://media.seu-e.cat/acteca/822510007/2018/a05f8d8f-3da2-4cce-8336-c79146dacfda/ACTA_PLE%20ORDINARI%2027092018.pdf"
 pagines: 3
 paraules: 205

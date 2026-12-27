@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08287"
 titol: "23. TAXA REGULADORA DELS PREUS PÚBLICS DELS SERVEIS PRESTATS AL CENTRE DE SERVEIS PER A LA GENT GRAN DE TORRELAVIT"
 url: "https://www.torrelavit.cat/media/repository/normativa/fiscal/2025/ORDEN_FISCAL_NUMERO_23_CENTRE_DE_DIA_2025_11102024.PDF"
-data: "2025"
+data: "2024-10-11"
 pdf: "https://www.torrelavit.cat/media/repository/normativa/fiscal/2025/ORDEN_FISCAL_NUMERO_23_CENTRE_DE_DIA_2025_11102024.PDF"
 pagines: 5
 paraules: 1130

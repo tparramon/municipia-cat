@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25030"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2503060009/2022/805f586b-a150-4cfc-9b1c-a49b88ac55bd/04%2020-12-2022%20Esborrany%20acta%20Ple.pdf"
-data: "2022"
+data: "2022-12-20"
 pdf: "https://media.seu-e.cat/acteca/2503060009/2022/805f586b-a150-4cfc-9b1c-a49b88ac55bd/04%2020-12-2022%20Esborrany%20acta%20Ple.pdf"
 pagines: 3
 paraules: 994

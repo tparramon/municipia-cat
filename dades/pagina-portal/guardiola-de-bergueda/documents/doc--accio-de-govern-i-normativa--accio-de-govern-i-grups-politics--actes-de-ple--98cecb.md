@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2011/8438cd52-85e3-42fa-bb9e-810d01976925/ESBORRANY%20ACTA%20PLE%20ORDINARI%2018-03-11.doc"
-data: "2018-03-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/809960009/2011/8438cd52-85e3-42fa-bb9e-810d01976925/ESBORRANY%20ACTA%20PLE%20ORDINARI%2018-03-11.doc"
 pagines: 1
 paraules: 6799

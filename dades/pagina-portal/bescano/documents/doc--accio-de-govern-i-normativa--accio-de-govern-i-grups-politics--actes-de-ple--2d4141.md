@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2015/435a740d-4a1d-4835-bcd9-9dc1ac73101a/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%2014-04-2015.pdf"
-data: "2015"
+data: "2015-04-14"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2015/435a740d-4a1d-4835-bcd9-9dc1ac73101a/ACTA%20DE%20LA%20SESSI%d3%20EXTRAORDIN%c0RIA%2014-04-2015.pdf"
 pagines: 14
 paraules: 5785

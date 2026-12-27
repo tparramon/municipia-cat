@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800440003/2023/8702e355-5d9c-48f8-8623-7b582dc84289/ACTA%20PLE%2006-2023_28-06-2023_firmada.pdf"
-data: "2023"
+data: "2023-06-28"
 pdf: "https://media.seu-e.cat/acteca/800440003/2023/8702e355-5d9c-48f8-8623-7b582dc84289/ACTA%20PLE%2006-2023_28-06-2023_firmada.pdf"
 pagines: 16
 paraules: 8193

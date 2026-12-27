@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2016/fd0cfb5d-1d3f-4f9d-bd5b-16e52b4cc2cf/Acta%20Ple%20Ordinari%2026-5-2016%20N%BA3..docx"
-data: "2016"
+data: "2016-05-26"
 pdf: "https://media.seu-e.cat/acteca/804250006/2016/fd0cfb5d-1d3f-4f9d-bd5b-16e52b4cc2cf/Acta%20Ple%20Ordinari%2026-5-2016%20N%BA3..docx"
 pagines: 1
 paraules: 72747

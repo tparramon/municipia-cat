@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni Parc Rural Montserrat"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CERT_PLE_PARC-RURAL-MONTSERRAT_09052023.pdf"
-data: "2024"
+data: "2023-05-09"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CERT_PLE_PARC-RURAL-MONTSERRAT_09052023.pdf"
 pagines: 2
 paraules: 1000

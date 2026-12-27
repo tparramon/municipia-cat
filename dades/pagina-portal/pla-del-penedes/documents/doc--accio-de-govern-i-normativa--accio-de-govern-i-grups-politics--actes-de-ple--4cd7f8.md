@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2023/6dcd9413-3fdc-43ac-8099-4637cfac5f4a/ACTA%20PLE%20ORDINARI%20%2023-05-2023.pdf"
-data: "2023"
+data: "2023-05-23"
 pdf: "https://media.seu-e.cat/acteca/816400000/2023/6dcd9413-3fdc-43ac-8099-4637cfac5f4a/ACTA%20PLE%20ORDINARI%20%2023-05-2023.pdf"
 pagines: 15
 paraules: 6501

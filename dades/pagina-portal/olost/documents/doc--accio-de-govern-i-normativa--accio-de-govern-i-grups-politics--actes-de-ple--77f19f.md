@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814960009/2021/8bd74338-09d8-490c-9583-b7ad54e470ba/ACTA%20PLE%2017032021.pdf"
-data: "2021"
+data: "2021-03-17"
 pdf: "https://media.seu-e.cat/acteca/814960009/2021/8bd74338-09d8-490c-9583-b7ad54e470ba/ACTA%20PLE%2017032021.pdf"
 pagines: 26
 paraules: 9247

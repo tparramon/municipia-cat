@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 10 de gener de 2022"
 url: "https://www.ametlla.cat/media/repository/jgl/2022/GENER/ACORDS_ADOPTATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_10-1-2022.pdf"
-data: "2022"
+data: "2022-01-10"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2022/GENER/ACORDS_ADOPTATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_10-1-2022.pdf"
 pagines: 1
 paraules: 221

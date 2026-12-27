@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2023/9e7b149a-db1d-4f70-aaee-ceea5cdbf42a/ACTA%20SESSI%d3%20N%daMERO%209%20DEL%20PLE%20ORDINARI%2028-09-2023.pdf"
-data: "2023"
+data: "2023-09-28"
 pdf: "https://media.seu-e.cat/acteca/806920002/2023/9e7b149a-db1d-4f70-aaee-ceea5cdbf42a/ACTA%20SESSI%d3%20N%daMERO%209%20DEL%20PLE%20ORDINARI%2028-09-2023.pdf"
 pagines: 30
 paraules: 14172

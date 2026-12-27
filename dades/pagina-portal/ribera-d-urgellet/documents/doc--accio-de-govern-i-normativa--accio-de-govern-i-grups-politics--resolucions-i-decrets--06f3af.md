@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 51/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+51+ADJUDICACIO+22032024.pdf/312a0462-911a-43df-bebd-fb6ba0801751"
-data: "2024"
+data: "2024-03-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+51+ADJUDICACIO+22032024.pdf/312a0462-911a-43df-bebd-fb6ba0801751"
 pagines: 2
 paraules: 519

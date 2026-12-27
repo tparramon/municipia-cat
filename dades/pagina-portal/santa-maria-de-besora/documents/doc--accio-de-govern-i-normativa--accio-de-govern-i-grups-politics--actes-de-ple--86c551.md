@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2016/621c7ce6-d416-4a8a-8ae5-76cff8db12d9/ACTA%2002-11-16.pdf"
-data: "2002-11-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/825360009/2016/621c7ce6-d416-4a8a-8ae5-76cff8db12d9/ACTA%2002-11-16.pdf"
 pagines: 9
 paraules: 3265

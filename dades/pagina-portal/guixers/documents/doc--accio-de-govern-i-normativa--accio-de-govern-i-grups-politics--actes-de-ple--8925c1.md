@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511160009/2010/941eb455-03f2-4b45-8e97-2a266baf26d5/Acta%2012%2021-9-2010.doc"
-data: "2010"
+data: "2010-09-21"
 pdf: "https://media.seu-e.cat/acteca/2511160009/2010/941eb455-03f2-4b45-8e97-2a266baf26d5/Acta%2012%2021-9-2010.doc"
 pagines: 1
 paraules: 1932

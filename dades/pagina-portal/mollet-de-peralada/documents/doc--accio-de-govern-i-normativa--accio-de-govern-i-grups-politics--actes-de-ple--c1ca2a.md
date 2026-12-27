@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710610007/2018/aa915270-baa0-4ec0-8efb-55d09b3c6660/ACTA%20DE%2003%20JULIOL%20N%daM%2004%20EXTRAORDIN%c0RIA%2010102018.pdf"
-data: "2018"
+data: "2018-10-10"
 pdf: "https://media.seu-e.cat/acteca/1710610007/2018/aa915270-baa0-4ec0-8efb-55d09b3c6660/ACTA%20DE%2003%20JULIOL%20N%daM%2004%20EXTRAORDIN%c0RIA%2010102018.pdf"
 pagines: 12
 paraules: 3156

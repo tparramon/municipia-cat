@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2011/4ce3f7f1-dba1-4b18-8320-983366be7429/Sessi%f3%2021-11-2011.pdf"
-data: "2011"
+data: "2011-11-21"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2011/4ce3f7f1-dba1-4b18-8320-983366be7429/Sessi%f3%2021-11-2011.pdf"
 pagines: 4
 paraules: 1182

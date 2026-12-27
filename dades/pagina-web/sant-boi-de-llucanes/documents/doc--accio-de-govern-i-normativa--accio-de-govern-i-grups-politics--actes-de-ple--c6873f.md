@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinària del ple del dia 11 de març de 2026"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/02/ACTA_PLE_2026_2_ORDINARI_11032026.pdf"
-data: "2026"
+data: "2026-03-11"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/02/ACTA_PLE_2026_2_ORDINARI_11032026.pdf"
 pagines: 13
 paraules: 5966

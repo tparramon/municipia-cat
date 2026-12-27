@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2011/7e0966e2-09ed-49fb-bd21-a886e674238a/Acta%20Ple_21032011.pdf"
-data: "2011"
+data: "2011-03-21"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2011/7e0966e2-09ed-49fb-bd21-a886e674238a/Acta%20Ple_21032011.pdf"
 pagines: 14
 paraules: 7052

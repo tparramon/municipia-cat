@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2025/527a15d0-2a13-4a28-bc78-333e8a9c25dc/6%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2027-11-2025.pdf"
-data: "2025"
+data: "2025-11-27"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2025/527a15d0-2a13-4a28-bc78-333e8a9c25dc/6%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2027-11-2025.pdf"
 pagines: 18
 paraules: 10902

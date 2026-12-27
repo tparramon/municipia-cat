@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2015/85666881-43c4-4958-a6c3-7e9e61fe1ac0/11%20Acta%20extraordin%e0ria%2024-11-2015.pdf"
-data: "2015"
+data: "2015-11-24"
 pdf: "https://media.seu-e.cat/acteca/830670005/2015/85666881-43c4-4958-a6c3-7e9e61fe1ac0/11%20Acta%20extraordin%e0ria%2024-11-2015.pdf"
 pagines: 2
 paraules: 348

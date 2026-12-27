@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17210"
 titol: "ORDENANÇA FISCAL 08 – TAXA PER LA REALITZACIÓ D’ACTIVITATS JURÍDICO ADMINISTRATIVES DE COMPETÈNCIA LOCAL (amb les modificacions que van entrar en vigor l’1 de gener de 2025 incorporades)"
 url: "https://ventallo.cat/media/sites/228/08B_OOFF_08_ACTIVITATS-JURIDICO-ADMINISTRATIVES-VIGENT-A-PARTIR-DE-01012025.pdf"
-data: "2025"
+data: "2025-01-01"
 pdf: "https://ventallo.cat/media/sites/228/08B_OOFF_08_ACTIVITATS-JURIDICO-ADMINISTRATIVES-VIGENT-A-PARTIR-DE-01012025.pdf"
 pagines: 9
 paraules: 2476

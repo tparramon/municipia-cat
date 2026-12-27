@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Proposta aprovació subvencions concurrència competitiva culturals, esportives i festives 2022"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/PROP_DEC_APROVACIO-CONVOCATORIA-SUBVENCIONS-C.C.-CULTURALS-ESPORTIVES-I-FESTIVES-2022_07032022.pdf"
-data: "2022"
+data: "2022-03-07"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/PROP_DEC_APROVACIO-CONVOCATORIA-SUBVENCIONS-C.C.-CULTURALS-ESPORTIVES-I-FESTIVES-2022_07032022.pdf"
 pagines: 10
 paraules: 3787

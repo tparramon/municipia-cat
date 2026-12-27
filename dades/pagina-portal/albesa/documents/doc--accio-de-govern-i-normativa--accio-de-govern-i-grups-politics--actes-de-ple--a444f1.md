@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2021/c9419468-7d34-459b-a077-d53e4ca08958/07%20ACTA%20PLE%2019-07-2021ORDINARI.pdf"
-data: "2021"
+data: "2021-07-19"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2021/c9419468-7d34-459b-a077-d53e4ca08958/07%20ACTA%20PLE%2019-07-2021ORDINARI.pdf"
 pagines: 24
 paraules: 14417

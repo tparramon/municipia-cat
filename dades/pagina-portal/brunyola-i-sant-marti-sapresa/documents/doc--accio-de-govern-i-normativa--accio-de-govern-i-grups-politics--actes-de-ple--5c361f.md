@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702800000/2020/8d51527c-b786-4ab0-bc7e-7356cfe0d25d/ACTA_Ple_extra21102020.pdf"
-data: "2020"
+data: "2020-10-21"
 pdf: "https://media.seu-e.cat/acteca/1702800000/2020/8d51527c-b786-4ab0-bc7e-7356cfe0d25d/ACTA_Ple_extra21102020.pdf"
 pagines: 8
 paraules: 2776

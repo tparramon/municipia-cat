@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 113/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+113+LLIC+OBRES+THAIS+PALLARES+11072024.pdf/00ebef3f-58e1-4652-a21a-7c1225263c5c"
-data: "2024"
+data: "2024-07-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+113+LLIC+OBRES+THAIS+PALLARES+11072024.pdf/00ebef3f-58e1-4652-a21a-7c1225263c5c"
 pagines: 5
 paraules: 1258

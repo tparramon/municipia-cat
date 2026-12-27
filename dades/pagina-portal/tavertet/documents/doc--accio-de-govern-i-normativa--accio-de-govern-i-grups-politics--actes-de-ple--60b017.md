@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08280"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828020002/2024/cbcbafda-2116-4a67-92e2-4050dc958647/2024_3_PLE%20EXTRAORDINARI_15042024.pdf"
-data: "2024"
+data: "2024-04-15"
 pdf: "https://media.seu-e.cat/acteca/828020002/2024/cbcbafda-2116-4a67-92e2-4050dc958647/2024_3_PLE%20EXTRAORDINARI_15042024.pdf"
 pagines: 4
 paraules: 1518

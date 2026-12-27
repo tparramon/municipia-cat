@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43084"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308460009/2018/0b8608ff-23d5-409b-8ef2-e58d9e12d878/Acat_PLE_EXT_URG_0962018_de_30102018.pdf"
-data: "2018"
+data: "2018-10-30"
 pdf: "https://media.seu-e.cat/acteca/4308460009/2018/0b8608ff-23d5-409b-8ef2-e58d9e12d878/Acat_PLE_EXT_URG_0962018_de_30102018.pdf"
 pagines: 9
 paraules: 2952

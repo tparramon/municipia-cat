@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710610007/2018/dd38b51e-cc55-4980-8570-f03d4355b6bc/ACTA%20DE%2025%20DE%20GENER%20N%daM%2001%20ORDIN%c0RIA%2010102018.pdf"
-data: "2018"
+data: "2018-10-10"
 pdf: "https://media.seu-e.cat/acteca/1710610007/2018/dd38b51e-cc55-4980-8570-f03d4355b6bc/ACTA%20DE%2025%20DE%20GENER%20N%daM%2001%20ORDIN%c0RIA%2010102018.pdf"
 pagines: 4
 paraules: 889

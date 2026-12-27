@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2023/a2b8ca4b-065c-4ded-bbb9-39e7c669b68c/ACTA%20PO%20NUM%203-2023%2014-06-2023%20EXTRACTE.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2023/a2b8ca4b-065c-4ded-bbb9-39e7c669b68c/ACTA%20PO%20NUM%203-2023%2014-06-2023%20EXTRACTE.pdf"
 pagines: 13
 paraules: 2999

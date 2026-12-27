@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43084"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308460009/2015/5043708e-ce64-4783-8263-a6139e06ecb7/PLE_062015_13062015_Constitucio_signada.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/4308460009/2015/5043708e-ce64-4783-8263-a6139e06ecb7/PLE_062015_13062015_Constitucio_signada.pdf"
 pagines: 4
 paraules: 1377

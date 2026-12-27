@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2014/5d530a58-0ee6-4514-a2bd-bae271cb140a/ACTA%2008%20DEL%20PLE%20DE%2026-08-2014.doc"
-data: "2014"
+data: "2014-08-26"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2014/5d530a58-0ee6-4514-a2bd-bae271cb140a/ACTA%2008%20DEL%20PLE%20DE%2026-08-2014.doc"
 pagines: 1
 paraules: 19430

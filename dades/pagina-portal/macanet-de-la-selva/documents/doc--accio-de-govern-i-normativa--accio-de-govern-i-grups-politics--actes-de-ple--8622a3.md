@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710300000/2022/f19a11e9-f54b-4ee9-aaed-392d5dcd3c04/ACTA_PLE_ORDINARI_PLE2022000004_04052022.pdf"
-data: "2022"
+data: "2022-05-04"
 pdf: "https://media.seu-e.cat/acteca/1710300000/2022/f19a11e9-f54b-4ee9-aaed-392d5dcd3c04/ACTA_PLE_ORDINARI_PLE2022000004_04052022.pdf"
 pagines: 4
 paraules: 1060

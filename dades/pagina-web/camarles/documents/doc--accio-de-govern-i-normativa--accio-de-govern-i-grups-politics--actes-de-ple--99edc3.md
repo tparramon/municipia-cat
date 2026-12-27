@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "PLE 05122023"
 url: "https://camarles.cat/wp-content/uploads/2024/03/PLE_05122023.pdf"
-data: "2024"
+data: "2023-12-05"
 pdf: "https://camarles.cat/wp-content/uploads/2024/03/PLE_05122023.pdf"
 pagines: 16
 paraules: 5022

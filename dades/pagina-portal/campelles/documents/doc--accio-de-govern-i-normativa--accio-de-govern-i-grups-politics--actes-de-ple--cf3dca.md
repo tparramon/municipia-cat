@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703720002/2012/a22d6c4e-9464-41c8-91a9-07147c032fba/Acta%20Ple%2009%20-%2021122012%20Campelles.pdf"
-data: "2012"
+data: "2012-12-21"
 pdf: "https://media.seu-e.cat/acteca/1703720002/2012/a22d6c4e-9464-41c8-91a9-07147c032fba/Acta%20Ple%2009%20-%2021122012%20Campelles.pdf"
 pagines: 10
 paraules: 4403

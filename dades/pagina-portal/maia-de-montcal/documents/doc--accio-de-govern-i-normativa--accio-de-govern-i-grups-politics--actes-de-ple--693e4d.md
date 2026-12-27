@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2021/cec382bb-c312-48cd-9576-32b2eb7b6a29/09_2021_Acta_Ple_Extraordinari_09112021.pdf"
-data: "2021"
+data: "2021-11-09"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2021/cec382bb-c312-48cd-9576-32b2eb7b6a29/09_2021_Acta_Ple_Extraordinari_09112021.pdf"
 pagines: 10
 paraules: 3466

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni Anem al teatre"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_ANEM-AL-TEATRE-2020-2024_06102023.pdf"
-data: "2024"
+data: "2023-10-06"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_ANEM-AL-TEATRE-2020-2024_06102023.pdf"
 pagines: 10
 paraules: 4539

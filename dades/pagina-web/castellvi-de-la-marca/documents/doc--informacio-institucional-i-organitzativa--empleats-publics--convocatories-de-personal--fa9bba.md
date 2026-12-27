@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "08065"
 titol: "Acta de constitució i valoració dels mèrits del tribunal qualificador"
 url: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/convocatories_personal/borsa_peo/ACTA_TRIBUNAL_QUALIFICADOR_31-05-2024.pdf"
-data: "2024"
+data: "2024-05-31"
 pdf: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/convocatories_personal/borsa_peo/ACTA_TRIBUNAL_QUALIFICADOR_31-05-2024.pdf"
 pagines: 2
 paraules: 1004

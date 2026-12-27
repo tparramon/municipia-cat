@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2012/6983e05a-8133-4be3-8b8f-9ca7f29f91a2/10-2012%20ple%2027%20octubre%20membres%20meses%20eleccions%20EACAT.pdf"
-data: "2012"
+data: "2012-10-02"
 pdf: "https://media.seu-e.cat/acteca/809450006/2012/6983e05a-8133-4be3-8b8f-9ca7f29f91a2/10-2012%20ple%2027%20octubre%20membres%20meses%20eleccions%20EACAT.pdf"
 pagines: 2
 paraules: 403

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312860009/2015/bedfdd55-6704-4e3b-9fd1-7342b2b09f60/Acta%20Ple%20organitzaci%f3%207-7-2015.pdf"
-data: "2015"
+data: "2015-07-07"
 pdf: "https://media.seu-e.cat/acteca/4312860009/2015/bedfdd55-6704-4e3b-9fd1-7342b2b09f60/Acta%20Ple%20organitzaci%f3%207-7-2015.pdf"
 pagines: 14
 paraules: 6142

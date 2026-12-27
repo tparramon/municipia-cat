@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2019/1f09ff6d-3da6-410f-976f-d8391a01883f/5-%20Acta%20n%BA%205%20-%20Ple%2012-06-2019%20extraordin%e0ria.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/804620002/2019/1f09ff6d-3da6-410f-976f-d8391a01883f/5-%20Acta%20n%BA%205%20-%20Ple%2012-06-2019%20extraordin%e0ria.pdf"
 pagines: 2
 paraules: 524

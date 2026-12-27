@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2022/69b84ad8-b37c-47a7-9940-ab7aca03f7a1/acta%20ple%20ordinari%20gener%2026012022.pdf"
-data: "2022"
+data: "2022-01-26"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2022/69b84ad8-b37c-47a7-9940-ab7aca03f7a1/acta%20ple%20ordinari%20gener%2026012022.pdf"
 pagines: 43
 paraules: 17330

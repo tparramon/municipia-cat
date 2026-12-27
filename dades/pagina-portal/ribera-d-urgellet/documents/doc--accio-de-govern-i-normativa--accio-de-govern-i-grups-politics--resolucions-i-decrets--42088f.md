@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 4/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+4+LLIC+OBRES+JORDI+VALLE+08012021.pdf/d7499d62-21c2-4add-935f-91fd0fb9e766"
-data: "2021"
+data: "2021-01-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+4+LLIC+OBRES+JORDI+VALLE+08012021.pdf/d7499d62-21c2-4add-935f-91fd0fb9e766"
 pagines: 2
 paraules: 570

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08289"
 titol: "Modificació oferta pública d'ocupació 2023"
 url: "https://www.torrelles.cat/media/repository/ajuntament/OfertaPublicaOcupacio/Anuncis/ANUNCI_DOGC_22052025.pdf"
-data: "2023"
+data: "2025-05-22"
 pdf: "https://www.torrelles.cat/media/repository/ajuntament/OfertaPublicaOcupacio/Anuncis/ANUNCI_DOGC_22052025.pdf"
 pagines: 2
 paraules: 325

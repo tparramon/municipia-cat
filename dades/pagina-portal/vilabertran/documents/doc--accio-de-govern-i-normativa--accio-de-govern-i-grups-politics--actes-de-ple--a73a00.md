@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2022/0d556b95-d28a-471d-9f7b-763ed780c891/Acta%20ple%2022022022.pdf"
-data: "2022"
+data: "2022-02-22"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2022/0d556b95-d28a-471d-9f7b-763ed780c891/Acta%20ple%2022022022.pdf"
 pagines: 22
 paraules: 7966

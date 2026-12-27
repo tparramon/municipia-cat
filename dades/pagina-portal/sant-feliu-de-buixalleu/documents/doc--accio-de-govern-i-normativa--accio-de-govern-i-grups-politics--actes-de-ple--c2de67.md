@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17159"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715950006/2025/6330c8fa-0972-41c4-a1a3-4f0f8b0dd926/ACTA%20PLE%20EXTRAORDINARI-URGENT%2012%2023-12-2025.pdf"
-data: "2025"
+data: "2025-12-23"
 pdf: "https://media.seu-e.cat/acteca/1715950006/2025/6330c8fa-0972-41c4-a1a3-4f0f8b0dd926/ACTA%20PLE%20EXTRAORDINARI-URGENT%2012%2023-12-2025.pdf"
 pagines: 11
 paraules: 5166

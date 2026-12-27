@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2020/b68bd4da-d6e7-4a5c-9dff-a24d3f0b8f66/Ple%20n%BA2%2028-5-2020%20t.pdf"
-data: "2020"
+data: "2020-05-28"
 pdf: "https://media.seu-e.cat/acteca/804250006/2020/b68bd4da-d6e7-4a5c-9dff-a24d3f0b8f66/Ple%20n%BA2%2028-5-2020%20t.pdf"
 pagines: 29
 paraules: 11198

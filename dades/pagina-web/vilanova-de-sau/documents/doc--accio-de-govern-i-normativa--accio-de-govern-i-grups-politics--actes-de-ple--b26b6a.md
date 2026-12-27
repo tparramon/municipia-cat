@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta sessió extraordinària urgent 20 de gener de 2021"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2021/ACTA_PLE_2021_2_SESSIO_EXTRAORDINARIA_URGENT_20012021.PDF"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2021/ACTA_PLE_2021_2_SESSIO_EXTRAORDINARIA_URGENT_20012021.PDF"
 pagines: 2
 paraules: 563

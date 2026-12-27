@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808500000/2017/4273c5f4-8ac0-4e6d-bc8f-9a64e800e48d/ACTA%20PLE%2017-10-2017.pdf"
-data: "2017"
+data: "2017-10-17"
 pdf: "https://media.seu-e.cat/acteca/808500000/2017/4273c5f4-8ac0-4e6d-bc8f-9a64e800e48d/ACTA%20PLE%2017-10-2017.pdf"
 pagines: 9
 paraules: 3510

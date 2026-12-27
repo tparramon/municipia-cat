@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2017/8fe29bed-0a5d-4d8f-bba5-105f52fa29d7/Acta%202%20de%2030-06-2017.pdf"
-data: "2017"
+data: "2017-06-30"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2017/8fe29bed-0a5d-4d8f-bba5-105f52fa29d7/Acta%202%20de%2030-06-2017.pdf"
 pagines: 9
 paraules: 5545

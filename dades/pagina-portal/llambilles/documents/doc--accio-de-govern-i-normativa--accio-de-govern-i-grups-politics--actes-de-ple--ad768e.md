@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2025/b18da250-a3a5-49ae-8983-22679cf398fd/BORRADOR%20ACTA%20PLE%2016-12-25.pdf"
-data: "2016-12-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2025/b18da250-a3a5-49ae-8983-22679cf398fd/BORRADOR%20ACTA%20PLE%2016-12-25.pdf"
 pagines: 16
 paraules: 7284

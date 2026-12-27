@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2018/2ef45cba-5942-48cf-8c64-63f11d094cc6/Esborrany%20Acta%20del%20Ple%2012-2018%20de%2027-12-2018.pdf"
-data: "2018"
+data: "2018-12-27"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2018/2ef45cba-5942-48cf-8c64-63f11d094cc6/Esborrany%20Acta%20del%20Ple%2012-2018%20de%2027-12-2018.pdf"
 pagines: 13
 paraules: 5576

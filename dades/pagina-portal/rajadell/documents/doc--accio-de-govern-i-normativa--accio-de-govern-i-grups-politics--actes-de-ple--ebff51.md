@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2026/8b9cbe9f-c410-4ae8-8686-de3906717e9b/ACTA_PLE_2026_4_Ple%20ordinari_23-09-2026_sig.pdf"
-data: "2026"
+data: "2026-09-23"
 pdf: "https://media.seu-e.cat/acteca/817860009/2026/8b9cbe9f-c410-4ae8-8686-de3906717e9b/ACTA_PLE_2026_4_Ple%20ordinari_23-09-2026_sig.pdf"
 pagines: 80
 paraules: 25486

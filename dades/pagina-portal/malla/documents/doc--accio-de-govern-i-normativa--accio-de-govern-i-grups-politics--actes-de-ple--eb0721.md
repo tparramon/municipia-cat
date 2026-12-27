@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811150006/2015/3bf9cd4e-b798-4f80-b73a-8bb4144c38a5/8-Acta%20PLE%20EXTRAORDINARI%2019-06-2011.doc"
-data: "2015"
+data: "2011-06-19"
 pdf: "https://media.seu-e.cat/acteca/811150006/2015/3bf9cd4e-b798-4f80-b73a-8bb4144c38a5/8-Acta%20PLE%20EXTRAORDINARI%2019-06-2011.doc"
 pagines: 1
 paraules: 2859

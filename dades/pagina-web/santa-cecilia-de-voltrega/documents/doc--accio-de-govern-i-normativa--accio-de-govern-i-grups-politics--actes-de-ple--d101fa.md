@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Convocatòria del Ple ordinari del dia 3 de novembre de 2026"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2026/4_2026_03112026/DEC_CONVOCATORIA_PLE_ORDINARI_03112026_27102026.pdf"
-data: "2026"
+data: "2026-11-03"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2026/4_2026_03112026/DEC_CONVOCATORIA_PLE_ORDINARI_03112026_27102026.pdf"
 pagines: 1
 paraules: 413

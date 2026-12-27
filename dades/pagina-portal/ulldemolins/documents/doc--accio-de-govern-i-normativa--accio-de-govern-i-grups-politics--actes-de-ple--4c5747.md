@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2021/e68d7b9d-0858-4a77-a1c6-063940e722aa/7-Ple%20extraordinari%2029-07-2021.pdf"
-data: "2021"
+data: "2021-07-29"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2021/e68d7b9d-0858-4a77-a1c6-063940e722aa/7-Ple%20extraordinari%2029-07-2021.pdf"
 pagines: 3
 paraules: 859

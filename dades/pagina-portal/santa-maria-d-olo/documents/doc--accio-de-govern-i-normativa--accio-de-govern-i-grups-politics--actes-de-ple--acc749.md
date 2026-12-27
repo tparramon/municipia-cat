@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2018/49d05c6d-44b9-4fb9-9f95-6dced4c211b5/ACTA_PLE2018000007_SO_28062018.pdf"
-data: "2018"
+data: "2018-06-28"
 pdf: "https://media.seu-e.cat/acteca/825890004/2018/49d05c6d-44b9-4fb9-9f95-6dced4c211b5/ACTA_PLE2018000007_SO_28062018.pdf"
 pagines: 13
 paraules: 914

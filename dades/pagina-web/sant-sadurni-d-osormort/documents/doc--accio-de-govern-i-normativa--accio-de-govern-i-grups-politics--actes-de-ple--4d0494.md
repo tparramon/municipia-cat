@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Decret d'endarreriment del Ple del mes de juny"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2025/03_2025/DEC_ENDARRERIMENT_PLE_JUNY_14052025.pdf"
-data: "2025"
+data: "2025-05-14"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2025/03_2025/DEC_ENDARRERIMENT_PLE_JUNY_14052025.pdf"
 pagines: 1
 paraules: 300

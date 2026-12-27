@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2014/97cbc681-8ccc-494e-b3e2-68231c20cf53/01%20Acta%20ordinaria%20Ple%2028-01-2014.pdf"
-data: "2014"
+data: "2014-01-28"
 pdf: "https://media.seu-e.cat/acteca/830670005/2014/97cbc681-8ccc-494e-b3e2-68231c20cf53/01%20Acta%20ordinaria%20Ple%2028-01-2014.pdf"
 pagines: 19
 paraules: 6942

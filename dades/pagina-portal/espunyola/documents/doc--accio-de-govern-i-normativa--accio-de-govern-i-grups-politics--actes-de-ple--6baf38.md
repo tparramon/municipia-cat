@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2023/8876dfaa-ae25-47fa-93e0-a0c8e1c8ca11/ACTA_PLE_2022_4_PLE%20ORDINARI%20DE%2028%20DE%20JUNY_01122022.PDF"
-data: "2023"
+data: "2022-12-01"
 pdf: "https://media.seu-e.cat/acteca/807870005/2023/8876dfaa-ae25-47fa-93e0-a0c8e1c8ca11/ACTA_PLE_2022_4_PLE%20ORDINARI%20DE%2028%20DE%20JUNY_01122022.PDF"
 pagines: 7
 paraules: 2319

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08256"
 titol: "Ple extraordinari"
 url: "https://www.santamariademartorelles.cat/media/repository/agenda/Ple_Extraordinari_23-12-2021.pdf"
-data: "2021"
+data: "2021-12-23"
 pdf: "https://www.santamariademartorelles.cat/media/repository/agenda/Ple_Extraordinari_23-12-2021.pdf"
 pagines: 2
 paraules: 451

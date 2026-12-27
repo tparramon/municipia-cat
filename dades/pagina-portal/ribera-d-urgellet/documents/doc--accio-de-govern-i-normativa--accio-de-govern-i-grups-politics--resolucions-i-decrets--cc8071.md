@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 92/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+92+NOTIF+JOAN+PUIT+22072026.pdf/13b55d68-d1a8-4698-b220-902b8aab0009"
-data: "2026"
+data: "2026-07-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+92+NOTIF+JOAN+PUIT+22072026.pdf/13b55d68-d1a8-4698-b220-902b8aab0009"
 pagines: 8
 paraules: 2131

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2025/a05ab8e1-1ae1-4ee0-989a-a3bd394c7ec7/2-ACTA_PLE_08-04-2025_ss.pdf"
-data: "2025"
+data: "2025-04-08"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2025/a05ab8e1-1ae1-4ee0-989a-a3bd394c7ec7/2-ACTA_PLE_08-04-2025_ss.pdf"
 pagines: 56
 paraules: 19688

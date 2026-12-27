@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2011/4105c574-1a51-416a-aee7-6de6f4b8bb99/Acta%20Ple%20Ord.%2025-02-11%20Sintetitz.%20EACAT%20Defin.doc"
-data: "2025-02-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/803120002/2011/4105c574-1a51-416a-aee7-6de6f4b8bb99/Acta%20Ple%20Ord.%2025-02-11%20Sintetitz.%20EACAT%20Defin.doc"
 pagines: 1
 paraules: 13418

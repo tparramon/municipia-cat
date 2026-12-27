@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2011/d4dda92e-5863-4afd-a2cd-609ecd5d6265/Acta%20PO%2024-10-2011.doc"
-data: "2011"
+data: "2011-10-24"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2011/d4dda92e-5863-4afd-a2cd-609ecd5d6265/Acta%20PO%2024-10-2011.doc"
 pagines: 1
 paraules: 1395

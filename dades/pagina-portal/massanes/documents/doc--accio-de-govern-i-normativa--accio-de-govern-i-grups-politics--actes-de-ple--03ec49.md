@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710190004/2020/378722c9-9f18-49ff-bb65-df2072bd012d/ACTA%20PLE%20EXTRA%2011062020.pdf"
-data: "2020"
+data: "2020-06-11"
 pdf: "https://media.seu-e.cat/acteca/1710190004/2020/378722c9-9f18-49ff-bb65-df2072bd012d/ACTA%20PLE%20EXTRA%2011062020.pdf"
 pagines: 35
 paraules: 15187

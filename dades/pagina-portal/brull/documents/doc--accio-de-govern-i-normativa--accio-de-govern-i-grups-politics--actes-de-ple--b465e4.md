@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802660009/2018/2fa3b9d8-82ba-4bad-9649-f1c66fabdc93/101%2001%2002%2001%2000%2003%202018%20ACTA_PLE%2006_2018%2004062018_signat_signat.pdf"
-data: "2018"
+data: "2018-06-04"
 pdf: "https://media.seu-e.cat/acteca/802660009/2018/2fa3b9d8-82ba-4bad-9649-f1c66fabdc93/101%2001%2002%2001%2000%2003%202018%20ACTA_PLE%2006_2018%2004062018_signat_signat.pdf"
 pagines: 3
 paraules: 842

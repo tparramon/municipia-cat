@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2012/4b0d7f9f-3081-4136-94a4-521e0344a072/PLE%20EXT.%2029-10-2012.PDF"
-data: "2012"
+data: "2012-10-29"
 pdf: "https://media.seu-e.cat/acteca/816400000/2012/4b0d7f9f-3081-4136-94a4-521e0344a072/PLE%20EXT.%2029-10-2012.PDF"
 pagines: 14
 paraules: 5071

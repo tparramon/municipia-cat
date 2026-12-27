@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 60/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+60+LLIC+OBRES+MARTA+CAMPI+17052022.pdf/09757dd0-d7ca-4c87-a39a-2d9a5370b0fc"
-data: "2022"
+data: "2022-05-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+60+LLIC+OBRES+MARTA+CAMPI+17052022.pdf/09757dd0-d7ca-4c87-a39a-2d9a5370b0fc"
 pagines: 2
 paraules: 545

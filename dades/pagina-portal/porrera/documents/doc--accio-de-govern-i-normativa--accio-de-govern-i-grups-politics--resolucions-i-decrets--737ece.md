@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43114"
 titol: "Decrets_19-12-2017"
 url: "https://seu-e.cat/documents/1475051/7294976/Decrets_19-12-2017/d299e6fb-996c-401c-a2e0-90d314ba4892"
-data: "2017"
+data: "2017-12-19"
 pdf: "https://seu-e.cat/documents/1475051/7294976/Decrets_19-12-2017/d299e6fb-996c-401c-a2e0-90d314ba4892"
 pagines: 2
 paraules: 734

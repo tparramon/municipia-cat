@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2016/718b8089-9b70-4f36-91d7-dd858d75b42b/Acta%20n%BA%20%205%20-%20Ple%2026-05-2016.pdf"
-data: "2016"
+data: "2016-05-26"
 pdf: "https://media.seu-e.cat/acteca/804620002/2016/718b8089-9b70-4f36-91d7-dd858d75b42b/Acta%20n%BA%20%205%20-%20Ple%2026-05-2016.pdf"
 pagines: 61
 paraules: 30821

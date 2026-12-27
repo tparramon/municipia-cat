@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 127/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+127+NOMENAMENT+20092022.pdf/614b5c12-e07d-4ea3-b105-84a2326e996f"
-data: "2022"
+data: "2022-09-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+127+NOMENAMENT+20092022.pdf/614b5c12-e07d-4ea3-b105-84a2326e996f"
 pagines: 2
 paraules: 479

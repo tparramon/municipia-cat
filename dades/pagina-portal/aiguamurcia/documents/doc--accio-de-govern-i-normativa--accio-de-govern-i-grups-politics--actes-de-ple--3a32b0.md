@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2026/c12b843c-0035-475f-851e-110a4f9ff07b/ACTA%20SO%208-6-2026.pdf"
-data: "2026"
+data: "2026-06-08"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2026/c12b843c-0035-475f-851e-110a4f9ff07b/ACTA%20SO%208-6-2026.pdf"
 pagines: 46
 paraules: 16171

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43121"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312120002/2011/95989bc7-2d04-4b54-b111-7320908496a9/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%20URGENT%20%2026-04-2011.pdf"
-data: "2011"
+data: "2011-04-26"
 pdf: "https://media.seu-e.cat/acteca/4312120002/2011/95989bc7-2d04-4b54-b111-7320908496a9/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%20URGENT%20%2026-04-2011.pdf"
 pagines: 3
 paraules: 626

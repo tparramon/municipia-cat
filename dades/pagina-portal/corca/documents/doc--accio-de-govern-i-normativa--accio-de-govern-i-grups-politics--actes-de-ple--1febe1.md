@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705770005/2011/5bd537e7-d633-4e79-a27b-980e38b340b4/Ple%202011-09-29-eacat.pdf"
-data: "2011"
+data: "2011-09-29"
 pdf: "https://media.seu-e.cat/acteca/1705770005/2011/5bd537e7-d633-4e79-a27b-980e38b340b4/Ple%202011-09-29-eacat.pdf"
 pagines: 5
 paraules: 1963

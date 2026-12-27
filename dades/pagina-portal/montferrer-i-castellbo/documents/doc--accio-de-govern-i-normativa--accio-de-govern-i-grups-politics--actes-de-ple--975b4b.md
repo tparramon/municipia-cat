@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25140"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514030008/2025/b1ed3590-5a32-4cb8-9995-5b6e75cfbc94/ACTA%2027-11-25.pdf"
-data: "2027-11-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/2514030008/2025/b1ed3590-5a32-4cb8-9995-5b6e75cfbc94/ACTA%2027-11-25.pdf"
 pagines: 14
 paraules: 5279

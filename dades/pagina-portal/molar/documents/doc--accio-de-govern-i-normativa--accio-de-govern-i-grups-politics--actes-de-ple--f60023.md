@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43085"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308590004/2014/09da73d3-1d12-4226-96ec-f989ada62b5e/acta%20extraordinaria%2006-03-14.doc"
-data: "2006-03-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/4308590004/2014/09da73d3-1d12-4226-96ec-f989ada62b5e/acta%20extraordinaria%2006-03-14.doc"
 pagines: 1
 paraules: 524

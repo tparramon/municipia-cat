@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17169"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716930008/2021/e6e633f5-3bfe-41d2-b18c-5f245b2dfb0c/10.-%2022-11-21.pdf"
-data: "2022-11-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/1716930008/2021/e6e633f5-3bfe-41d2-b18c-5f245b2dfb0c/10.-%2022-11-21.pdf"
 pagines: 5
 paraules: 1280

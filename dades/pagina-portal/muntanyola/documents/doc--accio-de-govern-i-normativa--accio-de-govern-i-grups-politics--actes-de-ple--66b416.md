@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08129"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812900000/2022/96b8186a-8397-460b-9899-9cf30eb9ba6a/05%20Acta%20Ple%2013-12-22.pdf"
-data: "2013-12-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/812900000/2022/96b8186a-8397-460b-9899-9cf30eb9ba6a/05%20Acta%20Ple%2013-12-22.pdf"
 pagines: 14
 paraules: 7229

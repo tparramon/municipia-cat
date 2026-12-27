@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2011/c8fb3ae2-43b5-4545-bb69-b77a70a2a096/Esborrany%20sessi%f3%20ordin%e0ria%20del%2026-07-2011.doc"
-data: "2011"
+data: "2011-07-26"
 pdf: "https://media.seu-e.cat/acteca/822860009/2011/c8fb3ae2-43b5-4545-bb69-b77a70a2a096/Esborrany%20sessi%f3%20ordin%e0ria%20del%2026-07-2011.doc"
 pagines: 1
 paraules: 2986

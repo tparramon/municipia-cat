@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 89/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+89+PAGAMENTS+SETEMBRE+29092025.pdf/b321420a-15ce-470f-a4c3-291e5449154a"
-data: "2025"
+data: "2025-09-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+89+PAGAMENTS+SETEMBRE+29092025.pdf/b321420a-15ce-470f-a4c3-291e5449154a"
 pagines: 4
 paraules: 742

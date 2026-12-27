@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[31.01.2012] Acta Ple Extraordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2012/b96e6235-8097-465c-a1ad-576fd5772cfe/1.-%2031-01-2012%20ext.pdf"
-data: "2012"
+data: "2012-01-31"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2012/b96e6235-8097-465c-a1ad-576fd5772cfe/1.-%2031-01-2012%20ext.pdf"
 pagines: 2
 paraules: 563

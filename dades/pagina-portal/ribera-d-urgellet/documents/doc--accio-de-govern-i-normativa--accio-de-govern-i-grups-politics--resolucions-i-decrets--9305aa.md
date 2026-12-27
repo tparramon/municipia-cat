@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 7/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+7+LLIC+OBRES+RUTH+RIBO+19012026.pdf/7bab6008-2f76-4841-8a05-a5dec0c70dd3"
-data: "2026"
+data: "2026-01-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+7+LLIC+OBRES+RUTH+RIBO+19012026.pdf/7bab6008-2f76-4841-8a05-a5dec0c70dd3"
 pagines: 5
 paraules: 1488

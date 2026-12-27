@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2024/a42c0f6c-c2d7-4960-a6c8-a0d218d33d4a/ACTA%20PEX%20N%daM.%202-2024%20DE%2008-02-2024%20extracte.pdf"
-data: "2024"
+data: "2024-02-08"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2024/a42c0f6c-c2d7-4960-a6c8-a0d218d33d4a/ACTA%20PEX%20N%daM.%202-2024%20DE%2008-02-2024%20extracte.pdf"
 pagines: 8
 paraules: 2272

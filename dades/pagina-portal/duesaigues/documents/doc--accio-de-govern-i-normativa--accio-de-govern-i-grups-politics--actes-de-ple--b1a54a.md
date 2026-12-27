@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43053"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305370005/2015/f359d6bf-f51f-416a-a13c-e50aecd02aa0/Acta%20ple%20ordi%2012-03-2015.pdf"
-data: "2015"
+data: "2015-03-12"
 pdf: "https://media.seu-e.cat/acteca/4305370005/2015/f359d6bf-f51f-416a-a13c-e50aecd02aa0/Acta%20ple%20ordi%2012-03-2015.pdf"
 pagines: 22
 paraules: 10541

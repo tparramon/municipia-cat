@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2022/ba4aca96-65e1-4732-83e3-023c2fd51068/Acta%20Ple%20ordinari%2026-09-2022.pdf"
-data: "2022"
+data: "2022-09-26"
 pdf: "https://media.seu-e.cat/acteca/810690004/2022/ba4aca96-65e1-4732-83e3-023c2fd51068/Acta%20Ple%20ordinari%2026-09-2022.pdf"
 pagines: 59
 paraules: 33005

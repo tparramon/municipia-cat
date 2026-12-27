@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08237"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823780001/2020/faccfd9a-9567-48db-ac8c-9f44fd362cee/ACTA%20PLE%2027102020%20PER%20APROVAR.pdf"
-data: "2020"
+data: "2020-10-27"
 pdf: "https://media.seu-e.cat/acteca/823780001/2020/faccfd9a-9567-48db-ac8c-9f44fd362cee/ACTA%20PLE%2027102020%20PER%20APROVAR.pdf"
 pagines: 44
 paraules: 16673

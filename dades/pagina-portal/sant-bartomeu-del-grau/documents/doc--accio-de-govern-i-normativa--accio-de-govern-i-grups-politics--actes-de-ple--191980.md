@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2013/42f1c829-9a1a-4fbf-92ef-cdc340b97cfc/7-ACTA%2020-08-2013%20Extra.pdf"
-data: "2013"
+data: "2013-08-20"
 pdf: "https://media.seu-e.cat/acteca/819950006/2013/42f1c829-9a1a-4fbf-92ef-cdc340b97cfc/7-ACTA%2020-08-2013%20Extra.pdf"
 pagines: 17
 paraules: 7483

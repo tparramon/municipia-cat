@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2020/24ff9e0a-8a2a-49d2-aa80-71b1b7bed6b0/07.%20ACTA_PLE_09032020.pdf"
-data: "2020"
+data: "2020-03-09"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2020/24ff9e0a-8a2a-49d2-aa80-71b1b7bed6b0/07.%20ACTA_PLE_09032020.pdf"
 pagines: 20
 paraules: 8004

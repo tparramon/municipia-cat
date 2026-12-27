@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2017/7d5ff508-db99-44bf-800c-2a30a2411cff/Acta%204%20Ple%2001-06-17%20extraordin%e0ria.pdf"
-data: "2001-06-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2017/7d5ff508-db99-44bf-800c-2a30a2411cff/Acta%204%20Ple%2001-06-17%20extraordin%e0ria.pdf"
 pagines: 9
 paraules: 4179

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2019/752fd289-d683-4980-8d24-eb2a31328a74/PLE%20CONSTITUCIO%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/823970005/2019/752fd289-d683-4980-8d24-eb2a31328a74/PLE%20CONSTITUCIO%2015062019.pdf"
 pagines: 8
 paraules: 528

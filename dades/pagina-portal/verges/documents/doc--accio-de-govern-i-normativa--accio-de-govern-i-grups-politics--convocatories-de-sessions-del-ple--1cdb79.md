@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17211"
 titol: "Convocatòria de Ple de 6 d'octubre de 2016"
 url: "http://www.seu-e.cat/documents/2279800/5797008/Convocat%C3%B2ria+Ple+06-10-2016/bc54b3e2-9687-4de0-b523-82d0b8c0d9ee"
-data: "2016"
+data: "2016-10-06"
 pdf: "http://www.seu-e.cat/documents/2279800/5797008/Convocat%C3%B2ria+Ple+06-10-2016/bc54b3e2-9687-4de0-b523-82d0b8c0d9ee"
 pagines: 1
 paraules: 179

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 77/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+77+ADJUDICACIO+DAVID+SERVAT+26062026.pdf/7023c4c6-f0f6-43b2-a557-69fe91aa5de4"
-data: "2026"
+data: "2026-06-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+77+ADJUDICACIO+DAVID+SERVAT+26062026.pdf/7023c4c6-f0f6-43b2-a557-69fe91aa5de4"
 pagines: 2
 paraules: 370

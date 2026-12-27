@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2019/28ad1a6e-9d6f-40d3-8629-cd177ab20b17/Acta%20JGL%2029052019_Signada.pdf"
-data: "2019"
+data: "2019-05-29"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2019/28ad1a6e-9d6f-40d3-8629-cd177ab20b17/Acta%20JGL%2029052019_Signada.pdf"
 pagines: 18
 paraules: 1154

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 145/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+145+TARGETA+APARCAMENT+LLUIS+BERENGUER+07122023.pdf/39ce8389-2860-435d-a2fd-1c2a5f618a10"
-data: "2023"
+data: "2023-12-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+145+TARGETA+APARCAMENT+LLUIS+BERENGUER+07122023.pdf/39ce8389-2860-435d-a2fd-1c2a5f618a10"
 pagines: 1
 paraules: 170

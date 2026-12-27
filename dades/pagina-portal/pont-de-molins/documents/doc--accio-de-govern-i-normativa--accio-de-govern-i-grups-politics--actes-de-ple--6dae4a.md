@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2022/09b5f5dd-f113-4f02-ae37-3351e244c80b/ACTA%20PO%2016062022.pdf"
-data: "2022"
+data: "2022-06-16"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2022/09b5f5dd-f113-4f02-ae37-3351e244c80b/ACTA%20PO%2016062022.pdf"
 pagines: 6
 paraules: 2121

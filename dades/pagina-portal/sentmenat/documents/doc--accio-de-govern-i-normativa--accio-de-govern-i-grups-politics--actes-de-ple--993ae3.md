@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2013/083a1b11-aa8f-4a59-8f9c-e00da3406adf/ACTA%20PLE%2007-11-13.pdf"
-data: "2007-11-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/826710007/2013/083a1b11-aa8f-4a59-8f9c-e00da3406adf/ACTA%20PLE%2007-11-13.pdf"
 pagines: 36
 paraules: 16152

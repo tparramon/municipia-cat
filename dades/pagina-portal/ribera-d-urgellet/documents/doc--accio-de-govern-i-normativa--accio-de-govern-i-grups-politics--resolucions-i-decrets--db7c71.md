@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 145/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+145++PAGAMENTS+NOVEMBRE+web+26112021.pdf/a749ffbf-ca78-4b73-b117-0537b36c2dcc"
-data: "2021"
+data: "2021-11-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+145++PAGAMENTS+NOVEMBRE+web+26112021.pdf/a749ffbf-ca78-4b73-b117-0537b36c2dcc"
 pagines: 1
 paraules: 132

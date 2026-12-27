@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2020/7d8437b7-7fb9-4a2d-9778-d098b124a99a/5-2020_ACTA_29-06-2020.pdf"
-data: "2020"
+data: "2020-06-29"
 pdf: "https://media.seu-e.cat/acteca/825360009/2020/7d8437b7-7fb9-4a2d-9778-d098b124a99a/5-2020_ACTA_29-06-2020.pdf"
 pagines: 8
 paraules: 3349

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814960009/2025/b4013e3a-1072-456e-bcc7-8bd879cbcecc/ACTA_PLE_19062025.pdf"
-data: "2025"
+data: "2025-06-19"
 pdf: "https://media.seu-e.cat/acteca/814960009/2025/b4013e3a-1072-456e-bcc7-8bd879cbcecc/ACTA_PLE_19062025.pdf"
 pagines: 14
 paraules: 5010

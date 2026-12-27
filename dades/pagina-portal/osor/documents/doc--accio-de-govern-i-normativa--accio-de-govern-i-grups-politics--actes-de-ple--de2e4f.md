@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2013/eb88d354-73e9-4c20-b990-0b7084eb7831/PE03_2013_10-06-2013.pdf"
-data: "2013"
+data: "2013-06-10"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2013/eb88d354-73e9-4c20-b990-0b7084eb7831/PE03_2013_10-06-2013.pdf"
 pagines: 4
 paraules: 990

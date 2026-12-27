@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2024/084078d9-f16e-4578-9a54-d7913ff2e926/ActaPLE_25012024_NUM%200001_2024.pdf"
-data: "2024"
+data: "2024-01-25"
 pdf: "https://media.seu-e.cat/acteca/806920002/2024/084078d9-f16e-4578-9a54-d7913ff2e926/ActaPLE_25012024_NUM%200001_2024.pdf"
 pagines: 30
 paraules: 10398

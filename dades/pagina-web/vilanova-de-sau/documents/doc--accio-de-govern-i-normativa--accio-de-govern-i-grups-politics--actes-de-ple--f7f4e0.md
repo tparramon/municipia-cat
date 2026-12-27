@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta sessió ordinària 28 de juliol de 2020"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2020/acta_ple_2020_4_sessio_ordinaria_28_de_juliol_de_2020_29072020.pdf"
-data: "2020"
+data: "2020-07-29"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2020/acta_ple_2020_4_sessio_ordinaria_28_de_juliol_de_2020_29072020.pdf"
 pagines: 16
 paraules: 6864

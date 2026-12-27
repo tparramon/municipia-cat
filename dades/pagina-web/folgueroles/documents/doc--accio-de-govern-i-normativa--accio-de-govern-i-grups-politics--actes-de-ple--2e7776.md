@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta Ple ordinari del 10 de desembre de 2024"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2024/ACTA_PLE_10122024_SIGNADA.pdf"
-data: "2024"
+data: "2024-12-10"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2024/ACTA_PLE_10122024_SIGNADA.pdf"
 pagines: 26
 paraules: 13771

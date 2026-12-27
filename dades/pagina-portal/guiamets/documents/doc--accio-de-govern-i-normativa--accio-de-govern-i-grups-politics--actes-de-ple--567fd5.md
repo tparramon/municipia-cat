@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2022/b90f30e6-7a4c-42a6-ab4e-cf1b2d79cc76/1-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2002-02-2022.pdf"
-data: "2022"
+data: "2022-02-02"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2022/b90f30e6-7a4c-42a6-ab4e-cf1b2d79cc76/1-ACTIO-ACTA%20DEL%20PLE%20EXTRAORDINARI%2002-02-2022.pdf"
 pagines: 11
 paraules: 4231

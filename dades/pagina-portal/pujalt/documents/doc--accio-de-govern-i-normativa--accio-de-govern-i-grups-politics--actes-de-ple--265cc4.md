@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08176"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817640003/2012/cbe15fe7-21e7-44ff-bc2c-3c52dfbe742f/Acta%2020-06-12.pdf"
-data: "2020-06-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/817640003/2012/cbe15fe7-21e7-44ff-bc2c-3c52dfbe742f/Acta%2020-06-12.pdf"
 pagines: 9
 paraules: 2894

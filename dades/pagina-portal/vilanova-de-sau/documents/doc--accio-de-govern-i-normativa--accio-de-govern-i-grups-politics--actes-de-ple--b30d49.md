@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2021/3f6b2f2b-d8b2-4d68-bb39-4321bc02ecb2/ACTA_PLE_2021_2_SESSIO%20EXTRAORDINARIA%20URGENT_20012021.PDF"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/830360009/2021/3f6b2f2b-d8b2-4d68-bb39-4321bc02ecb2/ACTA_PLE_2021_2_SESSIO%20EXTRAORDINARIA%20URGENT_20012021.PDF"
 pagines: 2
 paraules: 563

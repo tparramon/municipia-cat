@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08222"
 titol: "ACTA DE LA SESSIÓ DEL PLE DE L'AJUNTAMENT DE DATA 04 DE JUNY DE 2025"
 url: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2025/ACTES/ACTA_04_PLE_ORDINARI_04062025.pdf"
-data: "2025"
+data: "2025-06-04"
 pdf: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2025/ACTES/ACTA_04_PLE_ORDINARI_04062025.pdf"
 pagines: 64
 paraules: 34313

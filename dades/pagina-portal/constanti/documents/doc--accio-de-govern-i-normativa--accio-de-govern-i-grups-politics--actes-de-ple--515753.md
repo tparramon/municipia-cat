@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2025/094e8146-4f97-452c-bf20-6b64b7031260/ACTA%20AP%2008-25%20%20%20-%20%2030-12-2025%20EXTRA.pdf"
-data: "2025"
+data: "2025-12-30"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2025/094e8146-4f97-452c-bf20-6b64b7031260/ACTA%20AP%2008-25%20%20%20-%20%2030-12-2025%20EXTRA.pdf"
 pagines: 16
 paraules: 7607

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810170005/2012/44f24034-3aa3-4143-9251-54a29c6f8cae/Extractes%20Ple%202012-06-26.pdf"
-data: "2012"
+data: "2012-06-26"
 pdf: "https://media.seu-e.cat/acteca/810170005/2012/44f24034-3aa3-4143-9251-54a29c6f8cae/Extractes%20Ple%202012-06-26.pdf"
 pagines: 10
 paraules: 1291

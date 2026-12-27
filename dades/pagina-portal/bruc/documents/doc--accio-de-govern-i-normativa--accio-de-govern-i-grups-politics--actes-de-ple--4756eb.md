@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2020/4a6092b8-0fe3-4a05-8b3e-26b7d1976337/SIGNADA+APROVADA_ActaSE30122020_postJP_220120211611309325845.pdf"
-data: "2020"
+data: "2020-12-30"
 pdf: "https://media.seu-e.cat/acteca/802530008/2020/4a6092b8-0fe3-4a05-8b3e-26b7d1976337/SIGNADA+APROVADA_ActaSE30122020_postJP_220120211611309325845.pdf"
 pagines: 10
 paraules: 4073

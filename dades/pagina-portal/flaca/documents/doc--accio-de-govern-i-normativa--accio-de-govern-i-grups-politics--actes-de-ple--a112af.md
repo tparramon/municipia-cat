@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2021/cb00825d-63a9-4a9c-ae0c-d7f2977ecd3f/10-PLE%20ORDINARI%2023-11-2021.pdf"
-data: "2021"
+data: "2021-11-23"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2021/cb00825d-63a9-4a9c-ae0c-d7f2977ecd3f/10-PLE%20ORDINARI%2023-11-2021.pdf"
 pagines: 12
 paraules: 4972

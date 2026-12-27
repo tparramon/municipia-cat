@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 25/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+25+LLIC+OBRES+CONSPIME+12032025.pdf/70ad45a4-bf61-4ace-a95f-2a85d6af1a3b"
-data: "2025"
+data: "2025-03-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+25+LLIC+OBRES+CONSPIME+12032025.pdf/70ad45a4-bf61-4ace-a95f-2a85d6af1a3b"
 pagines: 5
 paraules: 1301

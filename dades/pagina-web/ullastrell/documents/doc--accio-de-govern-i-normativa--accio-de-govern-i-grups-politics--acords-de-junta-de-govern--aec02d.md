@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08290"
 titol: "Anunci BOPB- Segon Tinent d'Alcaldia"
 url: "https://www.ullastrell.cat/media/repository/documents_oficials/actes_jgl/20240801_Uns_altres_Exp_584-2024_Anunci_BOP_Bcn_01-08-2024.pdf"
-data: "2024"
+data: "2024-08-01"
 pdf: "https://www.ullastrell.cat/media/repository/documents_oficials/actes_jgl/20240801_Uns_altres_Exp_584-2024_Anunci_BOP_Bcn_01-08-2024.pdf"
 pagines: 1
 paraules: 113

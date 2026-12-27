@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2020/31a6ce47-80c2-4930-997b-c4b954cca72e/6-20%20ACTA%20SESSI%d3%20PLE%20DEL%2019-11-2020.pdf"
-data: "2020"
+data: "2020-11-19"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2020/31a6ce47-80c2-4930-997b-c4b954cca72e/6-20%20ACTA%20SESSI%d3%20PLE%20DEL%2019-11-2020.pdf"
 pagines: 4
 paraules: 1407

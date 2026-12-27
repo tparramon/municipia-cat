@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2018/8c59946d-74fe-4f90-a0df-a566b43bd295/ACTA%20PLE2018000002%20EXTRAORDINARIA_URGENT%2015022018.pdf"
-data: "2018"
+data: "2018-02-15"
 pdf: "https://media.seu-e.cat/acteca/825890004/2018/8c59946d-74fe-4f90-a0df-a566b43bd295/ACTA%20PLE2018000002%20EXTRAORDINARIA_URGENT%2015022018.pdf"
 pagines: 18
 paraules: 801

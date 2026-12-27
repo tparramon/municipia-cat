@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2022/a26dd969-cb63-4b23-9731-5814484100f0/Acta%20Ple%2014-03-2022.pdf"
-data: "2022"
+data: "2022-03-14"
 pdf: "https://media.seu-e.cat/acteca/800230008/2022/a26dd969-cb63-4b23-9731-5814484100f0/Acta%20Ple%2014-03-2022.pdf"
 pagines: 15
 paraules: 4889

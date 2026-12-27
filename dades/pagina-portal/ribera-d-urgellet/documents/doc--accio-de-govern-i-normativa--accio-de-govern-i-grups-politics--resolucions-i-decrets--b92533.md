@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 116/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+116+INICI+EXPEDIENT+09102023.pdf/3d86e245-a008-4f8d-a487-03207e050e1c"
-data: "2023"
+data: "2023-10-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+116+INICI+EXPEDIENT+09102023.pdf/3d86e245-a008-4f8d-a487-03207e050e1c"
 pagines: 2
 paraules: 351

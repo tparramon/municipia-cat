@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703140003/2017/8c558b77-d19a-48f7-a65a-dd8b08905ffd/01%2008%20002%20007%202017%20ACTA_PLE%20EXTRAORDINARI%206.2017%20APROVADA%20I%20FIRMADA%2025102017.pdf"
-data: "2017"
+data: "2017-10-25"
 pdf: "https://media.seu-e.cat/acteca/1703140003/2017/8c558b77-d19a-48f7-a65a-dd8b08905ffd/01%2008%20002%20007%202017%20ACTA_PLE%20EXTRAORDINARI%206.2017%20APROVADA%20I%20FIRMADA%2025102017.pdf"
 pagines: 5
 paraules: 311

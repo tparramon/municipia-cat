@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500190004/2015/56a80bd4-94b5-4b7c-a6a2-1c58f74a577e/acta%2013-6-2015%20Abella.pdf"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/2500190004/2015/56a80bd4-94b5-4b7c-a6a2-1c58f74a577e/acta%2013-6-2015%20Abella.pdf"
 pagines: 3
 paraules: 1032

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 20 de juny 2022"
 url: "https://www.ametlla.cat/media/repository/jgl/2022/JUNY/ACORDS_ADOPTATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_20-6-2022.pdf"
-data: "2022"
+data: "2022-06-20"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2022/JUNY/ACORDS_ADOPTATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_20-6-2022.pdf"
 pagines: 2
 paraules: 626

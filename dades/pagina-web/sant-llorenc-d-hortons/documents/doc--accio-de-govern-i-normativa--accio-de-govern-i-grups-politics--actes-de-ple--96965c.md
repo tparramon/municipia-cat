@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08222"
 titol: "ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DE DATA 11 DE NOVEMBRE DE 2026"
 url: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2026/ACTA_PLE_07_EXTRAORD_11112026.pdf"
-data: "2026"
+data: "2026-11-11"
 pdf: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2026/ACTA_PLE_07_EXTRAORD_11112026.pdf"
 pagines: 11
 paraules: 5647

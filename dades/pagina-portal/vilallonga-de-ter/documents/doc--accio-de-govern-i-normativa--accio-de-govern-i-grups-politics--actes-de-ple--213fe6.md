@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2011/6c4ff766-7b8b-4843-9574-b7060b26b657/acta%20data%2027-04-2011.pdf"
-data: "2011"
+data: "2011-04-27"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2011/6c4ff766-7b8b-4843-9574-b7060b26b657/acta%20data%2027-04-2011.pdf"
 pagines: 3
 paraules: 740

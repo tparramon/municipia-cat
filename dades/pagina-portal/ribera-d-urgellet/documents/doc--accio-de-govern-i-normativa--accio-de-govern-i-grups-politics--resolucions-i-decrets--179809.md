@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 83/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+83+PRORROGA+LLUISA+ARENY+20062022.pdf/ee7b99d6-f4e3-421e-a153-ee6307b36bb3"
-data: "2022"
+data: "2022-06-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+83+PRORROGA+LLUISA+ARENY+20062022.pdf/ee7b99d6-f4e3-421e-a153-ee6307b36bb3"
 pagines: 1
 paraules: 219

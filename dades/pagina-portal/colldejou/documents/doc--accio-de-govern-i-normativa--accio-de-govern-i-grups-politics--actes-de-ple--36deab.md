@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2012/d120f9bd-0802-4f96-9a77-00499284fdee/Acta%20extraordin.%2008-02-2012.pdf"
-data: "2012"
+data: "2012-02-08"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2012/d120f9bd-0802-4f96-9a77-00499284fdee/Acta%20extraordin.%2008-02-2012.pdf"
 pagines: 5
 paraules: 2104

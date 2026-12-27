@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "Acta del Caràcter: Ordinària Data: 20 de juny de 2022 Hora: 19:00 hores Lloc: Sala polivalent"
 url: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA_NuM._7__PLE_26092022.pdf"
-data: "2022"
+data: "2022-09-26"
 pdf: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA_NuM._7__PLE_26092022.pdf"
 pagines: 26
 paraules: 13049

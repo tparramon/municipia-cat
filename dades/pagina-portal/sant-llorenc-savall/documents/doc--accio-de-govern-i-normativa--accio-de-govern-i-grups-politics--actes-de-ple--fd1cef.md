@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2020/7cab6833-6ee1-48f0-8909-cc2d6bf4b1c5/ACTA%20PLE%20ORDIN%c0RIA%20TELEM%c0TICA%2029-10-2020.pdf"
-data: "2020"
+data: "2020-10-29"
 pdf: "https://media.seu-e.cat/acteca/822330008/2020/7cab6833-6ee1-48f0-8909-cc2d6bf4b1c5/ACTA%20PLE%20ORDIN%c0RIA%20TELEM%c0TICA%2029-10-2020.pdf"
 pagines: 38
 paraules: 15100

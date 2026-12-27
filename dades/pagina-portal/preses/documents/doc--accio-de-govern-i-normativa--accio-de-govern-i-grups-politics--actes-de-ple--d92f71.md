@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713900000/2015/d357129e-1cba-4d56-9940-a7bc4d2636bb/06%20ACTA%20%20PLE%20EXTR_15_06_ORGANITZACI%d3%2001-07-2015_PUB.pdf"
-data: "2015"
+data: "2015-07-01"
 pdf: "https://media.seu-e.cat/acteca/1713900000/2015/d357129e-1cba-4d56-9940-a7bc4d2636bb/06%20ACTA%20%20PLE%20EXTR_15_06_ORGANITZACI%d3%2001-07-2015_PUB.pdf"
 pagines: 18
 paraules: 8390

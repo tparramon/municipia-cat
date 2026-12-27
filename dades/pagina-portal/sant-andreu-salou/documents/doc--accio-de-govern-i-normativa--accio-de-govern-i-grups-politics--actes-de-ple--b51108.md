@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2024/1e070663-6739-40a2-a01d-9e89610e37ba/ACTA%2023-10-24.pdf"
-data: "2023-10-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2024/1e070663-6739-40a2-a01d-9e89610e37ba/ACTA%2023-10-24.pdf"
 pagines: 34
 paraules: 9384

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717350006/2023/ec3b546f-12a9-454c-92b3-a4b53fcaa648/ACTA%20DE%20PLE%206%20EXTRAORDIN%c0RIA%2014-06-23.pdf"
-data: "2014-06-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/1717350006/2023/ec3b546f-12a9-454c-92b3-a4b53fcaa648/ACTA%20DE%20PLE%206%20EXTRAORDIN%c0RIA%2014-06-23.pdf"
 pagines: 1
 paraules: 185

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2018/f73faa9c-1f18-4458-b7d0-0a85ff0ee628/ACTA_PLE%20NOVEMBRE%2011_2018%2022112018.pdf"
-data: "2018"
+data: "2018-11-22"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2018/f73faa9c-1f18-4458-b7d0-0a85ff0ee628/ACTA_PLE%20NOVEMBRE%2011_2018%2022112018.pdf"
 pagines: 11
 paraules: 719

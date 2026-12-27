@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317320002/2011/f18f430e-9186-47fc-9545-ebcdfaebb3c3/ACTA%20SESSI%d3%2022082011.doc"
-data: "2011"
+data: "2011-08-22"
 pdf: "https://media.seu-e.cat/acteca/4317320002/2011/f18f430e-9186-47fc-9545-ebcdfaebb3c3/ACTA%20SESSI%d3%2022082011.doc"
 pagines: 1
 paraules: 2797

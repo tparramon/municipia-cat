@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2019/773ebf79-0911-402e-92c4-c7a6f3c12103/ACT_PLE%20ACTA%20PE%20CONSTITUCIO%2015062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2019/773ebf79-0911-402e-92c4-c7a6f3c12103/ACT_PLE%20ACTA%20PE%20CONSTITUCIO%2015062019.pdf"
 pagines: 8
 paraules: 560

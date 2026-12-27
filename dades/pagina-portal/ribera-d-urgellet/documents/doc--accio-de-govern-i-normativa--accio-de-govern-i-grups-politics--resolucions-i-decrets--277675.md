@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 30/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+30+LLIC+OBRES+ROSA+MARI+RBES+09032026.pdf/8f886f68-a84b-4ea1-a09d-a2e401338db6"
-data: "2026"
+data: "2026-03-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+30+LLIC+OBRES+ROSA+MARI+RBES+09032026.pdf/8f886f68-a84b-4ea1-a09d-a2e401338db6"
 pagines: 5
 paraules: 1361

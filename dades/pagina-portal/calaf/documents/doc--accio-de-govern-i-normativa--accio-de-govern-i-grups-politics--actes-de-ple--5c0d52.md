@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2022/814764b3-6df2-44e2-ae33-2b945dbc2f9c/8.%20ACTA%20DEL%20PLE%202022-0008%20[Acta%20sessi%f3%20ordin%e0ria%2018-07-2020].pdf"
-data: "2022"
+data: "2020-07-18"
 pdf: "https://media.seu-e.cat/acteca/803120002/2022/814764b3-6df2-44e2-ae33-2b945dbc2f9c/8.%20ACTA%20DEL%20PLE%202022-0008%20[Acta%20sessi%f3%20ordin%e0ria%2018-07-2020].pdf"
 pagines: 21
 paraules: 8437

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2010/504abe5b-80fb-4052-92f5-6e010e5481bc/Acta%20Ple%2022-10-10%20Sintetitz-%20EACAT.pdf"
-data: "2022-10-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/803120002/2010/504abe5b-80fb-4052-92f5-6e010e5481bc/Acta%20Ple%2022-10-10%20Sintetitz-%20EACAT.pdf"
 pagines: 87
 paraules: 31312

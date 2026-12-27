@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08204"
 titol: "Publicació - Diari El Punt Avui"
 url: "https://www.santclimentdellobregat.cat/media/repository/ajuntament/Urbanisme/MPGM_ordenacio_dels_espais_agroforestals/Publicacio_DIARI_EL_PUNT_AVUI_17-03-2023.pdf"
-data: "2023"
+data: "2023-03-17"
 pdf: "https://www.santclimentdellobregat.cat/media/repository/ajuntament/Urbanisme/MPGM_ordenacio_dels_espais_agroforestals/Publicacio_DIARI_EL_PUNT_AVUI_17-03-2023.pdf"
 pagines: 1
 paraules: 1418

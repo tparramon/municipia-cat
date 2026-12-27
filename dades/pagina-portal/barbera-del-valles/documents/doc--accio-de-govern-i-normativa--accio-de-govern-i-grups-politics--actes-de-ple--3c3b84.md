@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08252"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825200000/2011/2eabe96f-159a-48e8-b7d0-d86dc2e54d40/6%20Acta%20Ple%20Extraord%2008-06-2011.pdf_signat.pdf"
-data: "2011"
+data: "2011-06-08"
 pdf: "https://media.seu-e.cat/acteca/825200000/2011/2eabe96f-159a-48e8-b7d0-d86dc2e54d40/6%20Acta%20Ple%20Extraord%2008-06-2011.pdf_signat.pdf"
 pagines: 2
 paraules: 446

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08055"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/805560009/2020/a9c85d11-a7b2-41b2-bbaa-d840a6c38ca4/Acta%20sessi%f3%20plen%e0ria%2015-01-2020.pdf"
-data: "2020"
+data: "2020-01-15"
 pdf: "https://media.seu-e.cat/acteca/805560009/2020/a9c85d11-a7b2-41b2-bbaa-d840a6c38ca4/Acta%20sessi%f3%20plen%e0ria%2015-01-2020.pdf"
 pagines: 18
 paraules: 7684

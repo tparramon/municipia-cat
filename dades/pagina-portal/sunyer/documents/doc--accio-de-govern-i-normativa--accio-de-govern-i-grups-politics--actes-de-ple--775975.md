@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2017/da89f231-0b27-4b13-9a46-d0e2d54f66cf/PLE%20ordinari%2024-02-2017.pdf"
-data: "2017"
+data: "2017-02-24"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2017/da89f231-0b27-4b13-9a46-d0e2d54f66cf/PLE%20ordinari%2024-02-2017.pdf"
 pagines: 8
 paraules: 3257

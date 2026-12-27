@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 52/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+52+LLIC+OBRES+ANA+MARIA+EZQUERRA+05042023.pdf/9d48b2c2-a4ee-4a16-8d3e-72432b0cef60"
-data: "2023"
+data: "2023-04-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+52+LLIC+OBRES+ANA+MARIA+EZQUERRA+05042023.pdf/9d48b2c2-a4ee-4a16-8d3e-72432b0cef60"
 pagines: 2
 paraules: 564

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08110"
 titol: "Document"
 url: "https://seu-e.cat/documents/804755/20288420/07_Sent%C3%A8ncia+195-2025+de+25-07-2025_JUAN+CARLES+GINER+MILLAN_anonimitzada.pdf/8872e657-bbb2-4d99-a40e-4b510f81a24d"
-data: "2025"
+data: "2025-07-25"
 pdf: "https://seu-e.cat/documents/804755/20288420/07_Sent%C3%A8ncia+195-2025+de+25-07-2025_JUAN+CARLES+GINER+MILLAN_anonimitzada.pdf/8872e657-bbb2-4d99-a40e-4b510f81a24d"
 pagines: 9
 paraules: 3388

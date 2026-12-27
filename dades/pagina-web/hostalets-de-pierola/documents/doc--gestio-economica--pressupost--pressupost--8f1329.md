@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08162"
 titol: "Compte resultat aprovació liquidació 2023"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2025/02/CERT_PLE_DONAR-COMPTE-DECRET-ALCALDIA-NUM.551_2024-APROVACIO-LIQUIDACIO-PRESSUPOST-2023_23092024.pdf"
-data: "2023"
+data: "2024-09-23"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2025/02/CERT_PLE_DONAR-COMPTE-DECRET-ALCALDIA-NUM.551_2024-APROVACIO-LIQUIDACIO-PRESSUPOST-2023_23092024.pdf"
 pagines: 5
 paraules: 1925

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 140/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+140+LLIC+OBRES+JOANA+CANALS+27102026.pdf/feaedd23-8354-4808-b6d3-275948f3669c"
-data: "2026"
+data: "2026-10-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+140+LLIC+OBRES+JOANA+CANALS+27102026.pdf/feaedd23-8354-4808-b6d3-275948f3669c"
 pagines: 9
 paraules: 3095

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2024/1d9b1d89-feea-4773-843b-0b8a718bca5f/ACTA%203-24%20DEL%20PLE%20ORDINARI%20DEL%2013-05-2024.pdf"
-data: "2024"
+data: "2024-05-13"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2024/1d9b1d89-feea-4773-843b-0b8a718bca5f/ACTA%203-24%20DEL%20PLE%20ORDINARI%20DEL%2013-05-2024.pdf"
 pagines: 12
 paraules: 5079

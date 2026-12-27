@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2016/d7bb935d-4244-4a30-92e3-128441d0fc17/ACTA%20PLE%20ORDIN%c0RI%2025-05-2016.pdf"
-data: "2016"
+data: "2016-05-25"
 pdf: "https://media.seu-e.cat/acteca/822330008/2016/d7bb935d-4244-4a30-92e3-128441d0fc17/ACTA%20PLE%20ORDIN%c0RI%2025-05-2016.pdf"
 pagines: 14
 paraules: 6794

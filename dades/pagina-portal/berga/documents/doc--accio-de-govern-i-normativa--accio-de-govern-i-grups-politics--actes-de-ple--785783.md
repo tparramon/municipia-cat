@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2024/4712d4de-a7e9-4f53-9829-8fe8624c8aa8/ACTA%20PLE%202024-03%2007-03-24%20ANON_Censurado.pdf"
-data: "2007-03-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/802290004/2024/4712d4de-a7e9-4f53-9829-8fe8624c8aa8/ACTA%20PLE%202024-03%2007-03-24%20ANON_Censurado.pdf"
 pagines: 181
 paraules: 54918

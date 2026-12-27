@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2016/273f25bc-d481-4b68-869f-0b24f232cfa6/Acta%20Ple%20extraordinari%2031-05-2016.doc"
-data: "2016"
+data: "2016-05-31"
 pdf: "https://media.seu-e.cat/acteca/820160009/2016/273f25bc-d481-4b68-869f-0b24f232cfa6/Acta%20Ple%20extraordinari%2031-05-2016.doc"
 pagines: 1
 paraules: 3314

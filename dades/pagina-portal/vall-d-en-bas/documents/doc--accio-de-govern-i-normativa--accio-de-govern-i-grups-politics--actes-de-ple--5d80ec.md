@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2025/84e33818-c25b-4b7f-8b7b-94cc27d35a49/Acta%20Ple%2001042025.pdf"
-data: "2025"
+data: "2025-04-01"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2025/84e33818-c25b-4b7f-8b7b-94cc27d35a49/Acta%20Ple%2001042025.pdf"
 pagines: 100
 paraules: 36726

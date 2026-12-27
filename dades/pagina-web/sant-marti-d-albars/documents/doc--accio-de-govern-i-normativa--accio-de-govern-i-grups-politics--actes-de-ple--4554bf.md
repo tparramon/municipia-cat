@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria ple de 20 de gener de 2021"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2021/PLE_01_2021/Convocatoria_20012021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2021/PLE_01_2021/Convocatoria_20012021.pdf"
 pagines: 1
 paraules: 226

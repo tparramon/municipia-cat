@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17130"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713060009/2012/d1e2f00e-c07a-49b8-b88d-13b3bed06afb/Ple%2005-11-2012.pdf_signat.pdf"
-data: "2012"
+data: "2012-11-05"
 pdf: "https://media.seu-e.cat/acteca/1713060009/2012/d1e2f00e-c07a-49b8-b88d-13b3bed06afb/Ple%2005-11-2012.pdf_signat.pdf"
 pagines: 5
 paraules: 2218

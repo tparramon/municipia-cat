@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2012/fbb1f04b-ab7f-4f83-8c7c-aedfeb5e56a6/14%20-ACTA%20DE%20SESSI%d3%20EXTRAORDINARIA%20DEL%20PLE%20%20DE%2029-10-2012%20calendari%20i%20meses%20electorals.docx"
-data: "2012"
+data: "2012-10-29"
 pdf: "https://media.seu-e.cat/acteca/803700000/2012/fbb1f04b-ab7f-4f83-8c7c-aedfeb5e56a6/14%20-ACTA%20DE%20SESSI%d3%20EXTRAORDINARIA%20DEL%20PLE%20%20DE%2029-10-2012%20calendari%20i%20meses%20electorals.docx"
 pagines: 1
 paraules: 2222

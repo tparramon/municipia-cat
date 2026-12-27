@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309600000/2024/aa4b190d-1445-4b3e-871e-ce5ec43fd05f/8%2007082024%20Ple%20extraordinari.pdf"
-data: "2024"
+data: "2024-08-07"
 pdf: "https://media.seu-e.cat/acteca/4309600000/2024/aa4b190d-1445-4b3e-871e-ce5ec43fd05f/8%2007082024%20Ple%20extraordinari.pdf"
 pagines: 54
 paraules: 21361

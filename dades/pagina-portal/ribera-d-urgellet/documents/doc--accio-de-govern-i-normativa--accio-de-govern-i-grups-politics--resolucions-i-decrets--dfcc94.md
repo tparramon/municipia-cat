@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 27/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+27+LLIC+OBRES+SALVADOR+MORANTE+19032025.pdf/5bbd53b7-c710-4040-a543-8542a853d8d1"
-data: "2025"
+data: "2025-03-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+27+LLIC+OBRES+SALVADOR+MORANTE+19032025.pdf/5bbd53b7-c710-4040-a543-8542a853d8d1"
 pagines: 6
 paraules: 1786

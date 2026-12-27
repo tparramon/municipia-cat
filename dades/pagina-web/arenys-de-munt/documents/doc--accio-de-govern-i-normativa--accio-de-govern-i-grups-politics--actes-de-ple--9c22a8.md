@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "Acta"
 url: "https://www.arenysdemunt.cat/media/repository/anys/2022/secretaria/Acta_Ple_ordinari_15-12-2022.pdf"
-data: "2022"
+data: "2022-12-15"
 pdf: "https://www.arenysdemunt.cat/media/repository/anys/2022/secretaria/Acta_Ple_ordinari_15-12-2022.pdf"
 pagines: 31
 paraules: 11213

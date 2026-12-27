@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "Ordre del dia"
 url: "https://www.savall.cat/media/repository/documents_oficials/actes_del_ple/2025/Ordre_del_dia_Ple_ordinari_del_31-07-2025.pdf"
-data: "2025"
+data: "2025-07-31"
 pdf: "https://www.savall.cat/media/repository/documents_oficials/actes_del_ple/2025/Ordre_del_dia_Ple_ordinari_del_31-07-2025.pdf"
 pagines: 1
 paraules: 364

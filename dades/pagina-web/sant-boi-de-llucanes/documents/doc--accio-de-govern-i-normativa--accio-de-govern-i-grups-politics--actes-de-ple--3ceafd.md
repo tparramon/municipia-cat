@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió extraordinària del ple del dia 27 de juny de 2023"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_06/ACTA_PLE_2023_6_EXTRAORDINARI_27062023.pdf"
-data: "2023"
+data: "2023-06-27"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_06/ACTA_PLE_2023_6_EXTRAORDINARI_27062023.pdf"
 pagines: 9
 paraules: 3959

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Ajornament Ple Ordinari de 25 de juny de 2024"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2024/Ajornament_ple_25062024.pdf"
-data: "2024"
+data: "2024-06-25"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/convocatories_del_ple/2024/Ajornament_ple_25062024.pdf"
 pagines: 1
 paraules: 157

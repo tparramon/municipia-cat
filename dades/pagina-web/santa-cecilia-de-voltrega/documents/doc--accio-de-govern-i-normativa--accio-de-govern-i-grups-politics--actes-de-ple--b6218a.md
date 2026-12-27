@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Acta del Ple del dia 2 de maig de 2023"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2023/02_02052023/ACTA_PLE_2-2023_ORDINARI_02052023.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2023/02_02052023/ACTA_PLE_2-2023_ORDINARI_02052023.pdf"
 pagines: 14
 paraules: 6801

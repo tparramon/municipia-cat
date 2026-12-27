@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2018/ffe65576-edd6-4422-af8d-f74270957ad0/PLE%20extraord.%2027-06-18.pdf"
-data: "2027-06-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2018/ffe65576-edd6-4422-af8d-f74270957ad0/PLE%20extraord.%2027-06-18.pdf"
 pagines: 3
 paraules: 1372

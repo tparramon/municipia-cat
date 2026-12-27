@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2025/ef43065b-d159-4fce-a32d-f2e6686e0338/06-PLE%2008-09-2025%20ACTA%20sigada.pdf"
-data: "2025"
+data: "2025-09-08"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2025/ef43065b-d159-4fce-a32d-f2e6686e0338/06-PLE%2008-09-2025%20ACTA%20sigada.pdf"
 pagines: 25
 paraules: 11311

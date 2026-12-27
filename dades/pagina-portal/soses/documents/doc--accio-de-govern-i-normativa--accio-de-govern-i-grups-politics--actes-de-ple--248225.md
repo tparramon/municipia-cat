@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2022/bee80e01-a8c3-4260-9578-a358a5f40c1a/Acta%20Ple%20202202%20O%20%2027062022.docx"
-data: "2022"
+data: "2022-06-27"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2022/bee80e01-a8c3-4260-9578-a358a5f40c1a/Acta%20Ple%20202202%20O%20%2027062022.docx"
 pagines: 1
 paraules: 12951

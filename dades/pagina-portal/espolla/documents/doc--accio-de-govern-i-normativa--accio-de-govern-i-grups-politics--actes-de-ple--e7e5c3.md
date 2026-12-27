@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2022/98c19b2e-ad61-44fe-83df-9ac81d44173d/ACTA_PLE%20ORDINARI%2003_2022%2010062022.pdf"
-data: "2022"
+data: "2022-06-10"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2022/98c19b2e-ad61-44fe-83df-9ac81d44173d/ACTA_PLE%20ORDINARI%2003_2022%2010062022.pdf"
 pagines: 30
 paraules: 16540

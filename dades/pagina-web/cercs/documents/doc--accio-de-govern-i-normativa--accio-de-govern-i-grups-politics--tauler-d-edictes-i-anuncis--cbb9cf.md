@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08268"
 titol: "Fitxer PDF Acta definitiva del procés A2"
 url: "https://www.cercs.cat/media/repository/documents_generics/ACTA_21_ACTA_DEFINITIVA_DEL_PROCES_A2_TMGP_EXPDT.2026-210_30092026%C2%A0-%C2%A0ACTA__TD10-010_.pdf"
-data: "2026"
+data: "2026-09-30"
 pdf: "https://www.cercs.cat/media/repository/documents_generics/ACTA_21_ACTA_DEFINITIVA_DEL_PROCES_A2_TMGP_EXPDT.2026-210_30092026%C2%A0-%C2%A0ACTA__TD10-010_.pdf"
 pagines: 1
 paraules: 480

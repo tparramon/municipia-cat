@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2016/a29ec627-a3d0-489f-a6f0-dbac626e2e31/ACTA_PLE%20EXTRA%2022122016.doc"
-data: "2016"
+data: "2016-12-22"
 pdf: "https://media.seu-e.cat/acteca/814580001/2016/a29ec627-a3d0-489f-a6f0-dbac626e2e31/ACTA_PLE%20EXTRA%2022122016.doc"
 pagines: 1
 paraules: 7782

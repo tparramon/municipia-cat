@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803700000/2018/e97aab5b-1fe9-4679-b131-6980db6162dc/Acta%20sessi%f3%20ordin%e0ria%20Ple%203-9-2018.pdf"
-data: "2018"
+data: "2018-09-03"
 pdf: "https://media.seu-e.cat/acteca/803700000/2018/e97aab5b-1fe9-4679-b131-6980db6162dc/Acta%20sessi%f3%20ordin%e0ria%20Ple%203-9-2018.pdf"
 pagines: 7
 paraules: 418

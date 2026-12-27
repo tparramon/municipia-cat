@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "Ple de data 26 d´agost de 2024 - Ple Extraordinari (8)"
 url: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2024/BAN_PLE_26-08-2024.pdf"
-data: "2024"
+data: "2024-08-26"
 pdf: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2024/BAN_PLE_26-08-2024.pdf"
 pagines: 1
 paraules: 197

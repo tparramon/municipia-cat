@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314600000/2023/e14a1988-99c8-4e03-bc1a-9676e86700d8/11-2023%20Acta%20Consell%20Obert%20%2022%20de%20novembre%202023.pdf"
-data: "2023"
+data: "2023-11-08"
 pdf: "https://media.seu-e.cat/acteca/4314600000/2023/e14a1988-99c8-4e03-bc1a-9676e86700d8/11-2023%20Acta%20Consell%20Obert%20%2022%20de%20novembre%202023.pdf"
 pagines: 22
 paraules: 6762

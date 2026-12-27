@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2019/a36b5b2e-0d80-4fbb-957a-378c6ec1f230/Acta%20del%20Ple%20ordinari%20de%2029-1-2019_signada.pdf"
-data: "2019"
+data: "2019-01-29"
 pdf: "https://media.seu-e.cat/acteca/826130008/2019/a36b5b2e-0d80-4fbb-957a-378c6ec1f230/Acta%20del%20Ple%20ordinari%20de%2029-1-2019_signada.pdf"
 pagines: 64
 paraules: 3822

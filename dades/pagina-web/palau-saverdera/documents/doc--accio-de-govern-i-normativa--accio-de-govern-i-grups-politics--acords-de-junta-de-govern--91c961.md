@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17120"
 titol: "EXTRACTE ACTA JGL20052024"
 url: "https://www.palau-saverdera.cat/wp-content/uploads/2024/06/EXTRACTE-ACTA-JGL20052024.pdf"
-data: "2024"
+data: "2024-05-20"
 pdf: "https://www.palau-saverdera.cat/wp-content/uploads/2024/06/EXTRACTE-ACTA-JGL20052024.pdf"
 pagines: 4
 paraules: 1781

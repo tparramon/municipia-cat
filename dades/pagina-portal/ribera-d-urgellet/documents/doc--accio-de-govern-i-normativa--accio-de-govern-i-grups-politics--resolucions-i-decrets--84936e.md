@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 76/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+76+DELEGA+TINENT+ALCALDE+31072025.pdf/334ed779-59a5-4dc3-913f-d1836c40f14c"
-data: "2025"
+data: "2025-07-31"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+76+DELEGA+TINENT+ALCALDE+31072025.pdf/334ed779-59a5-4dc3-913f-d1836c40f14c"
 pagines: 1
 paraules: 222

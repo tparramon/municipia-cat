@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2025/90299666-dcac-49c2-bc4f-47f0b7b620dc/4%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2031-7-2025.pdf"
-data: "2025"
+data: "2025-07-31"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2025/90299666-dcac-49c2-bc4f-47f0b7b620dc/4%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2031-7-2025.pdf"
 pagines: 28
 paraules: 17832

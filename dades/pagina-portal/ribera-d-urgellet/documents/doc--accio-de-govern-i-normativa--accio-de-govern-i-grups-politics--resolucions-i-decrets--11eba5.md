@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 119/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+119+PAGAMENTS+SETEMBRE+25092026.pdf/42cea787-cd04-4daf-a411-fe08d725539b"
-data: "2026"
+data: "2026-09-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+119+PAGAMENTS+SETEMBRE+25092026.pdf/42cea787-cd04-4daf-a411-fe08d725539b"
 pagines: 5
 paraules: 1079

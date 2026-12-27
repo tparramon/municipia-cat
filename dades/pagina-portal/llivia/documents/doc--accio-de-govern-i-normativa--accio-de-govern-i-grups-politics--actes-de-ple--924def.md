@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2011/3b172452-90ca-455b-9264-dff3557f6875/Acta%20Ple%204-2011%20de%2002-06-2011.pdf"
-data: "2011"
+data: "2011-06-02"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2011/3b172452-90ca-455b-9264-dff3557f6875/Acta%20Ple%204-2011%20de%2002-06-2011.pdf"
 pagines: 2
 paraules: 391

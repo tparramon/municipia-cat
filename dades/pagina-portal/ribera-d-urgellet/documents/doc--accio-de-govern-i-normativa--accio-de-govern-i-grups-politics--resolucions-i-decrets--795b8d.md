@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 83/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+83+JOSEP+M+EROLES+05072021.pdf/2f2dd45b-5503-4531-b8da-a547a0285cc4"
-data: "2021"
+data: "2021-07-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+83+JOSEP+M+EROLES+05072021.pdf/2f2dd45b-5503-4531-b8da-a547a0285cc4"
 pagines: 2
 paraules: 576

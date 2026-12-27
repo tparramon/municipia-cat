@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2024/4eaf3678-b6c8-4571-b9e0-4ffb76fd8a6f/Acta%2005-2024%20PE%2013-05-2024.pdf"
-data: "2024"
+data: "2024-05-13"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2024/4eaf3678-b6c8-4571-b9e0-4ffb76fd8a6f/Acta%2005-2024%20PE%2013-05-2024.pdf"
 pagines: 6
 paraules: 1280

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 78/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+78++PAGAMENTS+JUNY+29062023.pdf/413b66b4-be9c-4668-af3a-1df05d3b3cfa"
-data: "2023"
+data: "2023-06-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+78++PAGAMENTS+JUNY+29062023.pdf/413b66b4-be9c-4668-af3a-1df05d3b3cfa"
 pagines: 1
 paraules: 132

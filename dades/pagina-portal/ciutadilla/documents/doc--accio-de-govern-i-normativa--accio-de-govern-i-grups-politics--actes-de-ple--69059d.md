@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25074"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507400000/2021/465a8431-a3b6-498a-a55f-bdbea23d852e/3.ACTA%20PLE%20ORDINARI%2017062021%20sign.pdf"
-data: "2021"
+data: "2021-06-17"
 pdf: "https://media.seu-e.cat/acteca/2507400000/2021/465a8431-a3b6-498a-a55f-bdbea23d852e/3.ACTA%20PLE%20ORDINARI%2017062021%20sign.pdf"
 pagines: 15
 paraules: 4427

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 33/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+33+ADJUDICACIO+A+CASSA+DIPOSIT+PARR%C3%92QUIA+26022024.pdf/9f52dbf0-a32b-41cd-a000-5c65ac810674"
-data: "2024"
+data: "2024-02-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+33+ADJUDICACIO+A+CASSA+DIPOSIT+PARR%C3%92QUIA+26022024.pdf/9f52dbf0-a32b-41cd-a000-5c65ac810674"
 pagines: 1
 paraules: 215

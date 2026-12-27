@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2018/78b4e9e5-b21e-4387-b230-f2de732cda2b/acta%2022-10-18.pdf"
-data: "2022-10-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2018/78b4e9e5-b21e-4387-b230-f2de732cda2b/acta%2022-10-18.pdf"
 pagines: 3
 paraules: 1462

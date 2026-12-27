@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 167/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+167+LLIC+OBRES+PILAR+OBIOLS+18112024.pdf/ae24376e-a345-459c-9b8d-538056ce3331"
-data: "2024"
+data: "2024-11-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+167+LLIC+OBRES+PILAR+OBIOLS+18112024.pdf/ae24376e-a345-459c-9b8d-538056ce3331"
 pagines: 6
 paraules: 1373

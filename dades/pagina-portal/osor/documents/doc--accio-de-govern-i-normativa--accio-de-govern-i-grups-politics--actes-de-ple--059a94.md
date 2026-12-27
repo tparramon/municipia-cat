@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2023/5eebde66-6d64-4401-a045-2a12fe760dce/Acta%2008-2023%20PE%20%2017-07-2023%20organitzacio%20i%20funcionament.pdf"
-data: "2023"
+data: "2023-07-17"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2023/5eebde66-6d64-4401-a045-2a12fe760dce/Acta%2008-2023%20PE%20%2017-07-2023%20organitzacio%20i%20funcionament.pdf"
 pagines: 16
 paraules: 5954

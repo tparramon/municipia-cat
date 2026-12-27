@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800440003/2021/b975f3c5-0da6-4a91-9e1c-f82b5763c77c/ACTA_PLE_06-2021_28-10-2021_Signada.pdf"
-data: "2021"
+data: "2021-10-28"
 pdf: "https://media.seu-e.cat/acteca/800440003/2021/b975f3c5-0da6-4a91-9e1c-f82b5763c77c/ACTA_PLE_06-2021_28-10-2021_Signada.pdf"
 pagines: 18
 paraules: 9386

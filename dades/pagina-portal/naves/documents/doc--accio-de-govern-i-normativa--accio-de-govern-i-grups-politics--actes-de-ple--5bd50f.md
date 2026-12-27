@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2019/8b877ef7-cc38-495d-8277-e7b217e82c80/Acta%2010%20ordinaria%20de%2027-11-2019.pdf"
-data: "2019"
+data: "2019-11-27"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2019/8b877ef7-cc38-495d-8277-e7b217e82c80/Acta%2010%20ordinaria%20de%2027-11-2019.pdf"
 pagines: 15
 paraules: 5162

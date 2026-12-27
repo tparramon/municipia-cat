@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2022/2facaecc-beb2-4a07-8fba-f1380ba008e6/ACTA_PLE%20ACTA%2004072022.pdf"
-data: "2022"
+data: "2022-07-04"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2022/2facaecc-beb2-4a07-8fba-f1380ba008e6/ACTA_PLE%20ACTA%2004072022.pdf"
 pagines: 30
 paraules: 13727

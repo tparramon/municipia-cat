@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2021/e6c3f489-f7a4-4821-a908-f28a059749b3/ACTA%20SO%208-2-2021.pdf"
-data: "2021"
+data: "2021-02-08"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2021/e6c3f489-f7a4-4821-a908-f28a059749b3/ACTA%20SO%208-2-2021.pdf"
 pagines: 28
 paraules: 15376

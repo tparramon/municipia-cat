@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802290004/2025/32ae8384-4f33-4705-bea8-0a996e6b7493/ACTA%20PLE%202025_1%20de%2016-01-25%20ANON.pdf"
-data: "2016-01-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/802290004/2025/32ae8384-4f33-4705-bea8-0a996e6b7493/ACTA%20PLE%202025_1%20de%2016-01-25%20ANON.pdf"
 pagines: 50
 paraules: 21381

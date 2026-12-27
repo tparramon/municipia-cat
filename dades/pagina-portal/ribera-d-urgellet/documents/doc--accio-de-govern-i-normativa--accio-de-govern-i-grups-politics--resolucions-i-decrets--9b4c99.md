@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 10/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+10+MODIF+CONTRACTE+DOLORS+FONDEVILA+30012025.pdf/33d96ab5-df9e-470e-8024-0d5921c2239c"
-data: "2025"
+data: "2025-01-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+10+MODIF+CONTRACTE+DOLORS+FONDEVILA+30012025.pdf/33d96ab5-df9e-470e-8024-0d5921c2239c"
 pagines: 2
 paraules: 369

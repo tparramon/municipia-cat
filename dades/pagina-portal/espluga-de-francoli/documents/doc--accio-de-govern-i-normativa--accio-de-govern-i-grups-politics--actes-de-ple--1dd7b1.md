@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2017/5de3870f-3649-47c3-916b-730f309eb51b/Esborrany%20Acta%20del%20Ple%2011-2017%20de%2024-11-2017.pdf"
-data: "2017"
+data: "2017-11-24"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2017/5de3870f-3649-47c3-916b-730f309eb51b/Esborrany%20Acta%20del%20Ple%2011-2017%20de%2024-11-2017.pdf"
 pagines: 2
 paraules: 708

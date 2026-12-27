@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 75/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+75+LLIC+OBRES+COMU+PROPIETARIS+COROMINA+29042024.pdf/f2920e2e-8525-423d-a484-af5e44503834"
-data: "2024"
+data: "2024-04-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+75+LLIC+OBRES+COMU+PROPIETARIS+COROMINA+29042024.pdf/f2920e2e-8525-423d-a484-af5e44503834"
 pagines: 6
 paraules: 1404

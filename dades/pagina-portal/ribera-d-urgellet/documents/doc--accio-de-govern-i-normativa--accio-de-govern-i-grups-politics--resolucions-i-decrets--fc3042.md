@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 87/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+87+CONNEXIONS+CLARA+CAMPI+16072026.pdf/8c019616-9ddc-44d1-a8a0-b01c323c6afa"
-data: "2026"
+data: "2026-07-16"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+87+CONNEXIONS+CLARA+CAMPI+16072026.pdf/8c019616-9ddc-44d1-a8a0-b01c323c6afa"
 pagines: 2
 paraules: 608

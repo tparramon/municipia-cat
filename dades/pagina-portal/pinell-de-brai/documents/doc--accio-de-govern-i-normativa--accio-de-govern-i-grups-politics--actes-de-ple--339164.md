@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2018/973ca6b3-7d8f-4f9b-80f5-faf136f35508/acta%20ple%2031-01-2018.doc"
-data: "2018"
+data: "2018-01-31"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2018/973ca6b3-7d8f-4f9b-80f5-faf136f35508/acta%20ple%2031-01-2018.doc"
 pagines: 1
 paraules: 4441

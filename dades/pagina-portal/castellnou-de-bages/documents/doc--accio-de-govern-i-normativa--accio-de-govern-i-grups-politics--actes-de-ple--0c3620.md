@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08062"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806200000/2016/e65320f3-4eaf-4620-b521-30532a8d75ca/ACTA%20PLE%2018-10-2016.doc"
-data: "2016"
+data: "2016-10-18"
 pdf: "https://media.seu-e.cat/acteca/806200000/2016/e65320f3-4eaf-4620-b521-30532a8d75ca/ACTA%20PLE%2018-10-2016.doc"
 pagines: 1
 paraules: 6955

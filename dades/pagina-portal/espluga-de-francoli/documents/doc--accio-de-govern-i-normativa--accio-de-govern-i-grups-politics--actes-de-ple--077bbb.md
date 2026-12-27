@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2018/4b99595c-ec40-45ac-8105-a43ea361d4b3/Esborrany%20Acta%20del%20Ple%2010-2018%20de%2025-10-2018.pdf"
-data: "2018"
+data: "2018-10-25"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2018/4b99595c-ec40-45ac-8105-a43ea361d4b3/Esborrany%20Acta%20del%20Ple%2010-2018%20de%2025-10-2018.pdf"
 pagines: 29
 paraules: 11531

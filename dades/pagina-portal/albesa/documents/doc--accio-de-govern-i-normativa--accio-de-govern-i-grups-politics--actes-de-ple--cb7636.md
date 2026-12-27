@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2021/17e42342-c27e-4ddb-bbef-57b4c71d6f68/01%20ACTA%20PLE%2011-01-2021%20ORDINARIA.pdf"
-data: "2021"
+data: "2021-01-11"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2021/17e42342-c27e-4ddb-bbef-57b4c71d6f68/01%20ACTA%20PLE%2011-01-2021%20ORDINARIA.pdf"
 pagines: 13
 paraules: 7433

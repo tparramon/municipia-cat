@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2016/5a3fcd00-92fb-45b5-8935-4cedee4f20c7/acta%20PLE%2014-6-2016%20-ok.pdf"
-data: "2016"
+data: "2016-06-14"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2016/5a3fcd00-92fb-45b5-8935-4cedee4f20c7/acta%20PLE%2014-6-2016%20-ok.pdf"
 pagines: 48
 paraules: 20897

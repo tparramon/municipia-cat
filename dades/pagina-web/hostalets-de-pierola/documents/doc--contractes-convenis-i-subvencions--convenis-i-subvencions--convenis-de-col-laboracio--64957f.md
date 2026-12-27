@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni Agrupació Balls Populars"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_AGRUPACIO-BALLS-POPULARS-2023-SIGNAT_09102023-1.pdf"
-data: "2024"
+data: "2023-10-09"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_AGRUPACIO-BALLS-POPULARS-2023-SIGNAT_09102023-1.pdf"
 pagines: 7
 paraules: 2832

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718640003/2021/043af548-22f5-4971-b7ca-238ec5f32c36/ACTA%20DE%20LA%20SESSIO%20DEL%20PLE%20EXTRAORDINARI%20DEL%20DIA%2005102021.pdf"
-data: "2021"
+data: "2021-10-05"
 pdf: "https://media.seu-e.cat/acteca/1718640003/2021/043af548-22f5-4971-b7ca-238ec5f32c36/ACTA%20DE%20LA%20SESSIO%20DEL%20PLE%20EXTRAORDINARI%20DEL%20DIA%2005102021.pdf"
 pagines: 4
 paraules: 1600

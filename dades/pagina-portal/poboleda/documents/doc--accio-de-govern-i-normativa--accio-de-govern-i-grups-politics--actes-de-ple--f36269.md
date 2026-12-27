@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2022/d3edc3e2-b856-4446-99d1-2ff0384f4f70/Sessio%205_Ple%20extraordinari%20i%20urgent%2003062022.pdf"
-data: "2022"
+data: "2022-06-03"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2022/d3edc3e2-b856-4446-99d1-2ff0384f4f70/Sessio%205_Ple%20extraordinari%20i%20urgent%2003062022.pdf"
 pagines: 4
 paraules: 1404

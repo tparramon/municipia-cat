@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2026/28378d58-c7c0-4037-9326-5b6737f2f2ea/ACTA%20PLENARI%20MUNICIPAL%20DE%2029102026.pdf"
-data: "2026"
+data: "2026-10-29"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2026/28378d58-c7c0-4037-9326-5b6737f2f2ea/ACTA%20PLENARI%20MUNICIPAL%20DE%2029102026.pdf"
 pagines: 88
 paraules: 44039

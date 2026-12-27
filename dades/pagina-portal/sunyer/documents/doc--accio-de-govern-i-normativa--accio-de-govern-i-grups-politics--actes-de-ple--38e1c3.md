@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2017/bd27a68c-0bab-4477-b86e-d193e169b4e9/PLE%20extraordinari%2027-10-2017.pdf"
-data: "2017"
+data: "2017-10-27"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2017/bd27a68c-0bab-4477-b86e-d193e169b4e9/PLE%20extraordinari%2027-10-2017.pdf"
 pagines: 2
 paraules: 683

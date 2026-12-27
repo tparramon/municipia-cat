@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816070005/2015/45dc07b7-e976-4605-b181-0925585cff3b/ACTA%2014112016.pdf"
-data: "2015"
+data: "2016-11-14"
 pdf: "https://media.seu-e.cat/acteca/816070005/2015/45dc07b7-e976-4605-b181-0925585cff3b/ACTA%2014112016.pdf"
 pagines: 6
 paraules: 2188

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08082"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808260009/2024/a12a48bb-2427-448f-98ed-16db1186f2cb/ACTA%20PLE%2011102024.pdf"
-data: "2024"
+data: "2024-10-11"
 pdf: "https://media.seu-e.cat/acteca/808260009/2024/a12a48bb-2427-448f-98ed-16db1186f2cb/ACTA%20PLE%2011102024.pdf"
 pagines: 16
 paraules: 7756

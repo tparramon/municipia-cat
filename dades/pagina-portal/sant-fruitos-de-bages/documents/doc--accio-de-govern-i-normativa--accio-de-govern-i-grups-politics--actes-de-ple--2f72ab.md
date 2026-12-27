@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2017/170cc4bd-0df3-437b-8946-310fe2528c5c/20171009%20%20ACTA%20PE%2006-10-17%20x%20ADM%20signat.pdf"
-data: "2006-10-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/821350006/2017/170cc4bd-0df3-437b-8946-310fe2528c5c/20171009%20%20ACTA%20PE%2006-10-17%20x%20ADM%20signat.pdf"
 pagines: 5
 paraules: 1630

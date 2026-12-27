@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "Acta Ple extraordinari del 28 d'abril de 2025"
 url: "https://www.savall.cat/media/repository/documents_oficials/JGL_I_PLENS_2022-2026/PLE_EXTRAORDINARI_28-4-2025.pdf"
-data: "2025"
+data: "2025-04-28"
 pdf: "https://www.savall.cat/media/repository/documents_oficials/JGL_I_PLENS_2022-2026/PLE_EXTRAORDINARI_28-4-2025.pdf"
 pagines: 8
 paraules: 3703

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 50/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+50+LLIC+ROBERTO+CONDE+02052022.pdf/2e11f767-b34c-4041-8b64-8a406f810afa"
-data: "2022"
+data: "2022-05-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+50+LLIC+ROBERTO+CONDE+02052022.pdf/2e11f767-b34c-4041-8b64-8a406f810afa"
 pagines: 2
 paraules: 590

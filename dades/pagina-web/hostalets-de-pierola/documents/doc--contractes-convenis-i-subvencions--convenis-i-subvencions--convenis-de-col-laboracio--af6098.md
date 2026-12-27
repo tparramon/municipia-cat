@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni Associació ADF"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_ASSOCIACIO-ADF-2023-SIGNAT-TOTES-LES-PARTS_27112023.pdf"
-data: "2024"
+data: "2023-11-27"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_ASSOCIACIO-ADF-2023-SIGNAT-TOTES-LES-PARTS_27112023.pdf"
 pagines: 6
 paraules: 2849

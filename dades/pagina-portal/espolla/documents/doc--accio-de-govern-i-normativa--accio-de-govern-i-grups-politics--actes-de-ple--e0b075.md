@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2018/94a453e3-b735-4f17-a909-b3b9099b64e9/ACTA_PLE%2004_18%20ORDI%2005102018.pdf"
-data: "2018"
+data: "2018-10-05"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2018/94a453e3-b735-4f17-a909-b3b9099b64e9/ACTA_PLE%2004_18%20ORDI%2005102018.pdf"
 pagines: 17
 paraules: 827

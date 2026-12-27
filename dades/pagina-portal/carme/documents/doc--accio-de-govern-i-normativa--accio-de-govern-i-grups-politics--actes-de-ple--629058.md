@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08048"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804840003/2025/8242ff6b-1cc9-40cf-8906-ba5408240373/ACTA_PLE_2025%2011_Acta%20ple%20ordinari%2029%20de%20setembre%20de%202025_10112025.pdf"
-data: "2025"
+data: "2025-11-10"
 pdf: "https://media.seu-e.cat/acteca/804840003/2025/8242ff6b-1cc9-40cf-8906-ba5408240373/ACTA_PLE_2025%2011_Acta%20ple%20ordinari%2029%20de%20setembre%20de%202025_10112025.pdf"
 pagines: 30
 paraules: 13390

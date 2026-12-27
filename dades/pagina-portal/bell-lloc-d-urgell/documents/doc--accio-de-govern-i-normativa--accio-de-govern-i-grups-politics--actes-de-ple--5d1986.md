@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25048"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2504850006/2026/ad16af1d-acd6-4eb7-a1fa-20a8a7f2e782/20261109_Acta_ACTA%20PLE%20EXTRAORDINARI%203-11-2026.pdf"
-data: "2026"
+data: "2026-11-03"
 pdf: "https://media.seu-e.cat/acteca/2504850006/2026/ad16af1d-acd6-4eb7-a1fa-20a8a7f2e782/20261109_Acta_ACTA%20PLE%20EXTRAORDINARI%203-11-2026.pdf"
 pagines: 20
 paraules: 4168

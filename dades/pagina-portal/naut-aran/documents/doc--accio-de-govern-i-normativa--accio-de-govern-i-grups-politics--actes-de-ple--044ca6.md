@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502540003/2020/6e7a0306-d940-4e44-810d-a72d0c4857b9/Acta%20Ple%20Naut%20Aran%2017-12-2020.pdf-SIGNAT.pdf"
-data: "2020"
+data: "2020-12-17"
 pdf: "https://media.seu-e.cat/acteca/2502540003/2020/6e7a0306-d940-4e44-810d-a72d0c4857b9/Acta%20Ple%20Naut%20Aran%2017-12-2020.pdf-SIGNAT.pdf"
 pagines: 35
 paraules: 16909

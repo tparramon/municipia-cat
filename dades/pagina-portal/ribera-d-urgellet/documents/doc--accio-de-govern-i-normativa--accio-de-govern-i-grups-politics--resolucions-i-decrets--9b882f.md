@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 111/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+111+ADJUDICACIO+DAVID+SERVAT+24102025.pdf/47aea750-c904-4c45-9171-2741f4ed6741"
-data: "2025"
+data: "2025-10-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+111+ADJUDICACIO+DAVID+SERVAT+24102025.pdf/47aea750-c904-4c45-9171-2741f4ed6741"
 pagines: 2
 paraules: 484

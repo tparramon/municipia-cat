@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2020/b67ddae0-c583-4a81-81a4-e32bffaf3b6b/Acta%20Ple%2015-05-2020.pdf"
-data: "2020"
+data: "2020-05-15"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2020/b67ddae0-c583-4a81-81a4-e32bffaf3b6b/Acta%20Ple%2015-05-2020.pdf"
 pagines: 9
 paraules: 3481

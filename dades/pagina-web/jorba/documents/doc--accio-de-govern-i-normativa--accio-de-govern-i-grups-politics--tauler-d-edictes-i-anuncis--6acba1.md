@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Anunci d'informació pública"
 url: "https://www.jorba.cat/media/repository/anuncis/2024/ANUNCI_APROV_INIC_PLA_DESPLEG_FIBRA_OPTICA_TELEFONICA_ESPANA_12012024.pdf"
-data: "2024"
+data: "2024-01-12"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2024/ANUNCI_APROV_INIC_PLA_DESPLEG_FIBRA_OPTICA_TELEFONICA_ESPANA_12012024.pdf"
 pagines: 1
 paraules: 241

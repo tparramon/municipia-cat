@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711220002/2020/0aa096cc-fec1-4f54-8b89-4ce51d17afb6/ACTA%20PLE%202_2020%2011032020.pdf"
-data: "2020"
+data: "2020-03-11"
 pdf: "https://media.seu-e.cat/acteca/1711220002/2020/0aa096cc-fec1-4f54-8b89-4ce51d17afb6/ACTA%20PLE%202_2020%2011032020.pdf"
 pagines: 33
 paraules: 18972

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[09.01.2013] Acta Ple Ordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2013/c6c69f9d-2cf7-4edb-b3bf-9c4f8bd5d9ba/1.-%209-01-2013%20Ordin%e0ria.pdf"
-data: "2013"
+data: "2013-01-09"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2013/c6c69f9d-2cf7-4edb-b3bf-9c4f8bd5d9ba/1.-%209-01-2013%20Ordin%e0ria.pdf"
 pagines: 12
 paraules: 4481

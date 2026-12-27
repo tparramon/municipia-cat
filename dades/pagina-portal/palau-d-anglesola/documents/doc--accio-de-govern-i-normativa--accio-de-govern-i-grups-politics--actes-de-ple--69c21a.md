@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2021/a08ec5e3-edc8-4b36-802d-9e7c955fc807/Ple%20meses%2020-01-2021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2021/a08ec5e3-edc8-4b36-802d-9e7c955fc807/Ple%20meses%2020-01-2021.pdf"
 pagines: 2
 paraules: 640

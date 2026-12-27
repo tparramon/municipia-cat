@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2012/1e66a21c-e740-4743-8478-e7ebfa7cc33d/acta%20def-%2011-5-2012.doc"
-data: "2012"
+data: "2012-05-11"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2012/1e66a21c-e740-4743-8478-e7ebfa7cc33d/acta%20def-%2011-5-2012.doc"
 pagines: 1
 paraules: 8697

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "Ple 29012024"
 url: "https://camarles.cat/wp-content/uploads/2024/05/Ple_29012024.pdf"
-data: "2024"
+data: "2024-01-29"
 pdf: "https://camarles.cat/wp-content/uploads/2024/05/Ple_29012024.pdf"
 pagines: 95
 paraules: 32547

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2025/51af427d-2448-4e3c-8c7e-a62adda8f5a3/08-PLE%2001-12-2025%20ACTA%20signada.pdf"
-data: "2025"
+data: "2025-12-01"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2025/51af427d-2448-4e3c-8c7e-a62adda8f5a3/08-PLE%2001-12-2025%20ACTA%20signada.pdf"
 pagines: 8
 paraules: 2759

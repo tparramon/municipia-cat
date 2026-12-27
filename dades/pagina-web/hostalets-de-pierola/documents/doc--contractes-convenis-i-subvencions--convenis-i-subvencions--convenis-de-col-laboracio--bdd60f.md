@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Proposta atorgament ajudes escolarització 2022-23"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/PROP_DEC_ATORGAMENT-AJUDES-ESCOLARITZACIO-22-23_30122022.pdf"
-data: "2022"
+data: "2022-12-30"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2023/01/PROP_DEC_ATORGAMENT-AJUDES-ESCOLARITZACIO-22-23_30122022.pdf"
 pagines: 9
 paraules: 1898

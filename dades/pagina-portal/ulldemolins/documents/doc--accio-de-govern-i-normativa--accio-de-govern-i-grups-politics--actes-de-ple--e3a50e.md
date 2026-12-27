@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2019/1980a6a6-856e-4001-9cb7-92eda8e8d796/7-Ple%20ordinari%2012-12-2019.pdf"
-data: "2019"
+data: "2019-12-12"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2019/1980a6a6-856e-4001-9cb7-92eda8e8d796/7-Ple%20ordinari%2012-12-2019.pdf"
 pagines: 17
 paraules: 7395

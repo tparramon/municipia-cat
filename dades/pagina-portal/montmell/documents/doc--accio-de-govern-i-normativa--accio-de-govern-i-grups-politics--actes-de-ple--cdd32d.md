@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309010007/2021/93389d30-437b-49f1-9d5d-8272f3417183/05.-%2012-06-2019.docx"
-data: "2021"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/4309010007/2021/93389d30-437b-49f1-9d5d-8272f3417183/05.-%2012-06-2019.docx"
 pagines: 1
 paraules: 283

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08110"
 titol: "Document"
 url: "https://seu-e.cat/documents/804755/20288420/01_Sent%C3%A8ncia+17-2025+de+28-1-2025_EXPIMA.pdf/060db038-3c60-4b2c-9af3-808c5e8e4b3a"
-data: "2025"
+data: "2025-01-28"
 pdf: "https://seu-e.cat/documents/804755/20288420/01_Sent%C3%A8ncia+17-2025+de+28-1-2025_EXPIMA.pdf/060db038-3c60-4b2c-9af3-808c5e8e4b3a"
 pagines: 7
 paraules: 3233

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2011/25f2c799-c4a5-4a8d-98dc-15bea185811a/PLE%20ORDINARI%2023-02-2011.pdf"
-data: "2011"
+data: "2011-02-23"
 pdf: "https://media.seu-e.cat/acteca/816400000/2011/25f2c799-c4a5-4a8d-98dc-15bea185811a/PLE%20ORDINARI%2023-02-2011.pdf"
 pagines: 17
 paraules: 6383

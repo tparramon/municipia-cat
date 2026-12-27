@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2018/b2403de7-d3e7-45bc-8988-a31e7456e6a5/01%20ACTA%20ORDINARIA%20%20DEL%20PLE%20DE%2022-01-2018.pdf"
-data: "2018"
+data: "2018-01-22"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2018/b2403de7-d3e7-45bc-8988-a31e7456e6a5/01%20ACTA%20ORDINARIA%20%20DEL%20PLE%20DE%2022-01-2018.pdf"
 pagines: 8
 paraules: 3695

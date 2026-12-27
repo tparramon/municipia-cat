@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2020/4baab79a-bd89-407a-a52f-2d8e8dc4e21a/ACTA%20PLE%20EXTRAORDINARI%20URGENT%2003-12-2020.pdf"
-data: "2020"
+data: "2020-12-03"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2020/4baab79a-bd89-407a-a52f-2d8e8dc4e21a/ACTA%20PLE%20EXTRAORDINARI%20URGENT%2003-12-2020.pdf"
 pagines: 7
 paraules: 3018

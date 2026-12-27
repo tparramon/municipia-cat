@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2025/daa40f00-cd05-45b8-a9a4-46e9f553b8c4/1%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2030-1-2025.pdf"
-data: "2025"
+data: "2025-01-30"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2025/daa40f00-cd05-45b8-a9a4-46e9f553b8c4/1%20-%20%20Acta%20Ple%20Sessio%20Ordinaria%2030-1-2025.pdf"
 pagines: 16
 paraules: 9849

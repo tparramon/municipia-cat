@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17203"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720390004/2013/9531f5ef-76c4-42bd-b9f5-c2222fb9fde9/05-2013%20ACTA%20PLE%20ORDINARI%20%2023%20DE%20MAIG%20DE%202013.pdf_signat.pdf_signat.pdf"
-data: "2013"
+data: "2013-05-09"
 pdf: "https://media.seu-e.cat/acteca/1720390004/2013/9531f5ef-76c4-42bd-b9f5-c2222fb9fde9/05-2013%20ACTA%20PLE%20ORDINARI%20%2023%20DE%20MAIG%20DE%202013.pdf_signat.pdf_signat.pdf"
 pagines: 10
 paraules: 5847

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Estudi bàsic de seguretat i salut"
 url: "https://www.jorba.cat/media/repository/documents_oficials/2026/ESTUDI_BASIC_SEGURETAT_I_SALUT_OBRES.pdf_12032025_12032025.PDF"
-data: "2026"
+data: "2025-03-12"
 pdf: "https://www.jorba.cat/media/repository/documents_oficials/2026/ESTUDI_BASIC_SEGURETAT_I_SALUT_OBRES.pdf_12032025_12032025.PDF"
 pagines: 13
 paraules: 4498

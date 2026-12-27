@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08086"
 titol: "Enllaç"
 url: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/25._Sentencia_143_2023_-_17-05-2023.pdf"
-data: "2023"
+data: "2023-05-17"
 pdf: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/25._Sentencia_143_2023_-_17-05-2023.pdf"
 pagines: 9
 paraules: 3351

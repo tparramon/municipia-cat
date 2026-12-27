@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Modificació de pressupost 01/2022"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2022/decret-2022decr000005-modificaciode-pressupost-01_2022-per-transferencies-cap-1-10012022.pdf/view"
-data: "2022"
+data: "2022-01-10"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2022/decret-2022decr000005-modificaciode-pressupost-01_2022-per-transferencies-cap-1-10012022.pdf/view"
 pagines: 5
 paraules: 653

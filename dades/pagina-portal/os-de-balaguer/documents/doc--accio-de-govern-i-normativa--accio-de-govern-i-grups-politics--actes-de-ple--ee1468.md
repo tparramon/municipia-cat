@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2011/663053f8-ff0e-4c31-b758-25f8edc01eea/Ple46%2026-05-2011.pdf"
-data: "2011"
+data: "2011-05-26"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2011/663053f8-ff0e-4c31-b758-25f8edc01eea/Ple46%2026-05-2011.pdf"
 pagines: 7
 paraules: 6173

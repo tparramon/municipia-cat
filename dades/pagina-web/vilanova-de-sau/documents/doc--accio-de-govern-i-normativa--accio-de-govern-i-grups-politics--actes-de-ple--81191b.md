@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta Ple sessió ordinaria 8 de juny de 2020"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2020/acta_ple_2020_3_sessio_ordinaria_8_de_juny_de_2020_02062020.pdf"
-data: "2020"
+data: "2020-06-02"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2020/acta_ple_2020_3_sessio_ordinaria_8_de_juny_de_2020_02062020.pdf"
 pagines: 7
 paraules: 2665

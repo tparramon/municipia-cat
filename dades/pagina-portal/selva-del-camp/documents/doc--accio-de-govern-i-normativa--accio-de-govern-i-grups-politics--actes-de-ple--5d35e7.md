@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2018/fd3735a4-aecc-44ee-ad8c-1f9d83c43f26/Acta%20PLE%209-10-2018%20sessi%f3%20ordin%e0ria.pdf"
-data: "2018"
+data: "2018-10-09"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2018/fd3735a4-aecc-44ee-ad8c-1f9d83c43f26/Acta%20PLE%209-10-2018%20sessi%f3%20ordin%e0ria.pdf"
 pagines: 36
 paraules: 14152

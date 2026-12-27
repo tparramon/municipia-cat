@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2022/a26ee482-a3a6-44dd-b926-e15abb87040e/Sessio%204_Ple%20extraordinari%2010052022.pdf"
-data: "2022"
+data: "2022-05-10"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2022/a26ee482-a3a6-44dd-b926-e15abb87040e/Sessio%204_Ple%20extraordinari%2010052022.pdf"
 pagines: 24
 paraules: 6123

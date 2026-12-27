@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Acta del Ple del dia 13 d'octubre de 2025"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2025/04_2025/ACTA_PLE_4_2025_ORDINARI_13102025.pdf"
-data: "2025"
+data: "2025-10-13"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2025/04_2025/ACTA_PLE_4_2025_ORDINARI_13102025.pdf"
 pagines: 6
 paraules: 2934

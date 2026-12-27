@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2020/88d9cc08-7271-46a4-ba09-f0e75d45f1cd/5.-%20Ple%20extraordinari%2019-11-2021.pdf"
-data: "2020"
+data: "2021-11-19"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2020/88d9cc08-7271-46a4-ba09-f0e75d45f1cd/5.-%20Ple%20extraordinari%2019-11-2021.pdf"
 pagines: 11
 paraules: 4452

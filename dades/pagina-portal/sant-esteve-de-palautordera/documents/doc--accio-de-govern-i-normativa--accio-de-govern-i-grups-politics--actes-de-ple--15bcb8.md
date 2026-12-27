@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2024/799116ed-91f5-42cf-9335-6bb786c4abbf/Acta%20Ple%20municipal%20Ordinari%2015-5-2024.pdf"
-data: "2024"
+data: "2024-05-15"
 pdf: "https://media.seu-e.cat/acteca/820740003/2024/799116ed-91f5-42cf-9335-6bb786c4abbf/Acta%20Ple%20municipal%20Ordinari%2015-5-2024.pdf"
 pagines: 83
 paraules: 12528

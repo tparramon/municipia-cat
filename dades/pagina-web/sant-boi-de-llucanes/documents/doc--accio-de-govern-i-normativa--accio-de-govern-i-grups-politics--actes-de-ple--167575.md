@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Acta de la sessió ordinària del ple del dia 15 de novembre de 2023"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_08/ACTA_PLE_2023_8_ORDINARI_15112023.pdf"
-data: "2023"
+data: "2023-11-15"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2023/2023_08/ACTA_PLE_2023_8_ORDINARI_15112023.pdf"
 pagines: 7
 paraules: 3482

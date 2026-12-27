@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2017/c1009f4b-13f7-4456-9d08-a70f9ac6f46e/ACTA%20SESSI%d3%20EXTRAORDINARIA%20URGENT%20DE%2025-10-2017.doc"
-data: "2017"
+data: "2017-10-25"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2017/c1009f4b-13f7-4456-9d08-a70f9ac6f46e/ACTA%20SESSI%d3%20EXTRAORDINARIA%20URGENT%20DE%2025-10-2017.doc"
 pagines: 1
 paraules: 1038

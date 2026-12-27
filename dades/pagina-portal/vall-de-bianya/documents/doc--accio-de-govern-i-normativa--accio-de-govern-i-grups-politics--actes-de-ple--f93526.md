@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2017/80a9acc0-193b-4f31-b8df-b1cd41cf6599/ACTA%20PLE%20NOV%20S%20NOMS%2022112017.pdf"
-data: "2017"
+data: "2017-11-22"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2017/80a9acc0-193b-4f31-b8df-b1cd41cf6599/ACTA%20PLE%20NOV%20S%20NOMS%2022112017.pdf"
 pagines: 9
 paraules: 3434

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2019/1e096386-88ad-4589-9169-dc0eebeb743e/1032%200001%202019%20ACTA%20PLE%20ORDINARI%2001_28032019.pdf"
-data: "2019"
+data: "2019-03-28"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2019/1e096386-88ad-4589-9169-dc0eebeb743e/1032%200001%202019%20ACTA%20PLE%20ORDINARI%2001_28032019.pdf"
 pagines: 18
 paraules: 6394

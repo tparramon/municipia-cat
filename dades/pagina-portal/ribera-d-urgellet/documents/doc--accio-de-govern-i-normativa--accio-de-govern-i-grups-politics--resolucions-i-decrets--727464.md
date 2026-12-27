@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 67/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+67+CONNEXIONS+ECOGES+LLOC+14A%2C3R+2A+11042024.pdf/1cb74335-64d6-4502-a49d-b932b07ef50a"
-data: "2024"
+data: "2024-04-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+67+CONNEXIONS+ECOGES+LLOC+14A%2C3R+2A+11042024.pdf/1cb74335-64d6-4502-a49d-b932b07ef50a"
 pagines: 2
 paraules: 539

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2023/d8edb7ba-7d59-4914-bd4e-3c6848857839/8.%20APEX17062023_ConstitucioAjuntament_sgt.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/826130008/2023/d8edb7ba-7d59-4914-bd4e-3c6848857839/8.%20APEX17062023_ConstitucioAjuntament_sgt.pdf"
 pagines: 8
 paraules: 2737

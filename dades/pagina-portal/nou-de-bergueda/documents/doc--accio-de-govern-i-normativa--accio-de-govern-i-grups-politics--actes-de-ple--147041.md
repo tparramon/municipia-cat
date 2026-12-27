@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08142"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814240003/2014/ea859598-5734-4e48-befe-7e4f2fb4b76e/ACTA%204-3-2014.docx"
-data: "2014"
+data: "2014-03-04"
 pdf: "https://media.seu-e.cat/acteca/814240003/2014/ea859598-5734-4e48-befe-7e4f2fb4b76e/ACTA%204-3-2014.docx"
 pagines: 1
 paraules: 1663

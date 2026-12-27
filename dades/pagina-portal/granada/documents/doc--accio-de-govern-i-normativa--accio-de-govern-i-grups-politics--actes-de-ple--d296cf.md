@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2023/1f2485df-62a1-4c00-ab34-d92e1b6c8f23/ACTA%20PLE%20NUM%201%20DEL%207-2-2023.pdf"
-data: "2023"
+data: "2023-02-07"
 pdf: "https://media.seu-e.cat/acteca/809450006/2023/1f2485df-62a1-4c00-ab34-d92e1b6c8f23/ACTA%20PLE%20NUM%201%20DEL%207-2-2023.pdf"
 pagines: 14
 paraules: 588

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2023/23eb234d-adb2-4f25-b7cd-049af1c9a918/ACTA%20POR%2005102023.pdf"
-data: "2023"
+data: "2023-10-05"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2023/23eb234d-adb2-4f25-b7cd-049af1c9a918/ACTA%20POR%2005102023.pdf"
 pagines: 11
 paraules: 3503

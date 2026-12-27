@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "Acta del ple del 23 de desembre de 2025"
 url: "https://www.lagranada.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_NUM_6_DEL_23-12-2025.pdf"
-data: "2025"
+data: "2025-12-23"
 pdf: "https://www.lagranada.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_NUM_6_DEL_23-12-2025.pdf"
 pagines: 14
 paraules: 5694

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311530008/2015/2675990d-553e-4b9b-9513-99465bdd92c3/8_2015%20ACTA%20PLE%20EXTRAORDINARI%20ORGANITZACIO%2025062015.pdf"
-data: "2015"
+data: "2015-06-25"
 pdf: "https://media.seu-e.cat/acteca/4311530008/2015/2675990d-553e-4b9b-9513-99465bdd92c3/8_2015%20ACTA%20PLE%20EXTRAORDINARI%20ORGANITZACIO%2025062015.pdf"
 pagines: 6
 paraules: 2162

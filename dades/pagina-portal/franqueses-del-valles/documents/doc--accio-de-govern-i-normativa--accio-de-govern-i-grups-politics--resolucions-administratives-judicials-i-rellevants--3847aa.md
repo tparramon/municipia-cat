@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08086"
 titol: "Enllaç"
 url: "https://seu-e.cat/documents/2663179/18023077/49.+Sent%C3%A8ncia+232_2026+-+05-10-2026.pdf/cd74ea11-f68f-4428-a827-89b6477ec891"
-data: "2026"
+data: "2026-10-05"
 pdf: "https://seu-e.cat/documents/2663179/18023077/49.+Sent%C3%A8ncia+232_2026+-+05-10-2026.pdf/cd74ea11-f68f-4428-a827-89b6477ec891"
 pagines: 1
 paraules: 61

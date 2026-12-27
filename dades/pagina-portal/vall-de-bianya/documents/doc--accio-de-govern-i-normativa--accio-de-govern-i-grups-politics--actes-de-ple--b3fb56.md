@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2019/ac3a390d-1f2a-47d0-b9f6-6015208f3e7c/ACTA%20EXTRAORDINARIA%20FI%20MANDAT%2012062019.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2019/ac3a390d-1f2a-47d0-b9f6-6015208f3e7c/ACTA%20EXTRAORDINARIA%20FI%20MANDAT%2012062019.pdf"
 pagines: 2
 paraules: 310

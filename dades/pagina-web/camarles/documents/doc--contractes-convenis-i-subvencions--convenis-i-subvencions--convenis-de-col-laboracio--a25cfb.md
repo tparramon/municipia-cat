@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43903"
 titol: "Conveni CCBE i Ajuntament Treball i formacio 11102023"
 url: "https://camarles.cat/wp-content/uploads/2023/10/Conveni-CCBE-i-Ajuntament_Treball-i-formacio_11102023.pdf"
-data: "2023"
+data: "2023-10-11"
 pdf: "https://camarles.cat/wp-content/uploads/2023/10/Conveni-CCBE-i-Ajuntament_Treball-i-formacio_11102023.pdf"
 pagines: 8
 paraules: 3176

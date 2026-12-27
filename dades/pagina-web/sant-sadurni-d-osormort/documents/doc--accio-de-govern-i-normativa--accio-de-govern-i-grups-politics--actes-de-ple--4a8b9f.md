@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Acta del Ple del dia 14 de desembre de 2026 - PENDENT"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/06_2026/ACTA_PLE_6_2026_EXTRAORDINARIA_02112026.pdf"
-data: "2026"
+data: "2026-11-02"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/06_2026/ACTA_PLE_6_2026_EXTRAORDINARIA_02112026.pdf"
 pagines: 2
 paraules: 528

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "43144"
 titol: "Subvencions excepcionals atorgades per la Diputació de Tarragona l’exercici 2024"
 url: "https://lasecuita.cat/wp-content/uploads/2024/09/La-Secuita-subvencions-excepcionals-2024_27092024.pdf"
-data: "2024"
+data: "2024-09-27"
 pdf: "https://lasecuita.cat/wp-content/uploads/2024/09/La-Secuita-subvencions-excepcionals-2024_27092024.pdf"
 pagines: 3
 paraules: 438

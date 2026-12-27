@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2016/be912efc-3cd9-4f5e-96db-e3000bae5abb/acta%20PLE%2031-5-2016%20extraordinari%20urgent.pdf"
-data: "2016"
+data: "2016-05-31"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2016/be912efc-3cd9-4f5e-96db-e3000bae5abb/acta%20PLE%2031-5-2016%20extraordinari%20urgent.pdf"
 pagines: 4
 paraules: 1024

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Acta de la Sessió Extraordinària (12 de juny de 2019) (PDF)"
 url: "https://docs.hoobaweb.com/2063/5-acta-ultima-sessio-pe-12-06-2019-1153841.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://docs.hoobaweb.com/2063/5-acta-ultima-sessio-pe-12-06-2019-1153841.pdf"
 pagines: 2
 paraules: 512

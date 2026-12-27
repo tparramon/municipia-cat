@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2022/c76874a3-4fb8-4c7e-bda2-f0b3fce94d97/Acta%20num.6%20Ple%20ordinari%2001-12-2022.pdf"
-data: "2022"
+data: "2022-12-01"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2022/c76874a3-4fb8-4c7e-bda2-f0b3fce94d97/Acta%20num.6%20Ple%20ordinari%2001-12-2022.pdf"
 pagines: 18
 paraules: 9862

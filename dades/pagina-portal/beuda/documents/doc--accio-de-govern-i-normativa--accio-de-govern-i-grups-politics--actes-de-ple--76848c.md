@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702160009/2024/51310e1f-c484-4dc8-8378-f45878f906d5/ACTA%20PLE%208%202024%20EXTRAORDINARIA%2016082024.pdf"
-data: "2024"
+data: "2024-08-16"
 pdf: "https://media.seu-e.cat/acteca/1702160009/2024/51310e1f-c484-4dc8-8378-f45878f906d5/ACTA%20PLE%208%202024%20EXTRAORDINARIA%2016082024.pdf"
 pagines: 24
 paraules: 12073

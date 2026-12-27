@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2021/6b687184-345a-4f87-affa-544a25d079d6/Sessio%2012_Ple%20ordinari%2014122021.pdf"
-data: "2021"
+data: "2021-12-14"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2021/6b687184-345a-4f87-affa-544a25d079d6/Sessio%2012_Ple%20ordinari%2014122021.pdf"
 pagines: 41
 paraules: 19485

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2020/7038a8cd-1bb1-4c57-94b9-a1673cca0076/11-Junta%20de%20govern%20ordin%e0ria%2018-06-2020.pdf"
-data: "2020"
+data: "2020-06-18"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2020/7038a8cd-1bb1-4c57-94b9-a1673cca0076/11-Junta%20de%20govern%20ordin%e0ria%2018-06-2020.pdf"
 pagines: 7
 paraules: 2586

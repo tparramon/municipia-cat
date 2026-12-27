@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 138/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+138+ADJUDICACI%C3%93+28102021.pdf/2abbd09d-820a-49b5-85e1-473944a8eb72"
-data: "2021"
+data: "2021-10-28"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+138+ADJUDICACI%C3%93+28102021.pdf/2abbd09d-820a-49b5-85e1-473944a8eb72"
 pagines: 2
 paraules: 297

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2024/ec72e40f-e0ee-4030-89f1-08ecad76735d/ACTA_PLE_2024_6_ORDINARI%20DE%2029%20DE%20JULIOL_20082024.PDF"
-data: "2024"
+data: "2024-08-20"
 pdf: "https://media.seu-e.cat/acteca/807870005/2024/ec72e40f-e0ee-4030-89f1-08ecad76735d/ACTA_PLE_2024_6_ORDINARI%20DE%2029%20DE%20JULIOL_20082024.PDF"
 pagines: 15
 paraules: 5745

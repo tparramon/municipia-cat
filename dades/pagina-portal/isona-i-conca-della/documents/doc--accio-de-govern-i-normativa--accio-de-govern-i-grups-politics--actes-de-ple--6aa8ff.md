@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2012/af80943f-cf05-42f4-8709-96adedd3cae6/70.-%20Acta%20Plenari%20ordinari%2006-2012,%2001-08-12.pdf"
-data: "2001-08-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2012/af80943f-cf05-42f4-8709-96adedd3cae6/70.-%20Acta%20Plenari%20ordinari%2006-2012,%2001-08-12.pdf"
 pagines: 12
 paraules: 4083

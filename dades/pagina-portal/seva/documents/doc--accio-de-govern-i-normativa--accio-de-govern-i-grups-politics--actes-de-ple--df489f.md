@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08269"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826900000/2018/be442d23-6a3b-4162-84fd-6a05f74e5296/07%2026112018%20signada.pdf"
-data: "2018"
+data: "2018-11-26"
 pdf: "https://media.seu-e.cat/acteca/826900000/2018/be442d23-6a3b-4162-84fd-6a05f74e5296/07%2026112018%20signada.pdf"
 pagines: 19
 paraules: 1391

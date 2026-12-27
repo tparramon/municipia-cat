@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43093"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309390004/2025/f5ee3124-18a2-4327-aa32-33e986b415ea/2025.P9--ACTA%20DEL%20PLE%202025-0009%20[PLE%2027-11-25].pdf"
-data: "2027-11-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/4309390004/2025/f5ee3124-18a2-4327-aa32-33e986b415ea/2025.P9--ACTA%20DEL%20PLE%202025-0009%20[PLE%2027-11-25].pdf"
 pagines: 45
 paraules: 19193

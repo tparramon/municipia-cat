@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43075"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307510007/2016/9d72817c-95fc-4b3e-96bd-56d5ea189807/acta%20sessio%2021012016.doc"
-data: "2016"
+data: "2016-01-21"
 pdf: "https://media.seu-e.cat/acteca/4307510007/2016/9d72817c-95fc-4b3e-96bd-56d5ea189807/acta%20sessio%2021012016.doc"
 pagines: 1
 paraules: 1641

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 28/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+28+LLIC+OBRES+PERE+SINFREU+27022023.pdf/2ffc1fb6-0c2d-49c3-8d41-6bf53e81a193"
-data: "2023"
+data: "2023-02-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+28+LLIC+OBRES+PERE+SINFREU+27022023.pdf/2ffc1fb6-0c2d-49c3-8d41-6bf53e81a193"
 pagines: 2
 paraules: 561

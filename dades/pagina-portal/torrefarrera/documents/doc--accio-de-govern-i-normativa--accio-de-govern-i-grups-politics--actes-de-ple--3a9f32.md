@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2020/240f7427-13ce-404d-9140-f5f70e4e00b3/ACTA%20DEL%20PLE%202020-0003%20[ACTA%20SESSI%d3%20ORDIN%c0RIA%20PLE%2025-9-2020].pdf"
-data: "2020"
+data: "2020-09-25"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2020/240f7427-13ce-404d-9140-f5f70e4e00b3/ACTA%20DEL%20PLE%202020-0003%20[ACTA%20SESSI%d3%20ORDIN%c0RIA%20PLE%2025-9-2020].pdf"
 pagines: 16
 paraules: 7718

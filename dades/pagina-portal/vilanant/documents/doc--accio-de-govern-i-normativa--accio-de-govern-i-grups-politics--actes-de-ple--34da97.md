@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722880001/2017/080c4617-3c5e-4688-9a8a-ae589faf4bcf/3-%20%20Acta%20%20Ple%20ordinari%2014-09-2017.docx"
-data: "2017"
+data: "2017-09-14"
 pdf: "https://media.seu-e.cat/acteca/1722880001/2017/080c4617-3c5e-4688-9a8a-ae589faf4bcf/3-%20%20Acta%20%20Ple%20ordinari%2014-09-2017.docx"
 pagines: 1
 paraules: 5291

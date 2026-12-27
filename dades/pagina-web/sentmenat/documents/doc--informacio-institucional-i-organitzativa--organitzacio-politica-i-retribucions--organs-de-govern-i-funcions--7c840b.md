@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08267"
 titol: "El Reglament Orgànic Municipal (ROM)"
 url: "https://sentmenat.webmunicipal.diba.cat/media/repository//Repositori_hemeroteca/2015-ordenances-i-reglaments/0004-reglaments/2704151237_2015-03-24reglamentorgannicmunicipal.pdf"
-data: "2015"
+data: "2015-03-24"
 pdf: "https://sentmenat.webmunicipal.diba.cat/media/repository//Repositori_hemeroteca/2015-ordenances-i-reglaments/0004-reglaments/2704151237_2015-03-24reglamentorgannicmunicipal.pdf"
 pagines: 38
 paraules: 22935

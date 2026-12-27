@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 62/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+62+LLIC+OBRES+MAS+D%27EROLES+09042024.pdf/d395cc13-696a-4128-9bc7-66a8fa1f1733"
-data: "2024"
+data: "2024-04-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+62+LLIC+OBRES+MAS+D%27EROLES+09042024.pdf/d395cc13-696a-4128-9bc7-66a8fa1f1733"
 pagines: 5
 paraules: 1283

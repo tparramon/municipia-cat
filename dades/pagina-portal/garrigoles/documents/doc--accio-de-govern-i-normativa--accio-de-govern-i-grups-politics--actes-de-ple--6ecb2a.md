@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17076"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707670005/2015/62d58dc0-1a22-466d-9214-dccf37106afa/Acta%20Ple%2025-11-2015.pdf"
-data: "2015"
+data: "2015-11-25"
 pdf: "https://media.seu-e.cat/acteca/1707670005/2015/62d58dc0-1a22-466d-9214-dccf37106afa/Acta%20Ple%2025-11-2015.pdf"
 pagines: 3
 paraules: 829

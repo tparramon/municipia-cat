@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806730008/2014/72244220-5044-4b10-95ba-9e0e24fa1526/Ple%202014-03-27.pdf"
-data: "2014"
+data: "2014-03-27"
 pdf: "https://media.seu-e.cat/acteca/806730008/2014/72244220-5044-4b10-95ba-9e0e24fa1526/Ple%202014-03-27.pdf"
 pagines: 17
 paraules: 7227

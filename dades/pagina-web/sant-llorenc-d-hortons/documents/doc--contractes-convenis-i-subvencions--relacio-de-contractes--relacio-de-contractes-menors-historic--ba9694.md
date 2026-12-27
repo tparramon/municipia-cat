@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-cont
 municipi: "08222"
 titol: "Contractes 1r semestre 2024"
 url: "https://www.ajhortons.cat/media/repository/Contractes_menors/ESTADIS_CONTRACTES_MENORS_1R_SEMESTRE_2024_21062024.pdf"
-data: "2024"
+data: "2024-06-21"
 pdf: "https://www.ajhortons.cat/media/repository/Contractes_menors/ESTADIS_CONTRACTES_MENORS_1R_SEMESTRE_2024_21062024.pdf"
 pagines: 1
 paraules: 1972

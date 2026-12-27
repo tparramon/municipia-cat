@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08267"
 titol: "Ordenança"
 url: "https://www.sentmenat.cat/media/repository/Repositori_hemeroteca/2015-ordenances-i-reglaments/0003-ordenances/2704151253_2013-12-10ordenanasareguladoradelsorollilesvibracions.pdf"
-data: "2015"
+data: "2013-12-10"
 pdf: "https://www.sentmenat.cat/media/repository/Repositori_hemeroteca/2015-ordenances-i-reglaments/0003-ordenances/2704151253_2013-12-10ordenanasareguladoradelsorollilesvibracions.pdf"
 pagines: 32
 paraules: 17963

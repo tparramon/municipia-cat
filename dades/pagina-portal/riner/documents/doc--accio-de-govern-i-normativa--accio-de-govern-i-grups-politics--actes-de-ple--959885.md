@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2518630008/2017/f8f2c1c8-3a55-479a-aade-6a840700e562/Acta%204%20de%206-10-2017.pdf"
-data: "2017"
+data: "2017-10-06"
 pdf: "https://media.seu-e.cat/acteca/2518630008/2017/f8f2c1c8-3a55-479a-aade-6a840700e562/Acta%204%20de%206-10-2017.pdf"
 pagines: 7
 paraules: 2959

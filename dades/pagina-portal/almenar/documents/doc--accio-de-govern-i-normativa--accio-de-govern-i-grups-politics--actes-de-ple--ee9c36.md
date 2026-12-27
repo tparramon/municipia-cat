@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502150006/2018/b270a3d0-5c18-44f8-82ad-d39973a213ca/Esborrany%20d%27acta%20Ple%2012-07-2018.pdf"
-data: "2018"
+data: "2018-07-12"
 pdf: "https://media.seu-e.cat/acteca/2502150006/2018/b270a3d0-5c18-44f8-82ad-d39973a213ca/Esborrany%20d%27acta%20Ple%2012-07-2018.pdf"
 pagines: 8
 paraules: 2425

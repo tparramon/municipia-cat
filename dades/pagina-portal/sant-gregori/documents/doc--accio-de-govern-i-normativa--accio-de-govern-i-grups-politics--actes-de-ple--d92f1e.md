@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2019/fc8c6a23-f0cc-402f-9fa4-2e9a90cd82e0/9%20agost%2002-08-19%20EXTR%20URGENT.pdf"
-data: "2002-08-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2019/fc8c6a23-f0cc-402f-9fa4-2e9a90cd82e0/9%20agost%2002-08-19%20EXTR%20URGENT.pdf"
 pagines: 7
 paraules: 2270

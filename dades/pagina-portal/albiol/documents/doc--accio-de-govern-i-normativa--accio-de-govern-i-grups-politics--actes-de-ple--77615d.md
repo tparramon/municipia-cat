@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2021/04065ef5-438f-42d1-bf1c-a986e0d2aabc/01-acta%20ple%203-3-2021.pdf"
-data: "2021"
+data: "2021-03-03"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2021/04065ef5-438f-42d1-bf1c-a986e0d2aabc/01-acta%20ple%203-3-2021.pdf"
 pagines: 11
 paraules: 4176

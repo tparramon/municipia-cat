@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2014/c12678f8-ed34-44be-9606-6b03b06111d7/3-%20ACTA%2001-04-14.pdf"
-data: "2001-04-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/819950006/2014/c12678f8-ed34-44be-9606-6b03b06111d7/3-%20ACTA%2001-04-14.pdf"
 pagines: 8
 paraules: 2910

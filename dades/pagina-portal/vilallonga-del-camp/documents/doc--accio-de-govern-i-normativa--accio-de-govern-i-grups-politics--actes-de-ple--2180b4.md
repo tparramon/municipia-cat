@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2015/624ff83a-a5e4-4b3c-a27b-20b4b86be1b6/ACTA%20SESSI%d3%20ORDINARIA%2027-1-2015.docx"
-data: "2015"
+data: "2015-01-27"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2015/624ff83a-a5e4-4b3c-a27b-20b4b86be1b6/ACTA%20SESSI%d3%20ORDINARIA%2027-1-2015.docx"
 pagines: 1
 paraules: 4913

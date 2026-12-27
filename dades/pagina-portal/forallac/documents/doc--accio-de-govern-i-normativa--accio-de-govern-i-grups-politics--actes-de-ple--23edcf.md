@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17902"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790260009/2024/97680a74-610e-48de-b9d7-b78831b95958/ACTA%20PLE%20ORDINARI%2025-07-2024.pdf"
-data: "2024"
+data: "2024-07-25"
 pdf: "https://media.seu-e.cat/acteca/1790260009/2024/97680a74-610e-48de-b9d7-b78831b95958/ACTA%20PLE%20ORDINARI%2025-07-2024.pdf"
 pagines: 47
 paraules: 23337

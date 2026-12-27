@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2016/1f32b02c-6e90-4b08-a6d4-535b26cb4b82/ACTA%20PLE%2029-11-2016.pdf"
-data: "2016"
+data: "2016-11-29"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2016/1f32b02c-6e90-4b08-a6d4-535b26cb4b82/ACTA%20PLE%2029-11-2016.pdf"
 pagines: 14
 paraules: 6630

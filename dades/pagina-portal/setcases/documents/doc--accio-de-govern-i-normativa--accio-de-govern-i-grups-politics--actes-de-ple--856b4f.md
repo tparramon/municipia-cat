@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2020/2847a603-b6c6-4c05-9c75-d1ea539ddd68/ACTA%20PLE%20ORDINARI%2027052020.pdf"
-data: "2020"
+data: "2020-05-27"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2020/2847a603-b6c6-4c05-9c75-d1ea539ddd68/ACTA%20PLE%20ORDINARI%2027052020.pdf"
 pagines: 65
 paraules: 27466

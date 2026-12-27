@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08306"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830670005/2015/449b29c5-0a8f-4a2d-bbe4-bf32ef301e2c/07%20Acta%20ordin%e0ria%2023-07-2015.pdf"
-data: "2015"
+data: "2015-07-23"
 pdf: "https://media.seu-e.cat/acteca/830670005/2015/449b29c5-0a8f-4a2d-bbe4-bf32ef301e2c/07%20Acta%20ordin%e0ria%2023-07-2015.pdf"
 pagines: 11
 paraules: 4011

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2021/9a1ac751-08e6-4ffe-9b76-b58e986859c4/10.%20Acta%20PO%2022-11-2021.pdf"
-data: "2021"
+data: "2021-11-22"
 pdf: "https://media.seu-e.cat/acteca/803120002/2021/9a1ac751-08e6-4ffe-9b76-b58e986859c4/10.%20Acta%20PO%2022-11-2021.pdf"
 pagines: 26
 paraules: 10183

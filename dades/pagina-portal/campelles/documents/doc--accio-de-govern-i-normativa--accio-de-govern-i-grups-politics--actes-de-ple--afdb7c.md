@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703720002/2014/089b5291-c3aa-4a8f-accf-caf2e83876cb/Ple%20ordinari%20%2027-06-2014.pdf"
-data: "2014"
+data: "2014-06-27"
 pdf: "https://media.seu-e.cat/acteca/1703720002/2014/089b5291-c3aa-4a8f-accf-caf2e83876cb/Ple%20ordinari%20%2027-06-2014.pdf"
 pagines: 12
 paraules: 6524

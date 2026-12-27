@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25200"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2520000000/2017/98c54105-8721-48ef-adf7-5f76f2ee1802/ACTA%2029-08-2017.docx"
-data: "2017"
+data: "2017-08-29"
 pdf: "https://media.seu-e.cat/acteca/2520000000/2017/98c54105-8721-48ef-adf7-5f76f2ee1802/ACTA%2029-08-2017.docx"
 pagines: 1
 paraules: 606

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2019/f7fd53f9-9ecc-40a5-984a-dff743c9cf4b/20190731_ACTA%20DEL%20PLE%202019-0007%20[ACTA%20ORGANITZACIO%2012-07-19].pdf"
-data: "2012-07-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2019/f7fd53f9-9ecc-40a5-984a-dff743c9cf4b/20190731_ACTA%20DEL%20PLE%202019-0007%20[ACTA%20ORGANITZACIO%2012-07-19].pdf"
 pagines: 11
 paraules: 3160

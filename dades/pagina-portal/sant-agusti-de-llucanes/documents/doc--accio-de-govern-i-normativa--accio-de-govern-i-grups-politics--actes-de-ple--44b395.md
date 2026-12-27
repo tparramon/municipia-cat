@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08195"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819570005/2020/3b1a846e-dad2-4eae-bd6e-50ba9e13d0de/Acta%20Ple%2007-2020_01-12-2020_firmada.pdf"
-data: "2020"
+data: "2020-12-01"
 pdf: "https://media.seu-e.cat/acteca/819570005/2020/3b1a846e-dad2-4eae-bd6e-50ba9e13d0de/Acta%20Ple%2007-2020_01-12-2020_firmada.pdf"
 pagines: 6
 paraules: 2291

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2020/a02954ca-6134-4d71-bd99-75b52d8f1729/ACTA_PLE_2020_5_SESSIO%20ORDINARIA%2019%20D%27OCTUBRE%20DE%202020_20102020.PDF"
-data: "2020"
+data: "2020-10-20"
 pdf: "https://media.seu-e.cat/acteca/830360009/2020/a02954ca-6134-4d71-bd99-75b52d8f1729/ACTA_PLE_2020_5_SESSIO%20ORDINARIA%2019%20D%27OCTUBRE%20DE%202020_20102020.PDF"
 pagines: 20
 paraules: 7292

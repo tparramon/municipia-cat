@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 94/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+94+SOL%C2%B7LICITUD+SUBVENCIO+30092025.pdf/ade1459d-fad9-4ea1-9456-159892bcda41"
-data: "2025"
+data: "2025-09-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+94+SOL%C2%B7LICITUD+SUBVENCIO+30092025.pdf/ade1459d-fad9-4ea1-9456-159892bcda41"
 pagines: 2
 paraules: 304

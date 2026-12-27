@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2023/a2de9a26-8a44-4b66-bea2-612b5bcd8030/Acta%20Ple%20extraordinari%2024102023.pdf"
-data: "2023"
+data: "2023-10-24"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2023/a2de9a26-8a44-4b66-bea2-612b5bcd8030/Acta%20Ple%20extraordinari%2024102023.pdf"
 pagines: 69
 paraules: 26343

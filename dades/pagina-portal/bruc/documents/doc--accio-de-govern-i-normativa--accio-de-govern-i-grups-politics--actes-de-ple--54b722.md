@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2018/b407bcbb-bd04-4658-bc18-69e732a3937c/ACTA%20DEL%20PLE%2019092018%20CORRECTE.pdf"
-data: "2018"
+data: "2018-09-19"
 pdf: "https://media.seu-e.cat/acteca/802530008/2018/b407bcbb-bd04-4658-bc18-69e732a3937c/ACTA%20DEL%20PLE%2019092018%20CORRECTE.pdf"
 pagines: 32
 paraules: 11971

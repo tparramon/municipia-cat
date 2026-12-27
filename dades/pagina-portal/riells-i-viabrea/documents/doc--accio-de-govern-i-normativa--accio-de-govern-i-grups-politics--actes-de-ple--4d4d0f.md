@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2011/0680e76d-24f4-4bc4-8748-0c477137296d/ACTA%2005-09-2011.tramesa%20telem%e0tica.doc"
-data: "2011"
+data: "2011-09-05"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2011/0680e76d-24f4-4bc4-8748-0c477137296d/ACTA%2005-09-2011.tramesa%20telem%e0tica.doc"
 pagines: 1
 paraules: 11992

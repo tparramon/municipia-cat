@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2015/749f6861-dd70-465b-a0cd-eebaf61cf93d/ACTA%2026-03-2015.pdf"
-data: "2015"
+data: "2015-03-26"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2015/749f6861-dd70-465b-a0cd-eebaf61cf93d/ACTA%2026-03-2015.pdf"
 pagines: 6
 paraules: 1531

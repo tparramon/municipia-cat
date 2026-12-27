@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2025/532b4d75-453f-43ea-97f7-53815e40f48b/1%20ACTA%20SO%2010-02-2025.pdf"
-data: "2025"
+data: "2025-02-10"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2025/532b4d75-453f-43ea-97f7-53815e40f48b/1%20ACTA%20SO%2010-02-2025.pdf"
 pagines: 39
 paraules: 17820

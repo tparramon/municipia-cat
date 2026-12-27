@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2022/76052c77-0231-4e12-9c70-2d2c90c108b6/03%20-%20Acta%20n%BA%203%20-%20Ple%2031-03-2022.pdf"
-data: "2022"
+data: "2022-03-31"
 pdf: "https://media.seu-e.cat/acteca/804620002/2022/76052c77-0231-4e12-9c70-2d2c90c108b6/03%20-%20Acta%20n%BA%203%20-%20Ple%2031-03-2022.pdf"
 pagines: 39
 paraules: 14685

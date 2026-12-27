@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2022/aff666ac-d601-477a-9fdf-61796d8983f7/ACTA%20SESSIO%20NUMERO%206%20DEL%20PLE%20EXTRAORDINARI%20URGENT%2020-10-2022.pdf"
-data: "2022"
+data: "2022-10-20"
 pdf: "https://media.seu-e.cat/acteca/806920002/2022/aff666ac-d601-477a-9fdf-61796d8983f7/ACTA%20SESSIO%20NUMERO%206%20DEL%20PLE%20EXTRAORDINARI%20URGENT%2020-10-2022.pdf"
 pagines: 9
 paraules: 4318

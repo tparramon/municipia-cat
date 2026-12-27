@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2023/ac64cd9a-426f-4b38-80a3-68a4a463b8c4/ACTA%20PLE%20MOCIO%20DE%20CENSURA%20A%20JOAN%20MONTSERRAT%2018102023.pdf"
-data: "2023"
+data: "2023-10-18"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2023/ac64cd9a-426f-4b38-80a3-68a4a463b8c4/ACTA%20PLE%20MOCIO%20DE%20CENSURA%20A%20JOAN%20MONTSERRAT%2018102023.pdf"
 pagines: 15
 paraules: 7169

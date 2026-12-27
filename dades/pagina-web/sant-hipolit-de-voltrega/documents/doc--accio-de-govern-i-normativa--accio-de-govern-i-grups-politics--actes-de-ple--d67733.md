@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08215"
 titol: "Convocatòria Ple municipal 0307/2018"
 url: "https://www.santhipolitdevoltrega.cat/media/repository/ajuntament/informacio-oficial/ple-municipal/2018/convocatories_del_ple/2018/anunci_ple_3-7-2018.pdf"
-data: "2018"
+data: "2018-07-03"
 pdf: "https://www.santhipolitdevoltrega.cat/media/repository/ajuntament/informacio-oficial/ple-municipal/2018/convocatories_del_ple/2018/anunci_ple_3-7-2018.pdf"
 pagines: 2
 paraules: 426

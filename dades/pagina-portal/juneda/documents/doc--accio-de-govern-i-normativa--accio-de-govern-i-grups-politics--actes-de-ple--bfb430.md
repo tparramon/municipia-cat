@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2022/49e75838-2d33-46a6-86a0-5f5bea3a2c01/ACTA%20PLE%202022-0008%20sessi%f3%20extraordin%e0ria%20urgent%2027-12-2022.pdf"
-data: "2022"
+data: "2022-12-27"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2022/49e75838-2d33-46a6-86a0-5f5bea3a2c01/ACTA%20PLE%202022-0008%20sessi%f3%20extraordin%e0ria%20urgent%2027-12-2022.pdf"
 pagines: 17
 paraules: 5370

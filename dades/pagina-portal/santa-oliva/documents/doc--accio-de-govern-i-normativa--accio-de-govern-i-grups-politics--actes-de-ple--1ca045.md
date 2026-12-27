@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43140"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314010007/2019/03b348c5-e339-4d10-8bc9-75763dae9b76/ACTA%20DEL%20PLE%202019-007%20[ACTA%20DEL%20PLE%20DE%20CONSTITUCIO%2015062019].pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/4314010007/2019/03b348c5-e339-4d10-8bc9-75763dae9b76/ACTA%20DEL%20PLE%202019-007%20[ACTA%20DEL%20PLE%20DE%20CONSTITUCIO%2015062019].pdf"
 pagines: 5
 paraules: 1604

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 108/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+108+INICI+EXP+24082021.pdf/f21addb9-4a93-420d-9925-62b0aa45a7b9"
-data: "2021"
+data: "2021-08-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+108+INICI+EXP+24082021.pdf/f21addb9-4a93-420d-9925-62b0aa45a7b9"
 pagines: 1
 paraules: 366

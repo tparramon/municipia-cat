@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25113"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511370005/2020/8fa2c43b-1720-4346-9046-d337643e4a01/Acta%20ple%2004-06-2020.pdf"
-data: "2020"
+data: "2020-06-04"
 pdf: "https://media.seu-e.cat/acteca/2511370005/2020/8fa2c43b-1720-4346-9046-d337643e4a01/Acta%20ple%2004-06-2020.pdf"
 pagines: 15
 paraules: 7013

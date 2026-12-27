@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 13 de setembre de 2023"
 url: "https://www.ametlla.cat/media/repository/jgl/2023/SETEMBRE/ACORDS_APROVATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_DATA_13-9-2023-nou.pdf"
-data: "2023"
+data: "2023-09-13"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2023/SETEMBRE/ACORDS_APROVATS_A_LA_JUNTA_DE_GOVERN_LOCAL_DE_DATA_13-9-2023-nou.pdf"
 pagines: 2
 paraules: 655

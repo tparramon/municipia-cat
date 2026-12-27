@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08174"
 titol: "Acta 01-19 de 25 de març de 2019"
 url: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2019/1-aple-01-19-25032019-.pdf"
-data: "2019"
+data: "2019-03-25"
 pdf: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2019/1-aple-01-19-25032019-.pdf"
 pagines: 6
 paraules: 2048

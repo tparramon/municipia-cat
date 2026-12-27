@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 46/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+46+PAGAMENTS+ABRIL+08042021.pdf/456dbe49-96fc-4269-9121-32f3a2fd4ccc"
-data: "2021"
+data: "2021-04-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+46+PAGAMENTS+ABRIL+08042021.pdf/456dbe49-96fc-4269-9121-32f3a2fd4ccc"
 pagines: 1
 paraules: 168

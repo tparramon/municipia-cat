@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2020/9d18fac8-f0d1-4287-be1a-fd572de980fd/03-ACTA%20PLE%20ABRIL%20E%2020042020.pdf"
-data: "2020"
+data: "2020-04-20"
 pdf: "https://media.seu-e.cat/acteca/823310007/2020/9d18fac8-f0d1-4287-be1a-fd572de980fd/03-ACTA%20PLE%20ABRIL%20E%2020042020.pdf"
 pagines: 4
 paraules: 1219

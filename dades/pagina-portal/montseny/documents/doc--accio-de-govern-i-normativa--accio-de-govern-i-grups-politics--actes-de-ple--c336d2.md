@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2020/63c55a57-6ed1-4768-9b34-4ec3a5200fec/Acta%20Ple%20Extraordinari%2015102020.pdf"
-data: "2020"
+data: "2020-10-15"
 pdf: "https://media.seu-e.cat/acteca/813790004/2020/63c55a57-6ed1-4768-9b34-4ec3a5200fec/Acta%20Ple%20Extraordinari%2015102020.pdf"
 pagines: 17
 paraules: 1041

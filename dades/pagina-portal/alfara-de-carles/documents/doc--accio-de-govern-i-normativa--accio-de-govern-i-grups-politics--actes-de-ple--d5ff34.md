@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2011/d87ebd7e-661a-457a-b095-a1322d172a2c/acta%20extraordinaria%2025-11-11.pdf"
-data: "2025-11-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2011/d87ebd7e-661a-457a-b095-a1322d172a2c/acta%20extraordinaria%2025-11-11.pdf"
 pagines: 15
 paraules: 4605

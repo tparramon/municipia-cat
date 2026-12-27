@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303790004/2017/f5cf60f3-5a89-4ca7-b2ad-af345d9e9b53/PLE%20N%daM%2012%20DE%2001082017.pdf"
-data: "2017"
+data: "2017-08-01"
 pdf: "https://media.seu-e.cat/acteca/4303790004/2017/f5cf60f3-5a89-4ca7-b2ad-af345d9e9b53/PLE%20N%daM%2012%20DE%2001082017.pdf"
 pagines: 35
 paraules: 15366

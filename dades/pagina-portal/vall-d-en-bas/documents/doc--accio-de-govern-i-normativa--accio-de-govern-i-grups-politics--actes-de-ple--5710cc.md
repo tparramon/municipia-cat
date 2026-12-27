@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2023/5fca2feb-330a-495d-8928-efdbda86c996/Acta%20Ple%20dels%20infants%2012122023.pdf"
-data: "2023"
+data: "2023-12-12"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2023/5fca2feb-330a-495d-8928-efdbda86c996/Acta%20Ple%20dels%20infants%2012122023.pdf"
 pagines: 12
 paraules: 5156

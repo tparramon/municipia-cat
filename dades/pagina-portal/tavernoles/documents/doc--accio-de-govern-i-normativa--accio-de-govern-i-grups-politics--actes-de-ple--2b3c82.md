@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2026/27fe08a8-0044-4135-ba7d-623ac300226d/ACTA%20PLE%20ORDINARIA%2013%20DE%20JULIOL%202026%2023072026.pdf"
-data: "2026"
+data: "2026-07-23"
 pdf: "https://media.seu-e.cat/acteca/827500000/2026/27fe08a8-0044-4135-ba7d-623ac300226d/ACTA%20PLE%20ORDINARIA%2013%20DE%20JULIOL%202026%2023072026.pdf"
 pagines: 43
 paraules: 20426

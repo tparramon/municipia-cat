@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2016/f9e7bb1e-8b73-45a9-b31c-03d19cc5cd16/ACTA%2012022016.pdf"
-data: "2016"
+data: "2016-02-12"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2016/f9e7bb1e-8b73-45a9-b31c-03d19cc5cd16/ACTA%2012022016.pdf"
 pagines: 8
 paraules: 2463

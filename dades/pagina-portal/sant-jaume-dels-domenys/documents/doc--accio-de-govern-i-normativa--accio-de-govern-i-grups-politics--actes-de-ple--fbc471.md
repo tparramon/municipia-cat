@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2023/39935000-1c07-4c82-af1f-0edaaa0a23ed/ACTA%20PLE%20EXTRAORDINARI%20URGENT%2008-08-2023.pdf"
-data: "2023"
+data: "2023-08-08"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2023/39935000-1c07-4c82-af1f-0edaaa0a23ed/ACTA%20PLE%20EXTRAORDINARI%20URGENT%2008-08-2023.pdf"
 pagines: 3
 paraules: 1561

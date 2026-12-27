@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2014/f13a02f4-3713-4a96-9b8e-d130679101ff/02.%20Acta%20Ple%20n%BA%2002%20-%20extraordinari%2027-02-2014.doc"
-data: "2014"
+data: "2014-02-27"
 pdf: "https://media.seu-e.cat/acteca/804620002/2014/f13a02f4-3713-4a96-9b8e-d130679101ff/02.%20Acta%20Ple%20n%BA%2002%20-%20extraordinari%2027-02-2014.doc"
 pagines: 1
 paraules: 11336

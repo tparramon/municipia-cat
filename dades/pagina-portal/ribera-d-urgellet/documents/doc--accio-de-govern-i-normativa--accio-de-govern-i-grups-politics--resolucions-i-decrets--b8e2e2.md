@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 66/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+66+ADHESIO+A+LEADER+26052022.pdf/a2559c41-b56d-4393-a99b-b83d42a042cd"
-data: "2022"
+data: "2022-05-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+66+ADHESIO+A+LEADER+26052022.pdf/a2559c41-b56d-4393-a99b-b83d42a042cd"
 pagines: 2
 paraules: 590

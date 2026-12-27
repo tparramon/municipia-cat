@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "43044"
 titol: "Anunci BOPT"
 url: "https://lasenia.cat/web/wp-content/uploads/2024/07/Anunci-BOPT-22072024_compressed.pdf"
-data: "2024"
+data: "2024-07-22"
 pdf: "https://lasenia.cat/web/wp-content/uploads/2024/07/Anunci-BOPT-22072024_compressed.pdf"
 pagines: 8
 paraules: 3585

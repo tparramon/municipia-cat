@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2019/4f1f6473-b2e5-4903-8034-67c71d9d9a03/11%20octubre%2014-10-19%20EXTR%20URGENT.pdf"
-data: "2014-10-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2019/4f1f6473-b2e5-4903-8034-67c71d9d9a03/11%20octubre%2014-10-19%20EXTR%20URGENT.pdf"
 pagines: 5
 paraules: 1974

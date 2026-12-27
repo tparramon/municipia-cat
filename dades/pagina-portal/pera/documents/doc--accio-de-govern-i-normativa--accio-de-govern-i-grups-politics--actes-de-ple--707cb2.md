@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17130"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713060009/2016/28f15da5-d52f-4faa-8333-6aebac36a0e3/acta%207-03-2016%20per%20penjar%20web.pdf"
-data: "2016"
+data: "2016-03-07"
 pdf: "https://media.seu-e.cat/acteca/1713060009/2016/28f15da5-d52f-4faa-8333-6aebac36a0e3/acta%207-03-2016%20per%20penjar%20web.pdf"
 pagines: 8
 paraules: 1801

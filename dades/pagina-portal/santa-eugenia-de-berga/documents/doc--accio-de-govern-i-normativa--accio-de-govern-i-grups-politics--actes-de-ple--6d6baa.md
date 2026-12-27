@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2018/b4873741-196c-4103-9966-fdbfa14dd497/Acta%2001%2010-01-2018.pdf"
-data: "2018"
+data: "2018-01-10"
 pdf: "https://media.seu-e.cat/acteca/824600000/2018/b4873741-196c-4103-9966-fdbfa14dd497/Acta%2001%2010-01-2018.pdf"
 pagines: 3
 paraules: 1024

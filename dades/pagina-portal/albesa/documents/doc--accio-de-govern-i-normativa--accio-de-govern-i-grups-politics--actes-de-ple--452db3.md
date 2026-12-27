@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2016/f852206c-0cdb-4709-8a7f-471e303e82bb/4.%20ACTA%20DEL%20PLE%20%2027-05-2016.docx"
-data: "2016"
+data: "2016-05-27"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2016/f852206c-0cdb-4709-8a7f-471e303e82bb/4.%20ACTA%20DEL%20PLE%20%2027-05-2016.docx"
 pagines: 1
 paraules: 411

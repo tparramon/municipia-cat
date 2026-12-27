@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2026/338357b1-c0dc-4894-b885-85338b33502a/Acta_Sessio_3_ple_ordinari_27-03-2026.pdf"
-data: "2026"
+data: "2026-03-27"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2026/338357b1-c0dc-4894-b885-85338b33502a/Acta_Sessio_3_ple_ordinari_27-03-2026.pdf"
 pagines: 15
 paraules: 4836

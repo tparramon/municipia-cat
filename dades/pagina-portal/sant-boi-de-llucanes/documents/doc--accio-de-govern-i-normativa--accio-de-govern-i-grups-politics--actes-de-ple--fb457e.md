@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2013/a21c67f7-c63d-4334-88e4-7828c8ad00c1/PLE%20ORDINARI%2031-01-2013.doc"
-data: "2013"
+data: "2013-01-31"
 pdf: "https://media.seu-e.cat/acteca/820160009/2013/a21c67f7-c63d-4334-88e4-7828c8ad00c1/PLE%20ORDINARI%2031-01-2013.doc"
 pagines: 1
 paraules: 3338

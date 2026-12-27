@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43173"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317320002/2026/4a05525c-49a7-4b2e-a188-c9b13c76745d/Acta%20del%20Ple%2030-06-2026.pdf"
-data: "2026"
+data: "2026-06-30"
 pdf: "https://media.seu-e.cat/acteca/4317320002/2026/4a05525c-49a7-4b2e-a188-c9b13c76745d/Acta%20del%20Ple%2030-06-2026.pdf"
 pagines: 23
 paraules: 10944

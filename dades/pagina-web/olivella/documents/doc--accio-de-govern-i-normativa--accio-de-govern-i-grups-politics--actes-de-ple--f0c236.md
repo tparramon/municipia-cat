@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "Relació propostes Ple ordinari 27 febrer 2024"
 url: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_27022024/RelaciopropostesPLE27022024.docx.pdf"
-data: "2024"
+data: "2024-02-27"
 pdf: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_27022024/RelaciopropostesPLE27022024.docx.pdf"
 pagines: 28
 paraules: 11686

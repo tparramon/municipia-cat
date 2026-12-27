@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2022/b310c208-c8d2-4b40-a2a4-766766d182f6/Sessio%201_Ple%20extrarordinari%2024022022.pdf"
-data: "2022"
+data: "2022-02-24"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2022/b310c208-c8d2-4b40-a2a4-766766d182f6/Sessio%201_Ple%20extrarordinari%2024022022.pdf"
 pagines: 23
 paraules: 8235

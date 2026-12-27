@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43110"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311070005/2011/8ee7b53e-a1d4-4491-87a9-a31edc3ac4d2/Acta%20sessi%f3%2014-03-2011.pdf"
-data: "2011"
+data: "2011-03-14"
 pdf: "https://media.seu-e.cat/acteca/4311070005/2011/8ee7b53e-a1d4-4491-87a9-a31edc3ac4d2/Acta%20sessi%f3%2014-03-2011.pdf"
 pagines: 15
 paraules: 6150

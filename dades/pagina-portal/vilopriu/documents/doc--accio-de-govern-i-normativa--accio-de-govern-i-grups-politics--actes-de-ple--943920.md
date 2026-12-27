@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2012/763ce2b4-e8b3-49f0-b7de-23f57b4cd211/Sessi%f3%2013-02-2012.pdf"
-data: "2012"
+data: "2012-02-13"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2012/763ce2b4-e8b3-49f0-b7de-23f57b4cd211/Sessi%f3%2013-02-2012.pdf"
 pagines: 3
 paraules: 929

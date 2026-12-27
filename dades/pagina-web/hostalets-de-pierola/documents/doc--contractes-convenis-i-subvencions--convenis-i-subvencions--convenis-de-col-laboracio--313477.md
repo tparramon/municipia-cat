@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni FGC transport estació de Piera"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONVENI_FGC-FINANCAMENT-TRANSPORT-A-ESTACIO-TREN-PIERA_2024-2027_03112023.pdf"
-data: "2024"
+data: "2023-11-03"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONVENI_FGC-FINANCAMENT-TRANSPORT-A-ESTACIO-TREN-PIERA_2024-2027_03112023.pdf"
 pagines: 7
 paraules: 2867

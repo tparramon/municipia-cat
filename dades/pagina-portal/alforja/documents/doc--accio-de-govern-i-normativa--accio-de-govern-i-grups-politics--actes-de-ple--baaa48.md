@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43009"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300940003/2014/7b8504b8-5122-4429-84f9-e5cbf222f4d7/Acta%209.%20Ple%2017-12-2014.doc"
-data: "2014"
+data: "2014-12-17"
 pdf: "https://media.seu-e.cat/acteca/4300940003/2014/7b8504b8-5122-4429-84f9-e5cbf222f4d7/Acta%209.%20Ple%2017-12-2014.doc"
 pagines: 1
 paraules: 8587

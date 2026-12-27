@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08070"
 titol: "Ple ordinari 9 de setembre de 2021 Ajuntament de Collsuspina"
 url: "https://www.collsuspina.cat/media/repository/secretari/convocatories-ple/ACTA_PLE09092021.pdf"
-data: "2021"
+data: "2021-09-09"
 pdf: "https://www.collsuspina.cat/media/repository/secretari/convocatories-ple/ACTA_PLE09092021.pdf"
 pagines: 16
 paraules: 6823

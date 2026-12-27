@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2018/9ff2db65-bfb9-43b4-9d4c-1199f57b87b5/ACTA%208-6-2018.pdf"
-data: "2018"
+data: "2018-06-08"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2018/9ff2db65-bfb9-43b4-9d4c-1199f57b87b5/ACTA%208-6-2018.pdf"
 pagines: 3
 paraules: 734

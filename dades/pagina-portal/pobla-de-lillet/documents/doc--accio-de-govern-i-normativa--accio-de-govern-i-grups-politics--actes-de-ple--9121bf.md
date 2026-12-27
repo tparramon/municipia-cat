@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2026/bd0a3961-fbad-4b6e-8d03-4351b2cd5b4d/ACTA%20DEL%20PLE%202026-0005%20[Acta%20ple%2008-10-26].pdf"
-data: "2008-10-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/816660009/2026/bd0a3961-fbad-4b6e-8d03-4351b2cd5b4d/ACTA%20DEL%20PLE%202026-0005%20[Acta%20ple%2008-10-26].pdf"
 pagines: 45
 paraules: 18108

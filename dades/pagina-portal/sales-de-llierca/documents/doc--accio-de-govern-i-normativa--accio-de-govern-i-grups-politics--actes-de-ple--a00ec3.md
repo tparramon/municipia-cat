@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2014/2663ebce-d800-4beb-aa56-c56eba38ebb9/Ple%20extraordinari%2027-02-2014.doc"
-data: "2014"
+data: "2014-02-27"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2014/2663ebce-d800-4beb-aa56-c56eba38ebb9/Ple%20extraordinari%2027-02-2014.doc"
 pagines: 1
 paraules: 1308

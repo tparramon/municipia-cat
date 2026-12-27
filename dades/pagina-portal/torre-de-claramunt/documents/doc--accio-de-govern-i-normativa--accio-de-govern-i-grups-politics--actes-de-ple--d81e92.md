@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08286"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828610007/2013/a173e229-1101-4ab2-b1bd-99e00c3b9832/Ple%2021-IX%20%2024-04-2013.doc"
-data: "2013"
+data: "2013-04-24"
 pdf: "https://media.seu-e.cat/acteca/828610007/2013/a173e229-1101-4ab2-b1bd-99e00c3b9832/Ple%2021-IX%20%2024-04-2013.doc"
 pagines: 1
 paraules: 6407

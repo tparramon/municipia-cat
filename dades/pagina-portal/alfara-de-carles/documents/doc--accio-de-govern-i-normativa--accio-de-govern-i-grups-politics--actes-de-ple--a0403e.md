@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2012/89108138-014e-4589-ad68-b5b6603e576c/acta%20ordinaria%2027-12-2012.pdf"
-data: "2012"
+data: "2012-12-27"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2012/89108138-014e-4589-ad68-b5b6603e576c/acta%20ordinaria%2027-12-2012.pdf"
 pagines: 15
 paraules: 5889

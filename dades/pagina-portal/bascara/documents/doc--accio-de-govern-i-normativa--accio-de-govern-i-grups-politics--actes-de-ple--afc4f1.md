@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2013/1eae4502-7cbb-44a9-9ba1-b886e0ce913b/ACTA%20PLE%20EXTRAORD.%2029-04-2013.doc"
-data: "2013"
+data: "2013-04-29"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2013/1eae4502-7cbb-44a9-9ba1-b886e0ce913b/ACTA%20PLE%20EXTRAORD.%2029-04-2013.doc"
 pagines: 1
 paraules: 421

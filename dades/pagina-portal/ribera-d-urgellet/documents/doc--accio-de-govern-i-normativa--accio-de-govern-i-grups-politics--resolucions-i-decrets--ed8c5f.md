@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 31/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+31+CONTRACT+MONITORA+MENJADOR+I+NETEJA+02032023.pdf/b7f0e06f-1d20-45cd-afc6-ca4f150d00ec"
-data: "2023"
+data: "2023-03-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+31+CONTRACT+MONITORA+MENJADOR+I+NETEJA+02032023.pdf/b7f0e06f-1d20-45cd-afc6-ca4f150d00ec"
 pagines: 2
 paraules: 500

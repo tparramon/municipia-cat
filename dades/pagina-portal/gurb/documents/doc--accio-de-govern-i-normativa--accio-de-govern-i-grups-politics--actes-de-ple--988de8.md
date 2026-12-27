@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2025/a5c92f38-72c4-41ef-8ad5-c6821e4825c5/ACTA%20DEL%20PLE%20DE%20MAIG%2012052025.pdf"
-data: "2025"
+data: "2025-05-12"
 pdf: "https://media.seu-e.cat/acteca/810000000/2025/a5c92f38-72c4-41ef-8ad5-c6821e4825c5/ACTA%20DEL%20PLE%20DE%20MAIG%2012052025.pdf"
 pagines: 62
 paraules: 37393

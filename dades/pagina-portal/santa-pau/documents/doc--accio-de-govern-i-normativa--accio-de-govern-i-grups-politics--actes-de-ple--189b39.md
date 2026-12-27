@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2011/f480ec9a-a397-4491-bae7-bdc08a9c4092/Ple11062011.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2011/f480ec9a-a397-4491-bae7-bdc08a9c4092/Ple11062011.pdf"
 pagines: 2
 paraules: 484

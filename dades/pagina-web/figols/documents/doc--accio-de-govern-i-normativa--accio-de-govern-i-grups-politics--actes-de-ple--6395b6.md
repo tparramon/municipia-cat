@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08080"
 titol: "CONVOCATÒRIA PLE EXTRAORDINARI 2 NOVEMBRE 2019"
 url: "https://www.figols.cat/media/repository/municipi/llocs_d_interes/sessio_extraordinaria_ple_02-11-2019.pdf"
-data: "2019"
+data: "2019-11-02"
 pdf: "https://www.figols.cat/media/repository/municipi/llocs_d_interes/sessio_extraordinaria_ple_02-11-2019.pdf"
 pagines: 1
 paraules: 197

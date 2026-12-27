@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2025/3c021459-6f30-49f0-a4d9-165dd40ee7f5/2%2008042025%20Ple%20ordinari.pdf"
-data: "2025"
+data: "2025-04-08"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2025/3c021459-6f30-49f0-a4d9-165dd40ee7f5/2%2008042025%20Ple%20ordinari.pdf"
 pagines: 14
 paraules: 5381

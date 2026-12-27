@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08286"
 titol: "15 / Acta de la sessió extraordiària de Ple 26 d'octubre de 2016"
 url: "https://www.latorredeclaramunt.cat/media/repository/documents_oficials/actes_del_ple_i_la_junta/2016/ple_15-x_26-10-2016.pdf"
-data: "2016"
+data: "2016-10-26"
 pdf: "https://www.latorredeclaramunt.cat/media/repository/documents_oficials/actes_del_ple_i_la_junta/2016/ple_15-x_26-10-2016.pdf"
 pagines: 19
 paraules: 11766

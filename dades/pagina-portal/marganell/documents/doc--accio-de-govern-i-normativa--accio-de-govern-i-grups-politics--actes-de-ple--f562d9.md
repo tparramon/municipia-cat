@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824230008/2019/103f42aa-301f-4362-8bfb-c7217b5e5803/ACTA%2022102019%20SIGNADA.pdf"
-data: "2019"
+data: "2019-10-22"
 pdf: "https://media.seu-e.cat/acteca/824230008/2019/103f42aa-301f-4362-8bfb-c7217b5e5803/ACTA%2022102019%20SIGNADA.pdf"
 pagines: 17
 paraules: 8645

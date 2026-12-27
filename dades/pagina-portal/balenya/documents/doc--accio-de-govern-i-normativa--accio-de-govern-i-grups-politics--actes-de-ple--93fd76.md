@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08017"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801740003/2022/372708c2-1d81-49cf-bae9-6ea9d1edaf0c/PLE%2010%2028112022%20anonim.pdf"
-data: "2022"
+data: "2022-11-28"
 pdf: "https://media.seu-e.cat/acteca/801740003/2022/372708c2-1d81-49cf-bae9-6ea9d1edaf0c/PLE%2010%2028112022%20anonim.pdf"
 pagines: 37
 paraules: 14735

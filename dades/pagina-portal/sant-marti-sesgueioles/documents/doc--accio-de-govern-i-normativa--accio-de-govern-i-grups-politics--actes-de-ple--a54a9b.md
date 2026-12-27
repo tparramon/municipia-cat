@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2024/a2f73a27-3a2f-467f-b09d-9def41cc2921/ACTA_PLE_2024_10_NUMERO%2010%20SESSIO%20ORDINARIA%2002092024_20092024.pdf"
-data: "2024"
+data: "2024-09-02"
 pdf: "https://media.seu-e.cat/acteca/822860009/2024/a2f73a27-3a2f-467f-b09d-9def41cc2921/ACTA_PLE_2024_10_NUMERO%2010%20SESSIO%20ORDINARIA%2002092024_20092024.pdf"
 pagines: 11
 paraules: 4670

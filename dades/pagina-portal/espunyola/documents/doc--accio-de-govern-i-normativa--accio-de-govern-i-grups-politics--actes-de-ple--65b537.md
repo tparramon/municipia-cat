@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2023/d391e4f5-e2a4-4de1-97fd-7290574d3bb9/ACTA_PLE_2023_8_ORDINARI%2024%20DE%20JULIOL_31102023.PDF"
-data: "2023"
+data: "2023-10-31"
 pdf: "https://media.seu-e.cat/acteca/807870005/2023/d391e4f5-e2a4-4de1-97fd-7290574d3bb9/ACTA_PLE_2023_8_ORDINARI%2024%20DE%20JULIOL_31102023.PDF"
 pagines: 28
 paraules: 10882

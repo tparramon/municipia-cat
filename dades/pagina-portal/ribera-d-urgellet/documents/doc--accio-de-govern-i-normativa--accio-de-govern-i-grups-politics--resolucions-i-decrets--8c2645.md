@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 121/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+121+MONICA+SANCHEZ+12092022.pdf/6aef6383-2239-466a-8ebe-eaa5ebb65321"
-data: "2022"
+data: "2022-09-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+121+MONICA+SANCHEZ+12092022.pdf/6aef6383-2239-466a-8ebe-eaa5ebb65321"
 pagines: 2
 paraules: 581

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2014/061297ae-ec22-45da-96ba-e48b4f4f5b84/ACTA%2002%20ORD%2008-04-2014.pdf"
-data: "2014"
+data: "2014-04-08"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2014/061297ae-ec22-45da-96ba-e48b4f4f5b84/ACTA%2002%20ORD%2008-04-2014.pdf"
 pagines: 11
 paraules: 4040

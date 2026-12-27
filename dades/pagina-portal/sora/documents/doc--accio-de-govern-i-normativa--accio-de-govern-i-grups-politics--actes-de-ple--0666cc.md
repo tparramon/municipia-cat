@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827260009/2020/8916e569-36b6-4665-9407-d3ff39ae99de/ACTA_200525-ACTA%20SESSIO%20ORDINARIA_01062020.PDF"
-data: "2020"
+data: "2020-06-01"
 pdf: "https://media.seu-e.cat/acteca/827260009/2020/8916e569-36b6-4665-9407-d3ff39ae99de/ACTA_200525-ACTA%20SESSIO%20ORDINARIA_01062020.PDF"
 pagines: 22
 paraules: 8592

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08005"
 titol: "Ple extraordinari i urgent de 15 d'octubre de 2019"
 url: "https://www.ametlla.cat/media/repository/plens/ordres_dia_plens/2019/ordre_del_dia_ple_ext._i_urgent_15-10-2019.pdf"
-data: "2019"
+data: "2019-10-15"
 pdf: "https://www.ametlla.cat/media/repository/plens/ordres_dia_plens/2019/ordre_del_dia_ple_ext._i_urgent_15-10-2019.pdf"
 pagines: 1
 paraules: 67

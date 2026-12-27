@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2025/c73539f3-8560-417c-9c2c-93833440868b/25_08_Acta_Ple_ordinari_27-06-2025.pdf"
-data: "2025"
+data: "2025-06-27"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2025/c73539f3-8560-417c-9c2c-93833440868b/25_08_Acta_Ple_ordinari_27-06-2025.pdf"
 pagines: 12
 paraules: 4429

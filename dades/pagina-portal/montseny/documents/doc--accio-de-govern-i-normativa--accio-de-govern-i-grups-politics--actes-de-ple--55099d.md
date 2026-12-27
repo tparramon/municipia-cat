@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2022/f68be87a-9d55-4d42-8faf-4184e53ec44c/Acta%20Ple%20Extraordinari%2017032022.pdf"
-data: "2022"
+data: "2022-03-17"
 pdf: "https://media.seu-e.cat/acteca/813790004/2022/f68be87a-9d55-4d42-8faf-4184e53ec44c/Acta%20Ple%20Extraordinari%2017032022.pdf"
 pagines: 22
 paraules: 11514

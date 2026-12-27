@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2022/3a34497f-a377-47cc-b44c-f0a2debccd4f/ACTA%20DE%20PLE%20SESSIO%20ORDINARIA%2031012022.pdf"
-data: "2022"
+data: "2022-01-31"
 pdf: "https://media.seu-e.cat/acteca/827500000/2022/3a34497f-a377-47cc-b44c-f0a2debccd4f/ACTA%20DE%20PLE%20SESSIO%20ORDINARIA%2031012022.pdf"
 pagines: 58
 paraules: 23539

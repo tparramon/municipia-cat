@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[24.09.2014] Acta Ple Extraordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2014/5c48819b-05a7-4d26-9475-eefe1ca3e1d9/10.-%2024-09-2014%20Extraordin%e0ria.pdf"
-data: "2014"
+data: "2014-09-24"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2014/5c48819b-05a7-4d26-9475-eefe1ca3e1d9/10.-%2024-09-2014%20Extraordin%e0ria.pdf"
 pagines: 6
 paraules: 2231

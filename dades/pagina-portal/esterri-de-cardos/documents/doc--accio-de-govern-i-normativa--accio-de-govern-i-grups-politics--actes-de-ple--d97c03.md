@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25087"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2508700000/2026/ed2da8ee-5c33-46c3-9eea-e761ec9b45d6/PLE%20ORDINARI%2018-06-2026.pdf"
-data: "2026"
+data: "2026-06-18"
 pdf: "https://media.seu-e.cat/acteca/2508700000/2026/ed2da8ee-5c33-46c3-9eea-e761ec9b45d6/PLE%20ORDINARI%2018-06-2026.pdf"
 pagines: 41
 paraules: 14666

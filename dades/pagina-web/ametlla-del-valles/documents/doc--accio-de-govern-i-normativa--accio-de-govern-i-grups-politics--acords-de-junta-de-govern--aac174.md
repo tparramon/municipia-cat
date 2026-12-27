@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 31 de març de 2025"
 url: "https://www.ametlla.cat/media/repository/jgl/2025/MARc/ACORDS_APROVATS_A_LA_JUNTA_DE_GOVERN_LOCAL_31-03-2025.pdf"
-data: "2025"
+data: "2025-03-31"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2025/MARc/ACORDS_APROVATS_A_LA_JUNTA_DE_GOVERN_LOCAL_31-03-2025.pdf"
 pagines: 2
 paraules: 504

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704640003/2022/746eeec0-e34a-4ffb-96ae-58db9d1295a1/Acta%20Ple%2018-5-2022.pdf"
-data: "2022"
+data: "2022-05-18"
 pdf: "https://media.seu-e.cat/acteca/1704640003/2022/746eeec0-e34a-4ffb-96ae-58db9d1295a1/Acta%20Ple%2018-5-2022.pdf"
 pagines: 64
 paraules: 19600

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2024/d41febf1-3e83-4649-8a63-6240e29abffa/9-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2024-10-2024.pdf"
-data: "2024"
+data: "2024-10-24"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2024/d41febf1-3e83-4649-8a63-6240e29abffa/9-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2024-10-2024.pdf"
 pagines: 16
 paraules: 7495

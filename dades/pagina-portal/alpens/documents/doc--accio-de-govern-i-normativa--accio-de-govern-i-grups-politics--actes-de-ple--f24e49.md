@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800440003/2023/8813d07b-3dcc-4be2-83a1-c03cb10c4b3e/ACTA%20PLE%2004-2023%2017-06-2023%20Constitucio%202023-2027_firmada.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/800440003/2023/8813d07b-3dcc-4be2-83a1-c03cb10c4b3e/ACTA%20PLE%2004-2023%2017-06-2023%20Constitucio%202023-2027_firmada.pdf"
 pagines: 6
 paraules: 2708

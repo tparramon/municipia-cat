@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 170/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+170+LLIC+OBRES+CAL+ROCAMARTI+19112024.pdf/cf02d10b-d002-4038-9af3-6f2a7c4b761f"
-data: "2024"
+data: "2024-11-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+170+LLIC+OBRES+CAL+ROCAMARTI+19112024.pdf/cf02d10b-d002-4038-9af3-6f2a7c4b761f"
 pagines: 14
 paraules: 4383

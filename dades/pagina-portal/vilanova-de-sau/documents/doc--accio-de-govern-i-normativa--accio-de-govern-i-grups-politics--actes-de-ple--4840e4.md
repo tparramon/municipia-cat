@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2022/d7b94673-cc04-4b6f-a438-ac024429fccb/ACTA%20SIGNADA%2008082022.pdf"
-data: "2022"
+data: "2022-08-08"
 pdf: "https://media.seu-e.cat/acteca/830360009/2022/d7b94673-cc04-4b6f-a438-ac024429fccb/ACTA%20SIGNADA%2008082022.pdf"
 pagines: 17
 paraules: 8781

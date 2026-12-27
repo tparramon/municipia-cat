@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2018/6a006f80-7583-4ff5-a956-a6aea923ebde/1-18%20ACTA%20SESSI%d3%20PLE%20DEL%2016-04-2018.pdf"
-data: "2018"
+data: "2018-04-16"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2018/6a006f80-7583-4ff5-a956-a6aea923ebde/1-18%20ACTA%20SESSI%d3%20PLE%20DEL%2016-04-2018.pdf"
 pagines: 37
 paraules: 15124

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2015/5ea195fd-2cfb-432c-9511-b5f63df763db/ACTA%20CONSTITUCIO%20NOVA%20CORPORACI%d3%2013-6-2015.docx"
-data: "2015"
+data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2015/5ea195fd-2cfb-432c-9511-b5f63df763db/ACTA%20CONSTITUCIO%20NOVA%20CORPORACI%d3%2013-6-2015.docx"
 pagines: 1
 paraules: 3937

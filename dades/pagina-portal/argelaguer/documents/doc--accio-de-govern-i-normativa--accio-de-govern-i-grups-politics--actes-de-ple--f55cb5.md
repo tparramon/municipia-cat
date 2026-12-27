@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2013/e9ddabdc-11b0-4cc6-9c13-de9fb54bb098/Ple%2023-05-2013.doc"
-data: "2013"
+data: "2013-05-23"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2013/e9ddabdc-11b0-4cc6-9c13-de9fb54bb098/Ple%2023-05-2013.doc"
 pagines: 1
 paraules: 5408

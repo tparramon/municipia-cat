@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2021/52d37f8e-a706-4b5e-b7ee-28284052cac3/Acta%20n%BA%203%20-%20Ple%20ordinari%20-%2022-03-2021.pdf"
-data: "2021"
+data: "2021-03-22"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2021/52d37f8e-a706-4b5e-b7ee-28284052cac3/Acta%20n%BA%203%20-%20Ple%20ordinari%20-%2022-03-2021.pdf"
 pagines: 22
 paraules: 11313

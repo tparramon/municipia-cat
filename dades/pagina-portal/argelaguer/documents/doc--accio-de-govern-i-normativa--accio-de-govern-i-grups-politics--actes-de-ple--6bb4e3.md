@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2014/8f7f7f06-13a7-48b2-8ee3-36b91d421f8b/ACTA%20PLE%2004112014.pdf"
-data: "2014"
+data: "2014-11-04"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2014/8f7f7f06-13a7-48b2-8ee3-36b91d421f8b/ACTA%20PLE%2004112014.pdf"
 pagines: 3
 paraules: 881

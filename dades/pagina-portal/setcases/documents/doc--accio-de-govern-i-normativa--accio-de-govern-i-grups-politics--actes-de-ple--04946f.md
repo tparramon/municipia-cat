@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17192"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719250006/2013/7a8dcad8-ec9b-48d0-a55b-b49ba5f32153/Acta%20ple%2028052013.pdf"
-data: "2013"
+data: "2013-05-28"
 pdf: "https://media.seu-e.cat/acteca/1719250006/2013/7a8dcad8-ec9b-48d0-a55b-b49ba5f32153/Acta%20ple%2028052013.pdf"
 pagines: 15
 paraules: 5647

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43059"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305930008/2013/e45ca82a-303d-43fa-88aa-dcde3d2632bb/Ple%206-2013,%2021-06-2013.pdf"
-data: "2013"
+data: "2013-06-21"
 pdf: "https://media.seu-e.cat/acteca/4305930008/2013/e45ca82a-303d-43fa-88aa-dcde3d2632bb/Ple%206-2013,%2021-06-2013.pdf"
 pagines: 8
 paraules: 2591

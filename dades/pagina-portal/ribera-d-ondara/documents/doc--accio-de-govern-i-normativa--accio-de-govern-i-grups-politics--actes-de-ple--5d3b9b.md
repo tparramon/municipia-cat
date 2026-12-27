@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2023/99f8f65c-85db-49f2-99fd-1ed906b4e5c2/ACTA%20PEX%20NUM%204-2023%20DE%2014-06-2023%20EXTRACTE.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2023/99f8f65c-85db-49f2-99fd-1ed906b4e5c2/ACTA%20PEX%20NUM%204-2023%20DE%2014-06-2023%20EXTRACTE.pdf"
 pagines: 2
 paraules: 289

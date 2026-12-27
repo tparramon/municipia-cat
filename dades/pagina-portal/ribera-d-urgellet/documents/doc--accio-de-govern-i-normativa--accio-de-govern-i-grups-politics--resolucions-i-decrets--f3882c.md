@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 94/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+94+LINIES+FONAMENTALS+PRESSUPOST+23072026.pdf/817d792b-ae0a-4158-8c85-88100e8ba563"
-data: "2026"
+data: "2026-07-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+94+LINIES+FONAMENTALS+PRESSUPOST+23072026.pdf/817d792b-ae0a-4158-8c85-88100e8ba563"
 pagines: 6
 paraules: 1243

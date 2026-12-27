@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2022/60c77eb7-3484-4f82-a716-9a254a09b904/01%20-%20Acta%20n%BA%201%20-%20Ple%2027-01-2022.pdf"
-data: "2022"
+data: "2022-01-27"
 pdf: "https://media.seu-e.cat/acteca/804620002/2022/60c77eb7-3484-4f82-a716-9a254a09b904/01%20-%20Acta%20n%BA%201%20-%20Ple%2027-01-2022.pdf"
 pagines: 39
 paraules: 15342

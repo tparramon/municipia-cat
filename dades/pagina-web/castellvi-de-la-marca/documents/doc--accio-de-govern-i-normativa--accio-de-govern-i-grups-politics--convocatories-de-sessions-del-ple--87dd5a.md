@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08065"
 titol: "Convocatòria"
 url: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/actes_del_ple/2025/ple_20032025.pdf"
-data: "2025"
+data: "2025-03-20"
 pdf: "https://www.castellvidelamarca.cat/media/repository/documents_oficials/actes_del_ple/2025/ple_20032025.pdf"
 pagines: 2
 paraules: 535

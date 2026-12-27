@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2025/a4ae9563-d59e-4231-ac61-a7b97fdb9566/ACTA_PLE_18072025.pdf"
-data: "2025"
+data: "2025-07-18"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2025/a4ae9563-d59e-4231-ac61-a7b97fdb9566/ACTA_PLE_18072025.pdf"
 pagines: 53
 paraules: 21824

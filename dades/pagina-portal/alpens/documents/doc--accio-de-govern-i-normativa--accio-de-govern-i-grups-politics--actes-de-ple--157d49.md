@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800440003/2021/c0ff83e8-78f1-47bf-8b30-820c888cb271/ACTA_PLE_03-2021_31032021_signada.pdf"
-data: "2021"
+data: "2021-03-31"
 pdf: "https://media.seu-e.cat/acteca/800440003/2021/c0ff83e8-78f1-47bf-8b30-820c888cb271/ACTA_PLE_03-2021_31032021_signada.pdf"
 pagines: 8
 paraules: 3561

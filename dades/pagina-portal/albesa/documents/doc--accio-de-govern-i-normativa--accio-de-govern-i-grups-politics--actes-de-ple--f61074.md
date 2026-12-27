@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2014/fecd5b7c-753a-4d8c-a6b1-c3391dfe1449/ACTA%2004%20DEL%20PLE%20DE%2031-03-2014.doc"
-data: "2014"
+data: "2014-03-31"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2014/fecd5b7c-753a-4d8c-a6b1-c3391dfe1449/ACTA%2004%20DEL%20PLE%20DE%2031-03-2014.doc"
 pagines: 1
 paraules: 2235

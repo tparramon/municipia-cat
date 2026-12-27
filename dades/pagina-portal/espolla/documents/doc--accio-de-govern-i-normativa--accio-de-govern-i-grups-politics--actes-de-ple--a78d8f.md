@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2023/52dda02a-d6b9-4119-ac28-aa1bec5c249c/ACTA%20PLE%2002_2023%20SESSIO%20EXTRAORDINARI%2028042023.pdf"
-data: "2023"
+data: "2023-04-28"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2023/52dda02a-d6b9-4119-ac28-aa1bec5c249c/ACTA%20PLE%2002_2023%20SESSIO%20EXTRAORDINARI%2028042023.pdf"
 pagines: 23
 paraules: 11581

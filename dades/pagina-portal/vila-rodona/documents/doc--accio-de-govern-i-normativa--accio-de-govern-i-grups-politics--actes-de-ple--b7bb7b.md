@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2015/9640fec2-7ee9-4140-9643-5c5ebfc5a88b/ACTA%2024-08-15.pdf"
-data: "2024-08-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2015/9640fec2-7ee9-4140-9643-5c5ebfc5a88b/ACTA%2024-08-15.pdf"
 pagines: 44
 paraules: 18354

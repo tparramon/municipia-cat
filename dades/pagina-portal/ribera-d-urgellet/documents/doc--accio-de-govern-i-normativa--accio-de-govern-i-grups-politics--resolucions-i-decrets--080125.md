@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 57/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+57+LLIC+OBRES+ANA+VIL%C3%80+24042023.pdf/5a6f3e39-ede2-49b4-b5bc-4ae3869a7a81"
-data: "2023"
+data: "2023-04-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+57+LLIC+OBRES+ANA+VIL%C3%80+24042023.pdf/5a6f3e39-ede2-49b4-b5bc-4ae3869a7a81"
 pagines: 2
 paraules: 579

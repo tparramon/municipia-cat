@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25911"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591180001/2017/97914303-eb6d-4c64-955c-19eb32d4c488/acta28-07-2017%20ordina.doc"
-data: "2017"
+data: "2017-07-28"
 pdf: "https://media.seu-e.cat/acteca/2591180001/2017/97914303-eb6d-4c64-955c-19eb32d4c488/acta28-07-2017%20ordina.doc"
 pagines: 1
 paraules: 2431

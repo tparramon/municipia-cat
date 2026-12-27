@@ -6,7 +6,7 @@ seccio: "participacio/processos-participatius-en-tramit"
 municipi: "08206"
 titol: "Acta sessió 21 febrer 2023"
 url: "https://www.santcugatsesgarrigues.cat/media/repository/Consell_infants/Curs_2022_-_2023/ACTA_SESSIO_21_FEBRER_2023_28022023.pdf"
-data: "2023"
+data: "2023-02-28"
 pdf: "https://www.santcugatsesgarrigues.cat/media/repository/Consell_infants/Curs_2022_-_2023/ACTA_SESSIO_21_FEBRER_2023_28022023.pdf"
 pagines: 6
 paraules: 1671

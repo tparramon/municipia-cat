@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Acta del Ple del dia 2 de febrer de 2026"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/01_2026/ACTA_PLE_1_2026_ORDINARI_02022026.pdf"
-data: "2026"
+data: "2026-02-02"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2026/01_2026/ACTA_PLE_1_2026_ORDINARI_02022026.pdf"
 pagines: 4
 paraules: 1518

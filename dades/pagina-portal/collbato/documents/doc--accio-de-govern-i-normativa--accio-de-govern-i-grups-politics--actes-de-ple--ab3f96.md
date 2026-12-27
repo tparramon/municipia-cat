@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2023/f9631f0d-f789-43e5-83df-9a5da6108510/ACTA%20SESSI%d3%20N%daMERO%208%20DEL%20PLE%20ORDINARI%2027-07-2023.pdf"
-data: "2023"
+data: "2023-07-27"
 pdf: "https://media.seu-e.cat/acteca/806920002/2023/f9631f0d-f789-43e5-83df-9a5da6108510/ACTA%20SESSI%d3%20N%daMERO%208%20DEL%20PLE%20ORDINARI%2027-07-2023.pdf"
 pagines: 22
 paraules: 9086

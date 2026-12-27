@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2022/73ce4aa4-df03-42d2-a4de-66bd7fd58645/ACTA%20PLE%2016112022.pdf"
-data: "2022"
+data: "2022-11-16"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2022/73ce4aa4-df03-42d2-a4de-66bd7fd58645/ACTA%20PLE%2016112022.pdf"
 pagines: 23
 paraules: 9023

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08281"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828190004/2013/7855a5e4-294d-4926-b818-c72892f2505b/4-PLE2013-05-16%20Ordinari.pdf"
-data: "2013"
+data: "2013-05-16"
 pdf: "https://media.seu-e.cat/acteca/828190004/2013/7855a5e4-294d-4926-b818-c72892f2505b/4-PLE2013-05-16%20Ordinari.pdf"
 pagines: 38
 paraules: 18730

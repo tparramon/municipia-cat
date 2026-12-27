@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2017/0ca1cc44-ebfd-48e5-825b-6be82ea6e3b7/ACTA_PLE%20EXTRA%20URG%2010102018.pdf"
-data: "2017"
+data: "2018-10-10"
 pdf: "https://media.seu-e.cat/acteca/823970005/2017/0ca1cc44-ebfd-48e5-825b-6be82ea6e3b7/ACTA_PLE%20EXTRA%20URG%2010102018.pdf"
 pagines: 4
 paraules: 280

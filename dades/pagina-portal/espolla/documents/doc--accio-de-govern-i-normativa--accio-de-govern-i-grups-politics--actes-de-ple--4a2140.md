@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2019/a58edc42-96fd-45a7-9560-3f35c8a96750/ACTA%2006_2019%20PLE%20CARTIPAS%2027062019.pdf"
-data: "2019"
+data: "2019-06-27"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2019/a58edc42-96fd-45a7-9560-3f35c8a96750/ACTA%2006_2019%20PLE%20CARTIPAS%2027062019.pdf"
 pagines: 17
 paraules: 1032

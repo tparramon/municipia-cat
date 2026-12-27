@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08227"
 titol: "Llegir l'ordre del dia."
 url: "https://www.santmartisarroca.cat/media/repository/2023/documents/Ordre_del_dia_Ple_2023-11-06.pdf"
-data: "2023"
+data: "2023-11-06"
 pdf: "https://www.santmartisarroca.cat/media/repository/2023/documents/Ordre_del_dia_Ple_2023-11-06.pdf"
 pagines: 1
 paraules: 292

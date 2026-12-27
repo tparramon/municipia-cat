@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2017/ed614d35-8d17-47f0-8ca0-0ed074165cf1/9-ACTA%20PLE%20EXTRAORDINARI%2026102017.pdf"
-data: "2017"
+data: "2017-10-26"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2017/ed614d35-8d17-47f0-8ca0-0ed074165cf1/9-ACTA%20PLE%20EXTRAORDINARI%2026102017.pdf"
 pagines: 8
 paraules: 2657

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta Ple ordinari 5 d'agost de 2019"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2019/actes/acta_sessio_ordinaria_5_d_agost_de_2019_06082019.pdf"
-data: "2019"
+data: "2019-08-06"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2019/actes/acta_sessio_ordinaria_5_d_agost_de_2019_06082019.pdf"
 pagines: 6
 paraules: 2157

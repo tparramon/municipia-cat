@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2024/7d29c10e-ae01-496d-b337-4748d78fdc2f/2024-7%20Acta%20de%20la%20sessi%f3%20del%20Ple%20del%2030-09-2024.pdf"
-data: "2024"
+data: "2024-09-30"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2024/7d29c10e-ae01-496d-b337-4748d78fdc2f/2024-7%20Acta%20de%20la%20sessi%f3%20del%20Ple%20del%2030-09-2024.pdf"
 pagines: 11
 paraules: 3948

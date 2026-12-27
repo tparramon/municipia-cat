@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "Convocatòria ple 19 desembre 2023"
 url: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_19122023/CONVOCATORIAPLE19122023.pdf"
-data: "2023"
+data: "2023-12-19"
 pdf: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_19122023/CONVOCATORIAPLE19122023.pdf"
 pagines: 2
 paraules: 661

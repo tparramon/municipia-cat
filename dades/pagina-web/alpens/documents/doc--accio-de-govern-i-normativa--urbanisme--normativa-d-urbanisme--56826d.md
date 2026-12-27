@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "08004"
 titol: "CERTIFICAT PLE - Informe 25_2023 Control Intern corporacions locals 2019-2021"
 url: "https://www.alpens.cat/media/repository/documents_oficials/Informes_Sindicatura_Comptes_Catalunya/CERT_PLE_INFORME_25_2023_SINDICATURA_COMPTES_CONTROL_INTERN_CORPORACIONS_LOCALS_2019-_2021_10032024.pdf"
-data: "2019"
+data: "2024-03-10"
 pdf: "https://www.alpens.cat/media/repository/documents_oficials/Informes_Sindicatura_Comptes_Catalunya/CERT_PLE_INFORME_25_2023_SINDICATURA_COMPTES_CONTROL_INTERN_CORPORACIONS_LOCALS_2019-_2021_10032024.pdf"
 pagines: 1
 paraules: 346

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 8 d'agost de 2023"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2023/16_ACTA_JGL_08-08-2023.pdf"
-data: "2023"
+data: "2023-08-08"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2023/16_ACTA_JGL_08-08-2023.pdf"
 pagines: 17
 paraules: 8954

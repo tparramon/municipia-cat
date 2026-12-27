@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824230008/2017/7943dac7-8b64-48cd-9082-9bb33ad43abc/ACTA%20PLE%2030032017.doc"
-data: "2017"
+data: "2017-03-30"
 pdf: "https://media.seu-e.cat/acteca/824230008/2017/7943dac7-8b64-48cd-9082-9bb33ad43abc/ACTA%20PLE%2030032017.doc"
 pagines: 1
 paraules: 6736

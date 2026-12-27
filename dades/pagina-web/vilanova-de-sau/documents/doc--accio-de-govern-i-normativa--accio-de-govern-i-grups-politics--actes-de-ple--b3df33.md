@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "Acta sessió extraordinària Ple 11 de maig de 2022"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2022/ACTA_PLE_2022_3_SESSIO_EXTRAORDINARIA_11_DE_MAIG_DE_2022_11052022.PDF"
-data: "2022"
+data: "2022-05-11"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/actes_del_ple/ple_2022/ACTA_PLE_2022_3_SESSIO_EXTRAORDINARIA_11_DE_MAIG_DE_2022_11052022.PDF"
 pagines: 9
 paraules: 3125

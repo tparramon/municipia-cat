@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1703910007/2018/b96bbaec-d2b7-41c0-9604-ff4a181af777/ACTA%20DEL%20PLE%2030-01-2018.pdf"
-data: "2018"
+data: "2018-01-30"
 pdf: "https://media.seu-e.cat/acteca/1703910007/2018/b96bbaec-d2b7-41c0-9604-ff4a181af777/ACTA%20DEL%20PLE%2030-01-2018.pdf"
 pagines: 54
 paraules: 22956

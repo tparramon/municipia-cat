@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 38/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+38+SOL+OBRES+PUOSC+11042025.pdf/9d5fb8e3-25b6-45c1-98e6-41ac3ec93dd0"
-data: "2025"
+data: "2025-04-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+38+SOL+OBRES+PUOSC+11042025.pdf/9d5fb8e3-25b6-45c1-98e6-41ac3ec93dd0"
 pagines: 2
 paraules: 344

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2018/8da4193f-efed-40c8-87b9-146ad603ba26/06%20ACTA%20PLE%20ORDINARIA%2022102018.pdf"
-data: "2018"
+data: "2018-10-22"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2018/8da4193f-efed-40c8-87b9-146ad603ba26/06%20ACTA%20PLE%20ORDINARIA%2022102018.pdf"
 pagines: 11
 paraules: 5039

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43109"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310930008/2024/182db92c-3354-4eb7-8f99-f6cf3ca79a27/12%20Ple%20extraordinari%2023-10-24.pdf"
-data: "2023-10-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/4310930008/2024/182db92c-3354-4eb7-8f99-f6cf3ca79a27/12%20Ple%20extraordinari%2023-10-24.pdf"
 pagines: 14
 paraules: 4269

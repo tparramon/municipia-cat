@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2011/4e147557-a0ab-42c4-9329-ee4caa4966b2/Esborrany%20Acta%20Ple%20Const.%2001-07-2011%20Sintetitz.%20EACAT.doc"
-data: "2011"
+data: "2011-07-01"
 pdf: "https://media.seu-e.cat/acteca/803120002/2011/4e147557-a0ab-42c4-9329-ee4caa4966b2/Esborrany%20Acta%20Ple%20Const.%2001-07-2011%20Sintetitz.%20EACAT.doc"
 pagines: 1
 paraules: 6576

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2019/33622108-dd5e-4c39-9a83-6932a0409186/PLE%2010-07-2019.pdf"
-data: "2019"
+data: "2019-07-10"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2019/33622108-dd5e-4c39-9a83-6932a0409186/PLE%2010-07-2019.pdf"
 pagines: 26
 paraules: 10703

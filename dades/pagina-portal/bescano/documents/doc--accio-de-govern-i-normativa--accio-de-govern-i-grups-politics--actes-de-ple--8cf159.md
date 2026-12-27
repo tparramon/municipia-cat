@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2015/6e7be52a-d303-40fd-82a4-8b2366d0a93a/ACTA%20Ple%20Meses%20Electorals%2024-11-2015.pdf"
-data: "2015"
+data: "2015-11-24"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2015/6e7be52a-d303-40fd-82a4-8b2366d0a93a/ACTA%20Ple%20Meses%20Electorals%2024-11-2015.pdf"
 pagines: 4
 paraules: 1018

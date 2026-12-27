@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2010/5f197ecb-8a5f-4c5e-9d3d-d9d5e7fdb15e/Ple%2010%202010-10-21,%20octubre.doc"
-data: "2010"
+data: "2010-10-21"
 pdf: "https://media.seu-e.cat/acteca/827850006/2010/5f197ecb-8a5f-4c5e-9d3d-d9d5e7fdb15e/Ple%2010%202010-10-21,%20octubre.doc"
 pagines: 1
 paraules: 7903

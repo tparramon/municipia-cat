@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2019/a75e0367-777f-4401-9e0c-915865f51831/ACTA%20PLE%20EXTRAORDINARI%2021102019.pdf"
-data: "2019"
+data: "2019-10-21"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2019/a75e0367-777f-4401-9e0c-915865f51831/ACTA%20PLE%20EXTRAORDINARI%2021102019.pdf"
 pagines: 4
 paraules: 284

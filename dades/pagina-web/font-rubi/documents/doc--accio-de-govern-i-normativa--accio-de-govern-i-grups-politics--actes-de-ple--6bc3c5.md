@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple extraordinari del 3 de desembre 2013"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2013/ple_2013-12-03_0.pdf"
-data: "2013"
+data: "2013-12-03"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2013/ple_2013-12-03_0.pdf"
 pagines: 4
 paraules: 1291

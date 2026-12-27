@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2023/0df14206-c91c-466b-8432-2731ff501488/ACTA%20DEL%20PLE%20D%27OCTUBRE%2016102023.pdf"
-data: "2023"
+data: "2023-10-16"
 pdf: "https://media.seu-e.cat/acteca/810000000/2023/0df14206-c91c-466b-8432-2731ff501488/ACTA%20DEL%20PLE%20D%27OCTUBRE%2016102023.pdf"
 pagines: 44
 paraules: 16750

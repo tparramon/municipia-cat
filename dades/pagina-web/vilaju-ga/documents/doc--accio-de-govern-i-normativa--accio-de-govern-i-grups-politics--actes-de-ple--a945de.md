@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Acta de la Sessió Extraordinària (3 de desembre de 2020) (PDF)"
 url: "https://docs.hoobaweb.com/2063/acta-ple-extraordinari-3-12-2020-1457632.pdf"
-data: "2020"
+data: "2020-12-03"
 pdf: "https://docs.hoobaweb.com/2063/acta-ple-extraordinari-3-12-2020-1457632.pdf"
 pagines: 5
 paraules: 1127

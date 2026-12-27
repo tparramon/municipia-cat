@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17083"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708340003/2024/83532a13-e114-4613-8182-ab3c39aa1db8/acta%20pleo%2025112024%20signada.pdf"
-data: "2024"
+data: "2024-11-25"
 pdf: "https://media.seu-e.cat/acteca/1708340003/2024/83532a13-e114-4613-8182-ab3c39aa1db8/acta%20pleo%2025112024%20signada.pdf"
 pagines: 47
 paraules: 18736

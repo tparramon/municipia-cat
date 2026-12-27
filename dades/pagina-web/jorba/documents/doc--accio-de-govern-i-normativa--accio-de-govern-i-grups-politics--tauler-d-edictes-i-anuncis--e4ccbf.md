@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Acta del resultat del procés de selecció mitjançant concurs-oposició lliure d'una plaça d'auxiliar administratiu/iva mitjançant nomenament d'un funcionari/ària interí/na per substitució transitòria del seu titular i constitució d'una borsa de treball per cobrir futures substitucions i vacants."
 url: "https://www.jorba.cat/media/repository/anuncis/2024/ACTA_TRIBUNAL_PROVES_SELEC_AUXIL_ADMIN_SUBSTIT_06032024.pdf"
-data: "2024"
+data: "2024-03-06"
 pdf: "https://www.jorba.cat/media/repository/anuncis/2024/ACTA_TRIBUNAL_PROVES_SELEC_AUXIL_ADMIN_SUBSTIT_06032024.pdf"
 pagines: 3
 paraules: 1263

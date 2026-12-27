@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314950006/2023/b05a20c4-11a1-48ba-8ba1-4b3aa3fac1b7/Acta%20del%20Ple%20extraordinari%208-11-2023.pdf"
-data: "2023"
+data: "2023-11-08"
 pdf: "https://media.seu-e.cat/acteca/4314950006/2023/b05a20c4-11a1-48ba-8ba1-4b3aa3fac1b7/Acta%20del%20Ple%20extraordinari%208-11-2023.pdf"
 pagines: 7
 paraules: 2969

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2019/7c161bdd-018c-4096-953b-7997f41c79b7/2.-%20Acta%20Ple%20extraordinari%2012-06-19.pdf"
-data: "2012-06-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2019/7c161bdd-018c-4096-953b-7997f41c79b7/2.-%20Acta%20Ple%20extraordinari%2012-06-19.pdf"
 pagines: 2
 paraules: 361

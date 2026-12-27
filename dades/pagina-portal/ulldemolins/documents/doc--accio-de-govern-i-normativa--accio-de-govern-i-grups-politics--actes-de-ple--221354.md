@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2020/09edd35d-13f9-4dd8-9db6-458e2ff59413/2-Ple%20ordinari%2011-06-2020.pdf"
-data: "2020"
+data: "2020-06-11"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2020/09edd35d-13f9-4dd8-9db6-458e2ff59413/2-Ple%20ordinari%2011-06-2020.pdf"
 pagines: 9
 paraules: 4144

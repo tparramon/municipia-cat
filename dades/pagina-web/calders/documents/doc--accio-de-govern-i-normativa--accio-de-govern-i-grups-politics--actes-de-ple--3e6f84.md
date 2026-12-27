@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta de la Comissió de Govern del dia 9 de juny de 2020"
 url: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2020/5-acta-cg-09-06-2020.pdf"
-data: "2020"
+data: "2020-06-09"
 pdf: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2020/5-acta-cg-09-06-2020.pdf"
 pagines: 11
 paraules: 3174

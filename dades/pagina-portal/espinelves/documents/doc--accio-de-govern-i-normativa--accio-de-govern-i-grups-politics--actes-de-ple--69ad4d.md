@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2011/33d4c8dd-6c0c-4fdf-8b16-582ee2331947/Acta%20Ple_08062011.pdf"
-data: "2011"
+data: "2011-06-08"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2011/33d4c8dd-6c0c-4fdf-8b16-582ee2331947/Acta%20Ple_08062011.pdf"
 pagines: 4
 paraules: 1301

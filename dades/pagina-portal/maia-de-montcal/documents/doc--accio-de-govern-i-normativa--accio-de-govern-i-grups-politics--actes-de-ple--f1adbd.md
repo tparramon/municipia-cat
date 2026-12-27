@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2012/52525197-7b17-4ec0-89b7-a4d50e621c0d/ACTA%20PLE%20EXTRA%2022-02-12.pdf"
-data: "2022-02-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2012/52525197-7b17-4ec0-89b7-a4d50e621c0d/ACTA%20PLE%20EXTRA%2022-02-12.pdf"
 pagines: 7
 paraules: 2121

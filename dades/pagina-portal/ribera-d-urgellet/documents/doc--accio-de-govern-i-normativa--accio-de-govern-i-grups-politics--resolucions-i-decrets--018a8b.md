@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 10/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+10+LLIC+OBRES+JOSE+M+ALASTUEY+07022022.pdf/3e1a0c88-4666-4e87-b0a4-0f607d711707"
-data: "2022"
+data: "2022-02-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+10+LLIC+OBRES+JOSE+M+ALASTUEY+07022022.pdf/3e1a0c88-4666-4e87-b0a4-0f607d711707"
 pagines: 2
 paraules: 556

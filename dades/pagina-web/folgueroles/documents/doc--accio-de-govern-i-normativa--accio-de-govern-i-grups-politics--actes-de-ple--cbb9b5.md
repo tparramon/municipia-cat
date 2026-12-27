@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta ple ordinari del 25 de febrer de 2025"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2025/ACTA_PLE_25022025_SIGNADA.pdf"
-data: "2025"
+data: "2025-02-25"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2025/ACTA_PLE_25022025_SIGNADA.pdf"
 pagines: 70
 paraules: 37447

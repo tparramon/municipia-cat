@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43112"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311290004/2022/430d82e9-907f-4d0e-a562-4febc5b80079/Sessio%2011_Ple%20extraordinari%20i%20urgent%2018102022.pdf"
-data: "2022"
+data: "2022-10-18"
 pdf: "https://media.seu-e.cat/acteca/4311290004/2022/430d82e9-907f-4d0e-a562-4febc5b80079/Sessio%2011_Ple%20extraordinari%20i%20urgent%2018102022.pdf"
 pagines: 5
 paraules: 1156

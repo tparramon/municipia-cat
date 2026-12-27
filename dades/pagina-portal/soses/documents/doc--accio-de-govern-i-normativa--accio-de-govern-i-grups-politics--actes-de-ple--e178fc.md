@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25210"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521080001/2012/b4cdd4a2-258c-478a-a6fd-2274b1b45e52/05-%20Ple%2027-04-2012%20%20Ordinari.pdf"
-data: "2012"
+data: "2012-04-27"
 pdf: "https://media.seu-e.cat/acteca/2521080001/2012/b4cdd4a2-258c-478a-a6fd-2274b1b45e52/05-%20Ple%2027-04-2012%20%20Ordinari.pdf"
 pagines: 34
 paraules: 9977

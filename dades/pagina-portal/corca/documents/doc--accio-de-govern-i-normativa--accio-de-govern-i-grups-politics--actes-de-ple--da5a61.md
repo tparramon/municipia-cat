@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705770005/2025/b0fe823b-8864-4f5c-aa73-8a2687c5f658/ACTA%20PLE%20EXTRAORDINARI%20-%20PLE2025000006%20-%2010112025.pdf"
-data: "2025"
+data: "2025-11-10"
 pdf: "https://media.seu-e.cat/acteca/1705770005/2025/b0fe823b-8864-4f5c-aa73-8a2687c5f658/ACTA%20PLE%20EXTRAORDINARI%20-%20PLE2025000006%20-%2010112025.pdf"
 pagines: 17
 paraules: 6668

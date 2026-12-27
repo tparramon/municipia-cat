@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507880001/2022/f6b24e41-c3b9-4c8e-80d5-f19af9e0f412/ACTA%20PLE%20ORDINARI%2005042022%20SS.pdf"
-data: "2022"
+data: "2022-04-05"
 pdf: "https://media.seu-e.cat/acteca/2507880001/2022/f6b24e41-c3b9-4c8e-80d5-f19af9e0f412/ACTA%20PLE%20ORDINARI%2005042022%20SS.pdf"
 pagines: 35
 paraules: 17024

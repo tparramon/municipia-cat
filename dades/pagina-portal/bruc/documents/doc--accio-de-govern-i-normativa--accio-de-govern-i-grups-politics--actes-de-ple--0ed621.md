@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2020/b9580c61-ded1-43ea-b0e5-35172039318b/ACTA%20PLE%20%2019022020_signat%20OK.pdf"
-data: "2020"
+data: "2020-02-19"
 pdf: "https://media.seu-e.cat/acteca/802530008/2020/b9580c61-ded1-43ea-b0e5-35172039318b/ACTA%20PLE%20%2019022020_signat%20OK.pdf"
 pagines: 19
 paraules: 7253

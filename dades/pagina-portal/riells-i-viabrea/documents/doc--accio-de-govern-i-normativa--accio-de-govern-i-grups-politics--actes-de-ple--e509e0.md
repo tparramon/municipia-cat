@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2017/b912a40c-52cb-4dac-8f01-294e98f585ab/Acta%20Ple%2022-05-2017.pdf"
-data: "2017"
+data: "2017-05-22"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2017/b912a40c-52cb-4dac-8f01-294e98f585ab/Acta%20Ple%2022-05-2017.pdf"
 pagines: 30
 paraules: 16463

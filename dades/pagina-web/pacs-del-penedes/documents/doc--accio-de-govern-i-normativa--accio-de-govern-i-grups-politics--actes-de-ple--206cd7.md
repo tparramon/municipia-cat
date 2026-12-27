@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 12 de juny de 2019 - Extraordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/07.AC-12-06-2019.SE.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2019/07.AC-12-06-2019.SE.pdf"
 pagines: 2
 paraules: 383

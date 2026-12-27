@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2021/805b0c9b-4e76-45e7-a75a-8f32f80c4752/ACTA_PLE2021000010_SO_11112021.pdf"
-data: "2021"
+data: "2021-11-11"
 pdf: "https://media.seu-e.cat/acteca/825890004/2021/805b0c9b-4e76-45e7-a75a-8f32f80c4752/ACTA_PLE2021000010_SO_11112021.pdf"
 pagines: 18
 paraules: 5905

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2019/870814ab-42c6-4e93-ab66-170108b8bb1e/ACTA%20JGL%2001102019.pdf"
-data: "2019"
+data: "2019-10-01"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2019/870814ab-42c6-4e93-ab66-170108b8bb1e/ACTA%20JGL%2001102019.pdf"
 pagines: 7
 paraules: 466

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705240003/2025/ccfa13af-43ff-4958-95f0-50004d8320f3/ACTA%2029092025.pdf"
-data: "2025"
+data: "2025-09-29"
 pdf: "https://media.seu-e.cat/acteca/1705240003/2025/ccfa13af-43ff-4958-95f0-50004d8320f3/ACTA%2029092025.pdf"
 pagines: 19
 paraules: 7500

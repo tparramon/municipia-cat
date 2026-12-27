@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "Acta Ple Ordinari de 20 de gener de 2026"
 url: "https://www.sentiu.cat/ajuntament/actes-de-plens/1-acta-ple-ordinari-20012026.pdf/view"
-data: "2026"
+data: "2026-01-20"
 pdf: "https://www.sentiu.cat/ajuntament/actes-de-plens/1-acta-ple-ordinari-20012026.pdf/view"
 pagines: 7
 paraules: 872

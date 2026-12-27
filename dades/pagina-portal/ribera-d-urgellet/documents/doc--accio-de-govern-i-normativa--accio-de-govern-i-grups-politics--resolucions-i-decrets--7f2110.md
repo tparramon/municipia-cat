@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 75/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+75+LLIC+OBRES+GRANJA+CASTELLAR+14062021.pdf/5ba9a5d9-63f9-4a87-ad78-760705615642"
-data: "2021"
+data: "2021-06-14"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+75+LLIC+OBRES+GRANJA+CASTELLAR+14062021.pdf/5ba9a5d9-63f9-4a87-ad78-760705615642"
 pagines: 2
 paraules: 638

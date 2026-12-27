@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2026/f895d58e-0215-43d7-9a0c-850e4c50a2fc/Acta_Sessio_14_ple_ordinari_30-10-2026.pdf"
-data: "2026"
+data: "2026-10-30"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2026/f895d58e-0215-43d7-9a0c-850e4c50a2fc/Acta_Sessio_14_ple_ordinari_30-10-2026.pdf"
 pagines: 10
 paraules: 4438

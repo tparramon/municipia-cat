@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2017/79aed2f6-819b-4564-8482-a2de3b39e6f6/PLE%20ordinari%2029-09-2017.pdf"
-data: "2017"
+data: "2017-09-29"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2017/79aed2f6-819b-4564-8482-a2de3b39e6f6/PLE%20ordinari%2029-09-2017.pdf"
 pagines: 9
 paraules: 4310

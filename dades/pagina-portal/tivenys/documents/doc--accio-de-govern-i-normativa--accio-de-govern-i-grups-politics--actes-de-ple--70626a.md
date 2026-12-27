@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314950006/2025/93aee4f7-afee-4759-ad93-fcac952b7293/Acta%2017-09-2025_signada.pdf"
-data: "2025"
+data: "2025-09-17"
 pdf: "https://media.seu-e.cat/acteca/4314950006/2025/93aee4f7-afee-4759-ad93-fcac952b7293/Acta%2017-09-2025_signada.pdf"
 pagines: 197
 paraules: 50899

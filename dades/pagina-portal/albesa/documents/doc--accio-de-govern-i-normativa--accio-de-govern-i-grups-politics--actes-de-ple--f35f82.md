@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2020/7c198e4a-9ae5-429d-80f8-c555c4da53b3/08%20ACTA%20LPLE%2030-11-2020%20EXTRAORDINARIA.pdf"
-data: "2020"
+data: "2020-11-30"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2020/7c198e4a-9ae5-429d-80f8-c555c4da53b3/08%20ACTA%20LPLE%2030-11-2020%20EXTRAORDINARIA.pdf"
 pagines: 13
 paraules: 6104

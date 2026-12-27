@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple ordinari 22 de desembre 2025"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2025/ACTA_PLE_22-12-2025.pdf"
-data: "2025"
+data: "2025-12-22"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2025/ACTA_PLE_22-12-2025.pdf"
 pagines: 37
 paraules: 19705

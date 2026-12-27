@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 72/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+72+LLIC+OBRES+MARCEL+RODRIGUEZ+26042024.pdf/0e892a3c-5761-40e7-af7c-768bb46a839b"
-data: "2024"
+data: "2024-04-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+72+LLIC+OBRES+MARCEL+RODRIGUEZ+26042024.pdf/0e892a3c-5761-40e7-af7c-768bb46a839b"
 pagines: 5
 paraules: 1244

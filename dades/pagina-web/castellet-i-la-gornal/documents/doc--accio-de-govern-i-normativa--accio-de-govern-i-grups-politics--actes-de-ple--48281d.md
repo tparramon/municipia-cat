@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08058"
 titol: "Ple de data 4 de juny de 2025 - Ple Ordinari (3)"
 url: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2025/ANUNCI_PLE_04-06-2025.pdf"
-data: "2025"
+data: "2025-06-04"
 pdf: "https://www.castelletilagornal.cat/media/repository/ajuntament/plens/2025/ANUNCI_PLE_04-06-2025.pdf"
 pagines: 2
 paraules: 463

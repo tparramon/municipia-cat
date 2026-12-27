@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802880001/2022/6c526b7c-7448-466b-a842-2f8a83da0862/ACTA_PLE__EXTRAORDINARI%2019.09.2022_09122022.pdf"
-data: "2022"
+data: "2022-12-09"
 pdf: "https://media.seu-e.cat/acteca/802880001/2022/6c526b7c-7448-466b-a842-2f8a83da0862/ACTA_PLE__EXTRAORDINARI%2019.09.2022_09122022.pdf"
 pagines: 6
 paraules: 1656

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria ple de 27 de gener de 2021"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2021/PLE_02_2021/Convocatoria_27012021.pdf"
-data: "2021"
+data: "2021-01-27"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2021/PLE_02_2021/Convocatoria_27012021.pdf"
 pagines: 1
 paraules: 338

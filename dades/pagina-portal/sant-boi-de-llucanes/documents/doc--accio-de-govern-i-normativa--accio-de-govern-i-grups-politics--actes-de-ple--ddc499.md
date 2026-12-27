@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2023/be005dc9-a6d1-4f61-8db8-02bf5735692c/ACTA_PLE_2023_5_CONSTITUCIO_17062023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/820160009/2023/be005dc9-a6d1-4f61-8db8-02bf5735692c/ACTA_PLE_2023_5_CONSTITUCIO_17062023.pdf"
 pagines: 5
 paraules: 2226

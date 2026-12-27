@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722880001/2016/0d119985-e097-460e-ab72-1ea3a100d4b1/1-Acta%20del%20Ple%20Extraordinari%2004-02-2016.pdf"
-data: "2016"
+data: "2016-02-04"
 pdf: "https://media.seu-e.cat/acteca/1722880001/2016/0d119985-e097-460e-ab72-1ea3a100d4b1/1-Acta%20del%20Ple%20Extraordinari%2004-02-2016.pdf"
 pagines: 5
 paraules: 1286

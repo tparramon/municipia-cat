@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2018/b873fdc3-24e1-46dc-a65e-76c491fa8d17/20180727_ACTA%20ORDINARIA%205-6-2018.pdf"
-data: "2018"
+data: "2018-06-05"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2018/b873fdc3-24e1-46dc-a65e-76c491fa8d17/20180727_ACTA%20ORDINARIA%205-6-2018.pdf"
 pagines: 38
 paraules: 14320

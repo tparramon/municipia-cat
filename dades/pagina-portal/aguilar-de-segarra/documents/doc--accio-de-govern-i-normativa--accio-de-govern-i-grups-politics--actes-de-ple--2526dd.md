@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2023/0cb32427-7507-4add-9f7e-1b0b3b3079cf/ACTA_PLE_2023_15_EXTRAORDINARI%20I%20URGENT%20DEL%20DIA%2021%20DE%20DESEMBRE%20DE%202023_21122023.PDF"
-data: "2023"
+data: "2023-12-21"
 pdf: "https://media.seu-e.cat/acteca/800230008/2023/0cb32427-7507-4add-9f7e-1b0b3b3079cf/ACTA_PLE_2023_15_EXTRAORDINARI%20I%20URGENT%20DEL%20DIA%2021%20DE%20DESEMBRE%20DE%202023_21122023.PDF"
 pagines: 4
 paraules: 1081

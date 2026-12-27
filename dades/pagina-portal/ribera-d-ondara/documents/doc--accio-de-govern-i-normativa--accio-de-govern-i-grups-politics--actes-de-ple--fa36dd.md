@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2021/3d25630c-5533-4fed-a7c7-b55f3ee6cdee/ACTA%20PO%20NUM.%205-2021%20DE%2017-09-2021%20EXTRACTE.pdf"
-data: "2021"
+data: "2021-09-17"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2021/3d25630c-5533-4fed-a7c7-b55f3ee6cdee/ACTA%20PO%20NUM.%205-2021%20DE%2017-09-2021%20EXTRACTE.pdf"
 pagines: 5
 paraules: 1438

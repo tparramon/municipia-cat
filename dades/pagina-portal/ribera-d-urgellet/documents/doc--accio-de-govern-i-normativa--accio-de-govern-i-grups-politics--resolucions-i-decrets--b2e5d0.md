@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 22/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+22+CONNEXIONS+RAQUEL+GIMENEZ+04022021.pdf/bc79fc1a-cf98-411e-8dcf-450134b05479"
-data: "2021"
+data: "2021-02-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+22+CONNEXIONS+RAQUEL+GIMENEZ+04022021.pdf/bc79fc1a-cf98-411e-8dcf-450134b05479"
 pagines: 1
 paraules: 277

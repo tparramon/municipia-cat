@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2021/1b203ef4-3952-4bd8-b108-c9cd68a99b63/PLE%20SESSIO%20EXTRAORDIN%c0RIA%2025032021.pdf"
-data: "2021"
+data: "2021-03-25"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2021/1b203ef4-3952-4bd8-b108-c9cd68a99b63/PLE%20SESSIO%20EXTRAORDIN%c0RIA%2025032021.pdf"
 pagines: 4
 paraules: 695

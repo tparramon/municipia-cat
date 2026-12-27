@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08100"
 titol: "Conveni signat"
 url: "https://www.gurb.cat/media/repository/documents_oficials/CONVENIS/2026/CONVENI_GESTIO_SAIAR_CONSELL_COMARCAL_OSONA_13052026.pdf"
-data: "2026"
+data: "2026-05-13"
 pdf: "https://www.gurb.cat/media/repository/documents_oficials/CONVENIS/2026/CONVENI_GESTIO_SAIAR_CONSELL_COMARCAL_OSONA_13052026.pdf"
 pagines: 8
 paraules: 4381

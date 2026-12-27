@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2017/da8a5478-8d8a-4783-a225-68a5f4c30bc2/Acta%20ple%20ord%20n%BA3%20%2025-5-2017.docx"
-data: "2017"
+data: "2017-05-25"
 pdf: "https://media.seu-e.cat/acteca/804250006/2017/da8a5478-8d8a-4783-a225-68a5f4c30bc2/Acta%20ple%20ord%20n%BA3%20%2025-5-2017.docx"
 pagines: 1
 paraules: 5108

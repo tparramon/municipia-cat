@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08278"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827850006/2018/b5723897-1fbd-44d3-8ee1-d3fc6b1a41ca/Ple%2007%202018-07-12.pdf"
-data: "2018"
+data: "2018-07-12"
 pdf: "https://media.seu-e.cat/acteca/827850006/2018/b5723897-1fbd-44d3-8ee1-d3fc6b1a41ca/Ple%2007%202018-07-12.pdf"
 pagines: 11
 paraules: 4436

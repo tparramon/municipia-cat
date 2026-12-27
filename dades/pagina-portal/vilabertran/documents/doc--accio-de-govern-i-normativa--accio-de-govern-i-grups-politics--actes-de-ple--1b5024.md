@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2022/8928e97f-02ce-4392-9fbe-3f7867fcd107/11_04102022.pdf"
-data: "2022"
+data: "2022-10-04"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2022/8928e97f-02ce-4392-9fbe-3f7867fcd107/11_04102022.pdf"
 pagines: 7
 paraules: 2823

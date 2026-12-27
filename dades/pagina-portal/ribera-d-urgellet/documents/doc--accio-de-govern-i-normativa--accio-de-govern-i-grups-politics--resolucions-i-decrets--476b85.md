@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 135/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+135+PODER+PLETS+17122025.pdf/ef496227-6c39-4386-bc67-d7044287377b"
-data: "2025"
+data: "2025-12-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+135+PODER+PLETS+17122025.pdf/ef496227-6c39-4386-bc67-d7044287377b"
 pagines: 2
 paraules: 267

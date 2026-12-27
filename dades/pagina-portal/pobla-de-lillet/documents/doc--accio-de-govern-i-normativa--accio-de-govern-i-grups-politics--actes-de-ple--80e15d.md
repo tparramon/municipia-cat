@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2024/21babfe8-374c-4545-bf9c-d368ed3b078f/ACTA%20DEL%20PLE%202024-0010%20[Acta%20ple%2019-09-2024].pdf"
-data: "2024"
+data: "2024-09-19"
 pdf: "https://media.seu-e.cat/acteca/816660009/2024/21babfe8-374c-4545-bf9c-d368ed3b078f/ACTA%20DEL%20PLE%202024-0010%20[Acta%20ple%2019-09-2024].pdf"
 pagines: 69
 paraules: 24073

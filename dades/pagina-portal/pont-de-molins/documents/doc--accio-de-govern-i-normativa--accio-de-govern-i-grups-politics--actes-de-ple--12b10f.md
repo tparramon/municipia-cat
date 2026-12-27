@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2023/8020331d-975e-4128-a835-a0ac029f9e68/ACTA%20PEXT%2017022023.pdf"
-data: "2023"
+data: "2023-02-17"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2023/8020331d-975e-4128-a835-a0ac029f9e68/ACTA%20PEXT%2017022023.pdf"
 pagines: 5
 paraules: 1741

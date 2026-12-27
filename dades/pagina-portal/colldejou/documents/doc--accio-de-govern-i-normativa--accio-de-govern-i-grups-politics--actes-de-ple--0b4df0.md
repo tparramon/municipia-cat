@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2013/b7336498-71af-46db-9261-bbb5336fa68a/Acta%2026-04-2013.pdf"
-data: "2013"
+data: "2013-04-26"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2013/b7336498-71af-46db-9261-bbb5336fa68a/Acta%2026-04-2013.pdf"
 pagines: 7
 paraules: 3505

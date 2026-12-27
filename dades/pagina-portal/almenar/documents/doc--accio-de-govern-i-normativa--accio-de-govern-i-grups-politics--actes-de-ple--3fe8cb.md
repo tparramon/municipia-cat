@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502150006/2021/cb00b8a3-de95-4910-afd7-5aae9858ec43/PLE%2029-03-2021.pdf"
-data: "2021"
+data: "2021-03-29"
 pdf: "https://media.seu-e.cat/acteca/2502150006/2021/cb00b8a3-de95-4910-afd7-5aae9858ec43/PLE%2029-03-2021.pdf"
 pagines: 11
 paraules: 3660

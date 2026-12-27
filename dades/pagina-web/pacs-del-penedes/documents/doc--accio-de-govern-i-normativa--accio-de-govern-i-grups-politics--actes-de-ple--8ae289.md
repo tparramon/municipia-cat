@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 15 d'abril de 2026 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2026/ACTA/04._AC.15-04-2026.SO.pdf"
-data: "2026"
+data: "2026-04-15"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2026/ACTA/04._AC.15-04-2026.SO.pdf"
 pagines: 33
 paraules: 16025

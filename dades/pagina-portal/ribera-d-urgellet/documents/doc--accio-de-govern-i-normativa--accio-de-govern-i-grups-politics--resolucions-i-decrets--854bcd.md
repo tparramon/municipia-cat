@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 149/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+149+LLENYA+COMUNAL+GERARD+SANTASUSAGNA+05112026.pdf/ad036f5d-63f9-4352-8047-933fdaaaf416"
-data: "2026"
+data: "2026-11-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+149+LLENYA+COMUNAL+GERARD+SANTASUSAGNA+05112026.pdf/ad036f5d-63f9-4352-8047-933fdaaaf416"
 pagines: 3
 paraules: 438

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710190004/2023/59dc7f28-67c4-4ba4-a3f9-a18063e9cb18/ACTA%20PLE%20EXTRA%2027062023.pdf"
-data: "2023"
+data: "2023-06-27"
 pdf: "https://media.seu-e.cat/acteca/1710190004/2023/59dc7f28-67c4-4ba4-a3f9-a18063e9cb18/ACTA%20PLE%20EXTRA%2027062023.pdf"
 pagines: 3
 paraules: 917

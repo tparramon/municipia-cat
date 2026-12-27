@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17118"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711810007/2020/7ba247c4-23c2-4f1d-a468-da544a3d83e5/Acta_Ple_04_21-04-2020_S.pdf"
-data: "2020"
+data: "2020-04-21"
 pdf: "https://media.seu-e.cat/acteca/1711810007/2020/7ba247c4-23c2-4f1d-a468-da544a3d83e5/Acta_Ple_04_21-04-2020_S.pdf"
 pagines: 19
 paraules: 6453

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 93/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+93+ADJUDICACIO+ZONA+CAP+DEL+POBLE+30052024.pdf/62eb628b-134c-425d-9827-08e9f67f5097"
-data: "2024"
+data: "2024-05-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+93+ADJUDICACIO+ZONA+CAP+DEL+POBLE+30052024.pdf/62eb628b-134c-425d-9827-08e9f67f5097"
 pagines: 2
 paraules: 518

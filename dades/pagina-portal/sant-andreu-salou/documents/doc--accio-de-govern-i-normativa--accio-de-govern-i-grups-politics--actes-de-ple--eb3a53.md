@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2021/6e90c513-de5e-4b09-8892-b9237b6cc2f2/acta%20ple%20extraordinari%20setembre%2016092021%20sas.pdf"
-data: "2021"
+data: "2021-09-16"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2021/6e90c513-de5e-4b09-8892-b9237b6cc2f2/acta%20ple%20extraordinari%20setembre%2016092021%20sas.pdf"
 pagines: 10
 paraules: 5206

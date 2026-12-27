@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple de 20 de gener de 2026 - Ordinari"
 url: "https://www.elpont.cat/media/repository/plens/2026/01_GENER/01-26_Convocatoria_ple_20-01-2026.pdf"
-data: "2026"
+data: "2026-01-20"
 pdf: "https://www.elpont.cat/media/repository/plens/2026/01_GENER/01-26_Convocatoria_ple_20-01-2026.pdf"
 pagines: 2
 paraules: 419

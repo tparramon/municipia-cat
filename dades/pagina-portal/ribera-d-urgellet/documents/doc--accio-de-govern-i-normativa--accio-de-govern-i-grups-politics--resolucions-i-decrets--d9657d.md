@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 113/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+113+1A+OCUPACIO+ROCAMART%C3%8D+06112025.pdf/f8c3c42d-4e0c-453e-bd1c-545120bfcd2f"
-data: "2025"
+data: "2025-11-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+113+1A+OCUPACIO+ROCAMART%C3%8D+06112025.pdf/f8c3c42d-4e0c-453e-bd1c-545120bfcd2f"
 pagines: 4
 paraules: 872

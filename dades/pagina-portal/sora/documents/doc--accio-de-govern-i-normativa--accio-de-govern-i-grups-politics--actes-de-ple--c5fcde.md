@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827260009/2020/bbb0602e-1d0d-4058-b0cd-4389def6ff0f/ACTA_200127-ACTA%20SESSIO%20ORDINARIA_21032020.PDF"
-data: "2020"
+data: "2020-03-21"
 pdf: "https://media.seu-e.cat/acteca/827260009/2020/bbb0602e-1d0d-4058-b0cd-4389def6ff0f/ACTA_200127-ACTA%20SESSIO%20ORDINARIA_21032020.PDF"
 pagines: 22
 paraules: 7302

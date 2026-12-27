@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08086"
 titol: "Enllaç"
 url: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/41._Sentencia_209_2025_-_01-08-2025.pdf"
-data: "2025"
+data: "2025-08-01"
 pdf: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/41._Sentencia_209_2025_-_01-08-2025.pdf"
 pagines: 6
 paraules: 2835

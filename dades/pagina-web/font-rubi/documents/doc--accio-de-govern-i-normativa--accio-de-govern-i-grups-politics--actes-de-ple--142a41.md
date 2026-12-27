@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple extraordinari del 19 de desembre de 2017"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2017/ple__2017-12-19_0.pdf"
-data: "2017"
+data: "2017-12-19"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2017/ple__2017-12-19_0.pdf"
 pagines: 9
 paraules: 3060

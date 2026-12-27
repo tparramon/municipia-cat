@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2026/2b93dc5b-8be3-4f9d-9619-3c89a536b2c0/ACTA%20PLE%20SESSIO%20ORD%2012032026.pdf"
-data: "2026"
+data: "2026-03-12"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2026/2b93dc5b-8be3-4f9d-9619-3c89a536b2c0/ACTA%20PLE%20SESSIO%20ORD%2012032026.pdf"
 pagines: 34
 paraules: 13107

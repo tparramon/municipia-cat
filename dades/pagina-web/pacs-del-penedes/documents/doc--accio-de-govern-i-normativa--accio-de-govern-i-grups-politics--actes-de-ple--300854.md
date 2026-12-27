@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 17 d'abril de 2024 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2024/ACTA/05._AC.17-04-2024.SO.pdf"
-data: "2024"
+data: "2024-04-17"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2024/ACTA/05._AC.17-04-2024.SO.pdf"
 pagines: 81
 paraules: 39052

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Extraordinari del 5 de maig del 2022"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_EXTRAORDINARI__05-05-2022_.pdf"
-data: "2022"
+data: "2022-05-05"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/ACTA_PLE_EXTRAORDINARI__05-05-2022_.pdf"
 pagines: 21
 paraules: 8694

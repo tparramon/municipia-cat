@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/830360009/2018/5b7426d5-ad90-4255-ab65-d680e3c8206a/ACTA_PLE%20004%202018%20ORD_JULIOL%2030072018.doc"
-data: "2018"
+data: "2018-07-30"
 pdf: "https://media.seu-e.cat/acteca/830360009/2018/5b7426d5-ad90-4255-ab65-d680e3c8206a/ACTA_PLE%20004%202018%20ORD_JULIOL%2030072018.doc"
 pagines: 1
 paraules: 3330

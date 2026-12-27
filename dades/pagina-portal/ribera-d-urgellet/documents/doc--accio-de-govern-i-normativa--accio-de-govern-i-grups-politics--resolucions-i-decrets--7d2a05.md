@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 132/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+132+LLIC+OBRES+IVAN+BERNADO+15122025.pdf/6063ff31-d06e-4ccd-979b-4e64767337a2"
-data: "2025"
+data: "2025-12-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+132+LLIC+OBRES+IVAN+BERNADO+15122025.pdf/6063ff31-d06e-4ccd-979b-4e64767337a2"
 pagines: 3
 paraules: 875

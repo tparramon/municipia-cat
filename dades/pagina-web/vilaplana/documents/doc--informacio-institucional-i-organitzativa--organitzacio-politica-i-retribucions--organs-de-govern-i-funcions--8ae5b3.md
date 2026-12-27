@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[25.06.2014] Acta Ple Ordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2014/b211dd99-3c23-4e53-9bc3-5e61b3b8c61f/7.-%2025-06-2014%20Ordin%e0ria.pdf"
-data: "2014"
+data: "2014-06-25"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2014/b211dd99-3c23-4e53-9bc3-5e61b3b8c61f/7.-%2025-06-2014%20Ordin%e0ria.pdf"
 pagines: 6
 paraules: 2091

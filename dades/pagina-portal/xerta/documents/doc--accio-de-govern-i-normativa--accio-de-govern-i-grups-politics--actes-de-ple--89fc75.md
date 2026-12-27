@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2010/2ffd01e1-8ed4-45dc-8049-6c7237e0900b/12.-%20Acta%20Ple%20Ordinari%2003-12-10.pdf"
-data: "2003-12-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2010/2ffd01e1-8ed4-45dc-8049-6c7237e0900b/12.-%20Acta%20Ple%20Ordinari%2003-12-10.pdf"
 pagines: 53
 paraules: 24271

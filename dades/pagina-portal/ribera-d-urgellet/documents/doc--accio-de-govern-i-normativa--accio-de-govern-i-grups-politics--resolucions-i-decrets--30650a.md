@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 130/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+130+LLIC+OBRES+XAVIER+REQUENA+30102023.pdf/223605f7-31c2-424f-b9de-14eb6786f9f9"
-data: "2023"
+data: "2023-10-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+130+LLIC+OBRES+XAVIER+REQUENA+30102023.pdf/223605f7-31c2-424f-b9de-14eb6786f9f9"
 pagines: 5
 paraules: 1213

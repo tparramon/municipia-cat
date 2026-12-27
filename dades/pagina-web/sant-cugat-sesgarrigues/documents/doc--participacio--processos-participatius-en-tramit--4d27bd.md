@@ -6,7 +6,7 @@ seccio: "participacio/processos-participatius-en-tramit"
 municipi: "08206"
 titol: "Acta 5a sessió - març 2022"
 url: "https://www.santcugatsesgarrigues.cat/media/repository/Consell_infants/Curs_2021-2022/ACTA_REUNIO_MARc_21032022.pdf"
-data: "2022"
+data: "2022-03-21"
 pdf: "https://www.santcugatsesgarrigues.cat/media/repository/Consell_infants/Curs_2021-2022/ACTA_REUNIO_MARc_21032022.pdf"
 pagines: 5
 paraules: 927

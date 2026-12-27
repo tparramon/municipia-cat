@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2012/83cfec7d-6292-4aa1-8492-05df16b8a53a/Ac.PLE%202012-10-30%20N%2005.pdf"
-data: "2012"
+data: "2012-10-30"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2012/83cfec7d-6292-4aa1-8492-05df16b8a53a/Ac.PLE%202012-10-30%20N%2005.pdf"
 pagines: 11
 paraules: 4483

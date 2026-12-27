@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17075"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707540003/2019/f98f2a15-9c95-48c3-a966-b76f7ef774d1/ACTA%20PLE%20JULIOL%2008102019.pdf"
-data: "2019"
+data: "2019-10-08"
 pdf: "https://media.seu-e.cat/acteca/1707540003/2019/f98f2a15-9c95-48c3-a966-b76f7ef774d1/ACTA%20PLE%20JULIOL%2008102019.pdf"
 pagines: 9
 paraules: 598

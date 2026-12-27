@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43091"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309180001/2020/79b9b0d4-6e15-44fb-bc8c-77475fdf9a92/5.%20Acta%2030062020.pdf"
-data: "2020"
+data: "2020-06-30"
 pdf: "https://media.seu-e.cat/acteca/4309180001/2020/79b9b0d4-6e15-44fb-bc8c-77475fdf9a92/5.%20Acta%2030062020.pdf"
 pagines: 6
 paraules: 3318

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2015/34d5fc75-1189-402a-868c-df5a86d68b25/Acta%2015-12-2015%20extraordinaria.pdf"
-data: "2015"
+data: "2015-12-15"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2015/34d5fc75-1189-402a-868c-df5a86d68b25/Acta%2015-12-2015%20extraordinaria.pdf"
 pagines: 3
 paraules: 1117

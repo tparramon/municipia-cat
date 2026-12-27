@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 109/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+109+SOL+SUBVENCIO+NEU+02082022.pdf/440b54ea-e7b2-4b67-8076-765aa5463afc"
-data: "2022"
+data: "2022-08-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+109+SOL+SUBVENCIO+NEU+02082022.pdf/440b54ea-e7b2-4b67-8076-765aa5463afc"
 pagines: 1
 paraules: 194

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2015/3bd3cde5-9114-40a8-aafc-438248afc2bd/15.%20ACTA%20PLE%20EXTRAORDINARI%2001-09-15.pdf"
-data: "2001-09-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2015/3bd3cde5-9114-40a8-aafc-438248afc2bd/15.%20ACTA%20PLE%20EXTRAORDINARI%2001-09-15.pdf"
 pagines: 2
 paraules: 572

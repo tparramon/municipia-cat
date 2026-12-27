@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2018/987848af-ca24-4788-a60e-6947d8ded0a4/Acta%20del%20Ple%2013-09-2018%20%20N%fam%204-2018%20-%20signada.pdf"
-data: "2018"
+data: "2018-09-13"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2018/987848af-ca24-4788-a60e-6947d8ded0a4/Acta%20del%20Ple%2013-09-2018%20%20N%fam%204-2018%20-%20signada.pdf"
 pagines: 21
 paraules: 1362

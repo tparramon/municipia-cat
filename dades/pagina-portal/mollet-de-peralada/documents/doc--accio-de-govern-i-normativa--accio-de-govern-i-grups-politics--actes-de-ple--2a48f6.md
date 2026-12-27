@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710610007/2018/6eaeb9e8-50d5-4434-b1cf-0d6d0cf9d0a2/ACTA%20DE%2031%20DE%20MAIG%20N%daM%2003%20EXTRAORDIN%c0RIA%2010102018.pdf"
-data: "2018"
+data: "2018-10-10"
 pdf: "https://media.seu-e.cat/acteca/1710610007/2018/6eaeb9e8-50d5-4434-b1cf-0d6d0cf9d0a2/ACTA%20DE%2031%20DE%20MAIG%20N%daM%2003%20EXTRAORDIN%c0RIA%2010102018.pdf"
 pagines: 11
 paraules: 2667

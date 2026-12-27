@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2506420002/2019/985aed90-d3dd-4c96-a110-56d4c9ea038c/N%fam.%2013%20de%2016-10-2019,%20extraordin%e0ria%20d%27urg%e8ncia.pdf"
-data: "2019"
+data: "2019-10-16"
 pdf: "https://media.seu-e.cat/acteca/2506420002/2019/985aed90-d3dd-4c96-a110-56d4c9ea038c/N%fam.%2013%20de%2016-10-2019,%20extraordin%e0ria%20d%27urg%e8ncia.pdf"
 pagines: 4
 paraules: 1386

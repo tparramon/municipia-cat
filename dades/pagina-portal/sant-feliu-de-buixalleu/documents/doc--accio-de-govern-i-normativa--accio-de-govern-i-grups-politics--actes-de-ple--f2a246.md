@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17159"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715950006/2025/561ae241-78c5-4ed0-83f4-7524a7ea256c/acta%20PLE%20extraordinari%203%2024-03-2025.pdf"
-data: "2025"
+data: "2025-03-24"
 pdf: "https://media.seu-e.cat/acteca/1715950006/2025/561ae241-78c5-4ed0-83f4-7524a7ea256c/acta%20PLE%20extraordinari%203%2024-03-2025.pdf"
 pagines: 32
 paraules: 12755

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2020/b6ee0aca-fc13-4da6-9b78-5d307f6fd37a/02%20PLE%20ORDINARI%20%2028-04-2020.pdf"
-data: "2020"
+data: "2020-04-28"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2020/b6ee0aca-fc13-4da6-9b78-5d307f6fd37a/02%20PLE%20ORDINARI%20%2028-04-2020.pdf"
 pagines: 13
 paraules: 5186

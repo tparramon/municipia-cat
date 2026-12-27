@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2020/8c6dc438-0246-4be5-a04a-ebe7cef93064/ACTA_PLE%20ORDINARI%20SETEMBRE%2007_2020%2001102020.pdf"
-data: "2020"
+data: "2020-10-01"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2020/8c6dc438-0246-4be5-a04a-ebe7cef93064/ACTA_PLE%20ORDINARI%20SETEMBRE%2007_2020%2001102020.pdf"
 pagines: 25
 paraules: 1651

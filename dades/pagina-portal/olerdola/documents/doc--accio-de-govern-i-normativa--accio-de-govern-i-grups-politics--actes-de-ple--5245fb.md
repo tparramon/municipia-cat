@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2016/406bd5df-27df-4351-86b8-876d17ab190d/101%2001%2002%2001%2002%20255%202016%20ACTA%20PLE%20ORDINARI%2029032016.pdf"
-data: "2016"
+data: "2016-03-29"
 pdf: "https://media.seu-e.cat/acteca/814580001/2016/406bd5df-27df-4351-86b8-876d17ab190d/101%2001%2002%2001%2002%20255%202016%20ACTA%20PLE%20ORDINARI%2029032016.pdf"
 pagines: 133
 paraules: 57125

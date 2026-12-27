@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2013/051f8935-1600-488a-bc4f-798f4d641eb0/Ple%20n%BA6%2019-12-2013%20Ord.docx"
-data: "2013"
+data: "2013-12-19"
 pdf: "https://media.seu-e.cat/acteca/804250006/2013/051f8935-1600-488a-bc4f-798f4d641eb0/Ple%20n%BA6%2019-12-2013%20Ord.docx"
 pagines: 1
 paraules: 4483

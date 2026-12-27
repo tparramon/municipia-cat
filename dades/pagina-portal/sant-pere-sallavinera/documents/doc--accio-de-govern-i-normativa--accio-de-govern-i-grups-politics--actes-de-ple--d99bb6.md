@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08189"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818970005/2023/6019dfa1-6030-4c23-b359-21a8b72d9ba0/Acta%20ple%2017-23,%2027-12-23%20pressupost%2024.pdf"
-data: "2027-12-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/818970005/2023/6019dfa1-6030-4c23-b359-21a8b72d9ba0/Acta%20ple%2017-23,%2027-12-23%20pressupost%2024.pdf"
 pagines: 3
 paraules: 1238

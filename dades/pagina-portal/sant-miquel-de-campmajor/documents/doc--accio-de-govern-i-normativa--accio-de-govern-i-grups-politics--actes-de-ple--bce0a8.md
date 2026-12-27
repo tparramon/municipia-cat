@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2019/faefeed5-1a60-4d72-8a52-5746f69a1dbc/ACTA%20DEL%20PLE%20EXTRAORDINARI%2030-04-2019%20NUM%203-2019.pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2019/faefeed5-1a60-4d72-8a52-5746f69a1dbc/ACTA%20DEL%20PLE%20EXTRAORDINARI%2030-04-2019%20NUM%203-2019.pdf"
 pagines: 3
 paraules: 207

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2011/7086ea3b-348f-499f-961f-e26da7d0b380/NOU%20AJUNTAMENT%2011-06-2011.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2011/7086ea3b-348f-499f-961f-e26da7d0b380/NOU%20AJUNTAMENT%2011-06-2011.pdf"
 pagines: 6
 paraules: 2020

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2017/26d7b6ac-794b-4eba-ad69-bbe2912f9fc5/Acta%203%20Ple%20extr.%2025-05-2017.pdf"
-data: "2017"
+data: "2017-05-25"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2017/26d7b6ac-794b-4eba-ad69-bbe2912f9fc5/Acta%203%20Ple%20extr.%2025-05-2017.pdf"
 pagines: 2
 paraules: 844

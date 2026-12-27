@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2026/88ed2b5b-2cec-4fa8-bfdc-3c2461d41aec/ACTA%20PLE%20NUM.%205%2017-06-2026.pdf"
-data: "2026"
+data: "2026-06-17"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2026/88ed2b5b-2cec-4fa8-bfdc-3c2461d41aec/ACTA%20PLE%20NUM.%205%2017-06-2026.pdf"
 pagines: 3
 paraules: 843

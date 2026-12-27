@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713710007/2022/32b511b1-1d8b-4494-bec7-40443fa0411b/ACTA%20EXTRAORDINARIA%20I%20URGENT%2027062022.pdf"
-data: "2022"
+data: "2022-06-27"
 pdf: "https://media.seu-e.cat/acteca/1713710007/2022/32b511b1-1d8b-4494-bec7-40443fa0411b/ACTA%20EXTRAORDINARIA%20I%20URGENT%2027062022.pdf"
 pagines: 3
 paraules: 963

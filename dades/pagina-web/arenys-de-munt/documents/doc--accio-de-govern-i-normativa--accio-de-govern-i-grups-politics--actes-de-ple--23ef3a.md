@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "Acta"
 url: "https://www.arenysdemunt.cat/media/repository/anys/2023/secretaria/Acta_Ple_ordinari_16-11-2023.pdf"
-data: "2023"
+data: "2023-11-16"
 pdf: "https://www.arenysdemunt.cat/media/repository/anys/2023/secretaria/Acta_Ple_ordinari_16-11-2023.pdf"
 pagines: 51
 paraules: 17863

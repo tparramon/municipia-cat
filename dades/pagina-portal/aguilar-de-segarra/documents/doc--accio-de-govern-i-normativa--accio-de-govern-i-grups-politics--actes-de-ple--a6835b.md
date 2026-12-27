@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2012/d1c741c6-4651-48a0-8503-44d53262787c/ACTA%20DEL%20PLE%20DE%20L%27AJUNTAMENT%20DEL%20DIA%2010-12-2012..doc"
-data: "2012"
+data: "2012-12-10"
 pdf: "https://media.seu-e.cat/acteca/800230008/2012/d1c741c6-4651-48a0-8503-44d53262787c/ACTA%20DEL%20PLE%20DE%20L%27AJUNTAMENT%20DEL%20DIA%2010-12-2012..doc"
 pagines: 1
 paraules: 1532

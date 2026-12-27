@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43044"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304450006/2025/1b65f40a-4aff-4cb0-9054-8300a32fae75/05_Acta%20JGL_%2022042025.pdf"
-data: "2025"
+data: "2025-04-22"
 pdf: "https://media.seu-e.cat/acteca/4304450006/2025/1b65f40a-4aff-4cb0-9054-8300a32fae75/05_Acta%20JGL_%2022042025.pdf"
 pagines: 31
 paraules: 11660

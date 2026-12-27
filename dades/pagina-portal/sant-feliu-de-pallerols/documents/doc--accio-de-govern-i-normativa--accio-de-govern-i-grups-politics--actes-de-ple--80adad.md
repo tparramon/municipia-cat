@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17161"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716160009/2023/62a68763-aa49-4c56-8b5e-2d5d021fcc8f/pleextraordinari17062023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/1716160009/2023/62a68763-aa49-4c56-8b5e-2d5d021fcc8f/pleextraordinari17062023.pdf"
 pagines: 7
 paraules: 2035

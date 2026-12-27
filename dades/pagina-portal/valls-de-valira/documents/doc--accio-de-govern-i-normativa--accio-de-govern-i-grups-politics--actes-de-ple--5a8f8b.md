@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523980001/2017/2c1dbea5-5844-486d-92f0-3726b4e8c015/5-ACTA%20PLE%2022-11-17.pdf"
-data: "2022-11-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/2523980001/2017/2c1dbea5-5844-486d-92f0-3726b4e8c015/5-ACTA%20PLE%2022-11-17.pdf"
 pagines: 2
 paraules: 544

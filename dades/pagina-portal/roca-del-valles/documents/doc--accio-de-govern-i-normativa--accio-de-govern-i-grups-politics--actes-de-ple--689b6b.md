@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08181"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818100000/2012/d24b7de7-9b59-4c2a-a304-8d0fbc371123/Acta%20ple%2026-01-2012.pdf"
-data: "2012"
+data: "2012-01-26"
 pdf: "https://media.seu-e.cat/acteca/818100000/2012/d24b7de7-9b59-4c2a-a304-8d0fbc371123/Acta%20ple%2026-01-2012.pdf"
 pagines: 19
 paraules: 9684

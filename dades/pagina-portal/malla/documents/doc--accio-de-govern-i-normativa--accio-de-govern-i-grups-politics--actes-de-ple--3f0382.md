@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811150006/2010/2da55668-a98c-49ab-978f-a9daf9a9a279/12-Tramesa%20actes%20i%20acords%20Ple%2030-12-2010.pdf"
-data: "2010"
+data: "2010-12-30"
 pdf: "https://media.seu-e.cat/acteca/811150006/2010/2da55668-a98c-49ab-978f-a9daf9a9a279/12-Tramesa%20actes%20i%20acords%20Ple%2030-12-2010.pdf"
 pagines: 1
 paraules: 121

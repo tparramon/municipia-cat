@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 107/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+107+LLIC+OBRES+LLUISA+ARENY+02072024.pdf/f022ad91-5065-48ae-9f89-70845f6f5eb0"
-data: "2024"
+data: "2024-07-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+107+LLIC+OBRES+LLUISA+ARENY+02072024.pdf/f022ad91-5065-48ae-9f89-70845f6f5eb0"
 pagines: 6
 paraules: 1498

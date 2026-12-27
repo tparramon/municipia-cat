@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43113"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4311350006/2024/64c1db1d-2215-43a2-9c60-fde9bb498249/69C929A1B3244F5188A168FA52E60F8E%20_%20Ple%20extraordinari%2019072024.pdf"
-data: "2024"
+data: "2024-07-19"
 pdf: "https://media.seu-e.cat/acteca/4311350006/2024/64c1db1d-2215-43a2-9c60-fde9bb498249/69C929A1B3244F5188A168FA52E60F8E%20_%20Ple%20extraordinari%2019072024.pdf"
 pagines: 4
 paraules: 1483

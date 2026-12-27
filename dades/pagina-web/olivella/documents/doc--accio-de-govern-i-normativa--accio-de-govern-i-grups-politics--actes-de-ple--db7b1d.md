@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "Ordre del dia ple extraordinari 16 abril 2024"
 url: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_extraordinari_16042024/RELACIO_PROPOSTES_PLE_E_XTRAORDINARI_16042024.pdf"
-data: "2024"
+data: "2024-04-16"
 pdf: "https://www.olivella.cat/media/repository/documents_oficials/convocatories_ple/Ple_extraordinari_16042024/RELACIO_PROPOSTES_PLE_E_XTRAORDINARI_16042024.pdf"
 pagines: 5
 paraules: 1950

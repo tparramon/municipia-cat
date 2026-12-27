@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08014"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801420002/2017/192c8881-5b8e-47a7-bdc9-fe411d4b1e20/ACTA%20DEL%20PLE%202017-0004%20[Acta%20Ple%20Ordinari%2026-09-2017].pdf"
-data: "2017"
+data: "2017-09-26"
 pdf: "https://media.seu-e.cat/acteca/801420002/2017/192c8881-5b8e-47a7-bdc9-fe411d4b1e20/ACTA%20DEL%20PLE%202017-0004%20[Acta%20Ple%20Ordinari%2026-09-2017].pdf"
 pagines: 14
 paraules: 6743

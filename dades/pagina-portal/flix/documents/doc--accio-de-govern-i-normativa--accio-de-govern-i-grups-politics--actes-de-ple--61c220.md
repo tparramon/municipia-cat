@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43060"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306070005/2024/e292b816-801d-467b-8705-847833ee75f0/20240326%2019-01-24%20Acta%20Ple%201-2024-1.pdf"
-data: "2019-01-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/4306070005/2024/e292b816-801d-467b-8705-847833ee75f0/20240326%2019-01-24%20Acta%20Ple%201-2024-1.pdf"
 pagines: 3
 paraules: 950

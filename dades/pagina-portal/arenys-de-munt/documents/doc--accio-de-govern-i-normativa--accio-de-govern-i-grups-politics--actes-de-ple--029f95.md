@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2023/fa91a19d-0a75-46f1-9c62-00a9dbeadf65/10%20Ple%2007-09-2023.pdf"
-data: "2023"
+data: "2023-09-07"
 pdf: "https://media.seu-e.cat/acteca/800760009/2023/fa91a19d-0a75-46f1-9c62-00a9dbeadf65/10%20Ple%2007-09-2023.pdf"
 pagines: 45
 paraules: 15776

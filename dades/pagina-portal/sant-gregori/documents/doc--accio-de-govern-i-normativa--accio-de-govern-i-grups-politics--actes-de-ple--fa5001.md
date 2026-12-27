@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2026/49914e0e-7add-44db-896c-d04b35876c98/04-PLE%2011-05-2026%20ACTA%20signada.pdf"
-data: "2026"
+data: "2026-05-11"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2026/49914e0e-7add-44db-896c-d04b35876c98/04-PLE%2011-05-2026%20ACTA%20signada.pdf"
 pagines: 36
 paraules: 17383

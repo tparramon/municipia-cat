@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2021/5fe426e7-2aff-41f2-924c-d0301ceeb08b/01-29-21%20Acta_esborrany%20acta%2029012021.pdf"
-data: "2021"
+data: "2021-01-29"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2021/5fe426e7-2aff-41f2-924c-d0301ceeb08b/01-29-21%20Acta_esborrany%20acta%2029012021.pdf"
 pagines: 80
 paraules: 23880

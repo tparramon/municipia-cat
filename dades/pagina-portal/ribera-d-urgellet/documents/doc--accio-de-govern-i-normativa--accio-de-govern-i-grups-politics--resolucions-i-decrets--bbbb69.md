@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 58/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+58+LLIC+ALICIA+VAQUEIRO+10052021.pdf/e9e7054c-2752-4456-96dc-c56db90b3c5d"
-data: "2021"
+data: "2021-05-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+58+LLIC+ALICIA+VAQUEIRO+10052021.pdf/e9e7054c-2752-4456-96dc-c56db90b3c5d"
 pagines: 2
 paraules: 585

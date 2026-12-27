@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2026/08804a43-8f8a-4ba5-8a27-4da0150b86ca/ACTA%20DEL%20PLE%202026-0006%20[Acta%20Ple%20extraordinari%20urgent%2002-11-26].pdf"
-data: "2002-11-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/816660009/2026/08804a43-8f8a-4ba5-8a27-4da0150b86ca/ACTA%20DEL%20PLE%202026-0006%20[Acta%20Ple%20extraordinari%20urgent%2002-11-26].pdf"
 pagines: 4
 paraules: 1064

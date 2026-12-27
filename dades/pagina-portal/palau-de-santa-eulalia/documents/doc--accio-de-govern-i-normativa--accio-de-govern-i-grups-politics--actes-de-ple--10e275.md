@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711940003/2024/a02c7d0b-732e-4104-993b-1053ed2e20c5/ACTA%20DE%20PLE%2014032024.pdf"
-data: "2024"
+data: "2024-03-14"
 pdf: "https://media.seu-e.cat/acteca/1711940003/2024/a02c7d0b-732e-4104-993b-1053ed2e20c5/ACTA%20DE%20PLE%2014032024.pdf"
 pagines: 11
 paraules: 3680

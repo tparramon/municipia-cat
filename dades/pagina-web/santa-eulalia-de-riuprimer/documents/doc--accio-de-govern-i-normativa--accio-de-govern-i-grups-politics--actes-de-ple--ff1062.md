@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Acta del ple ordinari del 24 de setembre 2012"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2012/acta_ordinaria_24-09-2012_per_enviar.pdf"
-data: "2012"
+data: "2012-09-24"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2012/acta_ordinaria_24-09-2012_per_enviar.pdf"
 pagines: 31
 paraules: 14843

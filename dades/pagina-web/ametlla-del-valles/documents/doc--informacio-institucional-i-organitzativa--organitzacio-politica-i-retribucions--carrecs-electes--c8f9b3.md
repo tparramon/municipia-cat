@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08005"
 titol: "Ple extraordinari 25 d'octubre de 2017"
 url: "http://www.ametlla.cat/media/repository/plens/ordres_dia_plens/2017/ordre_del_dia_ple_ext._25-10-2017.pdf"
-data: "2017"
+data: "2017-10-25"
 pdf: "http://www.ametlla.cat/media/repository/plens/ordres_dia_plens/2017/ordre_del_dia_ple_ext._25-10-2017.pdf"
 pagines: 1
 paraules: 149

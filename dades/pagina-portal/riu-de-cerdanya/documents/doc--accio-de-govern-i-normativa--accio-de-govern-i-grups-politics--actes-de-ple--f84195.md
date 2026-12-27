@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2020/d505b184-984a-4f3a-abbb-dd0202109006/8-%20ACTA%20DE%20SESSI%d3%20DEL%20PLE%20%20DE%2029042020.pdf"
-data: "2020"
+data: "2020-04-29"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2020/d505b184-984a-4f3a-abbb-dd0202109006/8-%20ACTA%20DE%20SESSI%d3%20DEL%20PLE%20%20DE%2029042020.pdf"
 pagines: 11
 paraules: 3015

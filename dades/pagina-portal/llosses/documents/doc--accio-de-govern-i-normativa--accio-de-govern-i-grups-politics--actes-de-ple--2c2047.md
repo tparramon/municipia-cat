@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2019/26d9e473-c83a-41eb-8d7d-0eaa9b9484e4/ple%20extra%20i%20urgent%209-2009%2015102019.pdf"
-data: "2019"
+data: "2019-10-15"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2019/26d9e473-c83a-41eb-8d7d-0eaa9b9484e4/ple%20extra%20i%20urgent%209-2009%2015102019.pdf"
 pagines: 3
 paraules: 1518

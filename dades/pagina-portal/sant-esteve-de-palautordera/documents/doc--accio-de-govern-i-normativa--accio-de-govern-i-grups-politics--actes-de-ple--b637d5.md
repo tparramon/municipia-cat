@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2020/df632964-c634-4e9d-a3a9-e69a010bfb93/Acta%20Ple%20extraordinari%20i%20urgent%2030-9-2020.pdf"
-data: "2020"
+data: "2020-09-30"
 pdf: "https://media.seu-e.cat/acteca/820740003/2020/df632964-c634-4e9d-a3a9-e69a010bfb93/Acta%20Ple%20extraordinari%20i%20urgent%2030-9-2020.pdf"
 pagines: 4
 paraules: 1174

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2024/a9de13d7-cf2d-45a6-aea3-7255c04afae3/7.%20ACTA%20DEL%20PLE%202024-0007%20[Acta%20sessi%f3%20extraordin%e0ria%2028-10-2024].pdf"
-data: "2024"
+data: "2024-10-28"
 pdf: "https://media.seu-e.cat/acteca/803120002/2024/a9de13d7-cf2d-45a6-aea3-7255c04afae3/7.%20ACTA%20DEL%20PLE%202024-0007%20[Acta%20sessi%f3%20extraordin%e0ria%2028-10-2024].pdf"
 pagines: 20
 paraules: 8376

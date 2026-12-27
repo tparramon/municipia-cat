@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2018/c140639f-c553-4ed3-9126-37f89ff562d5/ACTA%20PLE%20ORDINARI%2002022018.pdf"
-data: "2018"
+data: "2018-02-02"
 pdf: "https://media.seu-e.cat/acteca/823970005/2018/c140639f-c553-4ed3-9126-37f89ff562d5/ACTA%20PLE%20ORDINARI%2002022018.pdf"
 pagines: 17
 paraules: 1190

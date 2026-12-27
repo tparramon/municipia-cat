@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2018/ed6f97e5-70f5-4be7-8c4d-34ff86d86531/Acta%20Ple%20ordinari%2024-9-2018.pdf"
-data: "2018"
+data: "2018-09-24"
 pdf: "https://media.seu-e.cat/acteca/810690004/2018/ed6f97e5-70f5-4be7-8c4d-34ff86d86531/Acta%20Ple%20ordinari%2024-9-2018.pdf"
 pagines: 21
 paraules: 7816

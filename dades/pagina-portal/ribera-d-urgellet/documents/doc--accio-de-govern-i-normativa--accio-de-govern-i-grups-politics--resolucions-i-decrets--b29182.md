@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 36/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+36+TARGETA+APARCAMENT+ROSA+PORTA+09042025.pdf/c6d175e2-3d4e-4c6d-9ac1-5d2728ea5872"
-data: "2025"
+data: "2025-04-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+36+TARGETA+APARCAMENT+ROSA+PORTA+09042025.pdf/c6d175e2-3d4e-4c6d-9ac1-5d2728ea5872"
 pagines: 2
 paraules: 375

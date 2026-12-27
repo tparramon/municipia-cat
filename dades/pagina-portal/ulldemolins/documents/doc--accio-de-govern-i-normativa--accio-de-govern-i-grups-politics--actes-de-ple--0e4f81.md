@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2020/dc35e2d9-d841-40cb-9dfa-5d4cb7328d88/1-Ple%20ordinari%2027-02-2020.pdf"
-data: "2020"
+data: "2020-02-27"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2020/dc35e2d9-d841-40cb-9dfa-5d4cb7328d88/1-Ple%20ordinari%2027-02-2020.pdf"
 pagines: 11
 paraules: 5171

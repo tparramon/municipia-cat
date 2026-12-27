@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2024/947b4a58-744a-4d7f-9583-4616df81203f/ACTA_2024-0019_sessio_ordinaria_JGL_de_12-11-2024.pdf"
-data: "2024"
+data: "2024-11-12"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2024/947b4a58-744a-4d7f-9583-4616df81203f/ACTA_2024-0019_sessio_ordinaria_JGL_de_12-11-2024.pdf"
 pagines: 13
 paraules: 4780

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43168"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316870005/2016/d46dfded-8111-4c53-88a0-20fd94d1a215/Acta%2026-02-2016.doc"
-data: "2016"
+data: "2016-02-26"
 pdf: "https://media.seu-e.cat/acteca/4316870005/2016/d46dfded-8111-4c53-88a0-20fd94d1a215/Acta%2026-02-2016.doc"
 pagines: 1
 paraules: 1968

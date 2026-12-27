@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2015/7a189e04-908b-4584-a686-5c7b12052cf0/Acta%209%20Ple%2022-10-15.pdf"
-data: "2022-10-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2015/7a189e04-908b-4584-a686-5c7b12052cf0/Acta%209%20Ple%2022-10-15.pdf"
 pagines: 5
 paraules: 2240

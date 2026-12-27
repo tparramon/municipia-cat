@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "Ordre del dia"
 url: "https://www.arenysdemunt.cat/media/repository/anys/2021/secretaria/Cartell_Ple_ordinari_8-7-2021.pdf"
-data: "2021"
+data: "2021-07-08"
 pdf: "https://www.arenysdemunt.cat/media/repository/anys/2021/secretaria/Cartell_Ple_ordinari_8-7-2021.pdf"
 pagines: 1
 paraules: 488

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-e
 municipi: "08103"
 titol: "Anunci"
 url: "https://www.jorba.cat/media/repository/documents_oficials/2026/ANUNCI_USOS_PROVISIONALS_MAGATZEM_ESTACIONAMENT_CAMIONS_CAL_ROSSINYOL_03032026-2.PDF"
-data: "2026"
+data: "2026-03-03"
 pdf: "https://www.jorba.cat/media/repository/documents_oficials/2026/ANUNCI_USOS_PROVISIONALS_MAGATZEM_ESTACIONAMENT_CAMIONS_CAL_ROSSINYOL_03032026-2.PDF"
 pagines: 1
 paraules: 329

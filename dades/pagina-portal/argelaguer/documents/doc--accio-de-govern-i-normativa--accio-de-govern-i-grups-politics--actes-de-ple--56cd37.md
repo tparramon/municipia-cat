@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2015/9d0a3338-4fd4-4b4b-b25b-61c63e3da542/ACTA%20PLE%20EXTRAORDINARI%2010062015.pdf"
-data: "2015"
+data: "2015-06-10"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2015/9d0a3338-4fd4-4b4b-b25b-61c63e3da542/ACTA%20PLE%20EXTRAORDINARI%2010062015.pdf"
 pagines: 1
 paraules: 199

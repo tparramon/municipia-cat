@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2012/5e66f609-d205-4874-90df-5228bbfd1499/ESBORRANY%20ACTA%20PLE%20ORDINARI%2024-09-12.doc"
-data: "2024-09-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/809960009/2012/5e66f609-d205-4874-90df-5228bbfd1499/ESBORRANY%20ACTA%20PLE%20ORDINARI%2024-09-12.doc"
 pagines: 1
 paraules: 5187

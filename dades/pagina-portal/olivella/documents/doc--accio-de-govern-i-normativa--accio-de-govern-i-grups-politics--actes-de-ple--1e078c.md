@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2011/cb889250-5d72-45ee-9569-3a346aee5ade/ACTA%20PLE%2025-10-2011.pdf"
-data: "2011"
+data: "2011-10-25"
 pdf: "https://media.seu-e.cat/acteca/814830008/2011/cb889250-5d72-45ee-9569-3a346aee5ade/ACTA%20PLE%2025-10-2011.pdf"
 pagines: 33
 paraules: 16381

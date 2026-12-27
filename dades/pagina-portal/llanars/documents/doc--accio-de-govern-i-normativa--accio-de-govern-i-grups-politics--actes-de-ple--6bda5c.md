@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17091"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709110007/2018/d0427f60-fae2-425c-a50c-4bdd17a0f178/ACTA%20PLE%204-2018%2028092018%20E.pdf"
-data: "2018"
+data: "2018-09-28"
 pdf: "https://media.seu-e.cat/acteca/1709110007/2018/d0427f60-fae2-425c-a50c-4bdd17a0f178/ACTA%20PLE%204-2018%2028092018%20E.pdf"
 pagines: 37
 paraules: 2424

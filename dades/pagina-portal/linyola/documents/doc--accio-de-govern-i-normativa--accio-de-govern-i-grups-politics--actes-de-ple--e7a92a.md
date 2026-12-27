@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2019/d7b47be1-8b1f-4f2d-b591-ea196f725016/1%20-%20PLE%20SO%2031-1-2019.pdf"
-data: "2019"
+data: "2019-01-31"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2019/d7b47be1-8b1f-4f2d-b591-ea196f725016/1%20-%20PLE%20SO%2031-1-2019.pdf"
 pagines: 9
 paraules: 4293

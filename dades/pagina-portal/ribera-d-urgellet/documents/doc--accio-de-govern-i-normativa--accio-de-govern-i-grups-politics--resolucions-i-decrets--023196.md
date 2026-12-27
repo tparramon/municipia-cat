@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 120/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+120+LLIC+OBRES+MA+MONTSERRAT+GONZLAEZ+12092022.pdf/b76f9775-4d04-4045-a3af-c5866138b680"
-data: "2022"
+data: "2022-09-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+120+LLIC+OBRES+MA+MONTSERRAT+GONZLAEZ+12092022.pdf/b76f9775-4d04-4045-a3af-c5866138b680"
 pagines: 2
 paraules: 568

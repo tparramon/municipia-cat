@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306910007/2011/3795f4fd-30b0-4c8f-ba62-d6afa2e3a8d7/AJ23062011%20ORGANITZACI%d3.doc"
-data: "2011"
+data: "2011-06-23"
 pdf: "https://media.seu-e.cat/acteca/4306910007/2011/3795f4fd-30b0-4c8f-ba62-d6afa2e3a8d7/AJ23062011%20ORGANITZACI%d3.doc"
 pagines: 1
 paraules: 3085

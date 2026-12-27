@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2020/33f82a2b-bbe1-4371-adcc-744221bc8d82/ACTA%20DEL%20PLE%20ORDINARI%20DE%2014-12-20.pdf"
-data: "2014-12-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2020/33f82a2b-bbe1-4371-adcc-744221bc8d82/ACTA%20DEL%20PLE%20ORDINARI%20DE%2014-12-20.pdf"
 pagines: 25
 paraules: 9817

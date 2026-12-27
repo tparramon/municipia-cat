@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 14/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+14+LLIC+1A+OCUPACIO+MORERA+14%2C16%2C18%2C21022022.pdf/1bb40f99-67bc-4c26-9568-22899f692b6f"
-data: "2022"
+data: "2022-02-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+14+LLIC+1A+OCUPACIO+MORERA+14%2C16%2C18%2C21022022.pdf/1bb40f99-67bc-4c26-9568-22899f692b6f"
 pagines: 1
 paraules: 203

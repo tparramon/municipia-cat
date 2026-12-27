@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17105"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710580001/2021/be44f9db-8d31-46c3-81ea-6b6e22e3c247/Acta_Ple_ordinari_30062021.pdf"
-data: "2021"
+data: "2021-06-30"
 pdf: "https://media.seu-e.cat/acteca/1710580001/2021/be44f9db-8d31-46c3-81ea-6b6e22e3c247/Acta_Ple_ordinari_30062021.pdf"
 pagines: 29
 paraules: 10738

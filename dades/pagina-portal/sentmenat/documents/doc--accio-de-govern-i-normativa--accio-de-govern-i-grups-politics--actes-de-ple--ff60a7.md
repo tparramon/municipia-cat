@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2012/541564b0-cf10-4582-b2e1-39d74767ca37/ACTA%20PLE%2031-05-2012.pdf"
-data: "2012"
+data: "2012-05-31"
 pdf: "https://media.seu-e.cat/acteca/826710007/2012/541564b0-cf10-4582-b2e1-39d74767ca37/ACTA%20PLE%2031-05-2012.pdf"
 pagines: 35
 paraules: 19107

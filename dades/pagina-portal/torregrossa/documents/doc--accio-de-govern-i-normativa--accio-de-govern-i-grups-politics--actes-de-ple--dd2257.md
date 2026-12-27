@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25230"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523040003/2024/814f5a15-4a2d-43b0-a7d1-7dc0783b8459/ACTA%20DEL%20PLE%202025-0002%20[ACTA%20PLE%2020-12-2024].pdf"
-data: "2024"
+data: "2024-12-20"
 pdf: "https://media.seu-e.cat/acteca/2523040003/2024/814f5a15-4a2d-43b0-a7d1-7dc0783b8459/ACTA%20DEL%20PLE%202025-0002%20[ACTA%20PLE%2020-12-2024].pdf"
 pagines: 16
 paraules: 5322

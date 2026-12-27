@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2023/baeecc6c-a124-4574-87e2-264576826fb6/2023-06-22_Acta%20de%20la%20sessi%f3%20extraordin%e0ria%20sorteig%20meses%20electorals%20Corts%20Generals_10-2023.pdf"
-data: "2023"
+data: "2023-06-22"
 pdf: "https://media.seu-e.cat/acteca/828300000/2023/baeecc6c-a124-4574-87e2-264576826fb6/2023-06-22_Acta%20de%20la%20sessi%f3%20extraordin%e0ria%20sorteig%20meses%20electorals%20Corts%20Generals_10-2023.pdf"
 pagines: 8
 paraules: 1581

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 62/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+62+CONTRACT+PERSONA+MANTENIMENT+23052022.pdf/4cdc602a-ac89-4ea1-b072-a2bdcec13bac"
-data: "2022"
+data: "2022-05-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+62+CONTRACT+PERSONA+MANTENIMENT+23052022.pdf/4cdc602a-ac89-4ea1-b072-a2bdcec13bac"
 pagines: 1
 paraules: 326

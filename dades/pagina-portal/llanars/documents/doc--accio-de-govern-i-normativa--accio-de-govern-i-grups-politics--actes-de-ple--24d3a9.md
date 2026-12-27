@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17091"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709110007/2025/fdad1bf0-698c-48bf-8d1b-2340ba172809/ACTA%20PLE20250000001%2013032025%20ORDINARI.pdf"
-data: "2025"
+data: "2025-03-13"
 pdf: "https://media.seu-e.cat/acteca/1709110007/2025/fdad1bf0-698c-48bf-8d1b-2340ba172809/ACTA%20PLE20250000001%2013032025%20ORDINARI.pdf"
 pagines: 47
 paraules: 11324

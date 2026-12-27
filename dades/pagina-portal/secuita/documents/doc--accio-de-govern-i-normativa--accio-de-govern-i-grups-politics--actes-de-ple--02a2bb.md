@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314440003/2011/266a871d-d12c-40ba-98d4-5fe7ae81789a/03%20Ple%2016-12-2011.pdf"
-data: "2011"
+data: "2011-12-16"
 pdf: "https://media.seu-e.cat/acteca/4314440003/2011/266a871d-d12c-40ba-98d4-5fe7ae81789a/03%20Ple%2016-12-2011.pdf"
 pagines: 11
 paraules: 6585

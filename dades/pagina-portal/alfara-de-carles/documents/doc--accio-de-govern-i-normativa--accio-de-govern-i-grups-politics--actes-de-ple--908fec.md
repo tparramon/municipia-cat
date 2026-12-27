@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2011/31cdb4f4-6aeb-423b-a1c1-10194eb7bab4/acta%20ple%2019-8-2011.pdf"
-data: "2011"
+data: "2011-08-19"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2011/31cdb4f4-6aeb-423b-a1c1-10194eb7bab4/acta%20ple%2019-8-2011.pdf"
 pagines: 9
 paraules: 2874

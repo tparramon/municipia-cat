@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809240003/2014/5a26eb78-1e22-4ebd-9f2f-869965342405/ACTA%20PLE%202014-03-14.pdf"
-data: "2014"
+data: "2014-03-14"
 pdf: "https://media.seu-e.cat/acteca/809240003/2014/5a26eb78-1e22-4ebd-9f2f-869965342405/ACTA%20PLE%202014-03-14.pdf"
 pagines: 3
 paraules: 854

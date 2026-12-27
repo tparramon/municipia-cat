@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2022/70af688d-bbe6-41fc-b3d1-63cca269c2de/16_Acta_Ple_urgent_25-10-2022.pdf"
-data: "2022"
+data: "2022-10-25"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2022/70af688d-bbe6-41fc-b3d1-63cca269c2de/16_Acta_Ple_urgent_25-10-2022.pdf"
 pagines: 5
 paraules: 1710

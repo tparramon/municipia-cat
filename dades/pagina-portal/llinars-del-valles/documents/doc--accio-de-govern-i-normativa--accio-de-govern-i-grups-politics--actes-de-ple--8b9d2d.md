@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2016/38afe5e9-2ea2-4e60-8512-b157df913bbb/Certificat%20d%27acord%20Ple%2028-11-2016.pdf"
-data: "2016"
+data: "2016-11-28"
 pdf: "https://media.seu-e.cat/acteca/810690004/2016/38afe5e9-2ea2-4e60-8512-b157df913bbb/Certificat%20d%27acord%20Ple%2028-11-2016.pdf"
 pagines: 2
 paraules: 889

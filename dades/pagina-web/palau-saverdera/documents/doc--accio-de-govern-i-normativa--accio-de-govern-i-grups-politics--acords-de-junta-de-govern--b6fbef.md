@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "17120"
 titol: "EXTRACTE ACTA JGL 14092020 DP"
 url: "https://www.palau-saverdera.cat/wp-content/uploads/2020/10/EXTRACTE-ACTA-JGL-14092020_DP.pdf"
-data: "2020"
+data: "2020-09-14"
 pdf: "https://www.palau-saverdera.cat/wp-content/uploads/2020/10/EXTRACTE-ACTA-JGL-14092020_DP.pdf"
 pagines: 8
 paraules: 434

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2022/c06fa48e-7965-4e42-9fac-ddbd7d1f4423/Acta%20Ple%20extraor.%20%2027-10-2022.pdf"
-data: "2022"
+data: "2022-10-27"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2022/c06fa48e-7965-4e42-9fac-ddbd7d1f4423/Acta%20Ple%20extraor.%20%2027-10-2022.pdf"
 pagines: 10
 paraules: 3765

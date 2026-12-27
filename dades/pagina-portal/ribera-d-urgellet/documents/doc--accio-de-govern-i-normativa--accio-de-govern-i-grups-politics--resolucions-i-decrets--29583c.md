@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 91/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+91+ADJUDICACI%C3%93+08072022.pdf/eb14a571-2c8b-452b-8458-4fe5b8e8d8e7"
-data: "2022"
+data: "2022-07-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+91+ADJUDICACI%C3%93+08072022.pdf/eb14a571-2c8b-452b-8458-4fe5b8e8d8e7"
 pagines: 2
 paraules: 335

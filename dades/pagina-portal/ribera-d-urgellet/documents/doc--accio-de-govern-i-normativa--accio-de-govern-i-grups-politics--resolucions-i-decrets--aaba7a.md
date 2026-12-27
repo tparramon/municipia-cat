@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 5/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+5+BAIXA+COMPTADOR+S+SEBASTI%C3%80+16+DEL+PLA+15012024.pdf/90f03a48-f419-42ad-9aeb-a1cc8fa907d6"
-data: "2024"
+data: "2024-01-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+5+BAIXA+COMPTADOR+S+SEBASTI%C3%80+16+DEL+PLA+15012024.pdf/90f03a48-f419-42ad-9aeb-a1cc8fa907d6"
 pagines: 2
 paraules: 337

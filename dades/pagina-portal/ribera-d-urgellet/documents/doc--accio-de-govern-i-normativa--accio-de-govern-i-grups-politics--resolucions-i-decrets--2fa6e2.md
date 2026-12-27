@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 58/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+58+SOL+BESTRETA+04052023.pdf/38f7d269-e13d-40be-bfcf-ffaad65b3b63"
-data: "2023"
+data: "2023-05-04"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+58+SOL+BESTRETA+04052023.pdf/38f7d269-e13d-40be-bfcf-ffaad65b3b63"
 pagines: 1
 paraules: 170

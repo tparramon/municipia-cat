@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "Acta Ple Municipal ordinari del 26 de novembre de 2020"
 url: "https://www.savall.cat/media/repository/directori/Acta_Ple_Municipal_ordinari_del_26-11-2020.pdf"
-data: "2020"
+data: "2020-11-26"
 pdf: "https://www.savall.cat/media/repository/directori/Acta_Ple_Municipal_ordinari_del_26-11-2020.pdf"
 pagines: 11
 paraules: 4483

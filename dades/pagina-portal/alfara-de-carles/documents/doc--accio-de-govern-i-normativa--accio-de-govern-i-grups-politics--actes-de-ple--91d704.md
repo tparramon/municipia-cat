@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2021/cda4ff08-b12e-4dc0-9dcc-313b1b0d315a/acta%20ple%20extraordinari%204-3-2021.pdf"
-data: "2021"
+data: "2021-03-04"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2021/cda4ff08-b12e-4dc0-9dcc-313b1b0d315a/acta%20ple%20extraordinari%204-3-2021.pdf"
 pagines: 6
 paraules: 1495

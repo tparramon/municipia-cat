@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43903"
 titol: "Conveni Servei Catala de Transit i Ajuntament 15052023"
 url: "https://camarles.cat/wp-content/uploads/2023/10/Conveni-Servei-Catala-de-Transit-i-Ajuntament_15052023.pdf"
-data: "2023"
+data: "2023-05-15"
 pdf: "https://camarles.cat/wp-content/uploads/2023/10/Conveni-Servei-Catala-de-Transit-i-Ajuntament_15052023.pdf"
 pagines: 4
 paraules: 1198

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2023/d9f847d9-9403-4fd4-b57e-2f2048bc5fe1/ACTA_PLE%2005_2023%20SESSIO_CONSTITUTIVA%2017062023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2023/d9f847d9-9403-4fd4-b57e-2f2048bc5fe1/ACTA_PLE%2005_2023%20SESSIO_CONSTITUTIVA%2017062023.pdf"
 pagines: 7
 paraules: 2908

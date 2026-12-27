@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2026/5c1df612-8535-419f-b5ae-d6df49e1aca6/ACTA%203-26%20DEL%20PLE%20extraordinari%2010-04-2026.pdf"
-data: "2026"
+data: "2026-04-10"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2026/5c1df612-8535-419f-b5ae-d6df49e1aca6/ACTA%203-26%20DEL%20PLE%20extraordinari%2010-04-2026.pdf"
 pagines: 3
 paraules: 1149

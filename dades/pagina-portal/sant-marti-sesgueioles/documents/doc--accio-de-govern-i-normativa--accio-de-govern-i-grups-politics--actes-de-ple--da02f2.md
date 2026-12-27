@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2023/2b03c6ed-a6c9-4591-b1f8-84a142905e6f/ACTA%20SESSIO%20ORDINARIA%202%2017062023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/822860009/2023/2b03c6ed-a6c9-4591-b1f8-84a142905e6f/ACTA%20SESSIO%20ORDINARIA%202%2017062023.pdf"
 pagines: 8
 paraules: 2815

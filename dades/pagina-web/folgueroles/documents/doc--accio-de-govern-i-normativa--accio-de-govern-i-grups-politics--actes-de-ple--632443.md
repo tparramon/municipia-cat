@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta del ple extraordinari del dia 11 de juliol de 2023"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2023/ACTA_PLE_11072023_SIGNADA.pdf"
-data: "2023"
+data: "2023-07-11"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2023/ACTA_PLE_11072023_SIGNADA.pdf"
 pagines: 22
 paraules: 10429

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 114/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+114+AUTORITZA+A+COINVE+18092026.pdf/99dcb626-74c3-43e9-a389-8c45cc16ec3e"
-data: "2026"
+data: "2026-09-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+114+AUTORITZA+A+COINVE+18092026.pdf/99dcb626-74c3-43e9-a389-8c45cc16ec3e"
 pagines: 2
 paraules: 605

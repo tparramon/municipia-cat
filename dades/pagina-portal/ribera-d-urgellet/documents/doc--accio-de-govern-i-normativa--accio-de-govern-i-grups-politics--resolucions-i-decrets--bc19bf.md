@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 16/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+16+PRORROGA+LLIC+OBRES+JOSE+MANUEL+ALASTUEY+24022025.pdf/ab38c44a-057e-4efb-851f-7767103e66fe"
-data: "2026"
+data: "2025-02-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+16+PRORROGA+LLIC+OBRES+JOSE+MANUEL+ALASTUEY+24022025.pdf/ab38c44a-057e-4efb-851f-7767103e66fe"
 pagines: 3
 paraules: 721

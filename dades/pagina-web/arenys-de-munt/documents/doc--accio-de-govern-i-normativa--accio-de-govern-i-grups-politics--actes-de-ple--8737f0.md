@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "Acta"
 url: "https://www.arenysdemunt.cat/media/repository/anys/2023/secretaria/Acta_Ple_29-6-2023__Cartipas_municipal_.pdf"
-data: "2023"
+data: "2023-06-29"
 pdf: "https://www.arenysdemunt.cat/media/repository/anys/2023/secretaria/Acta_Ple_29-6-2023__Cartipas_municipal_.pdf"
 pagines: 30
 paraules: 8727

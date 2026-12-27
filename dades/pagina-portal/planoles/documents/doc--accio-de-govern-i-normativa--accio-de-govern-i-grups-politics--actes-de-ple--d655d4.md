@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2022/3ed78b8e-c195-4a63-abb1-77a8ae28e622/6.ACTA%20PLE%2011-07-22%20ordinari.pdf"
-data: "2011-07-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2022/3ed78b8e-c195-4a63-abb1-77a8ae28e622/6.ACTA%20PLE%2011-07-22%20ordinari.pdf"
 pagines: 36
 paraules: 15320

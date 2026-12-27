@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502540003/2018/05c6de17-afb0-4827-8a10-a39e1f99b7f3/Acta%20%20Ple%20%2021-06-2018-naut%20aran--signat.pdf"
-data: "2018"
+data: "2018-06-21"
 pdf: "https://media.seu-e.cat/acteca/2502540003/2018/05c6de17-afb0-4827-8a10-a39e1f99b7f3/Acta%20%20Ple%20%2021-06-2018-naut%20aran--signat.pdf"
 pagines: 23
 paraules: 12344

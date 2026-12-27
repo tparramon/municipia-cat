@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17172"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717290004/2013/04224a3b-c173-44d2-aa58-ee35b33cee6c/ACTA%20PLE%20EXTRAORDINARI%2027-05-13.pdf"
-data: "2027-05-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/1717290004/2013/04224a3b-c173-44d2-aa58-ee35b33cee6c/ACTA%20PLE%20EXTRAORDINARI%2027-05-13.pdf"
 pagines: 4
 paraules: 2169

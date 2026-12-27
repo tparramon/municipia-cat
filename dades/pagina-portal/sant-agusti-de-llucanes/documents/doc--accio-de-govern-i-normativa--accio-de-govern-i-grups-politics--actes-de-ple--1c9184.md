@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08195"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819570005/2024/8171c0fa-025a-4aea-a1bc-74bdf243d39e/ACTA_PLE_03-2024_14-05-2024_firmada.pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://media.seu-e.cat/acteca/819570005/2024/8171c0fa-025a-4aea-a1bc-74bdf243d39e/ACTA_PLE_03-2024_14-05-2024_firmada.pdf"
 pagines: 16
 paraules: 8223

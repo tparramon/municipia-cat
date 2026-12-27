@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722880001/2016/f879c3a3-5914-4318-9e92-f1cd3e0bc4c0/7-%20ACTA%20ple%20extraordinari%2023-09-2016.pdf"
-data: "2016"
+data: "2016-09-23"
 pdf: "https://media.seu-e.cat/acteca/1722880001/2016/f879c3a3-5914-4318-9e92-f1cd3e0bc4c0/7-%20ACTA%20ple%20extraordinari%2023-09-2016.pdf"
 pagines: 2
 paraules: 694

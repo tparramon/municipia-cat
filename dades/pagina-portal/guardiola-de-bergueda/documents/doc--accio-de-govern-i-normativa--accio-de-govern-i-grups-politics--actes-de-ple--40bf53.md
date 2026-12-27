@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809960009/2026/ac10e8bf-7bf5-476e-8f0a-b9077acc421c/20260616_Acta_Acta%20ple_ACTA%20DEL%20PLE%202026-0001%20[ACTA%20PLE%20ORDINARI%2017-03-2026].pdf"
-data: "2026"
+data: "2026-03-17"
 pdf: "https://media.seu-e.cat/acteca/809960009/2026/ac10e8bf-7bf5-476e-8f0a-b9077acc421c/20260616_Acta_Acta%20ple_ACTA%20DEL%20PLE%202026-0001%20[ACTA%20PLE%20ORDINARI%2017-03-2026].pdf"
 pagines: 12
 paraules: 6631

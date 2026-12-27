@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2025/f1830b08-27c7-4c0c-b7b0-c876ee5e7925/ACTA%20PLE%20ORDINARI%2006_18122025.pdf"
-data: "2025"
+data: "2025-12-18"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2025/f1830b08-27c7-4c0c-b7b0-c876ee5e7925/ACTA%20PLE%20ORDINARI%2006_18122025.pdf"
 pagines: 16
 paraules: 5476

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2019/deaed1fa-83d5-4e5a-9fff-2892570f1da3/1032%200005%202019%20ACTA%20%20PLE%20EXTRAORDINARI%20CONSTITUCIO%2005_15062019.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2019/deaed1fa-83d5-4e5a-9fff-2892570f1da3/1032%200005%202019%20ACTA%20%20PLE%20EXTRAORDINARI%20CONSTITUCIO%2005_15062019.pdf"
 pagines: 7
 paraules: 2652

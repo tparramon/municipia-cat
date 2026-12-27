@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2012/380ba786-d4d5-47c0-a6ce-d8559f671896/1213.03.014%20%20Ple%20ordinari%2015-11-12%20%20x%20ADM.pdf"
-data: "2015-11-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/821350006/2012/380ba786-d4d5-47c0-a6ce-d8559f671896/1213.03.014%20%20Ple%20ordinari%2015-11-12%20%20x%20ADM.pdf"
 pagines: 24
 paraules: 11298

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17191"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719100000/2012/72bd2962-7be5-4ea2-97e2-646d277461e2/ACTA%2021-03-12.pdf"
-data: "2021-03-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/1719100000/2012/72bd2962-7be5-4ea2-97e2-646d277461e2/ACTA%2021-03-12.pdf"
 pagines: 3
 paraules: 681

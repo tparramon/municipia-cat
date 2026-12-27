@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17109"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710960009/2025/2b2e3787-0eb5-4953-8974-37c9801b30a3/ACTA%20PLENARI%20MUNICIPAL%20DE%2026052025.pdf"
-data: "2025"
+data: "2025-05-26"
 pdf: "https://media.seu-e.cat/acteca/1710960009/2025/2b2e3787-0eb5-4953-8974-37c9801b30a3/ACTA%20PLENARI%20MUNICIPAL%20DE%2026052025.pdf"
 pagines: 7
 paraules: 2731

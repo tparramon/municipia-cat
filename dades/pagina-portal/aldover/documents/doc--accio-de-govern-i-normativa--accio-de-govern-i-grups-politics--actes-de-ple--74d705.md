@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43006"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300690004/2014/6f107ecd-adc8-4974-ac3a-788f9f2529ad/ACTA%20PLE%2026-09-14.doc"
-data: "2026-09-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/4300690004/2014/6f107ecd-adc8-4974-ac3a-788f9f2529ad/ACTA%20PLE%2026-09-14.doc"
 pagines: 1
 paraules: 3108

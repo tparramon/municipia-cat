@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "Acta de la Sessió Ordinària (7 de novembre de 2022) (PDF)"
 url: "https://docs.hoobaweb.com/2063/acta-ple-ordinari-7-11-2022.pdf"
-data: "2022"
+data: "2022-11-07"
 pdf: "https://docs.hoobaweb.com/2063/acta-ple-ordinari-7-11-2022.pdf"
 pagines: 29
 paraules: 10777

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08258"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825890004/2015/b8a79708-a447-4c58-9877-f32d2836e7fc/Acta%20n%fam.03_2015_Sessi%f3%20Extraordin%e0ria_04032015.pdf"
-data: "2015"
+data: "2015-03-04"
 pdf: "https://media.seu-e.cat/acteca/825890004/2015/b8a79708-a447-4c58-9877-f32d2836e7fc/Acta%20n%fam.03_2015_Sessi%f3%20Extraordin%e0ria_04032015.pdf"
 pagines: 5
 paraules: 2906

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 5/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+5+APROVA+CONVENI+CAMINS+22012025+%281%29.pdf/749e0a9d-92f9-4e03-8333-906c0714558d"
-data: "2025"
+data: "2025-01-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+5+APROVA+CONVENI+CAMINS+22012025+%281%29.pdf/749e0a9d-92f9-4e03-8333-906c0714558d"
 pagines: 3
 paraules: 1215

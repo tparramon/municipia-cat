@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08117"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811730008/2011/6170ac57-9a00-4c91-9905-1851b39acd94/ACTA%20DE%20LA%20SESSI%d3%20DEL%20PLE%20DEL%2024102011.pdf"
-data: "2011"
+data: "2011-10-24"
 pdf: "https://media.seu-e.cat/acteca/811730008/2011/6170ac57-9a00-4c91-9905-1851b39acd94/ACTA%20DE%20LA%20SESSI%d3%20DEL%20PLE%20DEL%2024102011.pdf"
 pagines: 4
 paraules: 1120

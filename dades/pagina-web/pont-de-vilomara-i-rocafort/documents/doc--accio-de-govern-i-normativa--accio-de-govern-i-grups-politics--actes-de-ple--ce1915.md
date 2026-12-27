@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple de 29 d'abril de 2026 - Extraordinari"
 url: "https://www.elpont.cat/media/repository/plens/2026/04_ABRIL/03-26_Convocatoria_ple_29-04-2026.pdf"
-data: "2026"
+data: "2026-04-29"
 pdf: "https://www.elpont.cat/media/repository/plens/2026/04_ABRIL/03-26_Convocatoria_ple_29-04-2026.pdf"
 pagines: 1
 paraules: 316

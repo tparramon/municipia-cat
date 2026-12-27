@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2026/e011aa2f-55b7-43c2-ae2b-cda56ef71db1/ACTA%20JGL%2002-02-2026%20Extraordinaria.pdf"
-data: "2026"
+data: "2026-02-02"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2026/e011aa2f-55b7-43c2-ae2b-cda56ef71db1/ACTA%20JGL%2002-02-2026%20Extraordinaria.pdf"
 pagines: 14
 paraules: 6531

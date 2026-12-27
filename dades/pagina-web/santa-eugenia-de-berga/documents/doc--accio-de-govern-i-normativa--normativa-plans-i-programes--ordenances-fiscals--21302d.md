@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08246"
 titol: "14 TAXA PER LA PRESTACIÓ DELS SERVEIS D'INTERVENCIÓ ADMINISTRATIVA EN L'ACTIVITAT DELS CIUTADANS I LES EMPRESES A TRAVÉS DEL SOTMETIMENT A PRÈVIA LLICÈNCIA, COMUNICACIÓ PRÈVIA O DECLARACIÓ R"
 url: "https://www.santaeugenia.cat/media/repository/Ordenances_fiscals/2026/14_TAXA_SERVEIS_INTERVENCIo_ADMINISTRATIVA_29122025.PDF"
-data: "2026"
+data: "2025-12-29"
 pdf: "https://www.santaeugenia.cat/media/repository/Ordenances_fiscals/2026/14_TAXA_SERVEIS_INTERVENCIo_ADMINISTRATIVA_29122025.PDF"
 pagines: 6
 paraules: 2037

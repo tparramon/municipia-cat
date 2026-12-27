@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2021/53535282-3e40-44c0-a5ac-8c2d7725f749/4%20-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2025-03-2021.pdf"
-data: "2021"
+data: "2021-03-25"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2021/53535282-3e40-44c0-a5ac-8c2d7725f749/4%20-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2025-03-2021.pdf"
 pagines: 35
 paraules: 17715

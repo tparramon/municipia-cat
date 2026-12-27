@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2015/4d580513-cd78-4d7b-9769-57c872e6fe47/Acta%20ple%20ordinari%2026-01-2015.doc"
-data: "2015"
+data: "2015-01-26"
 pdf: "https://media.seu-e.cat/acteca/822860009/2015/4d580513-cd78-4d7b-9769-57c872e6fe47/Acta%20ple%20ordinari%2026-01-2015.doc"
 pagines: 1
 paraules: 2249

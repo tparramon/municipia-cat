@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
 municipi: "08215"
 titol: "inventari de béns a 31)12)2016"
 url: "https://www.santhipolitdevoltrega.cat/media/repository/ajuntament/informacio-oficial/info-economica/0704171227_inventaridebacnsa31122016.pdf"
-data: "2016"
+data: "2016-12-31"
 pdf: "https://www.santhipolitdevoltrega.cat/media/repository/ajuntament/informacio-oficial/info-economica/0704171227_inventaridebacnsa31122016.pdf"
 pagines: 154
 paraules: 64767

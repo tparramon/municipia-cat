@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08086"
 titol: "Enllaç"
 url: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/30._Sentencia_319_2023_-_28-11-2023.pdf"
-data: "2023"
+data: "2023-11-28"
 pdf: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/30._Sentencia_319_2023_-_28-11-2023.pdf"
 pagines: 6
 paraules: 1986

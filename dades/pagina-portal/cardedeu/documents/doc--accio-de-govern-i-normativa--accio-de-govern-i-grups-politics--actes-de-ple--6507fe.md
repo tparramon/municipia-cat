@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2024/0031e77a-1122-4371-a8fc-b7cb861f7882/05%20-%20Acta%20n%BA%205%20-%20Ple%2029-05-2024%20-%20extraordinari.pdf"
-data: "2024"
+data: "2024-05-29"
 pdf: "https://media.seu-e.cat/acteca/804620002/2024/0031e77a-1122-4371-a8fc-b7cb861f7882/05%20-%20Acta%20n%BA%205%20-%20Ple%2029-05-2024%20-%20extraordinari.pdf"
 pagines: 25
 paraules: 9225

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/812870005/2015/cdad3bc2-1db4-4fe0-be1b-e89180348af0/13-ACTA%20DEL%20PLE%20%2023-11-2015.%20ORDINARI.pdf"
-data: "2015"
+data: "2015-11-23"
 pdf: "https://media.seu-e.cat/acteca/812870005/2015/cdad3bc2-1db4-4fe0-be1b-e89180348af0/13-ACTA%20DEL%20PLE%20%2023-11-2015.%20ORDINARI.pdf"
 pagines: 16
 paraules: 6093

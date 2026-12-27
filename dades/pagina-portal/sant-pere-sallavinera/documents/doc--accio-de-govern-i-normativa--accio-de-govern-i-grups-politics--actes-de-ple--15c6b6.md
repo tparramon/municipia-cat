@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08189"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818970005/2025/3b8be859-5790-4b82-bc83-c0cb4b9e1db8/Acta%20ple%2010-25%20de%2026-11-25.pdf"
-data: "2026-11-25"
+data: "2025"
 pdf: "https://media.seu-e.cat/acteca/818970005/2025/3b8be859-5790-4b82-bc83-c0cb4b9e1db8/Acta%20ple%2010-25%20de%2026-11-25.pdf"
 pagines: 7
 paraules: 3093

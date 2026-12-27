@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2022/ac482814-0ff6-4b8a-91c4-7ebd17d9f428/ACTA%20SESSIO%20NUMERO%202%20DEL%20PLE%20ORDINARI%2021-03-2022.pdf"
-data: "2022"
+data: "2022-03-21"
 pdf: "https://media.seu-e.cat/acteca/806920002/2022/ac482814-0ff6-4b8a-91c4-7ebd17d9f428/ACTA%20SESSIO%20NUMERO%202%20DEL%20PLE%20ORDINARI%2021-03-2022.pdf"
 pagines: 30
 paraules: 13858

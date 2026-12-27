@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800440003/2020/36d5dd1f-e6b3-4c37-ad31-03cb97c1dd70/Acta_03-2020_12062020_signada.pdf"
-data: "2020"
+data: "2020-06-12"
 pdf: "https://media.seu-e.cat/acteca/800440003/2020/36d5dd1f-e6b3-4c37-ad31-03cb97c1dd70/Acta_03-2020_12062020_signada.pdf"
 pagines: 10
 paraules: 4493

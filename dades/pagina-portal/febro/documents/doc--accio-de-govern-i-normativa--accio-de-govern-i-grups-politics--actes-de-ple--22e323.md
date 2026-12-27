@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305740003/2014/550ccfa3-aec4-498e-bfc1-a45c6bf6dec4/ACTA%2004PE%2022-09-2014.pdf"
-data: "2014"
+data: "2014-09-22"
 pdf: "https://media.seu-e.cat/acteca/4305740003/2014/550ccfa3-aec4-498e-bfc1-a45c6bf6dec4/ACTA%2004PE%2022-09-2014.pdf"
 pagines: 3
 paraules: 1419

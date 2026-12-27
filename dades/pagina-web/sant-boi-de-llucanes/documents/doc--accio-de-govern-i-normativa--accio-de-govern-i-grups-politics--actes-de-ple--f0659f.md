@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "Convocatòria del ple ordinari del dia 4 de novembre de 2026"
 url: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/06/CONVOC_PLE_ORDINARI_04112026_29102026.pdf"
-data: "2026"
+data: "2026-11-04"
 pdf: "https://www.santboidellucanes.cat/media/repository/actes_del_ple/2026/06/CONVOC_PLE_ORDINARI_04112026_29102026.pdf"
 pagines: 1
 paraules: 318

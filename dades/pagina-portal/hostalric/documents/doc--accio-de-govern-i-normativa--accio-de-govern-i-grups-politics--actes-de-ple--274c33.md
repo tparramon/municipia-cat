@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17083"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708340003/2021/c66e9bbe-d951-4be1-a501-b20412ccb7ad/acta%20pleo%2029032021.pdf"
-data: "2021"
+data: "2021-03-29"
 pdf: "https://media.seu-e.cat/acteca/1708340003/2021/c66e9bbe-d951-4be1-a501-b20412ccb7ad/acta%20pleo%2029032021.pdf"
 pagines: 40
 paraules: 18740

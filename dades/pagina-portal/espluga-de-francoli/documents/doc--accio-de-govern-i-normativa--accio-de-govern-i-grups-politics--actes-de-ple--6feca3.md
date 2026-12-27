@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2016/367acaee-3560-413a-8de7-d22d9bdac3ca/Esborrany%20Acta%20del%20Ple%209-2016%20de%2029-09-2016.pdf"
-data: "2016"
+data: "2016-09-29"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2016/367acaee-3560-413a-8de7-d22d9bdac3ca/Esborrany%20Acta%20del%20Ple%209-2016%20de%2029-09-2016.pdf"
 pagines: 21
 paraules: 9285

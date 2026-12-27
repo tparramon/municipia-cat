@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08195"
 titol: "Convocatòria 2a revisió compte general 2024"
 url: "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Convocatories/CONVOC_2A_REVISIO_COMPTE_GENERAL_2024_24072025.PDF"
-data: "2024"
+data: "2025-07-24"
 pdf: "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Convocatories/CONVOC_2A_REVISIO_COMPTE_GENERAL_2024_24072025.PDF"
 pagines: 1
 paraules: 251

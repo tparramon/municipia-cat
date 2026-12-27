@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2020/653b8e06-f261-4681-83d5-f73eae3712d3/6-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2008-10-2020.pdf"
-data: "2020"
+data: "2020-10-08"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2020/653b8e06-f261-4681-83d5-f73eae3712d3/6-ACTIO-ACTA%20DEL%20PLE%20ORDINARI%2008-10-2020.pdf"
 pagines: 32
 paraules: 15260

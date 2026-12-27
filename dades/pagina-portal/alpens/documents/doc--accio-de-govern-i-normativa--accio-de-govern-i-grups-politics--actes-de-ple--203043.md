@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08004"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800440003/2022/e35e0c0f-c471-4dc5-a1a8-4ac139bb6f7e/ACTA_PLE_05-2022_04-10-2022_Signada.pdf"
-data: "2022"
+data: "2022-10-04"
 pdf: "https://media.seu-e.cat/acteca/800440003/2022/e35e0c0f-c471-4dc5-a1a8-4ac139bb6f7e/ACTA_PLE_05-2022_04-10-2022_Signada.pdf"
 pagines: 16
 paraules: 8533

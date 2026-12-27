@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43124"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312480001/2021/24aa48ae-a9a6-48e5-94e7-c788c49f899a/ACTA%20PLE%208-2021%2021-12-2021.pdf"
-data: "2021"
+data: "2021-12-21"
 pdf: "https://media.seu-e.cat/acteca/4312480001/2021/24aa48ae-a9a6-48e5-94e7-c788c49f899a/ACTA%20PLE%208-2021%2021-12-2021.pdf"
 pagines: 73
 paraules: 27396

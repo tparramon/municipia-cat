@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08110"
 titol: "Document"
 url: "https://seu-e.cat/documents/804755/20288420/08_Sent%C3%A8ncia+33-2025+de+07-02-2025_GERARD+TORRES_anonimitzada.pdf/80175357-da1a-40a9-b856-9032a6dd0de7"
-data: "2025"
+data: "2025-02-07"
 pdf: "https://seu-e.cat/documents/804755/20288420/08_Sent%C3%A8ncia+33-2025+de+07-02-2025_GERARD+TORRES_anonimitzada.pdf/80175357-da1a-40a9-b856-9032a6dd0de7"
 pagines: 6
 paraules: 2170

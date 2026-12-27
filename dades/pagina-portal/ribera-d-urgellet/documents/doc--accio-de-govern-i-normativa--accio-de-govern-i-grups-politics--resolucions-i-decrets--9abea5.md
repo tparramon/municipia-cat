@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 165/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+165+APROVACIO+LLISTA+I+PROPOSTA+15122026.pdf/6da9de9d-0584-4dfc-afbd-453dd523b9c0"
-data: "2026"
+data: "2026-12-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+165+APROVACIO+LLISTA+I+PROPOSTA+15122026.pdf/6da9de9d-0584-4dfc-afbd-453dd523b9c0"
 pagines: 3
 paraules: 929

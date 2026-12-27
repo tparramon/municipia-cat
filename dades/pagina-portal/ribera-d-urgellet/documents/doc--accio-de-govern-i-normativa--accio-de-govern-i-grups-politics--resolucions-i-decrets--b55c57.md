@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 64/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+64+PAGAMENTS+ABRIL+11042024.pdf/4837104b-0d6b-4046-a451-cc4ce3edf874"
-data: "2024"
+data: "2024-04-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+64+PAGAMENTS+ABRIL+11042024.pdf/4837104b-0d6b-4046-a451-cc4ce3edf874"
 pagines: 1
 paraules: 174

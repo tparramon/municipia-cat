@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2024/2a93ffb1-aa01-4fd2-8e87-6d95ffae4bbe/ACTA%20PO%20N%daM.%209-2024%20DE%20DATA%2013-9-2024.pdf"
-data: "2024"
+data: "2024-09-13"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2024/2a93ffb1-aa01-4fd2-8e87-6d95ffae4bbe/ACTA%20PO%20N%daM.%209-2024%20DE%20DATA%2013-9-2024.pdf"
 pagines: 20
 paraules: 4201

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17118"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711810007/2018/89ab15f7-ad64-4ec6-aeaa-cc91cb8a6c3a/Acta_Ple_10_16-10-2018_S.pdf"
-data: "2018"
+data: "2018-10-16"
 pdf: "https://media.seu-e.cat/acteca/1711810007/2018/89ab15f7-ad64-4ec6-aeaa-cc91cb8a6c3a/Acta_Ple_10_16-10-2018_S.pdf"
 pagines: 10
 paraules: 2935

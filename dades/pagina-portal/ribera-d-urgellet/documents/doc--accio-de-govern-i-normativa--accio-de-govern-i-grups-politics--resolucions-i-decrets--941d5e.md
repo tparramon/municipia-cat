@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 91/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+91+LLIC+OBRES+LASEUPORC+27052024.pdf/a2a6c82e-bdf6-4455-b9b9-ae1ae5301e09"
-data: "2024"
+data: "2024-05-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+91+LLIC+OBRES+LASEUPORC+27052024.pdf/a2a6c82e-bdf6-4455-b9b9-ae1ae5301e09"
 pagines: 9
 paraules: 2342

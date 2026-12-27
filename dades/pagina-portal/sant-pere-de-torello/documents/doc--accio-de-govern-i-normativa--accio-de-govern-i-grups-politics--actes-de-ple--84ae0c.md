@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2021/c7e2a3d3-7574-4810-8717-fc92f804a356/ACTA%20PLE%20EXTRAORDINARI%20FEBRER%2022022021jh.pdf"
-data: "2021"
+data: "2021-02-22"
 pdf: "https://media.seu-e.cat/acteca/823310007/2021/c7e2a3d3-7574-4810-8717-fc92f804a356/ACTA%20PLE%20EXTRAORDINARI%20FEBRER%2022022021jh.pdf"
 pagines: 7
 paraules: 2907

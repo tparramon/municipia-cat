@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704640003/2017/c3a63cd2-ec03-4f7c-a373-10002795e9b6/ACTA%20ple%202-11-2017%20per%20penjar%20a%20la%20web.pdf"
-data: "2017"
+data: "2017-11-02"
 pdf: "https://media.seu-e.cat/acteca/1704640003/2017/c3a63cd2-ec03-4f7c-a373-10002795e9b6/ACTA%20ple%202-11-2017%20per%20penjar%20a%20la%20web.pdf"
 pagines: 9
 paraules: 2661

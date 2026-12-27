@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814450006/2019/453d3707-b4c2-4b8d-aea1-90022b0bde7b/ACTA%20PLN-2019-9%20de%2030-09-2019.pdf"
-data: "2019"
+data: "2019-09-30"
 pdf: "https://media.seu-e.cat/acteca/814450006/2019/453d3707-b4c2-4b8d-aea1-90022b0bde7b/ACTA%20PLN-2019-9%20de%2030-09-2019.pdf"
 pagines: 24
 paraules: 10289

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 141/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+141+SOL+BESTRETA+27092024.pdf/9b97fbdb-5bb9-4e47-89e0-dc6b659975dd"
-data: "2024"
+data: "2024-09-27"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+141+SOL+BESTRETA+27092024.pdf/9b97fbdb-5bb9-4e47-89e0-dc6b659975dd"
 pagines: 1
 paraules: 170

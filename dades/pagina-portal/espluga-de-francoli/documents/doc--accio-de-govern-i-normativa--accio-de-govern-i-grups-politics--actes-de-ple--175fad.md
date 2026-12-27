@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43054"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305420002/2015/86f8db05-5aa3-47ea-a394-871c015bec0a/Esborrany%20acta%20Ple%2010-2015%20de%2031-08-2015.pdf"
-data: "2015"
+data: "2015-08-31"
 pdf: "https://media.seu-e.cat/acteca/4305420002/2015/86f8db05-5aa3-47ea-a394-871c015bec0a/Esborrany%20acta%20Ple%2010-2015%20de%2031-08-2015.pdf"
 pagines: 3
 paraules: 693

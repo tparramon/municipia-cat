@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2025/60f0699b-a844-43ca-a3a8-d94372d66dff/Acta%20Ple%20ordinari%2026-6-2025.pdf"
-data: "2025"
+data: "2025-06-26"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2025/60f0699b-a844-43ca-a3a8-d94372d66dff/Acta%20Ple%20ordinari%2026-6-2025.pdf"
 pagines: 29
 paraules: 10271

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2012/18a6e9bd-bcdc-48e1-8e90-6ec7e2406aaf/ACTA%20PLE%20DE%2015-06-12..docx"
-data: "2015-06-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2012/18a6e9bd-bcdc-48e1-8e90-6ec7e2406aaf/ACTA%20PLE%20DE%2015-06-12..docx"
 pagines: 1
 paraules: 13991

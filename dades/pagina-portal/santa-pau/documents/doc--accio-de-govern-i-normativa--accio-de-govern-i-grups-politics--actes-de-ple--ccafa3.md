@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2018/0e96f29a-0a2d-439a-b67a-121a8411e4ed/PleOrdinari_21032018_signat.pdf"
-data: "2018"
+data: "2018-03-21"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2018/0e96f29a-0a2d-439a-b67a-121a8411e4ed/PleOrdinari_21032018_signat.pdf"
 pagines: 19
 paraules: 8456

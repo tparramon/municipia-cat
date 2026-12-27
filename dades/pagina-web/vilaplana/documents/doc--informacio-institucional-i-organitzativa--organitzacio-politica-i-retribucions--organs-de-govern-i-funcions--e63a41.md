@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[16.04.2015] Acta Ple Extraordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2015/282613ef-c81e-4885-aa51-6d5a51d5452c/4.-%2016-04-2015%20Extraordin%e0ria.pdf"
-data: "2015"
+data: "2015-04-16"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2015/282613ef-c81e-4885-aa51-6d5a51d5452c/4.-%2016-04-2015%20Extraordin%e0ria.pdf"
 pagines: 2
 paraules: 696

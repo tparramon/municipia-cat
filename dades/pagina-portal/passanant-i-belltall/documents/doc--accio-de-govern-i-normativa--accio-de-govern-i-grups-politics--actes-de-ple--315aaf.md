@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310160009/2020/5be2d767-2eb9-4c3b-92e1-94975e720143/Acta%2002-09-2020.pdf"
-data: "2020"
+data: "2020-09-02"
 pdf: "https://media.seu-e.cat/acteca/4310160009/2020/5be2d767-2eb9-4c3b-92e1-94975e720143/Acta%2002-09-2020.pdf"
 pagines: 31
 paraules: 12703

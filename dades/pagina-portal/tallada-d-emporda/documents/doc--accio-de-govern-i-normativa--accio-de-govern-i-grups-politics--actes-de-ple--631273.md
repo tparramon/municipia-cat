@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17195"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719590004/2018/d1ca1a18-6343-45a1-82f1-54318c6e47fa/ACTA%20JUNTA%20GOVERN%2020-02-2018.pdf"
-data: "2018"
+data: "2018-02-20"
 pdf: "https://media.seu-e.cat/acteca/1719590004/2018/d1ca1a18-6343-45a1-82f1-54318c6e47fa/ACTA%20JUNTA%20GOVERN%2020-02-2018.pdf"
 pagines: 11
 paraules: 5345

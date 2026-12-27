@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43084"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308460009/2011/65e9ce64-e5ba-431f-b8a6-1e2794d96e36/ACTA_PLE_CONSTITUCI%d3_06.2011_11062011_signada.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/4308460009/2011/65e9ce64-e5ba-431f-b8a6-1e2794d96e36/ACTA_PLE_CONSTITUCI%d3_06.2011_11062011_signada.pdf"
 pagines: 3
 paraules: 925

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710300000/2018/5303fbdc-207f-4410-9f6b-b8724010dcb3/2%20acta%20ple%2024122018.pdf"
-data: "2018"
+data: "2018-12-24"
 pdf: "https://media.seu-e.cat/acteca/1710300000/2018/5303fbdc-207f-4410-9f6b-b8724010dcb3/2%20acta%20ple%2024122018.pdf"
 pagines: 10
 paraules: 4442

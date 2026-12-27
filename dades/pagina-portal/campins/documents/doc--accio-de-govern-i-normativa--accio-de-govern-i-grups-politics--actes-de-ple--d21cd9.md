@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08039"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803990004/2020/b6fb43e8-b94a-44c4-8024-3e085f08b4ae/Acta%20Ple%20extraorinari-urgent%2028-9-2020.pdf"
-data: "2020"
+data: "2020-09-28"
 pdf: "https://media.seu-e.cat/acteca/803990004/2020/b6fb43e8-b94a-44c4-8024-3e085f08b4ae/Acta%20Ple%20extraorinari-urgent%2028-9-2020.pdf"
 pagines: 4
 paraules: 1163

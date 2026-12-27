@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17083"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1708340003/2020/e6c6b028-bc5c-459d-b657-197f1d8b076d/ple%20extraordinari%2026102020.pdf"
-data: "2020"
+data: "2020-10-26"
 pdf: "https://media.seu-e.cat/acteca/1708340003/2020/e6c6b028-bc5c-459d-b657-197f1d8b076d/ple%20extraordinari%2026102020.pdf"
 pagines: 93
 paraules: 41690

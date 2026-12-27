@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2018/8b082932-b02c-4391-9065-d451215995ed/2018_10075_ACTA_04%20SESSIO%20PLE%20AGOST%2002102018.pdf"
-data: "2018"
+data: "2018-10-02"
 pdf: "https://media.seu-e.cat/acteca/824600000/2018/8b082932-b02c-4391-9065-d451215995ed/2018_10075_ACTA_04%20SESSIO%20PLE%20AGOST%2002102018.pdf"
 pagines: 5
 paraules: 1380

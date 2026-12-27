@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2018/9e3e22f0-b90e-447f-837b-6987a75cbd9b/ACTA%2008%20%20%20%2006-09-18%20ex.pdf"
-data: "2006-09-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2018/9e3e22f0-b90e-447f-837b-6987a75cbd9b/ACTA%2008%20%20%20%2006-09-18%20ex.pdf"
 pagines: 12
 paraules: 4956

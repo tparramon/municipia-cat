@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 96/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+96++PAGAMENTS+JULIOL+web+13072022.pdf/afa0365d-1910-4941-b728-8989cd674298"
-data: "2022"
+data: "2022-07-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+96++PAGAMENTS+JULIOL+web+13072022.pdf/afa0365d-1910-4941-b728-8989cd674298"
 pagines: 1
 paraules: 132

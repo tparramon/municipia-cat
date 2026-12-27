@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2021/40f9c80d-5016-470a-adf1-12123b9f2342/ACTASESSIOEXTRAORDINARIA27092021.pdf"
-data: "2021"
+data: "2021-09-27"
 pdf: "https://media.seu-e.cat/acteca/822860009/2021/40f9c80d-5016-470a-adf1-12123b9f2342/ACTASESSIOEXTRAORDINARIA27092021.pdf"
 pagines: 4
 paraules: 1644

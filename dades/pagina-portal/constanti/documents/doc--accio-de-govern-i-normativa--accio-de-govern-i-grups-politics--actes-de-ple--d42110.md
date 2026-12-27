@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2026/82517572-fe5d-48f8-a211-e70dc3ee4246/ACTA%20AP%2001-26%20%20%20-%20%2012-02-26.pdf"
-data: "2012-02-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2026/82517572-fe5d-48f8-a211-e70dc3ee4246/ACTA%20AP%2001-26%20%20%20-%20%2012-02-26.pdf"
 pagines: 22
 paraules: 10134

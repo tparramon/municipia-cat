@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2020/28b9b143-2081-4093-96a1-757db9e56608/Acta%20Ple%20ordinari%2023-9-2020.pdf"
-data: "2020"
+data: "2020-09-23"
 pdf: "https://media.seu-e.cat/acteca/820740003/2020/28b9b143-2081-4093-96a1-757db9e56608/Acta%20Ple%20ordinari%2023-9-2020.pdf"
 pagines: 65
 paraules: 26570

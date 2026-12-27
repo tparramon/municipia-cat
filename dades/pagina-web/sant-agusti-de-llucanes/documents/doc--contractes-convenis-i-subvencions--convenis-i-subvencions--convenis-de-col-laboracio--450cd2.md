@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08195"
 titol: "Conveni per l'execució de l'estratègia de mobilitat de la comarca d'Osona durant el període 2026-2032"
 url: "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Convenis/mobilitat/CONV_CCO_SAGUSTILLU_MOBILITAT_12022026.pdf"
-data: "2026"
+data: "2026-02-12"
 pdf: "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Convenis/mobilitat/CONV_CCO_SAGUSTILLU_MOBILITAT_12022026.pdf"
 pagines: 6
 paraules: 2498

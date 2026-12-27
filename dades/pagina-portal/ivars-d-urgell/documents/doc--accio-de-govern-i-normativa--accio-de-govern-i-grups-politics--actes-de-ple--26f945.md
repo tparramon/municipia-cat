@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25113"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511370005/2022/ba87f34f-00d4-4ce9-8e84-4c1a78df3826/9%20ACTA%20PLE%2016-11-2022.pdf"
-data: "2022"
+data: "2022-11-16"
 pdf: "https://media.seu-e.cat/acteca/2511370005/2022/ba87f34f-00d4-4ce9-8e84-4c1a78df3826/9%20ACTA%20PLE%2016-11-2022.pdf"
 pagines: 15
 paraules: 6512

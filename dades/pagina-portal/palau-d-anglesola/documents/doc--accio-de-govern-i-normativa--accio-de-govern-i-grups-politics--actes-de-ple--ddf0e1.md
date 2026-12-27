@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2020/9ea092b0-cdab-4360-8012-36f392306a22/6.-%20Ple%20ordinari%2023-12-2021.pdf"
-data: "2020"
+data: "2021-12-23"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2020/9ea092b0-cdab-4360-8012-36f392306a22/6.-%20Ple%20ordinari%2023-12-2021.pdf"
 pagines: 18
 paraules: 7070

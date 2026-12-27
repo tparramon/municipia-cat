@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni estudiant Punt Jove"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_ESTUDIANT-EN-PRACTIQUES-PUNT-JOVE-NOA_05062023.pdf"
-data: "2024"
+data: "2023-06-05"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_ESTUDIANT-EN-PRACTIQUES-PUNT-JOVE-NOA_05062023.pdf"
 pagines: 4
 paraules: 1977

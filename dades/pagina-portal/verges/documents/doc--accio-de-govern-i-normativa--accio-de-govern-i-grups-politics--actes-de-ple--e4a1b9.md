@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17211"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721160009/2023/5dd5d24b-ba5e-4e70-9a3f-a1b0e1cbf350/PEU%2009022023%20-%201.pdf"
-data: "2023"
+data: "2023-02-09"
 pdf: "https://media.seu-e.cat/acteca/1721160009/2023/5dd5d24b-ba5e-4e70-9a3f-a1b0e1cbf350/PEU%2009022023%20-%201.pdf"
 pagines: 6
 paraules: 2912

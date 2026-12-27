@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 15/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+15+ISIDRE+DOMENJ%C3%93+CREU+SANT+JORDI+02022024.pdf/a129b3f3-b400-46cb-bf35-e62df0eb4215"
-data: "2024"
+data: "2024-02-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+15+ISIDRE+DOMENJ%C3%93+CREU+SANT+JORDI+02022024.pdf/a129b3f3-b400-46cb-bf35-e62df0eb4215"
 pagines: 1
 paraules: 241

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2024/0522d853-2c18-4ea2-a76a-83e3784ce171/ACTA%20PLE%20ORD%20ABRIL%2017042024.pdf"
-data: "2024"
+data: "2024-04-17"
 pdf: "https://media.seu-e.cat/acteca/802530008/2024/0522d853-2c18-4ea2-a76a-83e3784ce171/ACTA%20PLE%20ORD%20ABRIL%2017042024.pdf"
 pagines: 20
 paraules: 8090

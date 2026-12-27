@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2017/74abb1ab-741f-4303-8c23-aadd6ae4c9a0/3.%20Acta%20PO%2010-04-17.docx"
-data: "2010-04-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/803120002/2017/74abb1ab-741f-4303-8c23-aadd6ae4c9a0/3.%20Acta%20PO%2010-04-17.docx"
 pagines: 1
 paraules: 3626

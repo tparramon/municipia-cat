@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2021/30de14b8-9faa-4ee0-8de8-291e102ea063/Acta%20JGL%20de%2016112021.pdf"
-data: "2021"
+data: "2021-11-16"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2021/30de14b8-9faa-4ee0-8de8-291e102ea063/Acta%20JGL%20de%2016112021.pdf"
 pagines: 4
 paraules: 1306

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08145"
 titol: "Pressupost 2018. Modificació de pressupost 007/2018"
 url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2018/acord-del-ple-modificacio-pressupost-07_2018-29052018.pdf/view"
-data: "2018"
+data: "2018-05-29"
 pdf: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions/pressupost-municipal-2018/acord-del-ple-modificacio-pressupost-07_2018-29052018.pdf/view"
 pagines: 5
 paraules: 654

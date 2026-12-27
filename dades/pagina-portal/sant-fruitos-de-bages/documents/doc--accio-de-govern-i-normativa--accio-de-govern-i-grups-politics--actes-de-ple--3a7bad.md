@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2022/ed24cfb1-296d-45c3-992c-11a09fe6d961/20221007%20Enlace%20para%20descargarse%20ACTA%20PLENO%2013-10-2022.pdf"
-data: "2022"
+data: "2022-10-13"
 pdf: "https://media.seu-e.cat/acteca/821350006/2022/ed24cfb1-296d-45c3-992c-11a09fe6d961/20221007%20Enlace%20para%20descargarse%20ACTA%20PLENO%2013-10-2022.pdf"
 pagines: 1
 paraules: 87

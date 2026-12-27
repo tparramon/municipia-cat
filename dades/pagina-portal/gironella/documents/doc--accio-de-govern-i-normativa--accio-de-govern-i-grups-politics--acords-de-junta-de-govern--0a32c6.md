@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08092"
 titol: "Acta Junta de Govern Local 2026-0029"
 url: "https://seu-e.cat/documents/2875785/5056184/ACTA_JGL_0029+%5BJGL+2026-09-29%5D.pdf/94438b8e-ad52-4cc7-8340-956a98c2f48d"
-data: "2026"
+data: "2026-09-29"
 pdf: "https://seu-e.cat/documents/2875785/5056184/ACTA_JGL_0029+%5BJGL+2026-09-29%5D.pdf/94438b8e-ad52-4cc7-8340-956a98c2f48d"
 pagines: 34
 paraules: 8534

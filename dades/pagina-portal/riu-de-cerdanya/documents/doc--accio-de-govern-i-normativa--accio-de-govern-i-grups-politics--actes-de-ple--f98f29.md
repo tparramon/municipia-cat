@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25913"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2591390004/2025/565d934d-1283-45b7-beb1-4904685e690a/ACTA%20SESSI%d3%2004082025.pdf"
-data: "2025"
+data: "2025-08-04"
 pdf: "https://media.seu-e.cat/acteca/2591390004/2025/565d934d-1283-45b7-beb1-4904685e690a/ACTA%20SESSI%d3%2004082025.pdf"
 pagines: 4
 paraules: 1192

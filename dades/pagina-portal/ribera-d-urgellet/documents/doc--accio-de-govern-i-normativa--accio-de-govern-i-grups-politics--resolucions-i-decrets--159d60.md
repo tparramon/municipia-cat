@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 23/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+23+LLIC+OBRES+ARSEU+PROMOCIONS+19022024.pdf/7103d07a-0950-4580-bd36-2e9c38c018f5"
-data: "2024"
+data: "2024-02-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+23+LLIC+OBRES+ARSEU+PROMOCIONS+19022024.pdf/7103d07a-0950-4580-bd36-2e9c38c018f5"
 pagines: 5
 paraules: 1300

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2025/53e1fba5-9e0f-48a1-858e-6eda550ac542/ACTA%20JGL%2025022025.pdf"
-data: "2025"
+data: "2025-02-25"
 pdf: "https://media.seu-e.cat/acteca/823970005/2025/53e1fba5-9e0f-48a1-858e-6eda550ac542/ACTA%20JGL%2025022025.pdf"
 pagines: 26
 paraules: 11399

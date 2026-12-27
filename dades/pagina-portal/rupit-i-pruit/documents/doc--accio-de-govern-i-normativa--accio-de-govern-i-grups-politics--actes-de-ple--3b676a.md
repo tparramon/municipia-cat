@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2023/dbe37d34-290a-46a0-9214-d25032d081fb/ACTA_PLE__MES%20DE%20FEBRER_11052023.PDF"
-data: "2023"
+data: "2023-05-11"
 pdf: "https://media.seu-e.cat/acteca/890190004/2023/dbe37d34-290a-46a0-9214-d25032d081fb/ACTA_PLE__MES%20DE%20FEBRER_11052023.PDF"
 pagines: 13
 paraules: 4778

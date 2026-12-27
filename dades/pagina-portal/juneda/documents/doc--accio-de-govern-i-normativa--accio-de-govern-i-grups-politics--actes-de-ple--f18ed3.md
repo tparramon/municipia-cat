@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2024/c89f10bd-b96f-4573-9cc4-f106c4835b04/20241030_Acta_Acta%20ple_ACTA%20PLE%202024-0007%20[Acta%20sessi%f3%20Ple%20extraordinari%2029-10-2024].pdf"
-data: "2024"
+data: "2024-10-29"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2024/c89f10bd-b96f-4573-9cc4-f106c4835b04/20241030_Acta_Acta%20ple_ACTA%20PLE%202024-0007%20[Acta%20sessi%f3%20Ple%20extraordinari%2029-10-2024].pdf"
 pagines: 20
 paraules: 6601

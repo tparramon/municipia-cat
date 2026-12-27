@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 117/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+117+LLIC+OBRES+JOSEP+MEYA+20092021.pdf/1f702a0c-658f-4680-8a12-b45b8c2dab3d"
-data: "2021"
+data: "2021-09-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+117+LLIC+OBRES+JOSEP+MEYA+20092021.pdf/1f702a0c-658f-4680-8a12-b45b8c2dab3d"
 pagines: 2
 paraules: 578

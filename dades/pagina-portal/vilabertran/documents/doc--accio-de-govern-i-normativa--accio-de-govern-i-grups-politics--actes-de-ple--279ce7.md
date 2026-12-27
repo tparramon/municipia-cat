@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2022/28a51e50-8915-4437-9898-ecebec293336/Acta%20Ple%20de%2010032022.pdf"
-data: "2022"
+data: "2022-03-10"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2022/28a51e50-8915-4437-9898-ecebec293336/Acta%20Ple%20de%2010032022.pdf"
 pagines: 20
 paraules: 8555

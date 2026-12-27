@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08028"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802880001/2024/60fb25fa-2db8-4035-a984-875b891935a4/08-%2012_02%20Acta%20ple%20ordinari%2002-12-2024.pdf"
-data: "2024"
+data: "2024-12-02"
 pdf: "https://media.seu-e.cat/acteca/802880001/2024/60fb25fa-2db8-4035-a984-875b891935a4/08-%2012_02%20Acta%20ple%20ordinari%2002-12-2024.pdf"
 pagines: 20
 paraules: 8198

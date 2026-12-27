@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2026/8920512b-f809-49f9-8994-87aaafba813e/6.%20ACTA%20DEL%20PLE%202026-0006%20[Acta%20sessi%f3%20extraordin%e0ria%2029-06-2026].pdf"
-data: "2026"
+data: "2026-06-29"
 pdf: "https://media.seu-e.cat/acteca/803120002/2026/8920512b-f809-49f9-8994-87aaafba813e/6.%20ACTA%20DEL%20PLE%202026-0006%20[Acta%20sessi%f3%20extraordin%e0ria%2029-06-2026].pdf"
 pagines: 21
 paraules: 8853

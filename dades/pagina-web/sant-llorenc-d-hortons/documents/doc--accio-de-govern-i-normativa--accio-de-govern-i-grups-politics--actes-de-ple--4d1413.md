@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08222"
 titol: "Anunci"
 url: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2025/ANUNCI_PLE_04_04062025.pdf"
-data: "2025"
+data: "2025-06-04"
 pdf: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2025/ANUNCI_PLE_04_04062025.pdf"
 pagines: 3
 paraules: 808

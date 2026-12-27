@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2018/bba576f9-377d-466a-8c90-29172b69ac81/04%20Acta_Ple_13_setembre_26092018.pdf"
-data: "2018"
+data: "2018-09-26"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2018/bba576f9-377d-466a-8c90-29172b69ac81/04%20Acta_Ple_13_setembre_26092018.pdf"
 pagines: 6
 paraules: 2129

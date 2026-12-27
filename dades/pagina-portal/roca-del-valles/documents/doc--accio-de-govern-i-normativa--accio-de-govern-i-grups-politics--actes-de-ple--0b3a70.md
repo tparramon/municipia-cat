@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08181"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818100000/2012/1bc7f96f-02d7-4e7c-900a-6e471488216c/acta20-12-2012.doc"
-data: "2012"
+data: "2012-12-20"
 pdf: "https://media.seu-e.cat/acteca/818100000/2012/1bc7f96f-02d7-4e7c-900a-6e471488216c/acta20-12-2012.doc"
 pagines: 1
 paraules: 62451

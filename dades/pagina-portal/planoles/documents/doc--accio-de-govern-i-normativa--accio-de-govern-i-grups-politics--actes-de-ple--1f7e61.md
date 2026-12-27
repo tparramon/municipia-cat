@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17134"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713490004/2022/6acd2dc8-e580-4c7e-9642-de6a69d02ba6/7.ACTA%20PLE%2005-09-22%20ordinari.pdf"
-data: "2005-09-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/1713490004/2022/6acd2dc8-e580-4c7e-9642-de6a69d02ba6/7.ACTA%20PLE%2005-09-22%20ordinari.pdf"
 pagines: 17
 paraules: 6740

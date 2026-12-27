@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08281"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828190004/2013/2c37d025-dae0-4009-937d-6357509db836/6-PLE2013-09-19%20-%20Ordinari.pdf"
-data: "2013"
+data: "2013-09-19"
 pdf: "https://media.seu-e.cat/acteca/828190004/2013/2c37d025-dae0-4009-937d-6357509db836/6-PLE2013-09-19%20-%20Ordinari.pdf"
 pagines: 32
 paraules: 16951

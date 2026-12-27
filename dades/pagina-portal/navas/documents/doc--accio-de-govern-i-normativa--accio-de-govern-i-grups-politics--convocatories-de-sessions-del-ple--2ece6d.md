@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08141"
 titol: "Ple muncipal ordinari 2023 nº2 (20/03/23)"
 url: "https://seu-e.cat/documents/28853/0/20-03-2023.pdf/b7b68465-be0b-4657-adc5-d3ff056a43b4"
-data: "2023"
+data: "2023-03-20"
 pdf: "https://seu-e.cat/documents/28853/0/20-03-2023.pdf/b7b68465-be0b-4657-adc5-d3ff056a43b4"
 pagines: 1
 paraules: 208

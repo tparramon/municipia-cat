@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 147/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+147+IGNASI+MARTIN+01122021.pdf/7aa3487b-c944-40ef-9d00-f91564118c4b"
-data: "2021"
+data: "2021-12-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+147+IGNASI+MARTIN+01122021.pdf/7aa3487b-c944-40ef-9d00-f91564118c4b"
 pagines: 1
 paraules: 145

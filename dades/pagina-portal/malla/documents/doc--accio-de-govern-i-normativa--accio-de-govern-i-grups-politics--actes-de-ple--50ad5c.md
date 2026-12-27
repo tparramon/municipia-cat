@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811150006/2011/3556ee7b-8d58-4017-905d-e7068b652861/1-Ple%20ORDINARI%2024-01-2011-APROVADA.doc"
-data: "2011"
+data: "2011-01-24"
 pdf: "https://media.seu-e.cat/acteca/811150006/2011/3556ee7b-8d58-4017-905d-e7068b652861/1-Ple%20ORDINARI%2024-01-2011-APROVADA.doc"
 pagines: 1
 paraules: 3105

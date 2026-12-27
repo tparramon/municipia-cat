@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2021/35b10417-ced8-4904-94ac-ce3831992f77/1032%200004%202021%20ACTA%20PLE%20EXTRAORDINARI%2004_01062021.pdf"
-data: "2021"
+data: "2021-06-01"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2021/35b10417-ced8-4904-94ac-ce3831992f77/1032%200004%202021%20ACTA%20PLE%20EXTRAORDINARI%2004_01062021.pdf"
 pagines: 9
 paraules: 3931

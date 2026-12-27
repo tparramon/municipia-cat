@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2019/3d6a5fec-87f8-466d-826e-3349fd195e0a/7%20-%20PLE%20SC%2015-6-2019%20-%20Sessio%20Constitutiva.pdf"
-data: "2019"
+data: "2019-06-15"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2019/3d6a5fec-87f8-466d-826e-3349fd195e0a/7%20-%20PLE%20SC%2015-6-2019%20-%20Sessio%20Constitutiva.pdf"
 pagines: 8
 paraules: 3132

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2016/ace297c3-c9ca-4411-8fef-49094c719db5/Esborrany%20acta%202016-08-17_OK.pdf"
-data: "2016"
+data: "2016-08-17"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2016/ace297c3-c9ca-4411-8fef-49094c719db5/Esborrany%20acta%202016-08-17_OK.pdf"
 pagines: 4
 paraules: 1417

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17171"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717140003/2026/3c6b4dd3-c549-4a7e-9636-b2c108831f0c/ACTA%20PLE%20ORDINARI%2027-08-2026.pdf"
-data: "2026"
+data: "2026-08-27"
 pdf: "https://media.seu-e.cat/acteca/1717140003/2026/3c6b4dd3-c549-4a7e-9636-b2c108831f0c/ACTA%20PLE%20ORDINARI%2027-08-2026.pdf"
 pagines: 4
 paraules: 1708

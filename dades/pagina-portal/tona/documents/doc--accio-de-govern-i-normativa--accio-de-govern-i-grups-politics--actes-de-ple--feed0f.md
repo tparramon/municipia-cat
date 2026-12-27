@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2016/f4097d7b-90b6-4171-91de-8583d896fe74/Anunci%20Ple%2027-04-2016.pdf"
-data: "2016"
+data: "2016-04-27"
 pdf: "https://media.seu-e.cat/acteca/828300000/2016/f4097d7b-90b6-4171-91de-8583d896fe74/Anunci%20Ple%2027-04-2016.pdf"
 pagines: 1
 paraules: 300

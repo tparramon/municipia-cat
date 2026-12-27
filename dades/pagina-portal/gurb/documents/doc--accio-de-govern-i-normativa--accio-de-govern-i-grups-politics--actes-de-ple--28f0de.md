@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2020/b7929d6d-1326-43c9-9f37-bdaaf74fae0f/ACTA%20OCTUBRE%2026102020.pdf"
-data: "2020"
+data: "2020-10-26"
 pdf: "https://media.seu-e.cat/acteca/810000000/2020/b7929d6d-1326-43c9-9f37-bdaaf74fae0f/ACTA%20OCTUBRE%2026102020.pdf"
 pagines: 36
 paraules: 2394

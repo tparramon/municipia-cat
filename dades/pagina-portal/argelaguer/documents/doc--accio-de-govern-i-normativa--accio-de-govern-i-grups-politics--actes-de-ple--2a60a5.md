@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2020/8311c0f9-1d60-42fb-b7ae-0842b310a2c8/ACTA%20PLE%2016062020%20SIGNADA.pdf"
-data: "2020"
+data: "2020-06-16"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2020/8311c0f9-1d60-42fb-b7ae-0842b310a2c8/ACTA%20PLE%2016062020%20SIGNADA.pdf"
 pagines: 6
 paraules: 409

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2015/2203fbbf-f944-42e1-9aec-0dde0646b243/Acta_13_Ple%20extraordinari%2029-10-2015.pdf"
-data: "2015"
+data: "2015-10-29"
 pdf: "https://media.seu-e.cat/acteca/810690004/2015/2203fbbf-f944-42e1-9aec-0dde0646b243/Acta_13_Ple%20extraordinari%2029-10-2015.pdf"
 pagines: 86
 paraules: 42624

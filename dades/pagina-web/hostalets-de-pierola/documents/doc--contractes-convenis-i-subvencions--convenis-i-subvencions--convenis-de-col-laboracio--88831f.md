@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni TIF C. Comarcal"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_ENCARREC-DE-GESTIO-C.COMARCAL-I-AJUNTAMENT-TIF-ANTICIPADA-2023-LINIA-ACOL_07112023.pdf"
-data: "2024"
+data: "2023-11-07"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_ENCARREC-DE-GESTIO-C.COMARCAL-I-AJUNTAMENT-TIF-ANTICIPADA-2023-LINIA-ACOL_07112023.pdf"
 pagines: 11
 paraules: 5022

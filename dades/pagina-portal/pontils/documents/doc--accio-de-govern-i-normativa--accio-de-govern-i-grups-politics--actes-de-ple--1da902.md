@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43141"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314180001/2023/aeb4518f-0f2e-44e9-a80d-3232d9444f55/pleordinari18122023pontils.pdf"
-data: "2023"
+data: "2023-12-18"
 pdf: "https://media.seu-e.cat/acteca/4314180001/2023/aeb4518f-0f2e-44e9-a80d-3232d9444f55/pleordinari18122023pontils.pdf"
 pagines: 11
 paraules: 4874

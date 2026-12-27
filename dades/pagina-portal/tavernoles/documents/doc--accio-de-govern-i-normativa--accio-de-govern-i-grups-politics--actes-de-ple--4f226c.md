@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2026/8c95a800-325e-4b3f-98e3-c8d458460086/ACTA%20PLE%20SESSIO%20EXTRAORDINARIA%2028052026.pdf"
-data: "2026"
+data: "2026-05-28"
 pdf: "https://media.seu-e.cat/acteca/827500000/2026/8c95a800-325e-4b3f-98e3-c8d458460086/ACTA%20PLE%20SESSIO%20EXTRAORDINARIA%2028052026.pdf"
 pagines: 5
 paraules: 2044

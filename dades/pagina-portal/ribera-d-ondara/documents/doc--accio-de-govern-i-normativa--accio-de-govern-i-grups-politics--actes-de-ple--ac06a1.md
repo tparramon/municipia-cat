@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2590590004/2023/d439d81d-36b1-445d-8467-c3b1018fcae9/ACTA%20CARTIP%c0S%20NUM%207-2023%20DE%2020-07-2023%20EXTRACTE.pdf"
-data: "2023"
+data: "2023-07-20"
 pdf: "https://media.seu-e.cat/acteca/2590590004/2023/d439d81d-36b1-445d-8467-c3b1018fcae9/ACTA%20CARTIP%c0S%20NUM%207-2023%20DE%2020-07-2023%20EXTRACTE.pdf"
 pagines: 11
 paraules: 3588

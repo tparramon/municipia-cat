@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08007"
 titol: "Junta de Govern de 8 de febrer de 2016"
 url: "https://seu-e.cat/documents/2474803/3390323/ACORDS+JUNTA+08022016.pdf/89bdd93d-6b0b-417b-ad9e-f5cd53f43046"
-data: "2016"
+data: "2016-02-08"
 pdf: "https://seu-e.cat/documents/2474803/3390323/ACORDS+JUNTA+08022016.pdf/89bdd93d-6b0b-417b-ad9e-f5cd53f43046"
 pagines: 19
 paraules: 10905

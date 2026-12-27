@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 120/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+120+ASSABENTAT+DOLORS+TRAVE+02082024.pdf/04438e62-4fca-44d5-9fac-cab2abd7fc3b"
-data: "2024"
+data: "2024-08-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+120+ASSABENTAT+DOLORS+TRAVE+02082024.pdf/04438e62-4fca-44d5-9fac-cab2abd7fc3b"
 pagines: 2
 paraules: 297

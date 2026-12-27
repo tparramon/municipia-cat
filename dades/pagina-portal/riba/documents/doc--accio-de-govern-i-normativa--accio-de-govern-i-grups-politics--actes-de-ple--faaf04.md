@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43124"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312480001/2023/1e3535a6-1c0c-49c8-a49e-f742b442bd6a/ACTA%202-2023%2007-02-2023.pdf"
-data: "2023"
+data: "2023-02-07"
 pdf: "https://media.seu-e.cat/acteca/4312480001/2023/1e3535a6-1c0c-49c8-a49e-f742b442bd6a/ACTA%202-2023%2007-02-2023.pdf"
 pagines: 13
 paraules: 5032

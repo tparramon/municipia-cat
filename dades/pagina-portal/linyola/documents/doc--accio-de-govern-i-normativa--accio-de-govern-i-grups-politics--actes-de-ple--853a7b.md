@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2020/bca94e29-487a-487f-ac18-b756acff878d/4%20-%20PLE%20SO%2030-7-2020.pdf"
-data: "2020"
+data: "2020-07-30"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2020/bca94e29-487a-487f-ac18-b756acff878d/4%20-%20PLE%20SO%2030-7-2020.pdf"
 pagines: 25
 paraules: 16543

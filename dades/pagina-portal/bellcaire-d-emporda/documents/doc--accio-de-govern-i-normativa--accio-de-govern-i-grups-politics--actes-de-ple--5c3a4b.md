@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701820002/2020/35f78670-ce09-4d97-9efc-a467e819a9e1/ACTA%20PLE%20EXTRAORDINARI%2006112020.pdf"
-data: "2020"
+data: "2020-11-06"
 pdf: "https://media.seu-e.cat/acteca/1701820002/2020/35f78670-ce09-4d97-9efc-a467e819a9e1/ACTA%20PLE%20EXTRAORDINARI%2006112020.pdf"
 pagines: 11
 paraules: 2255

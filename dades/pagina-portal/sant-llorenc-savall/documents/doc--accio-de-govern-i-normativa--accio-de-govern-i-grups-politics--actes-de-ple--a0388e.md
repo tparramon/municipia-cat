@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2022/d1a4420e-132e-495f-acab-3686b854e8dc/ACTA%20PLE%20MUNICIPAL%2031-3-2022.pdf"
-data: "2022"
+data: "2022-03-31"
 pdf: "https://media.seu-e.cat/acteca/822330008/2022/d1a4420e-132e-495f-acab-3686b854e8dc/ACTA%20PLE%20MUNICIPAL%2031-3-2022.pdf"
 pagines: 3
 paraules: 1102

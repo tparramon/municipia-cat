@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Convocatòria del Ple ordinari del dia 28 de gener de 2025"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2025/1_2025_28012025/DEC_CONVOCATORIA_PLE_ORDINARI_28042025_21012025.pdf"
-data: "2025"
+data: "2025-01-28"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2025/1_2025_28012025/DEC_CONVOCATORIA_PLE_ORDINARI_28042025_21012025.pdf"
 pagines: 1
 paraules: 396

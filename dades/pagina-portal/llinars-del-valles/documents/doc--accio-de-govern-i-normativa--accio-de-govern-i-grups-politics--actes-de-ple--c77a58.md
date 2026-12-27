@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2011/80677ed2-fc52-461e-8d39-a946f535aa9b/Acta%20Ple%20del%20cartipa%e7%2021-06-11.pdf"
-data: "2021-06-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/810690004/2011/80677ed2-fc52-461e-8d39-a946f535aa9b/Acta%20Ple%20del%20cartipa%e7%2021-06-11.pdf"
 pagines: 16
 paraules: 7885

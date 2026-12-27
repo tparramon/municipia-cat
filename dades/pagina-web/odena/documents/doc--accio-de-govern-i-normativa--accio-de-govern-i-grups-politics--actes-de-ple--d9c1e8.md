@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08143"
 titol: "Acta de sessió de ple de 5 de febrer de 2026"
 url: "https://www.odena.cat/media/repository/actes_del_ple/plens_2026/20260310_Acta_Acta_ple_ACTA_DEL_PLE_MUNICIPAL_2026-0002__Acta_aprovada_Ple_05-02-2026_.pdf"
-data: "2026"
+data: "2026-02-05"
 pdf: "https://www.odena.cat/media/repository/actes_del_ple/plens_2026/20260310_Acta_Acta_ple_ACTA_DEL_PLE_MUNICIPAL_2026-0002__Acta_aprovada_Ple_05-02-2026_.pdf"
 pagines: 39
 paraules: 13831

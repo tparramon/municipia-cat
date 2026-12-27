@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2022/a774d2ba-ce01-4385-b976-6307fc07b2ac/Ple%20ord.%2004-10-22.pdf"
-data: "2004-10-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2022/a774d2ba-ce01-4385-b976-6307fc07b2ac/Ple%20ord.%2004-10-22.pdf"
 pagines: 3
 paraules: 1024

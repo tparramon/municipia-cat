@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2025/36efd648-d479-4515-8655-3e7a83074de7/3-ACTA_PLE_17-06-2025_ordin%e0ria_signada.pdf"
-data: "2025"
+data: "2025-06-17"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2025/36efd648-d479-4515-8655-3e7a83074de7/3-ACTA_PLE_17-06-2025_ordin%e0ria_signada.pdf"
 pagines: 45
 paraules: 17789

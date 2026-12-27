@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2017/d4594206-34f8-4cbb-9796-5487e1fa2fde/Acta%20Sessi%f3%20del%20Ple%20Ordinari%20n%famero%202-2017%20de%2016-02-2017.pdf"
-data: "2017"
+data: "2017-02-16"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2017/d4594206-34f8-4cbb-9796-5487e1fa2fde/Acta%20Sessi%f3%20del%20Ple%20Ordinari%20n%famero%202-2017%20de%2016-02-2017.pdf"
 pagines: 20
 paraules: 9173

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2019/76bbedeb-3e59-44c0-afac-75bebff0db80/Acta%207%20ordinaria%20de%2031-07-2019.pdf"
-data: "2019"
+data: "2019-07-31"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2019/76bbedeb-3e59-44c0-afac-75bebff0db80/Acta%207%20ordinaria%20de%2031-07-2019.pdf"
 pagines: 12
 paraules: 3546

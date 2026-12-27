@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "A2 - Aprovació modificació de crèdit núm. 09/2026 per suplement de crèdit"
 url: "https://www.bruc.cat/media/repository/plens/2026/17062026/A2_PROPOSTAACORDMC0920261781288567188.pdf.pdf"
-data: "2026"
+data: "2026-06-17"
 pdf: "https://www.bruc.cat/media/repository/plens/2026/17062026/A2_PROPOSTAACORDMC0920261781288567188.pdf.pdf"
 pagines: 1
 paraules: 409

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501220002/2013/2707034e-10e6-4ee9-95b7-76b57fe7e87d/actape17122013ordbin.pdf"
-data: "2013"
+data: "2013-12-17"
 pdf: "https://media.seu-e.cat/acteca/2501220002/2013/2707034e-10e6-4ee9-95b7-76b57fe7e87d/actape17122013ordbin.pdf"
 pagines: 15
 paraules: 8181

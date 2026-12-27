@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790320002/2021/f715bba4-d310-4b8a-9204-9bd70e13f587/ACTA%20PLE%203%20DE%20NOVEMBRE%2027122021.pdf"
-data: "2021"
+data: "2021-12-27"
 pdf: "https://media.seu-e.cat/acteca/1790320002/2021/f715bba4-d310-4b8a-9204-9bd70e13f587/ACTA%20PLE%203%20DE%20NOVEMBRE%2027122021.pdf"
 pagines: 2
 paraules: 796

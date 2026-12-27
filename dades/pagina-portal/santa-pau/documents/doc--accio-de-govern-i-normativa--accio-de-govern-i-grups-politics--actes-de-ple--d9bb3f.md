@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2023/13d04981-ebdc-4524-b3ef-1dbc50f2e084/Acta_Ple_28062023.pdf"
-data: "2023"
+data: "2023-06-28"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2023/13d04981-ebdc-4524-b3ef-1dbc50f2e084/Acta_Ple_28062023.pdf"
 pagines: 2
 paraules: 481

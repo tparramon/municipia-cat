@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2011/8a4427fc-7807-4d4b-919a-31ff77f41b2b/ACTA%20PLE%20ORDINARI%201%20DE%2026-01-2011-AJUNTAMENT%20DE%20TONA.doc"
-data: "2011"
+data: "2011-01-26"
 pdf: "https://media.seu-e.cat/acteca/828300000/2011/8a4427fc-7807-4d4b-919a-31ff77f41b2b/ACTA%20PLE%20ORDINARI%201%20DE%2026-01-2011-AJUNTAMENT%20DE%20TONA.doc"
 pagines: 1
 paraules: 11173

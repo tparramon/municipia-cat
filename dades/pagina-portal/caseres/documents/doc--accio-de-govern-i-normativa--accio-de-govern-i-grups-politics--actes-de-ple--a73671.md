@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304190004/2019/c84b0e82-60b7-49c4-be8a-aba9bdb8bb79/Acta%20Ple%20Ord%2020-03-19.pdf"
-data: "2020-03-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4304190004/2019/c84b0e82-60b7-49c4-be8a-aba9bdb8bb79/Acta%20Ple%20Ord%2020-03-19.pdf"
 pagines: 41
 paraules: 15076

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2018/e61af1e3-1973-4caa-b3a3-a5623d73cb4f/10.%20Acta%2029-11-2018%20anonimitzada.pdf"
-data: "2018"
+data: "2018-11-29"
 pdf: "https://media.seu-e.cat/acteca/801800000/2018/e61af1e3-1973-4caa-b3a3-a5623d73cb4f/10.%20Acta%2029-11-2018%20anonimitzada.pdf"
 pagines: 19
 paraules: 6904

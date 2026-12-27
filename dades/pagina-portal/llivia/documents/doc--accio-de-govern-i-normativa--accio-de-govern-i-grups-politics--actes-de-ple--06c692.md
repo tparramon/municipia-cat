@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2016/2b48a606-53c1-4bc9-86e1-b5f1817ace3c/Acta%20Sessi%f3%20n%fam.7-2016%20de%2012-01-2017.pdf"
-data: "2016"
+data: "2017-01-12"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2016/2b48a606-53c1-4bc9-86e1-b5f1817ace3c/Acta%20Sessi%f3%20n%fam.7-2016%20de%2012-01-2017.pdf"
 pagines: 12
 paraules: 3629

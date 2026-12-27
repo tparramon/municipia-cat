@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08086"
 titol: "Enllaç"
 url: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/40._decret_50_2025_-_19-05-2025.pdf"
-data: "2025"
+data: "2025-05-19"
 pdf: "https://lesfranqueses.cat/media/repository/Transparencia/sentencies/40._decret_50_2025_-_19-05-2025.pdf"
 pagines: 3
 paraules: 1110

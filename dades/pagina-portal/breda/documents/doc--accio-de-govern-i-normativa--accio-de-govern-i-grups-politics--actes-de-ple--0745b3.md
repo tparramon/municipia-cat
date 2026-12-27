@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702740003/2022/a262ce36-1e1d-42bc-a5f3-95c559ca1dad/ACTA_PLE2022000007_28_NOVEMBRE_2022%2031012023.pdf"
-data: "2022"
+data: "2023-01-31"
 pdf: "https://media.seu-e.cat/acteca/1702740003/2022/a262ce36-1e1d-42bc-a5f3-95c559ca1dad/ACTA_PLE2022000007_28_NOVEMBRE_2022%2031012023.pdf"
 pagines: 74
 paraules: 41980

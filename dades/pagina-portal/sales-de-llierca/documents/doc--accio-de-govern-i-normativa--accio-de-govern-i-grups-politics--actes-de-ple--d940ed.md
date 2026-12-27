@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2017/994baaa7-59ef-471c-9beb-a92491ce6340/ACTA%2022062017.pdf"
-data: "2017"
+data: "2017-06-22"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2017/994baaa7-59ef-471c-9beb-a92491ce6340/ACTA%2022062017.pdf"
 pagines: 9
 paraules: 2726

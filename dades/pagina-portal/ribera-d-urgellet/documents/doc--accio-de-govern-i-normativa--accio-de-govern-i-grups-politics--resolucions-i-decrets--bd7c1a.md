@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 61/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+61+APROVA+LIQUIDACIO+2025+30042026.pdf/8ac6518f-eb7e-4300-92ba-879fdaced6b6"
-data: "2026"
+data: "2026-04-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+61+APROVA+LIQUIDACIO+2025+30042026.pdf/8ac6518f-eb7e-4300-92ba-879fdaced6b6"
 pagines: 9
 paraules: 3135

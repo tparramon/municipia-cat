@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43109"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310930008/2024/b755ccb2-766a-4d15-b11f-061291a1e634/11%20Ple%20extraordinari%20urgent%2003-10-24.pdf"
-data: "2003-10-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/4310930008/2024/b755ccb2-766a-4d15-b11f-061291a1e634/11%20Ple%20extraordinari%20urgent%2003-10-24.pdf"
 pagines: 3
 paraules: 912

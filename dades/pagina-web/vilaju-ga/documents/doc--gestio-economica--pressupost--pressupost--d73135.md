@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17223"
 titol: "Edicte d’aprovació definitiva del Pressupost Municipal 2020 (PDF)"
 url: "https://docs.hoobaweb.com/2063/bop-edicte-aprov-definitiva-17022020-1195953.pdf"
-data: "2020"
+data: "2020-02-17"
 pdf: "https://docs.hoobaweb.com/2063/bop-edicte-aprov-definitiva-17022020-1195953.pdf"
 pagines: 4
 paraules: 1019

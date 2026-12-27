@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 66/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+66+LLIC+OBRES+COMU+PROPIETARIS+MORERA+07072025.pdf/e6206c87-a0df-452f-b5d3-c3aa332ec0f0"
-data: "2025"
+data: "2025-07-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+66+LLIC+OBRES+COMU+PROPIETARIS+MORERA+07072025.pdf/e6206c87-a0df-452f-b5d3-c3aa332ec0f0"
 pagines: 3
 paraules: 816

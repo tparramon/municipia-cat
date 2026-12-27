@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2024/db3423dd-0bb6-45c7-abb1-d96036661676/Acta%20Ple%20Extraordinari%2029072024%20ESA%20MONTSENY.pdf"
-data: "2024"
+data: "2024-07-29"
 pdf: "https://media.seu-e.cat/acteca/813790004/2024/db3423dd-0bb6-45c7-abb1-d96036661676/Acta%20Ple%20Extraordinari%2029072024%20ESA%20MONTSENY.pdf"
 pagines: 4
 paraules: 1174

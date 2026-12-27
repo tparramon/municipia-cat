@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2018/021c2697-b020-4b53-853d-9668b6a528c4/ACTA%20DEL%20PLE%20ORDINARI%202018-0012%20[ACTA%20PLE%20ORDINARI%2023-03-2018].pdf"
-data: "2018"
+data: "2018-03-23"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2018/021c2697-b020-4b53-853d-9668b6a528c4/ACTA%20DEL%20PLE%20ORDINARI%202018-0012%20[ACTA%20PLE%20ORDINARI%2023-03-2018].pdf"
 pagines: 18
 paraules: 8326

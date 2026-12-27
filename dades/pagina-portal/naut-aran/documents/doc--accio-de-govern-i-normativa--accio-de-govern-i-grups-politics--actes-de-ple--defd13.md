@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502540003/2011/4af0b5fb-9ebd-4f39-98a1-ffa5e90bf063/naut%20aran%2015-09-2011.doc"
-data: "2011"
+data: "2011-09-15"
 pdf: "https://media.seu-e.cat/acteca/2502540003/2011/4af0b5fb-9ebd-4f39-98a1-ffa5e90bf063/naut%20aran%2015-09-2011.doc"
 pagines: 1
 paraules: 22520

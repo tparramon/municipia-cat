@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2014/69951b8e-ed5f-4f98-89b6-b719c8f4e5a7/Acta%202%20Ple%20extr%2025022014.pdf"
-data: "2014"
+data: "2014-02-25"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2014/69951b8e-ed5f-4f98-89b6-b719c8f4e5a7/Acta%202%20Ple%20extr%2025022014.pdf"
 pagines: 4
 paraules: 1707

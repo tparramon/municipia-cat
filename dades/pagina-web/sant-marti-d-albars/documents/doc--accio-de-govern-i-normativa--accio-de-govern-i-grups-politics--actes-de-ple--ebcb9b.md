@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Convocatòria del Ple del dia 28 de gener de 2026"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2026/01_2026_28012026/DEC_CONVOCATORIA_PLE_ORDINARI_28012026_23012026.pdf"
-data: "2026"
+data: "2026-01-28"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2026/01_2026_28012026/DEC_CONVOCATORIA_PLE_ORDINARI_28012026_23012026.pdf"
 pagines: 1
 paraules: 424

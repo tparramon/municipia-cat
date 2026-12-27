@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25110"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511090004/2014/5857b2af-dea7-4a47-96b6-8e4ec45c4794/Ple22092014.pdf"
-data: "2014"
+data: "2014-09-22"
 pdf: "https://media.seu-e.cat/acteca/2511090004/2014/5857b2af-dea7-4a47-96b6-8e4ec45c4794/Ple22092014.pdf"
 pagines: 3
 paraules: 1394

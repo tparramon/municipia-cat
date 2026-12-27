@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 10/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+10+EDAR+21012021.pdf/c533cff2-ce16-4601-bb17-59c477f0f21c"
-data: "2021"
+data: "2021-01-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+10+EDAR+21012021.pdf/c533cff2-ce16-4601-bb17-59c477f0f21c"
 pagines: 3
 paraules: 1244

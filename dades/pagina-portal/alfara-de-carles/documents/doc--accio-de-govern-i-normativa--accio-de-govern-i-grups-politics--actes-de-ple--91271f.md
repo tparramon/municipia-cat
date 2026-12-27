@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2012/223c66c4-a979-407b-adf9-0454588dee4f/acta%2029-2-2012.pdf"
-data: "2012"
+data: "2012-02-29"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2012/223c66c4-a979-407b-adf9-0454588dee4f/acta%2029-2-2012.pdf"
 pagines: 28
 paraules: 10428

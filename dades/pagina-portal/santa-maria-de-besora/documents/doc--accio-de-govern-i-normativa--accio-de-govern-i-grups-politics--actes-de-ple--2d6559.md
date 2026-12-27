@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2024/506b5e7f-a3c3-4877-bded-c21e2ccd46f8/ACTA%20Ple%2026-06-2024.pdf"
-data: "2024"
+data: "2024-06-26"
 pdf: "https://media.seu-e.cat/acteca/825360009/2024/506b5e7f-a3c3-4877-bded-c21e2ccd46f8/ACTA%20Ple%2026-06-2024.pdf"
 pagines: 19
 paraules: 6929

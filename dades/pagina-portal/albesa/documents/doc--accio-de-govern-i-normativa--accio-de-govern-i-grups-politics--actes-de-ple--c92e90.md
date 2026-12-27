@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2021/bc0284ea-742d-4a43-9842-1e2f9efcce6b/ACTA%20PLE%2013102021.pdf"
-data: "2021"
+data: "2021-10-13"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2021/bc0284ea-742d-4a43-9842-1e2f9efcce6b/ACTA%20PLE%2013102021.pdf"
 pagines: 23
 paraules: 13436

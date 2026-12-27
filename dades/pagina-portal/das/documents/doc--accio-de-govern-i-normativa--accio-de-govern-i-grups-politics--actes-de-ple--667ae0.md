@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17061"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706170005/2022/6c82231a-1973-466f-96ec-86aa4c8b823f/Acta%20num.1%20Ple%20extraordinari%20i%20urgent%2017-1-2022.pdf"
-data: "2022"
+data: "2022-01-17"
 pdf: "https://media.seu-e.cat/acteca/1706170005/2022/6c82231a-1973-466f-96ec-86aa4c8b823f/Acta%20num.1%20Ple%20extraordinari%20i%20urgent%2017-1-2022.pdf"
 pagines: 5
 paraules: 1907

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2014/ea104d1c-8a54-4272-b046-3722db2b8e52/ACTA%20PLE%20ORDINARI%2028-10-2014.doc"
-data: "2014"
+data: "2014-10-28"
 pdf: "https://media.seu-e.cat/acteca/820160009/2014/ea104d1c-8a54-4272-b046-3722db2b8e52/ACTA%20PLE%20ORDINARI%2028-10-2014.doc"
 pagines: 1
 paraules: 14628

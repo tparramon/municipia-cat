@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-prov
 municipi: "08145"
 titol: "Any 2023: Tercer trimestre. Capítol 2. Despeda corrent"
 url: "https://seu-e.cat/documents/9592283/0/cap+2_Censurado+14112023.pdf/ba78d306-f6c5-442b-a7b4-c08e5f73e0e3"
-data: "2023"
+data: "2023-11-14"
 pdf: "https://seu-e.cat/documents/9592283/0/cap+2_Censurado+14112023.pdf/ba78d306-f6c5-442b-a7b4-c08e5f73e0e3"
 pagines: 3
 paraules: 798

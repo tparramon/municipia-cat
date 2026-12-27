@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2018/a74fe810-894e-41f2-b84f-7495584f6807/ACTA%2021022018.pdf"
-data: "2018"
+data: "2018-02-21"
 pdf: "https://media.seu-e.cat/acteca/802530008/2018/a74fe810-894e-41f2-b84f-7495584f6807/ACTA%2021022018.pdf"
 pagines: 42
 paraules: 16178

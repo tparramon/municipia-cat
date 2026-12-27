@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2020/3c154a4d-2fa6-404c-b340-c45db70b914a/ACTA_PLE_2020_5_ACTA%20PLE%2016%20DE%20NOVEMBRE%202020_22072021.pdf"
-data: "2020"
+data: "2021-07-22"
 pdf: "https://media.seu-e.cat/acteca/800230008/2020/3c154a4d-2fa6-404c-b340-c45db70b914a/ACTA_PLE_2020_5_ACTA%20PLE%2016%20DE%20NOVEMBRE%202020_22072021.pdf"
 pagines: 8
 paraules: 2414

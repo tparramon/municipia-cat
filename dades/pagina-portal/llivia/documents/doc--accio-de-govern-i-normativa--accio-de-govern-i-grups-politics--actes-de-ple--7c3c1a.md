@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2015/7f18261d-61ef-43d3-a198-5b1461d09a59/Esborrany%20acta%20Ple%20num.%2012-2015,%20de%2021-12-2015.pdf"
-data: "2015"
+data: "2015-12-21"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2015/7f18261d-61ef-43d3-a198-5b1461d09a59/Esborrany%20acta%20Ple%20num.%2012-2015,%20de%2021-12-2015.pdf"
 pagines: 26
 paraules: 10326

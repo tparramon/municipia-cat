@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2021/53d75e6a-94fb-494c-b360-464fa89657c9/Acta%20Ple%2020092021.pdf"
-data: "2021"
+data: "2021-09-20"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2021/53d75e6a-94fb-494c-b360-464fa89657c9/Acta%20Ple%2020092021.pdf"
 pagines: 32
 paraules: 14532

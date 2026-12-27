@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2020/a70e0d18-33ed-4cb2-ba38-c31f2b506e49/1032%200002%202020%20ACTA%20PLE%20ORDINARI%2002_25062020.pdf"
-data: "2020"
+data: "2020-06-25"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2020/a70e0d18-33ed-4cb2-ba38-c31f2b506e49/1032%200002%202020%20ACTA%20PLE%20ORDINARI%2002_25062020.pdf"
 pagines: 11
 paraules: 4482

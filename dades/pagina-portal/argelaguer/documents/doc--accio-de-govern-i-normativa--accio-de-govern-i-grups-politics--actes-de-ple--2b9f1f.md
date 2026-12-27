@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2014/80d87954-a7c0-402b-b4bb-4f3cb6176029/Ple%2028-04-2014%20extraordinari.pdf"
-data: "2014"
+data: "2014-04-28"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2014/80d87954-a7c0-402b-b4bb-4f3cb6176029/Ple%2028-04-2014%20extraordinari.pdf"
 pagines: 1
 paraules: 233

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2018/18c00410-3df2-4c0b-9018-e4a6666bcf2d/Acta%20Ple%20ordinari%2026-11-2018.pdf"
-data: "2018"
+data: "2018-11-26"
 pdf: "https://media.seu-e.cat/acteca/810690004/2018/18c00410-3df2-4c0b-9018-e4a6666bcf2d/Acta%20Ple%20ordinari%2026-11-2018.pdf"
 pagines: 25
 paraules: 9299

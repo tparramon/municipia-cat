@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08151"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/815160009/2018/be8d6bd7-c42f-4a85-9f0f-a27c93863aa3/acta%20ple%2027122018.pdf"
-data: "2018"
+data: "2018-12-27"
 pdf: "https://media.seu-e.cat/acteca/815160009/2018/be8d6bd7-c42f-4a85-9f0f-a27c93863aa3/acta%20ple%2027122018.pdf"
 pagines: 19
 paraules: 6899

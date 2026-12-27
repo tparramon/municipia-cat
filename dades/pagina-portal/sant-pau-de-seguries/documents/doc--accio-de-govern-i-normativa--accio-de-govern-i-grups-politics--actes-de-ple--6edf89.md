@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2015/850f0485-f71e-4ce6-8e85-082b32fb2144/Acta%2013%20Ple%209-11-2015%20STPAU%20Aprovada.pdf"
-data: "2015"
+data: "2015-11-09"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2015/850f0485-f71e-4ce6-8e85-082b32fb2144/Acta%2013%20Ple%209-11-2015%20STPAU%20Aprovada.pdf"
 pagines: 17
 paraules: 7066

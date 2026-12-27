@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2018/c3b1e67a-9828-4bf5-be5b-a3c4363aac6d/1032%200002%202018%20ACTA%20PLE%20ORDINARI%2002_28032018.pdf"
-data: "2018"
+data: "2018-03-28"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2018/c3b1e67a-9828-4bf5-be5b-a3c4363aac6d/1032%200002%202018%20ACTA%20PLE%20ORDINARI%2002_28032018.pdf"
 pagines: 33
 paraules: 12987

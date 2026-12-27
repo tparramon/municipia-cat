@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2023/1ac0b6ca-f845-4f58-8431-4d6d86a38d7f/Acta%20Ple%20n%BA9%204-7-2023%20Funcionament.pdf"
-data: "2023"
+data: "2023-07-04"
 pdf: "https://media.seu-e.cat/acteca/804250006/2023/1ac0b6ca-f845-4f58-8431-4d6d86a38d7f/Acta%20Ple%20n%BA9%204-7-2023%20Funcionament.pdf"
 pagines: 4
 paraules: 618

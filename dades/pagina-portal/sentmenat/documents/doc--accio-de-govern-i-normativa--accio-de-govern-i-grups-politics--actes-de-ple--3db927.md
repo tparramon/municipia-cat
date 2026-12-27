@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2022/1892bd3a-541d-40b4-882e-d85351848a24/20220505_ACTA%20DEL%20PLE%202022-0002%20[ACTA%20PLE%2024-02-22].pdf"
-data: "2024-02-22"
+data: "2022"
 pdf: "https://media.seu-e.cat/acteca/826710007/2022/1892bd3a-541d-40b4-882e-d85351848a24/20220505_ACTA%20DEL%20PLE%202022-0002%20[ACTA%20PLE%2024-02-22].pdf"
 pagines: 15
 paraules: 6065

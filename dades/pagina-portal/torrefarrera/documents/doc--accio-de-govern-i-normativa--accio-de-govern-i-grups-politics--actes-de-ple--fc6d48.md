@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2016/bd7127ac-64ff-4ba8-a5ef-28344430846c/ACTA%20SESSIO%20DEL%20PLE%20EXTRA%20DE%2028-12-2016.doc"
-data: "2016"
+data: "2016-12-28"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2016/bd7127ac-64ff-4ba8-a5ef-28344430846c/ACTA%20SESSIO%20DEL%20PLE%20EXTRA%20DE%2028-12-2016.doc"
 pagines: 1
 paraules: 905

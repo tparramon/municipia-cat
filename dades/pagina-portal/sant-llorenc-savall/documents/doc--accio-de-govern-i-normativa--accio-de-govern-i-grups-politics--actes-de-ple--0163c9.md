@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2017/b33969e1-7ac8-47a4-a58d-027bf56fe5fc/ACTA%20ORDIN%c0RIA%2028-6-2017.pdf"
-data: "2017"
+data: "2017-06-28"
 pdf: "https://media.seu-e.cat/acteca/822330008/2017/b33969e1-7ac8-47a4-a58d-027bf56fe5fc/ACTA%20ORDIN%c0RIA%2028-6-2017.pdf"
 pagines: 7
 paraules: 4054

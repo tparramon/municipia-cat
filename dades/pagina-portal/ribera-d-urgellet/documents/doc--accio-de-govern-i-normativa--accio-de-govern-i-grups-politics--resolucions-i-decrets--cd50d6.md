@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 12/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+12+JOSEP+ESTANY+02022026.pdf/a313e9cd-c1de-4fe7-aa5d-1dedd853a9d6"
-data: "2026"
+data: "2026-02-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+12+JOSEP+ESTANY+02022026.pdf/a313e9cd-c1de-4fe7-aa5d-1dedd853a9d6"
 pagines: 2
 paraules: 389

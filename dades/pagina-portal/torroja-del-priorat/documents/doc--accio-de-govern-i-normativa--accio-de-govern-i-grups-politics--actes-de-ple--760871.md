@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315410007/2024/3e29de71-76bb-439f-838a-48c8d620b883/Sessi%f3_plen%e0ria_ordin%e0ria_17-07-2024.pdf"
-data: "2024"
+data: "2024-07-17"
 pdf: "https://media.seu-e.cat/acteca/4315410007/2024/3e29de71-76bb-439f-838a-48c8d620b883/Sessi%f3_plen%e0ria_ordin%e0ria_17-07-2024.pdf"
 pagines: 23
 paraules: 8771

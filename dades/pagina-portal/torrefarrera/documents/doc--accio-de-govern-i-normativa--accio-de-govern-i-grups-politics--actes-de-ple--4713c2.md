@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2022/b7eb610b-6ad3-4d68-9f42-a7504a35bb60/Acta%20Ple%2010-2-2022.pdf"
-data: "2022"
+data: "2022-02-10"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2022/b7eb610b-6ad3-4d68-9f42-a7504a35bb60/Acta%20Ple%2010-2-2022.pdf"
 pagines: 28
 paraules: 14908

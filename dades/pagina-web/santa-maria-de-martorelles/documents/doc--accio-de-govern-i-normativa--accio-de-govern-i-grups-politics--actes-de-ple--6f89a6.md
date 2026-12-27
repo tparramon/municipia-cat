@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08256"
 titol: "Concocatòria de Ple el 03 de desembre del 2026"
 url: "https://www.santamariademartorelles.cat/media/repository/noticies/Plens/2026/DECRET_DE_CONVOCAToRIA_PLE_ORDINARI_03-12-2026.pdf"
-data: "2026"
+data: "2026-12-03"
 pdf: "https://www.santamariademartorelles.cat/media/repository/noticies/Plens/2026/DECRET_DE_CONVOCAToRIA_PLE_ORDINARI_03-12-2026.pdf"
 pagines: 2
 paraules: 186

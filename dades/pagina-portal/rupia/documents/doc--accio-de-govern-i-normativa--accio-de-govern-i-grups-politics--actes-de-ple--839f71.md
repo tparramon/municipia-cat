@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17153"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715390004/2013/46d10272-0a8b-4a3f-9d46-a6718486e0ca/PLEORDINARI29012013.pdf"
-data: "2013"
+data: "2013-01-29"
 pdf: "https://media.seu-e.cat/acteca/1715390004/2013/46d10272-0a8b-4a3f-9d46-a6718486e0ca/PLEORDINARI29012013.pdf"
 pagines: 8
 paraules: 2831

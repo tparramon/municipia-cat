@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2016/25fda434-511d-461c-893a-7bfc375ce1e6/ACTA23-12-2016.pdf"
-data: "2016"
+data: "2016-12-23"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2016/25fda434-511d-461c-893a-7bfc375ce1e6/ACTA23-12-2016.pdf"
 pagines: 5
 paraules: 2667

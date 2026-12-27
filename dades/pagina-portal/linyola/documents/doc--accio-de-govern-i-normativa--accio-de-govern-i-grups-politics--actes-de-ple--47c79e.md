@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2025/8ba6cf2e-a4ae-4ad7-b32a-01f843bf5337/7%20-%20%20Acta%20Ple%20Sessio%20Extraordinaria%2011-12-2025.pdf"
-data: "2025"
+data: "2025-12-11"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2025/8ba6cf2e-a4ae-4ad7-b32a-01f843bf5337/7%20-%20%20Acta%20Ple%20Sessio%20Extraordinaria%2011-12-2025.pdf"
 pagines: 16
 paraules: 10558

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43052"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305210007/2013/54faf5db-8916-4ecf-b918-af29f1c8da0b/05.%20Acta%20Ple%20Extraordinari%2007-03-13.pdf"
-data: "2007-03-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/4305210007/2013/54faf5db-8916-4ecf-b918-af29f1c8da0b/05.%20Acta%20Ple%20Extraordinari%2007-03-13.pdf"
 pagines: 9
 paraules: 3334

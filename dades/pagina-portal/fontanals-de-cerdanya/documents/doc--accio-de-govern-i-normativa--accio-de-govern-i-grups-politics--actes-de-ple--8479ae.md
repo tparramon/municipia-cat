@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706940003/2023/d3863a26-ef5b-4b7d-b4c0-f53332d49845/ACTA%2002%20PLE%20EXTRAORDINARI%20URGENT%2004042023.pdf"
-data: "2023"
+data: "2023-04-04"
 pdf: "https://media.seu-e.cat/acteca/1706940003/2023/d3863a26-ef5b-4b7d-b4c0-f53332d49845/ACTA%2002%20PLE%20EXTRAORDINARI%20URGENT%2004042023.pdf"
 pagines: 3
 paraules: 956

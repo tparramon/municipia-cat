@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722720002/2015/3bdf3bbf-d016-4b59-a205-b1af1a52c7c4/8-2015%20acta.pdf"
-data: "2015"
+data: "2015-08-04"
 pdf: "https://media.seu-e.cat/acteca/1722720002/2015/3bdf3bbf-d016-4b59-a205-b1af1a52c7c4/8-2015%20acta.pdf"
 pagines: 2
 paraules: 637

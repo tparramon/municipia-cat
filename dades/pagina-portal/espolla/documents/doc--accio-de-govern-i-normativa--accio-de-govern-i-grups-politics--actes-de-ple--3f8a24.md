@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2019/58dad425-36f4-421e-bd66-d9e532beee51/ACTA_PLE%20ORDINARIA%2010_2019%2013122019.pdf"
-data: "2019"
+data: "2019-12-13"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2019/58dad425-36f4-421e-bd66-d9e532beee51/ACTA_PLE%20ORDINARIA%2010_2019%2013122019.pdf"
 pagines: 19
 paraules: 1144

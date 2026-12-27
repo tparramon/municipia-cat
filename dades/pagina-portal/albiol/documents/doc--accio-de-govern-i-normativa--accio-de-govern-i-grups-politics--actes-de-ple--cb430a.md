@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2011/9a910c4f-8cbe-4ff7-a1bc-f52d0144b854/ACTA%203-%2008-06-11%20ultima%20acta.doc"
-data: "2008-06-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2011/9a910c4f-8cbe-4ff7-a1bc-f52d0144b854/ACTA%203-%2008-06-11%20ultima%20acta.doc"
 pagines: 1
 paraules: 248

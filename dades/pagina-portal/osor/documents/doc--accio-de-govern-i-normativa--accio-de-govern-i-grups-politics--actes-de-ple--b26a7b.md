@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17116"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1711690004/2019/3014a047-8edb-4614-941a-3b2aaeb02db2/Acta%2009-2019%20PO%2022-07-2019.pdf"
-data: "2019"
+data: "2019-07-22"
 pdf: "https://media.seu-e.cat/acteca/1711690004/2019/3014a047-8edb-4614-941a-3b2aaeb02db2/Acta%2009-2019%20PO%2022-07-2019.pdf"
 pagines: 17
 paraules: 7652

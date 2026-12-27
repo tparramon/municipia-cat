@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2023/b3a92aec-3b57-43dd-bf36-97f9c0146c13/ACTA%20PLE%2006%2026-05-2023_maig_extraordinaria.pdf"
-data: "2023"
+data: "2023-05-26"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2023/b3a92aec-3b57-43dd-bf36-97f9c0146c13/ACTA%20PLE%2006%2026-05-2023_maig_extraordinaria.pdf"
 pagines: 11
 paraules: 4386

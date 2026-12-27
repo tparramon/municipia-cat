@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2013/63ec94a2-9632-4212-9532-ac9077a23149/ACTA30-08-2013.doc"
-data: "2013"
+data: "2013-08-30"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2013/63ec94a2-9632-4212-9532-ac9077a23149/ACTA30-08-2013.doc"
 pagines: 1
 paraules: 250

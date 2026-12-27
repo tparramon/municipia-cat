@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43082"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4308250006/2025/d6986ea7-a645-48bf-b1fc-fc1d9a9cd0c8/obtenirDocument%20-%202025-12-17T145050.122.pdf"
-data: "2025"
+data: "2025-12-17"
 pdf: "https://media.seu-e.cat/acteca/4308250006/2025/d6986ea7-a645-48bf-b1fc-fc1d9a9cd0c8/obtenirDocument%20-%202025-12-17T145050.122.pdf"
 pagines: 23
 paraules: 9877

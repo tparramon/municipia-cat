@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43062"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4306290004/2019/a58b123c-50ac-491f-9cdd-2e22804fa3cb/Ple%20ordinari%2026-09-2019.pdf"
-data: "2019"
+data: "2019-09-26"
 pdf: "https://media.seu-e.cat/acteca/4306290004/2019/a58b123c-50ac-491f-9cdd-2e22804fa3cb/Ple%20ordinari%2026-09-2019.pdf"
 pagines: 59
 paraules: 28173

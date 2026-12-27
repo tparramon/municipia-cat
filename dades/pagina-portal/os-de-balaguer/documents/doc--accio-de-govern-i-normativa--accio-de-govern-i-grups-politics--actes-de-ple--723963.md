@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2012/bd956e78-1ff4-4f41-af3a-346fcb1298a4/Ple10%2030-08-2012%20extra.pdf"
-data: "2012"
+data: "2012-08-30"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2012/bd956e78-1ff4-4f41-af3a-346fcb1298a4/Ple10%2030-08-2012%20extra.pdf"
 pagines: 2
 paraules: 1060

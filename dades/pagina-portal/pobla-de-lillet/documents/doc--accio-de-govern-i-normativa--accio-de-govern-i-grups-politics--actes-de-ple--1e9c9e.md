@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2020/d8728eca-c7ba-4877-b7dd-94429b90494b/20200422_ACTA%20DEL%20PLE%202020-0003%20[Acta%20Ple%20extraordinari%2009-04-2020].pdf"
-data: "2020"
+data: "2020-04-09"
 pdf: "https://media.seu-e.cat/acteca/816660009/2020/d8728eca-c7ba-4877-b7dd-94429b90494b/20200422_ACTA%20DEL%20PLE%202020-0003%20[Acta%20Ple%20extraordinari%2009-04-2020].pdf"
 pagines: 32
 paraules: 12266

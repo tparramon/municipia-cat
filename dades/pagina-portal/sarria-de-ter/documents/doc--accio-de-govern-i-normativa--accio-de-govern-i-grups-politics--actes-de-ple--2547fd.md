@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17186"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718640003/2021/b9c18e14-f361-46ee-bb47-eae0d578880e/PLE%20MUNICIPAL%20-%20ORDINARI%20-%20FEBRER%20-%2024022021.pdf"
-data: "2021"
+data: "2021-02-24"
 pdf: "https://media.seu-e.cat/acteca/1718640003/2021/b9c18e14-f361-46ee-bb47-eae0d578880e/PLE%20MUNICIPAL%20-%20ORDINARI%20-%20FEBRER%20-%2024022021.pdf"
 pagines: 21
 paraules: 9055

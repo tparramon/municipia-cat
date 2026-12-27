@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2013/6bb1edc6-ab0a-4f09-96f3-4de2eedd57d1/ACTA%20PLE%20EXTRAORDINARI%2020-12-13.doc"
-data: "2020-12-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2013/6bb1edc6-ab0a-4f09-96f3-4de2eedd57d1/ACTA%20PLE%20EXTRAORDINARI%2020-12-13.doc"
 pagines: 1
 paraules: 1094

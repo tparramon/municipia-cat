@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824230008/2020/028dde5b-d0a4-4b5c-93dd-2519e26f273a/ACTA%20PLE%2017122020%2010.pdf"
-data: "2020"
+data: "2020-12-17"
 pdf: "https://media.seu-e.cat/acteca/824230008/2020/028dde5b-d0a4-4b5c-93dd-2519e26f273a/ACTA%20PLE%2017122020%2010.pdf"
 pagines: 43
 paraules: 23671

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08246"
 titol: "24 TAXA PER UTILITZACIÓ PRIVATIVA DE LA VIA PÚBLICA AMB ENTRADES DE VEHICLES A TRAVÉS DE LES VORERES AMB PLACA DE GUAL"
 url: "https://www.santaeugenia.cat/media/repository/Ordenances_fiscals/2026/24_TAXA_PER_UTILITZACIo_PRIVATIVA_DE_LA_VIA_PuBLICA_VORERES_29122025.PDF"
-data: "2026"
+data: "2025-12-29"
 pdf: "https://www.santaeugenia.cat/media/repository/Ordenances_fiscals/2026/24_TAXA_PER_UTILITZACIo_PRIVATIVA_DE_LA_VIA_PuBLICA_VORERES_29122025.PDF"
 pagines: 6
 paraules: 1814

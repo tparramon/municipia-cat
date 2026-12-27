@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2022/05708d13-e205-447f-8f42-aa7ee4a0fe0a/ACTA_PLE_2022_3_PLE%20ORDINARI%20DE%2026%20D%20ABRIL_01122022.PDF"
-data: "2022"
+data: "2022-12-01"
 pdf: "https://media.seu-e.cat/acteca/807870005/2022/05708d13-e205-447f-8f42-aa7ee4a0fe0a/ACTA_PLE_2022_3_PLE%20ORDINARI%20DE%2026%20D%20ABRIL_01122022.PDF"
 pagines: 14
 paraules: 5288

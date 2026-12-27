@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08097"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809770005/2011/98293436-2cc4-44c0-89d0-34ab6a7845dd/12-ACTA%2015-11-11.docx"
-data: "2015-11-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/809770005/2011/98293436-2cc4-44c0-89d0-34ab6a7845dd/12-ACTA%2015-11-11.docx"
 pagines: 1
 paraules: 1882

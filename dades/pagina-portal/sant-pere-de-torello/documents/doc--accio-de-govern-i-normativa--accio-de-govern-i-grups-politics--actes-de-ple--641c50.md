@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08233"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823310007/2021/c9e734b0-c779-4154-a6c1-08e05199cc3b/ACTA%20PLE%20EXTRAORDINARI_URGENT%2026072021.pdf"
-data: "2021"
+data: "2021-07-26"
 pdf: "https://media.seu-e.cat/acteca/823310007/2021/c9e734b0-c779-4154-a6c1-08e05199cc3b/ACTA%20PLE%20EXTRAORDINARI_URGENT%2026072021.pdf"
 pagines: 5
 paraules: 1915

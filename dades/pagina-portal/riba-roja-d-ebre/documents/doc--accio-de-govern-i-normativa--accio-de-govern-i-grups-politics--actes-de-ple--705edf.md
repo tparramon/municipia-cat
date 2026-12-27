@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312510007/2024/078a07a1-ca3b-46ed-81c6-e45beb5139d4/Acta%204%20Ple%20extraordinari%2025-04-2024.pdf"
-data: "2024"
+data: "2024-04-25"
 pdf: "https://media.seu-e.cat/acteca/4312510007/2024/078a07a1-ca3b-46ed-81c6-e45beb5139d4/Acta%204%20Ple%20extraordinari%2025-04-2024.pdf"
 pagines: 5
 paraules: 1887

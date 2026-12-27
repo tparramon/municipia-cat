@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 72/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+72+LLIC+OBRES+CARLOS+VIDAL+15062026+%281%29.pdf/fae713f6-2a17-483d-bac4-1f007877d49f"
-data: "2026"
+data: "2026-06-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+72+LLIC+OBRES+CARLOS+VIDAL+15062026+%281%29.pdf/fae713f6-2a17-483d-bac4-1f007877d49f"
 pagines: 6
 paraules: 1541

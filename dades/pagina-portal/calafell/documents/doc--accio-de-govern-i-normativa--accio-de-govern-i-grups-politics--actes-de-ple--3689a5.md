@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303790004/2011/2f26fa75-7cfe-47ab-b8e0-52795b152039/ACTA%20CONSTITUCI%d3%20%2011062011.PDF.pdf"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/4303790004/2011/2f26fa75-7cfe-47ab-b8e0-52795b152039/ACTA%20CONSTITUCI%d3%20%2011062011.PDF.pdf"
 pagines: 13
 paraules: 6487

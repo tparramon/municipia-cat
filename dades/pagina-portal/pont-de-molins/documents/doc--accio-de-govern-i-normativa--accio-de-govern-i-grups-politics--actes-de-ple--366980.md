@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17135"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713520002/2012/9d00543a-1e2b-4179-914c-49ab08781207/Acta%2009-07-2012.pdf"
-data: "2012"
+data: "2012-07-09"
 pdf: "https://media.seu-e.cat/acteca/1713520002/2012/9d00543a-1e2b-4179-914c-49ab08781207/Acta%2009-07-2012.pdf"
 pagines: 6
 paraules: 1709

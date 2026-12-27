@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-16: 18 de setembre de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-09-18.pdf/54a07f54-77a9-42dc-96a3-da9cc94b1c62"
-data: "2026"
+data: "2026-09-18"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-09-18.pdf/54a07f54-77a9-42dc-96a3-da9cc94b1c62"
 pagines: 1
 paraules: 160

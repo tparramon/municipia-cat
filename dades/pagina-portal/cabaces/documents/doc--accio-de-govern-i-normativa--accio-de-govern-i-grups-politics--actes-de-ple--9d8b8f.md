@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43035"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303500000/2015/cbd7c0fa-c6f0-4130-a39d-b4a23c27a53c/ACTA%201-7-2015.docx"
-data: "2015"
+data: "2015-07-01"
 pdf: "https://media.seu-e.cat/acteca/4303500000/2015/cbd7c0fa-c6f0-4130-a39d-b4a23c27a53c/ACTA%201-7-2015.docx"
 pagines: 1
 paraules: 3079

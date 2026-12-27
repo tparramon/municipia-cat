@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2018/f737a60b-435d-460f-98e8-0e48c983a5a1/01%2008%20002%20033%202018%20ACTA%20SESSIO%20EXTRAORDINARIA%2025062018.pdf"
-data: "2018"
+data: "2018-06-25"
 pdf: "https://media.seu-e.cat/acteca/822860009/2018/f737a60b-435d-460f-98e8-0e48c983a5a1/01%2008%20002%20033%202018%20ACTA%20SESSIO%20EXTRAORDINARIA%2025062018.pdf"
 pagines: 2
 paraules: 602

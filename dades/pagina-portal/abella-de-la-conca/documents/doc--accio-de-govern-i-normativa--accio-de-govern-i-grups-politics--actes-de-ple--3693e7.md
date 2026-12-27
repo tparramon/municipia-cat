@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500190004/2017/8b59c22f-dbd7-484a-9a11-46597e96e896/140411acta%2022122017.pdf"
-data: "2017"
+data: "2017-12-22"
 pdf: "https://media.seu-e.cat/acteca/2500190004/2017/8b59c22f-dbd7-484a-9a11-46597e96e896/140411acta%2022122017.pdf"
 pagines: 9
 paraules: 3732

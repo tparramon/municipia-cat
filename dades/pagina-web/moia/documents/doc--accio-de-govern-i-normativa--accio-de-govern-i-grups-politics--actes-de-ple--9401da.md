@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "Número 2"
 url: "http://www.moia.cat/web/wp-content/uploads/2019/05/20190220_Acta_2019-01-23.-001-Acta-Ple-Ordinari.pdf"
-data: "2019"
+data: "2019-01-23"
 pdf: "http://www.moia.cat/web/wp-content/uploads/2019/05/20190220_Acta_2019-01-23.-001-Acta-Ple-Ordinari.pdf"
 pagines: 69
 paraules: 30499

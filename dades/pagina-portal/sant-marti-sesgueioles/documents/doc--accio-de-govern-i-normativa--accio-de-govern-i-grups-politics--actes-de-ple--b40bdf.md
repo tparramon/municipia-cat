@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2011/988de5b3-95cf-4483-96c4-5b51c1728e2c/Acta%20ple%20extr.%2009-03-2011.doc"
-data: "2011"
+data: "2011-03-09"
 pdf: "https://media.seu-e.cat/acteca/822860009/2011/988de5b3-95cf-4483-96c4-5b51c1728e2c/Acta%20ple%20extr.%2009-03-2011.doc"
 pagines: 1
 paraules: 3595

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08190"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819010007/2023/a8a4a5d0-fe93-42a8-8cbb-c015b53328b6/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2003052023.pdf"
-data: "2023"
+data: "2023-05-03"
 pdf: "https://media.seu-e.cat/acteca/819010007/2023/a8a4a5d0-fe93-42a8-8cbb-c015b53328b6/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%2003052023.pdf"
 pagines: 10
 paraules: 4082

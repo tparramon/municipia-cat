@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08303"
 titol: "ACTA DE LA SESSIÓ ORDINÀRIA DE PLE MUNICIPAL DE 4 D'AGOST DE 2025"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/Imatges_noticies_2025/2025/ACTA_PLE_2025_6_Acta_PLE-04_08_2025-6_11082025.pdf"
-data: "2025"
+data: "2025-08-11"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/Imatges_noticies_2025/2025/ACTA_PLE_2025_6_Acta_PLE-04_08_2025-6_11082025.pdf"
 pagines: 7
 paraules: 2193

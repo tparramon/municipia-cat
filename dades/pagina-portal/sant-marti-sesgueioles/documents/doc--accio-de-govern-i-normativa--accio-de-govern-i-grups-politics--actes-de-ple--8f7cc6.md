@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2025/4087c637-c741-4bc1-8487-c3807f71f3d1/ACTA_PLE_2025_7_SESSIO%20ORIDINARIA%20NUM%207%20DE%2031%20DE%20JULIOL%20DE%202025_26082025.pdf"
-data: "2025"
+data: "2025-08-26"
 pdf: "https://media.seu-e.cat/acteca/822860009/2025/4087c637-c741-4bc1-8487-c3807f71f3d1/ACTA_PLE_2025_7_SESSIO%20ORIDINARIA%20NUM%207%20DE%2031%20DE%20JULIOL%20DE%202025_26082025.pdf"
 pagines: 13
 paraules: 4852

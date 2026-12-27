@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2023/92cffbbf-ed8c-4c5c-8946-d4cbe9b82d98/ACTA%20PLE%2030-11-2023%20SALES.pdf"
-data: "2023"
+data: "2023-11-30"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2023/92cffbbf-ed8c-4c5c-8946-d4cbe9b82d98/ACTA%20PLE%2030-11-2023%20SALES.pdf"
 pagines: 15
 paraules: 5064

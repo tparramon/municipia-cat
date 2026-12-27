@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08062"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806200000/2019/6a3b2650-42f4-49d4-92ba-5f19fd7e15ed/ACTA%20DEL%20PLE%202019-0008%20[ACTA%20PLE%20ORD%2002-07-19].pdf"
-data: "2002-07-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/806200000/2019/6a3b2650-42f4-49d4-92ba-5f19fd7e15ed/ACTA%20DEL%20PLE%202019-0008%20[ACTA%20PLE%20ORD%2002-07-19].pdf"
 pagines: 25
 paraules: 8322

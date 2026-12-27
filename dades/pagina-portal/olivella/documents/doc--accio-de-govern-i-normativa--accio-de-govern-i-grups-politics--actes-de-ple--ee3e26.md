@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2010/ff4204df-e741-4b13-ae38-d346e189cb45/acta%20ple%2028-09-2010%20DELEGACI%d3%20TERRITORIAL%20GOVERN.pdf"
-data: "2010"
+data: "2010-09-28"
 pdf: "https://media.seu-e.cat/acteca/814830008/2010/ff4204df-e741-4b13-ae38-d346e189cb45/acta%20ple%2028-09-2010%20DELEGACI%d3%20TERRITORIAL%20GOVERN.pdf"
 pagines: 29
 paraules: 12985

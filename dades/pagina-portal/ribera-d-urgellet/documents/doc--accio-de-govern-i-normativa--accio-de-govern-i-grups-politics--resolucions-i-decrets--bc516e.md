@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 17/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+17+ADJUDICACI%C3%93+09022023.pdf/4f9742df-2fee-4c48-89be-ce69f039698d"
-data: "2023"
+data: "2023-02-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+17+ADJUDICACI%C3%93+09022023.pdf/4f9742df-2fee-4c48-89be-ce69f039698d"
 pagines: 1
 paraules: 282

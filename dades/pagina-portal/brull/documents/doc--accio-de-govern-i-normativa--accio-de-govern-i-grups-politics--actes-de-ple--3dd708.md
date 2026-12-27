@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08026"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802660009/2019/302ef2c6-2ea9-490e-9237-99c77327fe20/101%2001%2002%2001%2011%202019%20%20ACTA_PLE%20_17_%202019%20%2020122019_signat.signat.pdf"
-data: "2019"
+data: "2019-12-20"
 pdf: "https://media.seu-e.cat/acteca/802660009/2019/302ef2c6-2ea9-490e-9237-99c77327fe20/101%2001%2002%2001%2011%202019%20%20ACTA_PLE%20_17_%202019%20%2020122019_signat.signat.pdf"
 pagines: 9
 paraules: 2671

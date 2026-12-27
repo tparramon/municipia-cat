@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08055"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/805560009/2019/29ca5eb0-7812-4b96-a421-6cd534f9b1ec/Acta%20Ple%2004-09-19.pdf"
-data: "2004-09-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/805560009/2019/29ca5eb0-7812-4b96-a421-6cd534f9b1ec/Acta%20Ple%2004-09-19.pdf"
 pagines: 12
 paraules: 4159

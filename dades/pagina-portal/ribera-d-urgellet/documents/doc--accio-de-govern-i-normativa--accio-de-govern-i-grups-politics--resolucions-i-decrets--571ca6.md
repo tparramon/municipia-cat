@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 63/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+63+LLIC+OBRES+JOSEP+CERD%C3%80+26052021.pdf/ec7845a9-2521-4f18-9cc2-f752e370f8c7"
-data: "2021"
+data: "2021-05-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+63+LLIC+OBRES+JOSEP+CERD%C3%80+26052021.pdf/ec7845a9-2521-4f18-9cc2-f752e370f8c7"
 pagines: 2
 paraules: 576

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2023/fedefb3a-4292-495f-a62a-91d58b669249/2023-06-17_Acta%20de%20la%20sessi%f3%20extraodin%e0ria%20del%20Ple_9-2023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/828300000/2023/fedefb3a-4292-495f-a62a-91d58b669249/2023-06-17_Acta%20de%20la%20sessi%f3%20extraodin%e0ria%20del%20Ple_9-2023.pdf"
 pagines: 12
 paraules: 5024

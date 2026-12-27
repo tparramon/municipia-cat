@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 79/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+79+LLIC+OBRES+MONICA+CABANES+06072026.pdf/9cf1a75d-0b71-427c-9a10-7e13868bd064"
-data: "2026"
+data: "2026-07-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+79+LLIC+OBRES+MONICA+CABANES+06072026.pdf/9cf1a75d-0b71-427c-9a10-7e13868bd064"
 pagines: 5
 paraules: 1029

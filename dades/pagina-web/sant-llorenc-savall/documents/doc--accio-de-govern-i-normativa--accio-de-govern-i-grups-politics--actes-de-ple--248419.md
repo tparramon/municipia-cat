@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "Ordre del dia Ple ordinari del 26 de gener de 2023"
 url: "https://www.savall.cat/media/repository/documents_oficials/actes_del_ple/2023/Ordre_del_dia_Ple_Ordinari_del_26-01-2023.pdf"
-data: "2023"
+data: "2023-01-26"
 pdf: "https://www.savall.cat/media/repository/documents_oficials/actes_del_ple/2023/Ordre_del_dia_Ple_Ordinari_del_26-01-2023.pdf"
 pagines: 1
 paraules: 245

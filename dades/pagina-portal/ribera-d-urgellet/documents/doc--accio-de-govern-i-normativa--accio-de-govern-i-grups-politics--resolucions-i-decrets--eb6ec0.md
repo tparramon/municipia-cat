@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 30/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+30+ADJUDICACI%C3%93+19022021.pdf/f9385d7d-43f7-42b6-80ad-6e693bebb2c1"
-data: "2021"
+data: "2021-02-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+30+ADJUDICACI%C3%93+19022021.pdf/f9385d7d-43f7-42b6-80ad-6e693bebb2c1"
 pagines: 2
 paraules: 305

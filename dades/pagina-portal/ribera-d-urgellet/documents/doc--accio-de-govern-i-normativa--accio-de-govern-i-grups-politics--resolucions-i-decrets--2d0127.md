@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 161/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+161+ADJUDICA+LLUM+DIPOSIT+AIGUA+PLA+08112024.pdf/d6f3222e-e32b-4b7b-8c61-50d753045457"
-data: "2024"
+data: "2024-11-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+161+ADJUDICA+LLUM+DIPOSIT+AIGUA+PLA+08112024.pdf/d6f3222e-e32b-4b7b-8c61-50d753045457"
 pagines: 2
 paraules: 519

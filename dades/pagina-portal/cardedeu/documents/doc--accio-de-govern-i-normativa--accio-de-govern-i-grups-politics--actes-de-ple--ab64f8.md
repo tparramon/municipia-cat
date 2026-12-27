@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2020/3904546a-081c-48dc-9bfc-b1dde159d1e9/02-%20Acta%20n%BA%202%20-%20Ple%2027-02-2020.pdf"
-data: "2020"
+data: "2020-02-27"
 pdf: "https://media.seu-e.cat/acteca/804620002/2020/3904546a-081c-48dc-9bfc-b1dde159d1e9/02-%20Acta%20n%BA%202%20-%20Ple%2027-02-2020.pdf"
 pagines: 22
 paraules: 9952

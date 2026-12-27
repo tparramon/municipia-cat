@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2014/9a87f19d-a225-41e6-bfcf-9f37d234e593/acta%209-10-2014%20per%20notificar.docx"
-data: "2014"
+data: "2014-10-09"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2014/9a87f19d-a225-41e6-bfcf-9f37d234e593/acta%209-10-2014%20per%20notificar.docx"
 pagines: 1
 paraules: 631

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43047"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304770005/2018/2b0914ac-82d9-4f9a-81e1-efa759a1652c/ACTA%2006%20%20%20%2002-07-18%20ex%20i%20urg.pdf"
-data: "2002-07-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/4304770005/2018/2b0914ac-82d9-4f9a-81e1-efa759a1652c/ACTA%2006%20%20%20%2002-07-18%20ex%20i%20urg.pdf"
 pagines: 29
 paraules: 12082

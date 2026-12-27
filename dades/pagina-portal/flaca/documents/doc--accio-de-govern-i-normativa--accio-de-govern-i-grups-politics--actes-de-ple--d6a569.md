@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2023/cedc3a70-1097-42cd-841d-12f1dd70864f/12%20PLE%20EXTRAORDINARI%2024-10-2023.pdf"
-data: "2023"
+data: "2023-10-24"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2023/cedc3a70-1097-42cd-841d-12f1dd70864f/12%20PLE%20EXTRAORDINARI%2024-10-2023.pdf"
 pagines: 7
 paraules: 3447

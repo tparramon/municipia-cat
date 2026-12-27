@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809450006/2023/08b0e26c-db4d-4953-bf00-7b3a01b2607d/PLE%2026-6-2023%20SORTEIG%20MEMBRES%20MESES.pdf"
-data: "2023"
+data: "2023-06-26"
 pdf: "https://media.seu-e.cat/acteca/809450006/2023/08b0e26c-db4d-4953-bf00-7b3a01b2607d/PLE%2026-6-2023%20SORTEIG%20MEMBRES%20MESES.pdf"
 pagines: 3
 paraules: 822

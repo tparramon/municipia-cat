@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08275"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827500000/2017/260a01f0-e6b2-44f2-afd7-43a2727aaa3f/ACTA%20PLE%20ORDIN%20OCTUBRE%2023102017.pdf"
-data: "2017"
+data: "2017-10-23"
 pdf: "https://media.seu-e.cat/acteca/827500000/2017/260a01f0-e6b2-44f2-afd7-43a2727aaa3f/ACTA%20PLE%20ORDIN%20OCTUBRE%2023102017.pdf"
 pagines: 16
 paraules: 6345

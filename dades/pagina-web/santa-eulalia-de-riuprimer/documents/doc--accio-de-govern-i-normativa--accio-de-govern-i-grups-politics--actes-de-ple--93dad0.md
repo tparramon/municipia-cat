@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple ordinari del 28 de novembre 2016"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2016/acta_28-11-2016.pdf"
-data: "2016"
+data: "2016-11-28"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2016/acta_28-11-2016.pdf"
 pagines: 4
 paraules: 1607

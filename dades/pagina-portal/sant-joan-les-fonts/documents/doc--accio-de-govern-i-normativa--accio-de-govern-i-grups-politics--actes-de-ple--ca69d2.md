@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17185"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718510007/2024/5b8a574c-de6a-4e92-851d-4c8623e297b5/ACTA_PLE_13052024_SIGNADA.pdf"
-data: "2024"
+data: "2024-05-13"
 pdf: "https://media.seu-e.cat/acteca/1718510007/2024/5b8a574c-de6a-4e92-851d-4c8623e297b5/ACTA_PLE_13052024_SIGNADA.pdf"
 pagines: 19
 paraules: 7392

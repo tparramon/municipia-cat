@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2015/a18d34e1-c93a-4919-99b2-aae33bc36bf2/ACTA%20SESSIO%20ORDINARIA%2019-11-2015.docx"
-data: "2015"
+data: "2015-11-19"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2015/a18d34e1-c93a-4919-99b2-aae33bc36bf2/ACTA%20SESSIO%20ORDINARIA%2019-11-2015.docx"
 pagines: 1
 paraules: 8138

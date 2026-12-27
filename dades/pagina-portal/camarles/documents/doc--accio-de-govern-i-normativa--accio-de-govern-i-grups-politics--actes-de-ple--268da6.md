@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4390390004/2021/511453ad-5736-4ed9-8edf-7b54aee5b848/1-Ple%2020-01-2021.pdf"
-data: "2021"
+data: "2021-01-20"
 pdf: "https://media.seu-e.cat/acteca/4390390004/2021/511453ad-5736-4ed9-8edf-7b54aee5b848/1-Ple%2020-01-2021.pdf"
 pagines: 6
 paraules: 2493

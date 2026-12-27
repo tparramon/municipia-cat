@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515810007/2018/02012fd7-ef1c-4633-ab82-098da27f57c2/Acta%20Ple%20extraordinari%2028-11-2018.pdf"
-data: "2018"
+data: "2018-11-28"
 pdf: "https://media.seu-e.cat/acteca/2515810007/2018/02012fd7-ef1c-4633-ab82-098da27f57c2/Acta%20Ple%20extraordinari%2028-11-2018.pdf"
 pagines: 9
 paraules: 2978

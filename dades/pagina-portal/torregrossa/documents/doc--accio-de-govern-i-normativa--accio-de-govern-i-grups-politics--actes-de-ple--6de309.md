@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25230"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523040003/2024/bed6b0de-78fe-4369-ba64-fdec24971aca/ACTA%20DEL%20PLE%202024-0003%20[Acta%20Ple%20extraordinari%20i%20urgent%2015-04-2024].pdf"
-data: "2024"
+data: "2024-04-15"
 pdf: "https://media.seu-e.cat/acteca/2523040003/2024/bed6b0de-78fe-4369-ba64-fdec24971aca/ACTA%20DEL%20PLE%202024-0003%20[Acta%20Ple%20extraordinari%20i%20urgent%2015-04-2024].pdf"
 pagines: 5
 paraules: 1546

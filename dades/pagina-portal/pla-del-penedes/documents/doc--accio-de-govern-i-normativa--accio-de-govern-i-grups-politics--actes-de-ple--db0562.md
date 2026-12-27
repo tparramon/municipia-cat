@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2024/44fde0ca-a84e-4e0a-86f4-f6e131b9ba52/ACTA%20PLE%20ORDINARI%2030-07-2024.pdf"
-data: "2024"
+data: "2024-07-30"
 pdf: "https://media.seu-e.cat/acteca/816400000/2024/44fde0ca-a84e-4e0a-86f4-f6e131b9ba52/ACTA%20PLE%20ORDINARI%2030-07-2024.pdf"
 pagines: 65
 paraules: 4899

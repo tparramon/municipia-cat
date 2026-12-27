@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2024/8763117b-b975-4125-be8e-c67314c22530/ACTA%20DEL%20PLE%202024-0004%20[Acta%20ple%20extraordinari%2013-05-2024].pdf"
-data: "2024"
+data: "2024-05-13"
 pdf: "https://media.seu-e.cat/acteca/816660009/2024/8763117b-b975-4125-be8e-c67314c22530/ACTA%20DEL%20PLE%202024-0004%20[Acta%20ple%20extraordinari%2013-05-2024].pdf"
 pagines: 14
 paraules: 4983

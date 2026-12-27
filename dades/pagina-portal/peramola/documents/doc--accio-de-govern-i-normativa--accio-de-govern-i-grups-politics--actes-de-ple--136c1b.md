@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25165"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2516540003/2020/441335bf-c026-4ba4-b1f1-1e75e75f586e/31072020SO_AMB_ESMENES_PLE_05102020.pdf"
-data: "2020"
+data: "2020-07-31"
 pdf: "https://media.seu-e.cat/acteca/2516540003/2020/441335bf-c026-4ba4-b1f1-1e75e75f586e/31072020SO_AMB_ESMENES_PLE_05102020.pdf"
 pagines: 34
 paraules: 18594

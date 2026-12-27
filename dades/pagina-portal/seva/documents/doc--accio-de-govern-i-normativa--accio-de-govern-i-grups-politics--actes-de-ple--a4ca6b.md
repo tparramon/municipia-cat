@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08269"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826900000/2021/540bf7ae-0f66-4492-a721-4d66d19cbb61/07%2027072021.pdf"
-data: "2021"
+data: "2021-07-27"
 pdf: "https://media.seu-e.cat/acteca/826900000/2021/540bf7ae-0f66-4492-a721-4d66d19cbb61/07%2027072021.pdf"
 pagines: 14
 paraules: 8431

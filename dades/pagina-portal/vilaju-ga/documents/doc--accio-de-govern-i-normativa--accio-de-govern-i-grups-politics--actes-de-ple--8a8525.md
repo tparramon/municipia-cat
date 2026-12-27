@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2019/713a949a-7711-4057-96ea-57740bad3d44/ACTA%20PO%2005092019.docx.pdf"
-data: "2019"
+data: "2019-09-05"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2019/713a949a-7711-4057-96ea-57740bad3d44/ACTA%20PO%2005092019.docx.pdf"
 pagines: 30
 paraules: 13239

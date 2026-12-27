@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2025/bd8fdd16-1b39-4821-a416-65b722f5f9d1/ACTA%20PE%2002042025.pdf"
-data: "2025"
+data: "2025-04-02"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2025/bd8fdd16-1b39-4821-a416-65b722f5f9d1/ACTA%20PE%2002042025.pdf"
 pagines: 7
 paraules: 1800

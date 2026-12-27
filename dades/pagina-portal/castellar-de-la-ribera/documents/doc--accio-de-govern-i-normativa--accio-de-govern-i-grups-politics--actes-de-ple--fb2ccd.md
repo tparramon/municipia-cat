@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2506420002/2019/a5495a3e-24ef-483d-8364-d7ead94657a7/N%fam.%2014%20de%2013-11-2019.pdf"
-data: "2019"
+data: "2019-11-13"
 pdf: "https://media.seu-e.cat/acteca/2506420002/2019/a5495a3e-24ef-483d-8364-d7ead94657a7/N%fam.%2014%20de%2013-11-2019.pdf"
 pagines: 8
 paraules: 2075

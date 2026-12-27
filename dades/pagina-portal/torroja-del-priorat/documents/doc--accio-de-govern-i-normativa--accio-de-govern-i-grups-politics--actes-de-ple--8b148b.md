@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315410007/2021/c641ebf6-b145-41df-8107-19212e8f379c/Acta%20Ple%2003-03-2021.pdf"
-data: "2021"
+data: "2021-03-03"
 pdf: "https://media.seu-e.cat/acteca/4315410007/2021/c641ebf6-b145-41df-8107-19212e8f379c/Acta%20Ple%2003-03-2021.pdf"
 pagines: 24
 paraules: 11254

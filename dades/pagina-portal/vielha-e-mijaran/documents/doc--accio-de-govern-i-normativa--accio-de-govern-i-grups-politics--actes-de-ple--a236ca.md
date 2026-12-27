@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25243"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2524300000/2021/2c626ce5-e2a8-44e5-8119-1af3138280f9/ACTA%20DEL%20PLE%202021-0010%20[Plen%20extraordinari%2029-12-2021].pdf"
-data: "2021"
+data: "2021-12-29"
 pdf: "https://media.seu-e.cat/acteca/2524300000/2021/2c626ce5-e2a8-44e5-8119-1af3138280f9/ACTA%20DEL%20PLE%202021-0010%20[Plen%20extraordinari%2029-12-2021].pdf"
 pagines: 15
 paraules: 6837

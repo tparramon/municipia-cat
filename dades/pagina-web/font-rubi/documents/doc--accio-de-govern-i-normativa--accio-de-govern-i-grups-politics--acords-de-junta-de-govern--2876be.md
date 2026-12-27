@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 21 d'agost 2012"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2012/2012-08-21_0.pdf"
-data: "2012"
+data: "2012-08-21"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2012/2012-08-21_0.pdf"
 pagines: 2
 paraules: 804

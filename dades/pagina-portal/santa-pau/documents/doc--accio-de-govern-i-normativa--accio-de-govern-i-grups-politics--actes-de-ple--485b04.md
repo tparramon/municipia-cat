@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2015/b5d6102d-dbf2-491d-b520-083d2e47f31b/ACTA%2003%20EXT%2027-04-2015.pdf"
-data: "2015"
+data: "2015-04-27"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2015/b5d6102d-dbf2-491d-b520-083d2e47f31b/ACTA%2003%20EXT%2027-04-2015.pdf"
 pagines: 9
 paraules: 2468

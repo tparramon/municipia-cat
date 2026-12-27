@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710300000/2021/30887f51-7c5a-4cb5-a219-cdd6817f028a/ACTA_PLE_ORDINARI_X2021000009_07062021.pdf"
-data: "2021"
+data: "2021-06-07"
 pdf: "https://media.seu-e.cat/acteca/1710300000/2021/30887f51-7c5a-4cb5-a219-cdd6817f028a/ACTA_PLE_ORDINARI_X2021000009_07062021.pdf"
 pagines: 38
 paraules: 14787

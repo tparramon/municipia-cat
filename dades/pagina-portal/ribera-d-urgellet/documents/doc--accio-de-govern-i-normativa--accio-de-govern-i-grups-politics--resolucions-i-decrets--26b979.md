@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 130/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+130+PRORROGA+INICI+OBRES+THOMAS+FICHOT+08102026.pdf/68a5edd5-360b-4fcf-ba5f-b6236e9fb09e"
-data: "2026"
+data: "2026-10-08"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+130+PRORROGA+INICI+OBRES+THOMAS+FICHOT+08102026.pdf/68a5edd5-360b-4fcf-ba5f-b6236e9fb09e"
 pagines: 2
 paraules: 430

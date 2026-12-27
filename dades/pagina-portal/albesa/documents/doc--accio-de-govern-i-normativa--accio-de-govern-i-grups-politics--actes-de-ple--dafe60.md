@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2014/350c64c5-ddac-4aec-bd18-b0fd63153946/ACTA%2005%20DEL%20PLE%20DE%2014-04-2014.doc"
-data: "2014"
+data: "2014-04-14"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2014/350c64c5-ddac-4aec-bd18-b0fd63153946/ACTA%2005%20DEL%20PLE%20DE%2014-04-2014.doc"
 pagines: 1
 paraules: 2212

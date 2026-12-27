@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08017"
 titol: "Acta de la sessió del Ple de l'Ajuntament del dia 29 de setembre de 2025"
 url: "https://www.balenya.cat/media/repository/noticies/2024/PLE2025000006_29092025__1_.pdf"
-data: "2025"
+data: "2025-09-29"
 pdf: "https://www.balenya.cat/media/repository/noticies/2024/PLE2025000006_29092025__1_.pdf"
 pagines: 12
 paraules: 4474

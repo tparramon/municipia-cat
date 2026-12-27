@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08138"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813850006/2011/cbefaf85-6e95-4b47-949e-f9c6896fc7d2/9-ACTA%204-08-2011.doc"
-data: "2011"
+data: "2011-08-04"
 pdf: "https://media.seu-e.cat/acteca/813850006/2011/cbefaf85-6e95-4b47-949e-f9c6896fc7d2/9-ACTA%204-08-2011.doc"
 pagines: 1
 paraules: 4731

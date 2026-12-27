@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2016/728e42f4-4424-456d-a851-9b37805fdb2a/Acta%20definitiva%2027-07-2016.pdf"
-data: "2016"
+data: "2016-07-27"
 pdf: "https://media.seu-e.cat/acteca/828300000/2016/728e42f4-4424-456d-a851-9b37805fdb2a/Acta%20definitiva%2027-07-2016.pdf"
 pagines: 23
 paraules: 8083

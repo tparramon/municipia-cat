@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 99/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+99+PAGAMENTS+AGOST+13082026.pdf/d76c8539-811c-420b-90c7-42e8dae6c794"
-data: "2026"
+data: "2026-08-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+99+PAGAMENTS+AGOST+13082026.pdf/d76c8539-811c-420b-90c7-42e8dae6c794"
 pagines: 1
 paraules: 206

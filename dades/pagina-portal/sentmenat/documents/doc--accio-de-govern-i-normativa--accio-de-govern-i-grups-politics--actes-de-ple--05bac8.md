@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08267"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826710007/2021/972cb78a-86fa-42be-bec7-984f105e6194/ACTA%20PLE%2025-11-21.pdf"
-data: "2025-11-21"
+data: "2021"
 pdf: "https://media.seu-e.cat/acteca/826710007/2021/972cb78a-86fa-42be-bec7-984f105e6194/ACTA%20PLE%2025-11-21.pdf"
 pagines: 21
 paraules: 8536

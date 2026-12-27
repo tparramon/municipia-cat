@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2019/70c004fb-73ce-4c08-bb94-a5cf03d9a6cd/ACTA%20PLE%20ABRIL%2004_2019%2029042019.pdf"
-data: "2019"
+data: "2019-04-29"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2019/70c004fb-73ce-4c08-bb94-a5cf03d9a6cd/ACTA%20PLE%20ABRIL%2004_2019%2029042019.pdf"
 pagines: 15
 paraules: 1039

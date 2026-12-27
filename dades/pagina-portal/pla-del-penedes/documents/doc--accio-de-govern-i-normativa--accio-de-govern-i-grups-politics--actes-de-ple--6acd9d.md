@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2015/533683fc-b923-4c95-b863-75231c819795/ACTA%20PLE%2026-01-2015.pdf"
-data: "2015"
+data: "2015-01-26"
 pdf: "https://media.seu-e.cat/acteca/816400000/2015/533683fc-b923-4c95-b863-75231c819795/ACTA%20PLE%2026-01-2015.pdf"
 pagines: 24
 paraules: 8541

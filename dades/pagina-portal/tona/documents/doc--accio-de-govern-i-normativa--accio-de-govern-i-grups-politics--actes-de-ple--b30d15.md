@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2016/de2b443a-4c54-40da-9d4c-6799726c9910/Acta%20definitiva%20Ple%2003-08-2016.pdf"
-data: "2016"
+data: "2016-08-03"
 pdf: "https://media.seu-e.cat/acteca/828300000/2016/de2b443a-4c54-40da-9d4c-6799726c9910/Acta%20definitiva%20Ple%2003-08-2016.pdf"
 pagines: 4
 paraules: 1498

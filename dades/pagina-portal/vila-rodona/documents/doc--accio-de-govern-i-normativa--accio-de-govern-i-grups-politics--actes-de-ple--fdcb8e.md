@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2014/2f8650ac-79f4-42f2-a634-82e76d01f40e/ACTA%2029-09-2014.pdf"
-data: "2014"
+data: "2014-09-29"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2014/2f8650ac-79f4-42f2-a634-82e76d01f40e/ACTA%2029-09-2014.pdf"
 pagines: 3
 paraules: 1251

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813980001/2023/c14642da-07b6-484b-9477-37d21f670e77/ACTA_9_07072023.pdf"
-data: "2023"
+data: "2023-07-07"
 pdf: "https://media.seu-e.cat/acteca/813980001/2023/c14642da-07b6-484b-9477-37d21f670e77/ACTA_9_07072023.pdf"
 pagines: 10
 paraules: 4212

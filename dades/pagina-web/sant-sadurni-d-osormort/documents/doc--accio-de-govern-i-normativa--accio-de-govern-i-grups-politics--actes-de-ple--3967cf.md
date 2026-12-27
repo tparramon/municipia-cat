@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08241"
 titol: "Convocatòria del Ple del dia 15 d'abril de 2024"
 url: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/02_2024_15082024/DEC_CONVOC_PLE_ORDINARI_15042024_08042024.pdf"
-data: "2024"
+data: "2024-08-15"
 pdf: "https://www.santsadurnidosormort.cat/media/repository/documents_oficials/actes_del_ple/2024/02_2024_15082024/DEC_CONVOC_PLE_ORDINARI_15042024_08042024.pdf"
 pagines: 1
 paraules: 412

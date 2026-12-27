@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705770005/2014/cfc3a072-9cf7-49a6-99f4-9cad0679857c/Ple%202014-09-16-eacat.pdf"
-data: "2014"
+data: "2014-09-16"
 pdf: "https://media.seu-e.cat/acteca/1705770005/2014/cfc3a072-9cf7-49a6-99f4-9cad0679857c/Ple%202014-09-16-eacat.pdf"
 pagines: 5
 paraules: 1953

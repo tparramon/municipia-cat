@@ -6,7 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "08206"
 titol: "Període Mitjà de Pagament 4t Trimestre 2017"
 url: "https://www.santcugatsesgarrigues.cat/media/repository/documents_oficials/pmp/ESTADIS_RESUM_INFORME_PMP_QUART_TRIMESTRE_2017_11012018.pdf"
-data: "2017"
+data: "2018-01-11"
 pdf: "https://www.santcugatsesgarrigues.cat/media/repository/documents_oficials/pmp/ESTADIS_RESUM_INFORME_PMP_QUART_TRIMESTRE_2017_11012018.pdf"
 pagines: 2
 paraules: 281

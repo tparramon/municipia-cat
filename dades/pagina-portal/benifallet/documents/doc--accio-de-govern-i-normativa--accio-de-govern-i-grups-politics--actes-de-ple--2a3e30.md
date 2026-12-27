@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302520002/2016/4fa6e9f1-a393-4b25-b89e-7f49fb862d43/ple%202016-10-28.pdf"
-data: "2016"
+data: "2016-10-28"
 pdf: "https://media.seu-e.cat/acteca/4302520002/2016/4fa6e9f1-a393-4b25-b89e-7f49fb862d43/ple%202016-10-28.pdf"
 pagines: 12
 paraules: 4410

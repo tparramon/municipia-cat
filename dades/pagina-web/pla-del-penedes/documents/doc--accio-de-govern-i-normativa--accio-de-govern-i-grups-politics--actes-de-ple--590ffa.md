@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "Ple Extraordinari - 16 d'abril de 2024"
 url: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/_2024_3_ACTA_PLE_EXT._16-04-2024_18042024.pdf"
-data: "2024"
+data: "2024-04-16"
 pdf: "https://www.elpladelpenedes.cat/media/repository/documents_oficials/actes_del_ple/_2024_3_ACTA_PLE_EXT._16-04-2024_18042024.pdf"
 pagines: 19
 paraules: 8412

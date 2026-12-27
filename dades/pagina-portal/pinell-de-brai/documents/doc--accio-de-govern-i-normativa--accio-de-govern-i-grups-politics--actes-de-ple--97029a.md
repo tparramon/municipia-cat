@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2014/ade02fcf-1861-4cb8-8687-1b989bb6e9a8/acta%20ple%204-11-2014-notificar.docx"
-data: "2014"
+data: "2014-11-04"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2014/ade02fcf-1861-4cb8-8687-1b989bb6e9a8/acta%20ple%204-11-2014-notificar.docx"
 pagines: 1
 paraules: 6307

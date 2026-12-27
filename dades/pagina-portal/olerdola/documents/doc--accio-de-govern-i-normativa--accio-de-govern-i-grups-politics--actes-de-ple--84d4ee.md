@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2019/1e0f6c56-171c-4124-a31b-b8c23b2af53d/ACTA%20ORD%20PLE%2026032019.pdf"
-data: "2019"
+data: "2019-03-26"
 pdf: "https://media.seu-e.cat/acteca/814580001/2019/1e0f6c56-171c-4124-a31b-b8c23b2af53d/ACTA%20ORD%20PLE%2026032019.pdf"
 pagines: 37
 paraules: 1839

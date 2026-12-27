@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25131"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513120002/2025/289ec078-bbc2-4774-a37a-9ed40f58e966/2025-1%20ACTA%20DEL%20PLE%202025-0001,%2003-04-2025.pdf"
-data: "2025"
+data: "2025-04-03"
 pdf: "https://media.seu-e.cat/acteca/2513120002/2025/289ec078-bbc2-4774-a37a-9ed40f58e966/2025-1%20ACTA%20DEL%20PLE%202025-0001,%2003-04-2025.pdf"
 pagines: 26
 paraules: 9124

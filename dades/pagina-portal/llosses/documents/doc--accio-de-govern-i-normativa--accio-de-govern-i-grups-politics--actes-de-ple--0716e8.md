@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709630008/2026/7f0e3021-44f8-4614-b050-5527ec725591/ACTA_PLE_4_27052026%20EXTRA%20I%20URGENT.pdf"
-data: "2026"
+data: "2026-05-27"
 pdf: "https://media.seu-e.cat/acteca/1709630008/2026/7f0e3021-44f8-4614-b050-5527ec725591/ACTA_PLE_4_27052026%20EXTRA%20I%20URGENT.pdf"
 pagines: 24
 paraules: 12630

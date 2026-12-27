@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514840003/2013/9fb6da8c-383f-44f1-b8f1-ab448745cbff/Acta%2019112013%20Ple%20Extraordinari.pdf"
-data: "2013"
+data: "2013-11-19"
 pdf: "https://media.seu-e.cat/acteca/2514840003/2013/9fb6da8c-383f-44f1-b8f1-ab448745cbff/Acta%2019112013%20Ple%20Extraordinari.pdf"
 pagines: 52
 paraules: 19597

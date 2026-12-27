@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08182"
 titol: "Convocatòria del Ple de 17 de març de 2026 - Ordinari"
 url: "https://www.elpont.cat/media/repository/plens/2026/02_MARc/02-26_Convocatoria_ple_17-03-2026.pdf"
-data: "2026"
+data: "2026-03-17"
 pdf: "https://www.elpont.cat/media/repository/plens/2026/02_MARc/02-26_Convocatoria_ple_17-03-2026.pdf"
 pagines: 2
 paraules: 502

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2019/f73ab5a8-1807-49ed-b7cc-edd95115095e/ACTA%20DEL%20PLE%20ORDINARI%2007-03-2019%20NUM%201-2019.pdf"
-data: "2019"
+data: "2019-03-07"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2019/f73ab5a8-1807-49ed-b7cc-edd95115095e/ACTA%20DEL%20PLE%20ORDINARI%2007-03-2019%20NUM%201-2019.pdf"
 pagines: 23
 paraules: 1535

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08901"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890190004/2023/05e4c4f0-f324-49df-a1e8-d212c74672ad/ACTA_PLE_2024_1_ACTA%20SESSIO%20ORDINARIA%20DEL%20PLE%205%20OCTUBRE%202023_18122023.PDF"
-data: "2023"
+data: "2023-12-18"
 pdf: "https://media.seu-e.cat/acteca/890190004/2023/05e4c4f0-f324-49df-a1e8-d212c74672ad/ACTA_PLE_2024_1_ACTA%20SESSIO%20ORDINARIA%20DEL%20PLE%205%20OCTUBRE%202023_18122023.PDF"
 pagines: 37
 paraules: 11983

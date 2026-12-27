@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43093"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309390004/2023/e276181b-924b-474f-8d3b-25fdd6f71e8a/Acta_11%20PLE%2030-11-2023.pdf"
-data: "2023"
+data: "2023-11-30"
 pdf: "https://media.seu-e.cat/acteca/4309390004/2023/e276181b-924b-474f-8d3b-25fdd6f71e8a/Acta_11%20PLE%2030-11-2023.pdf"
 pagines: 52
 paraules: 19830

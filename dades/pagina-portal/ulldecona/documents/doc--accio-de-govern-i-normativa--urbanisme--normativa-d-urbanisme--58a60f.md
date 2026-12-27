@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
 municipi: "43156"
 titol: "Sant Joan del Pas. Tamany A3 i escala 1/2000. Nucli"
 url: "http://ulldecona.cat/urbanisme/Sant-JoanNSU-12112013.pdf"
-data: "2000"
+data: "2013-11-12"
 pdf: "http://ulldecona.cat/urbanisme/Sant-JoanNSU-12112013.pdf"
 pagines: 1
 paraules: 62

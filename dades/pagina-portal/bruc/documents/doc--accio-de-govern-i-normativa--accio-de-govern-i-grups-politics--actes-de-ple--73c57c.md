@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2025/4100b20a-e121-42d2-8760-5fc96e75ea62/ACTA%20PLE%20ORD%2015012025.pdf"
-data: "2025"
+data: "2025-01-15"
 pdf: "https://media.seu-e.cat/acteca/802530008/2025/4100b20a-e121-42d2-8760-5fc96e75ea62/ACTA%20PLE%20ORD%2015012025.pdf"
 pagines: 51
 paraules: 20402

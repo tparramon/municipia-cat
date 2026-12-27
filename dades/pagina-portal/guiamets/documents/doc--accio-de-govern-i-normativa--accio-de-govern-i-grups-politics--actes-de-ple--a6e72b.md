@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2013/5d69f122-ea78-47e9-97a8-b1076c53692c/2-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2019-03-2013.pdf"
-data: "2013"
+data: "2013-03-19"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2013/5d69f122-ea78-47e9-97a8-b1076c53692c/2-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2019-03-2013.pdf"
 pagines: 9
 paraules: 2619

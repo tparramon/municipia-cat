@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 106/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+106+RENOVACIO+SARA+LENA+STEPAN+29072022.pdf/e27abf55-4398-45af-8e11-71b73441b08a"
-data: "2022"
+data: "2022-07-29"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+106+RENOVACIO+SARA+LENA+STEPAN+29072022.pdf/e27abf55-4398-45af-8e11-71b73441b08a"
 pagines: 2
 paraules: 589

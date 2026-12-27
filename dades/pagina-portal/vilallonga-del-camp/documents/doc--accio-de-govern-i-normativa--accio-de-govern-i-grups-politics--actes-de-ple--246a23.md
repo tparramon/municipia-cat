@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2010/ad3e6286-bcfc-4040-ada4-0ff98a166060/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%203-11-2010.doc"
-data: "2010"
+data: "2010-11-03"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2010/ad3e6286-bcfc-4040-ada4-0ff98a166060/ACTA%20SESSI%d3%20EXTRAORDIN%c0RIA%203-11-2010.doc"
 pagines: 1
 paraules: 1127

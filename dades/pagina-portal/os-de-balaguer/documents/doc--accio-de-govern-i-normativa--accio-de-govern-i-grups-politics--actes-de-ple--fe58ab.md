@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25156"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2515690004/2011/35e89d43-0d14-4507-ae06-094895addfa4/Ple05%2012-12-2011.pdf"
-data: "2011"
+data: "2011-12-12"
 pdf: "https://media.seu-e.cat/acteca/2515690004/2011/35e89d43-0d14-4507-ae06-094895addfa4/Ple05%2012-12-2011.pdf"
 pagines: 5
 paraules: 3830

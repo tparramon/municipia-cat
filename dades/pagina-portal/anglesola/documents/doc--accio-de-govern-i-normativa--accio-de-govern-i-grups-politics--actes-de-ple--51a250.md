@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2018/c48ffdf4-2a91-4be9-a6a2-94c9fa1645b8/1032%200003%202018%20ACTA_PLE%20EXTRAORDINARI%20%2021.02.2018%2021032018.pdf"
-data: "2018"
+data: "2018-03-21"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2018/c48ffdf4-2a91-4be9-a6a2-94c9fa1645b8/1032%200003%202018%20ACTA_PLE%20EXTRAORDINARI%20%2021.02.2018%2021032018.pdf"
 pagines: 14
 paraules: 6232

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2500830008/2022/9b0b1da2-d972-49a0-b9eb-2455b3e1edb4/ACTA%204%20EXTRAORDINARIA%2009062022.pdf"
-data: "2022"
+data: "2022-06-09"
 pdf: "https://media.seu-e.cat/acteca/2500830008/2022/9b0b1da2-d972-49a0-b9eb-2455b3e1edb4/ACTA%204%20EXTRAORDINARIA%2009062022.pdf"
 pagines: 15
 paraules: 6655

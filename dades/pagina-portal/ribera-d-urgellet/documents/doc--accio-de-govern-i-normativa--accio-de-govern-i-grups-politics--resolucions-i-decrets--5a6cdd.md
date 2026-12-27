@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 47/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+47+APROVA+DEFINITIVA+MEMORIES+23052025.pdf/feb4a43e-31a7-4588-9dfd-9ab062747702"
-data: "2025"
+data: "2025-05-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+47+APROVA+DEFINITIVA+MEMORIES+23052025.pdf/feb4a43e-31a7-4588-9dfd-9ab062747702"
 pagines: 2
 paraules: 353

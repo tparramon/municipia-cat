@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08018"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/801800000/2020/d6403a4c-8c3a-4c56-984a-f7928d09640b/24.%20Acta%2028-5-2020%20anonimitzada.pdf"
-data: "2020"
+data: "2020-05-28"
 pdf: "https://media.seu-e.cat/acteca/801800000/2020/d6403a4c-8c3a-4c56-984a-f7928d09640b/24.%20Acta%2028-5-2020%20anonimitzada.pdf"
 pagines: 169
 paraules: 73526

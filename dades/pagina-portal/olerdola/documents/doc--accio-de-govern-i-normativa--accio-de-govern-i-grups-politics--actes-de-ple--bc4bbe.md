@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814580001/2011/b864c653-367c-4753-95ab-5d5ff120b59f/Acta%2030-03-2011.pdf"
-data: "2011"
+data: "2011-03-30"
 pdf: "https://media.seu-e.cat/acteca/814580001/2011/b864c653-367c-4753-95ab-5d5ff120b59f/Acta%2030-03-2011.pdf"
 pagines: 65
 paraules: 26775

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17174"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717400000/2010/31bb439c-881f-49fc-bfe6-113b53bed0da/Acta%20del%20Ple%2002-11-2010.doc"
-data: "2010"
+data: "2010-11-02"
 pdf: "https://media.seu-e.cat/acteca/1717400000/2010/31bb439c-881f-49fc-bfe6-113b53bed0da/Acta%20del%20Ple%2002-11-2010.doc"
 pagines: 1
 paraules: 673

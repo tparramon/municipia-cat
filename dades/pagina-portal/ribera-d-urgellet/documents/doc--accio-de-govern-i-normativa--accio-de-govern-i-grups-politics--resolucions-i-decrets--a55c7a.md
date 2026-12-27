@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 161/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+161+ADJUDICACIO+DORIA+MARQUET+30112026.pdf/2096e560-d0e8-435a-8e7a-e26b71d54893"
-data: "2026"
+data: "2026-11-30"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+161+ADJUDICACIO+DORIA+MARQUET+30112026.pdf/2096e560-d0e8-435a-8e7a-e26b71d54893"
 pagines: 2
 paraules: 521

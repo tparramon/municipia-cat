@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1705770005/2011/133f0eb1-93c0-4d26-b820-3f751d277ee4/Microsoft%20Word%20-%20Ple%202011-07-07-.pdf"
-data: "2011"
+data: "2011-07-07"
 pdf: "https://media.seu-e.cat/acteca/1705770005/2011/133f0eb1-93c0-4d26-b820-3f751d277ee4/Microsoft%20Word%20-%20Ple%202011-07-07-.pdf"
 pagines: 4
 paraules: 1147

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806920002/2021/a04ff0d5-1a54-4104-af9a-eab50f81640d/ACTA_SESSIO%2020_JGL_31-05-2021.pdf"
-data: "2021"
+data: "2021-05-31"
 pdf: "https://media.seu-e.cat/acteca/806920002/2021/a04ff0d5-1a54-4104-af9a-eab50f81640d/ACTA_SESSIO%2020_JGL_31-05-2021.pdf"
 pagines: 35
 paraules: 12276

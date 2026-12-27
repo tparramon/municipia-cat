@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706940003/2021/2274a66b-3b41-444e-84ac-27c0705820b6/ACTA%20PLE%2026012021.pdf"
-data: "2021"
+data: "2021-01-26"
 pdf: "https://media.seu-e.cat/acteca/1706940003/2021/2274a66b-3b41-444e-84ac-27c0705820b6/ACTA%20PLE%2026012021.pdf"
 pagines: 10
 paraules: 2937

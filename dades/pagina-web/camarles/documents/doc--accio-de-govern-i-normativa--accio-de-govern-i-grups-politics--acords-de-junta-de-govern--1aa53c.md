@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "43903"
 titol: "Acta"
 url: "https://camarles.cat/wp-content/uploads/2023/09/JGL_27042023.pdf"
-data: "2023"
+data: "2023-04-27"
 pdf: "https://camarles.cat/wp-content/uploads/2023/09/JGL_27042023.pdf"
 pagines: 96
 paraules: 54473

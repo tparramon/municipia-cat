@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2024/fed77356-c728-49b0-a0ac-a81fba422ba8/6%20ACTA%20SO%2010-06-2024.pdf"
-data: "2024"
+data: "2024-06-10"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2024/fed77356-c728-49b0-a0ac-a81fba422ba8/6%20ACTA%20SO%2010-06-2024.pdf"
 pagines: 35
 paraules: 17994

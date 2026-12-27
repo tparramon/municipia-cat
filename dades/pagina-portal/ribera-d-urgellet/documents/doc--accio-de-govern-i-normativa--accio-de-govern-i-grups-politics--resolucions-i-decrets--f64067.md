@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 100/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+100+LLIC+OBRES+BORDA+DEL+RIU+01092026.pdf/149d29fe-44d4-4ad8-a1b4-bfd53b354535"
-data: "2026"
+data: "2026-09-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+100+LLIC+OBRES+BORDA+DEL+RIU+01092026.pdf/149d29fe-44d4-4ad8-a1b4-bfd53b354535"
 pagines: 7
 paraules: 2058

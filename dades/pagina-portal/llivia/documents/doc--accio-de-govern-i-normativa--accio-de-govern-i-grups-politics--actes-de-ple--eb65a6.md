@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709470005/2011/d6fc1e8a-b3ec-430c-a2b2-44c3d6b296cf/Esborrany%20acta%20Ple%20dia%2026-04-2011,%20n%fam.%202-2011.pdf"
-data: "2011"
+data: "2011-04-26"
 pdf: "https://media.seu-e.cat/acteca/1709470005/2011/d6fc1e8a-b3ec-430c-a2b2-44c3d6b296cf/Esborrany%20acta%20Ple%20dia%2026-04-2011,%20n%fam.%202-2011.pdf"
 pagines: 4
 paraules: 1606

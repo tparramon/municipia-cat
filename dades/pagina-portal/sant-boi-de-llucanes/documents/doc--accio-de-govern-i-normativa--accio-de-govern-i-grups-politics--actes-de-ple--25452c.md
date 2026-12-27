@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2026/6b7631d7-27d3-43e5-8d7b-383ff1217ffd/ACTA_PLE_2026_5_ORDINARI_09092026.pdf"
-data: "2026"
+data: "2026-09-09"
 pdf: "https://media.seu-e.cat/acteca/820160009/2026/6b7631d7-27d3-43e5-8d7b-383ff1217ffd/ACTA_PLE_2026_5_ORDINARI_09092026.pdf"
 pagines: 5
 paraules: 2661

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43009"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300940003/2013/d2cff0ca-810d-4e75-b003-de9e95a5f2f2/1-%20Ple%20Ordinari%2016-01-2013.doc"
-data: "2013"
+data: "2013-01-16"
 pdf: "https://media.seu-e.cat/acteca/4300940003/2013/d2cff0ca-810d-4e75-b003-de9e95a5f2f2/1-%20Ple%20Ordinari%2016-01-2013.doc"
 pagines: 1
 paraules: 5132

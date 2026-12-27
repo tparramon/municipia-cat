@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2024/43dd5d1a-5e2f-48db-a72b-d733a699f25c/ACTA%20SESSIO%20ORDINARIA%2008%2017062024.pdf"
-data: "2024"
+data: "2024-06-17"
 pdf: "https://media.seu-e.cat/acteca/822860009/2024/43dd5d1a-5e2f-48db-a72b-d733a699f25c/ACTA%20SESSIO%20ORDINARIA%2008%2017062024.pdf"
 pagines: 3
 paraules: 1460

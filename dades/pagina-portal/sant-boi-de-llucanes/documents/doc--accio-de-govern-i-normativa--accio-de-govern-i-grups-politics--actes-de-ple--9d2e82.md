@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820160009/2016/fda7b511-a75b-44ad-bb2c-3ef282274553/PLE%20ORDINARI%20DE%2019-04-2016.doc"
-data: "2016"
+data: "2016-04-19"
 pdf: "https://media.seu-e.cat/acteca/820160009/2016/fda7b511-a75b-44ad-bb2c-3ef282274553/PLE%20ORDINARI%20DE%2019-04-2016.doc"
 pagines: 1
 paraules: 7002

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 33/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+33+PAGAMENTS+ABRIL+07042025.pdf/d69ba282-a4db-44cd-a1b0-cb47087e81e8"
-data: "2025"
+data: "2025-04-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+33+PAGAMENTS+ABRIL+07042025.pdf/d69ba282-a4db-44cd-a1b0-cb47087e81e8"
 pagines: 4
 paraules: 1010

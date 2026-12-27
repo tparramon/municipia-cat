@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Acta Ple del 14 de gener de 2026 - Ordinari"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2026/ACTA/01._AC.14-01-2026.SO.pdf"
-data: "2026"
+data: "2026-01-14"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2026/ACTA/01._AC.14-01-2026.SO.pdf"
 pagines: 20
 paraules: 9467

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2024/7528e76c-99b7-44df-be2d-78c6b3b5c6d9/ACTA%20PLE%20ORDINARI%2025-7-2024.pdf"
-data: "2024"
+data: "2024-07-25"
 pdf: "https://media.seu-e.cat/acteca/822330008/2024/7528e76c-99b7-44df-be2d-78c6b3b5c6d9/ACTA%20PLE%20ORDINARI%2025-7-2024.pdf"
 pagines: 32
 paraules: 15149

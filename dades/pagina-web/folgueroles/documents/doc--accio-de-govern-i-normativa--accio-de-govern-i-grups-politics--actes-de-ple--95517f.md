@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08083"
 titol: "Acta del ple ordinari de 30 de novembre de 2021"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_30112021.pdf"
-data: "2021"
+data: "2021-11-30"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_30112021.pdf"
 pagines: 66
 paraules: 34097

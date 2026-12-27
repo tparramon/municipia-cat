@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43138"
 titol: "[03.11.2026] Acta Ple Extraordinària - Ajuntament de Santa Bàrbara"
 url: "https://media.seu-e.cat/acteca/4313840003/2026/d615e142-59f0-41b5-8a6f-362b2efc30f7/2026-11-03_Ple_extraordinari.pdf"
-data: "2026"
+data: "2026-11-03"
 pdf: "https://media.seu-e.cat/acteca/4313840003/2026/d615e142-59f0-41b5-8a6f-362b2efc30f7/2026-11-03_Ple_extraordinari.pdf"
 pagines: 21
 paraules: 8898

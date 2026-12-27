@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2023/97cc58a9-39fc-4cbb-90fc-0b0afb4bc595/9.%20ACTA%20DEL%20PLE%202023-0009%20[Acta%20sessi%f3%20ordin%e0ria%2024-07-2023].pdf"
-data: "2023"
+data: "2023-07-24"
 pdf: "https://media.seu-e.cat/acteca/803120002/2023/97cc58a9-39fc-4cbb-90fc-0b0afb4bc595/9.%20ACTA%20DEL%20PLE%202023-0009%20[Acta%20sessi%f3%20ordin%e0ria%2024-07-2023].pdf"
 pagines: 39
 paraules: 17533

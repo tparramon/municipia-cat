@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2021/a9280eac-721a-4151-a2de-635c822b8081/10-novem%2029-11-2021_ACTA%20signada%20EXTRAORD.pdf"
-data: "2021"
+data: "2021-11-29"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2021/a9280eac-721a-4151-a2de-635c822b8081/10-novem%2029-11-2021_ACTA%20signada%20EXTRAORD.pdf"
 pagines: 12
 paraules: 4416

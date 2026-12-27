@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2015/ba7b4dda-9942-4bb1-8bd9-c1b34fb4d1b5/PLE%20ordinari%2003-09-15.pdf"
-data: "2003-09-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2015/ba7b4dda-9942-4bb1-8bd9-c1b34fb4d1b5/PLE%20ordinari%2003-09-15.pdf"
 pagines: 9
 paraules: 3950

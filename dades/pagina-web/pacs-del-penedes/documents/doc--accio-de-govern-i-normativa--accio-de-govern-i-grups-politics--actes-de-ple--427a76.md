@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08154"
 titol: "Convocatòria"
 url: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2025/CONVOCATORIA/CONVOC_PLE_12.02.2025_06022025.pdf"
-data: "2025"
+data: "2025-02-06"
 pdf: "https://www.pacsdelpenedes.cat/media/repository/ajuntament/Ple/2025/CONVOCATORIA/CONVOC_PLE_12.02.2025_06022025.pdf"
 pagines: 1
 paraules: 360

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08007"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800760009/2026/d83591d0-6163-4d74-a659-e195a3d16e99/02%20Ple%2017-02-2026.pdf"
-data: "2026"
+data: "2026-02-17"
 pdf: "https://media.seu-e.cat/acteca/800760009/2026/d83591d0-6163-4d74-a659-e195a3d16e99/02%20Ple%2017-02-2026.pdf"
 pagines: 32
 paraules: 11537

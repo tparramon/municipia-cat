@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2012/c5ad29ce-496e-406d-875f-a89f91b8872e/ACTA%203-%209-10-2012.docx"
-data: "2012"
+data: "2012-10-09"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2012/c5ad29ce-496e-406d-875f-a89f91b8872e/ACTA%203-%209-10-2012.docx"
 pagines: 1
 paraules: 10063

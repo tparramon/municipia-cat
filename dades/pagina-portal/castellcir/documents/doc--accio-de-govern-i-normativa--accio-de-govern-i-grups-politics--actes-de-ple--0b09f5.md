@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08055"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/805560009/2023/2ddbd09d-6654-4403-862a-7f6eb533cf8c/acta%20del%20ple%20num.%201%20-%2008-02-23-.pdf"
-data: "2008-02-23"
+data: "2023"
 pdf: "https://media.seu-e.cat/acteca/805560009/2023/2ddbd09d-6654-4403-862a-7f6eb533cf8c/acta%20del%20ple%20num.%201%20-%2008-02-23-.pdf"
 pagines: 58
 paraules: 29398

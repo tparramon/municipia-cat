@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17120"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712080001/2018/84be7df5-68f3-4aaf-9eda-dc9df7c1c543/ACTA%20PLE%2026042018.pdf"
-data: "2018"
+data: "2018-04-26"
 pdf: "https://media.seu-e.cat/acteca/1712080001/2018/84be7df5-68f3-4aaf-9eda-dc9df7c1c543/ACTA%20PLE%2026042018.pdf"
 pagines: 38
 paraules: 2398

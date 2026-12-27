@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512880001/2015/cd0b6fac-ea82-4c56-891b-54e6b24e06fa/acta%201-10-2015.pdf"
-data: "2015"
+data: "2015-10-01"
 pdf: "https://media.seu-e.cat/acteca/2512880001/2015/cd0b6fac-ea82-4c56-891b-54e6b24e06fa/acta%201-10-2015.pdf"
 pagines: 6
 paraules: 2419

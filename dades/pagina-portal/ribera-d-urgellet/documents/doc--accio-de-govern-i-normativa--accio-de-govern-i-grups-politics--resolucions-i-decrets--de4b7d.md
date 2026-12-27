@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 44/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+44+BAIXES+PADRO+07032024.pdf/5b3bae95-e704-4e2c-a7ef-a9c9970fd551"
-data: "2024"
+data: "2024-03-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+44+BAIXES+PADRO+07032024.pdf/5b3bae95-e704-4e2c-a7ef-a9c9970fd551"
 pagines: 1
 paraules: 198

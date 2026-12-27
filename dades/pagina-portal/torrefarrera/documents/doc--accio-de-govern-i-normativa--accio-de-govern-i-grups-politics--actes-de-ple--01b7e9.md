@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522870005/2014/41614b97-c3f7-485c-9922-c0c0cdfcf90f/ACTA%20SESSI%d3%20EXTRAORDINARIA%20%205-3-2014.doc"
-data: "2014"
+data: "2014-03-05"
 pdf: "https://media.seu-e.cat/acteca/2522870005/2014/41614b97-c3f7-485c-9922-c0c0cdfcf90f/ACTA%20SESSI%d3%20EXTRAORDINARIA%20%205-3-2014.doc"
 pagines: 1
 paraules: 1478

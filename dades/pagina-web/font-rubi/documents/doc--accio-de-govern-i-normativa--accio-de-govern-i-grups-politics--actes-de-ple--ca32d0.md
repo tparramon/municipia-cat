@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08085"
 titol: "Ple ordinari del 29 d'octubre de 2013"
 url: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2013/ple_2013-10-29_0.pdf"
-data: "2013"
+data: "2013-10-29"
 pdf: "https://www.font-rubi.cat/media/repository//documents_oficials/actes_del_ple/2013/ple_2013-10-29_0.pdf"
 pagines: 2
 paraules: 1099

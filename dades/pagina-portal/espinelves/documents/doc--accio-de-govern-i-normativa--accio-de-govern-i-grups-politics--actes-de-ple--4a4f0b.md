@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2020/8acdecae-e02c-411a-88b6-b4c30dc3af2e/ACTA%20PO%2030102020.pdf"
-data: "2020"
+data: "2020-10-30"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2020/8acdecae-e02c-411a-88b6-b4c30dc3af2e/ACTA%20PO%2030102020.pdf"
 pagines: 7
 paraules: 3024

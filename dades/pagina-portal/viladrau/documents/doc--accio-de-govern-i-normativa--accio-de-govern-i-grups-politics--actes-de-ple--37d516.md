@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17220"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722070005/2018/ecc8307d-19f0-4e06-a72f-f247026c0a3f/ACTA%20PLE%20PO%2013072018.pdf"
-data: "2018"
+data: "2018-07-13"
 pdf: "https://media.seu-e.cat/acteca/1722070005/2018/ecc8307d-19f0-4e06-a72f-f247026c0a3f/ACTA%20PLE%20PO%2013072018.pdf"
 pagines: 13
 paraules: 783

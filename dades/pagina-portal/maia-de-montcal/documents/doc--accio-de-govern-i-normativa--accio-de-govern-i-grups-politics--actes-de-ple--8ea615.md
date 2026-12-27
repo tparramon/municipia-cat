@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17098"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709850006/2013/efa44947-c10d-466b-a6e1-ae6234c6a8a3/ACTA%20PLE%20EXTRA%2025-02-13.pdf"
-data: "2025-02-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/1709850006/2013/efa44947-c10d-466b-a6e1-ae6234c6a8a3/ACTA%20PLE%20EXTRA%2025-02-13.pdf"
 pagines: 7
 paraules: 2151

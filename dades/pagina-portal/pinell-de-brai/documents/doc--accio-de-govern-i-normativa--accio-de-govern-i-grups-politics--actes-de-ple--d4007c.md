@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310680001/2015/d267345c-37d6-4042-9497-096cbb71837a/acta10-06-2015%20per%20notificar.docx"
-data: "2015"
+data: "2015-06-10"
 pdf: "https://media.seu-e.cat/acteca/4310680001/2015/d267345c-37d6-4042-9497-096cbb71837a/acta10-06-2015%20per%20notificar.docx"
 pagines: 1
 paraules: 326

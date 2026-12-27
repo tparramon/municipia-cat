@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08902"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890240003/2016/3b309698-2aac-4cc5-9329-1ba3d153f812/or24112016.docx"
-data: "2016"
+data: "2016-11-24"
 pdf: "https://media.seu-e.cat/acteca/890240003/2016/3b309698-2aac-4cc5-9329-1ba3d153f812/or24112016.docx"
 pagines: 1
 paraules: 21407

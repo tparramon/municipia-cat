@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43149"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314950006/2025/6a4f0208-4880-4156-8ee7-c69449dd0390/Acta%2030-07-2025_signada.pdf"
-data: "2025"
+data: "2025-07-30"
 pdf: "https://media.seu-e.cat/acteca/4314950006/2025/6a4f0208-4880-4156-8ee7-c69449dd0390/Acta%2030-07-2025_signada.pdf"
 pagines: 17
 paraules: 5026

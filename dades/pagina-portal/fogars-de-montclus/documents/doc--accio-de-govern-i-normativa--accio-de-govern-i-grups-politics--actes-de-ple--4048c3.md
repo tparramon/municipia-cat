@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2015/1c0022f5-9576-41cf-b90d-b78d5409b807/Acta%20Ple%203-11-2015.doc"
-data: "2015"
+data: "2015-11-03"
 pdf: "https://media.seu-e.cat/acteca/808110007/2015/1c0022f5-9576-41cf-b90d-b78d5409b807/Acta%20Ple%203-11-2015.doc"
 pagines: 3
 paraules: 931

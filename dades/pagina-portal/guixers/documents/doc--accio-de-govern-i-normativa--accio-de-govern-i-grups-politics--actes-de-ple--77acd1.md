@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25111"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511160009/2017/25f5c96f-3d54-433e-ab68-2f905fad09b0/ACTA%2010%20Extraordinaria%2024-10-2017-4.pdf"
-data: "2017"
+data: "2017-10-24"
 pdf: "https://media.seu-e.cat/acteca/2511160009/2017/25f5c96f-3d54-433e-ab68-2f905fad09b0/ACTA%2010%20Extraordinaria%2024-10-2017-4.pdf"
 pagines: 2
 paraules: 678

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 28 d'octubre de 2019"
 url: "https://www.ametlla.cat/media/repository/jgl/2019/propostes_aprovades_a_la_jgl_de_28-10-2019.pdf"
-data: "2019"
+data: "2019-10-28"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2019/propostes_aprovades_a_la_jgl_de_28-10-2019.pdf"
 pagines: 1
 paraules: 473

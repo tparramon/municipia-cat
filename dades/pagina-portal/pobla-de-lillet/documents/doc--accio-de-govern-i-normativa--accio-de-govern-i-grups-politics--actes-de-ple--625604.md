@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2020/b30964a3-00de-47e6-a86b-ce08dea6c285/20210120_ACTA%20DEL%20PLE%202020-0006%20[Acta%20Ple%2028-10-2020].pdf"
-data: "2020"
+data: "2020-10-28"
 pdf: "https://media.seu-e.cat/acteca/816660009/2020/b30964a3-00de-47e6-a86b-ce08dea6c285/20210120_ACTA%20DEL%20PLE%202020-0006%20[Acta%20Ple%2028-10-2020].pdf"
 pagines: 22
 paraules: 8535

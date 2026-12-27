@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 2/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+2+JOSEP+ESCALES+17012025.pdf/65bc5801-f9f6-4cbd-838b-b9d0519eb713"
-data: "2025"
+data: "2025-01-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+2+JOSEP+ESCALES+17012025.pdf/65bc5801-f9f6-4cbd-838b-b9d0519eb713"
 pagines: 3
 paraules: 737

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2015/252bc4f0-da33-48c5-9990-ae289ca3e7e5/CERTIFICAT%20acta%2009-07-2015%20cartipas.pdf"
-data: "2015"
+data: "2015-07-09"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2015/252bc4f0-da33-48c5-9990-ae289ca3e7e5/CERTIFICAT%20acta%2009-07-2015%20cartipas.pdf"
 pagines: 12
 paraules: 4535

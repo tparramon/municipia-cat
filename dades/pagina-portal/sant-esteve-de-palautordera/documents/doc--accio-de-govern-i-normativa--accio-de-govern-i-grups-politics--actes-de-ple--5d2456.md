@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/820740003/2023/eb85e30c-6c07-4e21-bff0-57f8c5826c72/Acta%20sessi%f3%20de%20ple%20Constituci%f3%20Ajuntament%202023-2027%2017-6-2023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/820740003/2023/eb85e30c-6c07-4e21-bff0-57f8c5826c72/Acta%20sessi%f3%20de%20ple%20Constituci%f3%20Ajuntament%202023-2027%2017-6-2023.pdf"
 pagines: 4
 paraules: 1637

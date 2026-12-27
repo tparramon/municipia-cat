@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25022"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502200000/2011/fe2064c2-3daf-46e1-92f1-a875a6c3037e/ACTA%20sessio%20Plenaria%2028-11-2011.doc"
-data: "2011"
+data: "2011-11-28"
 pdf: "https://media.seu-e.cat/acteca/2502200000/2011/fe2064c2-3daf-46e1-92f1-a875a6c3037e/ACTA%20sessio%20Plenaria%2028-11-2011.doc"
 pagines: 1
 paraules: 308

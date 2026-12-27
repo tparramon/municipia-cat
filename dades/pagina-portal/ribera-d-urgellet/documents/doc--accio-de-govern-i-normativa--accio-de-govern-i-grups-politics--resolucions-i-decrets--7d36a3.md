@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 73/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+73+LLIC+OBRES+RICARD+PALOU+13062023.pdf/cceea391-04bf-482a-a96d-7fc2b2e6d3a2"
-data: "2023"
+data: "2023-06-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+73+LLIC+OBRES+RICARD+PALOU+13062023.pdf/cceea391-04bf-482a-a96d-7fc2b2e6d3a2"
 pagines: 2
 paraules: 557

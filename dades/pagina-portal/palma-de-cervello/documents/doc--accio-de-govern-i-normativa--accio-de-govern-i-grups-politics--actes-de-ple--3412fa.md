@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08905"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/890580001/2015/79158dcb-d6b8-414e-9323-5d55ce67a29e/ple%20extraordinari%20num.%202,%2030-01-2015.pdf"
-data: "2015"
+data: "2015-01-30"
 pdf: "https://media.seu-e.cat/acteca/890580001/2015/79158dcb-d6b8-414e-9323-5d55ce67a29e/ple%20extraordinari%20num.%202,%2030-01-2015.pdf"
 pagines: 4
 paraules: 1690

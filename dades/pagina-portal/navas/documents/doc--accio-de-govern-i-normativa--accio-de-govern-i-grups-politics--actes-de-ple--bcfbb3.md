@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08141"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814190004/2016/ae63b2d0-8622-443a-8957-18794b15e6a1/ACTA%20DEL%20PLE%202016-0009%20[Acta%20Ple%20extra%2025-10-16].pdf"
-data: "2025-10-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/814190004/2016/ae63b2d0-8622-443a-8957-18794b15e6a1/ACTA%20DEL%20PLE%202016-0009%20[Acta%20Ple%20extra%2025-10-16].pdf"
 pagines: 14
 paraules: 6851

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2026/c9795c8e-f913-4576-a563-4eff89c2f9cc/1.%20ACTA%20DEL%20PLE%202026-0001%20[Acta%20sessi%f3%20ordin%e0ria%2026-01-2026].pdf"
-data: "2026"
+data: "2026-01-26"
 pdf: "https://media.seu-e.cat/acteca/803120002/2026/c9795c8e-f913-4576-a563-4eff89c2f9cc/1.%20ACTA%20DEL%20PLE%202026-0001%20[Acta%20sessi%f3%20ordin%e0ria%2026-01-2026].pdf"
 pagines: 32
 paraules: 14636

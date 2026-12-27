@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2020/d5422cd0-7c36-45a7-b2b8-f7868af267f1/ACTA%20PLE%20EXTRAORDINARI%2016062020.pdf"
-data: "2020"
+data: "2020-06-16"
 pdf: "https://media.seu-e.cat/acteca/808110007/2020/d5422cd0-7c36-45a7-b2b8-f7868af267f1/ACTA%20PLE%20EXTRAORDINARI%2016062020.pdf"
 pagines: 15
 paraules: 502

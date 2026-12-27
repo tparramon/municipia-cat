@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 97/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+97+SOL+SUBVENCIO+09082023.pdf/1c08ead2-7426-41c5-be39-7c4f3ef65067"
-data: "2023"
+data: "2023-08-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+97+SOL+SUBVENCIO+09082023.pdf/1c08ead2-7426-41c5-be39-7c4f3ef65067"
 pagines: 1
 paraules: 214

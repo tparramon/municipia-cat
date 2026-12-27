@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08042"
 titol: "Acte-13"
 url: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2018/acta_jgl_no13___9-7-2018.pdf"
-data: "2018"
+data: "2018-07-09"
 pdf: "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2018/acta_jgl_no13___9-7-2018.pdf"
 pagines: 14
 paraules: 2871

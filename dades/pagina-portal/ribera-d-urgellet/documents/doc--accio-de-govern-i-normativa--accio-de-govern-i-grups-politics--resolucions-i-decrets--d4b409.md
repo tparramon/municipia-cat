@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 15/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+15+AUTORITZA+AMPARO+SANCHEZ+11022026.pdf/f130dac3-88fa-416a-9c5b-7472ba757ff8"
-data: "2026"
+data: "2026-02-11"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+15+AUTORITZA+AMPARO+SANCHEZ+11022026.pdf/f130dac3-88fa-416a-9c5b-7472ba757ff8"
 pagines: 3
 paraules: 586

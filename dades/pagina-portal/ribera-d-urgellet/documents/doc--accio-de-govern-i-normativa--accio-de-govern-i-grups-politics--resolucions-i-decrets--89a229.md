@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 172/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+172+LLIC+OBRES+CLIDOM+SOLAR%2CANTONI+AMAT+25112024.pdf/7d2aa84a-86a6-49fb-8c8b-a4072c5ef2e2"
-data: "2024"
+data: "2024-11-25"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+172+LLIC+OBRES+CLIDOM+SOLAR%2CANTONI+AMAT+25112024.pdf/7d2aa84a-86a6-49fb-8c8b-a4072c5ef2e2"
 pagines: 6
 paraules: 1493

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2014/4e733706-0295-422a-94d1-0ad51b50ed1b/Acta%20PE%2024-03-2014.pdf"
-data: "2014"
+data: "2014-03-24"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2014/4e733706-0295-422a-94d1-0ad51b50ed1b/Acta%20PE%2024-03-2014.pdf"
 pagines: 10
 paraules: 3746

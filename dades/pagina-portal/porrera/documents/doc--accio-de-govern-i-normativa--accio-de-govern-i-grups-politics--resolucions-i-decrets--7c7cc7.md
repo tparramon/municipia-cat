@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "43114"
 titol: "Decrets_28-06-2018"
 url: "https://seu-e.cat/documents/1475051/7294976/Decrets_28-06-2018/24448e92-ff72-4f17-aebb-9444b423fdef"
-data: "2018"
+data: "2018-06-28"
 pdf: "https://seu-e.cat/documents/1475051/7294976/Decrets_28-06-2018/24448e92-ff72-4f17-aebb-9444b423fdef"
 pagines: 2
 paraules: 768

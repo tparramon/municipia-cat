@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08005"
 titol: "Projecte d'urbanització del passatge Taradell"
 url: "https://www.ametlla.cat/media/repository/documents/2024/TERRITORI/PASSATGE_TARADELL/Projecte_Urbanitzacio_Pge_Taradell_Aprovat_Definitivament_per_la_JGL_27-05-2024.pdf"
-data: "2024"
+data: "2024-05-27"
 pdf: "https://www.ametlla.cat/media/repository/documents/2024/TERRITORI/PASSATGE_TARADELL/Projecte_Urbanitzacio_Pge_Taradell_Aprovat_Definitivament_per_la_JGL_27-05-2024.pdf"
 pagines: 804
 paraules: 280828
@@ -43045,7 +43045,8 @@ CLASSIFICACIÓ (USCS):
 
 
 Observacions:
- 1R HV GLVSRVD GH GDGHV GH SODVWLFLWDW GH PDQHUD TXH OD FODVVLILFDFLy 86&6 pV
+
+ 1R HV GLVSRVD GH GDGHV GH SODVWLFLWDW GH PDQHUD TXH OD FODVVLILFDFLy 86&6 pV
 QRPpVXQDHVWLPDFLy
 
 

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2024/1043384c-9a04-40c4-a503-5cd533390a3a/08%20-%20Acta%20n%BA%208-%20Ple%2028-06-2024%20-%20extraordinari.pdf"
-data: "2024"
+data: "2024-06-28"
 pdf: "https://media.seu-e.cat/acteca/804620002/2024/1043384c-9a04-40c4-a503-5cd533390a3a/08%20-%20Acta%20n%BA%208-%20Ple%2028-06-2024%20-%20extraordinari.pdf"
 pagines: 8
 paraules: 2413

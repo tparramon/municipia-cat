@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43094"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309440003/2026/8c2d6f5d-711d-44bf-84c2-913840e9ab5c/2%20.%20ACTA%20Ple%20Extr.%20n%fam-2%20de%2005-03-2026.pdf"
-data: "2026"
+data: "2026-03-05"
 pdf: "https://media.seu-e.cat/acteca/4309440003/2026/8c2d6f5d-711d-44bf-84c2-913840e9ab5c/2%20.%20ACTA%20Ple%20Extr.%20n%fam-2%20de%2005-03-2026.pdf"
 pagines: 7
 paraules: 2303

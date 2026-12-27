@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43037"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4303790004/2022/fd6e9716-fc09-4f4f-a603-dfa6d2723e04/-%20Acta%20n%fam%201%20del%2020-01-2022.pdf"
-data: "2022"
+data: "2022-01-20"
 pdf: "https://media.seu-e.cat/acteca/4303790004/2022/fd6e9716-fc09-4f4f-a603-dfa6d2723e04/-%20Acta%20n%fam%201%20del%2020-01-2022.pdf"
 pagines: 48
 paraules: 21968

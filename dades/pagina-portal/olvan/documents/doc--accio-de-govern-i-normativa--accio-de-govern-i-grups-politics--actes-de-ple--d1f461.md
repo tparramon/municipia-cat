@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08144"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814450006/2016/68be82aa-f8ca-458f-8336-d57005bcc25e/ACTA%20PLE%2002-12-2016%20anonimitzada.doc"
-data: "2016"
+data: "2016-12-02"
 pdf: "https://media.seu-e.cat/acteca/814450006/2016/68be82aa-f8ca-458f-8336-d57005bcc25e/ACTA%20PLE%2002-12-2016%20anonimitzada.doc"
 pagines: 1
 paraules: 5135

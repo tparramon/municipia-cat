@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 117/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+117+PRORROGA+LLIC+MARTA+CAMPI+10112023.pdf/f6e0bfcf-e33b-4b6c-b630-0acf1a51fc44"
-data: "2023"
+data: "2023-11-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+117+PRORROGA+LLIC+MARTA+CAMPI+10112023.pdf/f6e0bfcf-e33b-4b6c-b630-0acf1a51fc44"
 pagines: 3
 paraules: 773

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716680001/2022/9ab866af-0b40-4d6e-a22c-0b576241f060/ACTA%20PLE%20ORDINARI%203%2028042022.pdf"
-data: "2022"
+data: "2022-04-28"
 pdf: "https://media.seu-e.cat/acteca/1716680001/2022/9ab866af-0b40-4d6e-a22c-0b576241f060/ACTA%20PLE%20ORDINARI%203%2028042022.pdf"
 pagines: 16
 paraules: 5358

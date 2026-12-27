@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2023/86edd7da-bd73-4c70-8dae-181a488db466/ACTA%20PLE%20ORDINARI%2007_29062023.pdf"
-data: "2023"
+data: "2023-06-29"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2023/86edd7da-bd73-4c70-8dae-181a488db466/ACTA%20PLE%20ORDINARI%2007_29062023.pdf"
 pagines: 9
 paraules: 3437

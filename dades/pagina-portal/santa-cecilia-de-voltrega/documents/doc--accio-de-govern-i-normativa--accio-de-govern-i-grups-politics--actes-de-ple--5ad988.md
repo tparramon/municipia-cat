@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824390004/2021/5c35eca3-dedd-452b-8365-224e871c40b9/ACTA_PLE%205_2021%20ORDINARI%2026102021.doc"
-data: "2021"
+data: "2021-10-26"
 pdf: "https://media.seu-e.cat/acteca/824390004/2021/5c35eca3-dedd-452b-8365-224e871c40b9/ACTA_PLE%205_2021%20ORDINARI%2026102021.doc"
 pagines: 1
 paraules: 29588

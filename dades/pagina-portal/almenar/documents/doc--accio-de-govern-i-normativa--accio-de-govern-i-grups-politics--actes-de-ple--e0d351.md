@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502150006/2020/ebe19de8-f5d4-4298-b40e-27f7537e8a2e/PL.%2015-04-2020.pdf"
-data: "2020"
+data: "2020-04-15"
 pdf: "https://media.seu-e.cat/acteca/2502150006/2020/ebe19de8-f5d4-4298-b40e-27f7537e8a2e/PL.%2015-04-2020.pdf"
 pagines: 9
 paraules: 2604

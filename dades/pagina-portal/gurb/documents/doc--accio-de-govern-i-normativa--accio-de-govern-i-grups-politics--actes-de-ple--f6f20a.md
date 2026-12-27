@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2026/e1e0a7a8-d021-4146-8e41-9259afba67a1/ACTA%20PLE%20ORDINARI%20MAR%c7%2015042026.pdf"
-data: "2026"
+data: "2026-04-15"
 pdf: "https://media.seu-e.cat/acteca/810000000/2026/e1e0a7a8-d021-4146-8e41-9259afba67a1/ACTA%20PLE%20ORDINARI%20MAR%c7%2015042026.pdf"
 pagines: 97
 paraules: 58704

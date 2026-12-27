@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43138"
 titol: "[22.07.2026] Acta Ple Extraordinària - Ajuntament de Santa Bàrbara"
 url: "https://media.seu-e.cat/acteca/4313840003/2026/bc166bff-5238-45a9-841d-861b17e22ff3/2026-07-22_Ple_extraordinari.pdf"
-data: "2026"
+data: "2026-07-22"
 pdf: "https://media.seu-e.cat/acteca/4313840003/2026/bc166bff-5238-45a9-841d-861b17e22ff3/2026-07-22_Ple_extraordinari.pdf"
 pagines: 49
 paraules: 14207

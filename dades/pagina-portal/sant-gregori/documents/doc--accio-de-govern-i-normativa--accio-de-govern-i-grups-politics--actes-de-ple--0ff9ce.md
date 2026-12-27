@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17163"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716370005/2024/e7c190de-b503-4c4f-afad-ecd4187a1224/01-PLE%2015-01-2024%20ACTA%20SIGNADA.pdf"
-data: "2024"
+data: "2024-01-15"
 pdf: "https://media.seu-e.cat/acteca/1716370005/2024/e7c190de-b503-4c4f-afad-ecd4187a1224/01-PLE%2015-01-2024%20ACTA%20SIGNADA.pdf"
 pagines: 13
 paraules: 5421

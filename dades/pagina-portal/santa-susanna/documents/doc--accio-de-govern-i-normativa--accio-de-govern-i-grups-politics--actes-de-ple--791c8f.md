@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2019/7b58e1b8-3d8c-4796-88fa-00d8d19b1c63/Acta%20Ple%20extraordinari%20urgent%205-2-2019_signada.pdf"
-data: "2019"
+data: "2019-02-05"
 pdf: "https://media.seu-e.cat/acteca/826130008/2019/7b58e1b8-3d8c-4796-88fa-00d8d19b1c63/Acta%20Ple%20extraordinari%20urgent%205-2-2019_signada.pdf"
 pagines: 11
 paraules: 659

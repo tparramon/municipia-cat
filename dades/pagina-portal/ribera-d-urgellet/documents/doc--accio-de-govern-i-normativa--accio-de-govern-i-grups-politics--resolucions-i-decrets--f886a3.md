@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 71/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+71+CONTRACTACIO+MONITORS+15062026.pdf/ba7a1777-551e-4108-8c8b-6fa0c3376ff8"
-data: "2026"
+data: "2026-06-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+71+CONTRACTACIO+MONITORS+15062026.pdf/ba7a1777-551e-4108-8c8b-6fa0c3376ff8"
 pagines: 2
 paraules: 492

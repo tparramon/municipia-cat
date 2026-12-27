@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2019/b26035a2-7276-4959-9e63-2b4eb20f1249/Acta%20Ple%20extraordinari%20Consell%20dels%20Infants%2018122018.pdf"
-data: "2019"
+data: "2018-12-18"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2019/b26035a2-7276-4959-9e63-2b4eb20f1249/Acta%20Ple%20extraordinari%20Consell%20dels%20Infants%2018122018.pdf"
 pagines: 13
 paraules: 7700

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08168"
 titol: "relació Decrets Alcaldia del nº 73/2020 al nº 75/2020 i del nº 01/2021 al nº 19/2021"
 url: "https://seu-e.cat/documents/2942637/0/relaci%C3%B3+decrets+ple+30-03-2021.pdf/9bb42368-84e5-49ac-b830-e3bda95a40a9"
-data: "2020"
+data: "2021-03-30"
 pdf: "https://seu-e.cat/documents/2942637/0/relaci%C3%B3+decrets+ple+30-03-2021.pdf/9bb42368-84e5-49ac-b830-e3bda95a40a9"
 pagines: 1
 paraules: 284

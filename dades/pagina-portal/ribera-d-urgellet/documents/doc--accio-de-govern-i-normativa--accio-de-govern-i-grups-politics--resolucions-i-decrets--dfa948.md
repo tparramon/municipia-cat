@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 56/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+56+LIBORIO+ZAMORANO+26032024.pdf/9755881d-cc62-4e6f-af6d-ccc9ce8cba8d"
-data: "2024"
+data: "2024-03-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+56+LIBORIO+ZAMORANO+26032024.pdf/9755881d-cc62-4e6f-af6d-ccc9ce8cba8d"
 pagines: 3
 paraules: 504

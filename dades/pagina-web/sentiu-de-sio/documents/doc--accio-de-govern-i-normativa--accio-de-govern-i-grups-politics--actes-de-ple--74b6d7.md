@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25035"
 titol: "Acta del Ple Extraordinari de 26 d'agost de 2025"
 url: "https://www.sentiu.cat/ajuntament/actes-de-plens/6-acta-ple-extraordinari-26082025.pdf/view"
-data: "2025"
+data: "2025-08-26"
 pdf: "https://www.sentiu.cat/ajuntament/actes-de-plens/6-acta-ple-extraordinari-26082025.pdf/view"
 pagines: 7
 paraules: 874

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08106"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810690004/2018/bfadef2c-6f56-452d-bd42-3814ff871a4d/Acta%20Ple%20extraordinari%2022-10-2018.pdf"
-data: "2018"
+data: "2018-10-22"
 pdf: "https://media.seu-e.cat/acteca/810690004/2018/bfadef2c-6f56-452d-bd42-3814ff871a4d/Acta%20Ple%20extraordinari%2022-10-2018.pdf"
 pagines: 4
 paraules: 1160

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/806360009/2021/5f3af05d-a6ac-4543-a97b-8276103e88e4/ACTA%201%2019012021%20ORDINARI.pdf"
-data: "2021"
+data: "2021-01-19"
 pdf: "https://media.seu-e.cat/acteca/806360009/2021/5f3af05d-a6ac-4543-a97b-8276103e88e4/ACTA%201%2019012021%20ORDINARI.pdf"
 pagines: 13
 paraules: 668

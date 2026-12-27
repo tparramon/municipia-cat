@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 78/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+78+DELEGACIO+CELEBRACIO+03052024.pdf/d17d2081-d47f-40c0-97e5-31538870ec63"
-data: "2024"
+data: "2024-05-03"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+78+DELEGACIO+CELEBRACIO+03052024.pdf/d17d2081-d47f-40c0-97e5-31538870ec63"
 pagines: 2
 paraules: 291

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822510007/2017/78dfd0a3-54e6-41c2-9361-9bdaff90bce7/ACTA_PLE%20ORD%2029062017.pdf"
-data: "2017"
+data: "2017-06-29"
 pdf: "https://media.seu-e.cat/acteca/822510007/2017/78dfd0a3-54e6-41c2-9361-9bdaff90bce7/ACTA_PLE%20ORD%2029062017.pdf"
 pagines: 5
 paraules: 305

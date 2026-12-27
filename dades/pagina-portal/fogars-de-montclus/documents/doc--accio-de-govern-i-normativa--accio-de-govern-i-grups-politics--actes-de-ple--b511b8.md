@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2012/32b90278-4d6c-4c59-8b52-986a0d5a0b47/Acta%20Ple%2021-03-2012.doc"
-data: "2012"
+data: "2012-03-21"
 pdf: "https://media.seu-e.cat/acteca/808110007/2012/32b90278-4d6c-4c59-8b52-986a0d5a0b47/Acta%20Ple%2021-03-2012.doc"
 pagines: 1
 paraules: 800

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17159"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715950006/2025/17da46ca-d30c-421d-af2f-df1bbc3db088/acta%20PLE%20extraordinari%201%2028-01-2025.pdf"
-data: "2025"
+data: "2025-01-28"
 pdf: "https://media.seu-e.cat/acteca/1715950006/2025/17da46ca-d30c-421d-af2f-df1bbc3db088/acta%20PLE%20extraordinari%201%2028-01-2025.pdf"
 pagines: 60
 paraules: 27612

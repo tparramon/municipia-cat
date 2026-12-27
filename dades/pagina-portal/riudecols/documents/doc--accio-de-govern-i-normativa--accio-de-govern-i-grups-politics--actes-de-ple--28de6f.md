@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312860009/2015/022c09d4-c8d5-4446-bc7a-1a9bdd9c9d17/Acta%20del%20ple%20del%2027102015.pdf"
-data: "2015"
+data: "2015-10-27"
 pdf: "https://media.seu-e.cat/acteca/4312860009/2015/022c09d4-c8d5-4446-bc7a-1a9bdd9c9d17/Acta%20del%20ple%20del%2027102015.pdf"
 pagines: 11
 paraules: 5437

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17103"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710300000/2025/098e92af-e169-40f6-afed-9017fe9e4753/PLE%20NUM%2010%20DE%2027102025.pdf"
-data: "2025"
+data: "2025-10-27"
 pdf: "https://media.seu-e.cat/acteca/1710300000/2025/098e92af-e169-40f6-afed-9017fe9e4753/PLE%20NUM%2010%20DE%2027102025.pdf"
 pagines: 33
 paraules: 12606

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Acta del Ple del dia 3 de novembre de 2026"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2026/4_2026_03112026/ACTA_PLE_4_2026_ORDINARIA_03112026.pdf"
-data: "2026"
+data: "2026-11-03"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2026/4_2026_03112026/ACTA_PLE_4_2026_ORDINARIA_03112026.pdf"
 pagines: 29
 paraules: 13444

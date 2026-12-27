@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17194"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1719460009/2018/1b2c88f1-bbfd-4a14-8fae-51aaff20df46/04.%20acta%20ple%2007082018.pdf"
-data: "2018"
+data: "2018-08-07"
 pdf: "https://media.seu-e.cat/acteca/1719460009/2018/1b2c88f1-bbfd-4a14-8fae-51aaff20df46/04.%20acta%20ple%2007082018.pdf"
 pagines: 6
 paraules: 1660

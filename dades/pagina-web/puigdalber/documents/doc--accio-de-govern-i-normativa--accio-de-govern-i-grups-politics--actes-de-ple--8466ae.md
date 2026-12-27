@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08174"
 titol: "Acta 05-19 de 12 de juny de 2019"
 url: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2019/1-aple-05-19-12062019-.pdf"
-data: "2019"
+data: "2019-06-12"
 pdf: "https://www.puigdalber.cat/media/repository/documents_oficials/actes_del_ple/2019/1-aple-05-19-12062019-.pdf"
 pagines: 2
 paraules: 427

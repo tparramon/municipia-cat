@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17012"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701230008/2023/51289cd2-92f9-474f-ae83-d974f3b6ce81/14-%20ACTA%2008-11-2023.pdf"
-data: "2023"
+data: "2023-11-08"
 pdf: "https://media.seu-e.cat/acteca/1701230008/2023/51289cd2-92f9-474f-ae83-d974f3b6ce81/14-%20ACTA%2008-11-2023.pdf"
 pagines: 26
 paraules: 9816

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 108/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+108+LLIC+OBRES+EDUARD+SERRA+01082022.pdf/c65a9b48-b406-4cae-9326-8221d3b0097e"
-data: "2022"
+data: "2022-08-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+108+LLIC+OBRES+EDUARD+SERRA+01082022.pdf/c65a9b48-b406-4cae-9326-8221d3b0097e"
 pagines: 2
 paraules: 566

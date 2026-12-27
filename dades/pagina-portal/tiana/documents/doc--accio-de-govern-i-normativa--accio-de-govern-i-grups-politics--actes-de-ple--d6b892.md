@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08282"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828240003/2025/34093c63-0d50-44bd-a580-5190bc46d842/ACTA%20PLE%20MUNICIPAL%2009-09-2025.pdf"
-data: "2025"
+data: "2025-09-09"
 pdf: "https://media.seu-e.cat/acteca/828240003/2025/34093c63-0d50-44bd-a580-5190bc46d842/ACTA%20PLE%20MUNICIPAL%2009-09-2025.pdf"
 pagines: 22
 paraules: 7319

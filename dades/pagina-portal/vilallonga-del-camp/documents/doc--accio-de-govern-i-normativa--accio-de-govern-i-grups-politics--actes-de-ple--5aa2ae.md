@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2013/89c6496a-480b-4b0b-ab78-be0ccc34ad69/ACTA%20S.%20ORDINARIA%2028-1-2013.doc"
-data: "2013"
+data: "2013-01-28"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2013/89c6496a-480b-4b0b-ab78-be0ccc34ad69/ACTA%20S.%20ORDINARIA%2028-1-2013.doc"
 pagines: 1
 paraules: 2932

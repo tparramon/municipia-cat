@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2019/8d5b13da-489e-45c0-90b5-5cfeff1a5908/4.ACTA%2030-04-2019%20extra%20eleccions%20i%20varis.pdf"
-data: "2019"
+data: "2019-04-30"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2019/8d5b13da-489e-45c0-90b5-5cfeff1a5908/4.ACTA%2030-04-2019%20extra%20eleccions%20i%20varis.pdf"
 pagines: 29
 paraules: 1756

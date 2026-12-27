@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 22 de agost de 2017"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2017/2017-08-22_0.pdf"
-data: "2017"
+data: "2017-08-22"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2017/2017-08-22_0.pdf"
 pagines: 22
 paraules: 8489

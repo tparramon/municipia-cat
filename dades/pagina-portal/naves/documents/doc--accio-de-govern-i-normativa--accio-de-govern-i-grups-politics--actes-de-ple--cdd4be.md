@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2025/46c80b0b-de6f-403b-ad6b-e9688d3d0e27/Acta%202-25%20del%20Ple%20ordianri%2014-03-2025.pdf"
-data: "2025"
+data: "2025-03-14"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2025/46c80b0b-de6f-403b-ad6b-e9688d3d0e27/Acta%202-25%20del%20Ple%20ordianri%2014-03-2025.pdf"
 pagines: 12
 paraules: 5776

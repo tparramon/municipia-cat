@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2016/e6411160-75f1-40fb-a1a3-67d4051bbe9d/104.%20Acta%20Ple%20Ordinari%2001-2016,%2004-02-16.pdf"
-data: "2004-02-16"
+data: "2016"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2016/e6411160-75f1-40fb-a1a3-67d4051bbe9d/104.%20Acta%20Ple%20Ordinari%2001-2016,%2004-02-16.pdf"
 pagines: 17
 paraules: 7134

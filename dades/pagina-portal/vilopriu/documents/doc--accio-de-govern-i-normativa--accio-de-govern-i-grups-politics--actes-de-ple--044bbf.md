@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2013/0effdff4-01c2-4a8e-8c9c-585ace1033e5/Sessi%f3%2030-09-2013.pdf"
-data: "2013"
+data: "2013-09-30"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2013/0effdff4-01c2-4a8e-8c9c-585ace1033e5/Sessi%f3%2030-09-2013.pdf"
 pagines: 2
 paraules: 442

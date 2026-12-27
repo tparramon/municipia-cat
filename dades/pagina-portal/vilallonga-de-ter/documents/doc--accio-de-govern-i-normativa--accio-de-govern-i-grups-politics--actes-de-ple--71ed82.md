@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2018/283da5b3-75d1-4f60-ae99-640512df9a9e/Acta%205%20PLE%2018102018VT.pdf"
-data: "2018"
+data: "2018-10-18"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2018/283da5b3-75d1-4f60-ae99-640512df9a9e/Acta%205%20PLE%2018102018VT.pdf"
 pagines: 6
 paraules: 2624

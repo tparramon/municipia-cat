@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 111/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+111+LLIC+OBRES+CRISTINA+PALAU+26092023.pdf/553cf7f4-8f42-4342-a716-936eec1a4ee8"
-data: "2023"
+data: "2023-09-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+111+LLIC+OBRES+CRISTINA+PALAU+26092023.pdf/553cf7f4-8f42-4342-a716-936eec1a4ee8"
 pagines: 2
 paraules: 569

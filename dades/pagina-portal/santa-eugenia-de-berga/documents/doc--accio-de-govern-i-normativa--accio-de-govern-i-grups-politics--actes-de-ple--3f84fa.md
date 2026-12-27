@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2024/c0e40412-9055-48d8-b3e8-98f1d640ee44/ACTA_PLE_2024_3_EXTRAORDINARI%20ABRIL_14052024.PDF"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://media.seu-e.cat/acteca/824600000/2024/c0e40412-9055-48d8-b3e8-98f1d640ee44/ACTA_PLE_2024_3_EXTRAORDINARI%20ABRIL_14052024.PDF"
 pagines: 6
 paraules: 1603

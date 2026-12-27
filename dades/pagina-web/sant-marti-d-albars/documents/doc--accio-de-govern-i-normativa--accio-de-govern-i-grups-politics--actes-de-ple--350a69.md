@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08225"
 titol: "Acta del Ple del dia 27 de març de 2024"
 url: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2024/2_2024_27032024/ACTA_PLE_2_2024_ORDINARI_27032024.pdf"
-data: "2024"
+data: "2024-03-27"
 pdf: "https://www.santmartidalbars.cat/media/repository/documents_oficials/ple_2024/2_2024_27032024/ACTA_PLE_2_2024_ORDINARI_27032024.pdf"
 pagines: 7
 paraules: 3440

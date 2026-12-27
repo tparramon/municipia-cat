@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25128"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512880001/2016/8dc2b35f-496b-42c2-95a1-222db491b4e3/acta%2011-8-2016.pdf"
-data: "2016"
+data: "2016-08-11"
 pdf: "https://media.seu-e.cat/acteca/2512880001/2016/8dc2b35f-496b-42c2-95a1-222db491b4e3/acta%2011-8-2016.pdf"
 pagines: 16
 paraules: 7367

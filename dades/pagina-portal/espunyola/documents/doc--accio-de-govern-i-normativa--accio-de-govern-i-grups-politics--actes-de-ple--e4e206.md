@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/807870005/2024/139d7ad7-de30-4406-a1b3-21be5b8b7034/ACTA_PLE_2024_5_2024_5_ORDINARI%20DE%2027%20DE%20MAIG_27062024.PDF"
-data: "2024"
+data: "2024-06-27"
 pdf: "https://media.seu-e.cat/acteca/807870005/2024/139d7ad7-de30-4406-a1b3-21be5b8b7034/ACTA_PLE_2024_5_2024_5_ORDINARI%20DE%2027%20DE%20MAIG_27062024.PDF"
 pagines: 18
 paraules: 7062

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08181"
 titol: "JGL-12: 3 de juliol de 2026"
 url: "https://seu-e.cat/documents/4198878/20186655/2026-07-03/222b4d05-359a-424d-b0c4-4bfa0ab1fd5f"
-data: "2026"
+data: "2026-07-03"
 pdf: "https://seu-e.cat/documents/4198878/20186655/2026-07-03/222b4d05-359a-424d-b0c4-4bfa0ab1fd5f"
 pagines: 1
 paraules: 179

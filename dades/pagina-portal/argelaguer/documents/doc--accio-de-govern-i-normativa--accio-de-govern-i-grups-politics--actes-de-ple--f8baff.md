@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17010"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701010007/2021/246f9417-ca9d-4012-a92b-f6731b7696bb/ACTA%20PLE%206-4-2021%20SIGNADA.pdf"
-data: "2021"
+data: "2021-04-06"
 pdf: "https://media.seu-e.cat/acteca/1701010007/2021/246f9417-ca9d-4012-a92b-f6731b7696bb/ACTA%20PLE%206-4-2021%20SIGNADA.pdf"
 pagines: 16
 paraules: 6353

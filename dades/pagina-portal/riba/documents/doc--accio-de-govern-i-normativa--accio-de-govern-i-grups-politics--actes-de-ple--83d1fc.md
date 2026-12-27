@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43124"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312480001/2026/fbedd060-27d3-42ec-8d04-58db19dbde7a/Acta%2028052026.pdf"
-data: "2026"
+data: "2026-05-28"
 pdf: "https://media.seu-e.cat/acteca/4312480001/2026/fbedd060-27d3-42ec-8d04-58db19dbde7a/Acta%2028052026.pdf"
 pagines: 173
 paraules: 50452

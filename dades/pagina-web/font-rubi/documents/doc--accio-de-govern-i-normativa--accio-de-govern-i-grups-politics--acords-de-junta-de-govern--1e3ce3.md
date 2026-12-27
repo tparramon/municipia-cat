@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local de 18 d'abril de 2017"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2017/2017-04-18_0.pdf"
-data: "2017"
+data: "2017-04-18"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2017/2017-04-18_0.pdf"
 pagines: 19
 paraules: 6571

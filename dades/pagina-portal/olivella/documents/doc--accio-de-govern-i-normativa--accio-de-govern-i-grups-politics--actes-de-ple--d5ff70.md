@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2012/00def7cb-2e31-4b69-a86c-f351a0f95e5f/ACTA%20PLE%2027-11-2012%20_APROVADA%20PLE%2029-01-13_WEB.pdf"
-data: "2012"
+data: "2012-11-27"
 pdf: "https://media.seu-e.cat/acteca/814830008/2012/00def7cb-2e31-4b69-a86c-f351a0f95e5f/ACTA%20PLE%2027-11-2012%20_APROVADA%20PLE%2029-01-13_WEB.pdf"
 pagines: 29
 paraules: 15370

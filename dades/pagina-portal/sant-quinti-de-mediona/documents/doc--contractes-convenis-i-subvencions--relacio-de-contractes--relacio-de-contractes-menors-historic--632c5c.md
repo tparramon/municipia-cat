@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-cont
 municipi: "08236"
 titol: "Contractes Menors 2021 - 1r Trimestre"
 url: "https://seu-e.cat/documents/3442295/11322900/Control+Contractes+Menors+2021+1r+Trimestre+23-02-2021.xlsx/8efb20ff-cd82-4a81-9b23-571780df9158"
-data: "2021"
+data: "2021-02-23"
 pdf: "https://seu-e.cat/documents/3442295/11322900/Control+Contractes+Menors+2021+1r+Trimestre+23-02-2021.xlsx/8efb20ff-cd82-4a81-9b23-571780df9158"
 pagines: 1
 paraules: 865

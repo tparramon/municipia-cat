@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 134/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+134+AUTORITZACIO+SOCIETAT+CA%C3%87ADORS+13112023.pdf/aba1df1f-dc44-4d50-9872-ddcc751afa0c"
-data: "2023"
+data: "2023-11-13"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+134+AUTORITZACIO+SOCIETAT+CA%C3%87ADORS+13112023.pdf/aba1df1f-dc44-4d50-9872-ddcc751afa0c"
 pagines: 6
 paraules: 2018

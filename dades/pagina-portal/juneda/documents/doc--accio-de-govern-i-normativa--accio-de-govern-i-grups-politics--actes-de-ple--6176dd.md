@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2024/95825c55-3ae1-4c9e-a46a-3f215b0cd551/20241220_Acta_ACTA%20DE%20JUNTA%20DE%20GOVERN%20LOCAL%202024-0022%20[Acta%20de%20sessi%f3%20ordin%e0ria%20de%20JGL%20de%2020-12-2024].pdf"
-data: "2024"
+data: "2024-12-20"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2024/95825c55-3ae1-4c9e-a46a-3f215b0cd551/20241220_Acta_ACTA%20DE%20JUNTA%20DE%20GOVERN%20LOCAL%202024-0022%20[Acta%20de%20sessi%f3%20ordin%e0ria%20de%20JGL%20de%2020-12-2024].pdf"
 pagines: 6
 paraules: 1701

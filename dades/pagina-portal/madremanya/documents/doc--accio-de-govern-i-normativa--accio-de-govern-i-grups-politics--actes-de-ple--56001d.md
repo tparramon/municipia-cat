@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17097"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709790004/2014/5ae4a209-cf9f-4960-a41a-fbe2c2a1b614/Ple%202014-01-23.pdf"
-data: "2014"
+data: "2014-01-23"
 pdf: "https://media.seu-e.cat/acteca/1709790004/2014/5ae4a209-cf9f-4960-a41a-fbe2c2a1b614/Ple%202014-01-23.pdf"
 pagines: 19
 paraules: 6763

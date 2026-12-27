@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08095"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809580001/2018/2ff06c03-6c36-475e-8d54-7b5bc58d0057/PLE%20SESSI%d3%20EXTRAORDINARIA%2021112018.pdf"
-data: "2018"
+data: "2018-11-21"
 pdf: "https://media.seu-e.cat/acteca/809580001/2018/2ff06c03-6c36-475e-8d54-7b5bc58d0057/PLE%20SESSI%d3%20EXTRAORDINARIA%2021112018.pdf"
 pagines: 6
 paraules: 376

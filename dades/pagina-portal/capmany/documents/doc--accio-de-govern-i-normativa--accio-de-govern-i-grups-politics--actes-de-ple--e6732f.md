@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2023/1b460433-90bb-4287-8b70-274600356804/ACTA_PLE%20PLE%20ORDINARI%20AGOST%2010_2023%2024082023.pdf"
-data: "2023"
+data: "2023-08-24"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2023/1b460433-90bb-4287-8b70-274600356804/ACTA_PLE%20PLE%20ORDINARI%20AGOST%2010_2023%2024082023.pdf"
 pagines: 23
 paraules: 11128

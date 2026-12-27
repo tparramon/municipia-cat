@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43015"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301540003/2016/e82d10ae-63dc-48d5-bf3d-866051fad06b/acta%20Ple%2010-02-2016.pdf"
-data: "2016"
+data: "2016-02-10"
 pdf: "https://media.seu-e.cat/acteca/4301540003/2016/e82d10ae-63dc-48d5-bf3d-866051fad06b/acta%20Ple%2010-02-2016.pdf"
 pagines: 11
 paraules: 4913

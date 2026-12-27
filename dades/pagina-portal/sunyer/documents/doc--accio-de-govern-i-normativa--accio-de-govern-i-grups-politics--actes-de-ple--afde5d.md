@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2019/912db626-778f-458c-ab9c-2133a836794a/PLE%20ordinari%2010-05-19.pdf"
-data: "2010-05-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2019/912db626-778f-458c-ab9c-2133a836794a/PLE%20ordinari%2010-05-19.pdf"
 pagines: 15
 paraules: 6246

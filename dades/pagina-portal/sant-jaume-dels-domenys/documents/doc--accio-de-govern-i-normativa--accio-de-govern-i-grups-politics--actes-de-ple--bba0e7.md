@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4313780001/2021/64396336-6513-418d-95dd-92dcb97dc865/ACTA%20PLE%20ORDINARI%2023-09-2021.pdf"
-data: "2021"
+data: "2021-09-23"
 pdf: "https://media.seu-e.cat/acteca/4313780001/2021/64396336-6513-418d-95dd-92dcb97dc865/ACTA%20PLE%20ORDINARI%2023-09-2021.pdf"
 pagines: 65
 paraules: 36131

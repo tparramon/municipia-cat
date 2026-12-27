@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804250006/2010/afe67576-7eea-44ea-9754-5d8e59510490/Ple%20ext.%20n%BA10%20%2015-12-10.doc"
-data: "2015-12-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/804250006/2010/afe67576-7eea-44ea-9754-5d8e59510490/Ple%20ext.%20n%BA10%20%2015-12-10.doc"
 pagines: 1
 paraules: 934

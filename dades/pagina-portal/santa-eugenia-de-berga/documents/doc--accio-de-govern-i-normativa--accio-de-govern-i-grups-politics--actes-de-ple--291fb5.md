@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08246"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/824600000/2024/6a7e84dd-93aa-449a-85d5-5d2c6a2f55df/ACTA_PLE_2024_10_ORDINARI%20DESEMBRE_19122024.PDF"
-data: "2024"
+data: "2024-12-19"
 pdf: "https://media.seu-e.cat/acteca/824600000/2024/6a7e84dd-93aa-449a-85d5-5d2c6a2f55df/ACTA_PLE_2024_10_ORDINARI%20DESEMBRE_19122024.PDF"
 pagines: 45
 paraules: 17665

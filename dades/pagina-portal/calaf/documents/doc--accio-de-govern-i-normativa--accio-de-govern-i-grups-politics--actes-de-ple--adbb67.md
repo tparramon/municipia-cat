@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08031"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/803120002/2017/56a88db4-9c98-4602-be1a-cf810e0a1647/9.%20Acta%20PE%2023-10-17.docx"
-data: "2023-10-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/803120002/2017/56a88db4-9c98-4602-be1a-cf810e0a1647/9.%20Acta%20PE%2023-10-17.docx"
 pagines: 1
 paraules: 1489

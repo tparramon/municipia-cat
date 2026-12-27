@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17201"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720180001/2018/65225669-32d3-4cf7-8d9f-1d05e7412744/2.%20ACTA%2027-03-2018%20ordinaria.pdf"
-data: "2018"
+data: "2018-03-27"
 pdf: "https://media.seu-e.cat/acteca/1720180001/2018/65225669-32d3-4cf7-8d9f-1d05e7412744/2.%20ACTA%2027-03-2018%20ordinaria.pdf"
 pagines: 27
 paraules: 11008

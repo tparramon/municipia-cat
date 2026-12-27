@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 46/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+46+DEC+INICI+EXP+CONTRACTACIO+24032023.pdf/b1490b77-2dc0-4171-abc3-722d82ecf2bc"
-data: "2023"
+data: "2023-03-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+46+DEC+INICI+EXP+CONTRACTACIO+24032023.pdf/b1490b77-2dc0-4171-abc3-722d82ecf2bc"
 pagines: 1
 paraules: 324

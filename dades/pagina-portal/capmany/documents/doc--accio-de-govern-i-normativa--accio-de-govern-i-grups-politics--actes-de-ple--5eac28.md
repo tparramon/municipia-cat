@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17042"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704270005/2021/574e0165-a554-4e11-9a74-cb9c702755a3/ACTA_PLE%20ORDINARI%20NOVEMBRE%2012_2021%2025112021.pdf"
-data: "2021"
+data: "2021-11-25"
 pdf: "https://media.seu-e.cat/acteca/1704270005/2021/574e0165-a554-4e11-9a74-cb9c702755a3/ACTA_PLE%20ORDINARI%20NOVEMBRE%2012_2021%2025112021.pdf"
 pagines: 30
 paraules: 18300

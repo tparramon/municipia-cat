@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2025/cd44d7f6-3546-4712-8521-928e62264f04/Acta%20ple%20extraordinari%2019122025.pdf"
-data: "2025"
+data: "2025-12-19"
 pdf: "https://media.seu-e.cat/acteca/813790004/2025/cd44d7f6-3546-4712-8521-928e62264f04/Acta%20ple%20extraordinari%2019122025.pdf"
 pagines: 5
 paraules: 1887

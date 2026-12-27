@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple ordinari del 23 de febrer 2015"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2015/acta_23-02-2015.pdf"
-data: "2015"
+data: "2015-02-23"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2015/acta_23-02-2015.pdf"
 pagines: 7
 paraules: 3033

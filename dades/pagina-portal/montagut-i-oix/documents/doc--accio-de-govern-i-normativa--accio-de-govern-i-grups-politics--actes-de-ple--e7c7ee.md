@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17109"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710960009/2025/ff9d4bbd-c2d2-4a03-acbc-310b1fa15ead/ACTA%20PLE%2024112025.pdf"
-data: "2025"
+data: "2025-11-24"
 pdf: "https://media.seu-e.cat/acteca/1710960009/2025/ff9d4bbd-c2d2-4a03-acbc-310b1fa15ead/ACTA%20PLE%2024112025.pdf"
 pagines: 20
 paraules: 9642

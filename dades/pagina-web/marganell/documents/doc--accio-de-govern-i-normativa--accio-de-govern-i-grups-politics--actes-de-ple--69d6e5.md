@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "Acta del Ple municipal del 18 de novembre de 2022 - Extraordinària"
 url: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA_NuM._9_PLE_18112022.pdf"
-data: "2022"
+data: "2022-11-18"
 pdf: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA_NuM._9_PLE_18112022.pdf"
 pagines: 7
 paraules: 3583

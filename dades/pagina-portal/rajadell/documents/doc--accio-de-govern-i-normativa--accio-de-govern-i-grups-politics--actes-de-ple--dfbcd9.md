@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2019/06a146c8-a2e4-4dce-a10a-fe2bf829eb7d/Acta%20del%20Ple%202-10-2019.pdf"
-data: "2019"
+data: "2019-10-02"
 pdf: "https://media.seu-e.cat/acteca/817860009/2019/06a146c8-a2e4-4dce-a10a-fe2bf829eb7d/Acta%20del%20Ple%202-10-2019.pdf"
 pagines: 4
 paraules: 1512

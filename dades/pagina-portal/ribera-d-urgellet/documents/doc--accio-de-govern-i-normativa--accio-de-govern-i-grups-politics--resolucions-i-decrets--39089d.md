@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 91/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+91+LLIC+OBRES+ANTONIO+MELSION+21072026.pdf/560058f4-0e1b-4f83-801b-a184cd314264"
-data: "2026"
+data: "2026-07-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+91+LLIC+OBRES+ANTONIO+MELSION+21072026.pdf/560058f4-0e1b-4f83-801b-a184cd314264"
 pagines: 5
 paraules: 1553

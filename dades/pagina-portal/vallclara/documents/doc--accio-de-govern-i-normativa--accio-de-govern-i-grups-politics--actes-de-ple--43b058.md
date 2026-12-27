@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43158"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315890004/2024/e1f40cfb-2ec5-4790-b5f9-4e1c48e00e91/Acta%20Ple%20Ordinari%208-24%2013-12-24.pdf"
-data: "2013-12-24"
+data: "2024"
 pdf: "https://media.seu-e.cat/acteca/4315890004/2024/e1f40cfb-2ec5-4790-b5f9-4e1c48e00e91/Acta%20Ple%20Ordinari%208-24%2013-12-24.pdf"
 pagines: 15
 paraules: 6095

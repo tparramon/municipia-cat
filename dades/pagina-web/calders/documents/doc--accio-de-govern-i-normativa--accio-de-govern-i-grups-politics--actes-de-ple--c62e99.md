@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08034"
 titol: "Acta de la Comissió de Govern del dia 12 d'abril de 2021"
 url: "https://www.calders.cat/media/repository/4._Acta_CG_12-04-2021.pdf"
-data: "2021"
+data: "2021-04-12"
 pdf: "https://www.calders.cat/media/repository/4._Acta_CG_12-04-2021.pdf"
 pagines: 13
 paraules: 5556

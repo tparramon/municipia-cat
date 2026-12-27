@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 93/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+93+LLIC+OBRES+MIGUEL+RODRIGUEZ+26072021.pdf/229692e8-146d-42f0-93f0-c48f9e225fa0"
-data: "2021"
+data: "2021-07-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+93+LLIC+OBRES+MIGUEL+RODRIGUEZ+26072021.pdf/229692e8-146d-42f0-93f0-c48f9e225fa0"
 pagines: 2
 paraules: 554

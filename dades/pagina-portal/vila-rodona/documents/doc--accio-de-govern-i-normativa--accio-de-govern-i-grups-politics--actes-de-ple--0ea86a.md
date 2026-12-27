@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4317040003/2019/bdb19e0c-5a1b-4c10-b984-411c3d4beedf/20191205_Acta_Acta%20ple_ACTA%20DEL%20PLE%202019-0012%20[ACTA%20PLE%20ORDINARI%2002-12-19].pdf"
-data: "2002-12-19"
+data: "2019"
 pdf: "https://media.seu-e.cat/acteca/4317040003/2019/bdb19e0c-5a1b-4c10-b984-411c3d4beedf/20191205_Acta_Acta%20ple_ACTA%20DEL%20PLE%202019-0012%20[ACTA%20PLE%20ORDINARI%2002-12-19].pdf"
 pagines: 46
 paraules: 12931

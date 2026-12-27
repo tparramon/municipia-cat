@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 64/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+64+CATALOGACIO+COM+GOSSOS+PERILLOSOS+02072025.pdf/d118d497-19a4-4c88-9332-e6151733274a"
-data: "2025"
+data: "2025-07-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+64+CATALOGACIO+COM+GOSSOS+PERILLOSOS+02072025.pdf/d118d497-19a4-4c88-9332-e6151733274a"
 pagines: 3
 paraules: 811

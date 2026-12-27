@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 3/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+3+LLIC+OBRES+PILAR+RODRIGUEZ+09012023.pdf/835ab72f-ede1-481f-aa3c-dc7dd41cc319"
-data: "2023"
+data: "2023-01-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+3+LLIC+OBRES+PILAR+RODRIGUEZ+09012023.pdf/835ab72f-ede1-481f-aa3c-dc7dd41cc319"
 pagines: 2
 paraules: 570

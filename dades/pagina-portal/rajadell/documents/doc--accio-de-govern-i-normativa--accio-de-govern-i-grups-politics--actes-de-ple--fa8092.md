@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2024/c06d9e31-313f-4ffd-93c7-52a0aaf160d8/ACTA_PLE_2024_13_Ple%20ordinari_19-12-2024.pdf"
-data: "2024"
+data: "2024-12-19"
 pdf: "https://media.seu-e.cat/acteca/817860009/2024/c06d9e31-313f-4ffd-93c7-52a0aaf160d8/ACTA_PLE_2024_13_Ple%20ordinari_19-12-2024.pdf"
 pagines: 58
 paraules: 15838

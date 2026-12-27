@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502540003/2011/12de67dd-7b90-430b-b3dc-9c66016109f0/naut%20aran%2023-06-2011-%20Cartipas%20municipal%202011-2015.doc"
-data: "2011"
+data: "2011-06-23"
 pdf: "https://media.seu-e.cat/acteca/2502540003/2011/12de67dd-7b90-430b-b3dc-9c66016109f0/naut%20aran%2023-06-2011-%20Cartipas%20municipal%202011-2015.doc"
 pagines: 1
 paraules: 10033

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25077"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2507720002/2010/073f631f-efc7-4dd3-bf7c-1ef7eecc9fb4/acta%20ple%2018-10-2010.doc"
-data: "2010"
+data: "2010-10-18"
 pdf: "https://media.seu-e.cat/acteca/2507720002/2010/073f631f-efc7-4dd3-bf7c-1ef7eecc9fb4/acta%20ple%2018-10-2010.doc"
 pagines: 1
 paraules: 1224

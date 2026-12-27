@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314600000/2025/c020dd84-3a31-4f22-a7d3-6667ea57de24/Sessi%f3%20ordin%e0ria%20Consell%20Obert%2028062025.pdf"
-data: "2025"
+data: "2025-06-28"
 pdf: "https://media.seu-e.cat/acteca/4314600000/2025/c020dd84-3a31-4f22-a7d3-6667ea57de24/Sessi%f3%20ordin%e0ria%20Consell%20Obert%2028062025.pdf"
 pagines: 22
 paraules: 9152

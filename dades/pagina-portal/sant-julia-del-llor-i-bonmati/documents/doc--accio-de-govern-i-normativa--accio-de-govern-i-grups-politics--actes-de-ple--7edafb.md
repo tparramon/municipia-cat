@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17903"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1790320002/2018/fe96e582-b2cb-4cbe-8d29-0a29e55693c8/PLE%20EXTRAORD%2009052018%202-18.pdf"
-data: "2018"
+data: "2018-05-09"
 pdf: "https://media.seu-e.cat/acteca/1790320002/2018/fe96e582-b2cb-4cbe-8d29-0a29e55693c8/PLE%20EXTRAORD%2009052018%202-18.pdf"
 pagines: 8
 paraules: 2779

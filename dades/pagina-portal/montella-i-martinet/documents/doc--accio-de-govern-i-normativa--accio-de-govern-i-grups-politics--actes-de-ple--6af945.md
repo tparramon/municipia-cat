@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513990004/2024/8630b5ea-e4cf-4718-a7a9-a9a40cd72d90/01%2024-01-2024%20Esborrany%20acta%20Ple.pdf"
-data: "2024"
+data: "2024-01-24"
 pdf: "https://media.seu-e.cat/acteca/2513990004/2024/8630b5ea-e4cf-4718-a7a9-a9a40cd72d90/01%2024-01-2024%20Esborrany%20acta%20Ple.pdf"
 pagines: 7
 paraules: 2096

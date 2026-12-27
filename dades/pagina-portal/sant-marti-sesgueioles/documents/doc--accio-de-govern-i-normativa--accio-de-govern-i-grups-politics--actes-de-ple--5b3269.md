@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08228"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822860009/2013/e8bf88cf-ed42-4f4b-b1c6-8d6ea07f9777/Acta%20ple%20extra.%2016-12-2013.doc"
-data: "2013"
+data: "2013-12-16"
 pdf: "https://media.seu-e.cat/acteca/822860009/2013/e8bf88cf-ed42-4f4b-b1c6-8d6ea07f9777/Acta%20ple%20extra.%2016-12-2013.doc"
 pagines: 1
 paraules: 1857

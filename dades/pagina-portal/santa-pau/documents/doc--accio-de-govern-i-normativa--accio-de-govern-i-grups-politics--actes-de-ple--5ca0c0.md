@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2016/ce21105f-65b7-4f8b-8f5d-cfaaf1bd667b/02_ACTA%2001%20ORD%2024-02-2016.pdf"
-data: "2016"
+data: "2016-02-24"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2016/ce21105f-65b7-4f8b-8f5d-cfaaf1bd667b/02_ACTA%2001%20ORD%2024-02-2016.pdf"
 pagines: 30
 paraules: 10652

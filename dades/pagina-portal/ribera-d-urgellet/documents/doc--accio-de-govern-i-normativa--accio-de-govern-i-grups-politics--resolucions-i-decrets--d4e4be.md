@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 103/2018"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+103+LLIC+OBRES+CRISTINA+TOST+12092018.pdf/2535af32-be5e-46f6-8b3c-e420e19a59d4"
-data: "2018"
+data: "2018-09-12"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+103+LLIC+OBRES+CRISTINA+TOST+12092018.pdf/2535af32-be5e-46f6-8b3c-e420e19a59d4"
 pagines: 2
 paraules: 586

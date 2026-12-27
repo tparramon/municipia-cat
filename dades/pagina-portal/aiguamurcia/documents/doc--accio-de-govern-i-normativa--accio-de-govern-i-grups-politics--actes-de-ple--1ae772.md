@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43001"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300170005/2019/12e74ab7-98c7-46de-a01f-3dc094bd90a7/ACTA%20JGL%2030-10-2019%20sig.pdf"
-data: "2019"
+data: "2019-10-30"
 pdf: "https://media.seu-e.cat/acteca/4300170005/2019/12e74ab7-98c7-46de-a01f-3dc094bd90a7/ACTA%20JGL%2030-10-2019%20sig.pdf"
 pagines: 3
 paraules: 857

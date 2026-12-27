@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17020"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1702090004/2018/341c0327-dad4-4718-9da5-5403fdd63a79/ACTA%20PLE%2030-01-2018.pdf"
-data: "2018"
+data: "2018-01-30"
 pdf: "https://media.seu-e.cat/acteca/1702090004/2018/341c0327-dad4-4718-9da5-5403fdd63a79/ACTA%20PLE%2030-01-2018.pdf"
 pagines: 18
 paraules: 7662

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 74/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+74+APROVA+PROJEC+URBANITZACIO+10062022.pdf/e98c1b3e-c41a-4ee6-af87-4408401ff3f0"
-data: "2022"
+data: "2022-06-10"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+74+APROVA+PROJEC+URBANITZACIO+10062022.pdf/e98c1b3e-c41a-4ee6-af87-4408401ff3f0"
 pagines: 1
 paraules: 284

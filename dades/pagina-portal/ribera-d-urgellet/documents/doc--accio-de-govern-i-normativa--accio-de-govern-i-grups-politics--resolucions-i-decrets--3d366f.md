@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 29/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+29+CREACI%C3%93+LLOC+DE+TREBALL+21022024.pdf/25fdd4e5-a443-4114-93f0-2121cf4e40f8"
-data: "2024"
+data: "2024-02-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+29+CREACI%C3%93+LLOC+DE+TREBALL+21022024.pdf/25fdd4e5-a443-4114-93f0-2121cf4e40f8"
 pagines: 1
 paraules: 201

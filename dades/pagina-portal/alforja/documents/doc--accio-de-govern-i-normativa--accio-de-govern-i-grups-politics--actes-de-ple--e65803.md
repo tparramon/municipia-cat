@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43009"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300940003/2012/622d6b4f-f3bb-4fca-aa17-0680db291f56/7-%20Ple%20Ordinari%2017-10-2012.doc"
-data: "2012"
+data: "2012-10-17"
 pdf: "https://media.seu-e.cat/acteca/4300940003/2012/622d6b4f-f3bb-4fca-aa17-0680db291f56/7-%20Ple%20Ordinari%2017-10-2012.doc"
 pagines: 1
 paraules: 6335

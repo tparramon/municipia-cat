@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1714630008/2017/d2d3d025-65e5-4b90-b77d-9f24b3ef671d/Acta%2020-12-2017.pdf"
-data: "2017"
+data: "2017-12-20"
 pdf: "https://media.seu-e.cat/acteca/1714630008/2017/d2d3d025-65e5-4b90-b77d-9f24b3ef671d/Acta%2020-12-2017.pdf"
 pagines: 14
 paraules: 6994

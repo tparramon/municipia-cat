@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 130/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+130+LLIC+OBRES+SERVAT+26092022.pdf/b9083dac-efa2-46ca-924f-5157125191b2"
-data: "2022"
+data: "2022-09-26"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+130+LLIC+OBRES+SERVAT+26092022.pdf/b9083dac-efa2-46ca-924f-5157125191b2"
 pagines: 2
 paraules: 600

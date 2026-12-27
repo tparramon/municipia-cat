@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17125"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1712540003/2018/23baa957-5683-4602-bece-672d58a03979/Acta%20Ple%207%2026-11-2018%20Ordinaria.pdf"
-data: "2018"
+data: "2018-11-26"
 pdf: "https://media.seu-e.cat/acteca/1712540003/2018/23baa957-5683-4602-bece-672d58a03979/Acta%20Ple%207%2026-11-2018%20Ordinaria.pdf"
 pagines: 12
 paraules: 5621

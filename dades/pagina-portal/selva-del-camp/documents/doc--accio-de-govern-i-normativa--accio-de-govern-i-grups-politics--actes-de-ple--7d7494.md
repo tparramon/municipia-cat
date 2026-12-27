@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43145"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4314570005/2011/6cf79053-45c1-40f6-9506-a534ac9a71e5/PLE%2010-10-2011.pdf"
-data: "2011"
+data: "2011-10-10"
 pdf: "https://media.seu-e.cat/acteca/4314570005/2011/6cf79053-45c1-40f6-9506-a534ac9a71e5/PLE%2010-10-2011.pdf"
 pagines: 65
 paraules: 23723

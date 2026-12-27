@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2023/aa9d9d35-d761-4124-b365-94a7a1f44677/ACTIO-ACTA%20DEL%20PLE%20CONSTITUTIU%2017-06-2023.pdf"
-data: "2023"
+data: "2023-06-17"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2023/aa9d9d35-d761-4124-b365-94a7a1f44677/ACTIO-ACTA%20DEL%20PLE%20CONSTITUTIU%2017-06-2023.pdf"
 pagines: 13
 paraules: 4950

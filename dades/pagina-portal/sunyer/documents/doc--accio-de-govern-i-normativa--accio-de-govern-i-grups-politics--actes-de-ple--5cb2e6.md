@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25212"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521200000/2020/34e753a8-e386-4417-a6c9-d84c08ebd7de/PLE%20extraord.%2004-02-20.pdf"
-data: "2004-02-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/2521200000/2020/34e753a8-e386-4417-a6c9-d84c08ebd7de/PLE%20extraord.%2004-02-20.pdf"
 pagines: 5
 paraules: 1607

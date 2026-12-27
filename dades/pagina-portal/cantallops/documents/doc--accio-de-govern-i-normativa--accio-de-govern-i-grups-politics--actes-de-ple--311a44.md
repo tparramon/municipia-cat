@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704120002/2013/e11ee3a4-c85d-4837-b4f7-63b57f721c95/10.%20PLE%20ORDINARI%2027-12-13.PDF"
-data: "2027-12-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/1704120002/2013/e11ee3a4-c85d-4837-b4f7-63b57f721c95/10.%20PLE%20ORDINARI%2027-12-13.PDF"
 pagines: 11
 paraules: 3296

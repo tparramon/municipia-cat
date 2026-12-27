@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43124"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312480001/2013/d5dd321e-f8c8-47f6-a202-305e042e0de0/7%20-%20PLE%2019-12-2013.pdf"
-data: "2013"
+data: "2013-12-19"
 pdf: "https://media.seu-e.cat/acteca/4312480001/2013/d5dd321e-f8c8-47f6-a202-305e042e0de0/7%20-%20PLE%2019-12-2013.pdf"
 pagines: 40
 paraules: 14594

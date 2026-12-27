@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "PLE 31102024"
 url: "https://camarles.cat/wp-content/uploads/2025/04/PLE_31102024.pdf"
-data: "2025"
+data: "2024-10-31"
 pdf: "https://camarles.cat/wp-content/uploads/2025/04/PLE_31102024.pdf"
 pagines: 39
 paraules: 18704

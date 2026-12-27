@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43057"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305740003/2012/eba6ad24-d27c-47cd-82db-2ff23b84cbf1/ACTA%2001PO%2022-02-2012.pdf"
-data: "2012"
+data: "2012-02-22"
 pdf: "https://media.seu-e.cat/acteca/4305740003/2012/eba6ad24-d27c-47cd-82db-2ff23b84cbf1/ACTA%2001PO%2022-02-2012.pdf"
 pagines: 3
 paraules: 1113

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25182"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2518260009/2022/e057a344-58c5-4bef-98f9-770910d1dfe1/Acta%20de%20Ple%20ordinaria%20Setembre%2009-2022_EACAT%2027-04-2023.pdf"
-data: "2022"
+data: "2023-04-27"
 pdf: "https://media.seu-e.cat/acteca/2518260009/2022/e057a344-58c5-4bef-98f9-770910d1dfe1/Acta%20de%20Ple%20ordinaria%20Setembre%2009-2022_EACAT%2027-04-2023.pdf"
 pagines: 31
 paraules: 12045

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813980001/2023/54c6ec95-0e00-4aa5-852b-de8d9a7b1139/ACTA_2_21022023.pdf"
-data: "2023"
+data: "2023-02-21"
 pdf: "https://media.seu-e.cat/acteca/813980001/2023/54c6ec95-0e00-4aa5-852b-de8d9a7b1139/ACTA_2_21022023.pdf"
 pagines: 28
 paraules: 13153

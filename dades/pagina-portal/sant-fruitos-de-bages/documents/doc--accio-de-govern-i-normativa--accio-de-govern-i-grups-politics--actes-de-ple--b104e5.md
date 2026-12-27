@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2012/20424290-10b5-4a49-9bd0-84c20a92220e/1213.03.011%20Ple%20ordinari%2010-10-12%20x%20ADM.pdf"
-data: "2010-10-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/821350006/2012/20424290-10b5-4a49-9bd0-84c20a92220e/1213.03.011%20Ple%20ordinari%2010-10-12%20x%20ADM.pdf"
 pagines: 27
 paraules: 13092

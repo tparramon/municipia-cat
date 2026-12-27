@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08025"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/802530008/2022/b4ff13db-085d-41b2-900f-5170f0b36cd3/ACTAMAIGPLEPostJP_10062022.pdf"
-data: "2022"
+data: "2022-06-10"
 pdf: "https://media.seu-e.cat/acteca/802530008/2022/b4ff13db-085d-41b2-900f-5170f0b36cd3/ACTAMAIGPLEPostJP_10062022.pdf"
 pagines: 12
 paraules: 2763

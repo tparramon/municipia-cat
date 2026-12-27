@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "Acta Ple Municipal ordinari del 25 de febrer de 2021"
 url: "https://www.savall.cat/media/repository/directori/Acta_Ple_Municipal_ordinari_del_25-2-2021.pdf"
-data: "2021"
+data: "2021-02-25"
 pdf: "https://www.savall.cat/media/repository/directori/Acta_Ple_Municipal_ordinari_del_25-2-2021.pdf"
 pagines: 20
 paraules: 9030

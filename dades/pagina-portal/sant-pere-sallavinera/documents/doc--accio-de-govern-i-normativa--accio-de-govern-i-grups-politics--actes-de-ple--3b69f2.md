@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08189"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/818970005/2026/059cd27a-9b5b-4cc8-a280-7c18c4c13760/Acta%20ple%2003-26%20de%2025-03-26.pdf"
-data: "2025-03-26"
+data: "2026"
 pdf: "https://media.seu-e.cat/acteca/818970005/2026/059cd27a-9b5b-4cc8-a280-7c18c4c13760/Acta%20ple%2003-26%20de%2025-03-26.pdf"
 pagines: 7
 paraules: 3373

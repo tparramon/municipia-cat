@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43024"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302490004/2017/c74cd12d-107c-4681-b5b0-2c85d8213127/ACTA%20DEL%20PLE%202017-0007%20[Acta%20de%20la%20sessi%f3%20del%20Ple%20Ordinari%2019-10-2017].pdf"
-data: "2017"
+data: "2017-10-19"
 pdf: "https://media.seu-e.cat/acteca/4302490004/2017/c74cd12d-107c-4681-b5b0-2c85d8213127/ACTA%20DEL%20PLE%202017-0007%20[Acta%20de%20la%20sessi%f3%20del%20Ple%20Ordinari%2019-10-2017].pdf"
 pagines: 32
 paraules: 14881

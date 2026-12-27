@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2018/4e75cc0f-09cd-441f-97d7-b21dd6b3120d/PLE%2030102018.pdf"
-data: "2018"
+data: "2018-10-30"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2018/4e75cc0f-09cd-441f-97d7-b21dd6b3120d/PLE%2030102018.pdf"
 pagines: 43
 paraules: 2732

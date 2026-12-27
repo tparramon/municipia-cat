@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08059"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/805940003/2016/5575c93a-4e4c-423e-806c-c779d9155f0d/01%2008%20002%20041%202016%20ACTA%2029092016.pdf"
-data: "2016"
+data: "2016-09-29"
 pdf: "https://media.seu-e.cat/acteca/805940003/2016/5575c93a-4e4c-423e-806c-c779d9155f0d/01%2008%20002%20041%202016%20ACTA%2029092016.pdf"
 pagines: 10
 paraules: 4478

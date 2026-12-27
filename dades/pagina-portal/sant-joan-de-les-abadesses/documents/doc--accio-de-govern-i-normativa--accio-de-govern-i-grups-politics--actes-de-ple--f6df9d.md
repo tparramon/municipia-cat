@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2014/9a00c5d7-3638-45a0-b6bf-dd2e2d6d7ddc/ACTA%20PLE%20DE%2028-11-2014.docx"
-data: "2014"
+data: "2014-11-28"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2014/9a00c5d7-3638-45a0-b6bf-dd2e2d6d7ddc/ACTA%20PLE%20DE%2028-11-2014.docx"
 pagines: 1
 paraules: 15112

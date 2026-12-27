@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2523260009/2021/a14ba1d9-74e4-4334-8b28-a97ddba13af2/ACTA%20PL-2021-03%2001-03-2021.pdf"
-data: "2021"
+data: "2021-03-01"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2021/a14ba1d9-74e4-4334-8b28-a97ddba13af2/ACTA%20PL-2021-03%2001-03-2021.pdf"
 pagines: 41
 paraules: 24056

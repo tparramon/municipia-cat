@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2015/f737621c-4614-49e9-a8fe-d61ad357cb85/10-%20ACTA%20DEL%20PLE%20extraordinari%20%20del%20%2023-11-2015.pdf"
-data: "2015"
+data: "2015-11-23"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2015/f737621c-4614-49e9-a8fe-d61ad357cb85/10-%20ACTA%20DEL%20PLE%20extraordinari%20%20del%20%2023-11-2015.pdf"
 pagines: 15
 paraules: 3886

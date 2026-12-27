@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17067"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706750006/2021/68317bff-6335-480c-a4b0-e0ef16221d1b/03%20PLE%20EXTRAORDINARI%20%202-03-2021.pdf"
-data: "2021"
+data: "2021-03-02"
 pdf: "https://media.seu-e.cat/acteca/1706750006/2021/68317bff-6335-480c-a4b0-e0ef16221d1b/03%20PLE%20EXTRAORDINARI%20%202-03-2021.pdf"
 pagines: 4
 paraules: 2148

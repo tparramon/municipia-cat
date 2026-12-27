@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43003"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300380001/2022/f6838366-2b4d-4063-8480-c28b5c5e84b2/acta%20ple%2028-12-2022-ok.pdf"
-data: "2022"
+data: "2022-12-28"
 pdf: "https://media.seu-e.cat/acteca/4300380001/2022/f6838366-2b4d-4063-8480-c28b5c5e84b2/acta%20ple%2028-12-2022-ok.pdf"
 pagines: 20
 paraules: 9049

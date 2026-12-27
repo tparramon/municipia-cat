@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08253"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/825360009/2022/061beaed-fe19-4e14-a66f-740df0c48c9d/2.ACTA%2028-02-2022.pdf"
-data: "2022"
+data: "2022-02-28"
 pdf: "https://media.seu-e.cat/acteca/825360009/2022/061beaed-fe19-4e14-a66f-740df0c48c9d/2.ACTA%2028-02-2022.pdf"
 pagines: 8
 paraules: 3040

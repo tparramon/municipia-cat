@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17184"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1718480001/2017/bdf076e0-ebaa-45f9-a788-1fb07d0f3acf/ACTA%20ORD%20%202-2017%2016052017_Signat.docx.pdf"
-data: "2017"
+data: "2017-05-16"
 pdf: "https://media.seu-e.cat/acteca/1718480001/2017/bdf076e0-ebaa-45f9-a788-1fb07d0f3acf/ACTA%20ORD%20%202-2017%2016052017_Signat.docx.pdf"
 pagines: 20
 paraules: 1154

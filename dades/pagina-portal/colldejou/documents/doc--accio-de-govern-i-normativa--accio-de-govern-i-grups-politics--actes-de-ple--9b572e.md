@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2011/dfcc60f1-7e81-441c-af36-2dfcae782546/Acta%20Constuituci%f3%20nou%20Ajuntament.%2011-06-2011.doc"
-data: "2011"
+data: "2011-06-11"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2011/dfcc60f1-7e81-441c-af36-2dfcae782546/Acta%20Constuituci%f3%20nou%20Ajuntament.%2011-06-2011.doc"
 pagines: 1
 paraules: 717

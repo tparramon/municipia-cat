@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 12/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+12+PAGAMENTS+05022025.pdf/220562de-0153-4e07-988c-fa79dea0ab34"
-data: "2025"
+data: "2025-02-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+12+PAGAMENTS+05022025.pdf/220562de-0153-4e07-988c-fa79dea0ab34"
 pagines: 1
 paraules: 154

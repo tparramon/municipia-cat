@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25119"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511930008/2021/db357a3f-0564-4fb4-b96f-bb7522c80ade/20210709_Acta_ACTA%20PLE%202021-0004%20[Acta%20sessi%f3%20ordin%e0ria%20Ple%203-6-2021].doc"
-data: "2021"
+data: "2021-06-03"
 pdf: "https://media.seu-e.cat/acteca/2511930008/2021/db357a3f-0564-4fb4-b96f-bb7522c80ade/20210709_Acta_ACTA%20PLE%202021-0004%20[Acta%20sessi%f3%20ordin%e0ria%20Ple%203-6-2021].doc"
 pagines: 1
 paraules: 15424

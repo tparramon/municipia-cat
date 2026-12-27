@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2019/decdb461-3a4b-4f3d-81bf-da6c45d81b79/1046%200012%202019%20ACTA%20REUNIO%20ORDINARIA%20JGL%2012_02072019.pdf"
-data: "2019"
+data: "2019-07-02"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2019/decdb461-3a4b-4f3d-81bf-da6c45d81b79/1046%200012%202019%20ACTA%20REUNIO%20ORDINARIA%20JGL%2012_02072019.pdf"
 pagines: 16
 paraules: 7052

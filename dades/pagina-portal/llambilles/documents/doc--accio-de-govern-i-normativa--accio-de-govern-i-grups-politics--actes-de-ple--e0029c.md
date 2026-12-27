@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17090"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709040003/2021/2d3ac7e6-a9e8-4439-b971-3927c2dd3377/ACTA%20SESSI%d3%20PLE%209-11-2021.pdf"
-data: "2021"
+data: "2021-11-09"
 pdf: "https://media.seu-e.cat/acteca/1709040003/2021/2d3ac7e6-a9e8-4439-b971-3927c2dd3377/ACTA%20SESSI%d3%20PLE%209-11-2021.pdf"
 pagines: 109
 paraules: 51678

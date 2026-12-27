@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2016/648f15a8-bc2f-4796-8f05-8f723ae974df/PLE%20ORDINARI%2009-05-2016.pdf"
-data: "2016"
+data: "2016-05-09"
 pdf: "https://media.seu-e.cat/acteca/816400000/2016/648f15a8-bc2f-4796-8f05-8f723ae974df/PLE%20ORDINARI%2009-05-2016.pdf"
 pagines: 18
 paraules: 9026

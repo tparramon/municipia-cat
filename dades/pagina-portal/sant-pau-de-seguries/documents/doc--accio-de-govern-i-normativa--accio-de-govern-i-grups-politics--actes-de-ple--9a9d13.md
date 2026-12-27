@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17177"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1717720002/2017/3f153bf7-518d-419a-b376-79482e009dd8/Acta%203%20Ple%2025-04-17%20STPAU%20Aprovada.pdf"
-data: "2025-04-17"
+data: "2017"
 pdf: "https://media.seu-e.cat/acteca/1717720002/2017/3f153bf7-518d-419a-b376-79482e009dd8/Acta%203%20Ple%2025-04-17%20STPAU%20Aprovada.pdf"
 pagines: 13
 paraules: 7837

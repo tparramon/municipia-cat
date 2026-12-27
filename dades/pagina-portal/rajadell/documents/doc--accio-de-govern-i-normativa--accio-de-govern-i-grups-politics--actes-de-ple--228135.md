@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2018/697528c1-7e7f-451b-9a70-9aff53db0983/Acta%20del%20Ple%204-04-2018-signat.pdf"
-data: "2018"
+data: "2018-04-04"
 pdf: "https://media.seu-e.cat/acteca/817860009/2018/697528c1-7e7f-451b-9a70-9aff53db0983/Acta%20del%20Ple%204-04-2018-signat.pdf"
 pagines: 4
 paraules: 1668

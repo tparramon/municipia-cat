@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08170"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817050006/2024/989697eb-2b2d-4994-a18d-b7ae60b07e40/ACTA%20PLE%20EXTRAORDINARI%202_2024%2006022024.pdf"
-data: "2024"
+data: "2024-02-06"
 pdf: "https://media.seu-e.cat/acteca/817050006/2024/989697eb-2b2d-4994-a18d-b7ae60b07e40/ACTA%20PLE%20EXTRAORDINARI%202_2024%2006022024.pdf"
 pagines: 2
 paraules: 965

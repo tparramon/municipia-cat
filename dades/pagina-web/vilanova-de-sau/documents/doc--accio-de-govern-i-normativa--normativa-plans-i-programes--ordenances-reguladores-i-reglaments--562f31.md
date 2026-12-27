@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08303"
 titol: "Inventari de Béns i Obligacions 2024"
 url: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/documents_oficials/inventari/LLISTATS_COPIA_FEFAENT_INVENTARI_2024_01042025.pdf"
-data: "2024"
+data: "2025-04-01"
 pdf: "https://www.vilanovadesau.cat/media/repository/2025_I_ANTERIORS/documents_oficials/inventari/LLISTATS_COPIA_FEFAENT_INVENTARI_2024_01042025.pdf"
 pagines: 80
 paraules: 28881

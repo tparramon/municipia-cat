@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08290"
 titol: "Ordenança activitats físic-esportives"
 url: "https://www.ullastrell.cat/media/repository/documents_oficials/ordenances_reguladores/20241008_Uns_altres_ANUNCI_BOP_08-10-2024-1__1_.pdf"
-data: "2024"
+data: "2024-10-08"
 pdf: "https://www.ullastrell.cat/media/repository/documents_oficials/ordenances_reguladores/20241008_Uns_altres_ANUNCI_BOP_08-10-2024-1__1_.pdf"
 pagines: 4
 paraules: 1194

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08242"
 titol: "Acta del Ple municipal del 12 de setembre de 2022 - Extraordinària"
 url: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA_NuM._6__PLE_12092022.pdf"
-data: "2022"
+data: "2022-09-12"
 pdf: "https://www.marganell.cat/media/repository/documents_oficials/actes_del_ple/ACTA_NuM._6__PLE_12092022.pdf"
 pagines: 12
 paraules: 6440

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17130"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713060009/2015/c0db81b5-f215-4f41-86fc-895ca481ac88/acta%20ple%2023-11-2015.pdf"
-data: "2015"
+data: "2015-11-23"
 pdf: "https://media.seu-e.cat/acteca/1713060009/2015/c0db81b5-f215-4f41-86fc-895ca481ac88/acta%20ple%2023-11-2015.pdf"
 pagines: 8
 paraules: 2511

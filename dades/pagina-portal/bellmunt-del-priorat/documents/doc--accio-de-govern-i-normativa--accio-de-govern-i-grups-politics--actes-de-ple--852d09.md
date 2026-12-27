@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43023"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302340003/2018/89db752b-fa92-4097-89d9-e3a41b9ea5a3/03-2018%20ACTA%20ORDINARIA%2030-04-2018.pdf"
-data: "2018"
+data: "2018-03-03"
 pdf: "https://media.seu-e.cat/acteca/4302340003/2018/89db752b-fa92-4097-89d9-e3a41b9ea5a3/03-2018%20ACTA%20ORDINARIA%2030-04-2018.pdf"
 pagines: 40
 paraules: 16562

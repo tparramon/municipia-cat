@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08280"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828020002/2022/b5025e42-f923-4fc2-8c84-6bd3a4563605/Acta%2015-09-2022.pdf"
-data: "2022"
+data: "2022-09-15"
 pdf: "https://media.seu-e.cat/acteca/828020002/2022/b5025e42-f923-4fc2-8c84-6bd3a4563605/Acta%2015-09-2022.pdf"
 pagines: 3
 paraules: 1098

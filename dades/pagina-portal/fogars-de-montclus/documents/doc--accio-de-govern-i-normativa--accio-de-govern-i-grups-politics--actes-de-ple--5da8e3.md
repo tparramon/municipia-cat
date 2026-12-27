@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2024/8f2525db-48ef-4d5a-9f53-55822a173eab/Acta%20Ple%20Extraordinari%2020122024.pdf"
-data: "2024"
+data: "2024-12-20"
 pdf: "https://media.seu-e.cat/acteca/808110007/2024/8f2525db-48ef-4d5a-9f53-55822a173eab/Acta%20Ple%20Extraordinari%2020122024.pdf"
 pagines: 49
 paraules: 21275

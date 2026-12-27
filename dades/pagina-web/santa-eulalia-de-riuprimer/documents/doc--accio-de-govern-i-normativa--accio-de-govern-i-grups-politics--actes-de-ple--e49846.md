@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Ple ordinari del 27 de febrer 2017"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2017/acta_ple_ordinari_27-02-2017.pdf"
-data: "2017"
+data: "2017-02-27"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2017/acta_ple_ordinari_27-02-2017.pdf"
 pagines: 5
 paraules: 2018

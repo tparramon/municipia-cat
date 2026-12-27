@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17032"
 titol: "Ple extraordinari núm. 8/2024 de data 29/08/204"
 url: "https://www.cadaques.cat/uploads/documents/actes_plens/29082024.pdf"
-data: "2024"
+data: "2024-08-29"
 pdf: "https://www.cadaques.cat/uploads/documents/actes_plens/29082024.pdf"
 pagines: 9
 paraules: 3832

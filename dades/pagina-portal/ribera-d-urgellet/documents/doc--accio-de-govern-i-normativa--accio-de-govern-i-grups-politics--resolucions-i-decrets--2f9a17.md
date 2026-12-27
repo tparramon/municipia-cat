@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 133/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+133+DELEGA+TINENT+ALCALDE+15122025+%281%29.pdf/49280941-c3b1-47ba-8f14-96ead2c336a9"
-data: "2025"
+data: "2025-12-15"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+133+DELEGA+TINENT+ALCALDE+15122025+%281%29.pdf/49280941-c3b1-47ba-8f14-96ead2c336a9"
 pagines: 2
 paraules: 410

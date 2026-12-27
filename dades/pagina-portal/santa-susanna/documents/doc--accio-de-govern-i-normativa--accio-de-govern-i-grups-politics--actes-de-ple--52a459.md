@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08261"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/826130008/2020/ded8bbe1-433f-4ce4-8062-76918f76e639/4.%20APOR21072020_signat.pdf"
-data: "2020"
+data: "2020-07-21"
 pdf: "https://media.seu-e.cat/acteca/826130008/2020/ded8bbe1-433f-4ce4-8062-76918f76e639/4.%20APOR21072020_signat.pdf"
 pagines: 53
 paraules: 3353

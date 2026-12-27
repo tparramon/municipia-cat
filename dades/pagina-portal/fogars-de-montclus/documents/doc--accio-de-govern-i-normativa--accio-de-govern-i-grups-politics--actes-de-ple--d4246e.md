@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08081"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/808110007/2011/9b5798e6-4353-44a3-b44e-ab3e399204f4/Acta%20Ple%2010-02-2011.doc"
-data: "2011"
+data: "2011-02-10"
 pdf: "https://media.seu-e.cat/acteca/808110007/2011/9b5798e6-4353-44a3-b44e-ab3e399204f4/Acta%20Ple%2010-02-2011.doc"
 pagines: 1
 paraules: 419

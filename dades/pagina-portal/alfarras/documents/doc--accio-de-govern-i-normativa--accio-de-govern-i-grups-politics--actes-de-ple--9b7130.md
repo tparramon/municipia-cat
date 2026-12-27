@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25013"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2501380001/2016/62fceeec-48ec-40d2-ba46-8cb8da35e562/Acta%2029-9-2016.pdf_signat.pdf"
-data: "2016"
+data: "2016-09-29"
 pdf: "https://media.seu-e.cat/acteca/2501380001/2016/62fceeec-48ec-40d2-ba46-8cb8da35e562/Acta%2029-9-2016.pdf_signat.pdf"
 pagines: 20
 paraules: 9784

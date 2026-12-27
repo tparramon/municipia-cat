@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08243"
 titol: "Convocatòria del Ple ordinari del dia 30 de juliol de 2024"
 url: "https://www.santacecilia.cat/media/repository/plens/plens_2024/4_2024_30072024/DEC_CONVOC_PLE_ORDINARI_30072024_23072024.pdf"
-data: "2024"
+data: "2024-07-30"
 pdf: "https://www.santacecilia.cat/media/repository/plens/plens_2024/4_2024_30072024/DEC_CONVOC_PLE_ORDINARI_30072024_23072024.pdf"
 pagines: 1
 paraules: 397

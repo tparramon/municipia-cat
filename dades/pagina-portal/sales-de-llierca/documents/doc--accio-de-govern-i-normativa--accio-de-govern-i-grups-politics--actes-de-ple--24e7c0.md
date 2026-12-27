@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17154"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715440003/2013/98bb1407-6203-4b99-bb3f-ac2bfda92320/Ple%2026-09-2013.docx"
-data: "2013"
+data: "2013-09-26"
 pdf: "https://media.seu-e.cat/acteca/1715440003/2013/98bb1407-6203-4b99-bb3f-ac2bfda92320/Ple%2026-09-2013.docx"
 pagines: 1
 paraules: 4132

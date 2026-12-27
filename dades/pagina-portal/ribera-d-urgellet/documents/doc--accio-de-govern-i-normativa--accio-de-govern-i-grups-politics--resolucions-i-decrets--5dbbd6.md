@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 123/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+123+ANDRES+FELIPE+MARTINEZ+06082024.pdf/3696df43-8dc3-49b6-980c-8323e004379c"
-data: "2024"
+data: "2024-08-06"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+123+ANDRES+FELIPE+MARTINEZ+06082024.pdf/3696df43-8dc3-49b6-980c-8323e004379c"
 pagines: 1
 paraules: 183

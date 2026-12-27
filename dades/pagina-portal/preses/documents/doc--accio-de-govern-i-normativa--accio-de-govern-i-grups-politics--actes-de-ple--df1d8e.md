@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17139"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1713900000/2015/361c9a97-f70b-40ea-9f08-758459bf8721/10%20ACTA%20PLE%2015-10%2017-11-2015%20APROVADA_PUB.pdf"
-data: "2015"
+data: "2015-11-17"
 pdf: "https://media.seu-e.cat/acteca/1713900000/2015/361c9a97-f70b-40ea-9f08-758459bf8721/10%20ACTA%20PLE%2015-10%2017-11-2015%20APROVADA_PUB.pdf"
 pagines: 29
 paraules: 14137

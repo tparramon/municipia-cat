@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08290"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/829000000/2012/dbd3d4de-26cf-481c-ab0d-40a91b6e9a85/ACTA%20SESSI%d3%20EXTRAORD.%2015-02-12.pdf"
-data: "2015-02-12"
+data: "2012"
 pdf: "https://media.seu-e.cat/acteca/829000000/2012/dbd3d4de-26cf-481c-ab0d-40a91b6e9a85/ACTA%20SESSI%d3%20EXTRAORD.%2015-02-12.pdf"
 pagines: 2
 paraules: 661

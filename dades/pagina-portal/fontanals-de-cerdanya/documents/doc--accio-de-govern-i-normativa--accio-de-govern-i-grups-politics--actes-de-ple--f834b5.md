@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17069"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706940003/2026/918b7884-daf9-43ce-bffd-ec1c5486da0c/ACTA%2002%20PLE%20ORDINARI%2012052026.pdf"
-data: "2026"
+data: "2026-05-12"
 pdf: "https://media.seu-e.cat/acteca/1706940003/2026/918b7884-daf9-43ce-bffd-ec1c5486da0c/ACTA%2002%20PLE%20ORDINARI%2012052026.pdf"
 pagines: 9
 paraules: 3190

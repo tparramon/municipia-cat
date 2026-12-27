@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17208"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720820002/2017/d1c00493-c432-4aa8-ae42-c86e97e43050/PLE%20ORDINARI%20OCTUBRE%2018102017.pdf"
-data: "2017"
+data: "2017-10-18"
 pdf: "https://media.seu-e.cat/acteca/1720820002/2017/d1c00493-c432-4aa8-ae42-c86e97e43050/PLE%20ORDINARI%20OCTUBRE%2018102017.pdf"
 pagines: 14
 paraules: 5124

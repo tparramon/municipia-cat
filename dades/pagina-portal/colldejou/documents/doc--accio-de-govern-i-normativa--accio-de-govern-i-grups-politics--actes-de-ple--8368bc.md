@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43045"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4304580001/2021/4d381182-bc85-4149-b495-48446507bc6f/Acta%2008-03-2021.pdf"
-data: "2021"
+data: "2021-03-08"
 pdf: "https://media.seu-e.cat/acteca/4304580001/2021/4d381182-bc85-4149-b495-48446507bc6f/Acta%2008-03-2021.pdf"
 pagines: 8
 paraules: 3356

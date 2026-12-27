@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2011/fbc23347-12ee-49f7-9418-31f78cf554cb/ACTA%20PLE%20DE%2029-07-2011.docx"
-data: "2011"
+data: "2011-07-29"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2011/fbc23347-12ee-49f7-9418-31f78cf554cb/ACTA%20PLE%20DE%2029-07-2011.docx"
 pagines: 1
 paraules: 5356

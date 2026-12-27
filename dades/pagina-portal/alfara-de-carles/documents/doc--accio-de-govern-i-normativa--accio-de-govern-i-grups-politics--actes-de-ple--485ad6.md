@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43008"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300810007/2014/f99b8fb2-657d-42e9-8569-5a77d6f8d3a7/acta%20ple%20ordinari%2012-06-2014.pdf"
-data: "2014"
+data: "2014-06-12"
 pdf: "https://media.seu-e.cat/acteca/4300810007/2014/f99b8fb2-657d-42e9-8569-5a77d6f8d3a7/acta%20ple%20ordinari%2012-06-2014.pdf"
 pagines: 34
 paraules: 12857

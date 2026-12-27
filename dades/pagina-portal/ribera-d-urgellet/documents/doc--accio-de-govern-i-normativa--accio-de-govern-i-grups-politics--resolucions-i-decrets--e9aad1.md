@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 57/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+57+LLIC+OBRES+MONTSERRAT+BRUGULAT+18062025.pdf/585c5f9e-6294-455e-8e79-54185246b99c"
-data: "2025"
+data: "2025-06-18"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+57+LLIC+OBRES+MONTSERRAT+BRUGULAT+18062025.pdf/585c5f9e-6294-455e-8e79-54185246b99c"
 pagines: 5
 paraules: 1066

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2015/bb78ddd6-fbbb-4c9e-a188-b9ae17d8b8fa/ACTA%208%20Ple%20extraordinari%2023-11-2015.pdf"
-data: "2015"
+data: "2015-11-23"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2015/bb78ddd6-fbbb-4c9e-a188-b9ae17d8b8fa/ACTA%208%20Ple%20extraordinari%2023-11-2015.pdf"
 pagines: 6
 paraules: 2362

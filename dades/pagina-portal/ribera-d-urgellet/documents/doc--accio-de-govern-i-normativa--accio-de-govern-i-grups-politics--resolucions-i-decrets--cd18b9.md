@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 48/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+52+ECOGES+1A+OCUPACIO+major+4+07042026.pdf/7b1e7003-032b-4a3e-939d-9c22f330ef38"
-data: "2026"
+data: "2026-04-07"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+52+ECOGES+1A+OCUPACIO+major+4+07042026.pdf/7b1e7003-032b-4a3e-939d-9c22f330ef38"
 pagines: 5
 paraules: 1214

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08280"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828020002/2025/f8ea6159-c9ca-47ab-b1d0-989fbbc7127e/2025_1_PLE%20EXTRAORDINARI_20022025.pdf"
-data: "2025"
+data: "2025-02-20"
 pdf: "https://media.seu-e.cat/acteca/828020002/2025/f8ea6159-c9ca-47ab-b1d0-989fbbc7127e/2025_1_PLE%20EXTRAORDINARI_20022025.pdf"
 pagines: 13
 paraules: 5490

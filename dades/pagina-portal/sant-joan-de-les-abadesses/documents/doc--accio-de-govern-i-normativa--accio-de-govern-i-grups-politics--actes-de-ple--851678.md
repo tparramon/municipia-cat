@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2019/cc4801de-2605-4caf-b834-aaa2062036d1/ACTA%20PLE%20DE%2001042019%20SIGNADA.pdf"
-data: "2019"
+data: "2019-04-01"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2019/cc4801de-2605-4caf-b834-aaa2062036d1/ACTA%20PLE%20DE%2001042019%20SIGNADA.pdf"
 pagines: 2
 paraules: 136

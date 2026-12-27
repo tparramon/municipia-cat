@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08199"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/819950006/2011/1a0fd9ab-5773-48a7-95df-35e843bd239a/4%20PLE%2027-04-11.pdf"
-data: "2027-04-11"
+data: "2011"
 pdf: "https://media.seu-e.cat/acteca/819950006/2011/1a0fd9ab-5773-48a7-95df-35e843bd239a/4%20PLE%2027-04-11.pdf"
 pagines: 2
 paraules: 486

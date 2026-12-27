@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 128/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+128+PAGAMENTS+SETEMBRE+21092022+WEB.pdf/9b75d613-ed9d-41dd-aa5c-6e384a34fee1"
-data: "2022"
+data: "2022-09-21"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+128+PAGAMENTS+SETEMBRE+21092022+WEB.pdf/9b75d613-ed9d-41dd-aa5c-6e384a34fee1"
 pagines: 1
 paraules: 118

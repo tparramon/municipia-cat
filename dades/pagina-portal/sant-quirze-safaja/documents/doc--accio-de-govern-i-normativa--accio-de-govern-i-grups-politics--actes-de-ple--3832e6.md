@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08239"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/823970005/2019/2835e0b4-7208-4ff0-843b-018114af3aae/PLE%20EXTRA%20ORGANIT%2021062019.pdf"
-data: "2019"
+data: "2019-06-21"
 pdf: "https://media.seu-e.cat/acteca/823970005/2019/2835e0b4-7208-4ff0-843b-018114af3aae/PLE%20EXTRA%20ORGANIT%2021062019.pdf"
 pagines: 12
 paraules: 792

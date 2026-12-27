@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2017/326705e7-0f51-435f-b6ef-80e793b439d5/Acta%20n%BA%207%20-%20Ple%2027-07-2017.pdf"
-data: "2017"
+data: "2017-07-27"
 pdf: "https://media.seu-e.cat/acteca/804620002/2017/326705e7-0f51-435f-b6ef-80e793b439d5/Acta%20n%BA%207%20-%20Ple%2027-07-2017.pdf"
 pagines: 153
 paraules: 78474

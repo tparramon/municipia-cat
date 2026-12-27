@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08141"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814190004/2020/ebe7e34a-5030-4814-a6d7-24330347de47/Acta%20Junta%20de%20Govern_ACTA%20DEL%20PLE%202020-0002%20[Acta%20Ple%207-05-2020].pdf"
-data: "2020"
+data: "2020-05-07"
 pdf: "https://media.seu-e.cat/acteca/814190004/2020/ebe7e34a-5030-4814-a6d7-24330347de47/Acta%20Junta%20de%20Govern_ACTA%20DEL%20PLE%202020-0002%20[Acta%20Ple%207-05-2020].pdf"
 pagines: 34
 paraules: 9614

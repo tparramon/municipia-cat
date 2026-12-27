@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43102"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4310210007/2012/fe637aa0-3263-46e7-8afa-c73226fc7458/acta%20ple%20ordinari%2004-12-2012.doc"
-data: "2012"
+data: "2012-12-04"
 pdf: "https://media.seu-e.cat/acteca/4310210007/2012/fe637aa0-3263-46e7-8afa-c73226fc7458/acta%20ple%20ordinari%2004-12-2012.doc"
 pagines: 1
 paraules: 1327

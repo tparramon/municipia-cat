@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25027"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2502730008/2018/f6eb9166-f69e-4968-8d7e-cc765c381932/1032%200004%202018%20ACTA_PLEORDINARI_12042018.pdf"
-data: "2018"
+data: "2018-04-12"
 pdf: "https://media.seu-e.cat/acteca/2502730008/2018/f6eb9166-f69e-4968-8d7e-cc765c381932/1032%200004%202018%20ACTA_PLEORDINARI_12042018.pdf"
 pagines: 21
 paraules: 8313

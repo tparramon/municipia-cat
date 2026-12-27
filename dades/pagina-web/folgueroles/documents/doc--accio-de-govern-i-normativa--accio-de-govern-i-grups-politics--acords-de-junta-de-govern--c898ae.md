@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08083"
 titol: "Acta de la Junta de Govern Local del 14 de gener de 2025"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_de_juntes/2025/ACTA_JGL_14012025_SIGNADA.pdf"
-data: "2025"
+data: "2025-01-14"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_de_juntes/2025/ACTA_JGL_14012025_SIGNADA.pdf"
 pagines: 31
 paraules: 16268

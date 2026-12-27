@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2010/317ba6d2-2cfb-4db2-8626-3e3779a39d19/1213.03.011%20Ple%20ordinari%2013-10-10%20per%20enviar%20WEB2.pdf"
-data: "2013-10-10"
+data: "2010"
 pdf: "https://media.seu-e.cat/acteca/821350006/2010/317ba6d2-2cfb-4db2-8626-3e3779a39d19/1213.03.011%20Ple%20ordinari%2013-10-10%20per%20enviar%20WEB2.pdf"
 pagines: 21
 paraules: 9989

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2022/bc80f319-5d19-4f64-b0dc-8400d5bb5298/ACTA%20PLE%2007%2004-10-2022_octubre_ordinaria.pdf"
-data: "2022"
+data: "2022-10-04"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2022/bc80f319-5d19-4f64-b0dc-8400d5bb5298/ACTA%20PLE%2007%2004-10-2022_octubre_ordinaria.pdf"
 pagines: 31
 paraules: 14581

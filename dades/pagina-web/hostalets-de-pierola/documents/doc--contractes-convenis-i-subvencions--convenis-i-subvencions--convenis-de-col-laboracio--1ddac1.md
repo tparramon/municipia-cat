@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Adjunt Pla Estratègic de Subvencions 2022"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2022/02/ADJUNT_PLA-ESTRATEGIC-DE-SUBVENCIONS-2022_11112021.pdf"
-data: "2022"
+data: "2021-11-11"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2022/02/ADJUNT_PLA-ESTRATEGIC-DE-SUBVENCIONS-2022_11112021.pdf"
 pagines: 5
 paraules: 1784

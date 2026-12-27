@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08096"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/809610007/2023/80b589a0-9a26-49b3-a647-6d47718d8e6c/Acta%20Ple%2002-05-2023.pdf"
-data: "2023"
+data: "2023-05-02"
 pdf: "https://media.seu-e.cat/acteca/809610007/2023/80b589a0-9a26-49b3-a647-6d47718d8e6c/Acta%20Ple%2002-05-2023.pdf"
 pagines: 3
 paraules: 910

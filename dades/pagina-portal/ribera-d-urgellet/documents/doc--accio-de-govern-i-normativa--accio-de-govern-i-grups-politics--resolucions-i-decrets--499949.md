@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 190/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+190+ADHESIO+SUBMINISTRAMENT+20122024.pdf/eb9064aa-07d9-4e97-96f8-13840f233392"
-data: "2024"
+data: "2024-12-20"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+190+ADHESIO+SUBMINISTRAMENT+20122024.pdf/eb9064aa-07d9-4e97-96f8-13840f233392"
 pagines: 12
 paraules: 2748

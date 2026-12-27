@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17232"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1723270005/2015/c5be99e6-968d-4a40-8c00-9810c4f63d91/10%20Sessio%2014-12-15.pdf"
-data: "2014-12-15"
+data: "2015"
 pdf: "https://media.seu-e.cat/acteca/1723270005/2015/c5be99e6-968d-4a40-8c00-9810c4f63d91/10%20Sessio%2014-12-15.pdf"
 pagines: 3
 paraules: 782

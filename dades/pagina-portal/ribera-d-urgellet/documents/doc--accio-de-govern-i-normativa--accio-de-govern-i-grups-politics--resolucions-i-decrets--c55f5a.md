@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 74/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+74+DESESTIMAR+AL%C2%B7LEGACIONS+I+DECLARAR+GOSSOS+PERILLOSOS+23072025.pdf/15b479f6-b26c-43fd-b69d-7a8f5722b8b3"
-data: "2025"
+data: "2025-07-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+74+DESESTIMAR+AL%C2%B7LEGACIONS+I+DECLARAR+GOSSOS+PERILLOSOS+23072025.pdf/15b479f6-b26c-43fd-b69d-7a8f5722b8b3"
 pagines: 4
 paraules: 1234

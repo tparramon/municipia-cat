@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 10/2023"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+10+PAGAMENTS+GENER+web+17012023+.pdf/7be2f947-68bb-4ccc-81d9-db4776718c1a"
-data: "2023"
+data: "2023-01-17"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+10+PAGAMENTS+GENER+web+17012023+.pdf/7be2f947-68bb-4ccc-81d9-db4776718c1a"
 pagines: 1
 paraules: 135

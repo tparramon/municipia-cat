@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25205"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2520560009/2012/05c7eb32-4b0c-4725-9d84-c1575ac2fb32/acta%20ple%2027032012.doc"
-data: "2012"
+data: "2012-03-27"
 pdf: "https://media.seu-e.cat/acteca/2520560009/2012/05c7eb32-4b0c-4725-9d84-c1575ac2fb32/acta%20ple%2027032012.doc"
 pagines: 1
 paraules: 5421

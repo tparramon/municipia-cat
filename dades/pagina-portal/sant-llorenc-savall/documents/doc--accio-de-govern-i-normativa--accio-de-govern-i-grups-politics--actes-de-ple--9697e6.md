@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2018/f6bf46ec-f0cd-464e-a921-423113b336dc/Ple%20ordinari%20%20del%2018-10-2018.pdf"
-data: "2018"
+data: "2018-10-18"
 pdf: "https://media.seu-e.cat/acteca/822330008/2018/f6bf46ec-f0cd-464e-a921-423113b336dc/Ple%20ordinari%20%20del%2018-10-2018.pdf"
 pagines: 6
 paraules: 2238

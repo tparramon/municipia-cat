@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 108/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+108+APROVACI%C3%93+PSS+DIPOSIT+PLA+05072024.pdf/76ffa6c0-cb16-4751-a386-de890656a403"
-data: "2024"
+data: "2024-07-05"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+108+APROVACI%C3%93+PSS+DIPOSIT+PLA+05072024.pdf/76ffa6c0-cb16-4751-a386-de890656a403"
 pagines: 2
 paraules: 436

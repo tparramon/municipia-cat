@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08085"
 titol: "Junta de Govern Local d'11 de maig de 2021"
 url: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/9_ACTA_JGL_11-05-2021.pdf"
-data: "2021"
+data: "2021-05-11"
 pdf: "https://www.font-rubi.cat/media/repository//ajuntament/jgl/2021/9_ACTA_JGL_11-05-2021.pdf"
 pagines: 20
 paraules: 11265

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08178"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/817860009/2023/9d11d569-8dd4-41ac-a255-d91979e9ec12/ACTA_PLE_2023_6_Ordinari%2014-06-2023_sig.pdf"
-data: "2023"
+data: "2023-06-14"
 pdf: "https://media.seu-e.cat/acteca/817860009/2023/9d11d569-8dd4-41ac-a255-d91979e9ec12/ACTA_PLE_2023_6_Ordinari%2014-06-2023_sig.pdf"
 pagines: 1
 paraules: 139

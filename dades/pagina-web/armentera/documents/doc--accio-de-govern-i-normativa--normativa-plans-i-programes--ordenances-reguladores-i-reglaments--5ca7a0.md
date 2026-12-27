@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17011"
 titol: "Mapa de capacitat acústica"
 url: "http://armentera.cat/wp-content/uploads/2026/03/larmentera_17001_06022012.pdf"
-data: "2026"
+data: "2012-02-06"
 pdf: "http://armentera.cat/wp-content/uploads/2026/03/larmentera_17001_06022012.pdf"
 pagines: 1
 paraules: 279

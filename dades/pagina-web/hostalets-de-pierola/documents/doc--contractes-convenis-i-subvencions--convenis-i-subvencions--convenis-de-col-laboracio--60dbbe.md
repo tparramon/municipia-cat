@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08162"
 titol: "Conveni Càritas"
 url: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_CARITAS-2023_26102023.pdf"
-data: "2024"
+data: "2023-10-26"
 pdf: "https://elshostaletsdepierola.cat/wp-content/uploads/2024/03/CONV_CARITAS-2023_26102023.pdf"
 pagines: 6
 paraules: 2579

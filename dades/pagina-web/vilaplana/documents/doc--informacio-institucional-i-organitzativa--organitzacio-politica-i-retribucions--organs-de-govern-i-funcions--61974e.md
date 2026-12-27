@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43169"
 titol: "[14.01.2015] Acta Ple Ordinària - Ajuntament de Vilaplana"
 url: "https://media.seu-e.cat/acteca/4316900000/2015/c818922f-36f5-4ef8-a6cc-9fa6d4095cd6/1.-%2014-01-2015%20Ordin%e0ria.pdf"
-data: "2015"
+data: "2015-01-14"
 pdf: "https://media.seu-e.cat/acteca/4316900000/2015/c818922f-36f5-4ef8-a6cc-9fa6d4095cd6/1.-%2014-01-2015%20Ordin%e0ria.pdf"
 pagines: 11
 paraules: 3597

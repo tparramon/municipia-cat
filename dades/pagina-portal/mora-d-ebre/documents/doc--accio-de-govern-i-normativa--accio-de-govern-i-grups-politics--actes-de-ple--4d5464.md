@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43093"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4309390004/2024/d1ffae57-44b1-4977-874c-c5083b8e7e96/ACTA%202024-0010%20PLE%2030-10-2024.pdf"
-data: "2024"
+data: "2024-10-30"
 pdf: "https://media.seu-e.cat/acteca/4309390004/2024/d1ffae57-44b1-4977-874c-c5083b8e7e96/ACTA%202024-0010%20PLE%2030-10-2024.pdf"
 pagines: 58
 paraules: 18721

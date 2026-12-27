@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 31/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+31+LLIC+OBRES+TEIX+22032022.pdf/58bad1f5-14d4-4f23-ad4a-81bf76816ea9"
-data: "2022"
+data: "2022-03-22"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+31+LLIC+OBRES+TEIX+22032022.pdf/58bad1f5-14d4-4f23-ad4a-81bf76816ea9"
 pagines: 2
 paraules: 570

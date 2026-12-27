@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/822330008/2020/d75be6a6-939f-426d-b73b-ff4551db59c7/ACTA%20PLE%20EXT.%20I%20URGENT%201-10-2020.pdf"
-data: "2020"
+data: "2020-10-01"
 pdf: "https://media.seu-e.cat/acteca/822330008/2020/d75be6a6-939f-426d-b73b-ff4551db59c7/ACTA%20PLE%20EXT.%20I%20URGENT%201-10-2020.pdf"
 pagines: 3
 paraules: 1206

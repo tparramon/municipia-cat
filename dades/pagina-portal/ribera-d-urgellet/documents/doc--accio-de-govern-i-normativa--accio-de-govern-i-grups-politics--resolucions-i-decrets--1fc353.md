@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 111/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+111+LLIC+OBRES+CAMOTOOL+SOFT+09072024.pdf/e39998e7-afbb-4efc-ab53-3bc0626caa80"
-data: "2024"
+data: "2024-07-09"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+111+LLIC+OBRES+CAMOTOOL+SOFT+09072024.pdf/e39998e7-afbb-4efc-ab53-3bc0626caa80"
 pagines: 5
 paraules: 1553

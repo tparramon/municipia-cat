@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2026/aa57c8c5-01cf-4545-924f-fd9b4100b1ff/Acta%205-26%20ple%20ordinari%2010-07-2026.pdf"
-data: "2026"
+data: "2026-07-10"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2026/aa57c8c5-01cf-4545-924f-fd9b4100b1ff/Acta%205-26%20ple%20ordinari%2010-07-2026.pdf"
 pagines: 11
 paraules: 4627

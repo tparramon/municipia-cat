@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25136"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2513640003/2018/c3d8bccb-195b-4912-b547-3cc553e08b12/acta6%20de%2027-12-18.pdf"
-data: "2027-12-18"
+data: "2018"
 pdf: "https://media.seu-e.cat/acteca/2513640003/2018/c3d8bccb-195b-4912-b547-3cc553e08b12/acta6%20de%2027-12-18.pdf"
 pagines: 4
 paraules: 2006

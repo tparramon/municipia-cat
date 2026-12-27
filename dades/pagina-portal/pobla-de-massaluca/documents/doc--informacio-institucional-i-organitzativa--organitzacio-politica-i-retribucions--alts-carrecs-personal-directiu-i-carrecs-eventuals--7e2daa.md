@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43110"
 titol: "BOPT_166_18-07-2015-REGIM INDEMNITZACIONS I DIETES"
 url: "https://seu-e.cat/documents/28676/2381978/BOPT_166_18-07-2015-REGIM+INDEMNITZACIONS+I+DIETES.pdf/0f43764b-610b-4d1a-8bb2-1131a7d7cbc6"
-data: "2015"
+data: "2015-07-18"
 pdf: "https://seu-e.cat/documents/28676/2381978/BOPT_166_18-07-2015-REGIM+INDEMNITZACIONS+I+DIETES.pdf/0f43764b-610b-4d1a-8bb2-1131a7d7cbc6"
 pagines: 1
 paraules: 203

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2024/38af7986-894b-4126-a5a9-df2442a73ce7/ACTA%20PLE%20ORDINARI%2026-11-2024.pdf"
-data: "2024"
+data: "2024-11-26"
 pdf: "https://media.seu-e.cat/acteca/816400000/2024/38af7986-894b-4126-a5a9-df2442a73ce7/ACTA%20PLE%20ORDINARI%2026-11-2024.pdf"
 pagines: 18
 paraules: 10211

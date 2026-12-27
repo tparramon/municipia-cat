@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 48/2022"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+48+LLIC+OBRES+TELEFONICA+02052022.pdf/d43c39f4-624e-4394-ab21-b85720a29c13"
-data: "2022"
+data: "2022-05-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+48+LLIC+OBRES+TELEFONICA+02052022.pdf/d43c39f4-624e-4394-ab21-b85720a29c13"
 pagines: 2
 paraules: 551

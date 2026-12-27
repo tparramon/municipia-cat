@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43021"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4302130008/2011/66433e5d-0686-439d-a614-237e2514fb0b/EXTRACTE%20ACTA%20PLE%2006-07-2011.pdf"
-data: "2011"
+data: "2011-07-06"
 pdf: "https://media.seu-e.cat/acteca/4302130008/2011/66433e5d-0686-439d-a614-237e2514fb0b/EXTRACTE%20ACTA%20PLE%2006-07-2011.pdf"
 pagines: 2
 paraules: 563

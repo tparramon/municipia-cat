@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2019/c3896ac1-e361-4583-a8c3-e10f146b7cf7/Acta%206%20extraordinaria%20oranitzaci%f3%20de%2004-07-2019%20BONA.pdf"
-data: "2019"
+data: "2019-07-04"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2019/c3896ac1-e361-4583-a8c3-e10f146b7cf7/Acta%206%20extraordinaria%20oranitzaci%f3%20de%2004-07-2019%20BONA.pdf"
 pagines: 11
 paraules: 3317

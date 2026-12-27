@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2020/590a7ddf-0b63-49d9-8940-d46c1856f2df/acta%20ple%2006032020%20SAS.pdf"
-data: "2020"
+data: "2020-03-06"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2020/590a7ddf-0b63-49d9-8940-d46c1856f2df/acta%20ple%2006032020%20SAS.pdf"
 pagines: 5
 paraules: 345

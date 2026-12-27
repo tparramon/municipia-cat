@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Acta del ple extraordinari del 15 de juliol 2013"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2013/acta_ple_extraordinari_15-07-2013.pdf"
-data: "2013"
+data: "2013-07-15"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2013/acta_ple_extraordinari_15-07-2013.pdf"
 pagines: 10
 paraules: 4173

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25227"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2522710007/2015/64e7d239-579b-4e02-b082-32c111517a4f/CERTIFICAT%20acta%2010-06-2015%20%faltima%20acta.pdf"
-data: "2015"
+data: "2015-06-10"
 pdf: "https://media.seu-e.cat/acteca/2522710007/2015/64e7d239-579b-4e02-b082-32c111517a4f/CERTIFICAT%20acta%2010-06-2015%20%faltima%20acta.pdf"
 pagines: 2
 paraules: 462

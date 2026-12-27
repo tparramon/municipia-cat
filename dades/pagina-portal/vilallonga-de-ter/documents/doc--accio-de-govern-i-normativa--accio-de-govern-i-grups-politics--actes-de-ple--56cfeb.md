@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17224"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722400000/2021/0c31c7a1-9603-4292-8a60-639e05a2b82b/Acta%204%20-%20PLE%20ord%2022-06-2021.pdf"
-data: "2021"
+data: "2021-06-22"
 pdf: "https://media.seu-e.cat/acteca/1722400000/2021/0c31c7a1-9603-4292-8a60-639e05a2b82b/Acta%204%20-%20PLE%20ord%2022-06-2021.pdf"
 pagines: 52
 paraules: 21168

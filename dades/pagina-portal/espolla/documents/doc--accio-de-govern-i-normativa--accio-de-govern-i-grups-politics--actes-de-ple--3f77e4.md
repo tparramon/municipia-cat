@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17064"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706430008/2021/d7345be4-03dd-47fa-8477-dc905cf0678b/ACTA_PLE%20EXTRA_JULIOL%2005_2021%2030072021.pdf"
-data: "2021"
+data: "2021-07-30"
 pdf: "https://media.seu-e.cat/acteca/1706430008/2021/d7345be4-03dd-47fa-8477-dc905cf0678b/ACTA_PLE%20EXTRA_JULIOL%2005_2021%2030072021.pdf"
 pagines: 94
 paraules: 51645

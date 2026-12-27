@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17214"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1721420002/2019/eda7cc09-d606-454f-8bcc-45244fb62285/08102019_PLE%20EXT.pdf"
-data: "2019"
+data: "2019-10-08"
 pdf: "https://media.seu-e.cat/acteca/1721420002/2019/eda7cc09-d606-454f-8bcc-45244fb62285/08102019_PLE%20EXT.pdf"
 pagines: 3
 paraules: 201

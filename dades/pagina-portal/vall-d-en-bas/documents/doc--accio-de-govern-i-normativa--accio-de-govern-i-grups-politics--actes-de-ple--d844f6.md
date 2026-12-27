@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17207"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1720760009/2020/e56df0b6-b51c-4716-9ab7-a71b92bdc18b/Acta_Ple_ordinari_29092020.pdf"
-data: "2020"
+data: "2020-09-29"
 pdf: "https://media.seu-e.cat/acteca/1720760009/2020/e56df0b6-b51c-4716-9ab7-a71b92bdc18b/Acta_Ple_ordinari_29092020.pdf"
 pagines: 19
 paraules: 8260

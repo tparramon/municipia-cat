@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08100"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/810000000/2024/84fd72c6-45fc-45c6-9d2e-951026244353/07%20ACTA%20DEL%20PLE%20ORDINARI%20DE%20JULIOL%2015072024.pdf"
-data: "2024"
+data: "2024-07-15"
 pdf: "https://media.seu-e.cat/acteca/810000000/2024/84fd72c6-45fc-45c6-9d2e-951026244353/07%20ACTA%20DEL%20PLE%20ORDINARI%20DE%20JULIOL%2015072024.pdf"
 pagines: 23
 paraules: 13247

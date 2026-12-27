@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08164"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816400000/2013/e825c7e8-68f6-4a2e-9e52-9730e29d48f2/ACTA%20PLE%2025-11-2013.pdf"
-data: "2013"
+data: "2013-11-25"
 pdf: "https://media.seu-e.cat/acteca/816400000/2013/e825c7e8-68f6-4a2e-9e52-9730e29d48f2/ACTA%20PLE%2025-11-2013.pdf"
 pagines: 18
 paraules: 6745

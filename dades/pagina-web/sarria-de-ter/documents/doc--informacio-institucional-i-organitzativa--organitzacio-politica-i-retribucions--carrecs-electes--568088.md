@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17186"
 titol: ".st0{fill:#020203;} 12. ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT EXTRAORDINÀRIA DEL DIA 16 DE DESEMBRE DE 2019"
 url: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/12.-Sessio-2019-12-16-Extraordinaria-de-Ple-Municipal-del-16-de-desembre-de-2019.pdf"
-data: "2019"
+data: "2019-12-16"
 pdf: "https://www.sarriadeter.cat/wp-content/uploads/2022/09/12.-Sessio-2019-12-16-Extraordinaria-de-Ple-Municipal-del-16-de-desembre-de-2019.pdf"
 pagines: 3
 paraules: 1328

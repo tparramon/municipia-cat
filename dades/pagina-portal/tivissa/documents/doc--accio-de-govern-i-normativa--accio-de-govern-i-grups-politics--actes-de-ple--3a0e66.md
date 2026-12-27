@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43150"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315080001/2016/f54b75e5-4acc-420c-88dc-4e0862e90fd0/11%20Ple%20-%2031-05-2016.pdf"
-data: "2016"
+data: "2016-05-31"
 pdf: "https://media.seu-e.cat/acteca/4315080001/2016/f54b75e5-4acc-420c-88dc-4e0862e90fd0/11%20Ple%20-%2031-05-2016.pdf"
 pagines: 3
 paraules: 1049

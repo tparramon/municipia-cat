@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08002"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/800230008/2022/3a81e348-39a9-4a68-b860-d67e6e2e29d2/ACTA_PLE_2022_7_PLE%20EXTRAORDINARI%20URGENT%20DEL%20DIA%203%20D%27OCTUBRE%20DE%202022_11102022.pdf"
-data: "2022"
+data: "2022-10-11"
 pdf: "https://media.seu-e.cat/acteca/800230008/2022/3a81e348-39a9-4a68-b860-d67e6e2e29d2/ACTA_PLE_2022_7_PLE%20EXTRAORDINARI%20URGENT%20DEL%20DIA%203%20D%27OCTUBRE%20DE%202022_11102022.pdf"
 pagines: 7
 paraules: 2332

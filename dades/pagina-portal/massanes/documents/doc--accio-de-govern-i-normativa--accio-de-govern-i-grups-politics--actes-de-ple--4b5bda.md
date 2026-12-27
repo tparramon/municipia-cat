@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17101"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1710190004/2022/859db029-a655-47ef-80f2-732944993867/ACTA_DE_LA_SESSI__ORDIN_RIA_DEL_PLE_27012022.pdf"
-data: "2022"
+data: "2022-01-27"
 pdf: "https://media.seu-e.cat/acteca/1710190004/2022/859db029-a655-47ef-80f2-732944993867/ACTA_DE_LA_SESSI__ORDIN_RIA_DEL_PLE_27012022.pdf"
 pagines: 34
 paraules: 15078

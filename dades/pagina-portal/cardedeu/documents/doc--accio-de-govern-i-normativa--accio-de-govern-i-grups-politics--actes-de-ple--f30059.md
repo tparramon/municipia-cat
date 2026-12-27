@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08046"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/804620002/2013/c606f997-dcdd-4ba7-aeea-8da0f3834698/07-Acta%20Ple%20n%BA%2007%20extraordinari%2026-11-2013.doc"
-data: "2013"
+data: "2013-11-26"
 pdf: "https://media.seu-e.cat/acteca/804620002/2013/c606f997-dcdd-4ba7-aeea-8da0f3834698/07-Acta%20Ple%20n%BA%2007%20extraordinari%2026-11-2013.doc"
 pagines: 1
 paraules: 13338

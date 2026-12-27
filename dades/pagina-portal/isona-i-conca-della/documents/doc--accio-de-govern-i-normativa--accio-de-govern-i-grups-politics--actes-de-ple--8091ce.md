@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25115"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2511550006/2019/9d7c30ce-fc04-45e6-8973-31f981058721/Acta%20ple%20extraordinari%20135-07%2004-07-2019.pdf"
-data: "2019"
+data: "2019-07-04"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2019/9d7c30ce-fc04-45e6-8973-31f981058721/Acta%20ple%20extraordinari%20135-07%2004-07-2019.pdf"
 pagines: 10
 paraules: 3342

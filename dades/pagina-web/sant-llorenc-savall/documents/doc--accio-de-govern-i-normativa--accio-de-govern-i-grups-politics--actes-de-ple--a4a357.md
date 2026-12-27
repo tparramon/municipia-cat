@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "Acta Ple extraordinari del 18 de juny de 2026"
 url: "https://www.savall.cat/media/repository/documents_oficials/JGL_I_PLENS_2022-2026/ACTA_PLE_EXTRAORDINARI_18-6-2026.pdf"
-data: "2026"
+data: "2026-06-18"
 pdf: "https://www.savall.cat/media/repository/documents_oficials/JGL_I_PLENS_2022-2026/ACTA_PLE_EXTRAORDINARI_18-6-2026.pdf"
 pagines: 104
 paraules: 39070

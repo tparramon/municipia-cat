@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08083"
 titol: "Acta de la Junta de Govern Local del 17 de desembre de 2024"
 url: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_de_juntes/2024/ACTA_JGL_17122024_SIGNADA.pdf"
-data: "2024"
+data: "2024-12-17"
 pdf: "https://www.folgueroles.cat/media/repository/documents_oficials/actes_de_juntes/2024/ACTA_JGL_17122024_SIGNADA.pdf"
 pagines: 29
 paraules: 15849

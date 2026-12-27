@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 118/2026"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+118+GEORGINA+CARMANIU+24092026.pdf/d23eed05-5069-4ed6-8202-ffc6ab3b5440"
-data: "2026"
+data: "2026-09-24"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+118+GEORGINA+CARMANIU+24092026.pdf/d23eed05-5069-4ed6-8202-ffc6ab3b5440"
 pagines: 2
 paraules: 414

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08137"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/813790004/2015/9e1eb69b-8386-4bd0-964c-d7e6af18ae0f/Acta%20Ple%2023-11-2015.pdf"
-data: "2015"
+data: "2015-11-23"
 pdf: "https://media.seu-e.cat/acteca/813790004/2015/9e1eb69b-8386-4bd0-964c-d7e6af18ae0f/Acta%20Ple%2023-11-2015.pdf"
 pagines: 2
 paraules: 446

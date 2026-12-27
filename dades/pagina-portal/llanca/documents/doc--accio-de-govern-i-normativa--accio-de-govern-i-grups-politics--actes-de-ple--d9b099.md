@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17092"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1709260009/2020/8fc92ba9-7187-4907-b29a-889d6719f93c/acta%20Ple%202020-08%20de%2014-12-20%20APROVADA.pdf"
-data: "2014-12-20"
+data: "2020"
 pdf: "https://media.seu-e.cat/acteca/1709260009/2020/8fc92ba9-7187-4907-b29a-889d6719f93c/acta%20Ple%202020-08%20de%2014-12-20%20APROVADA.pdf"
 pagines: 37
 paraules: 13383

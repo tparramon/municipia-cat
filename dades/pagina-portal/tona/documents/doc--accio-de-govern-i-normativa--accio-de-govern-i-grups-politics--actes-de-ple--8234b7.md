@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2011/541b9a99-8e5c-48fc-9eaa-b9bf2c23b31f/ACTA%20PLE%20EXTRAORDINARI%2015%20DE%207-11-2011-AJUNTAMENT%20DE%20TONA.doc"
-data: "2011"
+data: "2011-11-07"
 pdf: "https://media.seu-e.cat/acteca/828300000/2011/541b9a99-8e5c-48fc-9eaa-b9bf2c23b31f/ACTA%20PLE%20EXTRAORDINARI%2015%20DE%207-11-2011-AJUNTAMENT%20DE%20TONA.doc"
 pagines: 1
 paraules: 8015

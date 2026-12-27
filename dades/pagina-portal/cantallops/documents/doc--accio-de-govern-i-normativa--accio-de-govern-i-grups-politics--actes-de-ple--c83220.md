@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17041"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1704120002/2013/4dba2989-557b-42c5-8fe4-b624c291bc54/04.-%20PLE%20EXTRAORDINARI%20I%20URGENT%2025-02-13.PDF"
-data: "2025-02-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/1704120002/2013/4dba2989-557b-42c5-8fe4-b624c291bc54/04.-%20PLE%20EXTRAORDINARI%20I%20URGENT%2025-02-13.PDF"
 pagines: 3
 paraules: 1143

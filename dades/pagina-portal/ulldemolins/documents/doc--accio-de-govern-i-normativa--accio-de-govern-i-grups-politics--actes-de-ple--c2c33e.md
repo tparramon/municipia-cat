@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4315730008/2024/67ad1cb0-785e-46bf-a50b-8983b67542a6/2%2014032024%20Ple%20ordinari.pdf"
-data: "2024"
+data: "2024-03-14"
 pdf: "https://media.seu-e.cat/acteca/4315730008/2024/67ad1cb0-785e-46bf-a50b-8983b67542a6/2%2014032024%20Ple%20ordinari.pdf"
 pagines: 20
 paraules: 6946

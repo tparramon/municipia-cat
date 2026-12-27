@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "17211"
 titol: "Convocatòria de Ple de 31 de maig de 2018"
 url: "https://www.seu-e.cat/documents/2279800/9013316/2018-05-31+Convocat%C3%B2ria+Ple.doc/87ad3b41-da42-426b-8046-d0a1966e520b"
-data: "2018"
+data: "2018-05-31"
 pdf: "https://www.seu-e.cat/documents/2279800/9013316/2018-05-31+Convocat%C3%B2ria+Ple.doc/87ad3b41-da42-426b-8046-d0a1966e520b"
 pagines: 1
 paraules: 204

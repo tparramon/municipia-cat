@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08247"
 titol: "Acta Ple ordinari 15 de març de 2021"
 url: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_ORDINARI_15032021.pdf"
-data: "2021"
+data: "2021-03-15"
 pdf: "https://www.santaeulaliariuprimer.cat/media/repository/documents_oficials/actes_del_ple/2021/ACTA_PLE_ORDINARI_15032021.pdf"
 pagines: 18
 paraules: 9428

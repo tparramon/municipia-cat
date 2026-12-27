@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43138"
 titol: "[17.06.2025] Acta Ple Extraordinària - Ajuntament de Santa Bàrbara"
 url: "https://media.seu-e.cat/acteca/4313840003/2025/8b0dd2f7-1bbb-49ea-982f-4033f9c4cd5b/2025-06-17%20ple%20extraordinari.pdf"
-data: "2025"
+data: "2025-06-17"
 pdf: "https://media.seu-e.cat/acteca/4313840003/2025/8b0dd2f7-1bbb-49ea-982f-4033f9c4cd5b/2025-06-17%20ple%20extraordinari.pdf"
 pagines: 10
 paraules: 4419

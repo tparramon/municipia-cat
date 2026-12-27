@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43903"
 titol: "Ple 20032024"
 url: "https://camarles.cat/wp-content/uploads/2024/05/Ple_20032024.pdf"
-data: "2024"
+data: "2024-03-20"
 pdf: "https://camarles.cat/wp-content/uploads/2024/05/Ple_20032024.pdf"
 pagines: 21
 paraules: 9027

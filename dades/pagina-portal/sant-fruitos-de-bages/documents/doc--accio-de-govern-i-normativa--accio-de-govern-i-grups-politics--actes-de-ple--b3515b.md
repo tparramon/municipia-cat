@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08213"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/821350006/2013/bce25d73-07e5-4aeb-9b53-2022c28ef091/20140110%20%20ACTA%20DEF%20%20ple%20ordinari%2011-12-13%20x%20ADM%20-%20signat.pdf"
-data: "2011-12-13"
+data: "2013"
 pdf: "https://media.seu-e.cat/acteca/821350006/2013/bce25d73-07e5-4aeb-9b53-2022c28ef091/20140110%20%20ACTA%20DEF%20%20ple%20ordinari%2011-12-13%20x%20ADM%20-%20signat.pdf"
 pagines: 126
 paraules: 53878

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25215"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2521540003/2023/a54eb228-1031-4219-b15e-bc3bf3d104c2/ACTA%20PLE%2010%2003-08-2023%20agost_ordinaria.pdf"
-data: "2023"
+data: "2023-08-03"
 pdf: "https://media.seu-e.cat/acteca/2521540003/2023/a54eb228-1031-4219-b15e-bc3bf3d104c2/ACTA%20PLE%2010%2003-08-2023%20agost_ordinaria.pdf"
 pagines: 34
 paraules: 16819

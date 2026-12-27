@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08148"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/814830008/2019/688e27a1-160b-4a1b-aefb-81ce8d9f7494/Acta%20Ple%2030072019%20signada.pdf"
-data: "2019"
+data: "2019-07-30"
 pdf: "https://media.seu-e.cat/acteca/814830008/2019/688e27a1-160b-4a1b-aefb-81ce8d9f7494/Acta%20Ple%2030072019%20signada.pdf"
 pagines: 31
 paraules: 12751

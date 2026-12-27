@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25122"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2512290004/2021/1f8acf39-d32d-424f-af44-ab3e39b75bfb/7%20-%20%20Acta%20Ple%20SO%2025-11-2021.pdf"
-data: "2021"
+data: "2021-11-25"
 pdf: "https://media.seu-e.cat/acteca/2512290004/2021/1f8acf39-d32d-424f-af44-ab3e39b75bfb/7%20-%20%20Acta%20Ple%20SO%2025-11-2021.pdf"
 pagines: 21
 paraules: 12226

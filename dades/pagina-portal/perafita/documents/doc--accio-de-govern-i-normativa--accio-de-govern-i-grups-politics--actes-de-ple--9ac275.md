@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08160"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816070005/2015/0a78acd7-b652-43d6-8e57-9966a3765930/ACTA%20PLE%2027-04-2015-Revisada.pdf"
-data: "2015"
+data: "2015-04-27"
 pdf: "https://media.seu-e.cat/acteca/816070005/2015/0a78acd7-b652-43d6-8e57-9966a3765930/ACTA%20PLE%2027-04-2015-Revisada.pdf"
 pagines: 14
 paraules: 5238

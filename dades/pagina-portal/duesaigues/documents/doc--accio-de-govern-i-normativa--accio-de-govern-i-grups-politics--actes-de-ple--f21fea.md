@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43053"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4305370005/2014/91db3465-6b5c-44d5-aa80-d130add167f4/Acta%20ple%20extra%20i%20urgent%2018-12-2014.pdf"
-data: "2014"
+data: "2014-12-18"
 pdf: "https://media.seu-e.cat/acteca/4305370005/2014/91db3465-6b5c-44d5-aa80-d130add167f4/Acta%20ple%20extra%20i%20urgent%2018-12-2014.pdf"
 pagines: 2
 paraules: 678

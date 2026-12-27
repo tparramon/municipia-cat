@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2024/12986b02-c5f9-4f7e-b95e-ab78b7c7a762/ACTA%20PLE_EXTRA%20MESES%20EUROPA%2005_14052024.pdf"
-data: "2024"
+data: "2024-05-14"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2024/12986b02-c5f9-4f7e-b95e-ab78b7c7a762/ACTA%20PLE_EXTRA%20MESES%20EUROPA%2005_14052024.pdf"
 pagines: 3
 paraules: 452

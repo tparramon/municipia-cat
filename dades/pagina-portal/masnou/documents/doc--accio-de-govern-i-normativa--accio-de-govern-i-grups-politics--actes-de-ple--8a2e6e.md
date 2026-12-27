@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08118"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/811890004/2023/8465fdba-eea4-45d7-9df0-cbee37c1f417/Extractes%20Ple%2021092023.pdf"
-data: "2023"
+data: "2023-09-21"
 pdf: "https://media.seu-e.cat/acteca/811890004/2023/8465fdba-eea4-45d7-9df0-cbee37c1f417/Extractes%20Ple%2021092023.pdf"
 pagines: 2
 paraules: 568

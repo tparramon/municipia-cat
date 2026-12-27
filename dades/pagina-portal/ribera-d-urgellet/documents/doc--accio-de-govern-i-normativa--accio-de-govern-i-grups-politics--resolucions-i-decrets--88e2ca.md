@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 29/2021"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+29+GRANJA+CASTELLAR+paridera+19022021.pdf/ce68c92c-ede3-491d-83f5-83b7032ea5f6"
-data: "2021"
+data: "2021-02-19"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+29+GRANJA+CASTELLAR+paridera+19022021.pdf/ce68c92c-ede3-491d-83f5-83b7032ea5f6"
 pagines: 2
 paraules: 590

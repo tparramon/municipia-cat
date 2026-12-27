@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08223"
 titol: "Acta Ple ordinari"
 url: "https://www.savall.cat/media/repository/documents_oficials/JGL_I_PLENS_2022-2026/ACTA_PLE_ORDINARI_28-11-2024.pdf"
-data: "2026"
+data: "2024-11-28"
 pdf: "https://www.savall.cat/media/repository/documents_oficials/JGL_I_PLENS_2022-2026/ACTA_PLE_ORDINARI_28-11-2024.pdf"
 pagines: 15
 paraules: 7326

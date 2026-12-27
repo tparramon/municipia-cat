@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/816660009/2017/77abe0f0-5248-4c62-b6a1-c2698cdce1fd/ACTA%20PLE%2001-02-2017.pdf"
-data: "2017"
+data: "2017-02-01"
 pdf: "https://media.seu-e.cat/acteca/816660009/2017/77abe0f0-5248-4c62-b6a1-c2698cdce1fd/ACTA%20PLE%2001-02-2017.pdf"
 pagines: 15
 paraules: 2901

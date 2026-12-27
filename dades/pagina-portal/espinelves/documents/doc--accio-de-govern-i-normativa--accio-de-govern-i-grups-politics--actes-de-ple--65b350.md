@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17063"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1706380001/2018/7572c542-e979-46c6-90e5-8b0d40371cf4/ACTA%20PO18072018.pdf"
-data: "2018"
+data: "2018-07-18"
 pdf: "https://media.seu-e.cat/acteca/1706380001/2018/7572c542-e979-46c6-90e5-8b0d40371cf4/ACTA%20PO18072018.pdf"
 pagines: 4
 paraules: 264

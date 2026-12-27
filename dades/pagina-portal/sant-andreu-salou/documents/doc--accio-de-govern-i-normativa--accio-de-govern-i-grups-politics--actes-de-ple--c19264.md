@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2023/16fa4f4e-54ba-4944-96fc-43992c128600/acta%20ple%20ordinari%20sas%2025012023.pdf"
-data: "2023"
+data: "2023-01-25"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2023/16fa4f4e-54ba-4944-96fc-43992c128600/acta%20ple%20ordinari%20sas%2025012023.pdf"
 pagines: 24
 paraules: 8976

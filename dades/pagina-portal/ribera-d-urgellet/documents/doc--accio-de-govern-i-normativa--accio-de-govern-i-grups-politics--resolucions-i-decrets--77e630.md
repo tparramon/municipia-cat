@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 59/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+59+PAGAMENTS+ABRIL+02042024.pdf/cfac2d50-07bc-4855-a363-2e081e49d612"
-data: "2024"
+data: "2024-04-02"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+59+PAGAMENTS+ABRIL+02042024.pdf/cfac2d50-07bc-4855-a363-2e081e49d612"
 pagines: 4
 paraules: 1053

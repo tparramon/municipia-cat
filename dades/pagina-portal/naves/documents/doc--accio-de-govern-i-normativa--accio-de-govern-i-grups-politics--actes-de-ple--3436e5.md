@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25146"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2514620002/2024/8c320b95-8867-4376-bc69-e5c02462795c/ACTA%202-24%20DEL%20PLE%20EXTRAORDINARI%20DE%2015-04-2024.pdf"
-data: "2024"
+data: "2024-04-15"
 pdf: "https://media.seu-e.cat/acteca/2514620002/2024/8c320b95-8867-4376-bc69-e5c02462795c/ACTA%202-24%20DEL%20PLE%20EXTRAORDINARI%20DE%2015-04-2024.pdf"
 pagines: 4
 paraules: 1311

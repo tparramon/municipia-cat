@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 119/2024"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+119+LLIC+OBRES+JORDI+JULI%C3%80+01082024.pdf/867d0872-1e91-46fc-b969-752014205aeb"
-data: "2024"
+data: "2024-08-01"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+119+LLIC+OBRES+JORDI+JULI%C3%80+01082024.pdf/867d0872-1e91-46fc-b969-752014205aeb"
 pagines: 5
 paraules: 1256

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17167"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716740003/2011/f4e21751-35f0-42cc-9bb0-59aab8f790df/ACTA%20PLE%20DE%2030-09-2011.pdf_signat.pdf_signat.pdf"
-data: "2011"
+data: "2011-09-30"
 pdf: "https://media.seu-e.cat/acteca/1716740003/2011/f4e21751-35f0-42cc-9bb0-59aab8f790df/ACTA%20PLE%20DE%2030-09-2011.pdf_signat.pdf_signat.pdf"
 pagines: 11
 paraules: 8957

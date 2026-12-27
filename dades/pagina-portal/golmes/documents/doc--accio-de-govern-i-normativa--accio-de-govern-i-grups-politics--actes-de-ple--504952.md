@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "25099"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/2509970005/2024/7daabe48-e110-47f5-be5f-3a182d564f59/ACTA%20PLE%20EXTRA_MESES%2003_16042024.pdf"
-data: "2024"
+data: "2024-04-16"
 pdf: "https://media.seu-e.cat/acteca/2509970005/2024/7daabe48-e110-47f5-be5f-3a182d564f59/ACTA%20PLE%20EXTRA_MESES%2003_16042024.pdf"
 pagines: 3
 paraules: 510

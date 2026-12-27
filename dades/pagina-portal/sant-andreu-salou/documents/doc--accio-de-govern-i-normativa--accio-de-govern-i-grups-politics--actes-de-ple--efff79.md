@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17157"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1715760009/2020/e0a67a16-82cc-4d1f-994c-d0e003d0704f/acta%20ple%2026022020%20SAS.pdf"
-data: "2020"
+data: "2020-02-26"
 pdf: "https://media.seu-e.cat/acteca/1715760009/2020/e0a67a16-82cc-4d1f-994c-d0e003d0704f/acta%20ple%2026022020%20SAS.pdf"
 pagines: 25
 paraules: 1725

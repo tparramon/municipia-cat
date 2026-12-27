@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17168"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1716800000/2021/311742dc-71b2-4389-8d34-c039ca7fe563/PLE2021000004_ACTA%2023062021.pdf"
-data: "2021"
+data: "2021-06-23"
 pdf: "https://media.seu-e.cat/acteca/1716800000/2021/311742dc-71b2-4389-8d34-c039ca7fe563/PLE2021000004_ACTA%2023062021.pdf"
 pagines: 3
 paraules: 1033

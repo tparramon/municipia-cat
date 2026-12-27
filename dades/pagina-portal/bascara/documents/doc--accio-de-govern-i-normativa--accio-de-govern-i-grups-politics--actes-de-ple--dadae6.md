@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1701600000/2024/5cd53d50-03ab-46dd-b158-79d356737643/ACTA%20DEL%20PLE%20ORDINARI%2028022024.pdf"
-data: "2024"
+data: "2024-02-28"
 pdf: "https://media.seu-e.cat/acteca/1701600000/2024/5cd53d50-03ab-46dd-b158-79d356737643/ACTA%20DEL%20PLE%20ORDINARI%2028022024.pdf"
 pagines: 50
 paraules: 16331

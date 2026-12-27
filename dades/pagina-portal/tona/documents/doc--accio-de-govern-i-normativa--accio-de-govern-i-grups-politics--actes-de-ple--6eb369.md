@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08283"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828300000/2019/46845750-e20e-4cc1-98d9-83b94752edb5/2019-10-21_Acta%20Ple%20extraordinari%20membres%20meses_13-2019.pdf"
-data: "2019"
+data: "2019-10-21"
 pdf: "https://media.seu-e.cat/acteca/828300000/2019/46845750-e20e-4cc1-98d9-83b94752edb5/2019-10-21_Acta%20Ple%20extraordinari%20membres%20meses_13-2019.pdf"
 pagines: 7
 paraules: 1467

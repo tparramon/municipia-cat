@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17223"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1722350006/2014/baf4dfb0-4eae-421b-9466-c22d5fadd1d6/Acta%20PEU%2010-01-14.pdf"
-data: "2010-01-14"
+data: "2014"
 pdf: "https://media.seu-e.cat/acteca/1722350006/2014/baf4dfb0-4eae-421b-9466-c22d5fadd1d6/Acta%20PEU%2010-01-14.pdf"
 pagines: 5
 paraules: 1609

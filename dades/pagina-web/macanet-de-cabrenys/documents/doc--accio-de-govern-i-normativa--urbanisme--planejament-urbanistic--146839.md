@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17102"
 titol: "resolució de 14 de maig de 2025"
 url: "https://xn--maanetdecabrenys-dpb.cat/wp-content/uploads/2025/05/RESOLUCIO-CTU-14052025.pdf"
-data: "2025"
+data: "2025-05-14"
 pdf: "https://xn--maanetdecabrenys-dpb.cat/wp-content/uploads/2025/05/RESOLUCIO-CTU-14052025.pdf"
 pagines: 10
 paraules: 5867

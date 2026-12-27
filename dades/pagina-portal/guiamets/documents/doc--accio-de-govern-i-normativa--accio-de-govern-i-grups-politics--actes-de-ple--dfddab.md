@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43070"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4307050006/2011/5639d2c7-010c-419f-ae25-6e31353be441/9-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2021-10-2011.doc"
-data: "2011"
+data: "2011-10-21"
 pdf: "https://media.seu-e.cat/acteca/4307050006/2011/5639d2c7-010c-419f-ae25-6e31353be441/9-%20ACTA%20DEL%20PLE%20ORDINARI%20DEL%2021-10-2011.doc"
 pagines: 1
 paraules: 3325

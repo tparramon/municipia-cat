@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "25185"
 titol: "Decret 108/2025"
 url: "https://seu-e.cat/documents/1282131/8771755/DEC+108+INICI+EXPEDIENT+23102025.pdf/228c4e0d-5616-47b0-8bff-48e21e0c253e"
-data: "2025"
+data: "2025-10-23"
 pdf: "https://seu-e.cat/documents/1282131/8771755/DEC+108+INICI+EXPEDIENT+23102025.pdf/228c4e0d-5616-47b0-8bff-48e21e0c253e"
 pagines: 1
 paraules: 283

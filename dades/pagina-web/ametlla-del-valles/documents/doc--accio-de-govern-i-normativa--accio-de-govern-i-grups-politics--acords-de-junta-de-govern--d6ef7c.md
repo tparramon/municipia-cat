@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08005"
 titol: "Assumptes aprovats a la Junta de Govern Local del dia 19 d'abril de 2021"
 url: "https://www.ametlla.cat/media/repository/jgl/2021/ABRIL/JGL_19042021.pdf"
-data: "2021"
+data: "2021-04-19"
 pdf: "https://www.ametlla.cat/media/repository/jgl/2021/ABRIL/JGL_19042021.pdf"
 pagines: 2
 paraules: 680

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08281"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/828190004/2013/5ec985da-0a27-4e00-8224-7d6473c44d91/9-PLE2013-11-23%20%20-Extraordinari.pdf"
-data: "2013"
+data: "2013-11-23"
 pdf: "https://media.seu-e.cat/acteca/828190004/2013/5ec985da-0a27-4e00-8224-7d6473c44d91/9-PLE2013-11-23%20%20-Extraordinari.pdf"
 pagines: 14
 paraules: 9264

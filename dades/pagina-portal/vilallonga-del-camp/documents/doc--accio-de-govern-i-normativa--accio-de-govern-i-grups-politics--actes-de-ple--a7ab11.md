@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43166"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4316650006/2014/6c945c65-1952-46b1-ad23-91ebb84eb106/ACTA%20SESSI%d3%20ORDIN%c0RIA%2029-4-2014.docx"
-data: "2014"
+data: "2014-04-29"
 pdf: "https://media.seu-e.cat/acteca/4316650006/2014/6c945c65-1952-46b1-ad23-91ebb84eb106/ACTA%20SESSI%d3%20ORDIN%c0RIA%2029-4-2014.docx"
 pagines: 1
 paraules: 13910

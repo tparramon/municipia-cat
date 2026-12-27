@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08272"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/827260009/2023/1cef791d-120c-4d65-a7e0-498a6920ec78/ACTA_PLE_SESSI%d3%20ORDIN%c0RIA%20N%daM.%2007_2023_19122023.pdf"
-data: "2023"
+data: "2023-12-19"
 pdf: "https://media.seu-e.cat/acteca/827260009/2023/1cef791d-120c-4d65-a7e0-498a6920ec78/ACTA_PLE_SESSI%d3%20ORDIN%c0RIA%20N%daM.%2007_2023_19122023.pdf"
 pagines: 6
 paraules: 2166

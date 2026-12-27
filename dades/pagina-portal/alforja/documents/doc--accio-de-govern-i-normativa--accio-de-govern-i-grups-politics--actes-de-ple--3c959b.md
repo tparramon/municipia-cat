@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43009"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4300940003/2012/568d0beb-10aa-4f6c-829a-f73840947a8f/9-%20Ple%20extraordinari%2019-12-2012.doc"
-data: "2012"
+data: "2012-12-19"
 pdf: "https://media.seu-e.cat/acteca/4300940003/2012/568d0beb-10aa-4f6c-829a-f73840947a8f/9-%20Ple%20extraordinari%2019-12-2012.doc"
 pagines: 1
 paraules: 3397

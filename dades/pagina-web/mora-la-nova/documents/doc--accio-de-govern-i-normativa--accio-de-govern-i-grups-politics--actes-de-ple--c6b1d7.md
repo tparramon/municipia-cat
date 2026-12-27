@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43094"
 titol: "Transcripci 9 16 10 2019"
 url: "https://www.moralanova.cat/wp-content/uploads/13-Transcripci___9_16-10-2019.pdf"
-data: "2019"
+data: "2019-10-16"
 pdf: "https://www.moralanova.cat/wp-content/uploads/13-Transcripci___9_16-10-2019.pdf"
 pagines: 2
 paraules: 377
