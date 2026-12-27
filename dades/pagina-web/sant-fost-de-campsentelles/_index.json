@@ -109,21 +109,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 62,
+  "total": 121,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 62,
-  "documents_text": 59,
+  "documents": 121,
+  "documents_text": 107,
   "sense_text": 0,
   "errors": 3,
-  "paraules": 1012279,
+  "paraules": 1177556,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2764
+  "pagines_pdf": 3223
  },
  "documents": [
   {
@@ -450,6 +450,7 @@
      ],
      "TX-ACTIVITATS": [
       "18",
+      "19",
       "22"
      ],
      "TX-OVP-MATERIALS": [
@@ -457,6 +458,9 @@
      ],
      "TX-PARADES": [
       "12"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "20"
      ],
      "TX-GRUA": [
       "13"
@@ -1479,8 +1483,1660 @@
    "avisos": "9 de 9 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--764b27.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--a1dc40",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08209",
+   "titol": "Pressupost detallat 2021",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/pressupostos/2021/pressupost_detallat_2021.pdf",
+   "data": "2021",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/pressupostos/2021/pressupost_detallat_2021.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/193-informacio-pressupostaria/pressupostos/pressupost-exercici-2021.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 44238,
+   "pagines": 116,
+   "extraccio": "text-natiu",
+   "sha256": "135f66eb24f2d3e434e44a1cb99ca25a150000b0f7eb3f6214dac8d01bf79446",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a1dc40.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--524900",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "Ordenança general de gestió, inspecció i recaptació dels ingressos 2025",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_1_26.pdf",
+   "data": "2025",
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_1_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-1-ordenanca-general-de-gestio-inspeccio-i-recaptacio-dels-ingressos-de-dret-public-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 19485,
+   "pagines": 42,
+   "extraccio": "text-natiu",
+   "sha256": "f9f891420cb2cfce7081e4cf663222f2372c0a820e6f623cd021f1c717fc3a58",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--524900.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "Ordenança general de gestió, inspecció i recaptació dels ingressos 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--96debe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 2 Impost sobre béns immobles",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_2_IBI_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_2_IBI_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-2-ordenanca-fiscal-reguladora-de-limpost-sobre-bens-immobles.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 10290,
+   "pagines": 31,
+   "extraccio": "text-natiu",
+   "sha256": "db4ff113a7bc8382dafc76fd2296f8df2cf51e752139e3205262f6d387c6d5c6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--96debe.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ]
+    },
+    "detall": "OF núm. 2 Impost sobre béns immobles"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17cece",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 03 Impost sobre activitats econòmiques 2026",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_3_IVTM_26.pdf",
+   "data": "2026",
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_3_IVTM_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-3-ordenanca-fiscal-reguladora-de-limpost-sobre-vehicles-de-traccio-mecanica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3628,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "4aa7ef0c49bf5d0d405ba3add2e73bddccf8c93187935fa1af84f70296903774",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17cece.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "OF núm. 03 Impost sobre activitats econòmiques 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--07edc8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 04 Impost sobre l'increment de valor dels terrenys de naturalesa urbana 2026",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_4_IVTNU_26.pdf",
+   "data": "2026",
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_4_IVTNU_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-4-ordenanca-fiscal-reguladora-de-limpost-sobre-lincrement-de-valor-dels-terrenys-de-naturalesa-urbana.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6930,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "04491ef551a11e8d14cadbff05b238f4d32ee967c1b61236171743f15ac408aa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--07edc8.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "OF núm. 04 Impost sobre l'increment de valor dels terrenys de naturalesa urbana 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3de9ba",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF 6 IAE 2026",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_6_IAE_26.pdf",
+   "data": "2026",
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_6_IAE_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-6-ordenanca-fiscal-reguladora-de-limpost-sobre-activitats-economiques.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3929,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "abe6b67fa6af79bff2a7843707a6801ef3d3751a35846c929db95bcf6188d842",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3de9ba.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "6"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "OF 6 IAE 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dee2e6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 05 Impost sobre construccions, instal·lacions i obres 2026",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_5_ICIO_26.pdf",
+   "data": "2026",
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_5_ICIO_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-5-ordenanca-fiscal-reguladora-de-limpost-sobre-construccions-installacions-i-obres.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5094,
+   "pagines": 14,
+   "extraccio": "mixt",
+   "sha256": "4e26771dceca0f7551e90ec4d3781dee09f57af5981c3466ccf7000b29303ebf",
+   "format": "pdf",
+   "avisos": "1 de 14 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dee2e6.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "OF núm. 05 Impost sobre construccions, instal·lacions i obres 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a1d1f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF 7 Taxa cementiri municipal i serveis funeraris",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_7_CEMENTIRI_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_7_CEMENTIRI_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-7-ordenanca-fiscal-reguladora-de-la-taxa-de-cementiri-municipal-i-serveis-funeraris.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1624,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f6b7594c9a7ac6c3c906bc4bc748cf5b43dc69ac336e6c7762d707b552339089",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a1d1f3.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "7"
+     ]
+    },
+    "detall": "OF 7 Taxa cementiri municipal i serveis funeraris"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5dcf3f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 9 taxa ocupacions subsol, sol i volada via pública",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_9_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_9_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-9-ordenanca-fiscal-reguladora-de-la-taxa-per-ocupacions-del-subsol-el-sol-i-la-volada-de-la-via-publica-i-altres-espais-de-domini-public.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1533,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "1ae8e69940aafdc60d5c759d3c24dabd62e51917f76044891013fa8f500188ab",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5dcf3f.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "9"
+     ]
+    },
+    "detall": "OF núm. 9 taxa ocupacions subsol, sol i volada via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c378aa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 8 Taxes prestació servei gestió residus municipals",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_8_RESIDUS_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_8_RESIDUS_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-8-ordenanca-fiscal-reguladora-de-les-taxes-per-la-prestacio-del-servei-de-gestio-de-residus-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5910,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "1c25a60061ffc1685fa0a5a9d479b0ec8b9ce30e947a4b385fd1489a74e677c9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c378aa.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "detall": "OF núm. 8 Taxes prestació servei gestió residus municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24337a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm.10 taxa ocupació terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntuals, bastides, grues i altres inst 26",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_10_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_10_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-10-ordenanca-fiscal-reguladora-de-la-taxa-per-locupacio-de-terrenys-dus-public-amb-mercaderies-materials-de-construccio-runes-tanques-puntals-estintols-bastides-grues-i-altres-installacions-analogues.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1750,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "b9a3d82877122cefdc45dceddf418b6b4448d043dc810aedcb17db00d8ffe356",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24337a.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "10"
+     ]
+    },
+    "detall": "OF núm.10 taxa ocupació terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntuals, bastides, grues i altres inst 26"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--153aa3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm.11 taxa per utització privativa i aprofitament especial del domini públic que deriva de les ocupacions del sòl, subsol i volada de la via pública",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_11_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_11_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-11-ordenanca-fiscal-reguladora-de-la-taxa-per-utilitzacio-privativa-i-aprofitament-especial-del-domini-public-que-deriva-de-les-ocupacions-del-sol-subsol-i-volada-de-la-via-publica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1761,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "d9068b31a7b0c44a7ccfac0d5c050a6860f43b660dea38c97ab466f88ac24562",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--153aa3.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "11"
+     ]
+    },
+    "detall": "OF núm.11 taxa per utització privativa i aprofitament especial del domini públic que deriva de les ocupacions del sòl, subsol i volada de la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11644d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm.12 taxa per la utilització privativa del domini públic per la Instal·lació de parades, barraques, casetes de venda",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_12_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_12_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-12-ordenanca-fiscal-reguladora-de-la-taxa-per-la-utilitzacio-privativa-del-domini-public-per-la-installacio-de-parades-barraques-casetes-de-venda-espectacles-o-atraccions-situades-en-terrenys-dus-public.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1826,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "5129520abbc45ae85a9243dad0d2647115f3b4c7e72c4ef658cf3093723f9a47",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11644d.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "12"
+     ]
+    },
+    "detall": "OF núm.12 taxa per la utilització privativa del domini públic per la Instal·lació de parades, barraques, casetes de venda"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--917a77",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 13 Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública 26",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_13_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_13_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-13-ordenanca-fiscal-reguladora-de-la-taxa-per-retirada-de-vehicles-abandonats-o-estacionats-defectuosament-o-abusivament-a-la-via-publica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 597,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "943f590be4676bbb60c6df3e68c39e9e4a226472028518b2414c93f82058a24e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--917a77.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "13"
+     ]
+    },
+    "detall": "OF núm. 13 Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública 26"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--979115",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 14 Taxa per al servei de transport urbà",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_14_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_14_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-14-ordenanca-fiscal-reguladora-de-la-taxa-per-al-servei-de-transport-urba.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 975,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "e33087ca151c7a1944d3a3cf22ae81c0b70180cda2438a86e1bcc4e0d6ee65ec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--979115.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPECTACLES": [
+      "14"
+     ]
+    },
+    "detall": "OF núm. 14 Taxa per al servei de transport urbà"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec3d97",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 15 Taxa per expedició de documents",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_15_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_15_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-15-ordenanca-fiscal-reguladora-de-la-taxa-per-expedicio-de-documents-administratius.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1908,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "a77ce899b0cd23affe41062bf1e70230a0e1b35835e47e8caeb49c71781e9883",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec3d97.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "15"
+     ]
+    },
+    "detall": "OF núm. 15 Taxa per expedició de documents"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9756cf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 17 Taxa per la llicència d'autotaxi",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_17_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_17_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-17-ordenanca-fiscal-reguladora-de-la-taxa-per-la-llicencia-dautotaxi.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 821,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "620d9c176562f9554f7ec6af98b0637de6bd1bce05392678a10bd1b096f6b834",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9756cf.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "17"
+     ]
+    },
+    "detall": "OF núm. 17 Taxa per la llicència d'autotaxi"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0912e7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 16 Taxa pel servei de clavegueram",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_16_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_16_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-16-ordenanca-fiscal-reguladora-de-la-taxa-pel-servei-de-clavegueram.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1650,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "cb6017613cad2222a137f0e132bff5952ccacd457e7cf150a7270fc7c0fa74eb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0912e7.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "16"
+     ]
+    },
+    "detall": "OF núm. 16 Taxa pel servei de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--93e50b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 19 Taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a prèvia llicència, comunicació prèvia o declar",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_19_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_19_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-19-taxa-per-la-prestacio-dels-serveis-dintervencio-administrativa-en-lactivitat-dels-ciutadans-i-les-empreses-a-traves-del-sotmetiment-a-previa-llicencia-comunicacio-previa-o-declaracio-responsable-i-pels-controls-posteriors.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2095,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "9a73d071148e8d997d2ff9fc6221e0bccb8d5bd3267a8f8d9ad04830bfed475a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--93e50b.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "19"
+     ]
+    },
+    "detall": "OF núm. 19 Taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a prèvia llicència, comunicació prèvia o declar"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b52180",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 18 Taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme 26",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_18_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_18_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-18-ordenanca-fiscal-reguladora-de-la-taxa-per-llicencies-o-la-comprovacio-activitats-comunicades-en-materia-durbanisme.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3507,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "b57cf56f6e062e00634b111deb2f706300c648c5693ed0ab60b3089478a52f34",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b52180.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "18"
+     ]
+    },
+    "detall": "OF núm. 18 Taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme 26"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47b22e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 20 Taxa per aprofitament especial del domini públic local, a favor d'empreses explotadores 26",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_20_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_20_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-20-ordenanca-fiscal-reguladora-de-la-taxa-per-aprofitament-especial-del-domini-public-local-a-favor-dempreses-explotadores-de-serveis-de-subministraments-dinteres-general.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2357,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "e20b24a480b58a103b69dc1d4d1d1a5bb7657fe5087e07e8f46ac2ce9fbb03b3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47b22e.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "20"
+     ]
+    },
+    "detall": "OF núm. 20 Taxa per aprofitament especial del domini públic local, a favor d'empreses explotadores 26"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--909496",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm 21 Taxa per la prestació del sevei d'ajuda a domicili i altres serveis assistencials i de promoció de la salut. 2026",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_21_26.pdf",
+   "data": "2026",
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_21_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-21-ordenanca-fiscal-reguladora-de-la-taxa-per-la-prestacio-del-servei-dajuda-a-domicili-i-altres-serveis-assistencials-i-de-promocio-de-la-salut.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2015,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "de23035533cad5848fb4d2ff23e55393885dd10b9a8d5a0f7d8b383ebad1b28b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--909496.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "21"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "OF núm 21 Taxa per la prestació del sevei d'ajuda a domicili i altres serveis assistencials i de promoció de la salut. 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3657ec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 23 Taxa per retirada d'animals domèstics de la via pública",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_23.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_23.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-23-ordenanca-fiscal-reguladora-de-la-taxa-per-retirada-danimals-domestics-de-a-via-publica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 772,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "94900c4c9c3fa23743293f1e580c998a7425d6a95866170d6f6290100c3242e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3657ec.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "23"
+     ]
+    },
+    "detall": "OF núm. 23 Taxa per retirada d'animals domèstics de la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--18fb78",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 22 taxa per l'ús i gaudi de les instal·lacions i activitats esportives del Centre Esportiu Municipal Can Lladó",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OK_TEXT_REFoS_OOFF22_TAXA_ACT._ESPORT_CEM_2026.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OK_TEXT_REFoS_OOFF22_TAXA_ACT._ESPORT_CEM_2026.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-22-ordenanca-fiscal-reguladora-de-la-taxa-per-lus-i-gaudi-de-les-installacions-i-activitats-esportives-del-centre-esportiu-municipal-can-llado.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3052,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "a7f1f41416c194ec17cbafae18c9d80e1189b7432320e3827e126d74105d9d1c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--18fb78.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "22"
+     ],
+     "TX-ESPORTS": [
+      "22"
+     ]
+    },
+    "detall": "OF núm. 22 taxa per l'ús i gaudi de les instal·lacions i activitats esportives del Centre Esportiu Municipal Can Lladó"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b212b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 24 Taxa per la utilització de les instal·lacions de L'Ateneu i activitats 26",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_24_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_24_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-24-ordenanca-fiscal-reguladora-de-la-taxa-per-la-utilitzacio-de-les-installacions-de-lateneu-i-activitats.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1504,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "7b3c97d840e81c38cd9b58df03ff6ff8eef2cfd8a37725f8acb3d8426f982ae3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b212b.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "24"
+     ]
+    },
+    "detall": "OF núm. 24 Taxa per la utilització de les instal·lacions de L'Ateneu i activitats 26"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a61944",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 25 Taxa per la celebració de matrimonis i unions civils",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_25_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_25_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-25-ordenanca-fiscal-reguladora-de-la-taxa-per-la-celebracio-de-matrimonis-i-unions-civils.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 770,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "49ee7d80103f921168e1121f792993a11d9de23425e47d38573ceacb1d7219eb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a61944.md",
+   "classificacio": {
+    "codis": [
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "25"
+     ]
+    },
+    "detall": "OF núm. 25 Taxa per la celebració de matrimonis i unions civils"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c6753",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 27 Taxa per extracció de sorra, àrids i altres materials per a la construcció (en terrenys de domini públic)",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_27_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_27_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-27-ordenanca-fiscal-reguladora-de-la-taxa-per-extraccio-de-sorra-arids-i-altres-materials-per-a-la-construccio-en-terrenys-de-domini-public.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 775,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "877e082604a23d80c18a07c56c0fc8b08dd94b1fcaf025b4a0690bd5f89d8fc6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c6753.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "27"
+     ]
+    },
+    "detall": "OF núm. 27 Taxa per extracció de sorra, àrids i altres materials per a la construcció (en terrenys de domini públic)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d0ea07",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 26 Taxa per la utilització d'instal·lacions municipals per serveis i activitats organitzats des de Promoció Econòmica",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_26_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_26_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-26-ordenanca-fiscal-reguladora-de-la-taxa-per-la-utilitzacio-dinstallacions-municipals-per-serveis-i-activitats-organitzats-des-de-promocio-economica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 955,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ce7237c5612c5c80bf37f68612c97fd3b5748c6cc5dd2995fad8f3a682ee3653",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d0ea07.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "26"
+     ]
+    },
+    "detall": "OF núm. 26 Taxa per la utilització d'instal·lacions municipals per serveis i activitats organitzats des de Promoció Econòmica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4016fb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 29 Preu públic pel servei d'accés a la Xarxa Pública inalàmbrica municipal de serveis de banda ampla de l'Ajuntament de Sant Fost de Campsentelles 26",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_29_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_29_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-29-ordenanca-fiscal-reguladora-del-preu-public-pel-servei-dacces-a-la-xarxa-publica-inalambrica-municipal-de-serveis-de-banda-ampla-de-lajuntament-de-sant-fost-de-campsentelles.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 706,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "abbc42a554415fe07f14e3308ca27d50f748cb8da47e3db13f76cc78fa79af24",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4016fb.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "29"
+     ]
+    },
+    "detall": "OF núm. 29 Preu públic pel servei d'accés a la Xarxa Pública inalàmbrica municipal de serveis de banda ampla de l'Ajuntament de Sant Fost de Campsentelles 26"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fbc2e6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 28 Preu públic per la prestació del servei 26",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_28_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_28_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-28-ordenanca-fiscal-reguladora-del-preu-public-per-la-prestacio-del-servei-descola-bressol.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1202,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b042e72eb8ed48456d39169fb381d9fe0c90dbff3af7fe89d60cee1997fd8ab2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fbc2e6.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "28"
+     ]
+    },
+    "detall": "OF núm. 28 Preu públic per la prestació del servei 26"
+   }
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3d14a2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08209",
+   "titol": "Oferta Pública d'Ocupació 2025",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/convocatories_personal/oferta_publica_2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/convocatories_personal/oferta_publica_2025.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3d14a2",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 324,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "05f0260c2182d5ecdc03c8116b1cb4c2ace98ceee3f496815be49a31b0d59a6c",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3d14a2)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--275519",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08209",
+   "titol": "Oferta Pública d'Ocupació 2024",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/convocatories_personal/Oferta_Publica_2024.pdf",
+   "data": "2024",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/convocatories_personal/Oferta_Publica_2024.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--275519",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 337,
+   "pagines": 2,
+   "extraccio": "mixt",
+   "sha256": "b2094b7744c34664a4def2eac99012e169d9bad6fb6bbd6c86e123827e2c61ec",
+   "format": "pdf",
+   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--275519)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--433113",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08209",
+   "titol": "Oferta pública ocupació estabilització 2022",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/Anunci_oferta_ocupacio_publica_2022.pdf",
+   "data": "2022",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/Anunci_oferta_ocupacio_publica_2022.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--433113",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 535,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "38d4ea15348cba4ea106cbd6589a83ce4e99b6485dd92c1ae22cd10093188007",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--433113)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eec440",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08209",
+   "titol": "Oferta Pública d'Ocupació 2021",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/convocatories_personal/Anunci__OFERTA_PuBLICA_OCUPACIo_2021.pdf",
+   "data": "2021",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/convocatories_personal/Anunci__OFERTA_PuBLICA_OCUPACIo_2021.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--eec440",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 336,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "fe0fba37eb1667060730df8d54c491ada9c368fa704004590dfd54234ab9bce0",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--eec440)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d01503",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08209",
+   "titol": "Oferta Pública d'Ocupació 2020",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/convocatories_personal/anunci_oferta_publica.pdf",
+   "data": "2020",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/convocatories_personal/anunci_oferta_publica.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d01503",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 317,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "26e48e04395715b4672a0b77c775a6dbfc2b00c42a4f3843c6f98dad35f33a13",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d01503)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bca898",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08209",
+   "titol": "Modificació de l'Oferta Pública 2020",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/convocatories_personal/modificaio_Oferta_Publica_2020.pdf",
+   "data": "2020",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/convocatories_personal/modificaio_Oferta_Publica_2020.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bca898",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 128,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6204f57d8f5c52fdc771db13bbddcdb2658f50bc091792ef2da7f79866e0db89",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bca898)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--557632",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08209",
+   "titol": "Pla estratègic de subvencions 2024-2026",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Subvencions_i_ajuts/2024_PLA_ESTRATeGIC_SUBVENCIONS_AJUNTAMENT_SANT_FOST_DE_CAMPSENTELLES_PERiODE_2024_A_2026.pdf",
+   "data": "2024",
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Subvencions_i_ajuts/2024_PLA_ESTRATeGIC_SUBVENCIONS_AJUNTAMENT_SANT_FOST_DE_CAMPSENTELLES_PERiODE_2024_A_2026.pdf",
+   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--557632",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2243,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "ccea82967d2de6b368ca9270c41f3e1777a42eabbe1548eca950dfb9fd3a42c1",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--557632)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c8c31f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08209",
+   "titol": "Pla estratègic de subvencions 2023-2025",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Subvencions_i_ajuts/2023_PLA_ESTRATeGIC_SUBVENCIONS_AJUNTAMENT_SANT_FOST_DE_CAMPSENTELLES_PERiODE_2023_A_2025.pdf",
+   "data": "2023",
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Subvencions_i_ajuts/2023_PLA_ESTRATeGIC_SUBVENCIONS_AJUNTAMENT_SANT_FOST_DE_CAMPSENTELLES_PERiODE_2023_A_2025.pdf",
+   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c8c31f",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2264,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "af45380301aa9fdb85b24add3117e72d9808fd330d9d64990ec8dadbc7320354",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c8c31f)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--3d8f93",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08209",
+   "titol": "Pla Estratègic de Subvencions 2022-2024",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/subvencions_ajuts/PLA_ESTRATeGIC_DE_SUBVENCIONS_2022_2024.PDF.pdf",
+   "data": "2022",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/subvencions_ajuts/PLA_ESTRATeGIC_DE_SUBVENCIONS_2022_2024.PDF.pdf",
+   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--3d8f93",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2148,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "87e6d8be8bcc282e9c70ebb227fb25dbe1893185f495c6d517d9f53a87a8619b",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--3d8f93)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--2f464f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08209",
+   "titol": "Pla estratègic de subvencions 2021-2023",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/subvencions_ajuts/subvencions_entitats_2021/2021_PLA_ESTRATeGIC_SUBVENCIONS_AJUNTAMENT_SANT_FOST_DE_CAMPSENTELLES_PERiODE_2021_A_2023.pdf",
+   "data": "2021",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/subvencions_ajuts/subvencions_entitats_2021/2021_PLA_ESTRATeGIC_SUBVENCIONS_AJUNTAMENT_SANT_FOST_DE_CAMPSENTELLES_PERiODE_2021_A_2023.pdf",
+   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--2f464f",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2167,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "ee14ffe69862225191b6b9aba4c2bdba71dc0cd229c7ffa5ba342b1ddb48f192",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--2f464f)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--89f4ad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08209",
+   "titol": "Decret d'Alcaldia 435/2023 - Integrants i competències de la JGL",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/legislatura_23-27/DA_435_JGL.pdf",
+   "data": "2023",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/legislatura_23-27/DA_435_JGL.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/la-junta-de-govern-local",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 585,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3cc015e9763dc5289ab30b9b64aa482e418a76e414704d7ef8dd48bf29c390ba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--89f4ad.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1d1a1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08209",
+   "titol": "OF núm. 30 Preu públic per la prestació del servei d'activitats d'estiu, campus i assimilats",
+   "url": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_30_26.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Ordenances/OOFF_2026/OF_30_26.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-num-30-ordenanca-fiscal-reguladora-del-preu-public-per-la-prestacio-del-servei-dactivitats-destiu-campus-i-assimilats.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1571,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "a17c0ff2654e888317df257149adc1441a1068fc2210c33c8df5eaa7d511ec90",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1d1a1.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "30"
+     ]
+    },
+    "detall": "OF núm. 30 Preu públic per la prestació del servei d'activitats d'estiu, campus i assimilats"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f4aa90",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08209",
+   "titol": "Certificat acord del ple de 04/07/23 Sessions de la JGL",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/legislatura_23-27/certificat_acord_ple_04072023_sessions_ple_JGL.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/legislatura_23-27/certificat_acord_ple_04072023_sessions_ple_JGL.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/la-junta-de-govern-local",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 251,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2eaf50872422396d7f0205ff9c275bf88faf739e320a4838929fcb4aecd33356",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f4aa90.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9a9fcd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08209",
+   "titol": "Certificat acord Ple del 04/07/23 per la delegació de competències de la JGL",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/legislatura_23-27/certificat_acord_ple_04072023_delegacio_competencies_JGL.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/legislatura_23-27/certificat_acord_ple_04072023_delegacio_competencies_JGL.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/la-junta-de-govern-local",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 674,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "99d947e706111b54c251896e24bff0fe793ddb4e9c5cadb2c2dc9dda214069b1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9a9fcd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8b0035",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08209",
+   "titol": "Certificat acord Ple 04/07/23 - Indemnitzacions per assistència a òrgans de govern",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/legislatura_23-27/certificat_acord_ple_04072023_indemnitzacions_assitencia_organs_govern.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/legislatura_23-27/certificat_acord_ple_04072023_indemnitzacions_assitencia_organs_govern.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/la-junta-de-govern-local",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 587,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "36ced2a1f229961af056d9341bbe060a0112192e9269d3c04de3eb56e94d2790",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8b0035.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--dba7b7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+   "ine": "08209",
+   "titol": "ANUNCI BOPB",
+   "url": "https://www.santfost.cat/media/repository/ajuntament/grups_municipals/ANUNCI_BOPB_JUSTIFICACIo_GRUPS_MUNICIPALS.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/ajuntament/grups_municipals/ANUNCI_BOPB_JUSTIFICACIo_GRUPS_MUNICIPALS.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/grups-municipals/justificacio-grups-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1366,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "457cd08230c9f6e75aa042127765b7073988dbd929f2c603b086ed3a2aab426c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--dba7b7.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--5ce37c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+   "ine": "08209",
+   "titol": "MODEL I. CERTIFICAT ANUAL",
+   "url": "https://www.santfost.cat/media/repository/ajuntament/grups_municipals/MODEL_I._CERTIFICAT_ANUAL_GRUP_MUNICIPAL.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/ajuntament/grups_municipals/MODEL_I._CERTIFICAT_ANUAL_GRUP_MUNICIPAL.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/grups-municipals/justificacio-grups-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 270,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c55b2a60041383d2ba569adb804a88c8f90f0b43e937aa97fa931ebc764d1e06",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--5ce37c.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--a011ad",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+   "ine": "08209",
+   "titol": "MODEL III. DECLARACIÓ FINAL LEGISLATURA",
+   "url": "https://www.santfost.cat/media/repository/ajuntament/grups_municipals/MODEL_III._DECLARACIo_FINAL_LEGISLATURA.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/ajuntament/grups_municipals/MODEL_III._DECLARACIo_FINAL_LEGISLATURA.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/grups-municipals/justificacio-grups-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 227,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "312453cd106eefdced212229249b7b118f00ddf7fe5dc7f20d19a44156852bf1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--a011ad.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--194143",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+   "ine": "08209",
+   "titol": "MODEL II. COMPTE JUSTIFICATIU FINAL LEGISLATURA",
+   "url": "https://www.santfost.cat/media/repository/ajuntament/grups_municipals/MODEL_II._COMPTE_JUSTIFICATIU_FINAL_LEGISLATURA.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/ajuntament/grups_municipals/MODEL_II._COMPTE_JUSTIFICATIU_FINAL_LEGISLATURA.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/grups-municipals/justificacio-grups-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 440,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1849be98bf724ee6c784bac58f43c5d01bb34dbe7dba481d1a4793753b9b5bae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--194143.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--5dd829",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+   "ine": "08209",
+   "titol": "Certificat acord Ple 06/05/2021. Dedicació càrrecs electes",
+   "url": "https://www.santfost.cat/media/repository/ajuntament/grups_municipals/CERTIFICAT_ACORD_DEDICACIo_CaRRECS_ELECTES.PDF",
+   "data": "2021-05-06",
+   "pdf": "https://www.santfost.cat/media/repository/ajuntament/grups_municipals/CERTIFICAT_ACORD_DEDICACIo_CaRRECS_ELECTES.PDF",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/grups-municipals/justificacio-grups-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 620,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6ac201cc2bd1fdfbe332386edff36aeb1e7a8c30c6a7d79f51ebc3460f7f4322",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--5dd829.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--26e21c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "08209",
+   "titol": "Certificat acord Ple 04/07/2023 Indemnitzacions i dietes regidors/es",
+   "url": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/certificat_acord_ple_04072023_indemnitzacions_assitencia_organs_govern.pdf",
+   "data": "2023-07-04",
+   "pdf": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/certificat_acord_ple_04072023_indemnitzacions_assitencia_organs_govern.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8b0035",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 587,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "36ced2a1f229961af056d9341bbe060a0112192e9269d3c04de3eb56e94d2790",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8b0035)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--5ef2d0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+   "ine": "08209",
+   "titol": "Certificat acord Ple 06/05/2021. Assignacions a grups polítics i indemnitzacions a òrgans de govern.",
+   "url": "https://www.santfost.cat/media/repository/ajuntament/grups_municipals/CERTIFICAT_ACORD_ASSIGNACIONS_GRUPS_POLiTICS_I_INDEMNITZACIONS_ORGANS_DE_GOVERN.PDF",
+   "data": "2021-05-06",
+   "pdf": "https://www.santfost.cat/media/repository/ajuntament/grups_municipals/CERTIFICAT_ACORD_ASSIGNACIONS_GRUPS_POLiTICS_I_INDEMNITZACIONS_ORGANS_DE_GOVERN.PDF",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/grups-municipals/justificacio-grups-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 522,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a81d5dc601c959a3f331b435f946b4b73cacc2f18244fb238ce38d7265d7d2bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--5ef2d0.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--069344",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "08209",
+   "titol": "Certificat Ple 04/07/2023 Dedicació càrrecs electes",
+   "url": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/certificat_acord_ple_04072023_dedicacio_carrecs_electes.pdf",
+   "data": "2023-07-04",
+   "pdf": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/certificat_acord_ple_04072023_dedicacio_carrecs_electes.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/consistori/blanca-torrallardona-mestres.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 591,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c64a52ca3f8f898217100865e698f748c86843d5a5407142f8e503ebbe08d4d2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--069344.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--6cfb22",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "08209",
+   "titol": "Declaracions de béns i activitats Alberto Bastida Marfil",
+   "url": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/ABM_registre_interessos.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/ABM_registre_interessos.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/consistori/albert-bastida-marfil.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2023,
+   "pagines": 12,
+   "extraccio": "ocr",
+   "sha256": "b3dc20551226e62f76ad11c2bb4f64f751e79313a13bf850678399045015d211",
+   "format": "pdf",
+   "avisos": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--6cfb22.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--1d87f5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "08209",
+   "titol": "Declaracions de béns i activitats Blanca Torrallardona Mestres",
+   "url": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/BTM_registre_interessos.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/BTM_registre_interessos.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/consistori/blanca-torrallardona-mestres.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2111,
+   "pagines": 12,
+   "extraccio": "ocr",
+   "sha256": "7fcd2555c76f6eb313551c70ac0ae7b5dcf079bf856be5b8b692a20c3ed462df",
+   "format": "pdf",
+   "avisos": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--1d87f5.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--a09c08",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "08209",
+   "titol": "Declaració de béns i activitats Iván López Oñate",
+   "url": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/ILO_registre_interessos.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/ILO_registre_interessos.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/consistori/ivan-lopez-onate.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2121,
+   "pagines": 12,
+   "extraccio": "ocr",
+   "sha256": "965751b885fbcfdcbb3a3ec396cdf65f41dca38ee424fc77ca2ba1d53d3bcdc6",
+   "format": "pdf",
+   "avisos": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--a09c08.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--5922f8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "08209",
+   "titol": "Declaracions de béns i activitats Juan Francisco Fernández Álvarez",
+   "url": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/JFFA_registre_interessos.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/JFFA_registre_interessos.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/consistori/juan-francisco-fernandez-alvarez.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2053,
+   "pagines": 12,
+   "extraccio": "ocr",
+   "sha256": "7e5c9d4e10ae5e6fb6d450d0430ad48670aa1ea45f4b05e8effc0c7d130dd2c0",
+   "format": "pdf",
+   "avisos": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--5922f8.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--39fbef",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "08209",
+   "titol": "Declaracions de béns i activitats Marc Rico Pellín",
+   "url": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/MRP_registre_interessos.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/MRP_registre_interessos.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/consistori/marc-rico-pellin.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2126,
+   "pagines": 12,
+   "extraccio": "ocr",
+   "sha256": "e0f7aacd9e3edd35cfb0f83a3d535da4003fe64b53d3b17c915a6e25b288e5ae",
+   "format": "pdf",
+   "avisos": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--39fbef.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--bebe55",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "08209",
+   "titol": "Declaracions de béns i activitats Margot Santos Jiménez",
+   "url": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/MSJ_registre_interessos.pdf",
+   "data": null,
+   "pdf": "https://www.santfost.cat/media/repository/ajuntament/regidors/legislatura_23-27/MSJ_registre_interessos.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/lajuntament/consistori/margarita-santos-jimenez.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2094,
+   "pagines": 12,
+   "extraccio": "ocr",
+   "sha256": "ccf7fff00a30f315f6c99746545d2bd8dac18ad9d1ceb81bf80642a980ad2e1d",
+   "format": "pdf",
+   "avisos": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--bebe55.md"
   }
  ],
- "pendents": 79,
+ "pendents": 7,
  "en_curs": true
 }
