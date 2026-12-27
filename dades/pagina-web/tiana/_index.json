@@ -1,0 +1,254 @@
+{
+ "municipi": {
+  "ine": "08282",
+  "nom": "Tiana",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://tiana.cat",
+  "slug_portal": "tiana"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://tiana.cat/ajuntament/gestio-economica/estabilitat-pressupostaria/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://tiana.cat/ajuntament/ordenances/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://tiana.cat/serveis/urbanisme/"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://tiana.cat/ajuntament/regidors-regidores/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://tiana.cat/esport/subvencions-a-entitats-esportives/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://tiana.cat/govern/junta-govern/"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://tiana.cat/ajuntament/pressupost-2025/"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://tiana.cat/ajuntament/pressupost-2026/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://tiana.cat/cultura/subvencions-a-entitats/"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://tiana.cat/pressupost2027/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://tiana.cat/ajuntament/participacio-ciutadana/caut/"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+    "url": "https://tiana.cat/ajuntament/grups/"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://tiana.cat/?page_id=17006"
+   }
+  ]
+ },
+ "revisat": "2026-12-27",
+ "motor": "6",
+ "resum": {
+  "total": 8,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 8,
+  "documents_text": 8,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 28849,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 87
+ },
+ "documents": [
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--e90c7c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08282",
+   "titol": "Informe Intervenció pressupost 2023",
+   "url": "https://tiana.cat/wp-content/uploads/2026/02/INF-INTERVENCIO-2024-0030-informe_liquidacio2023.pdf",
+   "data": "2023",
+   "pdf": "https://tiana.cat/wp-content/uploads/2026/02/INF-INTERVENCIO-2024-0030-informe_liquidacio2023.pdf",
+   "dins_de": "https://tiana.cat/ajuntament/gestio-economica/estabilitat-pressupostaria/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2279,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "caafa9d200c454020bd931e1440a9f807f9d9c5b728133454470de78f35d26df",
+   "format": "pdf",
+   "avisos": "1 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e90c7c.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--e8254d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08282",
+   "titol": "Informe Intervenció pressupost 2024",
+   "url": "https://tiana.cat/wp-content/uploads/2026/02/INF-INTERVENCIO-2025-0042-informe_liquidacio2024.pdf",
+   "data": "2024",
+   "pdf": "https://tiana.cat/wp-content/uploads/2026/02/INF-INTERVENCIO-2025-0042-informe_liquidacio2024.pdf",
+   "dins_de": "https://tiana.cat/ajuntament/gestio-economica/estabilitat-pressupostaria/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1831,
+   "pagines": 7,
+   "extraccio": "mixt",
+   "sha256": "707182f86e0a27179acf12a5397981f3346590a1e838eb9438a84c4c5efd54f2",
+   "format": "pdf",
+   "avisos": "1 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e8254d.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--b410da",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08282",
+   "titol": "Informe Intervenció pressupost 2022",
+   "url": "https://tiana.cat/wp-content/uploads/2024/03/informe-liquidacio2022-LO2-2012_signat.pdf",
+   "data": "2022",
+   "pdf": "https://tiana.cat/wp-content/uploads/2024/03/informe-liquidacio2022-LO2-2012_signat.pdf",
+   "dins_de": "https://tiana.cat/ajuntament/gestio-economica/estabilitat-pressupostaria/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2355,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "26ea41d3871c50303f9636eb263f374e4329ecda8665ae2f4ad3210e11eb0bfe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b410da.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--2bf6ab",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08282",
+   "titol": "Informe Intervenció pressupost 2021",
+   "url": "https://tiana.cat/wp-content/uploads/2024/03/informe-liquidacio2021-LO2-2012.pdf",
+   "data": "2021",
+   "pdf": "https://tiana.cat/wp-content/uploads/2024/03/informe-liquidacio2021-LO2-2012.pdf",
+   "dins_de": "https://tiana.cat/ajuntament/gestio-economica/estabilitat-pressupostaria/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2287,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "68e7658338a344d902aba147f60cde6c3fcffd4cf3d1efff8577f4a9234e067c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--2bf6ab.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--7aa16a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08282",
+   "titol": "Informe Intervenció pressupost 2020",
+   "url": "https://tiana.cat/wp-content/uploads/2024/03/informe-liquidacio2020-LO2-2012.pdf",
+   "data": "2020",
+   "pdf": "https://tiana.cat/wp-content/uploads/2024/03/informe-liquidacio2020-LO2-2012.pdf",
+   "dins_de": "https://tiana.cat/ajuntament/gestio-economica/estabilitat-pressupostaria/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2176,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "a2f4ddded521a39bdbfeec381908a99a8fb179fbd775543c1e4ef177265d99f8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7aa16a.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--219052",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08282",
+   "titol": "Informe Intervenció pressupost 2019",
+   "url": "https://tiana.cat/wp-content/uploads/2024/03/informe-liquidacio-2019-LO22012.pdf",
+   "data": "2019",
+   "pdf": "https://tiana.cat/wp-content/uploads/2024/03/informe-liquidacio-2019-LO22012.pdf",
+   "dins_de": "https://tiana.cat/ajuntament/gestio-economica/estabilitat-pressupostaria/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2396,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "f23d26e5e52bbc1ad2a956ab509890eedab3d90258ccb04f07ced668d2c50901",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--219052.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ee952e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08282",
+   "titol": "Normativa del sindic de greuges municipal",
+   "url": "https://tiana.cat/wp-content/uploads/2022/12/normativa_del_sindic_de_greuges_municipal.pdf",
+   "data": "2022",
+   "pdf": "https://tiana.cat/wp-content/uploads/2022/12/normativa_del_sindic_de_greuges_municipal.pdf",
+   "dins_de": "https://tiana.cat/ajuntament/ordenances/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2693,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "67ffd5d975a4265fbd5c831159d7d16b1d383aa3e12714a3be9ead835568092e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ee952e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--37a8e9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08282",
+   "titol": "Ordenanca de circulacio i seguretat viaria",
+   "url": "https://tiana.cat/wp-content/uploads/2022/12/ordenanca_de_circulacio_i_seguretat_viaria.pdf",
+   "data": "2022",
+   "pdf": "https://tiana.cat/wp-content/uploads/2022/12/ordenanca_de_circulacio_i_seguretat_viaria.pdf",
+   "dins_de": "https://tiana.cat/ajuntament/ordenances/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 12832,
+   "pagines": 32,
+   "extraccio": "text-natiu",
+   "sha256": "d69ac8f2bd10a0dc1ad37188cd6440a120da39602403e3fed506366d04862d7e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--37a8e9.md"
+  }
+ ],
+ "pendents": 191,
+ "en_curs": true
+}

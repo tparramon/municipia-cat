@@ -273,21 +273,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 276,
+  "total": 277,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 276,
-  "documents_text": 271,
+  "documents": 277,
+  "documents_text": 272,
   "sense_text": 1,
   "errors": 1,
-  "paraules": 1027328,
+  "paraules": 1029814,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2396
+  "pagines_pdf": 2408
  },
  "documents": [
   {
@@ -5884,8 +5884,29 @@
    "avisos": "Document gran (64 pàgines, plànols o imatges): 2 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d98746.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c363f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17181",
+   "titol": "20250224120355_2025_1586_PACT_LA_SANTA_2025_v6_5-5_s",
+   "url": "https://santacristina.cat/wp-content/uploads/20250224120355_2025_1586_PACT_LA_SANTA_2025_v6_5-5_s.pdf",
+   "data": "2025-04-25",
+   "pdf": "https://santacristina.cat/wp-content/uploads/20250224120355_2025_1586_PACT_LA_SANTA_2025_v6_5-5_s.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2486,
+   "pagines": 12,
+   "extraccio": "mixt",
+   "sha256": "7fd6e4cb425d4a022dcd60f9db92f3c82123e3355fbe81593f67d7b981162148",
+   "format": "pdf",
+   "avisos": "4 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c363f3.md"
   }
  ],
- "pendents": 328,
+ "pendents": 327,
  "en_curs": true
 }
