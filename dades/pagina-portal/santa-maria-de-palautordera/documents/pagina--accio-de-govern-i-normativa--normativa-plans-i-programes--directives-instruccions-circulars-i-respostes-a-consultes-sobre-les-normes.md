@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 268
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 [Protocol pel compliment de la Llei orgànica de protecció de dades de caràcter personal (LOPD) pel que fa a la recollida de dades personals en els formularis i contractes i d'aplicació en aquest ajuntament.](https://www.seu-e.cat/documents/1900196/2774203/02_+llegendes+informatives01_2014.pdf/dbbe31d8-4282-4730-ad3d-ebe4c50e00fb)
 

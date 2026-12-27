@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/calafell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 23,
-  "publicacions": 13,
-  "publicacions_text": 9,
-  "amb_text": 9
+  "pagines": 80,
+  "publicacions": 15,
+  "publicacions_text": 15,
+  "amb_text": 15
  },
  "exercicis": [
   2025,
@@ -38,25 +38,56 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 8 sobre taxes / Inclou derogacions (BOPT 0)",
    "data": "2024-11-06",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=10006&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=10006&v=i",
+   "fitxer": "documents/OF-2024-e4008b.md",
+   "pagines": 2,
+   "paraules": 634,
+   "sha256": "8a569ece062a4a77",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18360102",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "1.2"
+     ],
+     "TX-RESIDUS": [
+      "2.1"
+     ],
+     "TX-CEMENTIRI": [
+      "2.1"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1"
+     ],
+     "TX-ACTIVITATS": [
+      "2.1"
+     ],
+     "TX-GRUA": [
+      "2.1"
+     ],
+     "TX-ESTACIONAMENT": [
+      "2.2"
+     ]
+    },
     "exercici": 2025,
     "fase": "derogacio",
     "modificacio": true,
@@ -72,19 +103,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Tarifes aplicables a la zona esportiva municipal Vilarenc (BOPT 0)",
    "data": "2024-12-12",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241212&anyp=2024&num=11164&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241212&anyp=2024&num=11164&v=i",
+   "fitxer": "documents/OF-2024-9c6584.md",
+   "pagines": 6,
+   "paraules": 1837,
+   "sha256": "83f671c0f74867f0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 6,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18360102",
    "classificacio": {
     "codis": [
      "TX-ESPORTS"
@@ -107,27 +138,30 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics (BOPT 0)",
    "data": "2024-12-19",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241219&anyp=2024&num=11851&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241219&anyp=2024&num=11851&v=i",
+   "fitxer": "documents/OF-2024-205361.md",
+   "pagines": 14,
+   "paraules": 5010,
+   "sha256": "08e59a9794635e0c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 14,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18360102",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-DOCUMENTS",
+     "TX-SERVEIS-SOCIALS",
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
+    "confianca": 0.85,
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -143,25 +177,52 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 8 sobre taxes / Inclou derogacions (BOPT 0)",
    "data": "2024-12-24",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=12081&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=12081&v=i",
+   "fitxer": "documents/OF-2024-ff992d.md",
+   "pagines": 11,
+   "paraules": 4112,
+   "sha256": "4bd2044e87c959d5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 11,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18360102",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "1.2"
+     ],
+     "TX-RESIDUS": [
+      "2.1"
+     ],
+     "TX-CEMENTIRI": [
+      "2.1"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1"
+     ],
+     "TX-GRUA": [
+      "2.1"
+     ],
+     "TX-ESTACIONAMENT": [
+      "2.2"
+     ]
+    },
     "exercici": 2025,
     "fase": "derogacio",
     "modificacio": true,
@@ -521,25 +582,115 @@
    "fitxa": "https://cido.diba.cat/normativa_local/22422140",
    "classificacio": {
     "codis": [
-     "IVTM",
-     "TX-GUALS"
+     "IBI",
+     "IVTM"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
-     "IVTM": [
+     "IBI": [
       "1.1"
      ],
-     "TX-GUALS": [
-      "1.1"
+     "IVTM": [
+      "1.2"
      ]
     },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
     "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes (1.1, 1.2 i 2.2.3)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-341399",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 1 sobre taxes (1.1, 1.2 i 2.2.3) (BOPT 0)",
+   "data": "2026-12-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/368019",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/368019",
+   "fitxer": "documents/OF-2026-341399.md",
+   "pagines": 23,
+   "paraules": 14093,
+   "sha256": "e66dc30f07fb4b1f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22422140",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-GUALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ],
+     "IVTM": [
+      "1.2"
+     ],
+     "TX-GUALS": [
+      "2.2"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes (1.1, 1.2 i 2.2.3)",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-369835",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 1.4, impost sobre l'increment del valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT 0)",
+   "data": "2026-12-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367985",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367985",
+   "fitxer": "documents/OF-2026-369835.md",
+   "pagines": 1,
+   "paraules": 251,
+   "sha256": "0eb7c18ee42000f7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22422140",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "1.4"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1.4, impost sobre l'increment del valor dels terrenys de naturalesa urbana (IIVTNU)",
     "butlleti": {
      "nom": "BOPT",
      "num": 0

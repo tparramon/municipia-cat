@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 160
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Convenis urbanístics derivats del Pla d'ordenació urbanística municipal, aprovat definitivament per la Comissió Territorial d'Urbanisme de Barcelona en data 27 de gener de 2011:
 

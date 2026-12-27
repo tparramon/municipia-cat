@@ -16,25 +16,44 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 1,
-  "amb_text": 1,
+  "total": 2,
+  "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
+  "pagines": 7,
   "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
   {
-   "id": "CS-2026-75c6b4",
+   "id": "CS-2026-fcfe21",
    "titol": "Subvencions per a la conciliació familiar de les famílies amb infants de 4 mesos a 1 any no escolaritzats al municipi, exercici 2026",
    "data": "2026-10-02",
-   "url": "https://cido.diba.cat/subvencions/22099008",
+   "url": "http://bop.diba.cat/anunci/3996652",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3996652",
+   "fitxer": "documents/CS-2026-fcfe21.md",
+   "pagines": 6,
+   "paraules": 2040,
+   "sha256": "dc98fff6be3f94bd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/22099008"
+  },
+  {
+   "id": "CS-2026-530413",
+   "titol": "Subvencions per a la conciliació familiar de les famílies amb infants de 4 mesos a 1 any no escolaritzats al municipi, exercici 2026 — Aprovació inicial (BOPB 0)",
+   "data": "2026-08-10",
+   "url": "http://bop.diba.cat/anunci/3979478",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3979478",
-   "fitxer": "documents/CS-2026-75c6b4.md",
+   "fitxer": "documents/CS-2026-530413.md",
    "pagines": 1,
    "paraules": 172,
    "sha256": "54556432173154b0",
@@ -45,7 +64,7 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/22099008"
   }
  ]
 }
