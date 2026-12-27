@@ -2027,3 +2027,55 @@ salt de línia natural, només entre paraules.
   `node --test tests/seo.test.js tests/publica.test.js` i una passada de
   captures en escriptori i mòbil comprovant que no hi hagi desbordament
   horitzontal de pàgina.
+
+
+## 80. El detector de plens mira la convocatòria, no només el mínim de l'any
+
+El 2026-12-27 es revisa Balenyà perquè l'usuari troba a faltar plens. No és
+cap fallada de la ingesta: el portal de l'AOC (`agn-ag-actes-de-ple`) i la
+pàgina «Actes de Ple» acaben al ple del 25 de maig de 2026, i la web municipal
+(`balenya.cat/ajuntament/ple-municipal`) també; els dos PDFs de les actes del
+30 de març i del 25 de maig que enllacen ja donen 404. El que sí que publica
+l'ajuntament són les convocatòries: 27 de juliol, 28 de setembre, 26 d'octubre
+(extraordinari) i 30 de novembre de 2026, totes al portal. L'ajuntament convoca
+el ple i no penja l'acta.
+
+**Per què no s'havia detectat.** El senyal que hi havia era el mínim legal de
+l'article 46.2.a LBRL (`plens_any < plens_minim`), que a Balenyà dona 3 de 4.
+Però `scripts/estadistiques.mjs` publicava `llista: plensNoArriben.slice(0, 20)`
+i Balenyà quedava fora de les vint primeres (hi ha 490 municipis per sota del
+mínim); el web, a més, només en pintava deu. El que faltava de debò era un
+senyal que miri el que el portal diu de si mateix: si hi ha convocatòria de
+Ple posterior a l'última acta publicada, la sessió s'ha convocat i l'acta encara
+no ha arribat. Passa a 105 municipis de Catalunya, 48 amb acta publicada i
+convocatòria posterior (Balenyà, Roda de Ter, Malla, Tavertet, Vidrà, Puig-reig,
+Franqueses del Vallès...).
+
+Què canvia:
+
+- **`estat.json`** (frescor dels plens): `ultima_convocatoria`,
+  `ultima_acta`, `convocatoria_sense_acta` i la llista de les sis últimes
+  `convocatories_sense_acta`. La data de la convocatòria surt del camp `data`
+  i, si el portal només hi posa l'any (Balenyà hi posa «2026»), del títol
+  («Convocatòria Ple 27 de juliol 2026»): `dataDeTitol()` i
+  `dataDeConvocatoria()` a `scripts/lib/estat-municipi.mjs`.
+- **Una convocatòria no és una sessió.** L'índex de plens (`dades/plens/`) ja
+  aplega les convocatòries com a sessions (origen `taules`). Fins ara
+  comptaven per al mínim legal i per a «l'últim ple publicat», cosa que inflava
+  la xifra de Roda de Ter, Sant Vicenç de Torelló, Malla, Tavertet i Vidrà.
+  `teActa()` (`web/src/lib/estat.js`) separa les dues coses: una sessió compta
+  si té document d'acta (una sessió fusionada convocatòria+acta també compta).
+  El mínim legal de `estat.json` i la cronologia de `Plens.vue` només compten
+  sessions amb acta; les convocatòries continuen sortint a la llista de sessions.
+- **`estadistiques.json`**: la llista de `plens.llista` ja no es talla a 20, i
+  hi ha un bloc nou `plens.sense_acta` amb `llista_sense_acta` (els municipis
+  amb acta publicada primer, ordenats pels dies de forat; els que només tenen
+  convocatòries al final).
+- **`/dades`** té un bloc nou «Convocatòries de Ple sense acta publicada», amb
+  la barra en dies entre l'última acta i la convocatòria, i el peu diu que és un
+  senyal i no una acusació (l'acta s'aprova a la sessió següent). La fitxa del
+  municipi ho diu a la frase dels plens: «Després s'ha convocat el Ple del X i
+  l'acta encara no consta publicada al portal».
+- **Proves**: `tests/estat-municipi.test.js` cobreix `dataDeTitol`,
+  `dataDeConvocatoria`, el forat (amb Balenyà) i que una convocatòria no
+  compta com a sessió.

@@ -57,6 +57,7 @@ import {
   construeixFonts,
   construeixLectura,
   construeixNovetats,
+  dataDeConvocatoria,
   documentsDeIndex,
   keyDe,
 } from './lib/estat-municipi.mjs'
@@ -589,6 +590,10 @@ for (const [ine, dadesMunicipi] of municipis) {
     return !clau || guanyadors.get(clau) === `${tipusId}:${doc.id}`
   }
   const seccionsEstat = []
+  // Dates de les convocatòries del Ple del municipi: són el senyal de si
+  // l'acta ha arribat. Es recullen de totes les fonts perquè no tots els
+  // ajuntaments les pengen al mateix lloc.
+  const datesConvocatories = []
 
   // Un document el poden enllacar tres seccions: es llegeix des de les tres
   // i compta una vegada al municipi. Aixo es el que fa el set.
@@ -674,6 +679,20 @@ for (const [ine, dadesMunicipi] of municipis) {
         let nDocumentsRpuc = 0
         const datesSeccio = []
 
+        const esConvocatoriaPle = seccio.id.endsWith('/convocatories-de-sessions-del-ple')
+        const afegeixConvocatories = (docs) => {
+          for (const doc of docs ?? []) {
+            if (doc.classe === 'pagina' || doc.estat === 'duplicat') continue
+            const data = dataDeConvocatoria(doc, { avui: AVUI, max: revisatMuni ?? AVUI })
+            if (data) datesConvocatories.push(data)
+          }
+        }
+        if (esConvocatoriaPle) {
+          for (const t of entrades) {
+            for (const g of t.grups ?? []) afegeixConvocatories(g.documents)
+          }
+        }
+
         for (const tipus of entrades) {
           mode = tipus.taula ? 'taula' : 'documents'
           resumSeccio = { ...(resumSeccio ?? {}), ...tipus.resum }
@@ -727,6 +746,11 @@ for (const [ine, dadesMunicipi] of municipis) {
 
         // Les pagines del portal: documents penjats a ma i text propi.
         const pagina = pagines.get(seccio.id)
+        if (esConvocatoriaPle && pagina) {
+          afegeixConvocatories(pagina.documents)
+          afegeixConvocatories(pagina.web)
+          afegeixConvocatories(pagina.seu)
+        }
         let nPortal = 0
         if (pagina) {
           // El portal sovint enllaca a ma el mateix document que ja ens ha
@@ -1033,6 +1057,7 @@ for (const [ine, dadesMunicipi] of municipis) {
     fonts,
     seccions: seccionsEstat,
     plensIndex: plens.get(ine) ?? null,
+    convocatories: datesConvocatories,
     població: municipiDirectori.poblacio ?? null,
     revisat: revisatMuni ?? AVUI,
     avui: AVUI,
@@ -1105,6 +1130,11 @@ for (const [ine, dadesMunicipi] of municipis) {
           (p) => p.any === Number(AVUI.slice(0, 4))
         )?.sessions ?? 0,
       plens_minim: estat.ajuntament.frescor.plens.minim_legal_any,
+      // Si hi ha convocatòria de Ple posterior a l'última acta publicada: és
+      // el senyal que el portal convoca però no penja l'acta.
+      plens_acta: estat.ajuntament.frescor.plens.ultima_acta,
+      plens_convocatoria: estat.ajuntament.frescor.plens.ultima_convocatoria,
+      plens_sense_acta: estat.ajuntament.frescor.plens.convocatoria_sense_acta,
     },
     families,
   }

@@ -2,7 +2,7 @@
 import { computed, onMounted, ref } from 'vue'
 import { RouterLink } from 'vue-router'
 import { carregaEstadistiques } from '@/lib/estadistiques.js'
-import { formataDecimal, formataNombre } from '@/lib/dades.js'
+import { formataData, formataDecimal, formataNombre } from '@/lib/dades.js'
 import { FRANGES_POBLACIO, franjaPoblacio } from '@/lib/estat.js'
 import Xifres from '@/components/Xifres.vue'
 import Barres from '@/components/Barres.vue'
@@ -290,7 +290,7 @@ const plens = computed(() => estadistiques.value.plens ?? null)
 const anyActual = new Date().getFullYear()
 
 const barresPlens = computed(() =>
-  (plens.value?.llista ?? []).slice(0, 10).map((m) => ({
+  (plens.value?.llista ?? []).slice(0, 12).map((m) => ({
     nom: m.nom,
     valor: Math.max(0, m.plens_minim - m.plens_any),
     text: `${m.plens_any}/${m.plens_minim}`,
@@ -299,6 +299,33 @@ const barresPlens = computed(() =>
     }`,
     to: `/municipi/${m.ine}/plens`,
   }))
+)
+
+// ---- Convocatòries de Ple sense acta publicada ----
+//
+// El senyal que el mínim legal de l'any no dona: l'ajuntament ha convocat una
+// sessió posterior a l'última acta publicada. La barra fa els dies que fa que
+// el forat és obert (de l'última acta a la convocatòria).
+function diesEntre(a, b) {
+  const da = Date.parse(`${a}T00:00:00Z`)
+  const db = Date.parse(`${b}T00:00:00Z`)
+  if (Number.isNaN(da) || Number.isNaN(db)) return null
+  return Math.round((db - da) / 86400000)
+}
+
+const plensSenseActa = computed(() =>
+  (plens.value?.llista_sense_acta ?? []).slice(0, 12).map((m) => {
+    const dies = m.plens_acta ? diesEntre(m.plens_acta, m.plens_convocatoria) : null
+    return {
+      nom: m.nom,
+      valor: dies ?? 0,
+      text: dies === null ? 'cap acta' : `${formataNombre(dies)} dies`,
+      nota: `${m.comarca ?? '—'} · ${formataNombre(m.poblacio)} hab. · convocatòria del ${formataData(m.plens_convocatoria)}${
+        m.plens_acta ? ` · última acta: ${formataData(m.plens_acta)}` : ' · cap acta al corpus'
+      }`,
+      to: `/municipi/${m.ine}/plens`,
+    }
+  })
 )
 
 // ---- Quan es va tocar el portal ----
@@ -493,6 +520,38 @@ const activitat = computed(() =>
           trobat. De {{ formataNombre(plens?.total_amb_dades ?? 0) }} municipis
           amb alguna sessió al corpus, aquests són els que més lluny queden del
           mínim.
+        </p>
+      </section>
+
+      <section
+        v-if="plensSenseActa.length"
+        class="bloc-dades"
+        aria-labelledby="sense-acta-titol"
+      >
+        <div class="cap-seccio">
+          <h2 id="sense-acta-titol" class="subtitular">
+            Convocatòries de Ple sense acta publicada
+          </h2>
+          <p class="nota-dades">
+            Municipis que han convocat el Ple després de l’última acta que el
+            portal té publicada. L’acta s’aprova a la sessió següent, així que
+            una convocatòria posterior vol dir que hi ha hagut una sessió de la
+            qual encara no consta l’acta. {{ formataNombre(plens?.sense_acta ?? 0) }}
+            municipis. La barra són els dies entre l’última acta i la
+            convocatòria.
+          </p>
+        </div>
+        <Barres
+          :items="plensSenseActa"
+          etiqueta="Municipis amb convocatòria de Ple posterior a l'última acta"
+          llargues
+        />
+        <p class="peu-dades">
+          És un senyal, no una acusació: la convocatòria pot ser d’una sessió
+          recent i l’acta encara no haver-se aprovat, o el portal pot no
+          publicar les actes. Es mira abans que el mínim legal de l’any surti
+          incomplert, i també quan ja no es veu (una sessió de desembre sense
+          acta no es nota fins l’any següent).
         </p>
       </section>
 
