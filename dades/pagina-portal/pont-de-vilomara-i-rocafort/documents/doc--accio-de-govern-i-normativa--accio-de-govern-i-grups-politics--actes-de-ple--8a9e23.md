@@ -1,0 +1,210 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8a9e23"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08182"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/818250006/2019/de0a89bb-f860-4a25-9278-352a82dec220/Acta%202-19.pdf"
+data: "2019"
+pdf: "https://media.seu-e.cat/acteca/818250006/2019/de0a89bb-f860-4a25-9278-352a82dec220/Acta%202-19.pdf"
+pagines: 19
+paraules: 397
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58 
+
+Codi per a validació: **9Z068-Q2F9I-A9JKM Pàgina 1 de 19** 
+
+ESTAT 
+
+1.- Moncunill Serra, Joaquim, Secretari-Interventor, del Ajuntament d'El Pont de Vilomara i Rocafort .Signat 30/04/2019 11:34 
+
+2.- Rodríguez martín, Cecilio, Alcalde, del Ajuntament d'El Pont de Vilomara i Rocafort.Signat 30/04/2019 12:58
+
+<!-- pàgina 2 -->
+
+**DOCUMENT** 
+
+ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 3 -->
+
+**DOCUMENT** ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+**APROVAT** 30/04/2019 12:58 
+
+
+ALTRES DADES
+
+<!-- pàgina 4 -->
+
+**DOCUMENT** ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 5 -->
+
+**DOCUMENT** ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 6 -->
+
+**DOCUMENT** ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 7 -->
+
+**DOCUMENT** ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 8 -->
+
+**DOCUMENT** ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 9 -->
+
+**DOCUMENT** ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 10 -->
+
+**DOCUMENT** ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 11 -->
+
+**DOCUMENT** ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 12 -->
+
+**DOCUMENT** 
+
+ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 13 -->
+
+**DOCUMENT** ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 14 -->
+
+**DOCUMENT** ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 15 -->
+
+**DOCUMENT** ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 16 -->
+
+**DOCUMENT** 
+
+ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 17 -->
+
+**DOCUMENT** 
+
+ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 18 -->
+
+**DOCUMENT** ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 19 -->
+
+**DOCUMENT** 
+
+ACTA (TD10-010): **ACTA_SESSIO EXTRAORDINARIA 2/19_24042019** 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+

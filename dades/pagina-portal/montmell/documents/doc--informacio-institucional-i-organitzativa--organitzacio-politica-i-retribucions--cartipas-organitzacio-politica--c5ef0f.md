@@ -1,0 +1,42 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--c5ef0f"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+municipi: "43090"
+titol: "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Tresoreria (BOPT 167)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150720&anyp=2015&num=07214&v=i"
+data: "2015-07-20"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150720&anyp=2015&num=07214&v=i"
+fitxa: "https://cido.diba.cat/normativa_local/6113031"
+pagines: 1
+paraules: 109
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA** 
+
+Dilluns, 20 de juliol de 2015 - Número 167 
+
+# **Administració Local** 
+
+# **2015-07214** 
+
+# **Ajuntament del Montmell** 
+
+# EDICTE 
+
+El Ple de l’Ajuntament del Montmell de data 25 de juny de 2015 va acordar nomenar tresorera d’aquest ajuntament a la regidora Sra. Romina Puig Altimira. 
+
+La qual cosa es publica en el Butlletí Ofi cial de la Província d’acord amb allò que disposa l’art. 46 del RD 2568/1986, de 28 de novembre. 
+
+La secretària, Susanna Escribà Vivó. El Montmell, a 10 de juliol de 2015. 
+
+BOP de Tarragona DL: T.610-1977 
+
+https://www.dipta.cat/ebop/ 
+
+1
+

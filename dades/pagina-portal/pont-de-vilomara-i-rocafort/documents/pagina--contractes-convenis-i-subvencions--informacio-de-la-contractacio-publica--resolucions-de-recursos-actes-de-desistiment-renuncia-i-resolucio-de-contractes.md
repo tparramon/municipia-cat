@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 37
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 L'Ajuntament no ha dictat cap resolució de recurs especial, de qüestió de nul·litat, i no disposa de cap resolució judicial definitiva en matèria de contractació. No s'ha tramitat cap acte de desistiment, renúncia i resolució de contracte.

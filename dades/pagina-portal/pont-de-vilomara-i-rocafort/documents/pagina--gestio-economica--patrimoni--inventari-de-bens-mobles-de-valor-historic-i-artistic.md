@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 46
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 L'Ajuntament ha signat un conveni de col·laboració amb la Diputació de Barcelona per a la realització i manteniment del Mapa de Patrimoni Cultural del terme municipal del Pont de Vilomara i Rocafort. En el moment que el Mapa sigui aprovat es procedirà a la seva publicació.

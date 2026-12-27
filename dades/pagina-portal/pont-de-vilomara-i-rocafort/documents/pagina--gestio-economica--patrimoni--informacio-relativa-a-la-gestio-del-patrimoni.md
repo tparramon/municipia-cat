@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 37
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 L'Ajuntament aprova anualment la revisió i comprovació de l'Inventari de Béns i Drets, mitjançant l'assentament de les modificacions patrimonials produïdes durant l'exercici al programa de gestió patrimonial de la Diputació de Barcelona
 
