@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6523867"
+   "fitxa": "https://cido.diba.cat/normativa_local/6523867",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2023-450d3c",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6523867"
+   "fitxa": "https://cido.diba.cat/normativa_local/6523867",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2016-4d5c8b",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6523867"
+   "fitxa": "https://cido.diba.cat/normativa_local/6523867",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2016-eabf88",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6523867"
+   "fitxa": "https://cido.diba.cat/normativa_local/6523867",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2016-16dbc4",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6523867"
+   "fitxa": "https://cido.diba.cat/normativa_local/6523867",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-1998-edb78a",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/74075"
+   "fitxa": "https://cido.diba.cat/normativa_local/74075",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-1998-5103c7",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/74075"
+   "fitxa": "https://cido.diba.cat/normativa_local/74075",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-1997-e9cba5",
@@ -173,12 +180,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971206/BOPB_19971206_038_040.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971206/BOPB_19971206_038_040.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971206/BOPB_19971206_038_040.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971206/BOPB_19971206_038_040.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

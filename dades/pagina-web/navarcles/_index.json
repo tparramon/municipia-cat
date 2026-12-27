@@ -1,0 +1,1114 @@
+{
+ "municipi": {
+  "ine": "08140",
+  "nom": "Navarcles",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "https://www.navarcles.cat",
+  "slug_portal": "navarcles"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+    "url": "https://www.navarcles.cat/ajuntament/8-ajuntament/plans-campanyes-i-programes/inventari-patrimoni-cultural.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.navarcles.cat/ajuntament/informacio-oficial/normativa--ordenances-generals"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.navarcles.cat/ajuntament/informacio-oficial/subvencions-i-ajuts"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.navarcles.cat/ajuntament/poum/documentacio-avanc-poum/avanc-poum"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.navarcles.cat/ajuntament/poum/documentacio-avanc-poum/anunci-poum"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.navarcles.cat/ajuntament/poum/documentacio-avanc-poum/document-inicial-estrategic-die"
+   },
+   {
+    "seccio": "participacio/processos-participatius-en-tramit",
+    "url": "https://www.navarcles.cat/ajuntament/participacio/historic-de-consultes-publiques"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.navarcles.cat/ajuntament/poum/formulari-de-suggeriments"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.navarcles.cat/ajuntament/poum/programa-de-participacio-ciutadana"
+   }
+  ]
+ },
+ "revisat": "2026-12-27",
+ "motor": "6",
+ "resum": {
+  "total": 31,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 31,
+  "documents_text": 31,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 112057,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 248
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4fe61a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF 4.15 TAXA PELS SERVEIS DE DEIXALLERIA MUNICIPAL",
+   "url": "https://www.navarcles.cat/media/repository/2027_-_4.15_TAXA_PELS_SERVEIS_DE_DEIXALLERIA_MUNICIPAL.pdf",
+   "data": null,
+   "pdf": "https://www.navarcles.cat/media/repository/2027_-_4.15_TAXA_PELS_SERVEIS_DE_DEIXALLERIA_MUNICIPAL.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 810,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e869cd64068a0a6122da25f38e3307ae62f036bd859c1a685357910694e0f36d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4fe61a.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4.15"
+     ]
+    },
+    "detall": "OF 4.15 TAXA PELS SERVEIS DE DEIXALLERIA MUNICIPAL"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--41f855",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF - 0.0 Ordenança general de gestió inspecció i recaptació dels ingressos de dret públic municipal Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_0.0_Ordenanca_general_de_gestio_inspeccio_i_recaptacio_dels_ingressos_de_dret_public_municipal.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_0.0_Ordenanca_general_de_gestio_inspeccio_i_recaptacio_dels_ingressos_de_dret_public_municipal.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 18391,
+   "pagines": 29,
+   "extraccio": "text-natiu",
+   "sha256": "2d67cb074fc7d65ce6b89be20be9a90fdb292b674bfb8ddfbac0e5aa37af5927",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--41f855.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base"
+   }
+  },
+  {
+   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--e04420",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+   "ine": "08140",
+   "titol": "Inventari Patrimoni Cultural Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/plans_i_campanyes/Inventari_Patrimoni_Cultural.pdf",
+   "data": null,
+   "pdf": "https://www.navarcles.cat/media/repository/plans_i_campanyes/Inventari_Patrimoni_Cultural.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/8-ajuntament/plans-campanyes-i-programes/inventari-patrimoni-cultural.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11128,
+   "pagines": 42,
+   "extraccio": "mixt",
+   "sha256": "cd049ccfbf2e27c808c7ad6a34dca96e63718faf1443c847518555d4b8799b57",
+   "format": "pdf",
+   "avisos": "1 de 42 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--e04420.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72035d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF 1.2 REGULADORA DE L'IMPOST SOBRE ACTIVITATS ECONÒMIQUES (IAE)",
+   "url": "https://www.navarcles.cat/media/repository/2027_-_1.2_IMPOST_SOBRE_ACTIVITATS_ECONoMIQUES.pdf",
+   "data": null,
+   "pdf": "https://www.navarcles.cat/media/repository/2027_-_1.2_IMPOST_SOBRE_ACTIVITATS_ECONoMIQUES.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4367,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "8a204ad7931f45f01f2ecb0930a141be0bf05482c6d0f208494507f6cdefb892",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72035d.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "1.2"
+     ]
+    },
+    "detall": "OF 1.2 REGULADORA DE L'IMPOST SOBRE ACTIVITATS ECONÒMIQUES (IAE)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b68fc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF - 1.1 REGULADORA DE L'IMPOST SOBRE BENS IMMOBLES (IBI) Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_1.1_REGULADORA_DE_L_IMPOST_SOBRE_BENS_IMMOBLES.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_1.1_REGULADORA_DE_L_IMPOST_SOBRE_BENS_IMMOBLES.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9857,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "50b9e4e40dc6771fbfd734a056505cb30f1e493977804dcca4bcd5b7dd7d245e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b68fc.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a91cb1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF - 1.3 REGULADORA DE L'IMPOST VEHICLES TRACCIÓ MECÀNICA (IVTM) Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_1.3_IMPOST_VEHICLES_TRACCIo_MECaNICA.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_1.3_IMPOST_VEHICLES_TRACCIo_MECaNICA.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3531,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "20ea77ec30776621e6e643f9a1328cab3e36ddcaf069be27d4fde5b76ee908e3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a91cb1.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "1.3"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ba7a7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "Fitxer PDF OF - 1.4 REGULADORA DE L’IMPOST SOBRE L’INCREMENT DEL VALOR DELS TERRENYS DE NATURALESA URBANA (IIVTNU) Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_1.4_REGULADORA_DE_L%E2%80%99IMPOST_SOBRE_L%E2%80%99INCREMENT_DEL_VALOR_DELS_TERRENYS_DE_NATURALESA_URBANA.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_1.4_REGULADORA_DE_L%E2%80%99IMPOST_SOBRE_L%E2%80%99INCREMENT_DEL_VALOR_DELS_TERRENYS_DE_NATURALESA_URBANA.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6424,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "f4e523bc624afabf905aaa57da5e547edecc0e0bd95d1234800f231f6ff87fb7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ba7a7.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "1.4"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--97d96a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "Fitxer PDF OF - 1.5 REGULADORA DE L’IMPOST SOBRE CONSTRUCCIONS INSTAL.LACIONS I OBRES Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_1.5_REGULADORA_DE_L%E2%80%99IMPOST_SOBRE_CONSTRUCCIONS_INSTAL.LACIONS_I_OBRES.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_1.5_REGULADORA_DE_L%E2%80%99IMPOST_SOBRE_CONSTRUCCIONS_INSTAL.LACIONS_I_OBRES.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5834,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "f1916e13c57f334458eddc29a9140e15715bf8ce681860998e66ce1fa476cfa3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--97d96a.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "1.5"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ae593b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF - 2. ORDENANÇA FISCAL GENERAL REGULADORA DE CCEE Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_2._ORDENANcA_FISCAL_GENERAL_REGULADORA_DE_CCEE.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_2._ORDENANcA_FISCAL_GENERAL_REGULADORA_DE_CCEE.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3820,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "f2387a27cedc946b38a3ac328bde2562caf5b38e9eaeffd8e55ed1a33b428963",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ae593b.md",
+   "classificacio": {
+    "codis": [
+     "CE",
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "2"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8babb6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF 3.1 TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D'EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D'INTERÈS GENERAL",
+   "url": "https://www.navarcles.cat/media/repository/2027_-_3.1_TAXA_APROFITAMENT_DOMINI_PUBLIC_A_FAVOR_EMPRESES_EXPLOTADORES_DE_SERVEIS_I_SUBMINISTRAMENTS.pdf",
+   "data": null,
+   "pdf": "https://www.navarcles.cat/media/repository/2027_-_3.1_TAXA_APROFITAMENT_DOMINI_PUBLIC_A_FAVOR_EMPRESES_EXPLOTADORES_DE_SERVEIS_I_SUBMINISTRAMENTS.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2210,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "903db1752ca24201153c2c985c39d03c6770282802b3dc51a0bcedc9faa98d99",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8babb6.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "3.1"
+     ]
+    },
+    "detall": "OF 3.1 TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D'EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D'INTERÈS GENERAL"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--019d3a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "Fitxer PDF OF - 3.3 TAXA PER L’OCUPACIÓ DE TERRENYS D’ÚS PÚBLIC AMB TAULES I CADIRES AMB FINALITAT LUCRATIVA Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_3.3_TAXA_PER_L%E2%80%99OCUPACIo_DE_TERRENYS_D%E2%80%99uS_PuBLIC_AMB_TAULES_I_CADIRES_AMB_FINALITAT_LUCRATIVA.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_3.3_TAXA_PER_L%E2%80%99OCUPACIo_DE_TERRENYS_D%E2%80%99uS_PuBLIC_AMB_TAULES_I_CADIRES_AMB_FINALITAT_LUCRATIVA.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1521,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "73ffa901e73691578a742f57c25da16993109c6a199b64ad0244f74737bbe6e9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--019d3a.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eb4d59",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF - 3.2 TAXA ENTRADES VEHICLES A TRAVÉS DE VORERES I RESERVES DE VIA PUBLICA PER A APARCAMENT CARREGA I DESCARREGA MERCADERIES Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_3.2_TAXA_ENTRADES__VEHICLES_A_TRAVeS_DE_VORERES_I_RESERVES_DE_VIA_PUBLICA_PER_A_APARCAMENT_CARRE_I_DESCARR_MERC.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_3.2_TAXA_ENTRADES__VEHICLES_A_TRAVeS_DE_VORERES_I_RESERVES_DE_VIA_PUBLICA_PER_A_APARCAMENT_CARRE_I_DESCARR_MERC.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2579,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3ca8bef17644d54bc0b0df35868d466058bf8eceadfb8343d82362a294e00d10",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eb4d59.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "3.2"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7f3211",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF - 3.4 REGULADORA DE LA TAXA PER PARADES BARRAQUES CASETES DE VENDA ESPECTACLES O ATRACCIONS Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_3.4_REGULADORA_DE_LA_TAXA_PER_PARADES_BARRAQUES_CASETES_DE_VENDA_ESPECTACLES_O_ATRACCIONS.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_3.4_REGULADORA_DE_LA_TAXA_PER_PARADES_BARRAQUES_CASETES_DE_VENDA_ESPECTACLES_O_ATRACCIONS.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1673,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f2c0ae53d8a66a09bf19600074342a3bdaf083de2fb199fcbc2266a72c7451cc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7f3211.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "3.4"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0978d5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF 3.5 TAXA PER LA UTILITZACIÓ PRIVATIVA DE LA XARXA DE REGADIU",
+   "url": "https://www.navarcles.cat/media/repository/2027_-_3.5_TAXA_PER_LA_UTILITZACIo_PRIVATIVA_DE_LA_XARXA_DE_REGADIU.pdf",
+   "data": null,
+   "pdf": "https://www.navarcles.cat/media/repository/2027_-_3.5_TAXA_PER_LA_UTILITZACIo_PRIVATIVA_DE_LA_XARXA_DE_REGADIU.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1726,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "8ba46c1aff57798825bda4b1b439eccb787c8d1cb267567640026ccb2c669ffd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0978d5.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "3.5"
+     ]
+    },
+    "detall": "OF 3.5 TAXA PER LA UTILITZACIÓ PRIVATIVA DE LA XARXA DE REGADIU"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e92bda",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "Fitxer PDF OF - 3.7 REGULADORA DE LA TAXA PER L’OCUPACIÓ DE TERRENYS D’US PÚBLIC AMB MERCADERIES MATERIALS DE CONSTRUCCIÓ Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_3.7_REGULADORA_DE_LA_TAXA_PER_L%E2%80%99OCUPACIo_DE_TERRENYS_D%E2%80%99US_PuBLIC_AMB_MERCADERIES_MATERIALS_DE_CONSTRUCCIo.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_3.7_REGULADORA_DE_LA_TAXA_PER_L%E2%80%99OCUPACIo_DE_TERRENYS_D%E2%80%99US_PuBLIC_AMB_MERCADERIES_MATERIALS_DE_CONSTRUCCIo.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1542,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "dea36c5634b7c2d5e2bb08ff1b1cbf88fdcd43aa802abd040aeaaf9d1975b5e0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e92bda.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "3.7"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--deab30",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF 3.6 REGULADORA DE LA TAXA PER LA UTILITZACIÓ PRIVATIVA DE BÉNS DE DOMINI PÚBLIC",
+   "url": "https://www.navarcles.cat/media/repository/2027_-_3.6_TAXA_PER_LA_UTLITZACIo_PRIVATIVA_DE_BENS_DE_DOMINI_PuBLIC.pdf",
+   "data": null,
+   "pdf": "https://www.navarcles.cat/media/repository/2027_-_3.6_TAXA_PER_LA_UTLITZACIo_PRIVATIVA_DE_BENS_DE_DOMINI_PuBLIC.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1896,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "dc4738bd9369ebd74581d6695090f13a52efc22488e1ce0ece7c06f4986e090c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--deab30.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "3.6"
+     ]
+    },
+    "detall": "OF 3.6 REGULADORA DE LA TAXA PER LA UTILITZACIÓ PRIVATIVA DE BÉNS DE DOMINI PÚBLIC"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bfb756",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF - 4.2 TAXA PER LA LLICÈNCIA D'AUTOTAXI I ALTRES VEHICLES DE LLOGUER Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.2_TAXA_PER_LA_LLICeNCIA_D_AUTOTAXI_I_ALTRES_VEHICLES_DE_LLOGUER.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.2_TAXA_PER_LA_LLICeNCIA_D_AUTOTAXI_I_ALTRES_VEHICLES_DE_LLOGUER.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 813,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "047938b90469d3d84b34dca5044dafba4b8f4faa4e8429aa4bd56ca68e81251c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bfb756.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "4.2"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--986446",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF - 4.1 TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.1_TAXA_PER_EXPEDICIo_DE_DOCUMENTS_ADMINISTRATIUS.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.1_TAXA_PER_EXPEDICIo_DE_DOCUMENTS_ADMINISTRATIUS.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1359,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "bbb62f204d95a7ebaca94072b7504200c21bc37e76b22371786b4ff97ee55121",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--986446.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "4.1"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8da714",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "Fitxer PDF OF - 4.3 REGULADORA DE LA TAXA PER LA PRESTACIÓ DELS SERV D’INTERVENCIÓ ADMINISTRATIVA EN ACTIVITAT DELS CIUTADANS Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.3_REGULADORA_DE_LA_TAXA_PER_LA_PRESTACIo_DELS_SERV_D%E2%80%99INTERVENCIo_ADMINISTRATIVA_EN_ACTIVITAT_DELS_CIUTADANS.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.3_REGULADORA_DE_LA_TAXA_PER_LA_PRESTACIo_DELS_SERV_D%E2%80%99INTERVENCIo_ADMINISTRATIVA_EN_ACTIVITAT_DELS_CIUTADANS.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1793,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0dcd4ae7f0f9f313a13e34195712ea25adaa9416a567be49f1fc94b2a7e76d24",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8da714.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "4.3"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ceb7e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF 4.4 REGULADORA TAXA PER PRESTACIÓ SERVEIS CEMENTIRIS LOCALS, CONDUCCIÓ CADÀVERS I ALTRES SERVEIS FÚNEBRES",
+   "url": "https://www.navarcles.cat/media/repository/2027_-_4.4__REGULADORA_TAXA_PER_PRESTACIo_SERVEIS__CEMENTIRIS_LOCALS__CONDUCCIo_CADaVERS_I_ALTRES_SERVEIS_FuNEBRES.pdf",
+   "data": null,
+   "pdf": "https://www.navarcles.cat/media/repository/2027_-_4.4__REGULADORA_TAXA_PER_PRESTACIo_SERVEIS__CEMENTIRIS_LOCALS__CONDUCCIo_CADaVERS_I_ALTRES_SERVEIS_FuNEBRES.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1681,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "114b8af30fa7fffd24a5a6fe2c2eb518e98f3b02210fc8bc45995eee7094638a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ceb7e.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "4.4"
+     ]
+    },
+    "detall": "OF 4.4 REGULADORA TAXA PER PRESTACIÓ SERVEIS CEMENTIRIS LOCALS, CONDUCCIÓ CADÀVERS I ALTRES SERVEIS FÚNEBRES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f08570",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF - 4.6 TAXA PER LLICÈNCIES URBANÍSTIQUES Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.6_TAXA_PER_LLICeNCIES_URBANiSTIQUES.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.6_TAXA_PER_LLICeNCIES_URBANiSTIQUES.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2060,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "13474ef28d364e217792767832bab79a5fec022f5147b69f9b60459b7f63f127",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f08570.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "4.6"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57c244",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF - 4.7 TAXA PER RETIRADA DE VEHICLES ABANDONATS O ESTACIONATS DEFECTUOSAMENT O ABUSIVAMENT A LA VIA PÚBLICA Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.7_TAXA_PER_RETIRADA_DE_VEHICLES_ABANDONATS_O_ESTACIONATS_DEFECTUOSAMENT_O_ABUSIVAMENT_A_LA_VIA_PuBLICA.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.7_TAXA_PER_RETIRADA_DE_VEHICLES_ABANDONATS_O_ESTACIONATS_DEFECTUOSAMENT_O_ABUSIVAMENT_A_LA_VIA_PuBLICA.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 847,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "50f622bcb7662ce3125baa2a2aed12466695f127549c65356bfd4ce370776d24",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57c244.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "4.7"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fbd2f5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF - 4.5 TAXES PER RECOLLIDA TRACTAMENT I ELIMINACIÓ D'ESCOMBRARIES I ALTRES RESIDUS URBANS Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.5_TAXES_PER_RECOLLIDA_TRACTAMENT_I_ELIMINACIo_D_ESCOMBRARIES_I_ALTRES_RESIDUS_URBANS_definitiva.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.5_TAXES_PER_RECOLLIDA_TRACTAMENT_I_ELIMINACIo_D_ESCOMBRARIES_I_ALTRES_RESIDUS_URBANS_definitiva.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3812,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "d3b515424ac8dec65f9b87e8e55b60a68bf00b59aaa226c2b7ee9e0469ba4d0a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fbd2f5.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "4.5"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--94f087",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF - 4.11 TAXA PER LA UTILITZACIÓ DE COLUMNES CARTELLS I ALTRES Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.11_TAXA_PER_LA_UTILITZACIo_DE_COLUMNES_CARTELLS_I_ALTRES.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.11_TAXA_PER_LA_UTILITZACIo_DE_COLUMNES_CARTELLS_I_ALTRES.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1406,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "58b73c13632be439960cfcc8284e1030585dec2cbc5448e02340ee031179e85c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--94f087.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "4.11"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d19212",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "Fitxer PDF OF - 4.8 REGULADORA DE LA TAXA PER LA PRESTACIÓ DELS SERVEIS D’ENSENYAMENTS ESPECIALS EN ESTABLIMENTS MUNICIPALS Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.8_REGULADORA_DE_LA_TAXA_PER_LA_PRESTACIo_DELS_SERVEIS_D%E2%80%99ENSENYAMENTS_ESPECIALS_EN_ESTABLIMENTS_MUNICIPALS.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_4.8_REGULADORA_DE_LA_TAXA_PER_LA_PRESTACIo_DELS_SERVEIS_D%E2%80%99ENSENYAMENTS_ESPECIALS_EN_ESTABLIMENTS_MUNICIPALS.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1768,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "9429c409450951e2364bf7e7f608be12beea059a11e7e6139ff5b9f9cc9483eb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d19212.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "4.8"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8acdf0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "Fitxer PDF OF 4.12 TAXA PER LA UTILITZACIÓ D'INSTAL.LACIONS ESPORTIVES",
+   "url": "https://www.navarcles.cat/media/repository/2027_-_4.12_TAXA_PER_LA_UTILITZACIo_D%E2%80%99INSTAL%E2%80%A2LACIONS_ESPORTIVES.pdf",
+   "data": null,
+   "pdf": "https://www.navarcles.cat/media/repository/2027_-_4.12_TAXA_PER_LA_UTILITZACIo_D%E2%80%99INSTAL%E2%80%A2LACIONS_ESPORTIVES.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 985,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "70ad28ce937c036971197300f36f51652588460de37f4dbe9b2b39d4c6ab9e54",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8acdf0.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "4.12"
+     ]
+    },
+    "detall": "Fitxer PDF OF 4.12 TAXA PER LA UTILITZACIÓ D'INSTAL.LACIONS ESPORTIVES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--526ac7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF 4.13 REGULADORA DE LA TAXA PER LA PRESTACIÓ DE SERVEIS DE LLOGUER DE CADIRES, ENTARIMAT I ANÀLEGS",
+   "url": "https://www.navarcles.cat/media/repository/2027_-_4.13_REGULADORA_DE_LA_TAXA_PER_LA_PRESTACIo_DE_SERVEIS_DE_LLOGUER_DE_CADIRES__ENTARIMAT_I_ANaLEGS.pdf",
+   "data": null,
+   "pdf": "https://www.navarcles.cat/media/repository/2027_-_4.13_REGULADORA_DE_LA_TAXA_PER_LA_PRESTACIo_DE_SERVEIS_DE_LLOGUER_DE_CADIRES__ENTARIMAT_I_ANaLEGS.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 956,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "e3cd928fb2a2ce56219620c8b3772da6bac7886cdd2a262af423b6925050418b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--526ac7.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "4.13"
+     ]
+    },
+    "detall": "OF 4.13 REGULADORA DE LA TAXA PER LA PRESTACIÓ DE SERVEIS DE LLOGUER DE CADIRES, ENTARIMAT I ANÀLEGS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d6f25e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "Fitxer PDF OF 4.17 TAXA PER LA PRESTACIÓ DEL SERVEI D'ESCOLA BRESSOL",
+   "url": "https://www.navarcles.cat/media/repository/2027_-_4.17_TAXA_PER_LA_PRESTACIo_DEL_SERVEI_D%E2%80%99ESCOLA_BRESSOL.pdf",
+   "data": null,
+   "pdf": "https://www.navarcles.cat/media/repository/2027_-_4.17_TAXA_PER_LA_PRESTACIo_DEL_SERVEI_D%E2%80%99ESCOLA_BRESSOL.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1182,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6d7230a6f961a5129a4ba04a932de5f3e125992678d104d8169fa97ee7eb9720",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d6f25e.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "4.17"
+     ]
+    },
+    "detall": "Fitxer PDF OF 4.17 TAXA PER LA PRESTACIÓ DEL SERVEI D'ESCOLA BRESSOL"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--81fd7d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF - 5.1. Preu públic per la prestació del servei d'atencio domiciliaria Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_5.1._Preu_public_per_la_prestacio_del_servei_d_atencio_domiciliaria.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_5.1._Preu_public_per_la_prestacio_del_servei_d_atencio_domiciliaria.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2048,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "7127050b547de5d874b469ee68bc7bc1eb001263fdacdd2710b93a95afe8b1a4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--81fd7d.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--847009",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF - 5.0 REGULADORA DELS PREUS PÚBLICS Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_5.0__REGULADORA_DELS_PREUS_PuBLICS.pdf",
+   "data": "2027",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2027/2027_-_5.0__REGULADORA_DELS_PREUS_PuBLICS.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4054,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "31e9fe60bbbe3bfd5e8b3af3cdef9a402cb4c24c715e52ad69bc051ada420581",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--847009.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad2e38",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08140",
+   "titol": "OF 1.1 Reguladora de l'impost sobre bens immobles (IBI) Ajuntament de Navarcles",
+   "url": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2026/2026_-_1.1_REGULADORA_DE_L_IMPOST_SOBRE_BENS_IMMOBLES_sense_increment.pdf",
+   "data": "2026",
+   "pdf": "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/2026/2026_-_1.1_REGULADORA_DE_L_IMPOST_SOBRE_BENS_IMMOBLES_sense_increment.pdf",
+   "dins_de": "https://www.navarcles.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9984,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "8f1dbe2871a9db144287431a3c37118f88adcd01a6076ec847cc63e559d79637",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad2e38.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ]
+    },
+    "detall": "OF 1.1 Reguladora de l'impost sobre bens immobles (IBI) Ajuntament de Navarcles"
+   }
+  }
+ ],
+ "pendents": 231,
+ "en_curs": true
+}
