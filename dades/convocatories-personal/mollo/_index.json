@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-28",
  "resum": {
-  "total": 101,
-  "amb_text": 93,
+  "total": 103,
+  "amb_text": 95,
   "sense_document": 6,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 2,
-  "pagines": 464,
+  "pagines": 474,
   "ocr": 1,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-c30858",
@@ -2046,6 +2046,46 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6384329",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2016-67045f",
+   "titol": "1 plaça de Peó de manteniment",
+   "data": "2016-03-22",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/56/20165602133.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/56/20165602133.pdf",
+   "fitxer": "documents/CP-2016-67045f.md",
+   "pagines": 6,
+   "paraules": 2006,
+   "sha256": "dc24b573518f0926",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6336063",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2015-94c629",
+   "titol": "1 plaça de Responsable de la piscina municipal per a l'estiu 2015",
+   "data": "2015-04-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/71/20157103895.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/71/20157103895.pdf",
+   "fitxer": "documents/CP-2015-94c629.md",
+   "pagines": 4,
+   "paraules": 1791,
+   "sha256": "3e109eea5fb21871",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6043555",
    "revisat_obsolet": null
   }
  ]

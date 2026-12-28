@@ -14,15 +14,15 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/espolla/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 2,
-  "amb_text": 1,
+  "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 1,
+  "errors": 0,
+  "pagines": 6,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,26 +45,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/6933285"
+   "fitxa": "https://cido.diba.cat/subvencions/6933285",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2017-3d31f8",
    "titol": "Ajuts econòmics, de caràcter individual, per a la pintura de façanes, durant l'any 2017 — Aprovació inicial. Convocatòria (BOPG 62)",
    "data": "2017-03-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/62/20176202362.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/62/20176202362.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/62/20176202362.pdf: ssl4.ddgi.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/62/20176202362.pdf",
+   "fitxer": "documents/CS-2017-3d31f8.md",
+   "pagines": 5,
+   "paraules": 1597,
+   "sha256": "c8b1233d85aedafe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/6933285",
+   "revisat_obsolet": null
   }
  ]
 }
