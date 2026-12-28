@@ -960,8 +960,7 @@ function enllacPortal() {
         <div class="cap-seccio">
           <h2 id="ia-titol" class="subtitular">Per a la IA i els cercadors</h2>
           <p class="nota-dades">
-            Tot el text d’aquest municipi també és en text pla, sense
-            autenticació:
+            Tot el text d’aquest municipi també és en text pla:
             <a class="mono" :href="`/text/${ine}/index.json`">/text/{{ ine }}/index.json</a>
             (catàleg amb la font oficial de cada document) i
             <a class="mono" href="/llms.txt">/llms.txt</a> (mapa del corpus).

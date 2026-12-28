@@ -340,7 +340,7 @@ for (const entrada of [...municipis.values()].sort((a, b) => a.ine.localeCompare
       (entrada.comarca
         ? ` (${entrada.comarca}${entrada.provincia ? `, ${entrada.provincia}` : ''})`
         : '') +
-      ', en català i sense autenticació.',
+      ', en català.',
     '',
     `- Municipi: ${entrada.nom} · INE ${entrada.ine}`,
     ...(entrada.comarca
@@ -638,7 +638,7 @@ const RASTREJADORS_ENTRENAMENT = [
   'Diffbot',
 ]
 const robots = [
-  '# MunicipIA: text public, sense autenticació. Els cercadors i els assistents',
+  '# MunicipIA: text públic per a persones, cercadors i assistents. Els cercadors i els assistents',
   '# que citen la font hi són benvinguts; els que només entrenen models, no.',
   'User-agent: *',
   'Allow: /',
