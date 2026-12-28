@@ -1,0 +1,160 @@
+name: Cerca global i desplegament
+
+# L'índex de cerca de tot el corpus (`web/public/text/tothom/`) i el
+# desplegament complet. Va cada 6 hores, mitja hora després de
+# `cerca-municipis.yml` perquè els índexs per municipi ja estiguin fets.
+#
+# Per què separat de `cerca-municipis.yml`: la cerca global és la que costa
+# memòria i CPU (fusiona tot el corpus en porcions) i només té sentit publicar
+# quan ha acabat; la per municipi és incremental i barata, i no ha de bloquejar
+# el desplegament. També és el workflow que deixa la cau `cerca-complet-` amb
+# els dos índexs, que `desplega.yml` reaprofita a cada push de `dades`.
+#
+# El que fa, en ordre:
+#   1. `deriva:rapid` (`indexa`, `publica`, `estadistiques`)
+#   2. restaura els índexs per municipi de `cerca-municipis-` (o els refà si no
+#      n'hi ha cap)
+#   3. `cerca:global`
+#   4. desa els dos índexs a `cerca-complet-`, build i desplega a Pages
+#
+# Es pot llançar a mà (Actions → Cerca global i desplegament → Run workflow).
+
+on:
+  schedule:
+    # 00:45, 06:45, 12:45 i 18:45 UTC. Mitja hora després de la cerca per
+    # municipi, que comença al minut 15.
+    - cron: '45 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  # Per desar i esborrar les cau dels índexs.
+  actions: write
+
+concurrency:
+  # El mateix grup que `desplega.yml`: tots dos publiquen a Cloudflare Pages i
+  # si correguessin alhora el que acabi més tard publicaria un estat més vell.
+  group: desplega-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  cerca-global:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # Els derivats barats. `publica` esborra `web/public/text`, per això les
+      # cau es restauren just després.
+      - name: Regenera els derivats ràpids
+        env:
+          NODE_OPTIONS: --max-old-space-size=8192
+        run: npm run deriva:rapid
+
+      - name: Restaura els índexs per municipi
+        id: cau-municipis
+        uses: actions/cache/restore@v4
+        with:
+          path: cau/cerca-municipis.tar
+          key: cerca-municipis-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            cerca-municipis-
+
+      - name: Descomprimeix els índexs per municipi
+        if: steps.cau-municipis.outputs.cache-matched-key != ''
+        run: |
+          mkdir -p web/public/text
+          tar -xf cau/cerca-municipis.tar -C web/public/text
+          echo "Índexs per municipi restaurats: $(find web/public/text -name cerca.json | wc -l)."
+
+      - name: Sense cau, refà els índexs per municipi
+        if: steps.cau-municipis.outputs.cache-matched-key == ''
+        env:
+          NODE_OPTIONS: --max-old-space-size=8192
+        run: |
+          echo "::warning::No hi ha cap cau de la cerca per municipi. Es refà (incremental si ja hi és alguna cosa)."
+          npm run cerca
+
+      - name: Índex de cerca global
+        env:
+          NODE_OPTIONS: --max-old-space-size=6144
+        run: npm run cerca:global
+
+      - name: Empaqueta els índexs per desar-los
+        run: |
+          mkdir -p cau
+          cd web/public/text
+          find . -name cerca.json -print > /tmp/llista-cau.txt
+          if [ -d tothom ]; then echo ./tothom >> /tmp/llista-cau.txt; fi
+          echo "A la cau: $(find . -name cerca.json | wc -l) cerca.json + l'índex global"
+          tar -cf "$GITHUB_WORKSPACE/cau/cerca-complet.tar" -T /tmp/llista-cau.txt
+          ls -lh "$GITHUB_WORKSPACE/cau/cerca-complet.tar"
+
+      - name: Desa la cau dels índexs
+        uses: actions/cache/save@v4
+        with:
+          path: cau/cerca-complet.tar
+          key: cerca-complet-${{ github.run_id }}-${{ github.run_attempt }}
+
+      # Cada passada n'afegeix una i la quota del repositori és de 10 GB: es
+      # guarden les dues més noves de cada família de cau.
+      - name: Esborra les cau velles
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api --paginate "/repos/${{ github.repository }}/actions/caches?per_page=100" \
+            --jq '.actions_caches[] | select(.key | startswith("cerca-complet-")) | "\(.created_at) \(.id)"' \
+            | sort -r | tail -n +3 | awk '{print $2}' \
+            | while read -r id; do
+                [ -n "$id" ] || continue
+                echo "esborro la cau $id"
+                gh api -X DELETE "/repos/${{ github.repository }}/actions/caches/$id" > /dev/null
+              done
+
+      - name: Build
+        run: npm run build
+
+      - name: Comprova els límits de Cloudflare Pages
+        run: |
+          n=$(find web/dist -type f | wc -l)
+          echo "Fitxers al desplegament: $n (topall 20.000)"
+          if [ "$n" -gt 19000 ]; then
+            echo "Massa fitxers per a Cloudflare Pages (topall 20.000)."
+            exit 1
+          fi
+          if [ -n "$(find web/dist -type f -size +25M -print -quit)" ]; then
+            echo "Cloudflare Pages no accepta cap fitxer de més de 25 MiB:"
+            find web/dist -type f -size +25M -exec ls -lh {} \;
+            exit 1
+          fi
+
+      - name: Publica a Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "Sense CLOUDFLARE_API_TOKEN: no es desplega."
+            exit 0
+          fi
+          npx --yes wrangler@4 pages deploy web/dist --project-name municipia-cat --branch main
+
+      - name: Neteja els desplegaments vells
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "Sense CLOUDFLARE_API_TOKEN: no es netegen els desplegaments."
+            exit 0
+          fi
+          node scripts/neta-desplegaments.mjs --projecte municipia-cat --conserva 1 --aplica

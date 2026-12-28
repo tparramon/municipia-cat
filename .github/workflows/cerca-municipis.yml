@@ -1,0 +1,100 @@
+name: Cerca per municipi
+
+# Recalcula els índexs de cerca de cada municipi (`web/public/text/<ine>/cerca.json`)
+# de manera incremental: cada índex porta la clau dels seus documents i de
+# l'empremta de cada text, i els que no han canviat es reaprofiten de la cau
+# (issue #63). Abans aquesta passada refeia els 947 índexs cada 6 hores i era
+# la meitat del temps de `Mètriques`.
+#
+# Va separat de la cerca global perquè són dues feines diferents: aquesta és
+# barata i incremental; la global (`cerca-global.yml`) fusiona tot el corpus i
+# desplega. Aquesta deixa el seu tar a la cau `cerca-municipis-` i la global el
+# restaura abans de publicar, així el desplegament de dades també el pot
+# reaprofitar.
+
+on:
+  schedule:
+    # Cada 6 hores, un quart d'hora abans de la cerca global (que comença al
+    # minut 45) perquè li doni temps a acabar.
+    - cron: '15 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: cerca-municipis
+  cancel-in-progress: false
+
+jobs:
+  cerca-municipis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # `publica` escriu els catàlegs (`index.json`) i l'empremta de cada
+      # document, que és el que necessita `cerca` per calcular la clau. També
+      # esborra `web/public/text`, per això la cau es restaura just després.
+      - name: Genera els catàlegs del corpus
+        env:
+          NODE_OPTIONS: --max-old-space-size=8192
+        run: npm run publica
+
+      - name: Restaura els índexs de la passada anterior
+        id: cau
+        uses: actions/cache/restore@v4
+        with:
+          path: cau/cerca-municipis.tar
+          key: cerca-municipis-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            cerca-municipis-
+
+      - name: Descomprimeix els índexs
+        if: steps.cau.outputs.cache-matched-key != ''
+        run: |
+          mkdir -p web/public/text
+          tar -xf cau/cerca-municipis.tar -C web/public/text
+          echo "Índexs restaurats: $(find web/public/text -name cerca.json | wc -l)."
+
+      - name: Índex de cerca incremental per municipi
+        env:
+          NODE_OPTIONS: --max-old-space-size=8192
+        run: npm run cerca
+
+      - name: Empaqueta els índexs per desar-los
+        run: |
+          mkdir -p cau
+          cd web/public/text
+          find . -name cerca.json -print > /tmp/llista-cau.txt
+          tar -cf "$GITHUB_WORKSPACE/cau/cerca-municipis.tar" -T /tmp/llista-cau.txt
+          ls -lh "$GITHUB_WORKSPACE/cau/cerca-municipis.tar"
+
+      - name: Desa la cau dels índexs
+        uses: actions/cache/save@v4
+        with:
+          path: cau/cerca-municipis.tar
+          key: cerca-municipis-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Esborra les cau velles
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api --paginate "/repos/${{ github.repository }}/actions/caches?per_page=100" \
+            --jq '.actions_caches[] | select(.key | startswith("cerca-municipis-")) | "\(.created_at) \(.id)"' \
+            | sort -r | tail -n +3 | awk '{print $2}' \
+            | while read -r id; do
+                [ -n "$id" ] || continue
+                echo "esborro la cau $id"
+                gh api -X DELETE "/repos/${{ github.repository }}/actions/caches/$id" > /dev/null
+              done

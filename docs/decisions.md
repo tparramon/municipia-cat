@@ -2221,3 +2221,26 @@ La neteja de la query de les URLs signades que es va fer aquell mateix dia
 (PR #71 a `municipia-cat-ops`, commit `72ed4d5537` a `dades`) es va desfer: el
 parser torna a transcriure l'enllaç sencer (commit `e093ad3d18` a `dades`, PR
 #72 a ops).
+
+## 85. La cerca per municipi és incremental i els workflows es separen per responsabilitat
+
+Els workflows de `.github/workflows/` fan una cosa cadascun: `ci.yml` valida codi
+amb checkout parcial, `valida-dades.yml` valida els esquemes dels canvis a
+`dades/`, `desplega.yml` publica els derivats ràpids a cada push, `cerca-municipis.yml`
+recalcula els índexs per municipi cada 6 hores i `cerca-global.yml` fusiona tot
+el corpus, desplega i deixa la cau `cerca-complet-`. Abans `ci.yml` es disparava
+per qualsevol push de dades (cada 20-30 min) i `metriques.yml` feia totes les
+mètriques alhora.
+
+La cerca per municipi (`scripts/indexa-cerca.mjs`) ara és incremental: cada
+`cerca.json` porta la `clau` de la llista de documents i de l'empremta de cada
+text (`scripts/lib/cerca-clau.mjs`), i els municipis que no han canviat es
+reaprofitaven de la cau. La primera passada en fred tokenitza amb un pool de
+`worker_threads` (fins a 4 fils) perquè tokenitzar és CPU síncrona i el
+`Promise.all` antic no repartia feina de debò. Pujar `VERSIO_TOKENITZADOR`
+(`scripts/lib/termes.mjs`) invalida tots els índexs.
+
+`publica-text.mjs` pren l'empremta de cada `.md` del sha1 del blob de git
+(`git ls-files -s`), i només llegeix el fitxer quan és brut o no versionat
+(issue #64): la xifra continua sent una clau de cau de `/text/`, no una
+signatura.
