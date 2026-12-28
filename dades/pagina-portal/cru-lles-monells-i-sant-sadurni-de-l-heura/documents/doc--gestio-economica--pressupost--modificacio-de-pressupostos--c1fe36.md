@@ -1,0 +1,38 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c1fe36"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "17901"
+titol: "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 2/14 (BOPG 196)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2014/196/2014196010797.pdf"
+data: "2014-10-14"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2014/196/2014196010797.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/446056"
+pagines: 1
+paraules: 189
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Pàg. 55** 
+
+**Núm. 196 – 14 d’octubre de 2014** 
+
+# Núm. 10797 **AJUntAment de crUÏLLes, mOneLLs i sAnt sAdUrnÍ de L’HeUrA** 
+
+_Anunci d’exposició pública de l’expedient de modificació de crèdit 2/2014_ 
+
+El Ple de l’Ajuntament de Cruïlles-Monells-Sant Sadurní de l’Heura, en sessió ordinària celebrada en data 22 de setembre de 2014, va aprovar inicialment l’expedient de modificació de crèdit 2/2014. 
+
+De conformitat amb els articles 169 i 177 del Reial Decret Legislatiu 2/2004, de 5 de març pel que s’aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, s’exposa l’esmentat expedient al públic per un termini de 15 dies hàbils, comptats des de l’endemà de la publicació d’aquest anunci al Butlletí Oficial de la Província, per tal que qualsevol interessat pugui presentar les reclamacions que consideri oportunes. 
+
+En cas de no presentar-se cap al·legació, l’acord inicial esdevindrà definitiu sense necessitat d’adoptar nou acord al respecte. 
+
+Cruïlles-Monells-Sant Sadurní de l’Heura, 1 d’octubre de 2014 
+
+Salvi Casas i Camps Alcalde 
+
+**Administració Local** Ajuntaments
+
