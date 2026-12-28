@@ -440,33 +440,31 @@ function enllacPagina(doc, fragment) {
 }
 
 .cap {
-  margin: 0 0 var(--e-5);
-  padding: var(--e-6) 0 0;
+  margin: 0;
+  padding: var(--e-8) 0 var(--e-7);
+  border-bottom: 2px solid var(--ink);
 }
 .entrada {
   max-width: var(--mesura);
+  margin: var(--e-5) 0 0;
   color: var(--ink-soft);
+  font-size: var(--t-l);
+  line-height: 1.55;
 }
 .eines {
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
+  gap: var(--e-4) var(--e-5);
   align-items: end;
-  margin-bottom: 0.5rem;
+  margin-bottom: var(--e-2);
 }
 .camp {
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: var(--e-2);
 }
 .camp.cerca {
   flex: 1 1 24rem;
-}
-.etiqueta {
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  color: var(--ink-faint);
 }
 input,
 select {
@@ -474,8 +472,8 @@ select {
   min-height: 44px;
   font: inherit;
   font-size: var(--t-s);
-  padding: 0.55rem 0.7rem;
-  border: 1px solid var(--ink-faint);
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--rule-strong);
   border-radius: var(--radi);
   background: var(--paper-alt);
   color: var(--ink);
@@ -486,14 +484,15 @@ select:focus-visible {
   outline-offset: 1px;
 }
 .ajuda {
-  margin: 0 0 1.5rem;
-  font-size: 0.68rem;
+  margin: 0 0 var(--e-5);
+  font-size: var(--t-xs);
+  line-height: 1.55;
   color: var(--ink-faint);
 }
 .recompte {
-  font-size: 0.78rem;
+  font-size: var(--t-xs);
   color: var(--ink-faint);
-  margin: 0 0 0.5rem;
+  margin: 0 0 var(--e-3);
 }
 .resultats {
   list-style: none;
@@ -506,7 +505,7 @@ select:focus-visible {
   overflow: hidden;
 }
 .resultat {
-  padding: 0.9rem var(--e-4);
+  padding: var(--e-4) var(--e-5);
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
 }
 .resultat:last-child {
@@ -521,6 +520,7 @@ select:focus-visible {
 }
 .resultat-titol {
   font-weight: 600;
+  font-size: var(--t-m);
   text-decoration: none;
   color: var(--ink);
 }
@@ -541,14 +541,14 @@ select:focus-visible {
 .resultat-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
-  font-size: 0.72rem;
+  gap: var(--e-3);
+  font-size: var(--t-2xs);
   color: var(--ink-faint);
-  margin: 0.3rem 0 0;
+  margin: var(--e-2) 0 0;
 }
 .tambe-a {
-  margin: 0.3rem 0 0;
-  font-size: 0.68rem;
+  margin: var(--e-2) 0 0;
+  font-size: var(--t-2xs);
   color: var(--ink-faint);
 }
 .frase {
@@ -557,18 +557,19 @@ select:focus-visible {
   padding: 0 0.35em;
 }
 .resultat-fragment {
-  margin: 0.45rem 0 0;
+  margin: var(--e-3) 0 0;
   max-width: var(--mesura);
-  font-size: 0.9rem;
+  font-size: var(--t-s);
+  line-height: 1.6;
   color: var(--ink-soft);
 }
 .fragment-pagina {
-  font-size: 0.68rem;
+  font-size: var(--t-2xs);
   color: var(--ink-faint);
   text-decoration: none;
   border: 1px solid var(--rule);
-  padding: 0.05rem 0.3rem;
-  margin-right: 0.45rem;
+  padding: 0.05rem 0.35rem;
+  margin-right: var(--e-2);
   white-space: nowrap;
 }
 .fragment-pagina:hover {
@@ -592,10 +593,10 @@ select:focus-visible {
 }
 .cataleg-fila {
   display: flex;
-  gap: 1rem;
+  gap: var(--e-4);
   justify-content: space-between;
   align-items: baseline;
-  padding: 0.6rem var(--e-4);
+  padding: var(--e-3) var(--e-5);
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
 }
 .cataleg-fila:last-child {
@@ -609,20 +610,19 @@ select:focus-visible {
   color: var(--accent);
 }
 .cataleg-data {
-  font-size: 0.72rem;
+  font-size: var(--t-2xs);
   color: var(--ink-faint);
   white-space: nowrap;
 }
 .boto-mes {
   font: inherit;
   font-family: var(--mono);
-  font-size: 0.75rem;
-  margin-top: 1rem;
-  padding: 0.45rem 0.9rem;
+  font-size: var(--t-xs);
+  margin-top: var(--e-4);
+  padding: 0.55rem 1.1rem;
   background: var(--paper-alt);
-  border: 1px solid var(--ink-faint);
+  border: 1px solid var(--rule-strong);
   border-radius: var(--radi);
-  background: var(--paper-alt);
   cursor: pointer;
 }
 .boto-mes:hover {
@@ -636,6 +636,6 @@ select:focus-visible {
 .carregant {
   color: var(--ink-faint);
   font-family: var(--mono);
-  font-size: 0.8rem;
+  font-size: var(--t-s);
 }
 </style>

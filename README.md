@@ -5,13 +5,15 @@
 
 Els 947 municipis de Catalunya amb la documentació que publiquen els seus ajuntaments, en text: llegible per una persona, citable per un agent i sempre amb l'enllaç a la font oficial al costat.
 
+Aquest repositori és **la web i el corpus**: la informació, la seva estructura i la manera com es presenta. El programa que l'extreu, el fa créixer i el manté (ingesta, OCR, cua de municipis, crawler del RPUC, recull diari) viu a [`tparramon/municipia-cat-ops`](https://github.com/tparramon/municipia-cat-ops).
+
 ## Què és
 
 Les administracions publiquen en PDF, i els PDF no es poden cercar ni copiar bé. MunicipIA en transcriu el text, el lliga a la seva font oficial i el deixa en una estructura igual per a tots els municipis: sis famílies i 135 seccions del portal de transparència, més el planejament urbanístic del RPUC, que hi és a tots els 947.
 
 - **Text, no resum.** La transcripció és literal, amb marques de pàgina per contrastar-la amb l'original.
 - **Font oficial a cada document.** Aquí no s'allotja cap PDF: els originals són dels ajuntaments i de la Generalitat i cada entrada hi enllaça.
-- **Obert i llegible per la IA.** Text pla a `/text/`, `llms.txt`, catàlegs JSON i feeds Atom, sense autenticació. El corpus es pot reconstruir sencer des de `dades/`.
+- **Llegible per la IA.** Text pla a `/text/`, `llms.txt`, catàlegs JSON i feeds Atom, amb la font oficial a cada entrada.
 
 ## Estat
 
@@ -26,7 +28,7 @@ Xifres del 24 de desembre de 2026. El recompte viu és a `web/public/dades/estad
 ## Estructura
 
 ```
-web/        Vue 3 + Vite: directori públic sense autenticació
+web/        Vue 3 + Vite: directori públic, fitxes i cercador
 dades/      municipis.json i documents transcrits, versionats
 functions/  Pages Functions: proxy de PDF, /text/ i SEO de /municipi/:ine
 identitat/  Logotips, icones, imatge social i normes de marca
@@ -37,7 +39,7 @@ docs/       Arquitectura, decisions, domini, accés i plans, cua d'OCR
 tests/      Tests de dades, text, cerca, SEO i esquemes
 ```
 
-El motor d'adquisició (ingesta, OCR, cua de municipis, crawler del RPUC) viu al repositori d'operació **`tparramon/municipia-cat-ops`**. Aquí només hi ha el que cal per servir i construir el producte.
+El motor d'adquisició i manteniment viu al repositori d'operació **`tparramon/municipia-cat-ops`**. Aquí només hi ha el que cal per servir i construir el producte.
 
 ## Comandes
 
@@ -60,7 +62,7 @@ npm run estadistiques       # xifres de la portada, /dades i /agents
 npm run identitat           # logotips, icones i imatge social
 ```
 
-A la CI els derivats van partits: `npm run deriva:rapid` (`indexa`, `publica` i `estadistiques`, 2-3 min en local) i `npm run deriva:metriques` (`cerca` i `cerca:global`, en sèrie perquè comparteixen CPU).
+A la CI els derivats van partits: `npm run deriva:rapid` (`indexa`, `publica` i `estadistiques`, 2-3 min en local) i `npm run deriva:metriques` (`cerca` i `cerca:global`, en paral·lel dins el mateix runner).
 
 ## Workflows
 
@@ -77,7 +79,7 @@ L'adquisició (`ingesta.yml`, `ingesta-nuvol.yml`) viu al repositori d'operació
 
 ## Per a agents d'IA
 
-MunicipIA no és un servidor MCP ni un xat: és un corpus obert que ha de poder llegir qualsevol model de llenguatge. Agent o persona, comença per `AGENTS.md` o per `https://municipia.cat/llms.txt`.
+MunicipIA no és un servidor MCP ni un xat: és un corpus en text pla pensat perquè el pugui llegir qualsevol model de llenguatge. Agent o persona, comença per `AGENTS.md` o per `https://municipia.cat/llms.txt`.
 
 - `https://municipia.cat/llms.txt` — mapa del corpus.
 - `https://municipia.cat/.well-known/municipia.json` — endpoints, formats, llicència i com citar.
@@ -90,9 +92,9 @@ MunicipIA no és un servidor MCP ni un xat: és un corpus obert que ha de poder 
 
 `robots.txt` obre el lloc a tots els cercadors i nomena els rastrejadors d'IA. Si una petició automàtica rep un 403 amb `error code: 1010`, és la protecció de `pages.dev` i no el corpus: demana-ho al domini `municipia.cat` amb un `User-Agent` identificatiu.
 
-## Accés i plans
+## Accés
 
-Avui tot és obert, sense registre ni límits. El model previst (finestra de 6 mesos oberta, compte gratuït de 12 mesos, històric complet i API de pagament, mètriques sempre obertes) és a la pàgina `/plans` i a `docs/acces.md`.
+MunicipIA separa una capa pública de consulta (directori, xifres, cerca i documentació recent) dels nivells amb compte, pensats per seguir municipis, recuperar historial i exportar dades. El model és a `/plans` i a `docs/acces.md`.
 
 ## Desplegar
 

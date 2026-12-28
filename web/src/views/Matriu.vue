@@ -90,7 +90,7 @@ const filesFiltrades = computed(() => {
 <template>
   <div class="marc">
     <header class="cap-pagina">
-      <p class="engrunes mono">Ordenances fiscals</p>
+      <p class="eyebrow">Ordenances fiscals</p>
       <h1 class="titular">Qui té quina ordenança fiscal</h1>
       <p class="entradeta">
         Matriu de Catalunya amb les ordenances fiscals que hem identificat a cada
@@ -196,21 +196,16 @@ const filesFiltrades = computed(() => {
   color: var(--ink-faint);
 }
 
-.cap-pagina {
-  padding: var(--e-5) 0 var(--e-6);
-  border-bottom: 2px solid var(--ink);
-}
-
 .cap-pagina .titular {
-  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-size: clamp(1.9rem, 3vw, 2.75rem);
   margin: 0;
 }
 
 .matriu-eines {
-  margin: 1.5rem 0 1rem;
+  margin: var(--e-5) 0 var(--e-4);
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
+  gap: var(--e-4) var(--e-5);
   align-items: flex-end;
 }
 
@@ -289,16 +284,18 @@ const filesFiltrades = computed(() => {
 }
 
 .cel·la.te {
-  color: var(--accent);
+  color: var(--ink);
+  font-weight: 700;
 }
 
 .seleccionat {
-  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  background: color-mix(in srgb, var(--groc) 24%, transparent);
 }
 
 .nota-peu {
   margin-top: var(--e-4);
   font-size: var(--t-xs);
+  line-height: 1.6;
   color: var(--ink-faint);
   max-width: var(--mesura);
 }
