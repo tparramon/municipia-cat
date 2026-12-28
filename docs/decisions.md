@@ -2261,14 +2261,12 @@ una banda que anuncia els comptes. `/dades` es parteix en quatre pestanyes
 Cap `word-break` ni `overflow-wrap` fora de les URLs llargues de codi; els
 documents transcrits són l'única cosa que es parteix on calgui.
 
-El model d'accés que s'ha de posar en marxa (avui tot és obert, sense registre)
-és a `docs/acces.md` i a `/plans`: les mètriques i el directori sempre són
-oberts i gratuïts, els documents dels últims 6 mesos també; el compte gratuït
-amplia la finestra a 12 mesos, i el pla Pro i les entitats obren l'històric
-complet, les exportacions i l'API. La finestra es calcula sobre la data del
-document, no sobre la data de revisió, i el text pla per a agents continua obert
-per a la mateixa finestra. L'històric complet ja és al repositori públic en
-CC-BY 4.0: el límit és del servei web, no de la llicència.
+El model d'accés és a `docs/acces.md` i a `/plans`: les mètriques i el directori
+són de consulta pública, els documents dels últims 6 mesos també; el compte
+amplia la finestra a 12 mesos, i els nivells professional i d'entitats obren
+l'històric complet, les exportacions i l'API. La finestra es calcula sobre la
+data del document, no sobre la data de revisió, i el text pla per a agents es
+manté accessible per a la mateixa finestra.
 
 ## 87. Els workflows no baixen el corpus sencer quan no el necessiten
 
@@ -2294,9 +2292,48 @@ També s'ha canviat la selecció de pestanyes de `/dades` de `tablist`/`tab` a
 un grup de botons amb `aria-pressed` (no hi havia `tabpanel` ni fletxes que
 fessin de debò de pestanyes) i s'ha afegit `scroll-margin-top` a `#vistes`.
 
+Les cau de cerca (`cerca-municipis-` i `cerca-complet-`) fan servir totes el
+mateix camí `cau/cerca.tar` encara que el contingut difereixi. `actions/cache`
+calcula el hash de versió amb el camí i el mètode de compressió; amb camins
+diferents (`cau/cerca-municipis.tar` contra `cau/cerca-complet.tar`) les
+`restore-keys` creuades no encaixaven mai i el desplegament es quedava sense
+cau sense dir res.
+
 `deriva:metriques` torna a llançar `cerca` i `cerca:global` a la mateixa
 onada. La decisió 85 les havia posat en sèrie perquè tots dos són CPU, però la
 mesura del 28/12 diu el contrari: en paral·lel la segona onada va fer 69 min
 de paret (`cerca` 2325 s, `cerca:global` 4112 s) i en sèrie passa de 110 min
 (la suma). `cerca:global` és d'un sol procés i aprofita el nucli que li deixa
 lliure `cerca`, que reparteix la resta entre els seus `worker_threads`.
+
+## 88. El frontend es simplifica per a pantalles grans i el copy d'accés no promet res
+
+La revisió a 27" (2560×1440) va deixar clar que el redisseny de la decisió 86
+tenia tres peces que no encaixaven: els degradats radials de les capçaleres
+(`Llistat`, `Plans`, `Agents`) només cobrien l'amplada de `.marc` i es tallaven
+en sec; la columna de 76rem deixava mitja pantalla buida; i les pestanyes de
+`/dades` s'estiraven fins a omplir tota la fila. També s'havia repetit a
+diverses pàgines el missatge «avui tot és obert», que convida a copiar el corpus
+i no forma part del producte.
+
+El que s'ha fet:
+
+- `--ample` passa de 76rem a 96rem (1536 px) i el padding lateral és fluid; els
+  textos llargs es tanquen igualment amb `--mesura`. L'escala d'espaiat i la
+  tipogràfica pugen una mica perquè la lectura a 27" no quedi petita.
+- Fora els degradats, el `backdrop-filter` de la capçalera i de les pestanyes,
+  i l'efecte de salt (`translateY`) de les targetes. Les capçaleres de pàgina
+  fan servir el mateix ritme (`.cap-pagina`), amb una ratlla de 2 px dins de
+  `.marc`; les targetes perden ombres fortes i guanyen espai interior.
+- Les pestanyes deixen de ser `flex: 1 1 auto`: són pastilles de l'amplada del
+  text. A `/dades` la barra enganxosa ja no és translúcida.
+- El copy d'accés es reescriu: `Llistat` perd la banda «Avui tot és obert» i el
+  botó dels comptes; `Dades` perd el bloc final d'accés; `Agents` deixa de
+  repetir «sense autenticació»; `Plans` presenta quatre nivells (públic,
+  compte, professional, entitats) sense preus, terminis ni estats; `seo.js`,
+  `README.md`, `docs/acces.md` i `AGENTS.md` s'alineen amb aquest to. El model
+  tècnic (finestra temporal, permisos, API) es manté preparat a `docs/acces.md`
+  per quan s'activin els comptes.
+
+Els tests de SEO no canvien de contracte: les rutes segueixen tenint títol i
+descripció, i el JSON-LD del municipi continua sent el mateix.

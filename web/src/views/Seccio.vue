@@ -356,9 +356,9 @@ function externUrl(d) {
 .engrunes {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
-  margin: 2.5rem 0 0;
-  font-size: 0.75rem;
+  gap: var(--e-2);
+  margin: var(--e-6) 0 0;
+  font-size: var(--t-xs);
   color: var(--ink-faint);
 }
 
@@ -369,12 +369,11 @@ function externUrl(d) {
 /* No es diu `.cap-seccio`: aquest nom és el patró global de títol+nota en dues
    columnes i aquí el que hi ha és la capçalera de la pàgina. */
 .cap-pagina {
-  padding: var(--e-5) 0 var(--e-5);
-  border-bottom: 2px solid var(--ink);
+  padding-top: var(--e-5);
 }
 
 .cap-pagina .titular {
-  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-size: clamp(1.9rem, 3vw, 2.75rem);
   max-width: 42ch;
   margin: 0;
 }
@@ -382,25 +381,25 @@ function externUrl(d) {
 .meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 1.5rem;
-  margin: 1rem 0 0;
-  font-size: 0.75rem;
+  gap: var(--e-2) var(--e-5);
+  margin: var(--e-4) 0 0;
+  font-size: var(--t-xs);
   color: var(--ink-faint);
 }
 
 .grup-docs + .grup-docs {
-  margin-top: 2rem;
+  margin-top: var(--e-7);
 }
 
 .recompte-grup {
-  margin-left: 0.5rem;
-  font-size: 0.7rem;
+  margin-left: var(--e-2);
+  font-size: var(--t-xs);
   color: var(--ink-faint);
   font-weight: 400;
 }
 
 .bloc {
-  padding: var(--e-4) 0 var(--e-5);
+  padding: var(--e-5) 0 var(--e-6);
 }
 
 
@@ -419,7 +418,7 @@ function externUrl(d) {
   background: var(--paper-alt);
   border: 1px solid var(--rule-strong);
   border-radius: var(--r-p);
-  padding: 0.25rem 0.7rem;
+  padding: 0.35rem 0.8rem;
   color: var(--ink-soft);
 }
 
@@ -437,12 +436,12 @@ function externUrl(d) {
 
 
 .subtitular {
-  font-size: 1.05rem;
-  margin: 0 0 1rem;
+  font-size: var(--t-l);
+  margin: 0 0 var(--e-4);
 }
 
 .taula-seccio + .taula-seccio {
-  margin-top: 2.5rem;
+  margin-top: var(--e-7);
 }
 
 
@@ -536,10 +535,10 @@ function externUrl(d) {
 
 .doc-enllac {
   display: grid;
-  grid-template-columns: 9.5rem minmax(0, 1fr) 7rem;
-  gap: 1rem;
+  grid-template-columns: 10rem minmax(0, 1fr) 7rem;
+  gap: var(--e-4);
   align-items: baseline;
-  padding: 0.6rem 0.25rem;
+  padding: 0.75rem var(--e-4);
   text-decoration: none;
   color: var(--ink);
 }

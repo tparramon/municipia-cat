@@ -64,7 +64,10 @@ jobs:
         id: cau-municipis
         uses: actions/cache/restore@v4
         with:
-          path: cau/cerca-municipis.tar
+          # Mateix camí que a `desplega.yml` i `cerca-municipis.yml`: el camí
+          # entra al hash de versió de `actions/cache`, i si canvia les
+          # `restore-keys` d'una altra família no encaixen.
+          path: cau/cerca.tar
           key: cerca-municipis-${{ github.run_id }}-${{ github.run_attempt }}
           # La cau completa també porta els índexs per municipi: si la de
           # `cerca-municipis-` no hi és, no cal refabricar-los de zero.
@@ -76,7 +79,7 @@ jobs:
         if: steps.cau-municipis.outputs.cache-matched-key != ''
         run: |
           mkdir -p web/public/text
-          tar -xf cau/cerca-municipis.tar -C web/public/text
+          tar -xf cau/cerca.tar -C web/public/text
           echo "Índexs per municipi restaurats: $(find web/public/text -name cerca.json | wc -l)."
 
       - name: Sense cau, refà els índexs per municipi
@@ -99,13 +102,13 @@ jobs:
           find . -name cerca.json -print > /tmp/llista-cau.txt
           if [ -d tothom ]; then echo ./tothom >> /tmp/llista-cau.txt; fi
           echo "A la cau: $(find . -name cerca.json | wc -l) cerca.json + l'índex global"
-          tar -cf "$GITHUB_WORKSPACE/cau/cerca-complet.tar" -T /tmp/llista-cau.txt
-          ls -lh "$GITHUB_WORKSPACE/cau/cerca-complet.tar"
+          tar -cf "$GITHUB_WORKSPACE/cau/cerca.tar" -T /tmp/llista-cau.txt
+          ls -lh "$GITHUB_WORKSPACE/cau/cerca.tar"
 
       - name: Desa la cau dels índexs
         uses: actions/cache/save@v4
         with:
-          path: cau/cerca-complet.tar
+          path: cau/cerca.tar
           key: cerca-complet-${{ github.run_id }}-${{ github.run_attempt }}
 
       # Cada passada n'afegeix una i la quota del repositori és de 10 GB: es
