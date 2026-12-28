@@ -1,0 +1,70 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--04e70b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "43162"
+titol: "Subvencions a les empreses per a la contractació de treballadors aturats any 2020 — Convocatòria — BDNS: 507026 (BOPT 0)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200529&anyp=2020&num=02941&v=i"
+data: "2020-05-29"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200529&anyp=2020&num=02941&v=i"
+fitxa: "https://cido.diba.cat/subvencions/10031737"
+pagines: 2
+paraules: 1035
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **AYUNTAMIENTO DE VANDELLÒS I L'HOSPITALET DE I'INFANT** 
+
+## **Extracte de la convocatòria registrada a la Base de Dades Nacional de Subvencions** 
+
+Administración pública: AYUNTAMIENTO DE VANDELLÒS I L'HOSPITALET DE I'INFANT Código administración pública: L01431628 Órgano: AYUNTAMIENTO DE VANDELLÒS I L'HOSPITALET DE I'INFANT Código órgano: L01431628 Id anuncio: 60349 Código convocatoria: 507026 Ref. convocatoria: 357/2020 Des. convocatoria: Convocatòria per a l'atorgament de subvencions per a la contractació de treballadors aturats del municipi 
+
+## ANUNCIO 
+
+Subvención para la contratación de trabajadores parados del municipio 
+
+BDNS(Identif.):507026 Extracto de acuerdo de convocatoria para la concesión de subvenciones en régimende concurrencia competitiva en el marco de las bases reguladoras para elotorgamiento de subvenciones a las empresas por la contratación de trabajadoresparados.En conformidad con el previsto en los artículos 17.3b y 20.8.a de la Ley 38/2003, de 17de noviembre, General de Subvenciones, se publica el extracto de la convocatoria eltexto completo de la cual puede consultarse en la Base de datos General deSubvenciones (http://www.pap.minhap.gob.es/bdnstrans/index): Primero. Beneficiarios:Podrán ser beneficiarios de las subvenciones que prevén estas bases los empresariosindividuales, pequeñas empresas ya existentes y pequeñas empresas de nuevacreación, que realicen su actividad y tengan establecido su domicilio social en elmunicipio de Vandellòs i l'Hospitalet de l'Infant, estando al cabo de la calle de lasobligaciones tributarias y fiscales con este Ayuntamiento. Así mismo, si tienen localafecto según su actividad también tienen que disponer de la correspondiente licenciade actividades.En el caso de existir muchas peticiones se limitará la subvención en la contratación deun trabajador por empresa o empresario individual.Estas bases no serán de aplicación a los beneficiarios por el mismo concepto deAyuda a la creación limpia de ocupación de las Bases Reguladoras de los Incentivos a laImplantación de Proyectos Innovadores y Nuevas actividades Estratégicas para elMunicipio que pidan subvención de la tipología recogida en artículo 3 d) de anexo y delas dichas bases.Segundo. Objeto:Estas bases tienen como finalidad establecer las regulaciones por la concesión desubvenciones destinadas a la contratación de trabajadores inscritos al paro quepromueve el Ayuntamiento de Vandellòs y l'Hospitalet de l'Infant, con el objetivo dereducir las actuales tasas de paro.Esta subvención se destina al colectivo empresarial local por la creación permanentede un mayor número de puestos de trabajo, así mismo, facilita que trabajadores ensituación de paro del municipio en situaciones de necesidad social o riesgo deexclusión social, puedan ampliar su experiencia laboral. Tercero. Bases reguladoras:Están disponible en el siguiente enlace:Bases Cuarto. Cuantía:El presupuesto máximo que se destinará para la concesión de las subvencionesreguladas en esta convocatoria será de 20.000 €, e irá a cargo a la aplicaciónpresupuestaria 241 47000 22 01 del Presupuesto General del ejercicio 2020.Quinto. Plazo de presentación de solicitudes.El plazo de presentación de las solicitudes se iniciará el día siguiente de la publicacióndel extracto de la presente convocatoria al Boletín Oficial de la Provincia de Tarragona,a través de la Base de datos Nacional de Subvenciones (BDNS) y finalizará el día 30 denoviembre de 2020 inclusivamente. 
+
+Vandellòs i l'Hospitalet de l'Infant 2020-05-22 La secretaria general, Maria Àngel Benedicto Esclarín 
+
+## ANUNCI 
+
+1
+
+<!-- pàgina 2 -->
+
+## Subvenció per a la contratació de treballadors aturats al municipi 
+
+## BDNS(Identif.):507026 
+
+Extracte d'acord de convocatòria per a la concessió  de subvencions en règim de concurrència competitiva en el marc  de les bases reguladores  per a l’atorgament de subvencions a les empreses per la contractació de treballadors aturats. 
+
+De conformitat amb el previst en els articles 17.3b i 20.8.a de la Llei 38/2003, de 17 de novembre, General de Subvencions, es publica l'extracte de la convocatòria el text complet de la qual pot consultar-se en la Base de dades General de Subvencions (http://www.pap.minhap.gob.es/bdnstrans/index):Primer.Beneficiaris: Podran ser beneficiaris de les subvencions que preveuen aquestes bases els empresaris individuals, petites empreses ja existents i petites empreses de nova creació, que realitzin la seva activitat i tinguin establert el seu domicili social al municipi de Vandellòs i l’Hospitalet de l’Infant, estant al corrent de les obligacions tributàries i fiscals amb aquest Ajuntament. Així mateix, si tenen local afecte segons la seva activitat també han de disposar de la corresponent llicència d’activitats. 
+
+En el cas d’existir moltes peticions es limitarà la subvenció a la contractació d’un treballador per empresa o empresari individual. 
+
+Aquestes bases no seran d´aplicació als beneficiaris pel mateix concepte de l´Ajut a la creació neta d’ocupació de les Bases Reguladores dels Incentius a la Implantació de Projectes Innovadors i Noves activitats Estratègiques per al Municipi que demanin subvenció a l´emprar de la tipologia recollida en l´article 3 d) de l´annex I de les dites bases. 
+
+## Segon. Objecte: 
+
+Aquestes bases tenen com a finalitat establir les regulacions per la concessió de subvencions destinades a la contractació de treballadors inscrits a l’atur que promou l’Ajuntament de Vandellòs i l'Hospitalet de l'Infant, amb l’objectiu de reduir les actuals taxes d’atur. 
+
+Aquesta subvenció es destina  al col·lectiu empresarial local per la creació permanent d’un major nombre de llocs de treball, així mateix, facilita que treballadors en situació d’atur del municipi en situacions de necessitat social o risc d'exclusió social, puguin ampliar la seva experiència laboral. 
+
+Tercer. Bases  reguladores:Estan disponible en el següent enllaç: Bases 
+
+## Quart. Quantia: 
+
+El pressupost màxim que es destinarà per a la concessió de les subvencions regulades en aquesta convocatòria serà de 20.000 €, i anirà a càrrec a l’aplicació pressupostària 241 47000 22 01 del Pressupost General de l’exercici 2020. 
+
+## Cinquè.Termini de presentació de sol·licituds. 
+
+El termini de presentació de les sol·licituds s'iniciarà l’endemà de la publicació de l’extracte de la present convocatòria al Butlletí Oficial de la Província de Tarragona, a través de la Base de Dades Nacional de Subvencions (BDNS) i finalitzarà el  dia 30 de  novembre de 2020 inclusivament. 
+
+Vandellòs i l'Hospitalet de l'Infant 2020-05-22 La secretaria general, Maria Àngel Benedicto Esclarín 
+
+2
+

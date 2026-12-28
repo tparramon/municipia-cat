@@ -1,0 +1,52 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--e5bd69"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "17213"
+titol: "Annex d'inversions"
+url: "https://www.seu-e.cat/documents/2972812/16952372/Annex_inversions_2024.pdf/e2e5fa17-fdef-4d2f-9df7-e2e0c83cf492"
+pdf: "https://www.seu-e.cat/documents/2972812/16952372/Annex_inversions_2024.pdf/e2e5fa17-fdef-4d2f-9df7-e2e0c83cf492"
+pagines: 1
+paraules: 592
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANNEX INVERSIONS 2024** 
+
+||||**Previsió 2024**|||||
+|---|---|---|---|---|---|---|---|
+|**Any**<br>**Núm.**<br>|**Projecte**|**Org.**<br>**Fun.**<br>**Eco.**<br>**Descripció**|**Import Total**|**Patrimoni**|**Subvencions**<br>**Préstecs**|**Liquidació PIE 2022**<br>|**Fonspropis**|
+|||**Totals**|**919,301.00 €**|**300,000.00 €**|**150,000.00 €**<br>**-**<br>|**€**<br>**234,000.00 €**|**235,301.00 €**|
+|2024<br>1||3<br>150<br>62400 ADQUISICIÓ VEHICLE BRIGADA|10,000.00 €||||10,000.00 €|
+|2024<br>2|2024/PATRI/1|2<br>92002<br>62200 LOCAL SOCIAL DE LA GOBA|300,000.00 €|300,000.00 €||||
+|2024<br>3||1<br>920<br>64000 HONORARIS PROJECTES 2024|40,000.00 €||||40,000.00 €|
+|2024<br>4||3<br>171<br>62300 ADQUISICIO DE MAQUINÀRIA DE JARDINERIA|23,000.00 €||||23,000.00 €|
+|2024<br>5||1<br>920<br>63217 EQUIPAMENT INFORMÀTIC 2024|10,000.00 €||||10,000.00 €|
+|2024<br>6||3<br>1531<br>62500 ADQUISICIÓ MOBILIARI URBÀ 2024|8,000.00 €||||8,000.00 €|
+|2024<br>7||8<br>92001<br>63500 PARC DE SALUT AIGUAVIVA PARC|3,000.00 €||||3,000.00 €|
+|2024<br>8||1<br>920<br>63217 MOBILIARI SERVEIS GENERALS 2024|8,000.00 €||||8,000.00 €|
+|2024<br>9||1<br>150<br>62300 EQUIPAMENT BRIGADA 2024|5,000.00 €||||5,000.00 €|
+|2024<br>10||1<br>132<br>62300 EQUIPAMENT POLICIAL 2024|5,000.00 €||||5,000.00 €|
+|2024<br>11||3<br>1531<br>61905 MILLORA DE VIES PUBLIQUES 2024<br>|5,000.00 €||||5,000.00 €|
+|2024<br>12||3<br>1531<br>62900 SENYALITZACIÓ VIÀRIA 2024|15,000.00 €|||15,000.00 €||
+|2024<br>13||3<br>165<br>61901 MILLORES ENLLUMENAT PUBLIC 2024|57,000.00 €|||38,000.00 €|19,000.00 €|
+|2024<br>14||7<br>342<br>63212 IL·LUMINACIO PISTA DE VOLEI PLATJA I ATLETISME|10,000.00 €||||10,000.00 €|
+|2024<br>16||4<br>3341<br>63200 MILLORES CAN ROSELL|12,000.00 €|||12,000.00 €||
+|2024<br>18||4<br>3231<br>63203 MILLORES LLAR SANT ISCLE|13,000.00 €||||13,000.00 €|
+|2024<br>20||1<br>920<br>63300 INVERSIO DE REPOSICIO DE PARALLAMPS|12,000.00 €||||12,000.00 €|
+|2024<br>21||4<br>3231<br>63201 MILLORES EDIFICIS D'ENSENYAMENT|15,000.00 €|||10,000.00 €|5,000.00 €|
+|2024<br>23||8<br>92003<br>63200 MILLORES EQUIPAMENTS TERRAFORTUNA|50,000.00 €|||50,000.00 €||
+|2024<br>25|2024/SUBV/1|4<br>3231<br>63200 MILLORES EDIFICI SALVADOR ESPRIU- CLIMATITZACIO|150,000.00 €||150,000.00 €|||
+|2024<br>27||3<br>1622<br>63200 MILLORES DEIXALLERIA|40,000.00 €|||40,000.00 €||
+|2024<br>28||7<br>342<br>63201 INSTAL·LACIO LINIA DE VIDA PAVELLO|35,000.00 €|||35,000.00 €||
+|2024<br>29||5<br>3372<br>63200 CLIMATITZACIO NOU ESPAI JOVE|15,000.00 €||||15,000.00 €|
+|2024<br>30||2<br>3371<br>63200 MILLORES EDIFICI LLAR JUBILATS|7,000.00 €|||7,000.00 €||
+|2024<br>31||2<br>312<br>63200 MILLORES CENTRE D'ATENCIÓ PRIMÀRIA|12,000.00 €|||12,000.00 €||
+|2024<br>32||4<br>3341<br>63201 MILLORES EDIFICI CENTRE CIVIC|15,000.00 €|||15,000.00 €||
+|2024<br>33||3<br>1621<br>62300 AQUISICIO DE CONTENIDORS I MATERIAL RECOLLIDA RESIDUS|17,000.00 €||||17,000.00 €|
+|2024<br>36||7<br>342<br>62200 MODUL ESPORTS|1.00 €||||1.00 €|
+|2024<br>37|2022/2/ICAEN/3|3<br>1721<br>62300 PROJECTE DE COMUNITAT ENERGETICA. SANT ISCLE|27,300.00 €||||27,300.00 €|
+

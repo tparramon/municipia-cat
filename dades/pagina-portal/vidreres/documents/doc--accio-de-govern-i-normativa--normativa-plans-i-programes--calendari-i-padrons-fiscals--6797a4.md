@@ -1,0 +1,69 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6797a4"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+municipi: "17213"
+titol: "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Padró de la llar d'infants i centre cívic, gener / Anunci emès pel Consell Comarcal de la Selva (BOPG 32)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2019/32/2019320949.pdf"
+data: "2019-02-14"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2019/32/2019320949.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/7522435"
+pagines: 2
+paraules: 564
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Pàg. 6** 
+
+**Núm. 32 – 14 de febrer de 2019** 
+
+# núm. 949 
+
+## **cOnseLL cOmArcAL de LA seLVA** 
+
+Gestió Tributària 
+
+_Edicte d’aprovació de padrons fiscals_ 
+
+Per acord del Cap del servei de Gestió Tributària de data 18/01/2019 s’han aprovat  les següents llistes cobratòries del padrons fiscals per a l’exercici de 2018: 
+
+- Ajuntament de Vidreres – llar infants i centre cívic  mes de gener 
+
+- Ajuntament d’Anglès – abonaments piscina anual i 1r trim de 2019, pàrquing municipal i llar infants mes de gener 
+
+- Consell Comarcal de la Selva, TA, SAD social, SAD dependència mesos de novembre 2018 
+
+- Ajuntament de la Cellera de Ter- escola de música Gener, llar infants desembre i mercat setmanal del 4t trim 2018 
+
+- Ajuntament de Susqueda – taxa recollida d’escombraries no adherits al compostatge casolà 
+
+Aquest padrons fiscals s’exposen al públic durant el termini d’un mes, als efectes de notificació col·lectiva, mitjançant edicte en el Butlletí Oficial de la Província i exposició pública al taulell d’anuncis de l’ajuntament respectiu i es troba a disposició dels interessats a la seu del Consell Comarcal de la selva, Passeig sant salvador, 2527 de santa Coloma de Farners, per tal que puguin examinar-lo i presentar les reclamacions que considerin oportunes dins d’aquest termini. 
+
+Contra aquests rebuts es podrà formular, en el termini d’un mes, a comptar des de l’endemà de la finalització del termini d’exposició pública, davant del mateix òrgan que ha resolt l’aprovació, recurs de reposició, d’acord amb l’establert a l’article 14.2.c del TrLrHL, el qual s’entendrà desestimat per silenci administratiu, si transcorregut un mes comptat des del dia següent a la seva interposició, no es notifiqués  la resolució. 
+
+Contra la desestimació del recurs de reposició, es podrà interposar recurs contenciós administratiu davant del Jutjat del Contenciós administratiu de Girona en el termini de dos mesos, comptats des del dia següent al de la notificació de l’acord resolutori del recurs de reposició, si és exprés, i, si no ho fós, en el de sis mesos comptats des del dia següent a aquell en que s’hagi produït l’acte presumpte de desestimació del recurs per silenci administratiu. 
+
+**Administració Local** Consells Comarcals
+
+<!-- pàgina 2 -->
+
+**Pàg. 7** 
+
+**Núm. 32 – 14 de febrer de 2019** 
+
+en cap cas la interposició de recursos suspèn l’acció administrativa de cobrament, llevat que se sol·liciti en el mateix termini per interposar-los, i s’acompanyi de la garantia que cobreixi el total del deute tributari. 
+
+Igualment es posa en coneixement dels contribuents i dels altres possibles interessats, que el període de cobrament en voluntària d’aquests rebuts ha estat aprovat per acord del mateix òrgan de gestió tributària i exposat mitjançant edicte en el Butlletí Oficial de la Província i en el taulell d’anuncis de l’ajuntament respectiu. 
+
+Transcorregut el termini d’ingrés en via voluntària, els deutes seran exigits amb els recàrrecs del període executiu determinats a l’article 28 de la Llei 58/2003, de 17 de desembre, general tributària, determinant-se com a lloc per al seu cobrament l’oficina del servei de Gestió Tributària del Consell Comarcal de la selva, Passeig sant salvador, 19 baixos de santa Coloma de Farners, telèfon 902010027. 
+
+santa Coloma de Farners, 21 de gener de 2019 
+
+Juan José Martín Prieto Cap del servei 
+
+
+**Administració Local** Consells Comarcals
+

@@ -1,0 +1,34 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--e43e52"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "17213"
+titol: "Annex d'inversions"
+url: "https://www.seu-e.cat/documents/2972812/15111166/ANNEX+INVERSIONS+2022/2c81a5b8-2ba1-42ef-96e7-278910b46e82"
+data: "2022"
+pdf: "https://www.seu-e.cat/documents/2972812/15111166/ANNEX+INVERSIONS+2022/2c81a5b8-2ba1-42ef-96e7-278910b46e82"
+pagines: 1
+paraules: 216
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|ANNEX D'INVERSIONS||||||
+|---|---|---|---|---|---|
+||DESPESA||FINANÇ|AMENT||
+||TOTAL|SUBVENCIO ICAEN|SUBVENCIÓ PUOSC|FONS PROPIS|% FINANÇAMENT|
+|Inversió nova associada al funcionament operatiu dels serveis.|228.395,87|98.633,00|117.962,87|11.800,00|100%|
+|1 920 62300 MAQUINARIA,INSTAL·LACIONS I UTILLATGE 01|1.000,00|||1.000,00|100%|
+|1 920 62500 MOBILIARI 01|1.000,00|||1.000,00|100%|
+|1 920 62600 EQUIPAMENT INFORMÀTIC 01|1.000,00|||1.000,00|100%|
+|1 920 62900 ALTRES INVERSIONS(MEMORIAL DEMOCRÀTIC)01|3.000,00|||3.000,00|100%|
+|3 172 62300 PROJECTE DE COMUNITAT ENERGÈTICA|98.633,00|98.633,00|||100%|
+|2 342 62300  INFRAESTRUCTURA DE FIBRA ÒPTICA I MILLORA DE  L'ENLLUMENAT I L'ACCESSIBILITAT AL PAVELLÓ D'ESPORTS|50.000,00||50.000,00||100%|
+|1 920 63200 MILLORES A DIVERSOS EQUIPAMENTS MUNICIPALS|67.962,87||67.962,87||100%|
+|8 439 60900 ACONDICIONAMENT DE TERRENYS APARCAMENT AUTOCARAVANES|3.000,00|||3.000,00|100%|
+|8 439 60900 MILLORA RUTES BTT|2.800,00|||2.800,00|100%|
+|Despeses en inversions de caràcter immaterial.|2.000,00<br>~~5.000,00~~|||2000,00<br>~~5.000,00~~|100%|
+|1 920 64100 APLICACIONS INFORMATIQUES 01|2.000,00<br>~~5.000,00~~|||2000,00<br>~~5.000,00~~|100%|
+

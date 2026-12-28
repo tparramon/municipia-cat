@@ -1,0 +1,40 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ba6138"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08244"
+titol: "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 8/13 (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&10/022013023892.pdf"
+data: "2013-10-16"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&10/022013023892.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/422964"
+pagines: 1
+paraules: 166
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Dimecres, 16 d'octubre de 2013 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament de Santa Coloma de Cervelló** 
+
+_ANUNCI_ 
+
+En el Ple de l’Ajuntament de data 26-9-2013 es van prendre els següents acords: 
+
+PRIMER.- Aprovar inicialment la modificació del pressupost 8/2013 de l'exercici actual en els termes de la Memòria del Regidor d’Hisenda, de data 19 de setembre de 2013. 
+
+SEGON.- Aprovar el pla d’inversions que figura en l’expedient i del qual en forma part. 
+
+TERCER.- Exposar el present expedient de modificació de pressupost al públic, mitjançant anunci inserit al Butlletí Oficial de la Província i al tauler d’edictes de l’Ajuntament, durant un termini de quinze dies, perquè els interessats puguin examinar-lo i, si s’escau, presentar reclamacions. De no formular-se'n dintre del termini indicat, l'aprovació inicial esdevindrà definitiva. 
+
+Santa Coloma de Cervelló, 2 d’octubre de 2013 L'alcalde, Gerard Segú López 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002
+

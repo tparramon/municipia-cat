@@ -1,0 +1,215 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--48fb1c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08020"
+titol: "Pressupost i plantilla per a l'any 2017 — Aprovació definitiva (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&02/022017002236.pdf&1"
+data: "2017-02-17"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&02/022017002236.pdf&1"
+fitxa: "https://cido.diba.cat/normativa_local/6744689"
+pagines: 4
+paraules: 2005
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Divendres, 17 de febrer de 2017 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament de Begues** 
+
+## _EDICTE_ 
+
+Un cop finalitzat el període d'exposició pública, i resoltes les al·legacions, en la sessió plenària del 1 de febrer de 2017 ha quedat aprovat de manera definitiva el pressupost general de l'Ajuntament per a l'exercici 2017, aprovat inicialment pel Ple municipal en la sessió de 21 de desembre de 2016, i de conformitat amb el que disposa l'article 169.3 del Text Refós de la Llei Reguladora de les Hisendes Locals, es publica el resum per capítols, així com la plantilla de personal i el catàleg de llocs de treball. 
+
+PRESSUPOST D'INGRESSOS 2017. RESUM PER CAPÍTOLS. 
+
+|CAPÍTOL 1<br>|IMPOSTOS DIRECTES|3.932.000,00|
+|---|---|---|
+|CAPÍTOL 2<br>|IMPOSTOS INDIRECTES|55.000,00|
+|CAPÍTOL 3<br>|TAXES I ALTRES INGRESSOS<br>|2.120.675,00<br>|
+|CAPÍTOL 4<br>|TRANSFERÈNCIES CORRENTS|1.620.842,65|
+|CAPÍTOL 5<br>|INGRESSOS PATRIMONIALS<br>|173.060,00|
+|CAPÍTOL 6<br>|ALIENACIÓ D'INVERSIONS REALS<br>|0,00|
+|CAPÍTOL 7<br>|TRANSFERÈNCIES DE CAPITAL|200.214,77|
+|CAPÍTOL 8<br>|ACTIUS FINANCERS|0,00|
+|CAPÍTOL 9|PASSIUS FINANCERS|0,00|
+|TOTAL||8.101.792,42|
+|T DE DESPESES<br>CAPÍTOL 1<br>|2017. RESUM PER CAPÍTOLS.<br>DESPESES DE PERSONAL|2.984.334,06|
+|CAPÍTOL 2<br>|DESPESES EN BENS CORRENTS I SERVEIS|3.951.414,54|
+|CAPÍTOL 3<br>|DESPESES FINANCERES<br>|33.806,20|
+|CAPÍTOL 4<br>|TRANSFERÈNCIES CORRENTS|410.099,21|
+|CAPÍTOL 6<br>|INVERSIONS REALS<br>|408.426,67|
+|CAPÍTOL 7<br>|TRANSFERÈNCIES DE CAPITAL|0,00|
+|CAPÍTOL 8<br>|ACTIUS FINANCERS|0,00|
+|CAPÍTOL 9|PASSIUS FINANCERS|313.711,74|
+|TOTAL||8.101.792,42|
+
+
+## PRESSUPOST DE DESPESES 2017. RESUM PER CAPÍTOLS. 
+
+## PLANTILLA ANY 2017. 
+
+## FUNCIONARIS. 
+
+|PLAÇA|Grup cotització|Places|S|ituació|Vacants|
+|---|---|---|---|---|---|
+||||Fixes|Interines: Ocupades Auxiliars a)<br>Ocupades Administratius b)||
+|Secretari Interventor|A1|1|1||0|
+|Tècnic d'Administració General|A1|1|1||0|
+|Tècnic gestió|A2|1|1||0|
+|Administratiu|C1|6|3|3 (2a+1b)|0|
+|Auxiliar Administratiu|C2|8|5|3|0|
+|Tècnic Administració Especial|A1|1|||1|
+|Arquitecte|A1|1|1||0|
+|Arquitecte tècnic|A2|2|2||0|
+|Agents de policia local|C1|9|9|0|0|
+|Agents de policia local|C2|1||1|0|
+|Vigilant Municipal|AP|1|1||0|
+|<br>Caporal|C1|2|2||0|
+|Sergent|C1|1|||1|
+|b) Personal d'oficis||||||
+|Director/a biblioteca|A2|1|1||0|
+|Conserge|AP|1|1||0|
+|TOTAL PERSONAL FUNCIONARI||37|28|7|2|
+
+
+1
+
+<!-- pàgina 2 -->
+
+# Divendres, 17 de febrer de 2017 
+
+
+## PERSONAL LABORAL. 
+
+|PLAÇA|Subgrup|Places|S|ituació|
+|---|---|---|---|---|
+||||Fixes|Temporals|
+|B) Sots grup de serveis especials|||||
+|d) Personal d'oficis|||||
+|Oficial 2a (2 ocupades interinament)|AP|2|0|2|
+|Conserge escola|AP|1|1|0|
+|Cap de Brigada|AP|1|1|0|
+|Repartidor (temps parcial ocupada interinament)|AP|1|0|1|
+|Auxiliar administratiu (Ocupades interinament)|C2|3|0|3|
+|Auxiliar Tècnic de manteniment i conserge (Ocupada interinament)|C2|1|0|1|
+|Auxil. Llar Infants (4 ocupades interinament)|C2|4|0|4|
+|Tècnic auxiliar de biblioteca (1 ocupada interinament)|C1|2|1|1|
+|Educadores|C1|8|8|0|
+|Tècnic aux. Joventut i inserció laboral|C1|1|0|1|
+|Tècnic aux. de comunicacions|C1|1|1|0|
+|Tècnic aux. Participació ciutadana i acció social (ocupada interinament)|C1|1|0|1|
+|Directora Llar Infants|A2|1|1|0|
+|Tècnic Medi Ambient i activitats (temps parcial)|A2|2|0|2|
+|Tècnic grau mig territori|A2|1|0|1|
+|Treballador Social|A2|1|0|1|
+|Educador Social|A2|1|0|1|
+|Directora cultura, tècnica cultura i normalització ling.|A1|1|1|0|
+|Psicòleg (tempsparcial)|A1|1|0|1|
+|TOTAL PERSONAL LABORAL||34|14|20|
+
+
+## _Continua en la pàgina següent_ 
+
+
+2
+
+<!-- pàgina 3 -->
+
+# Divendres, 17 de febrer de 2017 
+
+
+## CATÀLEG LLOCS DE TREBALL ANY 2017 FUNCIONARIS. 
+
+|LLOCS DE TREBALL||GRUP|<br>DESTÍ|IMPORT<br>DESTÍ|LLOCS<br>TOTAL<br>INT.<br>FIX|COMPLEMENT<br>ESPECÍFIC|COMPLEMENT<br>PRODUCTIVITAT|COMPLEMENT<br>PERILLOSITAT|COMPLEMENT<br>NOCTURNITAT|JORNADES<br>ESPECIALS|TASQUES<br>ADMINIST.|TOTAL DESTÍ +<br>COMPLEMENTS|TOTAL D+C<br>ANUALS|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|AUXILIAR ADMINISTRATIU|CENTRE CIVIC/CULTURA|C2|11|242,40|1<br>1|444,89||||||687,29|9.622,00|
+|DIRECTORA BIBLIOTECA|CENTRE CIVIC/CULTURA|A2|19|425,64|1<br>1|1.013,24||||||1.438,89|20.144,45|
+|CAPORAL CAP|POLICIA|C1|11|288,21|1<br>1|964,79||61,86|236,61|236,61||1.788,09|25.033,22|
+|CAPORAL|POLICIA|C1|11|242,40|1<br>1|551,88||61,86|236,61|236,61||1.329,37|18.611,15|
+|AGENT 1|POLICIA|C1|11|242,40|1<br>1|550,89||61,86|236,61|236,61||1.328,38|18.597,29|
+|AGENT 2|POLICIA|C1|11|242,40|1<br>1|555,37||61,86|236,61|236,61||1.332,86|18.659,99|
+|AGENT 3|POLICIA|C1|11|242,40|3<br>3|521,65||61,86|236,61|236,61||1.299,13|18.187,85|
+|AGENT 4|POLICIA|C2|11|242,40|1<br>1|520,84||61,86|236,61|236,61||1.298,33|18.176,56|
+|AGENT 5|POLICIA|C1|11|242,40|4<br>1<br>3|550,09||61,86|236,61|236,61||1.327,57|18.586,01|
+|VIGILANT MUNICIPAL|POLICIA|AP|11|242,40|1<br>1|659,18||61,86||236,61|134,62|1.334,67|18.685,41|
+|SECRETARI INTERVENTOR|SECRETARIA INTERVENCIÓ|A1|30|988,22|1<br>1|2.446,34||||||3.434,57|48.083,94|
+|TÈCNIC DE SUPORT JURIDIC<br>|SECRETARIA INTERVENCIÓ<br>|A1|26|712,24|1<br>1|1.603,26||||||2.315,50|32.417,03|
+|TÈCNIC DE GESTIÓ<br>PRESSUPOSTÀRIA|SECRETARIA INTERVENCIÓ|A2|22|520,09|1<br>1|1.487,24||||||2.007,32|23.425,48|
+|TÈCNIC ADMINISTRATIU ESPECIAL|SECRETARIA INTERVENCIÓ|A1|22|520,09|1|1.334,15||||||1.854,24|4.320,38|
+|ADMINISTRATIU TRESORERIA|SECRETARIA INTERVENCIÓ<br>|C1|13|288,21|1<br>1|1.375,78||||||1.663,99|23.295,89|
+|ADMINISTRATIU|SECRETARIA INTERVENCIÓ|C1|13|288,21|1<br>1|857,48||||||1.145,69|16.039,71|
+|ADMINISTRATIVA RRHH|SECRETARIA INTERVENCIÓ<br>|C1|13|288,21|1<br>1|861,36||||||1.149,58|16.094,06|
+|AUX. ADM. SECRETARIA|SECRETARIA INTERVENCIÓ|C2|11|242,40|1<br>1|444,89||||||687,29|9.622,00|
+|AUX. ADM. INTERVENCIÓ|SECRETARIA INTERVENCIÓ<br>|C2|11|242,40|1<br>1|444,89||||||687,29|9.622,00|
+|ADMINISTRATIU SECRETARI<br>JUTJAT DE PAU|SECRETARIA INTERVENCIÓ|C1|13|288,21|1<br>1|857,48||||||1.145,69|16.039,65|
+|ADMINISTRATIU CAP OAC|SECRETARIA INTERVENCIÓ|C1|13|288,21|1<br>1|957,13||||||1.245,34|17.434,80|
+|AUX. ADM.1 OAC|SECRETARIA INTERVENCIÓ<br>|C2|11|242,40|1<br>1|622,02||||||864,42|12.101,83|
+|AUX. ADM. 2 OAC|SECRETARIA INTERVENCIÓ|C2|11|242,40|1<br>1|584,68||||||827,08|11.579,13|
+|SECRETARI ALCALDIA|SECRETARIA INTERVENCIÓ|C2|11|242,40|1<br>1|632,47|177,50|||||1.052,37|14.733,17|
+|ARQUITECTE CAP SSTT|SERVEIS TERRITORIALS|A1|28|849,14|1<br>1|2.225,63||||||3.074,77|43.046,80|
+|ARQUITECTE TÈCNIC<br>OBRA PÚBLICA|SERVEIS TERRITORIALS|A2|18|402,73|1<br>1|1.525,32||||||1.928,05|26.992,73|
+|ARQUITECTE TÈCNIC<br>DISCIP. URBANIST.|SERVEIS TERRITORIALS|A2|18|402,73|1<br>1|1.013,24|204,02|||||1.619,99|22.679,89|
+|ADMINISTRATIU<br>CAP UNITAT SSTT|SERVEIS TERRITORIALS|C1|13|288,21|1<br>1|909,75||||||1.197,96|16.771,43|
+|AUX. ADMINISTRATIU 1|SERVEIS TERRITORIALS|C2|11|242,40|1<br>1|612,50|177,50|||||1.032,40|14.453,54|
+|AUX. ADMINISTRATIU 2|SERVEIS TERRITORIALS|C2|11|242,40|1<br>1|444,89|177,50|||||864,78|12.106,97|
+|CONSERGE INSTAL. MUNICIPALS|SERVEIS TERRITORIALS|AP|11|242,40|1<br>1|929,12||||||1.171,52|16.401,24|
+||TOTAL||||35<br>7<br>28|||||||||
+
+
+3
+
+<!-- pàgina 4 -->
+
+# Divendres, 17 de febrer de 2017 
+
+
+## LLOCS DE TREBALL ANY 2017 LABORALS. 
+
+|LLOCS DE TREBALL||GRUP|DESTÍ|IMPORT<br>DESTÍ|LLOCS<br>TEMPORAL<br>FIX|COMPLEMENT<br>ESPECÍFIC|COMPLE.<br>PRODUCT.|JORNADES<br>ESPECIALS|C. COORDIN. EDUCACIO TOTAL|COMPLEMENTS +<br>DESTÍ|TOTAL COMPLEMENT +<br>DESTÍ ANY|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|CAP BRIGADA|BRIGADA|AP|11|242,40|1|947,40||323,65||1.513,44|21.188,17|
+|OFICIAL 2ªBRIGADA|BRIGADA|AP|10|219,52|1|534,91||323,65||1.078,07|15.093,01|
+|OFICIAL 2ªBRIGADA<br>|BRIGADA<br>|AP|10|219,52|1|534,91||161,82||916,24|12.827,41|
+|REPARTIDOR/NOTIFICADOR<br>|BRIGADA|AP|10|94,08|1|250,48||||344,56|4.823,83|
+|DIRECTORA CC I TÈCNIC CULTURA<br>I NORMALIT. LINGÜÍSTICA<br>|CULTURA|A1|26|712,23|1|163,38||374,78|222,93|1.473,32|20.626,52|
+|TÈCNIC AUXILIAR BIBLIOTECA|CULTURA|C1|13|288,21|1<br>1|478,47||||766,68|10.733,47|
+|AUXILIAR ADMINISTRATIU CC I<br>BIBLIOTECA<br>|CULTURA|C2|11|242,40|1|406,59||||648,99|9.085,86|
+|AUXILIAR TÈCNIC DE<br>MANTENIMENT I CONSERGE CC<br>|CULTURA|C2|11|242,40|1|534,91||||777,31|10.882,28|
+|TÈCNIC AUX. JOVENTUT I<br>INSERCIÓ LABORAL|JOVENTUT I PROM.<br>ECONÒMICA|C1|13|288,21|1|387,81|230,54|||906,56|12.691,88|
+|DIRECTORA LLAR<br>|LLAR INFANTS|A2|18|402,73|1|924,13||||1.326,85|18.575,96|
+|PSICÒLOGA|LLAR INFANTS|A1|26|305,26|1|124,70||||429,96|6.019,47|
+|EDUCADORA LLAR 1|LLAR INFANTS|C1|13|288,21|1|1.047,38||||1.335,59|18.698,21|
+|EDUCADORA LLAR 2|LLAR INFANTS|C1|13|288,21|1|1.004,63||||1.292,83|18.099,68|
+|EDUCADORA LLAR 3|LLAR INFANTS|C1|13|288,21|1|835,32||||1.123,53|15.729,39|
+|EDUCADORA LLAR 4|LLAR INFANTS|C1|13|288,21|1|832,15||||1.120,36|15.684,98|
+|EDUCADORA LLAR 5|LLAR INFANTS|C1|13|288,21|1|826,96||||1.115,17|15.612,43|
+|EDUCADORA LLAR 6|LLAR INFANTS|C1|13|288,21|1|825,38||||1.113,59|15.590,29|
+|EDUCADORA LLAR 7|LLAR INFANTS|C1|13|288,21|1|815,28||||1.103,49|15.448,90|
+|EDUCADORA LLAR 8|LLAR INFANTS|C1|13|288,21|1|664,18||||952,39|13.333,40|
+|AUX. EDUCADORA|LLAR INFANTS|C2|11|242,40|4|406,59||||648,99|9.085,86|
+|CONSERGE<br>|LLAR INFANTS<br>|AP|10|219,52|1|515,47||||734,98|10.289,75|
+|TÈCNIC AUX. PARTICIPACIÓ<br>CIUTADANA|PARTICIPACIÓ CIUTADANA|C1|13|288,21|1|387,82||||676,03|9.464,43|
+|AUXILIAR ADMINISTRATIU SERVEIS<br>SOCIALS|SERVEIS SOCIALS|C2|11|242,40|1|406,59||||648,99|9.085,86|
+|TREBALLADOR SOCIAL|SERVEIS SOCIALS|A2|18|382,32|1|931,46||||1.313,79|18.393,02|
+|EDUCADOR SOCIAL|SERVEIS SOCIALS|A2|18|382,32|1|883,80||||1.266,13|17.725,79|
+|AUXILIAR ADMINISTRATIU<br>|SERVEIS TERRITORIALS|C2|11|242,40|1|444,89||||687,28|9.621,95|
+|ENGINYER TÈCNIC|SERVEIS TERRITORIALS|A2|18|189,88|1|825,20||||1.015,08|14.211,14|
+|TÈCNIC CONTROL SERVEIS|SERVEIS TERRITORIALS|A2|18|402,73|1|1.013,24||||1.415,97|19.823,58|
+|TÈCNIC MEDI AMBIENT<br>|SERVEIS TERRITORIALS|A2|18|92,06|1|400,08|536,76|||1.028,90|14.404,65|
+|TÈCNIC AUX. COMUNICACIONS<br>INFORMÀTICA|TECNOLOGIES DE LA<br>INFORMACIÓ|C1|13|288,21|1<br>20<br>14|387,82||||676,03|9.464,43|
+
+
+Begues, 2 de febrer de 2017 La secretària interventora, Montserrat Ferrarons Pallach 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002 
+
+4
+

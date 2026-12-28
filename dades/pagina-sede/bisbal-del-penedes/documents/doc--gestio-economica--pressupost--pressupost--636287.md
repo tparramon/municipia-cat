@@ -1,0 +1,200 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--636287"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43028"
+titol: "Estat de liquidació d&#039;ingressos exercici corrent 2020"
+url: "https://bisbalpenedes.eadministracio.cat/preview-document/3bcc2a9b-4ecc-4e3f-8fc9-d4f8e39bcca8"
+pdf: "https://bisbalpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmiDs8x_tpLeiryvVCNMStfBQTbQ84Fnsc5JXyGUGPCnZqWYoXgnbC3WSWA2w1Bd32xBcahb6P1Bdm4H3A-xDMzrVgdRHAbb52E-wzMfM163xfakwjXm_3_IL_zUeGM-gTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pagines: 5
+paraules: 2827
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+Imprès el 02/03/2021 a les 
+
+11:29 
+
+## AJUNTAMENT DE LA BISBAL DEL PENEDÈS 
+
+Exercici: 2020 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS 
+
+Període de llistat des de: 01/01/2020 fins a: 31/12/2020 
+
+|**_APLICACIÓ_**|**_DESCRIPCIÓ_**|**_PREVISIONS_**|**_PRESSUPOST_**|**_ÀRIES_**|**_DRETS_**|**_DRETS_**|**_DRETS_**|**_DRETS_**|**_RECAPTACIÓ_**|**_DRETS PEND._**|**_EXCÉS/_**|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**_PRESSUPOSTÀRIA_**|||||**_RECONEGUTS_**|**_ANUL·LATS_**|**_CANCEL·LATS_**|**_RECONEGUTS_**|**_NETA_**<br>**_DE C_**|**_OBRAMENT A 31_**|**_DEFECTE_**|
+|||**_INICIALS_**|**_MODIF._**|**_DEFINITIVES_**||||**_NETS_**||**_DE DESEMBRE_**|**_PREVISIÓ_**|
+|**Capítol**|**1**<br>**Impostos d**|**irectes.**||||||||||
+|2020-11200|IMPOST SOBRE BÉNS<br>IMMOBLES. Béns immobles<br>de naturalesa rústica|15.000,00|0,00|15.000,00|13.344,44|445,69|0,00|12.898,75|11.963,52|935,23|-2.101,25|
+|2020-11300|IMPOST SOBRE BÉNS<br>IMMOBLES. Béns immobles<br>de naturalesa urbana|1.820.000,00|0,00|1.820.000,00|1.805.202,00|15.907,93|0,00|1.789.294,07|1.563.264,33|226.029,74|-30.705,93|
+|2020-11400|IMPOST SOBRE BÉNS<br>IMMOBLES. Béns immobles<br>de característiques especials|158.537,84|0,00|158.537,84|158.537,84|0,00|0,00|158.537,84|158.537,84|0,00|0,00|
+|2020-11500|IMPOST SOBRE VEHICLES<br>DE TRACCIÓ MECÀNICA|236.000,00|0,00|236.000,00|239.037,04|4.567,54|0,00|234.469,50|163.529,11|70.940,39|-1.530,50|
+|2020-11600|IMPOST SOBRE L’INCREM<br>ENT DEL VALOR DELS<br>TERRENYS DE NATURALE<br>SA URBANA|50.000,00|0,00|50.000,00|110.566,96|5.679,54|0,00|104.887,42|85.864,95|19.022,47|54.887,42|
+|2020-13000|IMPOST SOBRE ACTIVITATS<br>ECONÒMIQUES|180.000,00|0,00|180.000,00|223.392,93|29.815,27|0,00|193.577,66|185.554,84|8.022,82|13.577,66|
+|**Capítol**|**1**|**2.459.537,84**|**0,00**|**2.459.537,84**|**2.550.081,21**|**56.415,97**|**0,00**|**2.493.665,24**|**2.168.714,59**|**324.950,65**|**34.127,40**|
+|**Capítol**|**2**<br>**Impostos in**|**directes.**||||||||||
+|2020-29000|IMPOST SOBRE CONSTRUC<br>CIONS, INSTAL·LACIONS I<br>OBRES|300.000,00|0,00|300.000,00|248.811,16|6.005,55|0,00|242.805,61|234.866,23|7.939,38|-57.194,39|
+|**Capítol**|**2**|**300.000,00**|**0,00**|**300.000,00**|**248.811,16**|**6.005,55**|**0,00**|**242.805,61**|**234.866,23**|**7.939,38**|**-57.194,39**|
+|**Capítol**|**3**<br>**Taxes, preu**|**s públics i altres ingre**|**ssos.**|||||||||
+|2020-30200|TAXA SERVEI DE RECOLLID<br>A D’ESCOMBRARIES|394.000,00|0,00|394.000,00|395.025,25|1.715,00|0,00|393.310,25|340.186,09|53.124,16|-689,75|
+|2020-30900|TAXA CEMENTIRI|7.000,00|0,00|7.000,00|8.675,00|0,00|0,00|8.675,00|8.297,00|378,00|1.675,00|
+|2020-31200|TAXA LLAR D’INFANTS|30.000,00|0,00|30.000,00|20.465,00|1.701,00|0,00|18.764,00|17.549,00|1.215,00|-11.236,00|
+|2020-31201|TAXA MENJADOR ESCOLAR|200,00|0,00|200,00|2.820,00|275,00|0,00|2.545,00|2.389,00|156,00|2.345,00|
+|2020-31901|TAXA SERVEIS CULTURAL|300,00|0,00|300,00|550,00|0,00|0,00|550,00|550,00|0,00|250,00|
+
+
+Pàg. 1
+
+<!-- pàgina 2 -->
+
+**ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+
+11:29 
+
+## AJUNTAMENT DE LA BISBAL DEL PENEDÈS 
+
+Exercici: 2020 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS 
+
+Període de llistat des de: 01/01/2020 fins a: 31/12/2020 
+
+|**_APLICACIÓ_**<br>|**_DESCRIPCIÓ_**|**_PREVISIONS_**|**_PRESSUPOST_**|**_ÀRIES_**|**_DRETS_**|**_DRETS_**|**_DRETS_**|**_DRETS_**|**_RECAPTACIÓ_**|**_DRETS PEND._**|**_EXCÉS/_**|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**_PRESSUPOSTÀRIA_**|||||**_RECONEGUTS_**|**_ANUL·LATS_**|**_CANCEL·LATS_**|**_RECONEGUTS_**|**_NETA_**<br>**_DE C_**|**_OBRAMENT A 31_**|**_DEFECTE_**|
+|||**_INICIALS_**|**_MODIF._**|**_DEFINITIVES_**||||**_NETS_**||**_DE DESEMBRE_**|**_PREVISIÓ_**|
+||S: MEMÒRIA, MATEMÀTI<br>QUES, LLIBRE, ETC.|||||||||||
+|2020-32100|TAXA LLICÈNCIES<br>URBANÍSTIQUES|43.000,00|0,00|43.000,00|46.294,75|0,00|0,00|46.294,75|45.836,64|458,11|3.294,75|
+|2020-32200|TAXA CÈDULES D’HABITA<br>BILITAT I LLICÈNCIES DE<br>PRIMERA OCUPACIÓ|1.000,00|0,00|1.000,00|35,15|0,00|0,00|35,15|0,00|35,15|-964,85|
+|2020-32500|TAXA EXPEDICIÓ DE<br>DOCUMENTS I CERTIFIC<br>ATS URBANÍSTICS|400,00|0,00|400,00|450,00|0,00|0,00|450,00|450,00|0,00|50,00|
+|2020-32900|TAXA LLICÈNCIA D’ACTIVI<br>TATS ECONÒMIQUES|35.000,00|0,00|35.000,00|408,48|0,00|0,00|408,48|408,48|0,00|-34.591,52|
+|2020-33100|TAXA ENTRADA DE<br>VEHICLES|4.000,00|0,00|4.000,00|4.256,50|0,00|0,00|4.256,50|4.014,50|242,00|256,50|
+|2020-33200|TAXA UTILITZACIÓ<br>PRIVATIVA SUBMINIS<br>TRADORA ENERGIA<br>ELÈCTRICA|53.000,00|0,00|53.000,00|71.785,59|0,00|0,00|71.785,59|71.785,59|0,00|18.785,59|
+|2020-33300|TAXA UTILITZACIÓ<br>PRIVATIVA EMPRESES<br>TELEFONIA MÒBIL|3.000,00|0,00|3.000,00|5.092,25|0,00|0,00|5.092,25|5.092,25|0,00|2.092,25|
+|2020-33800|COMPENSACIÓ TELEFÓNI<br>CA DE ESPAÑA, S.A|15.000,00|0,00|15.000,00|3.549,62|0,00|0,00|3.549,62|3.549,62|0,00|-11.450,38|
+|2020-33900|TAXA VENDA AMBULANT|1.000,00|0,00|1.000,00|679,06|0,00|0,00|679,06|679,06|0,00|-320,94|
+|2020-34201|PREU PÚBLIC CASAL<br>D’ESTIU I NADAL|13.000,00|0,00|13.000,00|6.741,00|0,00|0,00|6.741,00|6.741,00|0,00|-6.259,00|
+|2020-34300|PREU PÚBLIC ACTIVITATS<br>ESPORTIVES - GIMNÀSTICA|4.000,00|0,00|4.000,00|2.370,00|0,00|0,00|2.370,00|2.225,00|145,00|-1.630,00|
+|2020-34900|PREU PÚBLIC PISCINA|21.000,00|0,00|21.000,00|0,00|0,00|0,00|0,00|0,00|0,00|-21.000,00|
+|2020-34901|PREU PÚBLIC SERVEI DE<br>PODÒLEG|500,00|0,00|500,00|267,00|0,00|0,00|267,00|267,00|0,00|-233,00|
+|2020-35900|INTERESSOS DE DEMORA|0,00|0,00|0,00|0,00|15,53|0,00|-15,53|-15,53|0,00|-15,53|
+|2020-39300|INTERESSOS DE MORA|15.000,00|0,00|15.000,00|14.800,00|0,00|0,00|14.800,00|14.776,74|23,26|-200,00|
+
+<!-- pàgina 3 -->
+
+**ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+
+11:29 
+
+## AJUNTAMENT DE LA BISBAL DEL PENEDÈS 
+
+Exercici: 2020 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS 
+
+Període de llistat des de: 01/01/2020 fins a: 31/12/2020 
+
+|**_APLICACIÓ_**|**_DESCRIPCIÓ_**|**_PREVISION_**|**_S PRESSUPOST_**|**_ÀRIES_**|**_DRETS_**|**_DRETS_**|**_DRETS_**|**_DRETS_**|**_RECAPTACIÓ_**|**_DRETS PEND._**|**_EXCÉS/_**|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**_PRESSUPOSTÀRIA_**|||||**_RECONEGUTS_**|**_ANUL·LATS_**|**_CANCEL·LATS_**|**_RECONEGUTS_**|**_NETA_**<br>**_DE C_**|**_OBRAMENT A 31_**|**_DEFECTE_**|
+|||**_INICIALS_**|**_MODIF._**|**_DEFINITIVES_**||||**_NETS_**||**_DE DESEMBRE_**|**_PREVISIÓ_**|
+|2020-39600|QUOTES URBANÍSTIQUES<br>DEL POLÍGON INDUSTRIAL|1,00|0,00|1,00|0,00|0,00|0,00|0,00|0,00|0,00|-1,00|
+|2020-39900|ALTRES INGRESSOS<br>DIVERSOS|5.000,00|0,00|5.000,00|15.380,19|865,21|0,00|14.514,98|14.514,98|0,00|9.514,98|
+|**Capítol**|**3**|**645.401,00**|**0,00**|**645.401,00**|**599.644,84**|**4.571,74**|**0,00**|**595.073,10**|**539.296,42**|**55.776,68**|**-50.327,90**|
+|**Capítol**|**4**<br>**Transferènci**|**es corrents.**||||||||||
+|2020-42000|Participació en tributs de<br>l’Estat|605.574,14|0,00|605.574,14|722.673,67|9.835,21|0,00|712.838,46|712.838,46|0,00|107.264,32|
+|2020-45000|Fons de Cooperació de<br>Catalunya|104.000,00|0,00|104.000,00|52.101,41|0,00|0,00|52.101,41|52.101,41|0,00|-51.898,59|
+|2020-45001|Programa Jutjat de Pau|3.000,00|0,00|3.000,00|3.000,00|0,00|0,00|3.000,00|3.000,00|0,00|0,00|
+|2020-45030|Transferències corrents en<br>compliment de convenis<br>subscrits amb la comunitat<br>autònoma en matèria<br>d’educació.|0,00|0,00|0,00|32.057,14|0,00|0,00|32.057,14|32.057,14|0,00|32.057,14|
+|2020-45050|Programa Garantia Juvenil|1,00|0,00|1,00|0,00|0,00|0,00|0,00|0,00|0,00|-1,00|
+|2020-45060|Retorn orgànica ARC|11.268,00|0,00|11.268,00|6.437,94|0,00|0,00|6.437,94|6.437,94|0,00|-4.830,06|
+|2020-45080|PUOSC manteniment|43.058,45|0,00|43.058,45|0,00|0,00|0,00|0,00|0,00|0,00|-43.058,45|
+|2020-451|D’organismes autònoms i<br>agències de les comunitats<br>autònomes.|0,00|0,00|0,00|48.887,51|0,00|0,00|48.887,51|48.887,51|0,00|48.887,51|
+|2020-46101|Programa escoles bressols|16.625,00|0,00|16.625,00|18.287,50|0,00|0,00|18.287,50|18.287,50|0,00|1.662,50|
+|2020-46102|Programa piscines|6.895,20|0,00|6.895,20|0,00|0,00|0,00|0,00|0,00|0,00|-6.895,20|
+|2020-46103|Programa peridomèstics|5.446,40|0,00|5.446,40|0,00|0,00|0,00|0,00|0,00|0,00|-5.446,40|
+|2020-46104|Actuacions incloses al Catàleg<br>cultural|6.133,00|0,00|6.133,00|0,00|0,00|0,00|0,00|0,00|0,00|-6.133,00|
+|2020-46105|Activitats culturals|1.193,17|0,00|1.193,17|1.193,17|0,00|0,00|1.193,17|1.193,17|0,00|0,00|
+|2020-46106|Subvenció reactivació|0,00|0,00|0,00|21.052,91|0,00|0,00|21.052,91|10.526,46|10.526,45|21.052,91|
+
+<!-- pàgina 4 -->
+
+**ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+
+11:29 
+
+## AJUNTAMENT DE LA BISBAL DEL PENEDÈS 
+
+Exercici: 2020 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS 
+
+Període de llistat des de: 01/01/2020 fins a: 31/12/2020 
+
+|**_APLICACIÓ_**<br>|**_DESCRIPCIÓ_**|**_PREVISION_**|**_S PRESSUPOST_**|**_ÀRIES_**|**_DRETS_**|**_DRETS_**|**_DRETS_**|**_DRETS_**|**_RECAPTACIÓ_**|**_DRETS PEND._**|**_EXCÉS/_**|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**_PRESSUPOSTÀRIA_**|||||**_RECONEGUTS_**|**_ANUL·LATS_**|**_CANCEL·LATS_**|**_RECONEGUTS_**|**_NETA_**<br>**_DE C_**|**_OBRAMENT A 31_**|**_DEFECTE_**|
+|||**_INICIALS_**|**_MODIF._**|**_DEFINITIVES_**||||**_NETS_**||**_DE DESEMBRE_**|**_PREVISIÓ_**|
+||ocupacional i econòmica -<br>Covid-19|||||||||||
+|2020-46200|Subvenció Xarxa d'Ocupació<br>del Baix Penedès|0,00|17.400,00|17.400,00|4.590,00|0,00|0,00|4.590,00|4.590,00|0,00|-12.810,00|
+|2020-46300|Participació Mancomunitat de<br>l’Albornar|1,00|0,00|1,00|32.925,00|0,00|0,00|32.925,00|30.000,00|2.925,00|32.924,00|
+|2020-46500|Retorn conveni amb el CCBP<br>en matèria d’ocupació|14.125,33|0,00|14.125,33|13.920,00|0,00|0,00|13.920,00|13.920,00|0,00|-205,33|
+|2020-47000|Aportació IDIADA per a les<br>festes|3.600,00|0,00|3.600,00|0,00|0,00|0,00|0,00|0,00|0,00|-3.600,00|
+|2020-47001|Retorn recollida selectiva<br>Ecoembes, Saicanatur i<br>Ecovidrio|52.000,00|0,00|52.000,00|32.238,25|0,00|0,00|32.238,25|30.056,79|2.181,46|-19.761,75|
+|**Capítol**|**4**|**872.920,69**|**17.400,00**|**890.320,69**|**989.364,50**|**9.835,21**|**0,00**|**979.529,29**|**963.896,38**|**15.632,91**|**89.208,60**|
+|**Capítol**|**5**<br>**Ingressos pa**|**trimonials.**||||||||||
+|2020-52000|INTERESSOS DE DIPÒSITS|50,00|0,00|50,00|0,00|0,00|0,00|0,00|0,00|0,00|-50,00|
+|2020-54100|ARRENDAMENTS DE<br>FINQUES URBANES|6.156,00|0,00|6.156,00|2.340,00|0,00|0,00|2.340,00|2.340,00|0,00|-3.816,00|
+|2020-55000|CONCESSIONS ADMINIST<br>RATIVES – SERVEI AIGUA|11.954,60|0,00|11.954,60|12.578,08|0,00|0,00|12.578,08|12.578,08|0,00|623,48|
+|2020-55001|CONCESSIONS ADMINIST<br>RATIVES – TELECOMU<br>NICACIONS|2.000,00|0,00|2.000,00|12.000,00|0,00|0,00|12.000,00|6.000,00|6.000,00|10.000,00|
+|2020-55002|CONCESSIONS ADMINIST<br>RATIVES – ANTENES|800,00|0,00|800,00|0,00|0,00|0,00|0,00|0,00|0,00|-800,00|
+|2020-55003|CONCESSIONS ADMINIST<br>RATIVES – BAR PISCINA<br>D’ESTIU|650,00|0,00|650,00|0,00|0,00|0,00|0,00|0,00|0,00|-650,00|
+|2020-55004|CONCESSIONS ADMINIST<br>RATIVES – BAR FESTA<br>MAJOR|755,00|0,00|755,00|0,00|0,00|0,00|0,00|0,00|0,00|-755,00|
+|**Capítol**|**5**|**22.365,60**|**0,00**|**22.365,60**|**26.918,08**|**0,00**|**0,00**|**26.918,08**|**20.918,08**|**6.000,00**|**4.552,48**|
+
+<!-- pàgina 5 -->
+
+11:29 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## AJUNTAMENT DE LA BISBAL DEL PENEDÈS 
+
+Exercici: 2020 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS 
+
+Període de llistat des de: 01/01/2020 fins a: 31/12/2020 
+
+|**_APLICACIÓ_**|**_DESCRIPCIÓ_**|**_PREVISIO_**|**_NS PRESSUPOSTÀ_**|**_RIES_**|**_DRETS_**|**_DRETS_**|**_DRETS_**|**_DRETS_**|**_RECAPTACIÓ_**|**_DRETS PEND._**|**_EXCÉS/_**|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**_PRESSUPOSTÀRIA_**|||||**_RECONEGUTS_**|**_ANUL·LATS_**|**_CANCEL·LATS_**|**_RECONEGUTS_**|**_NETA_**<br>**_DE C_**|**_OBRAMENT A 31_**|**_DEFECTE_**|
+|||**_INICIALS_**|**_MODIF._**|**_DEFINITIVES_**||||**_NETS_**||**_DE DESEMBRE_**|**_PREVISIÓ_**|
+|**Capítol**|**6**<br>**Alienació d’**|**inversions reals.**||||||||||
+|2020-60000|VENDA DE SOLARS|150.000,00|0,00|150.000,00|0,00|0,00|0,00|0,00|0,00|0,00|-150.000,00|
+|**Capítol**|**6**|**150.000,00**|**0,00**|**150.000,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**-150.000,00**|
+|**Capítol**|**7**<br>**Transferènc**|**ies de capital.**||||||||||
+|2020-751|D’organismes autònoms i<br>agències de les comunitats<br>autònomes.|0,00|25.081,47|25.081,47|0,00|0,00|0,00|0,00|0,00|0,00|-25.081,47|
+|2020-76101|SUBVENCIÓ DIPUTACIÓ<br>PAM|1,00|224.765,00|224.766,00|0,00|0,00|0,00|0,00|0,00|0,00|-224.766,00|
+|2020-76102|SUBVENCIÓ FRANGES<br>FORESTALS|11.636,40|0,00|11.636,40|0,00|0,00|0,00|0,00|0,00|0,00|-11.636,40|
+|2020-76103|Subvenció Diputació PAM<br>2017 (Centre cívic de la<br>Miralba)|0,00|4.585,85|4.585,85|0,00|0,00|0,00|0,00|0,00|0,00|-4.585,85|
+|2020-76104|Subvenció Diputació habitatg<br>es socials (Cases dels<br>mestres)|0,00|20.000,00|20.000,00|0,00|0,00|0,00|0,00|0,00|0,00|-20.000,00|
+|**Capítol**|**7**|**11.637,40**|**274.432,32**|**286.069,72**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**-286.069,72**|
+|**Capítol**|**8**<br>**Actius finan**|**cers.**||||||||||
+|2020-83000|REINTEGRAMENTS DE<br>PRÉSTECS DE FORA DEL<br>SECTOR PÚBLIC A CURT<br>TERMINI|6.000,00|0,00|6.000,00|0,00|0,00|0,00|0,00|0,00|0,00|-6.000,00|
+|2020-87000|Per a despeses generals.|0,00|739.193,67|739.193,67|0,00|0,00|0,00|0,00|0,00|0,00|-739.193,67|
+|2020-87010|Per a despeses amb finançam<br>ent afectat.|0,00|321.703,89|321.703,89|0,00|0,00|0,00|0,00|0,00|0,00|-321.703,89|
+|**Capítol**|**8**|**6.000,00**|**1.060.897,56**|**1.066.897,56**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**-1.066.897,56**|
+|**_TOTAL_**||**4.467.862,53**|**1.352.729,88**|**5.820.592,41**|**4.414.819,79**|**76.828,47**|**0,00**|**4.337.991,32**|**3.927.691,70**|**410.299,62**|**-1.482.601,09**|
+

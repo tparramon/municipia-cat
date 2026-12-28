@@ -1,0 +1,102 @@
+---
+id: "doc--serveis-i-tramits--tramits--sol-licitud-d-acces-a-la-informacio-publica--f38f87"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
+municipi: "08020"
+titol: "Informe anual de sol·licitud d'accés a la informació pública 2026"
+url: "https://seu-e.cat/documents/2261006/18700789/Informe+anual+de+sol%C2%B7licitud+d%27acc%C3%A9s+a+la+informaci%C3%B3+p%C3%BAblica+2026/25dbadac-21b9-4382-b293-a4086a16fb19"
+data: "2026"
+pdf: "https://seu-e.cat/documents/2261006/18700789/Informe+anual+de+sol%C2%B7licitud+d%27acc%C3%A9s+a+la+informaci%C3%B3+p%C3%BAblica+2026/25dbadac-21b9-4382-b293-a4086a16fb19"
+pagines: 1
+paraules: 950
+extraccio: "xlsx"
+motor: "6"
+---
+ACCÉS A LA INFORMACIÓ PÚBLICA 2026
+
+DATA D'ENTRADA | ID EXPEDIENT | ANY | ÀMBIT TEMÀTIC | CANAL | DIES (per donar resposta) | DESCRIPCIÓ | Pendent | En curs | Resolt | No procedeix / Desestimat | No consta | MOTIU DENEGACIÓ/INADMISSIÓ/ACCÉS PARCIAL
+
+19/10/2026 | 1314-4869-2026 | 2026 | Urbanisme | Telemàtic | 2 | COMUNICACIO DE LA RECLAMACIO DE LA COMISSIO DE GARANTIA DEL DRET D'ACES A LA INFORMACIO PUBLICA (GAIP) | | | X
+
+27/09/2026 | 1314-4836-2026 | 2026 | Urbanisme | Telemàtic | 2 | SOL·LICITUD ACCES INFORMACIO PUBLICA DOCUMENTACIO DIAGNOSI I ESTRATEGIES PER A LA PRESERVACIO DEL PAISATGE I EL DESENVOLUPAMENT URBANISTIC DE L'AMBIT DE LA RECTORIA | | | X
+
+14/10/2026 | 1314-4760-2026 | 2026 | Urbanisme | Telemàtic | 6 | PETICIO INFORMES TECNICS PER TRASLLAT DE CONTENIDORS DE FERRAN MUÑOZ 78 A JAUME I 19. | | | X
+
+28/09/2026 | 1314-4596-2026 | 2026 | Urbanisme | Telemàtic | 8 | ACCES A LA INFORMACIO PUBLICA EXPEDIENT HABITATGE US TURISTIC FERRAN MUÑOZ 63 | | | X
+
+30/09/2026 | 1314-4588-2026 | 2026 | Personal / Processos Selectius / RRHH | Telemàtic | 1 | EXÈMENS DE CONVOCATÒRIES ANTERIORS | | | X
+
+22/09/2026 | 1314-4587-2026 | 2026 | Personal / Processos Selectius / RRHH | Telemàtic | 9 | Sol·licitud d'accés a la informació pública | | | X
+
+15/09/2026 | 1314-4356-2026 | 2026 | Urbanisme | Telemàtic | 3 | INFORMACIÓ NÚMERO LLICENCIA ACTIVITAT SUSHI PL ATENEU 5 LOCAL 2 | | | X
+
+05/09/2026 | 1314-4227-2026 | 2026 | Carrecs electes | Telemàtic | 5 | SOL·LICITUD D'ACCES A LA INFORMACIO - CARRECS ELECTES - INFORMACIO PROMOCIO HABITATGES AMB PROTECCIO OFICIAL DE LA COOPERATIVA "EL CELLER" | | | X
+
+03/09/2026 | 1314-4215-2026 | 2026 | Urbanisme | Telemàtic | 20 | PETICIO DOCUMENTS DEL PDUM I PLATER | | | X
+
+01/09/2026 | 1314-4205-2026 | 2026 | Personal / Processos Selectius / RRHH | Telemàtic | 2 | Solicitud de examens anteriors per accedir a plaça de funcionari | | | X
+
+28/08/2026 | 1314-4204-2026 | 2026 | Personal / Processos Selectius / RRHH | Telemàtic | 5 | Sol·licitud de models d'examen d'anteriors convocatòries de personal | | | X
+
+26/07/2026 | 1314-4129-2026 | 2026 | Urbanisme | Telemàtic | | SOL·LICITUD D'INFORMACIO SOBRE LES ACTUACIONS DUTES A TERME EN RELACIO AMB DOS GOSSOS CONSIDERATS POTENCIALMENT PERILLOSOS | X
+
+27/08/2026 | 1314-4115-2026 | 2026 | Urbanisme | Telemàtic | | INFORMACIO TITULARITAT I REGIM D'US DEL PASSATGE SENSE SORTIDA CARRER MARY SANT PERE | | X
+
+26/08/2026 | 1314-4113-2026 | 2026 | Personal / Processos Selectius / RRHH | Telemàtic | 1 | SOL·LICITUD ACCES A LA INFORMACIÓ | | | X
+
+06/08/2026 | 1314-3917-2026 | 2026 | Carrecs electes | Telemàtic | 1 | SOL·LICITUD D'ACCES A LA INFORMACIO - CARRECS ELECTES - PLA MUNICIPAL D'INCENDIS 2026-2031 | | | X
+
+02/08/2026 | 1314-3889-2026 | 2026 | Carrecs electes | Telemàtic | 4 | SOL·LICITUD D'ACCES A LA INFORMACIO - CARRECS ELECTES - COPIA DEL PROJECTE BASIC DE PROMOCIO D'HABITATGES DE L'ESCORXADOR | | | X
+
+15/07/2026 | 1314-3814-2026 | 2026 | Urbanisme | Telemàtic | 72 | PEITICIO INFORMACIO PUBLIC PLA TECNIC DE GESTIO I ORDENACIO FORESTAL (PTGOF) | | | X
+
+19/07/2026 | 1314-3622-2026 | 2026 | Altres | Telemàtic | | SOL.LICITUD ACCES INFORMACIO PUBLICA BICICLETES ROTONDA TOUR 2026 | X
+
+19/06/2026 | 1314-3288-2026 | 2026 | Urbanisme | Telemàtic | 20 | SOL·LICITUD D'ACCES A LA INFORMACIO PUBLICA EXPEDIENT LLICENCIA D'AQUI BRUNCH | | | X
+
+05/06/2026 | 1314-3247-2026 | 2026 | Personal / Processos Selectius / RRHH | Telemàtic | 8 | SOL·LICITUD MODELS EXAMEN TECNIC ESPORTS I JOVENTUT | | | X
+
+03/06/2026 | 1314-2995-2026 | 2026 | Urbanisme | Telemàtic | 7 | ACCES INFORMACIO PUBLICA ARXIU MUNICIPAL | | | X
+
+01/06/2026 | 1314-2953-2026 | 2026 | Altres | Telemàtic | 2 | ACCES INFORMACIO PUBLICA ARXIU MUNICIPAL | | | X
+
+18/05/2026 | 1314-2925-2026 | 2026 | Urbanisme | Telemàtic | | INFORMACIO PROJECTE EDIFICI 1 EL CELLER | | X
+
+29/05/2026 | 1314-2922-2026 | 2026 | Altres | Presencial | 2 | SOL·LICITUD ACCES A LA INFORMACIO - CERTIFICAT ACORD FESTES LOCALS 2026 | | | X
+
+27/05/2026 | 1314-2847-2026 | 2026 | Urbanisme | Telemàtic | | ACCES INFORMACIO PLANOLS OBRA VEINA P. RIERA 17 | X
+
+22/05/2026 | 1314-2823-2026 | 2026 | Altres | Telemàtic | 6 | CONSULTA SOBRE ACTIVITAT MINORISTA ALIMENTACIÓ | | | X
+
+12/05/2026 | 1314-2820-2026 | 2026 | Urbanisme | Telemàtic | | SOL ACCES INFORMACIO PUBLICA INTERVENCIONS REALITZADES A IMMOBLE CATALOGAT | X
+
+22/05/2026 | 1318-2795-2026 | 2026 | Urbanisme | Telemàtic | 4 | SOL·LICITUD INFORMACIO BAIXA ACTIVITAT COMERCIAL AUTO ESCOLA | | | X
+
+20/05/2026 | 1314-2678-2026 | 2026 | Carrecs electes | Telemàtic | 2 | SOL·LICITUD D'ACCES A LA INFORMACIO - CARRECS ELECTES - INFORMES AUTOBUS BEGUES | | | X
+
+20/05/2026 | 1314-2677-2026 | 2026 | Carrecs electes | Telemàtic | 2 | SOL·LICITUD D'ACCES A LA INFORMACIO - CARRECS ELECTES - BALANÇ INGRESSOS I DESPESES SAIAR I RESIDENCIA | | | X
+
+13/02/2026 | 1314-2175-2026 | 2026 | Personal / Processos Selectius / RRHH | Telemàtic | | EXAMEN DEL 10/12/2026 | X
+
+13/02/2026 | 1314-2174-2026 | 2026 | Personal / Processos Selectius / RRHH | Telemàtic | | SOL·LICITUD D'ACCÉS A LA INFORMACIÓ PÚBLICA | X
+
+08/04/2026 | 1314-2106-2026 | 2026 | Carrecs electes | Telemàtic | 12 | SOL·LICITUD ACCES A LA INFORMACIO PUBLICA - CARRECS ELECTES | | | X
+
+15/01/2026 | 1314-804-2026 | 2026 | Altres | Presencial | 19 | ACCES INFORMACIO PUBLICA ARXIU MUNICIPAL | | | X
+
+08/01/2026 | 1314-762-2026 | 2026 | Personal / Processos Selectius / RRHH | Presencial | 35 | PROCÉS SELECCIÓ SECRETARI-INTERVENTOR | | | X
+
+02/12/2025 | 1314-761-2026 | 2026 | Personal / Processos Selectius / RRHH | Telemàtic | 35 | CÒPIA PROVES | | | X
+
+02/12/2025 | 1314-723-2026 | 2026 | Personal / Processos Selectius / RRHH | Telemàtic | 60 | SOL·LICITUD D'ACCÉS A LA INFORMACIÓ PÚBLICA | | | X
+
+26/11/2025 | 1314-722-2026 | 2026 | Personal / Processos Selectius / RRHH | Telemàtic | 67 | EXÀMEN D'ANYS ANTERIORS | | | X
+
+14/11/2025 | 1314-721-2026 | 2026 | Personal / Processos Selectius / RRHH | Telemàtic | 47 | SOL·LICITUD D'ACCÉS A LA INFORMACIÓ PÚBLICA | | | X
+
+27/12/2025 | 1314-302-2026 | 2026 | Urbanisme | Telemàtic | 257 | SOL·LICITUD D'ACCES A LA INFORMACIO PUBLICA PROJECTE MODIFICACIO PUNTUAL PGO NUM. 35 REDEFINIR ZONA EQUIPAMENT ENTORN AL COL·LEGI SANT LLUIS, I ADAPTACIO PARCIAL A US SANITARI-ASSISTENCIAL | | | X
+
+TOTAL SOL·LICITUDS: 39 | 6 | 2 | 31 | 0 | 0
+
+Pendents | En curs | Resolt | No procedeix/ Desestimat | No consta

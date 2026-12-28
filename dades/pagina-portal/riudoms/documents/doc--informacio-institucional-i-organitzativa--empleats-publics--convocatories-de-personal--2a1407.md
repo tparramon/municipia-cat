@@ -1,0 +1,32 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2a1407"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "43129"
+titol: "Borsa de treball de places de Monitor de menjador — Convocatòria (BOPT 0)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190731&anyp=2019&num=06928&v=i"
+data: "2019-07-31"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190731&anyp=2019&num=06928&v=i"
+fitxa: "https://cido.diba.cat/oposicions/9059183"
+pagines: 1
+paraules: 260
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Riudoms** 
+
+# **ANUNCI.-** 
+
+De de conformitat amb la plantilla del personal de l’Ajuntament de Riudoms, l’article 94 del Reglament del personal al servei de les entitats locals i l’art. 19.Dos de la Llei 6/2018, de 3 de juliol, de Pressupostos Generals de l’Estat per a l’any 2018, a la que ens remet el RD 211/2019, de 29 de març, pel qual s’aprova l’oferta d’ocupació pública per a l’any 2019, la Junta de Govern, en sessió celebrada el dia 15 de juliol de 2019, va aprovar l **a convocatòria i les bases reguladores, per a la formació d’una borsa de treball per a la provisió de places amb caràcter temporal de monitors de menjador (EXP.1391/2019).** 
+
+Les sol·licituds per prendre part en aquesta convocatòria s’han de presentar al registre general de l’Ajuntament, dins el termini improrrogable de 20 dies naturals, comptats des de l’endemà de la publicació al BOPT de l’extracte de la convocatòria, i s’han d’adreçar al president de la Corporació. També poden presentar-se en qualsevol de les altres formes previstes a l’article 16 de la Llei 39/2015, de Procediment administratiu comú de les administracions públiques. 
+
+El text íntegre de les bases es troba publicat a la web municipal www.riudoms.cat. 
+
+Riudoms, a la data de la signatura electrònica L’alcalde, Sergi Pedret Llauradó 
+
+SIGNAT ELECTRÒNICAMENT PER: Sergi Pedret Llauradó - DNI ** (SIG) el dia 18/07/2019 a les 14:23:45
+

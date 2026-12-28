@@ -1,0 +1,63 @@
+---
+id: "PR-2014-bb7cba"
+tipus: "pressupost"
+municipi: "17062"
+titol: "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — Exp. 2014/1238 - Patronat Municipal d'Esports (BOPG 75)"
+data: "2014-04-17"
+font:
+  url: "https://ssl4.ddgi.cat/bopV1/pdf/2014/75/20147504039.pdf"
+  pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2014/75/20147504039.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "a996edd901c56eb0"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/446432"
+---
+
+<!-- pàgina 1 -->
+
+**Pàg. 86** 
+
+**Núm. 75 – 17 d’abril de 2014** 
+
+# Núm. 4039 
+
+## **AJUntAment de L’escALA** 
+
+_Edicte d’aprovació inicial d’un expedient de modificació de crèdits_ 
+
+Exp. 2014/1238 
+
+Aprovat inicialment pel Ple de l’Ajuntament en sessió celebrada el dia 7 d’abril de 2014  l’expedient núm. 2014/1238 de modificació de crèdit al pressupost Patronat Municipal d’Esports 2014 en vigor, s’exposa al públic pel termini de quinze dies hàbils i podrà ser examinat a la Secretaria Municipal perquè puguin presentar-se les reclamacions que s’estimin pertinents, segons el que disposa l’article 160.4 en relació al 150 de la Llei 39/1988 de desembre reguladora de les Hisendes Locals. 
+
+Si no es formulés cap reclamació, l’expedient s’entendrà aprovat definitivament, sense necessitat d’adoptar un nou acord. 
+
+El detall de la modificació de crèdit és la següent: 
+
+## ALTES 
+
+## SUPLEMENT DE CRÈDIT 
+
+|PARTIDA|DESCRIPCIO|MODIFICACIO|
+|---|---|---|
+|35.452.22104|Vestuari|100,00|
+|Total||100,00|
+
+
+## FINANÇAMENT 
+
+## BAIXES 
+
+|PARTIDA|DESCRIPCIO|MODIFICACIO|
+|---|---|---|
+|35.341.22602|Material Esportiu Fungible|100,00|
+|Total Baixes||100,00|
+
+
+L’Escala, 8 d’abril de 2014 
+
+Estanislau Puig i Artigas Alcalde 
+
+**Administració Local** Ajuntaments

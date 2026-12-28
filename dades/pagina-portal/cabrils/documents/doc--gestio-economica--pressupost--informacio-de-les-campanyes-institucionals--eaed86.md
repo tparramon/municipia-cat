@@ -1,0 +1,48 @@
+---
+id: "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--eaed86"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
+municipi: "08030"
+titol: "Despesa publicitat institucional (2024)"
+url: "https://seu-e.cat/documents/2298189/22071995/Despesa+publicitat+institucional++-+2024.pdf/f9ebf2b9-1f8b-4d27-95de-5eb7e22e73ef"
+data: "2024"
+pdf: "https://seu-e.cat/documents/2298189/22071995/Despesa+publicitat+institucional++-+2024.pdf/f9ebf2b9-1f8b-4d27-95de-5eb7e22e73ef"
+pagines: 1
+paraules: 570
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANY 2024** 
+
+|**Data**<br>**Aplicació**<br>|**Import**|**Nom terc.**|**Text lliure**|
+|---|---|---|---|
+|07/02/2024 2024 491 22602|336,38 €|DIFUSIONS MARESME, S.L.|DIFUSIONS MARESME- 1/2 Pàg. Color - BASES DEL CARNESTOLTES - Dia 25 degener 2024|
+|21/02/2024 2024 491 22602|435,60 €|JOSEP MARIA PONCE ARABIA|JOSEP MARIA PONCE Robapàgines 150mm x 200mm Programació La Fàbrica|
+|21/02/2024 2024 491 22602|471,90 €|DIFUSIONS MARESME, S.L.|DIFUSIONA MARESME-1/2pàgina x 2 / Mitjapàgina - Programa Carnestoltes / Mitjapàgina - Programació La Fàbrica|
+|06/03/2024 2024 491 22602|348,48 €|EM 25 GLOBAL CREATIVITY S.L|EM 25 GLOBAL COL.LABORACIÓ PUBLICITARIA PANXING TOT MARESME EDIC.199 FEB.24 ""CARNAVAL""|
+|03/04/2024 2024 491 22602|471,90 €|DIFUSIONS MARESME, S.L.|DIFUSIONS MARESMEpàg. Color a / FESTIVAL FEM POP + ACTES DIA DE LA DONA - Dia 22 de febrer|
+|30/04/2024 2024 491 22602|423,50 €|FRIMU XXI COMUNICACIO|FRIMU XXI COMUNICACIOPàgina de col.laboració Carnaval Cup- edició revista nº 72 / març2024|
+|15/05/2024 2024 491 22602|411,40 €|EM 25 GLOBAL CREATIVITY S.L|EM 25 GLOBAL COL.LABORACIÓ PUBLICITARIA PANXING MARESME EDIC.201 ABRIL.24 ""FESTA MAJOR""|
+|15/05/2024 2024 491 22602|242,00 €|JOSEP MARIA PONCE ARABIA|JOSEP MARIA PONCE- 1/4 depàgina vertical 99,5mm x 132mm - Anunci Festa Major de Santa creu|
+|29/05/2024 2024 491 22602|623,15 €|DIFUSIONS MARESME, S.L.|DIFUSIONS MARESME-PORTADA + PÀGINA COLOR - FESTA MAJOR SANTA CREU CABRILS / DIA SORTIDA 25 ABRIL|
+|12/06/2024 2024 491 22602|423,50 €|FRIMU XXI COMUNICACIO|FRIMUPàgina de col.laboració Club Ciclista Cabrils - edició revista nº 74 / maig2024|
+|10/07/2024 2024 491 22602|544,50 €|EM 25 GLOBAL CREATIVITY S.L|EM 25 GLOBAL -COL.LABORACIÓ PUBLICITARIA PANXING MARESME EDIC.203 JUNY.24 ""MUSICAB""|
+|10/07/2024 2024 491 22602|471,90 €|DIFUSIONS MARESME, S.L.|DIFUSIONS MARESMEpàg. Color - MUSICAB 2024 - Dia 20 dejuny|
+|04/09/2024 2024 491 22602|266,20 €|JOSEP MARIA PONCE ARABIA|JOSEP MARIA PONCE 1/4 depàgina vertical de mides 99,5mm x 132mm - Anunci MUSICAB|
+|04/09/2024 2024 491 22602|713,90 €|DIFUSIONS MARESME, S.L.|DIFUSIONS MARESME-DOBLE PÀGINA - FESTA MAJOR SANTA HELENA I MOSTRA GASTRONOMICA - Dia 1 dagost|
+|04/09/2024 2024 491 22602|411,40 €|EM 25 GLOBAL CREATIVITY S.L|AOC:179542266 COL.LABORACIÓ PUBLICITARIA PANXING MARESME EDIC.205 AGOST.24 FESTA MAJOR|
+|30/10/2024 2024 491 22299|423,50 €|FRIMU XXI COMUNICACIO|FRIMUPàgina de col.laboració Nit de l'esport de Cabrils - edició revista nº 78 / octubre 2024|
+|27/11/2024 2024 491 22602|423,50 €|FRIMU XXI COMUNICACIO|FRIMU XXIPàgina de col.laboració entrevista Bruna Carrau Roig- edició revista nº 79 / novembre 2024|
+|11/12/2024 2024 491 22602|623,15 €|DIFUSIONS MARESME, S.L.|DIFUSIONS MARESME-PORTADA + PÀGINA COLOR - NADAL - Dia 21 de novembre|
+|23/12/2024 2024 491 22602|266,20 €|JOSEP MARIA PONCE ARABIA|JOSEP M PONCE ARABIA-1/4 depàgina vertical a l'edició de Tribuna Maresmeamb data de sortida 28/11|
+|31/12/2024 2024 491 22602|348,48 €|EM 25 GLOBAL CREATIVITY S.L|EM25GLOBAL CREATIVITY-COL.LABORACIÓ PUBLICITARIA PANXING MARESME EDIC.209 DES.24 ""ACTIVITATS DE NADAL""|
+|Desglossatper cobrador<br>|IMPORT|||
+|JOSEP MARIA PONCE ARABIA|1.210,00 €|||
+|EM 25 GLOBAL CREATIVITY S.L|2.064,26 €|||
+|FRIMU XXI COMUNICACIO|1.694,00 €|||
+|DIFUSIONS MARESME, S.L.|3.712,28 €|||
+|**Gast total**|8.680,54 €|||
+

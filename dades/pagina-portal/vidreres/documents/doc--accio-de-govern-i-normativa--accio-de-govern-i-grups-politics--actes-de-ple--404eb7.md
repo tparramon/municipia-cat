@@ -1,0 +1,163 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--404eb7"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "17213"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/1721370005/2019/e805c379-e816-455d-8e7f-987f8ccbcc10/ACTA%20NUM.%207-2019%20PLE%20EXTRAORDINARI%20DIA%203%20DE%20JULIOL.pdf"
+data: "2019"
+pdf: "https://media.seu-e.cat/acteca/1721370005/2019/e805c379-e816-455d-8e7f-987f8ccbcc10/ACTA%20NUM.%207-2019%20PLE%20EXTRAORDINARI%20DIA%203%20DE%20JULIOL.pdf"
+pagines: 24
+paraules: 1682
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+REFERÈNCIA 1032-000012-2019 
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 1 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 2 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 2 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 3 -->
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44 
+
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 3 de 24
+
+<!-- pàgina 4 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 4 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 5 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 5 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 6 -->
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44 
+
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 6 de 24
+
+<!-- pàgina 7 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 7 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 8 -->
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44 
+
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 8 de 24
+
+<!-- pàgina 9 -->
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44 
+
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 9 de 24
+
+<!-- pàgina 10 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 10 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 11 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 11 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 12 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 12 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 13 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 13 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 14 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 14 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 15 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 15 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 16 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 16 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 17 -->
+
+DOCUMENT ÒRGAN REFERÈNCIA ACTA_PLE SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f SIGNATURES Origen: AdministracióIdentificador document original: ES_L01081000_2019_5635564 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:422.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44 Data d'impressió: 08/12/2019 08:00:49 Pàgina 17 de 24
+
+<!-- pàgina 18 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 18 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 19 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 19 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 20 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 20 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 21 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 21 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 22 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 22 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 23 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 23 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+
+<!-- pàgina 24 -->
+
+DOCUMENT ACTA_PLE Codi Segur de Verificació: b1daaf66-034d-427c-903c-9ca05f52a16f Origen: Administració Identificador document original: ES_L01081000_2019_5635564 Data d'impressió: 08/12/2019 08:00:49 Pàgina 24 de 24 
+
+ÒRGAN REFERÈNCIA SECRETARIA GENERAL I INTERVENCIÓ 1032-000012-2019 SIGNATURES 1.- TCAT P JORDI CAMPS VICENTE - DNI 45825210X (Alcalde), 12/08/2019 09:42 2.- TCAT P ANTONI ESQUÉ RUBIOL - DNI 40867782W (Secretari), 12/08/2019 11:44
+

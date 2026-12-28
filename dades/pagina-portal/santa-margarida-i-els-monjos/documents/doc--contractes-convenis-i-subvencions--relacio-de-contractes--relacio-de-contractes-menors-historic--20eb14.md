@@ -1,0 +1,66 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--20eb14"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+municipi: "08251"
+titol: "CONTRACTES MENORS 2021"
+url: "https://seu-e.cat/documents/1181309/13160421/CONTRACTES+MENORS+2021.pdf/e07e7f55-2a37-4fd6-a1cb-4207ccf537d2"
+data: "2021"
+pdf: "https://seu-e.cat/documents/1181309/13160421/CONTRACTES+MENORS+2021.pdf/e07e7f55-2a37-4fd6-a1cb-4207ccf537d2"
+pagines: 4
+paraules: 1879
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|**ORGANISME**|**GRUP**|**TIPUS**|**ANY**<br>**D'EXECUCIÓ**|**EXPEDIENT**|**DESCRIPCIÓ**|**PRESSUPOST**<br>**LICITACIÓ**<br>**TOTAL (SENSE**<br>**IVA)**|**PRESSUPOST**<br>**LICITACIÓ TOTAL**<br>**(AMB IVA)**|**ADJUDICATARI:**<br>**NIF**|**ADJUDICATARI:**<br>**NOM**|**CODI CPV**|**DATA**<br>**ADJUDICACIÓ**|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|OB - 1. OBRES|2021|X2021000102|CONTRACTE MENOR<br>TREBALLS<br>CONDICIONAMENT<br>D'ESPAIS EXTERIORS PER<br>US DIFERENTS ESPAIS<br>CASTELL DE PENYAFORT|33.403,18 €|40.417,85 €|B59377192|INMOBILIARIA<br>GORBAX, SL|45400000-1|08/03/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2020000713|CONTRACTE MENOR<br>PER A LA REALITZACIO<br>DE LES TASQUES DE<br>MANTENIMENT I NOU<br>CABLEJAT CIARGA|6.974,27 €|8.438,87 €|B67371575|NEBRASKA<br>PRODUCCIONS,<br>SL|71356300-1|22/03/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|OB - 1. OBRES|2021|X2021000110|CONTRACTE MENOR<br>TREBALLS PROJ. INSTAL.<br>FOTOVOLTAICA<br>CONNECTADA A XARXA<br>AUTOCONSUM/COBERT<br>A LLAR INFANTS<br>MONJOS|34.089,97 €|41.248,86 €|B63967640|SUD ENERGIES<br>RENOVABLES, SL|45310000-3|22/02/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|OB - 1. OBRES|2021|X2021000442|CONTRACTE MENOR<br>TREB. ADEQUACIO A<br>NORMATIVA<br>PARALLAMPS<br>INSTAL.LATS EDIFICS<br>MPALS (ENSENY, SERV.<br>GRALS, ESPORT)|7.942,00 €|9.609,82 €|B60731742|TORRENTE TECNO<br>INDUSTRIAL, SL|<br>45312311-0|15/03/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|OB - 1. OBRES|2021|X20210001257|CONTRACTE MENOR<br>ACTUACIONS MILLORA<br>PAVIMENT I DRENATGE|14.200,00 €|17.182,00 €|B66533456|ASFALTOS<br>BARCINO, SL|45232451-8|10/05/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2021000980|CONTRACTE MENOR<br>PROJECTE<br>INCORPORACIO<br>PERSPECTIVA DE<br>GENERE A URBANISME|12.200,00 €|14.762,00 €|G65727901|ASSOCIACIO<br>EQUAL SAREE|73220000-0|07/06/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|OB - 1. OBRES|2021|X2021000852|CONTRACTE MENOR<br>ACTUACIONS MILLORA<br>SEGURETAT COBERTA<br>EDIFICI ANTISTIANA|5.018,70 €|6.072,63 €|77114447R|FONT ALBET,<br>JORDI|45261000-4|17/05/2021|
+
+<!-- pàgina 2 -->
+
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|OB - 1. OBRES|2021|X2021001158|CONTRACTE MENOR<br>OBRES ACTUACIONS<br>D'OBRA CIVIL MILLORA<br>RASA DRENATGE C/.<br>ESTACIO|7.679,15 €|9.291,77 €|A43105220|GILABERT MIRO,<br>SA|45232451-8|03/05/2021|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|OB - 1. OBRES|2021|X2021000925|CONTRACTE MENOR<br>TREBALLS ESPAI<br>D'ESBARJO CANI|14.534,83 €|17.587,14 €|A081183006|CONSTRUCCIONE<br>S Y<br>EXPLANACIONES<br>GRAS, SA|45212172-2|24/05/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2021001510|CONTRACTE MENOR<br>AMBIENTACIO,<br>DINAMITZACIO I<br>MANTEN. NOU<br>PRODUCTE TURISTIC<br>CIARGA|8.600,00 €|10.406,00 €|36528251L|MESTRES BRUNA,<br>MARINA|<br>92300000-4|07/06/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2021001654|CONTRACTE MENOR<br>ACTUACIO ORQUESTRA<br>FESTA MAJOR|4.900,00 €|5.929,00 €|F17678640|MUSICS DE<br>CATALUNYA, SCCL|<sup>92312120-8</sup>|28/06/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2021001435|CONTRACTE MENOR<br>SUPORT DINAMITZACIO<br>XARXES SOCIALS|11.062,00 €|13.585,02 €|B67592261|NEXALIOS<br>COMUNICA, SL|72700000-0|24/05/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SU - 3.<br>SUBMINISTRAM<br>ENTS|2021|X2021001154|CONTRACTE MENOR<br>SUBMINISTRAMENT I<br>COL.LOCACIO<br>MARQUESINA ESPAI<br>RESERVAT VEHICLES<br>POLICIA LOCAL|8.169,34 €|9.884,90 €|B59719716|OCOME, SL|45261213-0|24/05/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2021001460|CONTRACTE MENOR<br>TREBALLS ADEQUACIO<br>LAVABOS PLANTA BAIXA<br>ESCOLES VELLES RAPITA|26.600,00 €|32.186,00 €|52426535J|RAVENTOS MAS.<br>JORDI|45211310-5|07/06/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|OB - 1. OBRES|2021|X2021001324|CONTRACTE MENOR<br>OBRES CONSTRUCCIO<br>NOVA ZONA SKATEPARK|37.765,00 €|45.695,65 €|A58401282|ROIG I FILLS<br>ASSOCIATS, SA|45212100-7|24/05/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2021001913|CONTRACTE MENOR<br>SERVEI ACTUACIO<br>BUHOS FESTA MAJOR|10.000,00 €|12.100,00 €|B60731767|ARTS MANAGER,<br>SLU|92312120-8|12/07/2021|
+
+<!-- pàgina 3 -->
+
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2021001910|CONTRACTE MENOR<br>SERVEI ACTUACIO<br>ORQUESTRA|5.000,00 €|6.050,00 €|B60731767|ARTS MANAGER,<br>SLU|92312140-4|12/07/2021|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|OB - 1. OBRES|2021|X2021001824|CONTRACTE MENOR<br>TREBALLS ASFALTAT<br>TRAM CAMI FABRIQUES|5.410,00 €|6.546,10 €|B62981774|CANALIZACIONES<br>LA TORRE, SL|<br>45233222-1|05/07/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2021002058|CONTRACTE MENOR<br>SERVEI SONORITZACIO I<br>IL.LUMINACIO ACTES<br>FESTA MAJOR|7.700,00 €|9.317,00 €|46632478R|CARRASCO<br>DORANTE,<br>TOMAS|92370000-5|15/07/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|OB - 1. OBRES|2021|X2021001925|CONTRACTE MENOR<br>TREBALLS RENOVACIO<br>LLUMENERES CASC<br>ANTIC MONJOS|6.932,21 €|8.387,97 €|A79486833|ELECNOR<br>SERVICIOS Y<br>PROYECTOS, SAU|45316000-5|26/07/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2021002151|CONTRACTE MENOR<br>SONORITZACIO<br>CONCERT BUHOS FESTA<br>MAJOR|3.144,47 €|3.804,81 €|B62994405|FASE 3<br>PRODUCTION, SL|92370000-5|26/07/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|OB - 1. OBRES|2021|X2021002506|CONTRACTE MENOR<br>TREBALLS DE<br>SUBSTITUCIO DEL<br>PAVIMENTS DE LES<br>AULES DE LA LLAR<br>D'INFANTS XIROI DELS<br>MONJOS|12.032,19 €|14.558,95 €|B62879515|COLOBER<br>PAVIMENTOS<br>LIGEROS, SL|45233200-1|18/10/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|OB - 1. OBRES|2021|X2021002687|CONTRACTE MENOR<br>TREBALLS<br>REHABILITACIO<br>DEPENDENCIES<br>AJUNTAMENT|29.899,00 €|36.177,79 €|J65961583|CONSTRUCCIONS<br>I REFORMES<br>SERQUI, SCP|<br>45200000-9|15/11/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SU - 3.<br>SUBMINISTRAM<br>ENTS|2021|X2021001633|CONTRACTE MENOR<br>SUBMINISTRAMENT<br>ETILOMETRE POLICIA<br>LOCAL|10.864,05 €|13.145,50 €|A08685273|DEXTRON, SA|38544000-0|29/11/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2021003242|CONTRACTE MENOR<br>SERVEI REDACCIO PLA<br>ESPECIAL USOS<br>ENERGIES RENOVABLES|11.900,00 €|14.399,00 €|B63599732|GMG PLANS I<br>PROJECTES, SLP|71242000-6|20/12/2021|
+
+<!-- pàgina 4 -->
+
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SU - 3.<br>SUBMINISTRAM<br>ENTS|2021|X2021001758|CONTRACTE MENOR<br>SUBMINISTRAMENT<br>MULTIJOC INFANTIL|12.376,50 €|14.975,57 €|B63768550|HAPPY LUDIC<br>PLAYGROUND<br>AND URBAN<br>EQUIPMENT, SL|43250000-7|18/10/2021|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SU - 3.<br>SUBMINISTRAM<br>ENTS|2021|X2021003205|CONTRACTE MENOR<br>SUBMINISTRAMENT<br>CALISTENIA CIRCUIT<br>ESPORTIU|7.441,00 €|9.003,61 €|B63768550|HAPPY LUDIC<br>PLAYGROUND<br>AND URBAN<br>EQUIPMENT, SL|37410000-5|29/11/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SU - 3.<br>SUBMINISTRAM<br>ENTS|2021|X2021003279|CONTRACTE MENOR<br>SUBMINISTRAMENT<br>AULA MULTISENSORIAL<br>LLAR INFANTS|14.280,86 €|17.279,84 €|B6629494|HERMEX IBERICA,<br>SL|<br>39162110-9|09/12/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|OB - 1. OBRES|2021|X2021002867|CONTRACTE MENOR<br>TREBALLS ADEQUACIO<br>RASA FONDA CAMI<br>MOJA|6.807,75 €|8.237,38 €|B59377192|IMMOBILIARIA<br>GORBAX, SL|45210000-2|08/11/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2021003428|CONTRACTE MENOR<br>INSTAL.LACIO SISTEMA<br>SONORITZACIO I<br>PROJECCIO ESGLESIA<br>DEL CASTELL DE<br>PENYAFORT|14.921,65 €|18.055,20 €|B67371575|NEBRASKA<br>PRODUCCIONS,<br>SL|92370000-5|09/12/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2021002644|CONTRACTE MENOR<br>REDACCIO PLA<br>SEGURETAT LOCAL|11.450,00 €|13.854,50 €|B67039388|OPSUM SAFETY<br>CONSULTING, SL|71242000-6|02/11/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2021002871|CONTRACTE MENOR<br>SUBMINISTRAMENT<br>JOCS PER A PARCS<br>INFANTILS|8.734,93 €|10.569,26 €|B61112652|PARCS I JARDINS<br>CATALUNYA, SL|37535200-9|02/11/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SE - 5. SERVEIS|2021|X2020002926|CONTRACTE MENOR<br>SERVEI REDACCIO II PLA<br>LOCAL EQUITAT GENERE|5.000,00 €|6.050,00 €|30600766W|PEREZ OPI,<br>CRISTINA|71242000-6|02/11/2021|
+|90000286 -<br>Ajuntament de<br>Santa Margarida<br>i els Monjos|<br>PU - 1. Contracte<br>del Sector Públic|SU - 3.<br>SUBMINISTRAM<br>ENTS|2021|X2021003368|CONTRACTE MENOR<br>SUBMINISTRAMENT<br>LAVABO ECOLOGIC<br>MOLI FOIX|9.320,00 €|11.277,20 €|B67036194|SOSANAT, SL|44411300-7|09/12/2021|
+

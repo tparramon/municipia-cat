@@ -1,0 +1,85 @@
+---
+id: "PR-2026-bff7db"
+tipus: "pressupost"
+municipi: "17160"
+titol: "Pressupost i plantilla per a l'any 2027 — Aprovació definitiva (BOPG 246)"
+data: "2026-12-23"
+font:
+  url: "https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246011159.pdf"
+  pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2026/246/2026246011159.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 2
+  pagines: 2
+  sha256: "7b5e3bc9316e4b63"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/22561554"
+---
+
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE SANT FELIU DE GUÍXOLS 
+
+Expedient: X2026044722 / 22102026000001 
+
+**Edicte aprovació definitiva del Pressupost General per a l’exercici 2027** 
+
+En sessió plenària extraordinària del dia 24 de novembre de 2026 es va aprovar inicialment el Pressupost General per a l’exercici 2027. 
+
+En el termini de 15 dies hàbils es va exposar al públic mitjançant edicte publicat, al BOPG núm. 227, número d’edicte 10297 de data 25 de novembre de 2026. 
+
+Es transcriu a continuació, d’acord amb allò que disposa l’art. 169.3 del Reial Decret Legislatiu 2/2004, de 5 de març, el resum per capítols de cada pressupost que l’integra: 
+
+||PRESSU|POST CONSO<br>**INGRE**<br>|LIDAT EXERCI<br>**SSOS**<br>|CI 2027|||
+|---|---|---|---|---|---|---|
+|||OA|OA|||TOTAL|
+|CAPÍTOL|AJUNTAMENT|ESCOLA DE<br>MÚSICA|EMISSORA<br>MUNICIPAL|TOTAL NO<br>CONSOLIDAT|TRANSFERÈNCIES<br>INTERNES|PRESSUPOST<br>CONSOLIDAT|
+|1 IMPOSTOS DIRECTES|14.943.311,00|||14.943.311,00||14.943.311,00|
+|2 IMPOSTOS INDIRECTES|446.350,00|||446.350,00||446.350,00|
+|3 TAXES I  ALTRES INGRESSOS|10.762.977,00|218.100,00|2.500,00|10.983.577,00||10.983.577,00|
+|4 TRANSFERÈNCIES CORRENTS|16.175.763,00|666.841,00|150.586,00|16.993.190,00|562.927,00|16.430.263,00|
+|5 INGRESSOS PATRIMONIALS|664.565,00|||664.565,00||664.565,00|
+|TOTAL OPERACIONS CORRENTS|42.992.966,00|884.941,00|153.086,00|44.030.993,00|562.927,00|43.468.066,00|
+|6<br>ALIENACIÓ D'INVERSIONS<br>REALS|2020020|||2.020.020,00||2.020.020,00|
+|7 TRANSFERÈNCIES DE CAPITAL|1.024.200,00|||1.024.200,00||1.024.200,00|
+|TOTAL OPERACIONS DE CAPITAL|3.044.220,00|0,00|0,00|3.044.220,00|0,00|3.044.220,00|
+|TOTAL OPERACIONS NO|||||||
+|FINANCERES|46.037.186,00|884.941,00|153.086,00|47.075.213,00|562.927,00|46.512.286,00|
+|8 ACTIUS FINANCERS||||0,00||0,00|
+|9 PASSIUS FINANCERS||||0,00||0,00|
+|TOTAL OPERACIONS FINANCERES|0,00|0,00|0,00|0,00|0,00|0,00|
+|TOTAL INGRESSOS|46.037.186,00|884.941,00|153.086,00|47.075.213,00|562.927,00|46.512.286,00|
+
+<!-- pàgina 2 -->
+
+AJUNTAMENT DE SANT FELIU DE GUÍXOLS 
+
+|||**DESP**|**ESES**||||
+|---|---|---|---|---|---|---|
+|CAPÍTOL|AJUNTAMENT|OA<br>ESCOLA DE<br>MÚSICA|OA<br>EMISSORA<br>MUNICIPAL|TOTAL NO<br>CONSOLIDAT|TRANSFERÈNCIES<br>INTERNES|<br>TOTAL<br>PRESSUPOST<br>CONSOLIDAT|
+|1 DESPESES DE PERSONAL|16.457.584,00|813.826,00|132.985,00|17.404.395,00||17.404.395,00|
+|2<br>DESPESES BENS CORRENTS I<br>SERVEIS|22.303.204,00|71.115,00|19.101,00|22.393.420,00||22.393.420,00|
+|3 DESPESES FINANCERES|388.164,00|||388.164,00||388.164,00|
+|4 TRANSFERÈNCIES CORRENTS|2.692.099,00||1.000,00|2.693.099,00|562.927,00|<br>2.130.172,00|
+|5 FONS DE CONTINGÈNCIA|0,00|||0,00||0,00|
+|TOTAL OPERACIONS CORRENTS|41.841.051,00|884.941,00|153.086,00|42.879.078,00|562.927,00|<br>42.316.151,00|
+|6 INVERSIONS REALS|3.346.220,00|||3.346.220,00||3.346.220,00|
+|7 TRANSFERÈNCIES DE CAPITAL|45.475,00|||45.475,00||45.475,00|
+|TOTAL OPERACIONS CAPITAL|3.391.695,00|0,00|0,00|3.391.695,00|0,00|<br>3.391.695,00|
+|TOTAL OPERACIONS NO<br>FINANCERES|45.232.746,00|884.941,00|153.086,00|46.270.773,00|562.927,00|<br>45.707.846,00|
+|8 ACTIUS FINANCERS||||0,00||0,00|
+|9 PASSIUS FINANCERS|804.440,00|||804.440,00||804.440,00|
+|TOTAL OPERACIONS FINANCERES|804.440,00|0,00|0,00|804.440,00|0,00|<br>804.440,00|
+|TOTAL DESPESES|46.037.186,00|884.941,00|153.086,00|47.075.213,00|562.927,00|<br>46.512.286,00|
+
+
+El pressupost entrarà en vigor una vegada que s’hagi publicat en aquest BOPG. 
+
+L’Alcalde 
+
+Carles Motas i López 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per Carles Motas Lopez - DNI  (TCAT) en data 18/12/2026

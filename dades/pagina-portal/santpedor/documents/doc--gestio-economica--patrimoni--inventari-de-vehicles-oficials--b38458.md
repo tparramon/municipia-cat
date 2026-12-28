@@ -1,0 +1,137 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--b38458"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-de-vehicles-oficials"
+municipi: "08192"
+titol: "2024"
+url: "https://seu-e.cat/documents/1829519/5633276/vehicles+2024.pdf/d6a4edf3-e7a2-4352-b826-1b317a6d39f8"
+data: "2024"
+pdf: "https://seu-e.cat/documents/1829519/5633276/vehicles+2024.pdf/d6a4edf3-e7a2-4352-b826-1b317a6d39f8"
+pagines: 4
+paraules: 870
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<mark>1920-Ajuntament de Santpedor</mark>** 
+
+Data obtenció 30/05/2024 17:15 Pàg. 1 
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**|**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT**|**. AMORT**|
+|---|---|---|---|---|---|---|---|
+||**ETIQUETA**|**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**V. M**|**DATA**<br>**ERCAT**|
+||**D- ALTA**||**TITULAR**|**NATURALESA**|**F.P.**|**V. A**|**DATA**<br>**SSEGURAN**|
+|||||**ÚS**|**V.C.**|**V.R.**|**DATA**<br>**U.**|
+|310101|40|0|00 GLOBAL AJUNTAMENT|INSPECCIÓ FÍSICA O<br>INVENTARI||13.000,00||
+|||VEHICLE 1446-FDM||PROPIETAT||13.000,00|0 31/07/2006|
+||31/07/2006|||PATRIMONIAL||0|0|
+|||||||0||
+|310101|45|0|00 GLOBAL AJUNTAMENT|COMPRA||12.000,00||
+|||VEHICLE 8965-BDL TOT<br>TERRENY||PROPIETAT||12.000,00|12.000,00 20/12/2007|
+||17/03/2008|||PATRIMONIAL||0|0|
+|||||||0||
+|310101|46|0|00 GLOBAL AJUNTAMENT|COMPRA||25.413,00||
+|||VEHICLE B-8521-WX CAMIO<br>BASCULANT||PROPIETAT||25.413,00|0|
+||12/06/2000|||PATRIMONIAL||0|0|
+|310101|47|0|00 GLOBAL AJUNTAMENT|COMPRA||0<br>5.770,00||
+|||VEHICLE B-4013-VU||PROPIETAT||5.770,00|0|
+||26/10/2005|||PATRIMONIAL||0|0|
+|||||||0||
+|310101|48|0|00 GLOBAL AJUNTAMENT|COMPRA||20.000,00||
+|||VEHICLE B-55836-VE<br>TRACTOR AMB CUBA||PROPIETAT||20.000,00|0|
+||30/04/2008|||PATRIMONIAL||0<br>0|0|
+
+<!-- pàgina 2 -->
+
+# **<mark>1920-Ajuntament de Santpedor</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**|**DOT. AMORT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**|**DATA**<br>**V. MERCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**|**DATA**<br>**V. ASSEGURAN**|
+||||**ÚS**|**V.C.**|**DATA**<br>**V.R.U.**|
+|310101|49<br>0|00 GLOBAL AJUNTAMENT|COMPRA||2.040,00|
+||VEHICLE B-44605-VE CUBA<br>DEL TRACTOR||PROPIETAT||2.040,00<br>0|
+||31/03/2008||PATRIMONIAL||0<br>0<br>0|
+|310101|50<br>0|00 GLOBAL AJUNTAMENT|COMPRA||10.000,00|
+||VEHICLE B-1772-GX LAND<br>ROVER||PROPIETAT||10.000,00<br>0|
+||22/05/1998||PATRIMONIAL||0<br>0<br>0|
+|310101|52<br>0|00 GLOBAL AJUNTAMENT|COMPRA||10.000,00|
+||VEHICLE B-51466-VE DUMPER||PROPIETAT||10.000,00<br>0|
+||31/12/2000||PATRIMONIAL||0<br>0<br>0|
+|310101|53<br>0|00 GLOBAL AJUNTAMENT|COMPRA||10.000,00|
+||VEHICLE B-59322-VE DUMPER||PROPIETAT||10.000,00<br>0|
+||31/12/2000||PATRIMONIAL||0<br>0<br>0|
+|310101|54<br>0|00 GLOBAL AJUNTAMENT|COMPRA||9.963,00|
+||VEHICLE 3768-FLX||PROPIETAT||9.963,00<br>0|
+||14/11/2011||PATRIMONIAL||0<br>0<br>|
+|310101|55<br>0|00 GLOBAL AJUNTAMENT|COMPRA||0<br>15.000,00|
+||VEHICLE E-3481-BCD MINI<br>RETRO||PROPIETAT||15.000,00<br>0|
+||31/12/2009||PATRIMONIAL||0<br>0<br>0|
+
+<!-- pàgina 3 -->
+
+# **<mark>1920-Ajuntament de Santpedor</mark>** 
+
+
+## **RELACIÓ DE BÉNS** 
+
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DOT. AMO**|**RT**|
+|---|---|---|---|---|---|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. MERCA**|**DATA**<br>**T**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. ASSEG**|**DATA**<br>**URAN**|
+||||**ÚS**|**V.C.**<br>**V.R.U.**|**DATA**|
+|310101|760<br>0|00 GLOBAL AJUNTAMENT|COMPRA|10.526,00||
+||SANDERO AMBIANCE DCI<br>75CV NOTIFICADOR||PROPIETAT|10.526,00|0|
+||23/04/2015||PATRIMONIAL|0<br>0|0|
+|310101|1121<br>0|00 GLOBAL AJUNTAMENT|COMPRA|7.502,00||
+||RENAULT KANGOO 3564GXG||PROPIETAT|7.502,00|0|
+||02/06/2015||PATRIMONIAL|0<br>0|0|
+|310101|1122<br>0|00 GLOBAL AJUNTAMENT|COMPRA|7.139,00||
+||RENAULT MASTER 4132FGR||PROPIETAT|7.139,00|0|
+||02/06/2015||PATRIMONIAL|0<br>0|0|
+|310101|1152<br>0|00 GLOBAL AJUNTAMENT|COMPRA|13.500,00||
+||VEHICLE ISUZU D-MAX PICK<br>UP BRIGADA 3710-GMG||PROPIETAT|11.077,39|0|
+||09/06/2017||PATRIMONIAL|0|0|
+|||||2.422,61||
+|310101|1208<br>0|00 GLOBAL AJUNTAMENT|COMPRA|24.985,29||
+||DUMPER BRIGADA||PROPIETAT|12.775,00|0|
+||29/11/2019||PATRIMONIAL|0|0|
+|||||12.210,29||
+|310101|1217<br>0|00 GLOBAL AJUNTAMENT|COMPRA|18.143,95||
+||NISSAN PICK UP 5253LDF||PROPIETAT|8.866,91|0|
+||04/02/2020||PATRIMONIAL|0<br>9.277,04|0|
+
+<!-- pàgina 4 -->
+
+# **<mark>1920-Ajuntament de Santpedor</mark>** 
+
+
+|**RELACIÓ DE**|**BÉNS**|||||
+|---|---|---|---|---|---|
+|**CLASSIFICACIÓ**|**N. BÉ**<br>**QUANT**<br>|**C. GESTOR**|**T. ADQUISICIÓ**|**V.B.C.**<br>**DO**|**T. AMORT**|
+||**ETIQUETA**<br>**DESCRIPCIÓ**|**C. COST**|**S. PATRIMONIAL**|**F.A.**<br>**V. M**|**DATA**<br>**ERCAT**|
+||**D- ALTA**|**TITULAR**|**NATURALESA**|**F.P.**<br>**V. A**|**DATA**<br>**SSEGURAN**|
+||||**ÚS**|**V.C.**<br>**V.R**|**DATA**<br>**.U.**|
+|310101|1248<br>0|04 Serveis Urbanístics|COMPRA|23.745,73||
+||NISSAN NV 300, LIH2<br>MATRICULA 5817-LHW||PROPIETAT|10.222,03|0|
+||23/07/2020||PATRIMONIAL|0|0|
+|||||13.523,70||
+|310101|1331<br>0|00 GLOBAL AJUNTAMENT|INSPECCIÓ FÍSICA O<br>INVENTARI|13.197,60||
+||SEAT ALTEA XL 8023HXP||PROPIETAT|3.299,40|0|
+||01/01/2022||PATRIMONIAL|0|0|
+|||||9.898,20||
+|**T**|**OTAL CLASSIFICACIÓ:**|||**251.925,57**|**0**|
+|||||**0**<br>**204.593,73**|**12.000,00**|
+|||||**47.331,84**<br>||
+|**T**|**OTAL GENERAL:**|||**251.925,57**|**0**|
+|||||**0**<br>**204.593,73**|**12.000,00**|
+|||||**47.331,84**||
+

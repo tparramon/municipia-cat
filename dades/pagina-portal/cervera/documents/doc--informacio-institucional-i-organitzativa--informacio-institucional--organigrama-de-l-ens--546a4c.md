@@ -1,0 +1,427 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--546a4c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+municipi: "25072"
+titol: "Organigrama de l'ens segons la relació de llocs de treball"
+url: "https://seu-e.cat/documents/28875/10163473/Organigrama+de+l%27ens+segons+la+relaci%C3%B3+de+llocs+de+treball/c6d22cfb-337a-46f2-abcc-add6831ca760"
+pdf: "https://seu-e.cat/documents/28875/10163473/Organigrama+de+l%27ens+segons+la+relaci%C3%B3+de+llocs+de+treball/c6d22cfb-337a-46f2-abcc-add6831ca760"
+pagines: 18
+paraules: 727
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IM901 SIVdDINNMA
+Deeda Vo3i0N818 N3SAIN SIBAySS
+3G 1VUINN
+VDISQIA 30 V10253 VNYavinD vi CUNANOO o Susi
+, o var VIALIAD FNSINNL INOLIEYAL 1V
+INOLVAY3SNOJ 1V138N935 QDVZLMVNIG "OOMORd Sangas 30 V3NV
+VVOO 3a VaNY 30 V3NY sa va
+T
+l
+l
+I
+l
+I
+hm mm mm mL és
+VIaIvoIya
+43NI8Y9
+VININOS3UL QIONSAYSINI VINV13NO3S
+
+NXJAOD 1GQ din 01
+
+VYAAY1D 3Q VI8JVd V1 1Q 1VdO1D VINVUOINVONO
+
+congnd
+QNS3S 3Pp
+di SIOMNSUOD
+
+<!-- pàgina 2 -->
+
+GABINET D'ALCALDIA
+
+GOVERN
+
+TÈCNIC/A DE GABINET
+2 (A2)
+
+TÈCNIC/A DE COMUNICACIÓ
+I RELACIONS CIUTADANES
+1 (A2)
+
+<!-- pàgina 3 -->
+
+SECRETARIA
+
+ÀREA DE SECRETARIA
+ISERVEiS GENERALS
+
+OFICINA D'ATENCIÓ
+A LA CIUTADANIA
+
+36
+
+<!-- pàgina 4 -->
+
+(02
+QlLS39 3Q
+VAN VEISININOY
+
+(av) t
+SNVIRNH SOSANI3H 3Q
+OI V/INDSL
+
+(es) Z
+QUS39 3d
+DIN VPIN93L
+
+te)
+VOLLVIACO1NLQ
+NVIUIXAV VAIND3L
+
+(vi T
+QDVISININOY,Q
+V/OIND3L.
+
+(vv) T
+VAISAIXIV
+
+(av/Ty) T
+VOL VINYOZNIA
+V/OINJ3L
+
+ga d
+Os89 P
+
+(VI T
+VINV.L3H93S 3Q dyO
+
+(VT
+TVHSNSD V/IHVLINOSS -
+
+VINV138035
+
+<!-- pàgina 5 -->
+
+Consultors
+de Gestió
+Pública
+
+OFICINA D'ATENCIÓ CIUTADANA
+
+RESPONSABLE DE L'OFICINA D'ATENCIÓ
+CIUTADANA
+1(C1)
+
+ADMINISTRATIU/VA
+DE GESTIÓ
+sen.
+
+AUXILIAR DE SERVEIS
+2(AP)
+
+<!-- pàgina 6 -->
+
+Consultor
+de Gestiól
+Pública :
+
+i
+I
+i
+i
+i
+
+INTERVENCIÓ
+INTERVENTOR/A
+1(A1)
+TÈCNIC/A D'INTERVENCIÓ
+aa
+
+ADMINISTRATIU/VA
+DE GESTIÓ
+2(C1)
+
+39
+
+<!-- pàgina 7 -->
+
+Consultors
+de Gestió
+Pública
+
+TRESORERIA
+
+TRESORER/A
+1(A1)
+
+RESPONSABLE DE
+RECAPTACIÓ
+1(C1)
+
+40
+
+<!-- pàgina 8 -->
+
+Consultors
+de Gestió
+Públics
+
+ÀREA DE SERVEIS TERRITORIALS
+
+ÀREA DE
+SERVEIS TERRITORIALS
+
+UNITAT DE SERVEIS
+MUNICIPALS
+
+41
+
+<!-- pàgina 9 -->
+
+(o/o)T i
+211809 IVdS3,q
+i VMHOSIANSdNS
+
+(19) € (9)1
+
+Qi539 3Q V/LNVIS3880OS
+VA/ NLLVULSININOV
+
+(cn) T
+dL-V/OIN53L
+V/313unDNV
+
+(VT
+V/OINDJL V/SJANIONS
+
+(V)Tt
+QIIDVULSININIQY,Q
+V/OIN93L
+
+(2v/1V) 7
+JLDIUNONV - SIVIUOLUYIL
+SI3AN3S 3Q V3NY, 2 dyO
+
+STVINOLINY3L SISANSS 30 VINY
+
+2Sjgnd
+QNSa9 ap
+SUOMNSUOI
+
+<!-- pàgina 10 -->
+
+(dv) OT as (dv) S
+Vr3LAN 20 V/iNVyAdO Í LNSTVANOd V/INVSIdO
+A VI3L3N 30 V/IHV8IdO i
+
+(20) 1 (20) 4 (o)
+VIÈVIA VI3L3N VISIOINL9313 VI31Vd
+30 V/iO12NdNOI 1VI2I30 JViDI0
+
+I i
+
+I
+(60) t (20) 1 (20) 1
+SIDI41Q3,d VI3L3N 30 VINVIA Vf3L3N 3Q Vavong 30
+V/SOQVNISHOO2 V/SOQVNIONOOJ V/JOQVNIONOOJ
+(20/12)1
+
+SIVdIDINNIA SI3AHZS 3Q LVUINN,Q dV5
+
+SIVdIOINNIN SIHAY3S 3Q LV.LINN
+
+Ò sDligrig
+9NS89 8P
+/SIOjnsUOI
+
+<!-- pàgina 11 -->
+
+Consuitors
+de Gestió
+
+Pública
+
+ÀREA DE PROMOCIÓ, TURISME, CULTURA I FESTES
+
+ÀREA DE PROMOCIÓ, TURISME,
+CULTURA I FESTES
+
+MUSEU BIBLIOTECA
+
+<!-- pàgina 12 -->
+
+Consulto
+
+de Gestí
+
+ÀREA DE PROMOCIÓ, TURISME, CULTURA I FESTES
+
+CAP D'ÀREA DE PROMOCIÓ,
+TURISME, CULTURA I FESTES
+
+1(A4/A2)
+TÈCNIC/A DE SERVEIS
+A LES PERSONES
+B(AU/A2)
+ADMINISTRATIU /VA AMI RA / VA ADMINISTRATIU /VA
+DE GESTIÓ DE GESTIÓ - IDIOMES
+4(C1) DISPONIBILITAT 281)
+1 (C1) ide
+
+AUXILIAR DE
+PROMOCIÓ
+I DIFUSIÓ - TP
+1(C2)
+
+45
+
+<!-- pàgina 13 -->
+
+Consultors i8,
+de Gestió
+Pública
+
+MUSEU
+
+DIRECTOR/A
+DEL MUSEU
+1(AL)
+
+ADMINISTRATIU /VA
+DE GESTIÓ
+1(C1)
+
+AUXILIAR DE
+PROMOCIÓ
+IDIFUSIÓ - TP
+
+: 1402)
+
+46
+
+<!-- pàgina 14 -->
+
+BIBLIOTECA"
+
+DIRECTOR/A DE LA
+BIBLIOTECA
+1/(A2
+
+BIBLIOTECARI/A
+1 (A2)
+
+BIBLIOTECARI/A - TP
+1 (na)
+
+TÈCNIC/A AUX.
+BIBLIOTECA .
+1n. . i
+
+"l'organigrama. reflecteix.només el personal: propi dela. Paeria sense comptar
+el:personal: dela Biblioteca. que.depengui d'altres. institucions,
+
+47
+
+<!-- pàgina 15 -->
+
+de Gestió
+
+Pública
+
+ÀREA DE DINAMITZACIÓ COMUNITÀRIA
+
+CAP D'ÀREA DE
+
+DINAMITZACIÓ COMUNITÀRIA
+
+1(A1/A2)
+
+AUXILIAR DE SERVEIS
+3 (AP)
+
+AUXILIAR DE SERVEIS —
+CAP DE SETMANA
+2 (AP)
+
+TÈCNIC/A DE SERVEIS
+A LES PERSONES
+3(A1/A2)
+
+DINAMITZADOR /A - TP
+(03)
+
+ADMINISTRATIU /JVA
+DE GESTIÓ
+3(C1)
+
+48
+
+<!-- pàgina 16 -->
+
+Consultors
+de Gesti
+Públic:
+
+ÀREA DE SEGURETAT CIUTADANA
+
+ÀREA DE
+SEGURETAT CIUTADANA
+
+POLICIA LOCAL
+
+49
+
+<!-- pàgina 17 -->
+
+Consultors
+de Gestió
+Pública
+
+ÀREA DE SEGURETAT CIUTADANA - POLICIA LOCAL
+
+CAP DE POLICIA
+1(C1)
+
+ADMINISTRATIU /VA
+DE GESTIÓ
+—1(E1)
+
+CAPORAL
+1 (C2)
+
+AGENT DE POLICIA
+10 (C2)
+
+50
+
+<!-- pàgina 18 -->
+
+tzo/av) T
+1NO8NS 3G UVTUXNY
+
+(CO) L (9) 1
+dL -ÍHOLVANSSNOJ INOLVANSSNO2
+—QUS39 3Q - Q1539 30
+VA/ NLVULSINMOY VA/ DEVELSINUNQY
+
+(zelT (IV/IV) TL (e/TV) 21 Ú
+1VBOANO2 OISSANdX SO di SIBOLVASSSNOI INOLVAN3SNOJ
+VMOSS3108d VMOSS3i08d VMOSS34084
+tav/ts)T VV) t Ca 42013 AMA (en) T
+SIGNIS3d 892 VINYA dy9 qmsaN3deyo.— V/9Q0Va3d inici
+V/HOQVNIQHOOD V/(UVLID3S
+(/EN)T
+
+VIIS PM 3Q VIOISI-MBOLVAUSSNOS
+
+VVO0,1 3Q BOI 38
+
+VOISNIN 3Q v10953— ISOLVAYASNOD VVVOO
+
+L—,
+

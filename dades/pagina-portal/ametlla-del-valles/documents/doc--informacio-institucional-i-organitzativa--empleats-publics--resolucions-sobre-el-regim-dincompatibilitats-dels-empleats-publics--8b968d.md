@@ -1,0 +1,78 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics--8b968d"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics"
+municipi: "08005"
+titol: "Compatibilitats a setembre de 2025"
+url: "https://seu-e.cat/documents/1765924/19964649/Compatibilitats+a+setembre+de+2025/7e4e28a6-c90b-4063-b912-5b7e56238b8b"
+data: "2025"
+pdf: "https://seu-e.cat/documents/1765924/19964649/Compatibilitats+a+setembre+de+2025/7e4e28a6-c90b-4063-b912-5b7e56238b8b"
+pagines: 1
+paraules: 187
+extraccio: "xlsx"
+motor: "6"
+---
+DNI | ACTIVITAT PÚBLICA | CODI LLOC TREBALL | DATA RESOLUCIÓ PLE
+
+*9981W | TÈCNICA MITJANA D'EDUCACIÓ | INTERINA | 45929
+
+*8274R | PROFESSOR MÚSICA | SP/E-15 | 45929
+
+*8274R | PROFESSOR MÚSICA | SP/E-15 | 45747
+
+*0518F | LLETRAT DIRECTOR- COOR. SERVEIS JURÍDIDCS I CONTENCIÓS ADMINISTRATIU | SE04. | 45376
+
+*3202B | AGENT POLICIA | PL04 | 45229
+
+*9276G | ADMINISTRATIVA | SG09 | 45229
+
+*7649E | AGENT POLICIA | PL04 | 45229
+
+*9093B | AGENT POLICIA | PL04 | 44956
+
+*6959R | CAP DE RECURSOS HUMANS | SG11 | 44893
+
+*9321V | ADMINISTRATIVA | SG08 | 44893
+
+*4906M | INSPECTOR POLICIA LOCAL | PL05 | 44621
+
+*0976F | AUXILIAR ADMINISTRATIVA | SP/PEC-20 | 44373
+
+*7830S | CAPORAL | PL03 | 44312
+
+*3929L | INFORMADORA JUVENIL | SP/EJ-06 | 44284
+
+*3137X | OFICIAL BRIGADA PEÓ | ST/B-16 | 44284
+
+*4842V | OFICIAL BRIGADA PEÓ | ST/B-16 | 44165
+
+*7685D | SECRETARI | SG02 | 44102
+
+*5007F | AGENT POLICIA | PL04 | 44102
+
+*7873P | AGENT POLICIA | PL04 | 44102
+
+*5353H | ENGINYER SUPERIOR | ST04 | 43738
+
+*9143C | ENGINYER TÈCNIC | ST05 | 43738
+
+*0263W | OFICIAL BRIGADA PALETA | ST/B-14 | 43738
+
+*2292V | AGENT POLICIA | PL04 | 43738
+
+*7663B | INSPECTOR VÍA PÚBLICA | ST07 | 43495
+
+*0119P | AUXILIAR ADMINISTRATIVA | SG10 | 43306
+
+*0703Z | TÈCNIC MEDI AMBIENT | ST10 | 43250
+
+*5023E | ARQUITECTA SUPERIOR | ST02 | 43131
+
+*4928Y | TAG | 104 | 42578
+
+*3281G | TÈCNIC INFORMÀTIC | 98 | 42333
+
+*7686X | TAE | 10 | 39953
+
+*1360M | TÈCNIC | 76 | 39953

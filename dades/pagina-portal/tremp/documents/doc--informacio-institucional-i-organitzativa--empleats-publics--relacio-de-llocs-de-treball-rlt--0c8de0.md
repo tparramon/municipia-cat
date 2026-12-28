@@ -1,0 +1,92 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--0c8de0"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+municipi: "25234"
+titol: "PANTILLA2016-AJTREMP"
+url: "https://seu-e.cat/documents/29317/0/PANTILLA2016-AJTREMP.pdf/83471185-72ab-4685-ad0e-82160d475f9a"
+pdf: "https://seu-e.cat/documents/29317/0/PANTILLA2016-AJTREMP.pdf/83471185-72ab-4685-ad0e-82160d475f9a"
+pagines: 2
+paraules: 397
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Plaça de la Creu, 1 25620 Tremp T. 973 650 005/09 F. 973 652 036 www.ajuntamentdetremp.cat 
+
+El Ple de l’ajuntament de Tremp en data 14 de desembre de 2015 va aprovar inicialment la Plantilla Orgànica 2016 de conformitat amb l’article 26 del Decret 214/1990, de 30 de juliol pel qual s’aprova el Reglament del personal al servei de les entitats locals. 
+
+# **<u>A) PLACES RESERVADES A FUNCIONARIS DE CARRERA</u>** 
+
+|Denominació|**Grup**|Escala|Subesc/Clas/Cat|Dedicació|Núm.|
+|---|---|---|---|---|---|
+|Secretari|A1|Habilitació Nacional|Secretaria|Completa|1|
+|Vicesecretari|A1|Habilitació Nacional|Secretaria-<br>Intervenció|Completa|1|
+|Interventor|A1|Habilitació Nacional|Intervenció|Completa|1|
+|Tècnic|A1|Administració General|Tècnica|Completa|2|
+|Tècnic|A2|Administració General|Tècnica|Completa|2|
+|Administratiu|C1|Administració General|Administrativa|Completa|6|
+|Auxiliar<br>administratiu|C2|Administració General|Auxiliar|Completa|4|
+|Subalterns|AP|Administració General|Subalterna|Completa|2|
+|Tècnic|A1|Administració Especial|Tècnica superior|Completa|1|
+|Diplomat|A2|Administració Especial|Comeses especials|Completa|8|
+|Tècnic especialista|C1|Administració Especial|Tècnic especialista|Completa|4|
+|Auxiliar tècnic|C2|Administració Especial|Auxiliar tècnica|Completa|5|
+|Policies Locals|C2|Administració Especial|Policia local-Agents|Completa|5<br>**43**|
+
+
+# **<u>B) PLACES RESERVADES A PERSONAL LABORAL FIXE</u>** 
+
+|Denominació|Titulació|Dedicació|Núm.|
+|---|---|---|---|
+|Encarregat Brigada Municipal|Certificat escolaritat|Completa|1|
+|Mestre Brigada Municipal|Certificat escolaritat|Completa|3|
+|Oficial serveis varis Brigada Municipal|Certificat escolaritat|Completa|3|
+|Ajudant serveis varis Brigada Municipal|Certificat escolaritat|Completa|7|
+|Operari serveis varis Brigada Municipal|Certificat escolaritat|Complerta|2|
+|Netejador dependències municipals|Certificat escolaritat|Parcial|3|
+|Monitor Patronat Municipal d’Esports|Graduat escolar|Completa|1<br>**20**|
+
+
+# **<u>C) PLACES RESERVADES A FUNCIONARIS EVENTUALS</u>** 
+
+|Denominació<br>Cap|Característiques|Núm.|
+|---|---|---|
+
+
+# **<u>D) PLACES PERSONAL TEMPORAL</u>** 
+
+|Denominació|Dedicació|Núm.|
+|---|---|---|
+|Tècnic Superiorprograma Treball als Barris|Completa|1|
+|Tècnic Promoció Econòmica(AODL)|Completa|1|
+|Administratiu|Completa|1|
+|Aux. Administratiu|Completa|2|
+
+<!-- pàgina 2 -->
+
+Plaça de la Creu, 1 25620 Tremp T. 973 650 005/09 F. 973 652 036 www.ajuntamentdetremp.cat 
+
+|Aux. Administratiu|Parcial|1|
+|---|---|---|
+|Monitor esports|Completa|1|
+|Subaltern|Parcial|1|
+|Guia turisme|Parcial|1|
+|Socorrista Piscina Municipal|Parcial|2|
+|AjudantBrigadaMunicipal|Completa|1|
+|Operari BrigadaMunicipal|Parcial|2|
+|Operari Brigada Municipal|Completa|1|
+|Oficial Manteniment|Completa|1|
+|Oficial Manteniment|Parcial|1|
+|Professorat Escola Municipal de Música|Completa|2|
+|Professorat Escola Municipal de Música|Parcial|7|
+|Netejadora|Parcial|2|
+|||**28**|
+
+
+Joan UBACH i ISANTA Alcalde 
+
+TREMP, 30 d’abril  de 2016
+
