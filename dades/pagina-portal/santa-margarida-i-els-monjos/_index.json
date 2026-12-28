@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 1401,
+  "total": 1403,
   "pagines": 135,
   "pagines_text": 51,
-  "documents": 1266,
-  "documents_text": 950,
+  "documents": 1268,
+  "documents_text": 952,
   "sense_text": 99,
   "errors": 276,
-  "paraules": 8111795,
+  "paraules": 9240305,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 45,
   "seccions_antigues": 6,
   "actualitzat_propi": "2026-10-19",
   "seccions_propies_amb_data": 15,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 16524
+  "pagines_pdf": 17732
  },
  "documents": [
   {
@@ -25512,8 +25512,46 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--compte-general--ca83a9.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--compte-general--de430f",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/compte-general",
+   "ine": "08251",
+   "titol": "annex 1",
+   "url": "https://seu-e.cat/documents/1181309/12854654/annex+1.pdf/8e19a4bc-fa17-4764-aa1a-9207e586a276",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1181309/12854654/annex+1.pdf/8e19a4bc-fa17-4764-aa1a-9207e586a276",
+   "dins_de": "pagina--gestio-economica--pressupost--compte-general",
+   "paraules": 582108,
+   "pagines": 634,
+   "extraccio": "text-natiu",
+   "sha256": "47507eb245182b8047093df47b60ae60f6a17db3f60d39f50ce5b0d418f35add",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 7 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--compte-general--de430f.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--compte-general--bfecc8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/compte-general",
+   "ine": "08251",
+   "titol": "annex 2",
+   "url": "https://seu-e.cat/documents/1181309/12854654/annex+2.pdf/f50bfa24-8428-4a2b-bfa9-9da04f574d87",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1181309/12854654/annex+2.pdf/f50bfa24-8428-4a2b-bfa9-9da04f574d87",
+   "dins_de": "pagina--gestio-economica--pressupost--compte-general",
+   "paraules": 546402,
+   "pagines": 574,
+   "extraccio": "text-natiu",
+   "sha256": "de81f0f98e7acb3752a741d53a64779b4881e58ee7f605679f26800b925af220",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 4 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--compte-general--bfecc8.md"
   }
  ],
- "pendents": 1039,
+ "pendents": 1037,
  "en_curs": true
 }
