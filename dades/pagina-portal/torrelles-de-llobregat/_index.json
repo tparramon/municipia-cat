@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 335,
+  "total": 427,
   "pagines": 135,
   "pagines_text": 42,
-  "documents": 200,
-  "documents_text": 150,
+  "documents": 292,
+  "documents_text": 238,
   "sense_text": 96,
-  "errors": 40,
-  "paraules": 2219507,
+  "errors": 44,
+  "paraules": 2408145,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 40,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-02-16",
   "seccions_propies_amb_data": 5,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 2966
+  "pagines_pdf": 3495
  },
  "documents": [
   {
@@ -5747,7 +5747,2385 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/03/20060324/BOPB_20060324_013_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/03/20060324/BOPB_20060324_013_015.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d81505",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08289",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 76)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040329/BOPB_20040329_026_028.pdf",
+   "data": "2004-03-29",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/108632",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040329/BOPB_20040329_026_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040329/BOPB_20040329_026_028.pdf: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7977d9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08289",
+   "titol": "Calendari i padrons fiscals per a l'any 2002 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 313)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B903_20011231_003_011.pdf",
+   "data": "2001-12-31",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/15444",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B903_20011231_003_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B903_20011231_003_011.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e9dd7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 29, taxa per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/4011455",
+   "data": "2026-11-05",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011455",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444878",
+   "paraules": 360,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e3f826469eafa9023b4eaa147e7701d0e9d0a633443675b2e62903200f83f4d7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e9dd7.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "29"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 29, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed1e75",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 28, taxa pel servei de clavegueram (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/4011454",
+   "data": "2026-11-05",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011454",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444878",
+   "paraules": 356,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "aa11fd5eacd0960e955bd45bbe1d3cc5d5247a5b2b50ef0b984e686f7f4cd316",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed1e75.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "28"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 28, taxa pel servei de clavegueram",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--43d15e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 27, taxa per prestació de serveis en cementiris locals (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/4011453",
+   "data": "2026-11-05",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011453",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444878",
+   "paraules": 368,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "26dd88eac7be681c8f80e523240c19874ec92b14bbffcf78fb9abadf1e076d15",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--43d15e.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "27"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 27, taxa per prestació de serveis en cementiris locals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e00e3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/4011315",
+   "data": "2026-11-05",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011315",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444878",
+   "paraules": 360,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1d2e68907117dc13254574dcaf96749c9c17692e356e71b2f00288cd8a4b73c5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e00e3.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3782fa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/4011452",
+   "data": "2026-11-05",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011452",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444878",
+   "paraules": 357,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e274e904c989a809dc22b9e751de450d96acfa88ee1f79ea0d7ee243a025ab4e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3782fa.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c3bd6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/4011451",
+   "data": "2026-11-05",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011451",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444878",
+   "paraules": 355,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "28cf7b73d5e7c8fbeada04f2861558d96b988e0facdea9b6c6da692633a7de37",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c3bd6.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3454df",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 29, taxa per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3855843",
+   "data": "2025-11-10",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3855843",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20593260",
+   "paraules": 4454,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "a3c91546e5547a982f95f4f9f1fe59296b0dbc2d6b42a5162fefafebbd8e38fb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3454df.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "29"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "OF núm. 29, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba67a3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3855842",
+   "data": "2025-11-10",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3855842",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20593260",
+   "paraules": 2157,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3f10741ff1acdd14ea62a46e1a7b65c1e23ede4b3a16ed98d90885d940bf4657",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba67a3.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b2e93",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3855841",
+   "data": "2025-11-10",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3855841",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20593260",
+   "paraules": 8841,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "1b6986aa69c619671043d0b6d38fafc2812cdd7d44d4e3e1d5361795faa21bcf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b2e93.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5cf7e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 28, taxa per la prestació del servei de connexió al clavegueram (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3855882",
+   "data": "2025-11-10",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3855882",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20593260",
+   "paraules": 2363,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "fabb4d4810219fb5eb8ee04fff50e6a35f3a1bf0c8a125b5b7697a7e896487c5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5cf7e.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "28"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 28, taxa per la prestació del servei de connexió al clavegueram",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8083cd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3879805",
+   "data": "2025-12-24",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3879805",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20593260",
+   "paraules": 9082,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "58411587d15b10650e555cb3b7d28233df26c653f2b35ef0fbf7c81696e1dd8f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8083cd.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--deb576",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08289",
+   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 310)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf",
+   "data": "2002-12-27",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/53860",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d3f981",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 28, taxa per la prestació del servei de connexió al clavegueram (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3879967",
+   "data": "2025-12-24",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3879967",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20593260",
+   "paraules": 2035,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "1ef716795656fffb90fd1d88e30952a60c3191fa9cc6fad954725192ff474c8d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d3f981.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "28"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 28, taxa per la prestació del servei de connexió al clavegueram",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b18776",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3879961",
+   "data": "2025-12-24",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3879961",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20593260",
+   "paraules": 4875,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "682c2c25d7edff37839881229b78479f18411e7d631fc004e09d77981e0ea11e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b18776.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f4589",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 29, taxa per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3879969",
+   "data": "2025-12-24",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3879969",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20593260",
+   "paraules": 3720,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "9e4b8b480e0c71c799b21eb97f3ac6007bd5ba692bda82b776457b86467764d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f4589.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "29"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 29, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dec63e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Annex núm. 9, Preus públics per la prestació dels serveis en les instal·lacions esportives municipals de Can Coll (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3682524",
+   "data": "2024-10-08",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3682524",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18189868",
+   "paraules": 1239,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "61130fa211b89e6975a12d7fa0b2c4c2035230f2144c55d459d48b2c3e2a8a79",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dec63e.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Annex núm. 9, Preus públics per la prestació dels serveis en les instal·lacions esportives municipals de Can Coll",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--37aca5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3683393",
+   "data": "2024-10-10",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3683393",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18189868",
+   "paraules": 1362,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "70c06d7ad16890d6920013623b8bbd7885256154ff21483aa22292ba6cb23e44",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--37aca5.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29048b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 13, taxa per la instal·lació de parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatges cinematogràfics (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3953661",
+   "data": "2026-06-11",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3953661",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20593260",
+   "paraules": 3466,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "ec5ed6b1e0d53bb7255d73f69822b22a0dadfbb55a31cce191f115bda9a22cb0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29048b.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxa per la instal·lació de parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatges cinematogràfics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bdeb6b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 29, taxa per la recollida d'escombraries i altres residus urbans (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3695723",
+   "data": "2024-11-11",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3695723",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18189868",
+   "paraules": 1505,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ddd9f24f811ab61bb1b7d971c034cf412d778a14f3c6037a876bc8ae334ddc72",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bdeb6b.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "29"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 29, taxa per la recollida d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c05969",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 27, taxa per la prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3695685",
+   "data": "2024-11-11",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3695685",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18189868",
+   "paraules": 1484,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8a7ff8783e00639c822adaa3528f0373baa666de36923ba889323ed6e8f82b53",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c05969.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 27, taxa per la prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e763b6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 28, taxa per la prestació del servei de clavegueram (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3695711",
+   "data": "2024-11-11",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3695711",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18189868",
+   "paraules": 938,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "65e00d3ba14cda3886505f10bb23f92e37e549ab841a783fc607626efa87916d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e763b6.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "28"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 28, taxa per la prestació del servei de clavegueram",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d18fd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2, impost sobre activitats econòmiques (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3695673",
+   "data": "2024-11-11",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3695673",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18189868",
+   "paraules": 1009,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2ef51519bc7dc8a585023d50949fb943f67e6040736cfd0950168aa24842bea8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d18fd.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost sobre activitats econòmiques",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af07dc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3695840",
+   "data": "2024-11-11",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3695840",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18189868",
+   "paraules": 2319,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "3446562a07c218e0fb13f190aa3c64bf7cf1a5c783c084ac925e7c09cb234c23",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af07dc.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d430b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Annex núm. 9, preus públics per la prestació de serveis en les instal·lacions esportives municipals de Can Coll (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3701066",
+   "data": "2024-11-25",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3701066",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18189868",
+   "paraules": 684,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "be4ec70730d84bbd8c130eba5f130d3bc32671649058a11b2b245df4fe7323e9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d430b.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Annex núm. 9, preus públics per la prestació de serveis en les instal·lacions esportives municipals de Can Coll",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1841ed",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3700929",
+   "data": "2024-11-25",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3700929",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18189868",
+   "paraules": 4570,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "a14b1fbb0f554d1b178f5b443a8b62f7aa28231efb1bcff48fa903cd7f1aeded",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1841ed.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5aac4f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 28, taxa per la prestació del servei de clavegueram (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3715612",
+   "data": "2024-12-27",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715612",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18189868",
+   "paraules": 1714,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6113dea48a6e8c02640e99de7cff60363cf4f43dd738da9ed2cb4a10560e8415",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5aac4f.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "28"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 28, taxa per la prestació del servei de clavegueram",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e90864",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3715722",
+   "data": "2024-12-27",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715722",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18189868",
+   "paraules": 8803,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "6171a7f892c7fe9770dbb212307c59dcec83c9e137ab04f81b69d282c067eaae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e90864.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d0e34",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 29, taxa per la recollida d'escombraries i altres residus urbans (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3715554",
+   "data": "2024-12-27",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715554",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18189868",
+   "paraules": 4316,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "2f8d0e09d8fcde9cf12a4ecc9ba6b17c1e6e10c8169959aea55fc17e7d760771",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d0e34.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "29"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 29, taxa per la recollida d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--45487f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 27, taxa per la prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3717108",
+   "data": "2024-12-31",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3717108",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18189868",
+   "paraules": 1698,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "b82a5269b2c73a05d86653c6aacd06d04efb403061b4cdaf3f8cd4e50383dd38",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--45487f.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 27, taxa per la prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01cf36",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08289",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 2, impost sobre activitats econòmiques (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3715654",
+   "data": "2024-12-27",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715654",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18189868",
+   "paraules": 5428,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "512298a8aec14dc02b4747fa195d5dad06901c2c2c6198ff55d913d3d2416c41",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01cf36.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost sobre activitats econòmiques",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8e9697",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança de l'ús de l'espai públic per part de cicles, bicicletes i vehicles de mobilitat personal — Aprovació inicial (DOGC 9742)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1053469&type=01&language=ca_ES",
+   "data": "2026-09-01",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1053469&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/22142470",
+   "paraules": 413,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "614a3f8043aba3ee13f250662df13e3358ecc280f6d155952ec2930365aa51e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8e9697.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--92b758",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança de l'ús de l'espai públic per part de cicles, bicicletes i vehicles de mobilitat personal — Aprovació inicial (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3985593",
+   "data": "2026-08-28",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3985593",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/22142470",
+   "paraules": 345,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "edaf5bd53b92680b945b545264f53ad4be6d8f9a5113a4506b66eb65b810cf81",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--92b758.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1428c9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Reglament de participació ciutadana — Aprovació definitiva (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/4005576",
+   "data": "2026-10-30",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4005576",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/22142479",
+   "paraules": 186,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a19dfcadd8cd1c73daf7d32cc3486c28daaf6131e6cc2841649ac6bd0227b05a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1428c9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6de589",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança de l'ús de l'espai públic per part de cicles, bicicletes i vehicles de mobilitat personal — Aprovació definitiva (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/4005757",
+   "data": "2026-10-30",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4005757",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/22142470",
+   "paraules": 199,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8ef20337d6baee976c566fbb3db6f94749c67c4d514ced5c7a29fc1339547214",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6de589.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3443d4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Pla d'acció de les Muntanyes del Baix — Aprovació definitiva — 2024-2030 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3977162",
+   "data": "2026-08-05",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3977162",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/21788616",
+   "paraules": 154,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "294a1469663ddee02f020198284aa29fc2d6e1799c0d41156e4df839b4654d16",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3443d4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6ecc48",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Pla d'acció de les Muntanyes del Baix — Aprovació inicial — 2024-2030 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3957246",
+   "data": "2026-06-19",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3957246",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/21788616",
+   "paraules": 238,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a9e23f7358a58522e0ea808d5ccfe199f522505348b15543bda076e2fcca55ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6ecc48.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--af529a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora dels procediments d'intervenció municipal en l'edificació i l'ús del sòl i del subsol — Aprovació inicial (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3873155",
+   "data": "2025-12-19",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3873155",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/20807722",
+   "paraules": 272,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "78daebfe9643a00d8f9e8df78dac0e99eab2cdc07e8143739a92a2cc7e504306",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--af529a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1fac4c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora dels procediments d'intervenció municipal en l'edificació i l'ús del sòl i del subsol — Aprovació inicial (DOGC 9612)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1037827&type=01&language=ca_ES",
+   "data": "2026-02-25",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1037827&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/20807722",
+   "paraules": 342,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a2b22665d8c376ce41916423dab5c8746b7697b41a32bba19e84f9e5016807e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1fac4c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9dc038",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora dels procediments d'intervenció municipal en l'edificació i l'ús del sòl i del subsol — Anunci de referència (DOGC 9701)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1049007&type=01&language=ca_ES",
+   "data": "2026-07-06",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1049007&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/20807722",
+   "paraules": 166,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "489188c90328e490630cee6857b725b0ef92693b58ce08a1fe56ad3ae50e5ff5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9dc038.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ece869",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Pla de protecció civil — Aprovació inicial — Incendis forestals (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015016950.pdf&1",
+   "data": "2015-06-30",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015016950.pdf&1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6112650",
+   "paraules": 199,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "655667c5f4125a180c5fbcbb9457123128d1079ef38af4b2a7bb239463af2728",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ece869.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--83235d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Pla de protecció civil — Aprovació definitiva — Incendis forestals (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015024372.pdf&1",
+   "data": "2015-11-09",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015024372.pdf&1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6112650",
+   "paraules": 327,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d81eb27ebf227e85d6eb00a1fdb75148f438f70b0cdc4f6ca9f6e3ca5204cc75",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--83235d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f8ddb1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora dels procediments d'intervenció municipal en l'edificació i l'ús del sòl i del subsol — Aprovació definitiva (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3953330",
+   "data": "2026-06-11",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3953330",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/20807722",
+   "paraules": 3754,
+   "pagines": 80,
+   "extraccio": "text-natiu",
+   "sha256": "06d26ceb77ee36b3780ed28a1b0f24c4ef487b148fe6369d4f3f2ea0eca7a52e",
+   "format": "pdf",
+   "avisos": "El PDF enllaçat és el butlletí sencer del BOP (80 pàgines). S'ha transcrit el que fa referència a Torrelles de Llobregat (pàg. 1–3, 38–39, 79–80); la resta del número són altres anuncis.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f8ddb1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3cc73f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Pla de protecció civil — Aprovació inicial — Pla de prevenció d'incendis forestals (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3228057",
+   "data": "2022-04-27",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3228057",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6112650",
+   "paraules": 195,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5de88d1a6070413f87fb043d7846ab197a2a34a1f5da228165e9d054b8707113",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3cc73f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1a4dc6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil municipal (DUPROCIM) (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3423465",
+   "data": "2023-04-18",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3423465",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6112650",
+   "paraules": 167,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "71fe54844237aa9020652621978656be3ef0f89ac7970617c8e2d0370d6f466e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1a4dc6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--14c631",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Pla estratègic de subvencions — Aprovació inicial — 2025 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3744061",
+   "data": "2025-03-14",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3744061",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "seccions": [
+    "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/19097799",
+   "paraules": 228,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1bab9446c235419eb5d62015f93f27f57fc5574f00f3f031dd04a46f22dcf013",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--14c631.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4a68c2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Pla estratègic de subvencions — Aprovació inicial — 2026 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3915079",
+   "data": "2026-03-30",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3915079",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "seccions": [
+    "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/19097799",
+   "paraules": 10541,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "ff120a1782f877134db24c011cf8cdf22dc8268563fb869819c38e437e3b7a50",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4a68c2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--85c4c3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Pla estratègic de subvencions — Aprovació definitiva — 2026 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3943246",
+   "data": "2026-05-22",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3943246",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "seccions": [
+    "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/19097799",
+   "paraules": 186,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e002af6511e97704973d162b6a55c830493cde36d14eccc014d15aa3ce63f31a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--85c4c3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ee5bdb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla especial de protecció del patrimoni de l'edifici Les Palmeres (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&03/022017004516.pdf&1",
+   "data": "2017-03-22",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&03/022017004516.pdf&1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 193,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d57ad12b82ee319eb2904014c8ca5ee1ea90aca5ec4fe57c847a62e097d474c3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ee5bdb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2cdf97",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Pla de protecció civil — Aprovació definitiva — Pla municipal de prevenció d'incendis forestals (PPI), 2026-2031 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3946057",
+   "data": "2026-05-29",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3946057",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6112650",
+   "paraules": 133,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "954e1ca44525bc9b6ea2c35bb25faff8a4cd9ac66fea0d8ee4583236174a2b27",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2cdf97.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--24b155",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla general d'ordenació pel que fa a la regulació d'usos de la subzona 6b (DOGC 7350)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=783377&type=01&language=ca_ES",
+   "data": "2017-04-13",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=783377&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 280,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "392d4355eff0613f094771a54c297fa31aaacd79edbb77c809211cf3abba2d01",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--24b155.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1049f7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla general d'ordenació pel que fa a la regulació d'usos de la subzona 6b (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017006623.pdf&1",
+   "data": "2017-04-19",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017006623.pdf&1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 248,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5255fd0ef3296db396110ca14be1f8031cd3a30f55e11d6fcda935a86e5750b6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1049f7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dea040",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació definitiva — Pla especial de protecció del patrimoni de l'edifici ubicat al carrer Major, 7-13/ Anunci emès pel Departament de Territori i Sostenibilitat (DOGC 7398)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=790831&type=01&language=ca_ES",
+   "data": "2017-06-26",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=790831&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 1158,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "97bfe207bbbb810d28f8aebfa1e549ec645165c64155a6fa7429cc01b8e00446",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dea040.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--45a8b8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla general d'ordenació municipal sector 3 (UAR3) Sant Joan-Martí Mas (DOGC 7405)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=791853&type=01&language=ca_ES",
+   "data": "2017-07-05",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=791853&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 268,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b32006232b959d87a620aec06a51995df991074cbe1a413e4e2dfa9fa744b489",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--45a8b8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6d495b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla general d'ordenació municipal sector 3 (UAR3) Sant Joan-Martí Mas (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2017&07/022017012968.pdf",
+   "data": "2017-07-07",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2017&07/022017012968.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 222,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a0343527af495305905434ae94105ade279fbcec97873e1d3079b1262b8c76e9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6d495b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2569cd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació definitiva de modificació — Text refós del Pla general d'ordenació amb relació als articles 106 i 118 de les Normes urbanístiques / Anunci emès pel Departament de Territori i Sostenibilitat (DOGC 7619)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=817065&type=01&lan",
+   "data": "2018-05-15",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=817065&type=01&lan",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 2101,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f1ec6f7bec7d17f75fd7dde92ae294c096ce21fde8fbcd7bbd92fb059a7f6168",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2569cd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5e0da9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació definitiva de modificació — Pla general d'ordenació municipal per definir les pautes d'aplicació de la normativa a les parcel·les del carrer del Sol, 1 i Raval Padró s/n, qualificades com a zona 1, casc antic / Anunci emès pel Departament de Territori i Sostenibilitat (DOGC 7772)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=837217&type=01&lan",
+   "data": "2018-12-20",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=837217&type=01&lan",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 2708,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "ce42c5bc64646cb0e8113045263381ad5e255d6ab3575c0ced87799adcb2e4be",
+   "format": "pdf",
+   "avisos": "1 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5e0da9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4c5d00",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla general d'ordenació, a l'àmbit de Can Coll juntament amb l'Estudi Ambiental Estratègic (DOGC 8870)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=954074&type=01&language=ca_ES",
+   "data": "2023-03-08",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=954074&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 379,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "65155dda9d618aa0fa4e77eb615d7a74e463e456a52b750e31d31f47612912ab",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4c5d00.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--77be53",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla general d'ordenació municipal a l'àmbit de Can Coll (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3394226",
+   "data": "2023-02-14",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3394226",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 340,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9937ed3c2c78c1f0c277f00f3d84944537e69b049782cd2bd058bf56c72e5e78",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--77be53.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--06f89e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Correcció d'errades — Anunci 08/03/2023 (DOGC 8886)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=956245&type=01&language=ca_ES",
+   "data": "2023-03-30",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=956245&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 221,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "93d7512a05e43786fc0e3929d599ff263339ae7d93efdfeffaecd3c20455b0ae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--06f89e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8062eb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació definitiva de modificació — Pla general d'ordenació per a la regularització de l'ordenació dels sòls a l'àmbit de Can Coll / Anunci emès pel Departament de Territori, Habitatge i Transició Ecològica (DOGC 9477)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1022476&type=01&language=ca_ES",
+   "data": "2025-08-13",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1022476&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 7254,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "54aa5e3808faf642838b09a994db719a8b7b788eed068c1d59928cb2b7cfe44f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8062eb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a49d64",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació definitiva — Informe ambiental estratègic de la modificació puntual del Pla general d'ordenació en relació amb el Catàleg de masies i cases rurals existents en sòl no urbanitzable / Anunci emès pel Departament de Territori, Habitatge i Transició Ecològica (DOGC 9486)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1023149&type=01&language=ca_ES",
+   "data": "2025-08-26",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1023149&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 1724,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "3ae52dcb6cba7907ebb6caba90243bd10c17afb94e8aba9950f3330bf7f980d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a49d64.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--226057",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Correcció d'errades — Anunci 14/02/2023 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3412394",
+   "data": "2023-03-24",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3412394",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 174,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0f56f81d63c80ba53ecf192f01421e21ad133f1239cd4d2761ae313ea50952e6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--226057.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--253fad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla general d'ordenació en relació amb el Pla especial del catàleg de masies i cases rurals existents en sòl no urbanitzable - Projecte (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3824641",
+   "data": "2025-10-08",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3824641",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 430,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0dc093abe6636a1bba1703685dd3b43986fb9e9b0bcaeecec77cf8641b93ee35",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--253fad.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fa61f9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic del Catàleg de masies i cases rurals existents en sòl no urbanitzable (DOGC 9516)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1026077&type=01&language=ca_ES",
+   "data": "2025-10-09",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1026077&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 313,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6fbd877f90571ce12d823a98559fde78c84b6041c058587f0db396649d0a9817",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fa61f9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--71ecf3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla general d'ordenació, en relació amb el Pla especial del catàleg de masies i cases rurals (DOGC 9517)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1026205&type=01&language=ca_ES",
+   "data": "2025-10-10",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1026205&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 334,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "538e1c8626d49fa053ce7e5ea192c4bdac315d11a90d7f90dea5ca6db599f685",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--71ecf3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e87668",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic del catàleg de masies i cases rurals existents en sòl no urbanitzable (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3821008",
+   "data": "2025-09-29",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3821008",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 386,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "28c76f800c711b0da246602da7dbd15e9f3077463840dcd142f7d914ffcc1668",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e87668.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--294748",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança de transparència i administració digital — Aprovació inicial (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3818834",
+   "data": "2025-09-23",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3818834",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/20110060",
+   "paraules": 2363,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b0760f644c50eab84efe76d5c3149bc01788e11c700a25804ebecc19fa3d63cc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--294748.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8ec40f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla municipal de prevenció d'incendis forestals, 2026-2031 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3916079",
+   "data": "2026-03-31",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3916079",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6919249",
+   "paraules": 213,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b235ad47c530012e3ec092a16b9925f0d0c744fae0814d3378e7fa197c2e65bc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8ec40f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fcd3ed",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora de civisme i convivència ciutadana — Aprovació inicial (DOGC 5752)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/11/20101110/10307066.pdf",
+   "data": "2010-11-10",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/367994",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/11/20101110/10307066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/11/20101110/10307066.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--85f061",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora de civisme i convivència ciutadana — Aprovació inicial (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010032138.pdf",
+   "data": "2010-11-15",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010032138.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/367994",
+   "paraules": 343,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "09ba743dbd02894f208b545c6f73d835fbe24bb20d48839f40c228cb1819ed7b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--85f061.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6d9856",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora de civisme i convivència ciutadana — Aprovació inicial (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&07/022020009166.pdf&1",
+   "data": "2020-07-03",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&07/022020009166.pdf&1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/367994",
+   "paraules": 309,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "28ce4bbea512f7904db13aa46fae86333b957346a71e64e053b855353ca77c22",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6d9856.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--68d04b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora de civisme i convivència ciutadana — Aprovació definitiva (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&08/022020012460.pdf&1",
+   "data": "2020-08-13",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&08/022020012460.pdf&1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/367994",
+   "paraules": 10315,
+   "pagines": 32,
+   "extraccio": "text-natiu",
+   "sha256": "792b6d3b6b562cee8b52f393f6a11ffe4719f942d5d2517a388e4571a8e9196e",
+   "format": "pdf",
+   "avisos": "El PDF enllaçat és el butlletí sencer del BOP (32 pàgines). S'ha transcrit el que fa referència a Torrelles de Llobregat (pàg. 1, 3–11, 16–20, 30–32); la resta del número són altres anuncis.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--68d04b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1f7e60",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora de civisme i convivència ciutadana — Anunci de referència (DOGC 8201)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=880403&type=01&language=ca_ES",
+   "data": "2020-08-14",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=880403&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/367994",
+   "paraules": 138,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d7353882b4d9a6054cd5f2bbe03dd067e3e122487d9b9e762cf7296d07da3641",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1f7e60.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--64295e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora de civisme i convivència ciutadana — Aprovació inicial de modificació (DOGC 8344)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=893750&type=01&language=ca_ES",
+   "data": "2021-02-19",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=893750&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/367994",
+   "paraules": 305,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "15648b2c34f0020e054785e5b9c2c66921bab01d329ede5607e48f83311e4198",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--64295e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--06369c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora de civisme i convivència ciutadana — Aprovació inicial de modificació (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3001815",
+   "data": "2021-02-19",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3001815",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/367994",
+   "paraules": 244,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "af40a7bf2158bf814aeec7ede96bae6dc26c32c5cf753d6878e81987fd7a8d93",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--06369c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--46c12b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora de civisme i convivència ciutadana — Aprovació definitiva de modificació (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3037596",
+   "data": "2021-04-13",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3037596",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/367994",
+   "paraules": 9899,
+   "pagines": 32,
+   "extraccio": "text-natiu",
+   "sha256": "9b7cbcd5cda3981fb207f6aba65efe7c4c4494e45836f980d38c72918422d64e",
+   "format": "pdf",
+   "avisos": "El PDF enllaçat és el butlletí sencer del BOP (32 pàgines). S'ha transcrit el que fa referència a Torrelles de Llobregat (pàg. 1, 3–11, 16–20, 31–32); la resta del número són altres anuncis.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--46c12b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--12282c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora de civisme i convivència ciutadana — Anunci de referència (DOGC 8390)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=898469&type=01&language=ca_ES",
+   "data": "2021-04-20",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=898469&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/367994",
+   "paraules": 142,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f432ca511b375ec11fe8697a2192cf0bab9736376bb59a664ba98002395955f3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--12282c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--24d54d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança de transparència i administració digital — Aprovació definitiva (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3885555",
+   "data": "2026-01-13",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3885555",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/20110060",
+   "paraules": 1368,
+   "pagines": 38,
+   "extraccio": "text-natiu",
+   "sha256": "3df5993407536aeb72cc7a0634e5a5798a95914cd4e93c5309602071a1ca262f",
+   "format": "pdf",
+   "avisos": "El PDF enllaçat és el butlletí sencer del BOP (38 pàgines). S'ha transcrit el que fa referència a Torrelles de Llobregat (pàg. 1, 37–38); la resta del número són altres anuncis.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--24d54d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b12f3f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora de civisme i convivència ciutadana — Aprovació inicial de modificació — Articles 34 i 74 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3682566",
+   "data": "2024-10-08",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3682566",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/367994",
+   "paraules": 1247,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a57092d90dc493595b6432f34e7c2968143546cf81b30ab87634e3af7d276f2e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b12f3f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--841be4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Reglament de funcionament del sistema intern d'informació — Aprovació inicial (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3652364",
+   "data": "2024-07-09",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3652364",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/17730833",
+   "paraules": 1650,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "e745e84a9e3d1e0abc84def7dc8ac0e89b6a6c281447c6359b5ae1555bb295de",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--841be4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--829c57",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Reglament de funcionament del sistema intern d'informació — Aprovació definitiva (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3669618",
+   "data": "2024-08-27",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3669618",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/17730833",
+   "paraules": 5547,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "9dde6fe749f5b6bb4989bb5eb759a6a03613141a14bc78db2c624692a0ab53fc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--829c57.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--01d533",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Reglament de transparència i administració electrònica — Aprovació inicial (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3652363",
+   "data": "2024-07-09",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3652363",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/17730881",
+   "paraules": 2104,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "72f297486803fbc748bf47b4f10cf8030855999d6655a6f9b77cb7c84f274d9e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--01d533.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6931ce",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Reglament de transparència i administració electrònica — Aprovació definitiva (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3669617",
+   "data": "2024-08-27",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3669617",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/17730881",
+   "paraules": 17379,
+   "pagines": 24,
+   "extraccio": "text-natiu",
+   "sha256": "7343e0e661d92cdcb42e399e124ef0dbc8155f334e1455937cfcef07f338cd53",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6931ce.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b21ed7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Pla local de prevenció de residus (PLPR) — Aprovació inicial (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3652362",
+   "data": "2024-07-09",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3652362",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/17731351",
+   "paraules": 227,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3de95207a3923c3ccdafa252b27b4e604ed91e8ea3a1779b541232b899782130",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b21ed7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3b9778",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Pla local de prevenció de residus (PLPR) — Aprovació definitiva (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3669613",
+   "data": "2024-08-27",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3669613",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/17731351",
+   "paraules": 183,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "187807202e6e1caf78ff631494e424f0cb3f1f9f806eb35a6d3968a0da760bf9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3b9778.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a644b9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Programa d'habitatge municipal — Aprovació inicial (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3662246",
+   "data": "2024-07-31",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3662246",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/18048120",
+   "paraules": 206,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "54bb2eab894e02f09ab402179b138bcfebbaa24f8cfa423e2e409549e2ef6258",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a644b9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--297884",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Reglament d'ús de les tecnologies de la informació i la comunicació — Aprovació inicial (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3594604",
+   "data": "2024-03-04",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3594604",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/16992104",
+   "paraules": 260,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ecd238f0d3d26da7aa2ea2884062b42603ab9aebec3aed307f4e9424fe333f2c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--297884.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--39724f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Ordenança reguladora de civisme i convivència ciutadana — Aprovació definitiva de modificació (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3701161",
+   "data": "2024-11-25",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3701161",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/367994",
+   "paraules": 9390,
+   "pagines": 31,
+   "extraccio": "text-natiu",
+   "sha256": "f5b51ede2fec2bf046d6cafe08b999d71038fe56d9de0a0f824c1f8eaf4b49b5",
+   "format": "pdf",
+   "avisos": "El PDF enllaçat és el butlletí sencer del BOP (31 pàgines). S'ha transcrit el que fa referència a Torrelles de Llobregat (pàg. 1, 3–10, 15–17, 19–20, 29–30); la resta del número són altres anuncis.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--39724f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--30ac34",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Reglament d'ús de les tecnologies de la informació i la comunicació — Aprovació definitiva (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3613807",
+   "data": "2024-04-18",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3613807",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/16992104",
+   "paraules": 7562,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "c8af1c0d948b2cc2319a80cf0a8269afa8bca46221c09547182e26705399d1dc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--30ac34.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--70cd7c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08289",
+   "titol": "Pla de mesures antifrau — Aprovació inicial — Inclou la Declaració institucional de lluita contra el frau (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3561418",
+   "data": "2023-12-05",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3561418",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/16497652",
+   "paraules": 248,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f95bed691eab6887852118f49d64a03bc6273cc003dd99016eb23be34a845155",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--70cd7c.md"
   }
  ],
- "pendents": 913
+ "pendents": 781,
+ "en_curs": true
 }
