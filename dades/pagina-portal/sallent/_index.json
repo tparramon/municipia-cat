@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 224,
+  "total": 225,
   "pagines": 135,
   "pagines_text": 74,
-  "documents": 89,
-  "documents_text": 89,
+  "documents": 90,
+  "documents_text": 90,
   "sense_text": 61,
   "errors": 0,
-  "paraules": 1798877,
+  "paraules": 1822774,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 70,
   "seccions_antigues": 4,
   "actualitzat_propi": "2026-12-21",
   "seccions_propies_amb_data": 34,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 3609
+  "pagines_pdf": 3667
  },
  "documents": [
   {
@@ -3819,8 +3819,27 @@
    "avisos": "45 de 52 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ea5e92.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--309492",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08191",
+   "titol": "ACTA JGL 46 18.11.2025",
+   "url": "https://seu-e.cat/documents/19868395/20790643/ACTA+JGL+46+18.11.2025.pdf/6605a569-91ec-403e-b3ce-934632ef49f4",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/19868395/20790643/ACTA+JGL+46+18.11.2025.pdf/6605a569-91ec-403e-b3ce-934632ef49f4",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 23897,
+   "pagines": 58,
+   "extraccio": "ocr",
+   "sha256": "e29239ddfaf8e8ee5625c794fe3e8d7d6122a7bddb39e329ba3a825d35e59c60",
+   "format": "pdf",
+   "avisos": "58 de 58 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--309492.md"
   }
  ],
- "pendents": 3042,
+ "pendents": 3041,
  "en_curs": true
 }
