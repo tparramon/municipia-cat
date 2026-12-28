@@ -14,14 +14,14 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/hostaletsdepierola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 214,
   "amb_text": 123,
-  "sense_document": 3,
+  "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 2,
-  "errors": 86,
+  "errors": 87,
   "pagines": 549,
   "ocr": 2,
   "pendents": 0
@@ -759,8 +759,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -3169,8 +3169,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "OR-2009-4d9fc5",
-   "titol": "Reglament regulador del servei públic municipal de transport públic de viatgers i transport escolar a les urbanitzacions de Serra Alta i Can Fosalba i el nucli urbà de Collbató — Aprovació inicial de modificació (DOGC 5454)",
+   "id": "OR-2009-856091",
+   "titol": "Reglament regulador del servei públic municipal de transport públic de viatgers i transport escolar a les urbanitzacions de Serra Alta i Can Fosalba i el nucli urbà de Collbató — Aprovació inicial (DOGC 5454)",
    "data": "2009-08-31",
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/08/20090831/09239003.pdf",
    "pdf": null,
@@ -3180,7 +3180,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/08/20090831/09239003.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/08/20090831/09239003.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/08/20090831/09239003.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/08/20090831/09239003.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -3249,8 +3249,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "OR-2009-5cd680",
-   "titol": "Reglament regulador del servei públic municipal de transport públic de viatgers i transport escolar a les urbanitzacions de Serra Alta i Can Fosalba i el nucli urbà de Collbató — Aprovació inicial de modificació (DOGC 5424)",
+   "id": "OR-2009-c8de5c",
+   "titol": "Reglament regulador del servei públic municipal de transport públic de viatgers i transport escolar a les urbanitzacions de Serra Alta i Can Fosalba i el nucli urbà de Collbató — Aprovació inicial (DOGC 5424)",
    "data": "2009-07-20",
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/07/20090720/09194102.pdf",
    "pdf": null,
@@ -3260,7 +3260,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/07/20090720/09194102.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/07/20090720/09194102.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/07/20090720/09194102.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/07/20090720/09194102.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

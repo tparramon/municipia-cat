@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/banyeresdelpenedes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 47,
   "amb_text": 33,
-  "sense_document": 12,
+  "sense_document": 13,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 2,
+  "errors": 1,
   "pagines": 338,
   "ocr": 1,
   "pendents": 0
@@ -379,8 +379,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "banyeresdelpenedes.eadministracio.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

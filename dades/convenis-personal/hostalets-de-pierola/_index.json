@@ -1,0 +1,92 @@
+{
+ "municipi": {
+  "ine": "08162",
+  "nom": "Hostalets de Pierola",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://elshostaletsdepierola.cat",
+  "slug_portal": "hostaletsdepierola"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/hostaletsdepierola/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-28",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2011-a00704",
+   "titol": "Ajuntament dels Hostalets de Pierola, personal laboral",
+   "data": "2011-12-12",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/062011003339.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/062011003339.pdf (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/062011003339.pdf: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2007-99c99d",
+   "titol": "Ajuntament dels Hostalets de Pierola, personal funcionari",
+   "data": "2007-07-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/07/20070731/DOGC_20070731_041_047.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/07/20070731/DOGC_20070731_041_047.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/07/20070731/DOGC_20070731_041_047.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2007-f6be5d",
+   "titol": "Ajuntament dels Hostalets de Pierola, personal laboral — Acord o pacte — 01/01/2006 - 31/12/2007 (DOGC 4835)",
+   "data": "2007-03-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/03/20070306/DOGC_20070306_083_089.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/03/20070306/DOGC_20070306_083_089.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/03/20070306/DOGC_20070306_083_089.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  }
+ ]
+}

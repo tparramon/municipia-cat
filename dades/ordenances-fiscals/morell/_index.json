@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elmorell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 147,
+  "pagines": 144,
   "publicacions": 35,
-  "publicacions_text": 35,
-  "amb_text": 35
+  "publicacions_text": 34,
+  "amb_text": 34
  },
  "exercicis": [
   2025,
@@ -51,6 +51,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-EQUIPAMENTS"
@@ -86,6 +87,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -139,6 +141,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-EQUIPAMENTS"
@@ -174,6 +177,7 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM"
@@ -215,6 +219,7 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IAE"
@@ -256,6 +261,7 @@
    "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -297,6 +303,7 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -338,6 +345,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-EQUIPAMENTS"
@@ -373,6 +381,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-GENERAL"
@@ -414,6 +423,7 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IIVTNU"
@@ -454,6 +464,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IIVTNU"
@@ -490,6 +501,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -525,6 +537,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESCOLA-BRESSOL"
@@ -553,19 +566,20 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2, preu públic per la prestació del servei de menjador escolar (BOPB 0)",
    "data": "2025-06-20",
    "url": "http://bop.diba.cat/anunci/3785278",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3785278",
-   "fitxer": "documents/OF-2025-d565bc.md",
-   "pagines": 3,
-   "paraules": 890,
-   "sha256": "caa3813f7be0f5d1",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 3,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "fitxa": null,
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -573,7 +587,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
-    "contingut": "annex",
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -602,6 +616,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-GENERAL"
@@ -643,6 +658,7 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESCOLA-BRESSOL"
@@ -684,6 +700,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18206033",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ENSENYAMENT"
@@ -725,6 +742,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -778,6 +796,7 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ENSENYAMENT"
@@ -819,6 +838,7 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-TAULES"
@@ -860,6 +880,7 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "ICIO"
@@ -901,6 +922,7 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-GRUA"
@@ -942,6 +964,7 @@
    "pagines_text": 18,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -983,6 +1006,7 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-EQUIPAMENTS"
@@ -1019,6 +1043,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-PARADES",
@@ -1065,6 +1090,7 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESPORTS"
@@ -1106,6 +1132,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -1141,6 +1168,7 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-PARADES"
@@ -1182,6 +1210,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -1217,6 +1246,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -1257,6 +1287,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -1292,6 +1323,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -1332,6 +1364,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593627",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-ACTIVITATS"
@@ -1368,6 +1401,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22621603",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -1404,6 +1438,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22621603",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-GENERAL"
