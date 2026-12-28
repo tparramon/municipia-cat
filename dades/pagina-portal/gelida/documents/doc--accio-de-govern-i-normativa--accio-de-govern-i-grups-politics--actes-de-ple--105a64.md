@@ -1,0 +1,204 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--105a64"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08091"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/809190004/2012/a78cb701-5850-40d7-a961-371df5744726/12-10-29%20ELECCIONS%20PARLAMENT%20DE%20CATALUNYA%2012%20EXT.%2010.doc"
+data: "2012"
+pdf: "https://media.seu-e.cat/acteca/809190004/2012/a78cb701-5850-40d7-a961-371df5744726/12-10-29%20ELECCIONS%20PARLAMENT%20DE%20CATALUNYA%2012%20EXT.%2010.doc"
+pagines: 1
+paraules: 611
+extraccio: "doc (textutil)"
+motor: "6"
+---
+ACTA DE SESSIÓ DEL PLE DE
+
+L’AJUNTAMENT DE GELIDA
+
+IDENTIFICACIÓ DE LA SESSIÓ
+
+Núm.: 10/2012
+
+Caràcter: extraordinari
+
+Data: 29 d’octubre de 2012
+
+Horari: de 14.00 a 14.45 hores.
+
+Lloc: sala de sessions de la casa consistorial
+
+ASSISTENTS
+
+Lluís Valls Comas, alcalde
+
+Carlos Arranz Barquet, 1r. tinent d’alcalde
+
+Maria Rigau Navarro, 2n. tinent d’alcalde
+
+Josep Muniente Miras, 4rt. tinent d’alcalde
+
+Josep Anfruns Daví, regidor
+
+Francesc Rosell Bascompte, regidor
+
+Francesc de Gironella Bertran, regidor
+
+Lluïsa Llop Fernàndez , regidora
+
+Antoni Ferran i Mèlich, regidor
+
+Pedro F. Hermosilla Cerón, regidor
+
+Natàlia Cano Gutiérrez, regidora
+
+Mª José Gracia Becerril, secretària accidental
+
+Excusen assistència les Sres. Montserrat Nicolau Bargalló i Carlota Tarrida Claudio.
+
+ÚNIC: DETERMINACIÓ PER SORTEIG DELS MEMBRES QUE HAN DE FORMAR LES MESES ELECTORALS EN LES ELECCIONS AL PARLAMENT DE CATALUNYA DEL 25 DE NOVEMBRE DE 2012.
+
+Enunciat per la Presidència l’únic punt de l'Ordre del Dia, s’ha donat pas al sorteig dels membres que hauran de formar les meses electorals en les eleccions al Parlament de Catalunya convocades per al dia 25 de novembre de 2012.
+
+Una vegada efectuat el sorteig en la manera reglamentària, el resultat és el següent:
+
+DISTRICTE CENSAL PRIMER
+
+SECCIÓ:1 MESA: A
+
+PRESIDENT: JORDI BENEDICO AMETLLER
+
+1ER. VOCAL: ESTHER NURIA ARIAS LLUCH
+
+2ON. VOCAL: FRANCISCA GUITART FERRER
+
+SUPLENTS:
+
+1ER DE PRESIDENT : LLUIS CANUT PERMANYER
+
+2ON DE PRESIDENT: ANTONI AMBROS RABASSA
+
+1ER DE 1ER. VOCAL: ESTHER ALEJANDREZ GONZALEZ
+
+2ON DE 1ER. VOCAL: VANESSA ALCAIDE SANCHEZ
+
+1ER DE 2ON. VOCAL: MARIA TERESA CUARTIELLA ROCA
+
+2ON DE 2ON. VOCAL: ISABEL GARCIA GALLEGO
+
+SECCIÓ:1 MESA: B
+
+PRESIDENT : ALEXIS MASDEU JULIAN
+
+1ER. VOCAL: FAUSI MOHAMED MOH
+
+2ON. VOCAL: JOSE MARIA ZURITA CINTORA
+
+SUPLENTS:
+
+1ER DE PRESIDENT : ANA DEL CARMEN PULGAR CONTRERAS
+
+2ON DE PRESIDENT : JOSEP MARIA PINTO GONZALEZ
+
+1ER DE 1ER. VOCAL: RAQUEL LOPEZ CORDON
+
+2ON DE 1ER. VOCAL: MANUEL PESADO MORENO
+
+1ER DE 2ON. VOCAL: MARIA EMMA MIRAS GARCIA
+
+2ON DE 2ON. VOCAL: ESTHER RAMON ESQUENAZI
+
+SECCIÓ:2 MESA: A
+
+PRESIDENT : LAURA BALBOA BRAOJOS
+
+1ER. VOCAL: JOSE MARIA CABALLERO DE LA TORRE
+
+2ON. VOCAL: ELISABETH CABEZAS BLASCO
+
+SUPLENTS:
+
+1ER DE PRESIDENT : JORGE GARCIA FERNANDEZ
+
+2ON DE PRESIDENT : ANTONIO ADROVER RAMIA
+
+1ER DE 1ER. VOCAL: JAVIER AGUILAR GARCIA
+
+2ON DE 1ER. VOCAL: ELISABETH D’HUNGRIA GOMEZ NAVARRO
+
+1ER DE 2ON. VOCAL: MONICA FANDIÑO VAZQUEZ
+
+2ON DE 2ON. VOCAL: FRANCISCO GAITAN JIMENEZ
+
+SECCIÓ:2 MESA: B
+
+PRESIDENT : VICTOR VILA ROBLEDO
+
+1ER. VOCAL: JESUS MENDEZ VILLAMIDE
+
+2ON. VOCAL: SUSANA MELGARES PEREZ
+
+SUPLENTS:
+
+1ER DE PRESIDENT : JOAN PEREZ CASAMITJANA
+
+2ON DE PRESIDENT : GABRIELA PUNTES DEL REY
+
+1ER DE 1ER. VOCAL: DAVID SANCHO MIQUEL
+
+2ON DE 1ER. VOCAL: MANUELA OSORIO MOSCOSO
+
+1ER DE 2ON. VOCAL: JACQUELINE TORRES VERGE
+
+2ON DE 2ON. VOCAL: NOELIA PEREZ ALFEREZ
+
+DISTRICTE CENSAL SEGON
+
+SECCIÓ:1 MESA: A
+
+PRESIDENT : ROGER HERNANDO BUCH
+
+1ER. VOCAL: CARME COSTA CARDONA
+
+2ON. VOCAL: FEDERICO CASANOU PARRA
+
+SUPLENTS:
+
+1ER DE PRESIDENT: NURIA JULIA RABASA
+
+2ON DE PRESIDENT: GERARD DOMENECH PONCE
+
+1ER DE 1ER. VOCAL: ENRIQUETA AVELLANEDA HOYOS
+
+2ON DE 1ER. VOCAL: XAVIER CLERCH DE PABLO
+
+1ER DE 2ON. VOCAL: ESTHER CABEZA MORENO
+
+2ON DE 2ON. VOCAL: MARTA COMAJUNCOSAS FONT
+
+SECCIÓ:1 MESA: B
+
+PRESIDENT : RUBEN LIRIA CAÑADAS
+
+1ER. VOCAL: MARIA ANGELES PRATS PAGES
+
+2ON. VOCAL: GENIS LLOPART MASSANA
+
+SUPLENTS:
+
+1ER DE PRESIDENT : XAVIER TORO SANCHEZ
+
+2ON DE PRESIDENT : MARC SANZ SALVADOR
+
+1ER DE 1ER. VOCAL: MARIA ANGELES ZARAGOZA RODRIGUEZ
+
+2ON DE 1ER. VOCAL: SACRAMENTO NEVADO MORIÑIGO
+
+1ER DE 2ON. VOCAL: ANDRES URBANO ARRABAL
+
+2ON DE 2ON. VOCAL: SILVIA RAMOS MILAN
+
+I sense més assumptes per tractar, el senyor Alcalde aixeca la sessió a les catorze hores i quaranta-cinc minuts, de tot el que s'estén la present acta, de que certifico.
+
+L'alcalde, La secretària accidental,

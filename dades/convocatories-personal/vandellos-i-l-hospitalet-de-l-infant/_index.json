@@ -16,13 +16,13 @@
  },
  "revisat": "2026-12-28",
  "resum": {
-  "total": 416,
-  "amb_text": 273,
+  "total": 417,
+  "amb_text": 274,
   "sense_document": 18,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 121,
-  "pagines": 1860,
+  "pagines": 1864,
   "ocr": 0,
   "pendents": 0
  },
@@ -4186,6 +4186,26 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/16895690",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2023-3a68e5",
+   "titol": "1 plaça d'Auxiliar biblioteca",
+   "data": "2023-03-10",
+   "url": "https://cido.diba.cat/oposicions/15062311",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=954413&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2023-3a68e5.md",
+   "pagines": 4,
+   "paraules": 1480,
+   "sha256": "7739e5581c29a0e9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
    "revisat_obsolet": null
   },
   {

@@ -1,0 +1,66 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6c4d2e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08251"
+titol: "CONVENIS AMB ELS AJUNTAMENTS D'OLÈRDOLA I CASTELLET I LA GORNAL PER A LA CAMPANYA COMPRA A PROP"
+url: "https://seu-e.cat/documents/1181309/6522976/CONVENIS+AMB+ELS+AJUNTAMENTS+D%27OL%C3%88RDOLA+I+CASTELLET+I+LA+GORNAL+PER+A+LA+CAMPANYA+COMPRA+A+PROP/537e751b-07c4-418e-9bf2-9becf9db4a24"
+pdf: "https://seu-e.cat/documents/1181309/6522976/CONVENIS+AMB+ELS+AJUNTAMENTS+D%27OL%C3%88RDOLA+I+CASTELLET+I+LA+GORNAL+PER+A+LA+CAMPANYA+COMPRA+A+PROP/537e751b-07c4-418e-9bf2-9becf9db4a24"
+pagines: 6
+paraules: 432
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÓRGANO REFERENCIA SERVEIS DE SUPORT A SECRETARIA 9999-000001-2018 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 30/10/2018 09:47 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 30/10/2018 10:05 
+
+DOCUMENT CONTRACTE Codi Segur de Verificació: 22c7a309-657b-4438-920b-d615e3548900 Origen: Administració Identificador documento original: ES_L01081000_2018_2312439 Data d'impressió: 30/10/2018 10:13:35 Pàgina 1 de 6
+
+<!-- pàgina 2 -->
+
+ÓRGANO REFERENCIA SERVEIS DE SUPORT A SECRETARIA 9999-000001-2018 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 30/10/2018 09:47 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 30/10/2018 10:05 
+
+DOCUMENT CONTRACTE Codi Segur de Verificació: 22c7a309-657b-4438-920b-d615e3548900 Origen: Administració Identificador documento original: ES_L01081000_2018_2312439 Data d'impressió: 30/10/2018 10:13:35 Pàgina 2 de 6
+
+<!-- pàgina 3 -->
+
+ÓRGANO 
+
+DOCUMENT CONTRACTE Codi Segur de Verificació: 22c7a309-657b-4438-920b-d615e3548900 Origen: Administració Identificador documento original: ES_L01081000_2018_2312439 Data d'impressió: 30/10/2018 10:13:35 Pàgina 3 de 6 
+
+REFERENCIA 9999-000001-2018 
+
+SERVEIS DE SUPORT A SECRETARIA 9999-000001-2018 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 30/10/2018 09:47 
+
+- 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 30/10/2018 10:05
+
+<!-- pàgina 4 -->
+
+ÓRGANO 
+
+DOCUMENT CONTRACTE Codi Segur de Verificació: 22c7a309-657b-4438-920b-d615e3548900 Origen: Administració Identificador documento original: ES_L01081000_2018_2312439 Data d'impressió: 30/10/2018 10:13:35 Pàgina 4 de 6 
+
+REFERENCIA 9999-000001-2018 
+
+SERVEIS DE SUPORT A SECRETARIA 9999-000001-2018 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 30/10/2018 09:47 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 30/10/2018 10:05
+
+<!-- pàgina 5 -->
+
+ÓRGANO SERVEIS DE SUPORT A SECRETARIA 
+
+DOCUMENT CONTRACTE Codi Segur de Verificació: 22c7a309-657b-4438-920b-d615e3548900 Origen: Administració Identificador documento original: ES_L01081000_2018_2312439 Data d'impressió: 30/10/2018 10:13:35 Pàgina 5 de 6 
+
+REFERENCIA 9999-000001-2018 
+
+SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 30/10/2018 09:47 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 30/10/2018 10:05
+
+<!-- pàgina 6 -->
+
+ÓRGANO REFERENCIA SERVEIS DE SUPORT A SECRETARIA 9999-000001-2018 SIGNATURES 1.- TCAT P FRANCESC FERNÁNDEZ FERRAN - DNI 39874371F (Secretari), 30/10/2018 09:47 2.- TCAT P LUCAS RAMÍREZ BÚRDALO - DNI 47637705J (Alcalde), 30/10/2018 10:05 
+
+DOCUMENT CONTRACTE 
+
+Codi Segur de Verificació: 22c7a309-657b-4438-920b-d615e3548900 Origen: Administració Identificador documento original: ES_L01081000_2018_2312439 Data d'impressió: 30/10/2018 10:13:35 Pàgina 6 de 6
+
