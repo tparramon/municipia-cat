@@ -1,0 +1,533 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e72746"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "43133"
+titol: "Borsa de treball de places de Personal de neteja — Bases específiques. Convocatòria. Temari (BOPT 0)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200615&anyp=2020&num=03514&v=i"
+data: "2020-06-15"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200615&anyp=2020&num=03514&v=i"
+fitxa: "https://cido.diba.cat/oposicions/10273461"
+pagines: 19
+paraules: 7108
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# ANUNCI 
+
+Convocatòria i bases  especíiques reguladores del procés de constitució d'una borsa de treball per a la cobertura com a personal laboral temporal de neteja, mitjançant concurs-oposició, per a la cobertura de futures necessitats de personal d’aquest peril professional, Grup AP, Categoria Professional Personal d'Oicis, aprovades per la Junta de Govern Local de data 9 de juny de 2020. 
+
+
+Les sol·licituds per prendre part en el procés  s'han de presentar al Registre General de l'Ajuntament, dins el termini improrrogable de 20 dies naturals, a comptar des del següent al de la publicació de la convocatòria al BOPT i s'han d'adreçar al President de la Corporació. També poden presentar-se en qualsevol de les altres formes previstes a l'article 16 de la Llei 39/2015, d’1 d’octubre, de règim jurídic de les administracions públiques i del procediment administratiu comú en relació amb la disposició derogatòria i la disp. transitòria 4a d’aquesta llei. 
+
+# **BASES ESPECÍFIQUES REGULADORES PER A LA CONSTITUCIÓ D’UNA BORSA DE TREBALL PER A LA COBERTURA COM A PERSONAL LABORAL TEMPORAL DE NETEJADOR/A, MITJANÇANT CONCURS-OPOSICIO** 
+
+# **<mark>Base 1a. Objecte de la convocatòria</mark>** 
+
+L’objecte d’aquesta convocatòria és la constitució d’una borsa de reposició per a la cobertura com a persona laboral temporal, contracte d’interinitat d'una plaça de neteja, Grup AP, categoria professional personal d'oicis, Nivell 8. La constitució d’aquesta borsa té com a inalitat cobrir futures necessitats de personal d’aquest peril professional. 
+
+
+El personal contractat temporalment tindrà assignades les retribucions bàsiques i complementàries segons el grup de classiicació (AP). 
+
+Les funcions del lloc de treball seran les corresponents al Grup de classiicació AP segons la relació de llocs de treball i concretament les següents: 
+
+Funcions neteja a la brigada municipal: 
+
+- Realitzar la neteja i el manteniment d'immobles i instal·lacions municipals, tenint en compte les característiques de les superfícies que s'han de netejar per aplicar els productes, eines, estris i la petita maquinaria més adequats. 
+
+- Realitzar la neteja en despatxos, serveis i altres dependències de diferents ediicis municipals, movent petit mobiliari i estris necessaris de 
+
+   - 1 / 19
+
+<!-- pàgina 2 -->
+
+la dependència corresponent. 
+
+- Manipulació, si és el cas, de petita maquinària de neteja. 
+
+- Comunicar als seus superiors les necessitats de material fungible. 
+
+- Utilitzar els productes de neteja amb les mesures de seguretat adequades. 
+
+- Respectar les normes vigents de medi ambient, qualitat, seguretat i higiene. 
+
+- I, en general, altres de caràcter similar que li siguin atribuïdes. 
+
+Eines: 
+
+- Supervisió estat, manteniment i inventari, de les eines i maquinària assignats al seu ús. 
+
+# **<mark>Base 2a.  Gestió de la borsa de reposició</mark>** 
+
+2.1. Constituïda la borsa, com a mitjans de crida a les persones candidates per a cobrir les contractacions de personal laboral temporal que sigui necessari, s’utilitzarà la comunicació telefònica i el correu  electrònic. Es realitzaran  dues trucades  telefòniques  en  franges horàries diferents a intervals no inferiors a 1 hora, en el mateix dia o diferent, i es trametrà un correu electrònic. Tota comunicació entre l’Administració i les persones interessades que derivi de l’aplicació d’aquest procés s’efectuarà emprant l’adreça de correu electrònic i el telèfon facilitat a tal efecte, sent d’exclusiva responsabilitat de les persones candidates la seva inclusió a la sol·licitud de participació en aquest procés selectiu, així com, en el seu cas, la seva actualització (amb comunicació escrita adreçada a l’Ajuntament). Si no es pot contactar amb l’aspirant per cap dels mitjans esmentats en un termini màxim de 24 hores, aquest veurà decaigut el seu dret en aquella crida, i es contactarà amb el següent aspirant de la llista, si bé l’aspirant mantindrà la mateixa posició, sens perjudici que si és impossible contactar en tres propostes de contractació se l’exclourà de la borsa. 
+
+
+2.2. Quan sorgeixi una necessitat de personal es contactarà la persona que tingui major puntuació de la borsa que estigui disponible, d’acord amb els criteris següents: 
+
+- Es consideraran disponibles per cobrir llocs les persones de la borsa que no prestin serveis en aquell mateix moment a l’Ajuntament, llevat de les excepcions establertes per al contracte de relleu. En aquest sentit, d’acord amb el que estableix l’article 12.7 del Reial decret legislatiu 2/2015, de 23 d’octubre, pel qual s’aprova el text refós de l’Estatut dels treballadors, els contractes de relleu s’oferiran a les persones que els correspongui per ordre de puntuació a la borsa que 
+
+2 / 19
+
+<!-- pàgina 3 -->
+
+estiguin en situació d’atur o que tinguin concertat amb l’Ajuntament un contracte de durada determinada. 
+
+- Quan un treballador/a temporal inalitzi el seu contracte s’incorporarà de nou a la borsa en la mateixa posició que tenia sempre i quan la valoració de l’Ajuntament hagi estat favorable. A aquest efecte l’Ajuntament emetrà, si escau, un informe sobre la idoneïtat de la prestació dels serveis i el manteniment de la persona a la borsa un cop inalitzada la contractació corresponent. Els  informes negatius que s’emetin  sobre  la prestació del  servei  dels  treballadors/ores es trametran a la persona treballadora a i i efecte d’al·legacions. Posteriorment l’Ajuntament resoldrà sobre l’exclusió o no de la persona a la borsa. 
+
+- El rebuig de la 1ª i 2ª proposta de contractació per part dels candidats suposarà que la persona cridada passi al darrer lloc de la borsa de treball, llevat que estigui en situació de baixa mèdica o altra situació de suspensió establerta en aquestes Bases i degudament acreditada. En aquest sentit és causa de suspensió: la incapacitat temporal; el part, adopció o acolliment, tant preadoptiu com permanent o simple, paternitat i naixement de ills/es prematurs/es o que per qualsevol altra causa hagin de romandre hospitalitzats/des a continuació del part, sempre que concorrin els requisits que donen dret a gaudir del permís corresponent; defunció de familiars ins a segon grau de consanguinitat o ainitat, amb una limitació temporal de ins a quatre dies; compliment d’un deure inexcusable de caràcter públic, pel temps que sigui indispensable per donar compliment al deure; matrimoni propi, si la celebració ha tingut lloc dins dels vint dies naturals anteriors a l’oferiment de la proposta de contractació o ha de tenir lloc dins dels vint dies naturals següents. En el cas que la persona interessada al·legui alguna de les causes esmentades no es modiicarà la seva posició dins de la borsa. La persona interessada ha de justiicar documentalment el motiu de suspensió davant l’Ajuntament. 
+
+
+- 2.3. Seran causes d’exclusió de la borsa de treball: 
+
+   - No superar el període de prova establert. 
+
+   - Estar  sancionat/ada  per  resolució  ferma  en  via  administrativa d’un  expedient disciplinari incoat per la comissió d’una falta greu o molt greu. 
+
+   - Rebutjar,  encara  que  justificadament,  tres  ofertes  de  treball, llevat  que  sigui per causa de baixa mèdica o altre causa de suspensió establerta expressament en aquestes Bases. Tal i com s’ha indicat, el rebuig de la primera i segona oferta de treball comportarà que la persona se situï a l’última posició de la borsa. 
+
+3 / 19
+
+<!-- pàgina 4 -->
+
+- Haver estat impossible la localització de la persona en tres propostes de treball amb el benentès que és d’exclusiva responsabilitat d’aquesta facilitar una adreça de correu electrònic i telèfon, i comunicar els canvis que s’hi produeixin. 
+
+- Haver-se informat desfavorablement la prestació del servei. 
+
+- Renunciar a un contracte de treball vigent o nomenament interí, ja iniciat. 
+
+- La voluntat expressa del treballador/a de ser exclòs de la borsa. 
+
+   - No presentar la documentació per acreditar les condicions de capacitat i els requisits exigits a la Base 3ª d’aquestes Bases. 
+
+2.4. La borsa tindrà una vigència de dos anys des de la seva constitució. 
+
+2.5. En l’exercici de les funcions atribuïdes és d’aplicació la normativa sobre el règim d’incompatibilitats en el sector públic. 
+
+# **<mark>Base 3a. Requisits dels aspirants</mark>** 
+
+Per ser admès i prendre part en la convocatòria, les persones aspirants han de reunir, a la data d’acabament del termini de presentació de sol·licituds, els següents requisits: 
+
+a) Tenir la nacionalitat espanyola, d'acord amb les lleis vigents, o tenir la nacionalitat de qualsevol dels estats membres de la Unió Europea o d'aquells estats als quals, en virtut de tractats internacionals celebrats per la Unió Europea i ratiicats per Espanya, sigui d'aplicació la lliure circulació de treballadors, de conformitat amb l’article 57 del Reial decret legislatiu 5/2015, pel qual s’aprova el Text refós de la Llei de l’Estatut bàsic de l’empleat públic, i amb el que estableixen la Llei 4/2000 d’11 de gener, sobre drets i llibertats dels estrangers a Espanya, i la Llei 14/2003, de 20 de novembre, sobre els drets i llibertats dels estrangers a Espanya i la seva integració social, i disposicions concordants. Les persones aspirants estrangeres han d’acreditar la seva nacionalitat. 
+
+
+Els nacionals d’altres estats membres de la Unió Europea podran accedir, com a personal funcionari, en igualtat de condicions que els espanyols a les ocupacions públiques, llevat d’aquells que directament o indirectament impliquin una participació en l’exercici del poder públic o en les funcions que tenen per objecte la salvaguardar els interessos de l’Estat o de les Administracions públiques. 
+
+Les previsions anteriors seran d’aplicació, qualsevol que sigui la seva nacionalitat, al cònjuge de les persones espanyoles i nacionals d’altres estats membres de la Unió Europea, sempre que no estiguin separades de dret i als seus descendents i als del seu cònjuge sempre que no estiguin separades de 
+
+4 / 19
+
+<!-- pàgina 5 -->
+
+dret, siguin menors de vint-i-un anys o majors d’aquesta edat dependents. 
+
+b) Posseir la capacitat funcional per a realitzar les tasques. 
+
+c) Haver complert setze anys i no excedir de l’edat de jubilació forçosa ixada per la llei. Només per llei podrà establir-se una altra edat màxima, diferent de l’edat de jubilació forçosa, per a l’accés a l’ocupació pública. 
+
+d) Estar en possessió del títol de graduat/da en educació secundària obligatòria, graduat/da escolar, tècnic/a auxiliar corresponent a formació professional de primer grau o un altre d’equivalent o superior, o estar en condicions d’obtenir-lo, com a màxim, en la data de inalització del termini de presentació de sol·licituds. Així mateix s'estarà al que disposa l'ordre EDU/1603/2009, de 10 de juny, per la qual s'estableixen les equivalències amb els títols de Graduat en educació secundària obligatòria i de Batxiller regulats a la Llei Orgànica 2/2006 de 3 de maig, d’educació, modiicada per l'ordre EDU/520/2011, de 7 de març. Es tindran en consideració les equivalències amb la titulació requerida regulades per llei i que siguin d'aplicació. Si es tracta d'un títol obtingut a l'estranger caldrà acreditar que el títol igura homologat o convalidat pel Ministeri d'Educació, Ciència i Esport o qui tingui la competència. En tot cas l’equivalència l’haurà d’aportar l’aspirant mitjançant un certiicat expedit a aquest efecte per l’administració competent en cada cas. 
+
+e) No patir cap malaltia ni disminució que impedeixi el desenvolupament de les corresponents funcions. 
+
+f) No haver estat separat mitjançant expedient disciplinari del servei de qualsevol de les Administracions públiques o dels òrgans constitucionals o estatutaris de les Comunitats Autònomes, ni estar inhabilitat/da absolutament o especialment per a l’ocupació de càrrecs públics per resolució judicial o per a exercir funcions similars a les que es desenvolupaven. En el cas de ser nacional d’un altre Estat, no trobar-se inhabilitat/da o en situació equivalent ni haver estat sotmès a sanció disciplinària o equivalent que impedeixi, en el seu Estat, en els mateixos termes l’accés a l’ocupació pública. 
+
+
+g) Complir les condicions especíiques per exercir les funcions que dins el grup professional li poden ser encomanades. 
+
+h) Posseir el certiicat de coneixements de nivell de suiciència de llengua catalana orals i escrits (certiicat B1) de la Direcció General de Política Lingüística o alguna de les titulacions equivalents d’acord amb el Decret 152/2001, de 29 de maig, sobre avaluació i certiicació de coneixements de català i l’Ordre VCP/491/2009, de 12 de novembre, per la qual es refonen i 
+
+5 / 19
+
+<!-- pàgina 6 -->
+
+s’actualitzen els títols, diplomes i certiicats equivalents als certiicats de coneixements de català de la Direcció General de Política Lingüística. 
+
+En cas que les persones aspirants no puguin acreditar documentalment la possessió del nivell de català exigit, el procés de selecció ha de contenir una prova o l’exercici de coneixements de llengua catalana del mateix nivell al requerit a la convocatòria, que han de superar aquests aspirants amb el resultat d'apte/a. 
+
+Les persones aspirants que no tinguin la nacionalitat espanyola, han d'acreditar tenir coneixements de la llengua castellana. Les que no presentin certiicat, ni acreditin de trobar-se exemptes, hauran de realitzar una prova especíica que han de superar amb el resultat d'apte/a. 
+
+# **<mark>Base 4a. Presentació  de sol</mark> ·** **<mark>licituds</mark>** 
+
+1. Cal presentar una instància, segons model normalitzat de sol·licitud d’admissió juntament amb el currículum vitae i documentació acreditativa dels requisits i dels mèrits al·legats per les persones aspirants mitjançant fotocòpia al Registre General de l’Ajuntament, en horari d’atenció al públic, de dilluns a divendres, de 9 a 14 hores, o en qualsevol dels llocs a què fa referència l’art. 16 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques en relació amb la disposició derogatòria i la disposició transitòria 4a d’aquesta llei. En aquest supòsit, les persones aspirants hauran de comunicar immediatament aquest fet a l’Ajuntament de Roquetes via fax o correu electrònic a la següent adreça: <mark>departamentsecretaria@roquetes.cat</mark> 
+
+
+2. La documentació necessària a presentar juntament amb la sol·licitud normalitzada és la següent: 
+
+- Fotocòpia del DNI o passaport, o en cas de no tenir la nacionalitat espanyola, del document oicial acreditatiu de la nacionalitat. 
+
+- Certiicat de suiciència de coneixements de llengua catalana (nivell B1) 
+
+- Si escau, certiicat de coneixements de llengua castellana 
+
+- Currículum vitae 
+
+- Fotocòpia de la titulació exigida a la convocatòria o equivalent o el resguard d’haver abonat els drets per a la seva expedició. 
+
+6 / 19
+
+<!-- pàgina 7 -->
+
+- Relació dels mèrits al·legats i fotocòpia de la documentació acreditativa dels mèrits al·legats juntament amb la vida laboral 
+
+- Rebut de pagament acreditatiu d’haver abonat a la Tresoreria municipal l’import dels drets d’examen o els documents acreditatius de l’atur i de no percebre cap quantitat en concepte de subsidi. 
+
+- Informe de vida laboral actualitzat. 
+
+Els aspirants han de manifestar en la sol·licitud que compleixen tots i cadascun dels requisits exigits en aquestes Bases, referits sempre a la data d’expiració del termini assenyalat per a la presentació de les sol·licituds, sens perjudici de la seva posterior acreditació en inalitzar el procés selectiu. 
+
+Això no obstant, en cas que els aspirants tinguin el nivell exigit de coneixements de català, i en el seu cas de castellà, cal que ho acreditin documentalment, com a màxim, abans de l’inici de la prova de català/ castellà corresponent. 
+
+Per a la fase de concurs, cal que amb la sol·licitud es presenti una relació dels mèrits al·legats així com els justiicants acreditatius d’aquests mèrits. Tota aquesta documentació s’ha de presentar dins del termini de presentació de sol·licituds. En cas contrari, no pot ser valorada pel tribunal. Els mèrits obtinguts a l’estranger s’han d’acreditar mitjançant certiicats degudament traduïts a qualsevol de les dues llengües oicials de Catalunya. 
+
+El president de la Corporació, a petició pròpia o a proposta del president del tribunal qualiicador, pot demanar, als efectes procedents, l’acreditació mitjançant la presentació de documents originals, dels requisits necessaris quan cregui que hi ha inexactituds o falsedats en les quals hagin pogut incórrer els aspirants. 
+
+
+4.  Amb la formalització i presentació de la sol·licitud, les persones aspirants: 
+
+   - donen el consentiment al tractament de les dades de caràcter personal que són necessàries per prendre part en la convocatòria i per a la resta de tramitació del procés selectiu, d’acord amb la normativa vigent. 
+
+   - donen el consentiment perquè l’òrgan convocant faci les comprovacions i les acreditacions d’oici sense que la persona aspirant hagi de presentar cap documentació que hi doni autorització expressa. 
+
+Aquest Ajuntament, en compliment del que estableix el Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril, relatiu a la 
+
+7 / 19
+
+<!-- pàgina 8 -->
+
+protecció de les persones físiques pel que fa al tractament de dades personals i a la llibre circulació d'aquestes (en endavant “RGPD”), referent a aquesta activitat de tractament, de selecció de personal, sobre les dades de caràcter personal, informa que el responsable del tractament és  Ajuntament de Roquetes. Adreça: Av. Diputació s/núm. 43520 Roquetes. 
+
+En cas que es consideri que s'ha vulnerat qualsevol dret o obligació relacionada amb la protecció de les dades de caràcter personal, sigueu coneixedors d'una vulneració de la seguretat de les dades, o bé es vol demanar assessorament en qualsevol aspecte del compliment del RGPD, us podeu posar en contacte amb el Delegat de Protecció de Dades de l'Ajuntament de Roquetes, a través del correu <mark>dpd@roquetes.cat</mark> 
+
+5. El termini per presentar sol·licituds comença l’endemà de la publicació de les bases en el Butlletí Oicial de la Província de Tarragona i inalitza als 20 dies naturals, a comptar des del següent al de la publicació de la convocatòria al BOPT. 
+
+# **<mark>Base 5a. Drets d</mark> ’** **<mark>examen</mark>** 
+
+Juntament amb la sol·licitud, els aspirants han de presentar el justiicant d’haver satisfet la taxa de drets d’examen. 
+
+D’acord amb l’ordenança iscal núm. 22, reguladora de la taxa per expedició documents administratius, es ixa la quantitat de 30 € en concepte de taxa per drets d’examen. 
+
+La taxa estableix una boniicació de la quota en els casos següents: 
+
+
+- 50% de la quota, en el cas que el subjecte passiu estigui en situació de desocupació. 
+
+- 100% de la quota, en el supòsit que el subjecte passiu estigui en situació de desocupació i no percebi cap prestació econòmica. 
+
+Caldrà justiicar la situació que correspongui en el moment de realitzar el pagament de la taxa, mitjançant la presentació de la documentació següent: 
+
+- Informe de la vida laboral emès per la Tresoreria General de la Seguretat Social (TGSS) a data actual. 
+
+- Informe dels períodes de desocupació, emès per l'Oicina de Treball del a Generalitat (OTG), a data actual. 
+
+El pagament es pot fer efectiu a la tresoreria de la Corporació, mitjançant 
+
+- 8 / 19
+
+<!-- pàgina 9 -->
+
+l'ingrés directe en caixa al mateix ajuntament o per transferència bancària en el compte corrent següent: ES 22 2100 0178 7302 0000 2286 (fent constar el nom i els cognoms de l’aspirant, el nom de la convocatòria i l’import corresponent). 
+
+De conformitat amb l’article 12 de la Llei 8/1989, de 13 d’abril, de taxes i preus públics, procedirà la devolució de la taxa per drets d’examen quan no es realitzi el seu fet imposable per causes no imputables al subjecte passiu. Per tant, no procedirà cap devolució dels drets d’examen en els supòsits d’exclusió de les proves selectives per causa imputable a l’interessat. La manca de pagament, el pagament incomplet de la taxa, la no acreditació de l’abonament de la taxa corresponent o la no acreditació documental a efectes de l’exempció de pagament, determinaran l’exclusió de l’aspirant. 
+
+# **<mark>Base 6a. Admissió dels aspirants</mark>** 
+
+Un cop inalitzat el termini de presentació de sol·licituds, l’alcalde ha de dictar una resolució, en el termini màxim d’un mes, aprovant la llista provisional d’admesos i exclosos. En l’esmentada resolució s’han d’indicar els llocs on es troben exposades al públic les llistes completes certiicades dels aspirants admesos i exclosos, i s’han de determinar el lloc, la data i l’hora de començament de les proves, l’ordre d’actuació dels aspirants i la composició del Tribunal. 
+
+Aquesta resolució s’ha de fer pública al tauler d’anuncis de la corporació, a la seu electrònica de l’Ajuntament i a la pàgina web de l'Ajuntament respectant la protecció de les dades de caràcter personal dels aspirants, i ha de concedir un termini de 10 dies hàbils per a esmenes i possibles reclamacions. Aquesta publicació substitueix la notiicació individual a les persones interessades, d’acord amb l’art. 45.1.b) de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques. 
+
+
+Si no s’hi presenten reclamacions o es desestimen per silenci, les llistes d’aspirants admesos i exclosos es consideraran elevades a deinitives sense necessitat de nova resolució i posterior publicació. Si se’n produeixen, l’Alcaldia ha de resoldre estimar-les o desestimar-les deinitivament, en el termini dels 30 dies següents a la inalització del termini per a la seva presentació, i ha de notiicar les resolucions, individualment, als aspirants. Tot seguit, s’ha d’esmenar la llista d’admesos i exclosos i s’ha de publicar només l’esmena al tauler d’anuncis de la Corporació i a la seu electrònica de l’Ajuntament. Si manca la resolució expressa, les al·legacions s’han d’entendre desestimades. 
+
+Qualsevol decisió que adopti el Tribunal de selecció i que hagi de conèixer el 
+
+9 / 19
+
+<!-- pàgina 10 -->
+
+personal aspirant ins a la inalització de les proves selectives o, si escau, la fase de concurs, s'exposaran al tauler d'anuncis de la Corporació i a la seu electrònica de l'Ajuntament, sent suicient aquesta exposició com a publicació amb caràcter general en els termes de l’art. 45.1.b) de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques. 
+
+Per sol·licitar més informació es pot trucar a l’Ajuntament, al telèfon 977 50 15 11, en horari d’atenció al públic (de 9.00 a 14.00) 
+
+# **<mark>Base 7a. Tribunal qualiicador</mark>** 
+
+El tribunal qualiicador dels exercicis i mèrits dels aspirants es designarà segons disposa l’article 60 del Reial Decret Legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic (TREBEP) i l’article 72 del Decret 214/1990, de 30 de juliol pel qual s’aprova el Reglament del personal al servei de les entitats locals (RPEL). 
+
+El tribunal qualiicador serà col·legiat i la seva composició s’haurà d’ajustar als principis d’imparcialitat i professionalitat dels seus membres, i es tendirà, així mateix, a la paritat entre home i dona. 
+
+El personal d’elecció o de designació política, els funcionaris interins i el personal eventual no podran formar part del tribunal qualiicador. 
+
+El pertànyer al tribunal qualiicador serà sempre a títol individual i no es podrà ostentar aquesta pertinença en representació o per compte d’altri. 
+
+El tribunal que s’ha de constituir per valorar el procés selectiu ha de tenir la següent composició: 
+
+
+PRESIDÈNCIA: designat per l'ajuntament de Roquetes (titular i suplent). 
+
+VOCALS: 2 vocals designats per l’Ajuntament (titulars i suplents) 
+
+SECRETARI/ÀRIA, l’actuació del qual/de la qual és de fedatari/a. Tindrà veu i sense vot  (titular i suplent). 
+
+La designació nominal dels membres del tribunal, que ha d’incloure la dels respectius suplents, correspon al president de la Corporació i s’ha de fer en la resolució per la qual s’aprova la llista d’admesos i exclosos. 
+
+El tribunal pot disposar la incorporació d’assessors especialistes per a totes o 
+
+10 / 19
+
+<!-- pàgina 11 -->
+
+# alguna de les proves. Les persones assessores no tenen vot. 
+
+La composició del tribunal s’ha d’ajustar al principi d’especialitat i tots dels seus membres vocals han de tenir una titulació igual o superior a l’exigida per a l’accés a les places de la convocatòria. 
+
+El tribunal no pot constituir-se ni actuar sense l’assistència com a mínim de la meitat dels seus membres, bé siguin titulars, bé suplents, i sempre és necessària la presència del president i del secretari. Les decisions s’han d’adoptar per majoria de vots dels presents i, en cas d’empat, ha de resoldre el vot de qui actuï com a president/a. Tots els membres actuen amb veu i vot, tret del qui exerceixi la secretaria del tribunal, l’actuació de la qual és de fedatari. No obstant això, aquesta persona tindrà veu i vot quan alhora sigui membre del Tribunal qualiicador computant-se com un únic vot. 
+
+La participació en el tribunal qualiicador pot donar lloc a la indemnització reglamentària, en concepte d’assistència, d’acord amb el que estableix el Reial decret 462/2002, de 24 de maig, sobre indemnitzacions per raó del servei. 
+
+Els membres del tribunal es poden abstenir i els aspirants poden recusar-los si concorre algun dels motius de l’article 23 i 24 de la Llei 40/2015, d’1 d’octubre de règim jurídic del sector públic, en el termini de 10 dies comptats a partir de l’endemà de la publicació a  la seu electrònica de l’Ajuntament, de la resolució per la qual cosa es nomenen els membres del tribunal. 
+
+De cada sessió que faci el tribunal qualiicador s’ha d’estendre l’acta corresponent, signada pel secretari/ària, que n’ha de donar fe, amb el vistiplau del president/a, i per tots els membres. 
+
+
+En tot cas, el funcionament del tribunal qualiicador s’ha d’adequar a les normes pròpies dels òrgans col·legiats contingudes a la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic. 
+
+# **<mark>Base 8a. Desenvolupament del procés selectiu</mark>** 
+
+Els aspirants hauran de comparèixer a les diferents proves proveïts del DNI/NIE. Només hi ha una convocatòria per a cada exercici. Els aspirants que no compareguin en el lloc, la data i l’hora assenyalats per cadascun dels exercicis decauran en els seus drets. 
+
+Les proves selectives es duran a terme, sempre que sigui possible, una a continuació de l’altra, de manera que en un mateix dia es podrà portar a terme més d’una prova. 
+
+11 / 19
+
+<!-- pàgina 12 -->
+
+El sistema de selecció serà per concurs-oposició, amb la fase prèvia de coneixements de llengua catalana i castellana per aquells aspirants que no ho hagin acreditat prèviament segons l’establert en aquestes Bases. 
+
+# **<mark>a) Fase de coneixement de llengües (en cas de ser necessari):</mark>** 
+
+# 1) **Llengua catalana** 
+
+Consisteix en la realització d'una prova de coneixements de llengua catalana, que consta de dues parts: 
+
+Primera part. S’hi avaluaran el domini de l’expressió escrita, per mitjà del a redacció d’un text de 100 paraules, com a mínim, i els coneixements pràctics de llengua mitjançant preguntes sobre aspectes lingüístics. 
+
+Segona part: S’hi avaluarà l’expressió oral amb la lectura en veu alta d’un text i una conversa sobre temes generals d’actualitat. 
+
+Es sol·licitarà al Centre de Normalització lingüística de la Comarca del Baix Ebre el nomenament d'una persona que assessori al Tribunal, amb veu i sense vot, en la seva realització i correcció. 
+
+La durada màxima d’aquesta prova serà determinada pel tribunal. El resultat de l’exercici serà d’APTE o de NO APTE, i caldrà obtenir la qualiicació d’APTE/A per a participar en el procés selectiu. 
+
+Queden exempts de la realització d’aquesta prova: 
+
+A) Els aspirants que acreditin documentalment estar en possessió del certiicat acreditatiu de coneixements de nivell B1 de català o superior de la Direcció General de Política Lingüística, o titulació equivalent, segons l’establert en aquestes bases i es consideraran com a aptes. 
+
+
+B) Les persones aspirants que hagin participat i obtingut plaça en processos anteriors de selecció de personal per accedir a la mateixa administració, en què hi hagués establerta una prova de català del mateix nivell o superior, o que hagin superat la prova esmentada en altres processos de la mateixa oferta pública d'ocupació. 
+
+# 2) **Llengua castellana** 
+
+Només en el cas d’aspirants que no tinguin la nacionalitat espanyola i que no siguin originaris/àries de països en què el castellà sigui llengua oicial. 
+
+12 / 19
+
+<!-- pàgina 13 -->
+
+Consisteix en una prova de coneixements de llengua castellana, de caràcter eliminatori, en què els/les aspirants hauran de realitzar un exercici que consistirà en una redacció de 100 paraules, com a mínim, i a mantenir una conversa amb els membres del tribunal. 
+
+Es sol·licitarà al Centre de Normalització lingüística de la Comarca del Baix Ebre el nomenament d'una persona que assessori al Tribunal, amb veu i sense vot, en la seva realització i correcció. 
+
+La qualiicació de la prova serà APTE o NO APTE i caldrà obtenir la qualiicació d’APTE per a participar en el procés selectiu. 
+
+Resten exempts de la realització d’aquesta prova els aspirants que acreditin documentalment, ins el moment de la realització d’aquesta prova, estar en possessió dels coneixements de llengua castellana de nivell B1 i es consideraran com a aptes. 
+
+# **<mark>b) Fase d</mark> ’** **<mark>oposició (màxim 30 punts) :</mark>** 
+
+Consisteix en la realització de les següents proves: 
+
+- **Primera Prova.** De caràcter obligatori i eliminatori. 
+
+Aquesta prova consisteix en contestar, un qüestionari tipus test de 20 preguntes relacionades amb el temari establert a l’Annex. 
+
+Aquesta prova és de caràcter eliminatori, tindrà una valoració de 0 a 10 punts i serà necessari obtenir una puntuació mínima de 5 punts per superar-la. 
+
+
+# **- Segona prova.** De caràcter obligatori i eliminatori. 
+
+Consisteix a donar solució a criteri del Tribunal, a un supòsit caràcter pràctic relacionat amb les tasques o funcions pròpies del lloc de treball. El tribunal determinarà la durada màxima d’aquesta prova. 
+
+Aquesta prova és de caràcter eliminatori, tindrà una valoració de 0 a 10 punts i serà necessari obtenir una puntuació mínima de 5 punts per superar-la. 
+
+Les qualiicacions de les proves que no es valorin amb l’apte o no apte s’han d’expressar en números, essent necessari obtenir la puntuació mínima per passar a la següent prova o en el cas de ser l’última prova, per passar a la fase del concurs. 
+
+13 / 19
+
+<!-- pàgina 14 -->
+
+La puntuació dels aspirants en cadascuna de les proves és la mitjana aritmètica de les qualiicacions atorgades per cadascun dels membres assistents del tribunal qualiicador. 
+
+El resultat inal de l’oposició és la suma de les puntuacions obtingudes en el conjunt de les proves puntuables realitzades. És necessari superar les proves per passar a la fase del concurs. 
+
+# **<mark>c) Fase de concurs (màxim 10 punts):</mark>** 
+
+Es valoraran els mèrits aportats pels aspirants justiicats mitjançant _currículum vitae_ i documentació acreditativa dels mateixos, d’acord amb el següent barem: 
+
+- <mark>Experiència laboral (màxim 6 punts):</mark> 
+
+   - a) L’antiguitat en serveis prestats en llocs similars al convocat, es valora a raó de 0,80 punts per any complet de serveis, o fracció mensual que proporcionalment li correspongui. Es computen els serveis efectius prestats en administracions públiques tenint en compte que el temps de serveis prestats simultàniament només s’ha de computar una vegada. Documents justiicatius: certiicat expedit per l’administració pública on s’hagin prestat els serveis. 
+
+   - b) Altres treballs realitzats en empreses privades, en llocs similars al convocat. A raó de 0,20 punts per any complet o fracció mensual que proporcionalment li correspongui. Documents justiicatius: informe de la vida laboral del sol·licitant estès per la Tresoreria General de la Seguretat Social, i a més a més la presentació de contractes de treball, fulls de nòmina, certiicats o qualsevol altre mitjà que acrediti la naturalesa dels serveis prestats. 
+
+
+No es computen els serveis prestats simultàniament amb d’altres igualment al·legats. 
+
+- <mark>Formació relacionada amb les funcions del lloc (màxim 3 punts):</mark> 
+
+Es valora l’assistència als cursos, jornades i seminaris de formació, d’especialització o de perfeccionament relacionats amb el lloc de treball  que es convoca, o amb habilitats que aquests llocs requereixen. Els interessats han d’aportar, a més de la corresponent certiicació, documentació que acrediti els següents extrems: nombre d’hores, assistència o, en el seu cas, aproitament. 
+
+14 / 19
+
+<!-- pàgina 15 -->
+
+- Jornades ins a 9 hores: 0,05 punts 
+
+- Jornades de 10 a 19 hores: 
+
+   - 0,15 punts 
+
+- Jornades de 20 a 39 hores: 0,25 punts 
+
+- Jornades de 40 a 99 hores: 0,35 punts 
+
+- Jornades de més de 100 h.: 0,40 punts 
+
+Només es computen les activitats formatives dels darrers 10 anys. 
+
+- <mark>Coneixements de llengua catalana (màxim 1 punt):</mark> 
+
+Es valoren els certiicats de llengua catalana de la Direcció General de política lingüística o alguna de les titulacions equivalents d’acord amb el Decret 152/2001, de 29 de maig, sobre avaluació i certiicació de coneixements de català i l’Ordre VCP/491/2009, de 12 de novembre, per la qual es refonen i actualitzen els títols, diplomes i certiicats equivalents als certiicats de coneixements de català de la Secretaria de Política Lingüística (modiicada parcialment per l'Ordre VCP/233/2010, de 12 d'abril), segons la distribució següent: 
+
+- Certiicat de nivell de suiciència de català (B2): 1 punt 
+
+# **<mark>Base 9a. Llista per puntuació total obtinguda i presentació de documents</mark>** 
+
+Un cop inalitzades les proves s’ha de fer pública la llista d’aprovats, per ordre de puntuació total obtinguda. El Tribunal proposarà al President de la Corporació la constitució de la borsa de treball amb els aspirants que hagin superat aquest procés selectiu. Per Decret de l’Alcaldia es constituirà la Borsa de Treball que es regirà per l’establert en aquestes Bases i que contindrà una llista de persones per ordre de la puntuació total obtinguda segons el resultat de les proves i els mèrits acreditats i valorats, la qual cosa determinarà l’ordre de prioritat en la crida de les persones candidates per oferir-los les propostes de contractació. 
+
+
+En cas que cap dels aspirants superi el procés selectiu el tribunal ha de declarar deserta la convocatòria i per tant la borsa de treball no es constituirà. 
+
+La puntuació inal de les proves selectives i la llista d’aprovats s’ha de publicar al tauler d’anuncis i a la seu electrònica de l’Ajuntament. 
+
+Els aspirants proposats presentaran els documents originals o fotocòpies compulsades acreditatives de compliment de les condicions de capacitat i dels 
+
+15 / 19
+
+<!-- pàgina 16 -->
+
+requisits exigits a la convocatòria, així com dels mèrits al·legats, en el termini de 5 dies naturals, comptats a partir del següent al dia en què es faci pública la relació de persones seleccionades. 
+
+Els aspirants que dintre del termini indicat no presentin la documentació, seran exclosos de la Borsa de treball, sens perjudici de la responsabilitat en què hagin pogut incórrer en el cas de falsedat en la seva instància. Això, tret de casos de força major, els quals han de ser degudament comprovats i considerats per l’alcalde. 
+
+Els qui tinguin la condició de personal d’aquest Ajuntament resten exempts de justiicar les condicions i els requisits ja acreditats i que no requereixen actualització; i únicament han d’acreditar les circumstàncies de les quals no hi hagi constància. 
+
+# **<mark>Base 10a. Incidències.</mark>** 
+
+El President de la Corporació, a petició pròpia o a proposta del president del tribunal qualiicador, pot demanar, als efectes procedents, l’acreditació dels requisits i mèrits quan cregui que hi ha inexactituds o falsedats en les quals hagin pogut incórrer els aspirants. 
+
+Mentre estigui constituït, el tribunal qualiicador està facultat per resoldre els dubtes que sorgeixin en l'aplicació d'aquestes bases i podrà adoptar els acords que corresponguin en tots els supòsits no previstos en elles, per tal de facilitar el desenvolupament normal del procés selectiu, els quals podran ser objecte de recurs d'alçada davant de l'Alcalde, en el termini màxim d'un mes a comptar des de l'endemà a la data de la seva notiicació o publicació. Abans de la constitució del tribunal i després que aquest hagi efectuat la seva proposta aquesta facultat correspondrà a l'Alcaldia. 
+
+
+# **<mark>Base 11a. Contractació del personal</mark>** 
+
+El President de la Corporació, procedirà a la formalització per escrit dels contractes  corresponents amb els aspirants proposats, seguint l’ordre establert a la Borsa de treball constituïda. 
+
+La contractació s'haurà de publicar al tauler d'anuncis, a la seu electrònica de l’Ajuntament i Portal de Transparència i se n'haurà de donar compte al Ple en la primera sessió que tingui. 
+
+# **<mark>Base 12a. Període de prova.</mark>** 
+
+S’establirà el període de prova ixat per la legislació laboral, que és de 2 
+
+16 / 19
+
+<!-- pàgina 17 -->
+
+mesos, i per tant dintre d'aquest període, la relació laboral podrà ser resolta lliurament per qualsevol de les parts, sense dret a cap tipus d'indemnització. Ara bé, aquest període de prova s’interromprà en cas d'incapacitat temporal, maternitat, adopció o acolliment, i per tot el temps de durada de les esmentades causes.  No obstant, a aquest període de prova no s'aplicarà si el candidat seleccionat ja hagués realitzat les mateixes funcions amb anterioritat a l’Ajuntament. 
+
+En inalitzar el període de prova, l’Ajuntament farà un informe d’avaluació de l’aspirant sobre l’aplicació dels seus coneixements i les seves capacitats a les activitats realitzades, la qualitat i l’eicàcia en el desenvolupament de les diferents tasques i l’adaptació a l’entorn de treball. 
+
+En el cas que la persona aspirant no superi satisfactòriament el període de prova, perquè no assumeixi el nivell suicient d’integració i eiciència en el lloc de treball serà declarat no apte/a, per resolució motivada de l’òrgan competent, perdrà, en conseqüència, tots els drets a la seva contractació i es donarà per inalitzat el seu contracte. En aquest cas, l’òrgan competent formularà proposta de contractació a favor de la persona aspirant que tingui la puntuació següent més alta, la qual haurà de superar el corresponent període de prova. 
+
+# **Disposicions inals** 
+
+Primera **.** En tot allò no previst en aquestes bases s’ha d’aplicar la normativa següent: 
+
+- Llei 7/1985, de 2 d’abril, de bases de règim local 
+
+- • Reial decret legislatiu 5/2015, de 30 d’octubre pel qual s’aprova el text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic 
+
+
+- Reial decret legislatiu 2/2015, de 23 d’octubre, que aprova el Text refós de la Llei de l’Estatut dels treballadors 
+
+- Llei 30/1984, de 2 d’agost, de mesures per a la reforma de la funció pública 
+
+- Reial decret legislatiu 781/1986, de 18 d’abril, pel qual s’aprova el text refós de les disposicions legals vigents en matèria de règim local. 
+
+- Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques. 
+
+- Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic. 
+
+- Decret legislatiu 2/2003, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya 
+
+- Decret legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un Text únic dels preceptes de determinats textos legals vigents a 
+
+   - 17 / 19
+
+<!-- pàgina 18 -->
+
+- Catalunya en matèria de funció pública. 
+
+- Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament del personal al servei de les entitats locals. 
+
+# Segona **.** Règim de recursos 
+
+Contra les resolucions de l’Alcaldia, es pot interposar recurs potestatiu de reposició, dins del termini d'un mes, comptat a partir del dia següent al de la seva publicació o directament recurs contenciós administratiu davant del Jutjat Contenciós Administratiu de Tarragona, dins del termini de dos mesos comptats a partir del dia següent al de la notiicació d'aquest acte, de conformitat amb els articles 123 i 124 de la Llei 39/2015, d’1 d’octubre i els articles 8, 14, 25 i 46 de la Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa. 
+
+Contra els actes i resolucions dels tribunals qualiicadors, en tant que es tracta d’òrgans col·legiats dependents de la Presidència de la Corporació els actes dels quals no exhaureixen la via administrativa, es pot interposar recurs d’alçada davant l'alcalde en el termini i amb els efectes que estableixen els articles 121 i 122 de la Llei 39/2015, d’1 d’octubre. 
+
+Si es vol impugnar l’acord d’aprovació d’aquestes bases, que posa i a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar des del dia següent de la seva notiicació. Alternativament, i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat en el termini d’un mes a comptar des del dia següent de la seva notiicació. 
+
+
+# **ANNEX I TEMARI** 
+
+1- Drets i deures del personal al servei de l'Administració pública. 
+
+- 2 -Coneixements de l’organització municipal: Alcaldia, tinents d’Alcalde,el Ple, la Junta de govern local. 
+
+3 - Prevenció de riscos laborals. Mesures preventives en matèria de sobreesforços, postures forçades, exposició a substàncies nocives, risc de caigudes al mateix nivell, risc de caiguda a diferent nivell, malalties causades per agents biològics i contactes elèctrics. Actuació en cas d’accident. 
+
+4 - Elements de protecció individual i de protecció col·lectiva. Tipologia. Aplicació. 
+
+5 - Productes de neteja. Identiicació de productes de neteja i desinfecció. Composició i informació sobre les propietats dels seus components. Dosiicació. Signiicat dels símbols utilitzats en les etiquetes dels productes. Manipulació. Transport i magatzematge dels productes. Identiicació dels 
+
+18 / 19
+
+<!-- pàgina 19 -->
+
+perillosos. 
+
+6 - Aparells, instruments i tècniques de neteja. 
+
+7 - Àrees de neteja dels ediicis públics. Neteja d’àrees administratives. Oicines i despatxos. Lavabos. Desinfecció i ambientació. Neteja dels lavabos públics. 
+
+8 - Neteja dels sostres i parets. Neteja de cristalls, inestres i sols. Neteja de mobiliari i elements ornamentals. 
+
+9 -Aspectes ecològics en la neteja: tipus de residus, identiicació, tractament i eliminació de residus. 
+
+10 -Ubicació dels centres i dependències de l’Ajuntament de Roquetes. 
+
+Roquetes, document signat electrònicament. 
+
+
+<!-- Start of picture text -->
+19 / 19<br><!-- End of picture text -->
+
