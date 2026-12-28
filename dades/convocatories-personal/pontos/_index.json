@@ -18,10 +18,10 @@
  "resum": {
   "total": 21,
   "amb_text": 20,
-  "sense_document": 0,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
+  "errors": 0,
   "pagines": 92,
   "ocr": 0,
   "pendents": 0
@@ -339,8 +339,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "pontos.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
