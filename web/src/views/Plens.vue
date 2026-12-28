@@ -399,21 +399,21 @@ function teOrdre(sessio) {
 }
 
 .cap {
-  padding: var(--e-4) 0 var(--e-5);
+  padding: var(--e-6) 0 var(--e-6);
   border-bottom: 2px solid var(--ink);
 }
 
 .cap .titular {
-  font-size: clamp(1.8rem, 4vw, 2.6rem);
-  margin: 0.15rem 0 0.6rem;
+  font-size: clamp(1.9rem, 3vw, 2.75rem);
+  margin: 0;
 }
 
 .nota {
   max-width: var(--mesura);
-  margin: 0.75rem 0 0;
-  font-size: 0.85rem;
+  margin: var(--e-4) 0 0;
+  font-size: var(--t-s);
   color: var(--ink-soft);
-  line-height: 1.5;
+  line-height: 1.6;
 }
 
 /* No es diu `.barra`: al full d'estil global `.barra` és la barra d'un
@@ -438,12 +438,12 @@ function teOrdre(sessio) {
 .net {
   font: inherit;
   font-family: var(--mono);
-  font-size: 0.75rem;
+  font-size: var(--t-xs);
   cursor: pointer;
   background: var(--paper-alt);
   border: 1px solid var(--rule-strong);
   border-radius: var(--r-p);
-  padding: 0.25rem 0.7rem;
+  padding: 0.35rem 0.8rem;
   color: var(--ink-soft);
 }
 
@@ -466,31 +466,31 @@ function teOrdre(sessio) {
   font: inherit;
   font-size: var(--t-s);
   min-height: 44px;
-  padding: 0.4rem 0.6rem;
-  border: 1px solid var(--ink-faint);
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--rule-strong);
   border-radius: var(--radi);
   background: var(--paper-alt);
   color: var(--ink);
 }
 
 .cerca input {
-  min-width: 18rem;
+  min-width: 20rem;
 }
 
-.selector select:focus,
-.cerca input:focus {
-  outline: 2px solid var(--groc);
+.selector select:focus-visible,
+.cerca input:focus-visible {
+  outline: 2px solid var(--ink);
   outline-offset: 1px;
 }
 
 .recompte {
-  font-size: 0.72rem;
+  font-size: var(--t-xs);
   color: var(--ink-faint);
-  margin: 0 0 1.5rem;
+  margin: 0 0 var(--e-5);
 }
 
 .grup {
-  margin-bottom: 2.5rem;
+  margin-bottom: var(--e-7);
 }
 
 .any-capitol {
@@ -514,7 +514,7 @@ function teOrdre(sessio) {
 }
 
 .sessio {
-  padding: 0.85rem 0;
+  padding: var(--e-4) 0;
   border-bottom: 1px solid var(--rule);
 }
 

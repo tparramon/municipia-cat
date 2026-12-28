@@ -377,7 +377,7 @@ const activitat = computed(() =>
 
 <template>
   <div class="marc">
-    <header class="cap-dades">
+    <header class="cap-pagina cap-dades">
       <p class="eyebrow">Estat del corpus</p>
       <h1 class="titular">Com està el corpus, sense adornos</h1>
       <p class="entradeta">
@@ -672,14 +672,6 @@ const activitat = computed(() =>
         </section>
       </template>
 
-      <section class="acces-dades">
-        <p>
-          <strong>Aquestes xifres són obertes.</strong> Els documents i
-          l’històric complet també ho seran per als comptes.
-        </p>
-        <RouterLink class="boto-groc" to="/plans">Veure els plans</RouterLink>
-      </section>
-
       <p class="enllac-dades">
         <RouterLink to="/">Torna al directori</RouterLink> ·
         <RouterLink to="/cerca">Cerca dins del text</RouterLink> ·
@@ -690,17 +682,12 @@ const activitat = computed(() =>
 </template>
 
 <style scoped>
-.cap-dades {
-  padding: 3.5rem 0 2.5rem;
-  border-bottom: 2px solid var(--ink);
-}
-
 .cap-dades .titular {
   max-width: 22ch;
 }
 
 .cap-dades .xifres {
-  margin-top: 2rem;
+  margin-top: var(--e-6);
 }
 
 #vistes {
@@ -713,15 +700,14 @@ const activitat = computed(() =>
   position: sticky;
   top: 4.25rem;
   z-index: 3;
-  background: color-mix(in srgb, var(--paper) 92%, transparent);
-  backdrop-filter: blur(8px);
-  padding: var(--e-3) 0;
+  background: var(--paper);
+  padding: var(--e-4) 0;
   margin-bottom: 0;
   border-bottom: var(--vora);
 }
 
 .bloc-dades {
-  padding: var(--e-6) 0;
+  padding: var(--e-7) 0;
   border-bottom: var(--vora);
 }
 
@@ -746,34 +732,12 @@ const activitat = computed(() =>
   max-width: var(--mesura);
   margin: 0 0 var(--e-3);
   font-size: var(--t-s);
-  line-height: 1.5;
-  color: var(--ink-soft);
-}
-
-.acces-dades {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--e-4);
-  margin: var(--e-6) 0 0;
-  padding: var(--e-5);
-  background: var(--paper-alt);
-  border: var(--vora);
-  border-left: 6px solid var(--groc);
-  border-radius: var(--r-m);
-  box-shadow: var(--ombra-1);
-}
-
-.acces-dades p {
-  margin: 0;
-  max-width: 56ch;
-  font-size: var(--t-s);
+  line-height: 1.6;
   color: var(--ink-soft);
 }
 
 .enllac-dades {
-  margin: var(--e-6) 0 0;
+  margin: var(--e-7) 0 0;
   font-size: var(--t-s);
 }
 

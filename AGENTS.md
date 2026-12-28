@@ -3,8 +3,7 @@
 ## Què és
 
 Directori dels 947 municipis de Catalunya amb la documentació que publiquen els
-ajuntaments en text consultable per persones i per agents. En català. Sense
-autenticació.
+ajuntaments en text consultable per persones i per agents. En català.
 
 L'objectiu no és fer una col·lecció de webs municipals: és que **tot el que les
 administracions publiquen en PDF es pugui cercar**, que cada text estigui lligat
@@ -648,7 +647,7 @@ a la cerca», mira primer quan va passar l'última passada de `Cerca global`.
 MunicipIA no és un servidor MCP ni un xat: és un corpus obert que ha de poder
 llegir qualsevol model de llenguatge (decisions 58 i 74). La fase 2, un model de
 llenguatge al damunt que respongui preguntes amb la font citada, es treballa a
-part. Hi ha dues portes, totes sense autenticació i totes amb la mateixa font
+part. Hi ha dues portes, totes públiques i totes amb la mateixa font
 (`dades/`). Tria la que et vagi bé:
 
 1. **Text pla HTTP**, la porta principal, per a qualsevol agent o cercador, a
@@ -659,8 +658,7 @@ part. Hi ha dues portes, totes sense autenticació i totes amb la mateixa font
    `/.well-known/municipia.json` (descobriment d'endpoints i llicència). Cada
    entrada de catàleg porta `url` (la font oficial) i `fitxer`. Si reps un 403
    amb `error code: 1010`, és la protecció anti-bot de `pages.dev` i no el
-   corpus (el domini propi no la té): envia un `User-Agent` identificatiu o
-   llegeix el mateix text a `raw.githubusercontent.com/tparramon/municipia-cat/main/dades/`.
+   corpus (el domini propi no la té): envia un `User-Agent` identificatiu.
 2. **Els JSON derivats** (`web/public/dades/`), si treballes dins del repositori.
 
 Regles per a un agent que respongui amb aquest corpus:

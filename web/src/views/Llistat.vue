@@ -388,7 +388,6 @@ onMounted(async () => {
         <button type="button" class="boto-pla" @click="atzar">
           Un municipi a l’atzar
         </button>
-        <RouterLink class="boto-pla" to="/plans">Què hi haurà als comptes</RouterLink>
       </p>
 
       <!-- Sempre ocupa el lloc de la nota perquè, quan arriba la xifra, no
@@ -427,26 +426,12 @@ onMounted(async () => {
           <span class="cas-etiqueta">Agents d’IA</span>
           <h3 class="cas-titol">Text pla, llest per citar</h3>
           <p class="cas-text">
-            Catàlegs JSON, documents en markdown, llms.txt i feeds Atom sense
-            autenticació, amb la font oficial a cada entrada.
+            Catàlegs JSON, documents en markdown, llms.txt i feeds Atom, amb la
+            font oficial a cada entrada.
           </p>
           <span class="cas-accio">Com hi accedeix una IA →</span>
         </RouterLink>
       </div>
-    </section>
-
-    <!-- Ganxo per als comptes futurs: ara tot és obert i es diu així -->
-    <section class="acces-band" aria-labelledby="acces-titol">
-      <div>
-        <p class="eyebrow">Accés</p>
-        <h2 id="acces-titol" class="subtitular">Avui tot és obert. Properament, comptes.</h2>
-        <p class="nota-dades">
-          Les mètriques i el directori continuaran sent gratuïts i oberts. Els
-          comptes serviran per guardar municipis, rebre alertes i desbloquejar
-          l’històric complet de documents.
-        </p>
-      </div>
-      <RouterLink class="boto-groc" to="/plans">Veure els plans</RouterLink>
     </section>
 
     <!-- Aquesta setmana: què ha canviat (issue #73) -->
@@ -623,23 +608,14 @@ onMounted(async () => {
 /* ---- Portada ---------------------------------------------------------- */
 
 .heroi {
-  position: relative;
-  padding: var(--e-7) 0 var(--e-6);
+  padding: var(--e-7) 0 var(--e-7);
   border-bottom: 2px solid var(--ink);
-  background: radial-gradient(
-      48rem 26rem at 88% -10%,
-      color-mix(in srgb, var(--groc) 30%, transparent),
-      transparent 70%
-    );
-  margin: 0 calc(var(--e-5) * -1);
-  padding-left: var(--e-5);
-  padding-right: var(--e-5);
 }
 
 .heroi-titular {
   font-size: var(--t-hero);
-  max-width: 18ch;
-  line-height: 0.98;
+  max-width: 26ch;
+  line-height: 1;
   letter-spacing: -0.04em;
 }
 
@@ -647,14 +623,15 @@ onMounted(async () => {
    què és la web i l'acció principal és a mà. Per sota de 900 px s'apila. */
 .portada-cos {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 28rem);
-  gap: var(--e-3) var(--e-6);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 32rem);
+  gap: var(--e-4) var(--e-8);
   align-items: end;
-  margin-top: var(--e-5);
+  margin-top: var(--e-6);
 }
 
 .portada-cos .entradeta {
   margin: 0;
+  max-width: 52ch;
 }
 
 .cerca-portada {
@@ -664,21 +641,21 @@ onMounted(async () => {
   background: var(--paper-alt);
   border: 1px solid var(--ink);
   border-radius: var(--r-l);
-  padding: 0.4rem;
+  padding: 0.45rem;
   box-shadow: var(--ombra-2);
 }
 
 .cerca-portada input {
   flex: 1 1 auto;
   min-width: 0;
-  min-height: 3rem;
+  min-height: 3.25rem;
   font: inherit;
   font-size: var(--t-m);
   color: var(--ink);
   background: transparent;
   border: 0;
   border-radius: var(--r-m);
-  padding: 0 var(--e-3);
+  padding: 0 var(--e-4);
 }
 
 .cerca-portada input::placeholder {
@@ -691,14 +668,14 @@ onMounted(async () => {
 }
 
 .cerca-portada .boto-fort {
-  min-height: 3rem;
-  padding: 0 var(--e-5);
+  min-height: 3.25rem;
+  padding: 0 var(--e-6);
   border-radius: var(--r-m);
   white-space: nowrap;
 }
 
 .suggeriments {
-  margin: var(--e-3) 0 0;
+  margin: var(--e-4) 0 0;
   font-size: var(--t-s);
   color: var(--ink-soft);
 }
@@ -709,43 +686,43 @@ onMounted(async () => {
 }
 
 .xifres-portada {
-  margin-top: var(--e-6);
+  margin-top: var(--e-7);
 }
 
 .accions-portada {
   display: flex;
   flex-wrap: wrap;
   gap: var(--e-3);
-  margin: var(--e-4) 0 0;
+  margin: var(--e-5) 0 0;
 }
 
 .peu-portada {
-  margin: var(--e-4) 0 0;
+  margin: var(--e-5) 0 0;
   max-width: var(--mesura);
   font-size: var(--t-xs);
-  line-height: 1.5;
+  line-height: 1.55;
   color: var(--ink-faint);
 }
 
 /* ---- Què hi pots fer --------------------------------------------------- */
 
 .casos {
-  margin: var(--e-7) 0 0;
+  margin: var(--e-8) 0 0;
 }
 
 .casos .subtitular {
-  margin-bottom: var(--e-4);
+  margin-bottom: var(--e-5);
 }
 
 .casos-graella {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--e-4);
+  gap: var(--e-5);
 }
 
 .cas {
-  padding: var(--e-5);
-  gap: var(--e-2);
+  padding: var(--e-6);
+  gap: var(--e-3);
 }
 
 .cas-etiqueta {
@@ -753,7 +730,7 @@ onMounted(async () => {
   font-weight: 700;
   color: var(--ink-faint);
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
 }
 
 .cas-titol {
@@ -763,7 +740,7 @@ onMounted(async () => {
 
 .cas-text {
   font-size: var(--t-s);
-  line-height: 1.5;
+  line-height: 1.6;
   color: var(--ink-soft);
   flex: 1;
 }
@@ -781,44 +758,10 @@ onMounted(async () => {
   color: var(--accent);
 }
 
-/* ---- Banda d'accés ----------------------------------------------------- */
-
-.acces-band {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--e-4) var(--e-6);
-  margin: var(--e-7) 0 0;
-  padding: var(--e-5) var(--e-6);
-  background: var(--ink);
-  color: var(--crema);
-  border-radius: var(--r-l);
-}
-
-.acces-band .eyebrow {
-  color: color-mix(in srgb, var(--crema) 70%, transparent);
-}
-
-.acces-band .subtitular {
-  color: var(--blanc);
-}
-
-.acces-band .nota-dades {
-  color: color-mix(in srgb, var(--crema) 78%, transparent);
-  margin-top: var(--e-2);
-  max-width: 52ch;
-}
-
-.acces-band .boto-groc {
-  border-color: var(--groc);
-  white-space: nowrap;
-}
-
 /* ---- Aquesta setmana ---- */
 
 .setmana {
-  margin: var(--e-7) 0 0;
+  margin: var(--e-8) 0 0;
 }
 
 .setmana-llista {
@@ -834,9 +777,9 @@ onMounted(async () => {
 
 .setmana-llista li {
   display: grid;
-  grid-template-columns: 10.5rem minmax(0, 1fr);
-  gap: var(--e-3);
-  padding: var(--e-3) var(--e-4);
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: var(--e-4);
+  padding: var(--e-4) var(--e-5);
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
 }
 
@@ -861,7 +804,7 @@ onMounted(async () => {
 .setmana-titol {
   font-size: var(--t-s);
   font-weight: 600;
-  line-height: 1.35;
+  line-height: 1.45;
   text-decoration: none;
   color: var(--ink);
 }
@@ -882,7 +825,7 @@ a.setmana-titol:hover {
   flex-wrap: wrap;
   align-items: baseline;
   gap: var(--e-2) var(--e-4);
-  margin: var(--e-5) 0 0;
+  margin: var(--e-6) 0 0;
 }
 
 .recents h2 {
@@ -926,11 +869,11 @@ a.setmana-titol:hover {
 /* ---- Comarques ---- */
 
 .comarques {
-  margin: var(--e-7) 0 0;
+  margin: var(--e-8) 0 0;
 }
 
 .comarques :deep(.barres.llargues .barra-fila) {
-  grid-template-columns: 1.5rem minmax(0, 14rem) minmax(0, 1fr) 4rem;
+  grid-template-columns: 2rem minmax(0, 16rem) minmax(0, 1fr) 4.5rem;
 }
 
 @media (max-width: 640px) {
@@ -942,7 +885,8 @@ a.setmana-titol:hover {
 /* ---- Directori ---- */
 
 .directori {
-  margin: var(--e-7) 0 0;
+  margin: var(--e-8) 0 0;
+  scroll-margin-top: 6rem;
 }
 
 .ordena-camp {
@@ -954,13 +898,13 @@ a.setmana-titol:hover {
 .capçalera-registre,
 .fila {
   display: grid;
-  grid-template-columns: minmax(0, 26rem) minmax(0, 1fr) 7rem 7rem;
+  grid-template-columns: minmax(16rem, 1.5fr) minmax(12rem, 1fr) 8rem 8rem;
   align-items: baseline;
-  gap: var(--e-3);
+  gap: var(--e-4);
 }
 
 .capçalera-registre {
-  padding: var(--e-2) var(--e-4);
+  padding: var(--e-3) var(--e-5);
   font-size: var(--t-xs);
   color: var(--ink-faint);
   border-bottom: var(--vora);
@@ -1035,7 +979,7 @@ a.setmana-titol:hover {
 
 .fila {
   min-height: 44px;
-  padding: 0.55rem var(--e-4);
+  padding: 0.7rem var(--e-5);
   color: var(--ink);
   text-decoration: none;
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 65%, transparent);
@@ -1056,8 +1000,8 @@ a.setmana-titol:hover {
   font-family: var(--display);
   font-size: var(--t-m);
   font-weight: 600;
-  letter-spacing: -0.01em;
-  line-height: 1.3;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
 }
 
 .comarca {
@@ -1102,14 +1046,11 @@ a.setmana-titol:hover {
     gap: 0.1rem;
   }
 
-  .acces-band {
-    padding: var(--e-5);
-  }
 }
 
 @media (max-width: 640px) {
   .heroi {
-    padding-top: var(--e-6);
+    padding-top: var(--e-7);
   }
 
   .capçalera-registre {

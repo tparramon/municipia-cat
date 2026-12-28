@@ -107,7 +107,7 @@ function esActual(item) {
             <li><RouterLink to="/dades">Com està el corpus</RouterLink></li>
             <li><RouterLink to="/ordenances-fiscals">Ordenances fiscals</RouterLink></li>
             <li><RouterLink to="/agents">Per a la IA</RouterLink></li>
-            <li><RouterLink to="/plans">Plans i accés</RouterLink></li>
+            <li><RouterLink to="/plans">Accés</RouterLink></li>
           </ul>
         </div>
 

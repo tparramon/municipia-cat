@@ -193,7 +193,7 @@ export function metadadesRuta(ruta) {
       return {
         title: `MunicipIA per a agents d’IA`,
         description:
-          'Text pla, sense autenticació, de la documentació dels ajuntaments de Catalunya: catàlegs, documents en markdown, llms.txt per municipi, feeds Atom i manifest .well-known.',
+          'Text pla de la documentació dels ajuntaments de Catalunya: catàlegs, documents en markdown, llms.txt per municipi, feeds Atom i manifest .well-known.',
         noindex: false,
       }
     case 'ordenances-fiscals':
@@ -205,9 +205,9 @@ export function metadadesRuta(ruta) {
       }
     case 'plans':
       return {
-        title: `Plans i accés · ${MARCA}`,
+        title: `Accés · ${MARCA}`,
         description:
-          'El model d’accés de MunicipIA: avui tot és obert; properament, un compte gratuït per a l’últim any de documents i plans de pagament per a l’històric complet i les eines de treball.',
+          'El model d’accés de MunicipIA: la capa pública de consulta, els comptes per seguir municipis i l’accés professional per a exportacions i API.',
         noindex: false,
       }
     case 'contacte':

@@ -547,16 +547,16 @@ function indentacio(fila) {
 
 .cerca input {
   font: inherit;
-  font-size: 0.85rem;
-  padding: 0.35rem 0.6rem;
+  font-size: var(--t-s);
+  padding: 0.5rem 0.7rem;
   border: 1px solid var(--rule-strong);
   background: var(--paper-alt);
   color: var(--ink);
   min-width: 14rem;
 }
 
-.cerca input:focus {
-  outline: 2px solid var(--groc);
+.cerca input:focus-visible {
+  outline: 2px solid var(--ink);
   outline-offset: 1px;
 }
 
@@ -620,7 +620,7 @@ function indentacio(fila) {
 }
 
 .cap-col:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
 
@@ -655,15 +655,17 @@ function indentacio(fila) {
 
 .boto-mes {
   font: inherit;
-  margin-top: 1rem;
-  padding: 0.45rem 0.9rem;
+  font-size: var(--t-s);
+  margin-top: var(--e-4);
+  padding: 0.55rem 1.1rem;
   background: var(--paper-alt);
   border: 1px solid var(--rule-strong);
+  border-radius: var(--r-m);
   cursor: pointer;
 }
 
 .boto-mes:hover {
-  border-color: var(--accent);
-  color: var(--accent);
+  border-color: var(--ink);
+  color: var(--ink);
 }
 </style>

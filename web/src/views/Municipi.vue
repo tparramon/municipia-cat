@@ -960,8 +960,7 @@ function enllacPortal() {
         <div class="cap-seccio">
           <h2 id="ia-titol" class="subtitular">Per a la IA i els cercadors</h2>
           <p class="nota-dades">
-            Tot el text d’aquest municipi també és en text pla, sense
-            autenticació:
+            Tot el text d’aquest municipi també és en text pla:
             <a class="mono" :href="`/text/${ine}/index.json`">/text/{{ ine }}/index.json</a>
             (catàleg amb la font oficial de cada document) i
             <a class="mono" href="/llms.txt">/llms.txt</a> (mapa del corpus).
@@ -986,15 +985,15 @@ function enllacPortal() {
 }
 
 .fitxa-cap {
-  padding: var(--e-5) 0 var(--e-4);
+  padding: var(--e-6) 0 var(--e-5);
   border-bottom: 2px solid var(--ink);
 }
 
 .dades-oficials {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--e-2) var(--e-5);
-  margin: var(--e-3) 0 0;
+  gap: var(--e-2) var(--e-6);
+  margin: var(--e-4) 0 0;
   font-size: var(--t-s);
 }
 
@@ -1022,24 +1021,24 @@ function enllacPortal() {
 .accions-cap {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--e-2);
-  margin-top: var(--e-4);
+  gap: var(--e-3);
+  margin-top: var(--e-5);
 }
 
 /* ---- Estat de les dades ---- */
 
 .estat {
-  padding: var(--e-5) 0 var(--e-4);
+  padding: var(--e-6) 0 var(--e-5);
   border-bottom: var(--vora);
 }
 
 .estat-textos {
   display: flex;
   flex-direction: column;
-  gap: var(--e-2);
+  gap: var(--e-3);
   max-width: var(--mesura);
   font-size: var(--t-s);
-  line-height: 1.55;
+  line-height: 1.6;
   color: var(--ink-soft);
 }
 
@@ -1050,17 +1049,17 @@ function enllacPortal() {
 .rajoles {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--e-3);
+  gap: var(--e-4);
   list-style: none;
-  margin: var(--e-4) 0 0;
+  margin: var(--e-5) 0 0;
   padding: 0;
 }
 
 .rajola {
   display: flex;
   flex-direction: column;
-  gap: 0.2rem;
-  padding: var(--e-4);
+  gap: var(--e-2);
+  padding: var(--e-5);
   background: var(--paper-alt);
   border: var(--vora);
   border-radius: var(--r-m);
@@ -1074,7 +1073,7 @@ function enllacPortal() {
 }
 
 .rajola-valor {
-  font-size: 1.9rem;
+  font-size: clamp(1.9rem, 2.2vw, 2.35rem);
   font-weight: 700;
   line-height: 1.05;
   letter-spacing: -0.02em;
@@ -1082,7 +1081,7 @@ function enllacPortal() {
 
 .rajola-frase {
   font-size: var(--t-xs);
-  line-height: 1.4;
+  line-height: 1.5;
   color: var(--ink-soft);
 }
 
@@ -1111,25 +1110,25 @@ function enllacPortal() {
 /* ---- Per on començar ---- */
 
 .portes {
-  padding: var(--e-4) 0 var(--e-3);
+  padding: var(--e-5) 0;
   border-bottom: var(--vora);
 }
 
 .portes-llista {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: var(--e-3);
+  gap: var(--e-4);
   list-style: none;
-  margin: var(--e-2) 0 0;
+  margin: var(--e-4) 0 0;
   padding: 0;
 }
 
 .porta {
   display: flex;
   flex-direction: column;
-  gap: 0.15rem;
+  gap: var(--e-1);
   height: 100%;
-  padding: var(--e-4);
+  padding: var(--e-5);
   background: var(--paper-alt);
   border: var(--vora);
   border-radius: var(--r-m);
@@ -1156,7 +1155,7 @@ function enllacPortal() {
 
 .porta-text {
   font-size: var(--t-xs);
-  line-height: 1.4;
+  line-height: 1.5;
   color: var(--ink-soft);
 }
 
@@ -1172,15 +1171,15 @@ function enllacPortal() {
 .dues-columnes {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-  gap: var(--e-5);
-  padding: var(--e-5) 0 var(--e-4);
+  gap: var(--e-6);
+  padding: var(--e-6) 0 var(--e-5);
   border-bottom: var(--vora);
 }
 
 .cap-seccio.compacte {
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--e-1);
-  margin-bottom: var(--e-3);
+  gap: var(--e-2);
+  margin-bottom: var(--e-4);
 }
 
 .cap-seccio.compacte > .subtitular,
@@ -1206,7 +1205,7 @@ function enllacPortal() {
   display: grid;
   grid-template-columns: 10rem minmax(0, 1fr);
   gap: var(--e-3);
-  padding: var(--e-2) 0;
+  padding: var(--e-3) 0;
   border-bottom: var(--vora);
 }
 
@@ -1224,7 +1223,7 @@ function enllacPortal() {
 
 .nova-titol {
   font-size: var(--t-s);
-  line-height: 1.35;
+  line-height: 1.45;
   color: var(--ink);
 }
 
@@ -1292,7 +1291,7 @@ a.nova-titol {
 /* ---- Mapa del portal ---- */
 
 .mapa {
-  padding: var(--e-5) 0 var(--e-4);
+  padding: var(--e-6) 0 var(--e-5);
   border-bottom: var(--vora);
 }
 
