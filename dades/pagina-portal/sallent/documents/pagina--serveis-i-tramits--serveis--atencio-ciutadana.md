@@ -1,0 +1,22 @@
+---
+id: "pagina--serveis-i-tramits--serveis--atencio-ciutadana"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "08191"
+titol: "Atenció ciutadana"
+url: "https://seu-e.cat/ca/web/sallent/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2016-04-12"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 403
+extraccio: "html"
+motor: "6"
+---
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pl. de la Vila, 1 | Sallent | 93-8370200 | 93-8206160 | P0819000A | Bages | 8100750006 | Barcelona | 8000840003 | N | 2025 | 7030 | 2 | 6.563 |  | Municipis | 08650 | tots els dies de 7,30h-14,45h | N | BG | 278 | H | Sallent | sallent@sallent.cat | sallent@sallent.cat | [enllaç](http://www.sallent.cat) | Manresa | Manresa | sallentins | Sallent | Catalunya Central | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=0819180001) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=408207.2222&lat=4630832.8968) | [enllaç](https://goo.gl/maps/g8TckB8vqa2wXWjn7) |  | Benvolgut Alcalde President | 2024-07-21 | Ajuntament de Sallent | Ajuntament de Sallent | L01081918 |
+
+| DATA_ACTUALITZACIO | URL_WEB | URL_TRAMITS | URL_CATALEG_SERVEIS | URL_CARPETA_CIUTADA | URL_SEU_ELECTRONICA | URL_TAULER_ELECTRONIC | URL_PERFIL_CONTRACTANT | DESCRIPCIO_PERFIL_CONTRACTANT | URL_VISOR_CARTOGRAFIC | URL_VISOR_URBANISME | URL_NOTIFICACIO_ELECTRONICA | URL_FACTURA_ELECTRONICA | TE_NOTIFICACIO_ELECTRONICA | TE_FACTURA_ELECTRONICA | TE_INSTANCIA_GENERICA | TE_ORDENANCA_REGULADORA | ES_ENTITAT_REGISTRE_TCAT | ES_ENTITAT_REGISTRE_IDCAT | URL_REPRESENTA | URL_INSTANCIA_GENERICA | URL_QUEIXES_SUGGERIMENTS | URL_SAIP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | [enllaç](http://www.sallent.cat) | [enllaç](https://seu-e.cat/ca/web/sallent/tramits-i-gestions) | [enllaç](https://www.seu-e.cat/web/sallent/govern-obert-i-transparencia/serveis-i-tramits) | [enllaç](https://www.seu-e.cat/mygov/0819180001) | [enllaç](https://www.seu-e.cat/web/sallent/seu-electronica) | [enllaç](https://tauler.seu.cat/inici.do?idens=819180001) | [enllaç](https://contractaciopublica.cat/ca/perfils-contractant/detall/2441158) | Amb seguretat i publicació d'evidències |  |  | [enllaç](https://usuari.enotum.cat/webCiutada/login?codiOrganisme=819180001&codiDepartament=819180001) | [enllaç](https://efact.aoc.cat/bustia/home.htm?siteLanguage=ca) | SÍ | SÍ | SÍ | NO | NO | NO | [enllaç](https://representa.cat/representa/ciutada?codi=819180001) |  | [enllaç](https://seu-e.cat/ca/web/sallent/tramits-i-gestions/-/tramits/tramit/12781634) | [enllaç](https://seu-e.cat/ca/web/sallent/tramits-i-gestions/-/tramits/tramit/15277972) |
