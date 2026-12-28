@@ -14,15 +14,15 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/bordils/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 36,
-  "amb_text": 32,
+  "amb_text": 36,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 4,
-  "pagines": 120,
+  "errors": 0,
+  "pagines": 139,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21139601"
+   "fitxa": "https://cido.diba.cat/subvencions/21139601",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-d01642",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21139601"
+   "fitxa": "https://cido.diba.cat/subvencions/21139601",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-d00a53",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21139601"
+   "fitxa": "https://cido.diba.cat/subvencions/21139601",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-a67133",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21139601"
+   "fitxa": "https://cido.diba.cat/subvencions/21139601",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-2d989a",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21139601"
+   "fitxa": "https://cido.diba.cat/subvencions/21139601",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-612dd9",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21026636"
+   "fitxa": "https://cido.diba.cat/subvencions/21026636",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-40d49d",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21139601"
+   "fitxa": "https://cido.diba.cat/subvencions/21139601",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-82b48e",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21026636"
+   "fitxa": "https://cido.diba.cat/subvencions/21026636",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-06c4cc",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21139601"
+   "fitxa": "https://cido.diba.cat/subvencions/21139601",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-7ed9bf",
@@ -216,26 +225,28 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/20807220"
+   "fitxa": "https://cido.diba.cat/subvencions/20807220",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-a2b5fc",
    "titol": "Ajuts econòmics a famílies d'infants de 3 a 18 anys en el Marc del Pla Estratègic d'Educació 360, \"Beques passaport escolar\", curs 2025-2026",
    "data": "2025-08-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/148/202514807227.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/148/202514807227.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/148/202514807227.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/148/202514807227.pdf",
+   "fitxer": "documents/CS-2025-a2b5fc.md",
+   "pagines": 7,
+   "paraules": 3011,
+   "sha256": "b06dc548f25f7ed1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/19908067",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-ad85bb",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/19199852"
+   "fitxa": "https://cido.diba.cat/subvencions/19199852",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-9861d3",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/19181857"
+   "fitxa": "https://cido.diba.cat/subvencions/19181857",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-5ee53c",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/19181842"
+   "fitxa": "https://cido.diba.cat/subvencions/19181842",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-aa1000",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/19181848"
+   "fitxa": "https://cido.diba.cat/subvencions/19181848",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-11d119",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/16977567"
+   "fitxa": "https://cido.diba.cat/subvencions/16977567",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-f08056",
@@ -349,7 +365,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/16977595"
+   "fitxa": "https://cido.diba.cat/subvencions/16977595",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-5ebbc2",
@@ -368,7 +385,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/16977660"
+   "fitxa": "https://cido.diba.cat/subvencions/16977660",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-76b780",
@@ -387,7 +405,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/16952111"
+   "fitxa": "https://cido.diba.cat/subvencions/16952111",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-5277a2",
@@ -406,7 +425,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15014967"
+   "fitxa": "https://cido.diba.cat/subvencions/15014967",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-4a2df1",
@@ -425,26 +445,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15014967"
+   "fitxa": "https://cido.diba.cat/subvencions/15014967",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-f15f72",
    "titol": "Ajuts econòmics a famílies d'infants de 3 a 18 anys en el Marc del Pla Estratègic d'Educació 360, any 2023",
    "data": "2023-03-08",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/47/20234701749.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/47/20234701749.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/47/20234701749.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/47/20234701749.pdf",
+   "fitxer": "documents/CS-2023-f15f72.md",
+   "pagines": 7,
+   "paraules": 3082,
+   "sha256": "acc246806fa0104e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/15049695",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-96cf24",
@@ -463,7 +485,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15014967"
+   "fitxa": "https://cido.diba.cat/subvencions/15014967",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-e6dc95",
@@ -482,7 +505,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15014812"
+   "fitxa": "https://cido.diba.cat/subvencions/15014812",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-0a6b87",
@@ -501,7 +525,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15012159"
+   "fitxa": "https://cido.diba.cat/subvencions/15012159",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-8a0b71",
@@ -520,7 +545,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11422764"
+   "fitxa": "https://cido.diba.cat/subvencions/11422764",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-bad40b",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11422764"
+   "fitxa": "https://cido.diba.cat/subvencions/11422764",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-26c0dd",
@@ -558,7 +585,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13266265"
+   "fitxa": "https://cido.diba.cat/subvencions/13266265",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-42fe9a",
@@ -577,7 +605,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13265421"
+   "fitxa": "https://cido.diba.cat/subvencions/13265421",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-aebe51",
@@ -596,7 +625,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11422764"
+   "fitxa": "https://cido.diba.cat/subvencions/11422764",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-f3dc89",
@@ -615,7 +645,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/12788447"
+   "fitxa": "https://cido.diba.cat/subvencions/12788447",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-ba167f",
@@ -634,7 +665,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11422764"
+   "fitxa": "https://cido.diba.cat/subvencions/11422764",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-f28bce",
@@ -653,7 +685,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11418096"
+   "fitxa": "https://cido.diba.cat/subvencions/11418096",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-ba0fcf",
@@ -672,45 +705,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11418096"
+   "fitxa": "https://cido.diba.cat/subvencions/11418096",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-aa017d",
    "titol": "Ajuts per a material d'estudis i manutenció per als infants de 0-3 anys veïns del municipi, per al curs 2019-2020",
    "data": "2020-03-11",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/50/20205001722.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/50/20205001722.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/50/20205001722.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/50/20205001722.pdf",
+   "fitxer": "documents/CS-2020-aa017d.md",
+   "pagines": 4,
+   "paraules": 1136,
+   "sha256": "12159c8bf73b5d35",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/9681684",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-37e681",
    "titol": "Ajuts per a material d'estudis i manutenció per als infants de 0-3 anys veïns del municipi, per al curs 2019-2020 — Aprovació inicial (BOPG 20)",
    "data": "2020-01-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/20/2020200471.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/20/2020200471.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/20/2020200471.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/20/2020200471.pdf",
+   "fitxer": "documents/CS-2020-37e681.md",
+   "pagines": 1,
+   "paraules": 232,
+   "sha256": "fd8722fe057a3d2c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/9681684",
+   "revisat_obsolet": null
   }
  ]
 }

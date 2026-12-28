@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 1477,
   "pagines": 135,
   "pagines_text": 60,
   "documents": 1342,
-  "documents_text": 881,
+  "documents_text": 899,
   "sense_text": 75,
-  "errors": 452,
-  "paraules": 7184166,
+  "errors": 434,
+  "paraules": 7197004,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 58,
   "seccions_antigues": 4,
   "actualitzat_propi": "2026-11-30",
   "seccions_propies_amb_data": 9,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 16438
+  "pagines_pdf": 16469
  },
  "documents": [
   {
@@ -6452,12 +6452,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Calendari fiscal (BOPG 226)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/226/2022226010214.pdf",
    "data": "2022-11-25",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/226/2022226010214.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/14323100",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/226/2022226010214.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/226/2022226010214.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 722,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "86ad7409ce8003b125ccc794605935b116282d483f852c422575cfa7a4e4c65d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b2c9cc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6059ca",
@@ -6577,12 +6581,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de l'impost sobre activitats econòmiques (BOPG 127)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/127/202412705614.pdf",
    "data": "2024-07-02",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/127/202412705614.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16357987",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/127/202412705614.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/127/202412705614.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 533,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c069186f3345921df15e58a8d4ef098c6a5fcf452ec149342c419111044f3aad",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fe47c2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9d3afc",
@@ -6720,12 +6728,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — 3 padrons fiscals (BOPG 98)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/98/20249804213.pdf",
    "data": "2024-05-21",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/98/20249804213.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16357987",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/98/20249804213.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/98/20249804213.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 502,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "901cdff1a99d52199feec5c798837348a81cfd926325cf236e5d5695ad4009da",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3b7739.md"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--auditories-de-comptes--19de61",
@@ -6845,12 +6857,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padrons i llistes cobratòries dels impostos de béns immobles de naturalesa urbana (IBI) i rústica (IRUS) (BOPG 61)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/61/20246102305.pdf",
    "data": "2024-03-26",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/61/20246102305.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16357987",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/61/20246102305.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/61/20246102305.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 509,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c52d8ed2bafb39d0e2c5d555dc5d9df1f5a81670e2a9229fb7acfc2f3bbb81c8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--181c11.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9d4dc9",
@@ -6987,12 +7003,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de vehicles de tracció mecànica (IVTM) (BOPG 20)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/20/2024200454.pdf",
    "data": "2024-01-29",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/20/2024200454.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16357987",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/20/2024200454.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/20/2024200454.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 533,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c7cb8ef9210faf90ae975b0b99362f98d6f149b99ed166caec8356190cce39b5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--eeac23.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f251ed",
@@ -7234,12 +7254,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Aprovació inicial del Calendari fiscal (BOPG 217)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/217/202321709648.pdf",
    "data": "2023-11-13",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/217/202321709648.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16357987",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/217/202321709648.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/217/202321709648.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 740,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3414ef9ab020c8b691467c80f8ebca755e7bf7eb738905cb7fa5d60a1527af43",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3345c6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--129ba1",
@@ -7351,12 +7375,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de l'impost sobre activitats econòmiques (IAE) (BOPG 117)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/117/202511705441.pdf",
    "data": "2025-06-19",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/117/202511705441.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18383416",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/117/202511705441.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/117/202511705441.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 533,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c47dda9e542173653b04cb656c2f2fb93f64671c12a418b344916bc0dfd1700e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--49d34b.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--a930e7",
@@ -7469,12 +7497,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — 3 padrons fiscals (BOPG 85)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/85/20258503787.pdf",
    "data": "2025-05-06",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/85/20258503787.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18383416",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/85/20258503787.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/85/20258503787.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 502,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bc93b18ac8345dc9b75e164249fdf1711a8013066d3bcdecd1771bc9a2a90a35",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--82da8b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8cba56",
@@ -7624,12 +7656,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de l'impost de béns immobles de naturalesa urbana (IBI) i rústica (IRUS) (BOPG 52)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/52/20255202057.pdf",
    "data": "2025-03-17",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/52/20255202057.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18383416",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/52/20255202057.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/52/20255202057.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 509,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8d6ccd7e828cdd4da7db66f7e5181041c8711f6d2748e1671015f0e38c2fdb51",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7b72dc.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--652dc3",
@@ -7743,12 +7779,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró fiscal de vehicles de tracció mecànica (BOPG 20)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/20/2025200558.pdf",
    "data": "2025-01-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/20/2025200558.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18383416",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/20/2025200558.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/20/2025200558.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 533,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "45c2951383cae2dd5c7ebc96326c7ef970b247cebb25c126381124256b1a9e6d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c0e3ad.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--18ccd2",
@@ -7884,22 +7924,51 @@
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal (BOPG 216)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/216/202421609868.pdf",
    "data": "2024-11-11",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/216/202421609868.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "seccions": [
     "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
     "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/18383416",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/216/202421609868.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/216/202421609868.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 692,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c7a5fea85632d3684c263126d9c00c175cc2299041b5a6fd4aa5d68a27d80d11",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--54660c.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-ACTIVITATS",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
     "exercici": 2025,
     "fase": "exposicio",
     "detall": "Calendari fiscal",
@@ -8039,12 +8108,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de l'impost sobre activitats econòmiques (BOPG 118)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/118/202611805342.pdf",
    "data": "2026-06-22",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/118/202611805342.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20599074",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/118/202611805342.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/118/202611805342.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 533,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0558d83bf5dd455472f2c55d141a41dfec1f869ffbb06930f01c6cc2bb299211",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--295a0f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--906a2f",
@@ -8181,12 +8254,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 3 padrons fiscals (BOPG 88)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/88/20268803698.pdf",
    "data": "2026-05-11",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/88/20268803698.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20599074",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/88/20268803698.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/88/20268803698.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 502,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f25b61676568ad1a8c90d56a3ce4b3a13506349c879a6b5d7b1449bb2af13049",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--120635.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d16fe6",
@@ -8298,12 +8375,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padrons dels impostos de béns immobles de naturalesa urbana (IBI) i rústica (IRUS) (BOPG 49)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/49/20264901748.pdf",
    "data": "2026-03-12",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/49/20264901748.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20599074",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/49/20264901748.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/49/20264901748.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 509,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d1ce18defbae6346773b20b6bccb1347610df0d903e773fbea2482e231bb3fc5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--81701e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--81de2c",
@@ -8450,12 +8531,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de l'impost de vehicles de tracció mecànica (BOPG 20)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200476.pdf",
    "data": "2026-01-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200476.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20599074",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200476.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200476.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 533,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "57253a7cf43fbeb0bf3790ef010eb99396a385c8a37f23af49bf499b57299bee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--445976.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--30d5e8",
@@ -8590,22 +8675,44 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal (BOPG 247)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/247/2025247012021.pdf",
    "data": "2025-12-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/247/2025247012021.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "seccions": [
     "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
     "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/20599074",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/247/2025247012021.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/247/2025247012021.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 2738,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "f718e34549e6b887582943bfba440b74b5703eff863cbb754adfc5b7d0f45540",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e0b604.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-ACTIVITATS",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
     "exercici": 2026,
     "fase": "exposicio",
     "detall": "Calendari fiscal",
@@ -8747,22 +8854,44 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal (BOPG 215)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/215/2025215010287.pdf",
    "data": "2025-11-11",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/215/2025215010287.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "seccions": [
     "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
     "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/20599074",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/215/2025215010287.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/215/2025215010287.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 635,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "53ff9e06ec8e8d54572700f5a78d3a0b95deac75d8c864c132b0525182d3842a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b4da14.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-ACTIVITATS",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
     "exercici": 2026,
     "fase": "exposicio",
     "detall": "Calendari fiscal",
@@ -8904,22 +9033,38 @@
    "titol": "Calendari i padrons fiscals per a l'any 2027 — Exposició al públic — Calendari fiscal (BOPG 217)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709825.pdf",
    "data": "2026-11-11",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709825.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "seccions": [
     "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
     "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/22474586",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709825.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709825.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 1080,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "7bfe74093c733ebcee9142fe8d5c7e1db40155cdb5ccf27af87acc3d5690e1db",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0d28e1.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "TX-ACTIVITATS",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
     "exercici": 2027,
     "fase": "exposicio",
     "detall": "Calendari fiscal",
@@ -27164,5 +27309,6 @@
    "fitxer": "documents/doc--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia--08a8f2.md"
   }
  ],
- "pendents": 452
+ "pendents": 424,
+ "en_curs": true
 }
