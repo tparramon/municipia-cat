@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/vallfogonaderipolles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 13,
-  "amb_text": 3,
+  "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 10,
-  "pagines": 4,
+  "errors": 6,
+  "pagines": 27,
   "ocr": 0,
   "pendents": 0
  },
@@ -40,12 +40,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "vallfogona.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "vallfogona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-ff9ace",
@@ -59,12 +60,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://www.vallfogona.cat/media/sites/99/acta-tei.pdf (http://www.vallfogona.cat/media/sites/99/acta-tei.pdf: vallfogona.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir http://www.vallfogona.cat/media/sites/99/acta-tei.pdf (http://www.vallfogona.cat/media/sites/99/acta-tei.pdf: vallfogona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-ea8c01",
@@ -78,12 +80,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "vallfogona.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "vallfogona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-82fe95",
@@ -97,12 +100,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://www.vallfogona.cat/media/sites/99/DECRET-APROVACIO-DEFINITIVA-ADMESOS-I-EXCLOSOS-PLACA-TEI.pdf (http://www.vallfogona.cat/media/sites/99/DECRET-APROVACIO-DEFINITIVA-ADMESOS-I-EXCLOSOS-PLACA-TEI.pdf: vallfogona.cat: 12 fallades seguides; no es torna a provar en aquesta tas",
+   "error": "No s'ha pogut llegir http://www.vallfogona.cat/media/sites/99/DECRET-APROVACIO-DEFINITIVA-ADMESOS-I-EXCLOSOS-PLACA-TEI.pdf (http://www.vallfogona.cat/media/sites/99/DECRET-APROVACIO-DEFINITIVA-ADMESOS-I-EXCLOSOS-PLACA-TEI.pdf: vallfogona.cat: 10 fallades seguides; no es torna a provar en aquesta tas",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-c15cbd",
@@ -116,12 +120,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://www.vallfogona.cat/media/sites/99/DECRET-341-PEO-BRIGADA.pdf (http://www.vallfogona.cat/media/sites/99/DECRET-341-PEO-BRIGADA.pdf: vallfogona.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir http://www.vallfogona.cat/media/sites/99/DECRET-341-PEO-BRIGADA.pdf (http://www.vallfogona.cat/media/sites/99/DECRET-341-PEO-BRIGADA.pdf: vallfogona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-bceba7",
@@ -135,12 +140,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://www.vallfogona.cat/media/sites/99/DECRET-340-TEI.pdf (http://www.vallfogona.cat/media/sites/99/DECRET-340-TEI.pdf: vallfogona.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir http://www.vallfogona.cat/media/sites/99/DECRET-340-TEI.pdf (http://www.vallfogona.cat/media/sites/99/DECRET-340-TEI.pdf: vallfogona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-670be6",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12670709"
+   "fitxa": "https://cido.diba.cat/oposicions/12670709",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-536aa5",
@@ -178,45 +185,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12670709"
+   "fitxa": "https://cido.diba.cat/oposicions/12670709",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-cd5660",
    "titol": "1 plaça de Peó manteniment — Bases específiques. Convocatòria (BOPG 244)",
    "data": "2022-12-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011522.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011522.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011522.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011522.pdf",
+   "fitxer": "documents/RP-2022-cd5660.md",
+   "pagines": 11,
+   "paraules": 4652,
+   "sha256": "1414163105b05f40",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/14760758",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-b404a6",
    "titol": "1 plaça de Mestre llar infants, tècnic d'educació infantil — Bases específiques. Convocatòria (BOPG 244)",
    "data": "2022-12-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011523.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011523.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011523.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011523.pdf",
+   "fitxer": "documents/RP-2022-b404a6.md",
+   "pagines": 10,
+   "paraules": 4496,
+   "sha256": "531afdcbb04a74b1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/12670709",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-7e6331",
@@ -235,45 +245,48 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12670709"
+   "fitxa": "https://cido.diba.cat/oposicions/12670709",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-668b71",
    "titol": "1 plaça de Mestre llar infants, tècnic d'educació infantil — Oferta pública (BOPG 106)",
    "data": "2022-06-02",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/106/202210605107.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/106/202210605107.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/106/202210605107.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/106/202210605107.pdf",
+   "fitxer": "documents/RP-2022-668b71.md",
+   "pagines": 1,
+   "paraules": 448,
+   "sha256": "f201534da88a44d5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/12670709",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-c06098",
    "titol": "1 plaça de Mestre llar infants, tècnic d'educació infantil — Oferta pública (BOPG 243)",
    "data": "2021-12-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/243/2021243010702.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/243/2021243010702.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/243/2021243010702.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/243/2021243010702.pdf",
+   "fitxer": "documents/RP-2021-c06098.md",
+   "pagines": 1,
+   "paraules": 448,
+   "sha256": "d052b9007c2c78ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/12670709",
+   "revisat_obsolet": null
   }
  ]
 }

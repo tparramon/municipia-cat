@@ -14,27 +14,27 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/pujalt/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 2,
-  "amb_text": 2,
+  "total": 3,
+  "amb_text": 3,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 5,
+  "pagines": 8,
   "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
   {
-   "id": "CS-2025-9daed0",
+   "id": "CS-2025-91ffc9",
    "titol": "Ajuts de transport escolar per als alumnes que cursen estudis postobligatoris",
    "data": "2025-07-09",
-   "url": "https://cido.diba.cat/subvencions/19124638",
+   "url": "https://www.pujalt.cat/actualitat/noticies/ajut-per-al-transport-a-estudiants.html",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3745553",
-   "fitxer": "documents/CS-2025-9daed0.md",
+   "fitxer": "documents/CS-2025-91ffc9.md",
    "pagines": 3,
    "paraules": 1451,
    "sha256": "569228c15da53701",
@@ -45,15 +45,36 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/19124638",
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2023-50d852",
+   "id": "CS-2025-b9c5e2",
+   "titol": "Ajuts de transport escolar per als alumnes que cursen estudis postobligatoris — Aprovació definitiva (BOPB 0)",
+   "data": "2025-03-19",
+   "url": "http://bop.diba.cat/anunci/3745553",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3745553",
+   "fitxer": "documents/CS-2025-b9c5e2.md",
+   "pagines": 3,
+   "paraules": 1451,
+   "sha256": "569228c15da53701",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19124638",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CS-2023-866bcb",
    "titol": "Ajuts econòmics contra l'escletxa tecnològica del món rural",
    "data": "2023-11-09",
-   "url": "https://cido.diba.cat/subvencions/16342732",
+   "url": "http://bop.diba.cat/anunci/3551578",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3551578",
-   "fitxer": "documents/CS-2023-50d852.md",
+   "fitxer": "documents/CS-2023-866bcb.md",
    "pagines": 2,
    "paraules": 792,
    "sha256": "a688bf187a136c98",
@@ -64,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/16342732",
+   "revisat_obsolet": null
   }
  ]
 }
