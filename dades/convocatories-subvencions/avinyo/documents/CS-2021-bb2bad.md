@@ -1,0 +1,40 @@
+---
+id: "CS-2021-bb2bad"
+tipus: "convocatories-subvencions"
+municipi: "08012"
+titol: "Prestacions econòmiques de caràcter social"
+data: "2021-12-16"
+font:
+  url: "http://bop.diba.cat/anunci/3160368"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3160368"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "6899466b0e54ecda"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/subvencions/7788438"
+---
+
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+
+Aprovada inicialment la modificació del Reglament de prestacions econòmiques de caràcter social per acord del Ple de data 1 de dese,bre de 2021, de conformitat amb els articles 22.2.d) i 49 de la Llei 7/1985, de 2 d'abril, Reguladora de les Bases del Règim Local, 178 del Text Refós de la Llei Municipal i de Règim Local de Catalunya aprovat per Decret Legislatiu 2/2003, de 28 d'abril, i 63 del Reglament d'Obres, Activitats i Serveis de les Entitats Locals aprovat per Decret 179/1995, de 13 de juny, se sotmet l'expedient a informació pública pel termini de trenta dies, a comptar des de l'endemà de la seva publicació mitjançant anunci en _el Butlletí Oficial de la Província,_ en _el Diari Oficial de la Generalitat de Catalunya,_ i en el tauler d'anuncis de la Corporació, perquè els interessats puguin examinar l'expedient i formular les reclamacions i els suggeriments que estimin pertinents. 
+
+Durant dit termini podrà ser examinat per qualsevol interessat en les dependències municipals perquè es formulin les al·legacions que s'estimin pertinents. Així mateix, estarà a la disposició dels interessats a la seu electrònica d'aquest Ajuntament _[adreça_ _<mark>https://www.avinyo.cat]</mark>_ . 
+
+En el cas que no es presentin reclamacions o suggeriments contra l’aprovació inicial de la modificació de dit reglament, en el termini d'informació pública i audiència dels interessats, s'entendrà aprovat definitivament dit Acord. 
+
+El que es fa públic per a general coneixement, en compliment del preceptuat en els articles 178 del Text Refós de la Llei Municipal i de Règim Local de Catalunya aprovat per Decret Legislatiu 2/2003, de 28 d'abril i 63 del Reglament d'Obres, Activitats i Serveis de les Entitats Locals aprovat per Decret 179/1995, de 13 de juny. 
+
+L’alcalde, 
+
+Eudald Vilaseca Font Avinyó, 2 de desembre de 2021 
+
+**Signatura 1 de 1** 
+
+**Eudald Vilaseca Font 02/12/2021 ALCALDE Aquest document és una còpia autèntica d'un document electrònic validable a:** Ajuntam **Codi Segur de Validació** ent **8385d85ccef14da0b3abc5d066e50c20001 Url de validació** d'Avinyó _https://sedesimplifica03.absiscloud.com/absis/idi/arx/idiarxabsaweb/catala/asp/verificadorfirma.asp?NodeAbsisini=028_ **Metadades Origen: Origen administració    Estat d'elaboració: Original** 
+
+**Data document: 02/12/2021**

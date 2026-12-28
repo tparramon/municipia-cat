@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 163,
+  "total": 165,
   "pagines": 135,
   "pagines_text": 69,
-  "documents": 28,
-  "documents_text": 27,
+  "documents": 30,
+  "documents_text": 29,
   "sense_text": 66,
   "errors": 1,
-  "paraules": 838779,
+  "paraules": 900418,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 67,
   "seccions_antigues": 2,
   "actualitzat_propi": "2026-12-17",
   "seccions_propies_amb_data": 28,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 1561
+  "pagines_pdf": 1693
  },
  "documents": [
   {
@@ -2713,8 +2713,46 @@
    "avisos": "62 de 88 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a15258.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4a20a9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08030",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/2298189/19046087/06.-+ACTA+19.03.25_anonimitzada.pdf/61940a85-d705-4168-b400-7abffeff15b4",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/2298189/19046087/06.-+ACTA+19.03.25_anonimitzada.pdf/61940a85-d705-4168-b400-7abffeff15b4",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 33326,
+   "pagines": 73,
+   "extraccio": "mixt",
+   "sha256": "687385ccb863c2039de3c0e87d611b65ce994175cb4cbfaa85a2dcd19204ab9a",
+   "format": "pdf",
+   "avisos": "64 de 73 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4a20a9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--385319",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08030",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/2298189/19046087/05.-+ACTA+05.03.25_anonimitzada.pdf/4c15e755-d3c3-4b62-9b7e-5b202b370716",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/2298189/19046087/05.-+ACTA+05.03.25_anonimitzada.pdf/4c15e755-d3c3-4b62-9b7e-5b202b370716",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 28313,
+   "pagines": 59,
+   "extraccio": "mixt",
+   "sha256": "8a9f2b5c49fdb44bcf397ae30a14bfe4b051a88c132b34da2c9355488ec34aa8",
+   "format": "pdf",
+   "avisos": "49 de 59 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--385319.md"
   }
  ],
- "pendents": 1855,
+ "pendents": 1853,
  "en_curs": true
 }
