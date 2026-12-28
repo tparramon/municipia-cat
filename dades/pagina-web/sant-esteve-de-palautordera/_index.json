@@ -55,6 +55,40 @@
  },
  "documents": [
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61bdd3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08207",
+   "titol": "02 - Impost sobre vehicles de tracció mecànica",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/02-OF-IVTM_2024.pdf",
+   "data": null,
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/02-OF-IVTM_2024.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3651,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "f30f5f41d828f07e392e896df220adb87ad430558e7daf5f2ce36b31264ca75e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61bdd3.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    }
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b5378c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -84,40 +118,6 @@
     "numeros": {
      "OGGIR": [
       "0"
-     ]
-    }
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85c4e9",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08207",
-   "titol": "01 - Impost sobre bens immobles",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/01-OF-Impost-sobre-Bens-Immobles-2024.pdf",
-   "data": "2024",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/01-OF-Impost-sobre-Bens-Immobles-2024.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 6830,
-   "pagines": 16,
-   "extraccio": "text-natiu",
-   "sha256": "4a9aa907dbca7dafbfa8f581b9468f4c7250d8d3334ad3f4b3aa894656fe5af5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85c4e9.md",
-   "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
      ]
     }
    }
@@ -157,6 +157,40 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85c4e9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08207",
+   "titol": "01 - Impost sobre bens immobles",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/01-OF-Impost-sobre-Bens-Immobles-2024.pdf",
+   "data": "2024",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/01-OF-Impost-sobre-Bens-Immobles-2024.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6830,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "4a9aa907dbca7dafbfa8f581b9468f4c7250d8d3334ad3f4b3aa894656fe5af5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85c4e9.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    }
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d78b1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -186,40 +220,6 @@
     "numeros": {
      "IIVTNU": [
       "4"
-     ]
-    }
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a9883",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08207",
-   "titol": "07 - Taxa per manteniment de cementiri municipal",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals//07-OF-CEMENTIRI.pdf",
-   "data": null,
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals//07-OF-CEMENTIRI.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 6343,
-   "pagines": 15,
-   "extraccio": "text-natiu",
-   "sha256": "bb1293dc3166fc77131a216c7282fa4a859b8306a9906ad6c7d667b83b994312",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a9883.md",
-   "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-CEMENTIRI": [
-      "7"
      ]
     }
    }
@@ -259,35 +259,39 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61bdd3",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a93f9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08207",
-   "titol": "02 - Impost sobre vehicles de tracció mecànica",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/02-OF-IVTM_2024.pdf",
+   "titol": "09 - Reguladora de les taxes per l'aprofitament del sòl, vol i subsol de la via pública, utilització dels edificis municipals, casal d'estiu i servei municipal d'aigua potable",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/09_reguladora_de_la_taxa_aprofitament_del_sol_vol_i_subsol_via_publica_utilitzacio_edificis_municipals_casal_astiu_servei_municipal_aigua_potable.pdf",
    "data": null,
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/02-OF-IVTM_2024.pdf",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/09_reguladora_de_la_taxa_aprofitament_del_sol_vol_i_subsol_via_publica_utilitzacio_edificis_municipals_casal_astiu_servei_municipal_aigua_potable.pdf",
    "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 3651,
-   "pagines": 9,
+   "paraules": 1734,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "f30f5f41d828f07e392e896df220adb87ad430558e7daf5f2ce36b31264ca75e",
+   "sha256": "b2fd7a8fa275a85d44cb657728af087247e37ae240864c6cb848e5bceda0dc85",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61bdd3.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a93f9.md",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "TX-AIGUA",
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "IVTM": [
-      "2"
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
      ]
     }
    }
@@ -322,44 +326,6 @@
     "numeros": {
      "TX-SUBMINISTRAMENTS": [
       "9b"
-     ]
-    }
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a93f9",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08207",
-   "titol": "09 - Reguladora de les taxes per l'aprofitament del sòl, vol i subsol de la via pública, utilització dels edificis municipals, casal d'estiu i servei municipal d'aigua potable",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/09_reguladora_de_la_taxa_aprofitament_del_sol_vol_i_subsol_via_publica_utilitzacio_edificis_municipals_casal_astiu_servei_municipal_aigua_potable.pdf",
-   "data": null,
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/09_reguladora_de_la_taxa_aprofitament_del_sol_vol_i_subsol_via_publica_utilitzacio_edificis_municipals_casal_astiu_servei_municipal_aigua_potable.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1734,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "b2fd7a8fa275a85d44cb657728af087247e37ae240864c6cb848e5bceda0dc85",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a93f9.md",
-   "classificacio": {
-    "codis": [
-     "TX-AIGUA",
-     "TX-ENSENYAMENT"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-AIGUA": [
-      "9"
-     ],
-     "TX-ENSENYAMENT": [
-      "9"
      ]
     }
    }
@@ -433,6 +399,35 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--424e65",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08207",
+   "titol": "13 - Taxa per aprofitaments especials energia",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/13-OF-US-PRIVATIU-DOMINI-PUBLIC-ELECTRICITAT.pdf",
+   "data": null,
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/13-OF-US-PRIVATIU-DOMINI-PUBLIC-ELECTRICITAT.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2295,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "0ee475ef288f1da099567fbca7ec552ff63832ca3f62e41aeb1e1bce947ad8fb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--424e65.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f3e78",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -465,55 +460,6 @@
      ]
     }
    }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--424e65",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08207",
-   "titol": "13 - Taxa per aprofitaments especials energia",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/13-OF-US-PRIVATIU-DOMINI-PUBLIC-ELECTRICITAT.pdf",
-   "data": null,
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/13-OF-US-PRIVATIU-DOMINI-PUBLIC-ELECTRICITAT.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 2295,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "0ee475ef288f1da099567fbca7ec552ff63832ca3f62e41aeb1e1bce947ad8fb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--424e65.md",
-   "classificacio": {
-    "codis": [
-     "TX-SUBMINISTRAMENTS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base"
-   }
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--3b2f3d",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08207",
-   "titol": "Anunci aprovació inicial",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_Anunci_aprovacio_pressupost.pdf",
-   "data": "2019",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_Anunci_aprovacio_pressupost.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2019.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 440,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5262aac6f1a99472c0244d9f101abd3086c99607104c2069004d9a0f68222892",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3b2f3d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9b80b",
@@ -550,6 +496,46 @@
    }
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--3b2f3d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08207",
+   "titol": "Anunci aprovació inicial",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_Anunci_aprovacio_pressupost.pdf",
+   "data": "2019",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_Anunci_aprovacio_pressupost.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2019.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 440,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5262aac6f1a99472c0244d9f101abd3086c99607104c2069004d9a0f68222892",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3b2f3d.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--ecb143",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08207",
+   "titol": "Anunci aprovació definitiva",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_Publicacio_Anunci_d_Aprovacio_Definitiva.pdf",
+   "data": "2019",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_Publicacio_Anunci_d_Aprovacio_Definitiva.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2019.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 553,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "1abb9ba549be3328c7e37366d4035083fa3cc752c5cca324f442c53680b9f0d4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ecb143.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--eeca5d",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -571,44 +557,38 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--eeca5d.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--ebb8b0",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a9883",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08207",
-   "titol": "Anunci BOP aprovació definitiva",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_Anunci_BOP__1_.pdf",
-   "data": "2019",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_Anunci_BOP__1_.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2019.html",
+   "titol": "07 - Taxa per manteniment de cementiri municipal",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals//07-OF-CEMENTIRI.pdf",
+   "data": null,
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals//07-OF-CEMENTIRI.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 561,
-   "pagines": 3,
+   "paraules": 6343,
+   "pagines": 15,
    "extraccio": "text-natiu",
-   "sha256": "dd85b94a5b192a037a2a77fc04a59a06cf26c5062a6e004a780492c0a8ef5393",
+   "sha256": "bb1293dc3166fc77131a216c7282fa4a859b8306a9906ad6c7d667b83b994312",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ebb8b0.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--ecb143",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08207",
-   "titol": "Anunci aprovació definitiva",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_Publicacio_Anunci_d_Aprovacio_Definitiva.pdf",
-   "data": "2019",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_Publicacio_Anunci_d_Aprovacio_Definitiva.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2019.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 553,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "1abb9ba549be3328c7e37366d4035083fa3cc752c5cca324f442c53680b9f0d4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ecb143.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a9883.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "7"
+     ]
+    }
+   }
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--90aeab",
@@ -692,24 +672,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c42e8a.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--36d2b0",
+   "id": "doc--gestio-economica--pressupost--pressupost--ebb8b0",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08207",
-   "titol": "Annex d'Informació sobre els convenis subscrits amb la CCAA en matèria de despesa social",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_08_ANNEX_D_INFORMACIO_SOBRE_ELS_CONVENIS_SUSBSCRITS_AMB_LA_CCAA.pdf",
+   "titol": "Anunci BOP aprovació definitiva",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_Anunci_BOP__1_.pdf",
    "data": "2019",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_08_ANNEX_D_INFORMACIO_SOBRE_ELS_CONVENIS_SUSBSCRITS_AMB_LA_CCAA.pdf",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_Anunci_BOP__1_.pdf",
    "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2019.html",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 265,
-   "pagines": 1,
+   "paraules": 561,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "392217310f51e2321e6d7c3bf12e2246683bd633e10148de09e174ff204a8959",
+   "sha256": "dd85b94a5b192a037a2a77fc04a59a06cf26c5062a6e004a780492c0a8ef5393",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--36d2b0.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ebb8b0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--9cae5f",
@@ -753,6 +733,26 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3a2406.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--36d2b0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08207",
+   "titol": "Annex d'Informació sobre els convenis subscrits amb la CCAA en matèria de despesa social",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_08_ANNEX_D_INFORMACIO_SOBRE_ELS_CONVENIS_SUSBSCRITS_AMB_LA_CCAA.pdf",
+   "data": "2019",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_08_ANNEX_D_INFORMACIO_SOBRE_ELS_CONVENIS_SUSBSCRITS_AMB_LA_CCAA.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2019.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 265,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "392217310f51e2321e6d7c3bf12e2246683bd633e10148de09e174ff204a8959",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--36d2b0.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--c2318b",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -773,24 +773,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c2318b.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--1da2e0",
+   "id": "doc--gestio-economica--pressupost--pressupost--e57053",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08207",
-   "titol": "Informe de secretaria",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_13_INFORME_DE_SECRETARIA.pdf",
+   "titol": "Informe d'intervenció",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_14_INFORME_INTERVENCIO.pdf",
    "data": "2019",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_13_INFORME_DE_SECRETARIA.pdf",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_14_INFORME_INTERVENCIO.pdf",
    "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2019.html",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 1545,
-   "pagines": 4,
+   "paraules": 1850,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "3797313d91011137e01b2ffdb6cb558c6e273a4565a80b7c378597856425394c",
+   "sha256": "fbf425b40be71b1a2f99fe3f2faf2e9a3b976a5e18077e42cd2173934bd4fe89",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1da2e0.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e57053.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--67697c",
@@ -913,24 +913,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ae61ff.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--e57053",
+   "id": "doc--gestio-economica--pressupost--pressupost--559e26",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08207",
-   "titol": "Informe d'intervenció",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_14_INFORME_INTERVENCIO.pdf",
-   "data": "2019",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_14_INFORME_INTERVENCIO.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2019.html",
+   "titol": "Memòria pressupost 2020 Patronat Escola de Música",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2020/20200310_Uns_altres_Memoria_pressupost_2020_Patronat_Escola_de_Musica.pdf",
+   "data": "2020",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2020/20200310_Uns_altres_Memoria_pressupost_2020_Patronat_Escola_de_Musica.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2020.html",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 1850,
-   "pagines": 6,
+   "paraules": 865,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "fbf425b40be71b1a2f99fe3f2faf2e9a3b976a5e18077e42cd2173934bd4fe89",
+   "sha256": "3945394e4600b51c2113b92f78e57fa791a1b83d2976080c35157cd18b9a978c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e57053.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--559e26.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--c15223",
@@ -973,24 +973,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--699657.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--559e26",
+   "id": "doc--gestio-economica--pressupost--pressupost--15eec4",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08207",
-   "titol": "Memòria pressupost 2020 Patronat Escola de Música",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2020/20200310_Uns_altres_Memoria_pressupost_2020_Patronat_Escola_de_Musica.pdf",
-   "data": "2020",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2020/20200310_Uns_altres_Memoria_pressupost_2020_Patronat_Escola_de_Musica.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2020.html",
+   "titol": "Acord d'aprovació definitiva del pressupost",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Publicacio_Publicacio_oficial_en_Butlleti__19_Anunci_d_aprovacio_definitiva_Pressupost_2021.pdf",
+   "data": "2021",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Publicacio_Publicacio_oficial_en_Butlleti__19_Anunci_d_aprovacio_definitiva_Pressupost_2021.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2021.html",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 865,
-   "pagines": 3,
+   "paraules": 511,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "3945394e4600b51c2113b92f78e57fa791a1b83d2976080c35157cd18b9a978c",
+   "sha256": "11c0df8189eff3cdc62125a9e3183f0d21ef48fb9ef663bb8c3b355155eaa377",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--559e26.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--15eec4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--d81aa6",
@@ -1013,24 +1013,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d81aa6.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--15eec4",
+   "id": "doc--gestio-economica--pressupost--pressupost--db2459",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08207",
-   "titol": "Acord d'aprovació definitiva del pressupost",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Publicacio_Publicacio_oficial_en_Butlleti__19_Anunci_d_aprovacio_definitiva_Pressupost_2021.pdf",
+   "titol": "Anunci BOP d'aprovació definitiva",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Anunci_BOP_aprovacio_definitiva.pdf",
    "data": "2021",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Publicacio_Publicacio_oficial_en_Butlleti__19_Anunci_d_aprovacio_definitiva_Pressupost_2021.pdf",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Anunci_BOP_aprovacio_definitiva.pdf",
    "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2021.html",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 511,
+   "paraules": 524,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "11c0df8189eff3cdc62125a9e3183f0d21ef48fb9ef663bb8c3b355155eaa377",
+   "sha256": "7e1d727941f0aa87b179e0596c3e22898ccb6732a42eb2539fa4cc6615c4d922",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--15eec4.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--db2459.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--ddb956",
@@ -1053,46 +1053,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ddb956.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--db2459",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08207",
-   "titol": "Anunci BOP d'aprovació definitiva",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Anunci_BOP_aprovacio_definitiva.pdf",
-   "data": "2021",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Anunci_BOP_aprovacio_definitiva.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2021.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 524,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "7e1d727941f0aa87b179e0596c3e22898ccb6732a42eb2539fa4cc6615c4d922",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--db2459.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--ac205d",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08207",
-   "titol": "Retribucions",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Uns_altres_RETRIBUCIONS_2021.pdf",
-   "data": "2021",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Uns_altres_RETRIBUCIONS_2021.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2021.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 524,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "51fd2a7450fdb81351bf308a117aa68749a01a37dc3852470e8e4f513d191f4f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ac205d.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--8e80c9",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1111,6 +1071,46 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8e80c9.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--1da2e0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08207",
+   "titol": "Informe de secretaria",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_13_INFORME_DE_SECRETARIA.pdf",
+   "data": "2019",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2019/20210716_13_INFORME_DE_SECRETARIA.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2019.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1545,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "3797313d91011137e01b2ffdb6cb558c6e273a4565a80b7c378597856425394c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1da2e0.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--70f1c8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08207",
+   "titol": "Annex d'inversions",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Uns_altres_05_Annex_d_Inversions.pdf",
+   "data": "2021",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Uns_altres_05_Annex_d_Inversions.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2021.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 627,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "058a7167fa4ccea9098eb25d1e81c7e8089ff7e9506441007428ea2f9095308d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--70f1c8.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--9d3cbf",
@@ -1153,26 +1153,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--54209d.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--70f1c8",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08207",
-   "titol": "Annex d'inversions",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Uns_altres_05_Annex_d_Inversions.pdf",
-   "data": "2021",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Uns_altres_05_Annex_d_Inversions.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2021.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 627,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "058a7167fa4ccea9098eb25d1e81c7e8089ff7e9506441007428ea2f9095308d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--70f1c8.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--ed1be8",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1191,6 +1171,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ed1be8.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--ac205d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08207",
+   "titol": "Retribucions",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Uns_altres_RETRIBUCIONS_2021.pdf",
+   "data": "2021",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Uns_altres_RETRIBUCIONS_2021.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2021.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 524,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "51fd2a7450fdb81351bf308a117aa68749a01a37dc3852470e8e4f513d191f4f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ac205d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--0b57b4",
@@ -1213,24 +1213,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--0b57b4.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--6765d9",
+   "id": "doc--gestio-economica--pressupost--pressupost--6d349f",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08207",
-   "titol": "Annex estat despeses i ingressos",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Uns_altres_estat_despeses_i_ingressos.pdf",
+   "titol": "Informe economicofinancer",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Informe_09_Informe_Economicofinancer.pdf",
    "data": "2021",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Uns_altres_estat_despeses_i_ingressos.pdf",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Informe_09_Informe_Economicofinancer.pdf",
    "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2021.html",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 173,
-   "pagines": 1,
+   "paraules": 2346,
+   "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "d267d0a9aa60862dcc963de656bc957198b8d321e085bbbfa90ed0ca95720221",
+   "sha256": "3d9f47e495aebc0d6ce040e45741aabf985331a46d97c24f4f60ea9aa701b4f0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6765d9.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6d349f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--6bad21",
@@ -1253,24 +1253,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6bad21.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--6d349f",
+   "id": "doc--gestio-economica--pressupost--pressupost--6765d9",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08207",
-   "titol": "Informe economicofinancer",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Informe_09_Informe_Economicofinancer.pdf",
+   "titol": "Annex estat despeses i ingressos",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Uns_altres_estat_despeses_i_ingressos.pdf",
    "data": "2021",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Informe_09_Informe_Economicofinancer.pdf",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/pressupostos/2021/20210716_Uns_altres_estat_despeses_i_ingressos.pdf",
    "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2021.html",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 2346,
-   "pagines": 9,
+   "paraules": 173,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "3d9f47e495aebc0d6ce040e45741aabf985331a46d97c24f4f60ea9aa701b4f0",
+   "sha256": "d267d0a9aa60862dcc963de656bc957198b8d321e085bbbfa90ed0ca95720221",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6d349f.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6765d9.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--0c3185",
@@ -1293,27 +1293,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--0c3185.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f305b1",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08207",
-   "titol": "Model sol.licitud proces selectiu personal neteja",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/noticies/2026/260126_Proces_seleccio_personal_de_neteja/Annex_I_Model_sol.licitud_proces_selectiu_personal_neteja.pdf",
-   "data": "2026",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/noticies/2026/260126_Proces_seleccio_personal_de_neteja/Annex_I_Model_sol.licitud_proces_selectiu_personal_neteja.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/temes/servei-municipal-ocupacio/convocatoria-proces-selectiu-places-de-personal-de-neteja.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 655,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "f45176e03983baa3f20cc2d5d83d246068fd391612cf9aa01de85dff56ff3d8c",
-   "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f305b1.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--51ff00",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1332,26 +1311,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--51ff00.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7f068f",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08207",
-   "titol": "ANUNCI Convocatoria i bases proces seleccio places personal de neteja",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/noticies/2026/260126_Proces_seleccio_personal_de_neteja/ANUNCI_Convocatoria_i_bases_proces_seleccio_places_personal_de_neteja_Exp._1639-2025.pdf",
-   "data": "2026",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/noticies/2026/260126_Proces_seleccio_personal_de_neteja/ANUNCI_Convocatoria_i_bases_proces_seleccio_places_personal_de_neteja_Exp._1639-2025.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/temes/servei-municipal-ocupacio/convocatoria-proces-selectiu-places-de-personal-de-neteja.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 6797,
-   "pagines": 16,
-   "extraccio": "text-natiu",
-   "sha256": "8b113980918afdfb0fbba10af4a146047cd5fde8bbce0f02e4f908f7fc46f1d5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7f068f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fe6938",
@@ -1374,6 +1333,26 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fe6938.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7f068f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08207",
+   "titol": "ANUNCI Convocatoria i bases proces seleccio places personal de neteja",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/noticies/2026/260126_Proces_seleccio_personal_de_neteja/ANUNCI_Convocatoria_i_bases_proces_seleccio_places_personal_de_neteja_Exp._1639-2025.pdf",
+   "data": "2026",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/noticies/2026/260126_Proces_seleccio_personal_de_neteja/ANUNCI_Convocatoria_i_bases_proces_seleccio_places_personal_de_neteja_Exp._1639-2025.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/temes/servei-municipal-ocupacio/convocatoria-proces-selectiu-places-de-personal-de-neteja.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6797,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "8b113980918afdfb0fbba10af4a146047cd5fde8bbce0f02e4f908f7fc46f1d5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7f068f.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--309de7",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -1392,6 +1371,27 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--309de7.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f305b1",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08207",
+   "titol": "Model sol.licitud proces selectiu personal neteja",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/noticies/2026/260126_Proces_seleccio_personal_de_neteja/Annex_I_Model_sol.licitud_proces_selectiu_personal_neteja.pdf",
+   "data": "2026",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/noticies/2026/260126_Proces_seleccio_personal_de_neteja/Annex_I_Model_sol.licitud_proces_selectiu_personal_neteja.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/temes/servei-municipal-ocupacio/convocatoria-proces-selectiu-places-de-personal-de-neteja.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 655,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "f45176e03983baa3f20cc2d5d83d246068fd391612cf9aa01de85dff56ff3d8c",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f305b1.md"
   }
  ],
  "pendents": 0
