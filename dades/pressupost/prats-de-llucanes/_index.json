@@ -14,14 +14,14 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/pratsdellucanes/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 328,
   "amb_text": 229,
-  "sense_document": 1,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
-  "errors": 96,
+  "errors": 97,
   "pagines": 278,
   "ocr": 0,
   "pendents": 0
@@ -599,8 +599,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -6009,8 +6009,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "PR-2004-c51ecc",
-   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació inicial de modificació de crèdit — 2/04 (BOPB 217)",
+   "id": "PR-2004-1d905f",
+   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació definitiva de modificació de crèdit — 1/04 (BOPB 217)",
    "data": "2004-09-09",
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/09/20040909/BOPB_20040909_049_049.pdf",
    "pdf": null,
