@@ -1,0 +1,72 @@
+{
+ "municipi": {
+  "ine": "17181",
+  "nom": "Santa Cristina d'Aro",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "https://santacristina.cat",
+  "slug_portal": "santacristinadaro"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/santacristinadaro/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-28",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "ET-2001-05fdc0",
+   "titol": "Estatuts de l'EUC 'Sant Miquel d'Aro'.",
+   "data": "2001-11-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2001/11/20011105/BOPG_20011105_028_028.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2001/11/20011105/BOPG_20011105_028_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2001/11/20011105/BOPG_20011105_028_028.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "ET-2001-46f96d",
+   "titol": "Estatuts de l'EUC 'Sant Miquel d'Aro'. — Aprovació inicial de modificació (DOGC 3501)",
+   "data": "2001-10-26",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2001/10/20011026/DOGC_20011026_090_090.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2001/10/20011026/DOGC_20011026_090_090.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2001/10/20011026/DOGC_20011026_090_090.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  }
+ ]
+}

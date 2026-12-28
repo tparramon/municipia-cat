@@ -1,0 +1,24 @@
+---
+id: "doc--serveis-i-tramits--serveis--atencio-ciutadana--694fc2"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "17013"
+titol: "04_Atles_2000 10"
+url: "https://begur.eadministracio.cat/preview-document/226eba8d-7072-49cd-a201-a8975cc71ba3"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrOYrw1S4KmFqNw0MGWMcDiK06KNrgo8DuP7SfAvw-bz8XsFitcl8Sl_xFpafS804GxBcahb6P1Bdm4H3A-xDMzk0V81_2Atu3Tr8pg86nIcSGKv47fJtdlLYTgwSdB5MEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 1
+paraules: 32
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+PLA DE DISTRIBUCIÓ D'USOS I SERVEIS DE TEMPORADA DE LES PLATGES 2022-2026 Temporada 2023 
+
+Escala 1:2000 
+
+Municipi: Begur Plànol: Sa Tuna 
+
+Data d'impresió: 2022-11-02
+
