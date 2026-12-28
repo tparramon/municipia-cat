@@ -1,0 +1,112 @@
+{
+ "municipi": {
+  "ine": "43074",
+  "nom": "Llorenç del Penedès",
+  "comarca": "Baix Penedès",
+  "provincia": "Tarragona",
+  "web": "https://llorenc.cat",
+  "slug_portal": "llorencdelpenedes"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/llorencdelpenedes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-28",
+ "resum": {
+  "total": 4,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 20,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2017-33033c",
+   "titol": "Ajuntament de Llorenç del Penedès, empleats públics",
+   "data": "2017-05-12",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170512&anyp=2017&num=03659&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170512&anyp=2017&num=03659&v=i",
+   "fitxer": "documents/CV-2017-33033c.md",
+   "pagines": 10,
+   "paraules": 7066,
+   "sha256": "8ae3c9b1242999f7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/7026683",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2013-872023",
+   "titol": "Ajuntament de Llorenç del Penedès, personal laboral",
+   "data": "2013-03-05",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=2661&ebop_any=2013",
+   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/82598",
+   "fitxer": "documents/CV-2013-872023.md",
+   "pagines": 10,
+   "paraules": 7057,
+   "sha256": "4b4d228f99185e0c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/13146",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2009-98ac9a",
+   "titol": "Ajuntament de Llorenç del Penedès, personal laboral — Acord o pacte — 01/01/2008 - 31/12/2010 (DOGC 5329)",
+   "data": "2009-03-02",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/03/20090302/09034145.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/03/20090302/09034145.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/03/20090302/09034145.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2007-4ed5d1",
+   "titol": "Ajuntament de Llorenç del Penedès, personal laboral — Acord o pacte — 31/12/2007 (DOGC 4945)",
+   "data": "2007-08-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/08/20070810/DOGC_20070810_057_061.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/08/20070810/DOGC_20070810_057_061.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/08/20070810/DOGC_20070810_057_061.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  }
+ ]
+}

@@ -317,7 +317,7 @@
    }
   ]
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 632,
@@ -337,20 +337,6 @@
   "pagines_pdf": 5692
  },
  "documents": [
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--8d7431",
-   "classe": "document",
-   "tipus": "pagina-sede",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25172",
-   "titol": "Informe 13/2026, Compte general de les corporacions locals, exercici 2024",
-   "url": "https://ponts.eadministracio.cat/preview-document/c97668cd-b6a3-4261-94be-b3a1f9557e7f",
-   "pagines": 142,
-   "paraules": 46820,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8d7431.md"
-  },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2b043d",
    "classe": "document",
@@ -372,24 +358,37 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2b043d.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--775129",
+   "id": "doc--gestio-economica--pressupost--pressupost--8d7431",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "tipus": "pagina-sede",
+   "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "25172",
-   "titol": "PROJECTE PER A LA RENOVACIÓ I MILLORA DE L&#039;ENLLUMENAT DE PONTS_2026-05-25_signat",
-   "url": "https://ponts.eadministracio.cat/preview-document/0e2216ac-a7d9-4f43-825b-7fdcf0a12a4b",
+   "titol": "Informe 13/2026, Compte general de les corporacions locals, exercici 2024",
+   "url": "https://ponts.eadministracio.cat/preview-document/c97668cd-b6a3-4261-94be-b3a1f9557e7f",
+   "pagines": 142,
+   "paraules": 46820,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8d7431.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--657148",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "25172",
+   "titol": "ANUNCI BASES I CONVOCATORIA 1 DIRECTOR I 6 PROFESSORS ESCOLA DE MUSICA 2022",
+   "url": "https://ponts.eadministracio.cat/preview-document/be1b509c-f916-456a-ba08-b93c2c669181",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/d2daef8f-dd38-4a2b-ab7b-9ab8194caace/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/7255a6e5-5750-44d1-9ab4-9ed71b32f71d/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 208954,
-   "pagines": 467,
+   "paraules": 6154,
+   "pagines": 13,
    "extraccio": "text-natiu",
-   "sha256": "8f45600001cd8c7e1f002de6562da1a3be40393aecd6670c422bc655e24d4357",
+   "sha256": "a5729f8296d30688ec9df9791cc00f07fd6c0c705d2805c519e175434c93fc81",
    "format": "pdf",
-   "avisos": "Document gran (467 pàgines, plànols o imatges): 135 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--775129.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--657148.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--61814a",
@@ -1385,23 +1384,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8b6a7f.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--bd12b2",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--775129",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "25172",
-   "titol": "5. PROPOSTA ACORD CONVENI SERVEI CATALÀ DE TRÀNIST",
-   "url": "https://ponts.eadministracio.cat/preview-document/4b79afeb-881e-4237-97b4-a19aea10431e",
+   "titol": "PROJECTE PER A LA RENOVACIÓ I MILLORA DE L&#039;ENLLUMENAT DE PONTS_2026-05-25_signat",
+   "url": "https://ponts.eadministracio.cat/preview-document/0e2216ac-a7d9-4f43-825b-7fdcf0a12a4b",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/5b6e01e4-bc7d-4d98-b457-d175caee7d85/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/d2daef8f-dd38-4a2b-ab7b-9ab8194caace/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 5237,
-   "pagines": 16,
+   "paraules": 208954,
+   "pagines": 467,
    "extraccio": "text-natiu",
-   "sha256": "a448d1a224cfffdbee7a2ccf0531258f1afdd490a70ececb4ee5e5d90c936576",
+   "sha256": "8f45600001cd8c7e1f002de6562da1a3be40393aecd6670c422bc655e24d4357",
    "format": "pdf",
+   "avisos": "Document gran (467 pàgines, plànols o imatges): 135 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--bd12b2.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--775129.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--634171",
@@ -1462,23 +1462,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1bfddb.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--657148",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7c595f",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "25172",
-   "titol": "ANUNCI BASES I CONVOCATORIA 1 DIRECTOR I 6 PROFESSORS ESCOLA DE MUSICA 2022",
-   "url": "https://ponts.eadministracio.cat/preview-document/be1b509c-f916-456a-ba08-b93c2c669181",
+   "titol": "9. PROPOSTA ACORD BAIXA OBLIGACIONS EXERCICIS TANCATS",
+   "url": "https://ponts.eadministracio.cat/preview-document/f10d0727-1d9a-4e77-8e29-1b8b7cecb709",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/7255a6e5-5750-44d1-9ab4-9ed71b32f71d/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/5b6e01e4-bc7d-4d98-b457-d175caee7d85/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 6154,
-   "pagines": 13,
+   "paraules": 544,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "a5729f8296d30688ec9df9791cc00f07fd6c0c705d2805c519e175434c93fc81",
+   "sha256": "e4a5d861b1a931728bf082d6e46e0b878b179f26f57224e1a1f19543accdad25",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--657148.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7c595f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--600335",
@@ -1558,24 +1558,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--29aad4.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--dfa360",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--bd12b2",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "25172",
-   "titol": "5. CONVENI C ERES 9222602CG4492S0001JE",
-   "url": "https://ponts.eadministracio.cat/preview-document/af5c58d3-9a06-4fa5-b939-03a362228279",
+   "titol": "5. PROPOSTA ACORD CONVENI SERVEI CATALÀ DE TRÀNIST",
+   "url": "https://ponts.eadministracio.cat/preview-document/4b79afeb-881e-4237-97b4-a19aea10431e",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/0c4b9df5-0b4b-4e1a-821e-a6ae1f9bf0fc/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/5b6e01e4-bc7d-4d98-b457-d175caee7d85/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2276,
-   "pagines": 10,
-   "extraccio": "mixt",
-   "sha256": "2b04214c20f637f17b692c927b7ea5ca124c7d7544311224b19b040feeb90581",
+   "paraules": 5237,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "a448d1a224cfffdbee7a2ccf0531258f1afdd490a70ececb4ee5e5d90c936576",
    "format": "pdf",
-   "avisos": "1 de 10 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--dfa360.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--bd12b2.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3d3cb4",
@@ -1598,24 +1597,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3d3cb4.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--589494",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--dfa360",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "25172",
-   "titol": "7. CONVENI C ERES 9322801CG4492S0001IE",
-   "url": "https://ponts.eadministracio.cat/preview-document/0ba257ff-97cd-4f83-9660-7b2a0db18bbf",
+   "titol": "5. CONVENI C ERES 9222602CG4492S0001JE",
+   "url": "https://ponts.eadministracio.cat/preview-document/af5c58d3-9a06-4fa5-b939-03a362228279",
    "data": null,
    "dins_de": "https://ponts.eadministracio.cat/transparency/0c4b9df5-0b4b-4e1a-821e-a6ae1f9bf0fc/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2481,
-   "pagines": 11,
+   "paraules": 2276,
+   "pagines": 10,
    "extraccio": "mixt",
-   "sha256": "bb335159a72db0f9fe15c214cf026367327159b595ed045042229f9409b34f94",
+   "sha256": "2b04214c20f637f17b692c927b7ea5ca124c7d7544311224b19b040feeb90581",
    "format": "pdf",
-   "avisos": "2 de 11 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "1 de 10 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--589494.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--dfa360.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--724d03",
@@ -1905,23 +1904,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--8aa23c.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7c595f",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--0e0668",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
    "ine": "25172",
-   "titol": "9. PROPOSTA ACORD BAIXA OBLIGACIONS EXERCICIS TANCATS",
-   "url": "https://ponts.eadministracio.cat/preview-document/f10d0727-1d9a-4e77-8e29-1b8b7cecb709",
+   "titol": "DECRET 2018-0064 [decret contractació]",
+   "url": "https://ponts.eadministracio.cat/preview-document/c00c89bf-61b8-4a20-85c4-583c041d95ee",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/5b6e01e4-bc7d-4d98-b457-d175caee7d85/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/61e1e9cc-7903-44ac-ae57-a89b49d1a0de/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 544,
-   "pagines": 3,
+   "paraules": 170,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "e4a5d861b1a931728bf082d6e46e0b878b179f26f57224e1a1f19543accdad25",
+   "sha256": "851e88ffac668d1c10595ed90d0590377d18fcb54937f46cf474b3ddef6a65b2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7c595f.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--0e0668.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--898646",
@@ -2684,23 +2683,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e523f6.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--0e0668",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--60395c",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "25172",
-   "titol": "DECRET 2018-0064 [decret contractació]",
-   "url": "https://ponts.eadministracio.cat/preview-document/c00c89bf-61b8-4a20-85c4-583c041d95ee",
+   "titol": "ANNEX 1 CONVENI MARC EN MATÈRIA DE SEGURETAT VIÀRIA SIGNAT",
+   "url": "https://ponts.eadministracio.cat/preview-document/c1edb80f-bf90-406f-a68e-1afdd26d094a",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/61e1e9cc-7903-44ac-ae57-a89b49d1a0de/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/e236e852-0580-48de-bbd9-a78aa19984cb/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 170,
-   "pagines": 1,
+   "paraules": 1096,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "851e88ffac668d1c10595ed90d0590377d18fcb54937f46cf474b3ddef6a65b2",
+   "sha256": "fefa5e7cd62add7ea72208ee2bac8636f535d40bc45c4597787c9175ac6af2ac",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--0e0668.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--60395c.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7ebb06",
@@ -3539,23 +3538,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d9926c.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--60395c",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c7e19f",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "25172",
-   "titol": "ANNEX 1 CONVENI MARC EN MATÈRIA DE SEGURETAT VIÀRIA SIGNAT",
-   "url": "https://ponts.eadministracio.cat/preview-document/c1edb80f-bf90-406f-a68e-1afdd26d094a",
+   "titol": "DECLARACIO D&#039;ACTIVITATS QUE PROPORCIONEN INGRESSOS",
+   "url": "https://ponts.eadministracio.cat/preview-document/71750c20-6a7b-4f6b-a0ea-89885c75ad9f",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/e236e852-0580-48de-bbd9-a78aa19984cb/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/99476949-caed-4cca-8a59-e072b1f828c8/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1096,
-   "pagines": 3,
+   "paraules": 455,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "fefa5e7cd62add7ea72208ee2bac8636f535d40bc45c4597787c9175ac6af2ac",
+   "sha256": "a47a1ee5b0933459489653ef17fd7b99f41e082ae17edc116ae4be41f251624d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--60395c.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c7e19f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--661774",
@@ -4194,23 +4193,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7ff423.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ce33fb",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--589494",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "25172",
-   "titol": "ACTA DEL PLE 2024-0005 [Esborrany d&#039;acta]",
-   "url": "https://ponts.eadministracio.cat/preview-document/8ad90957-1bb8-4100-ac8f-a26103c866c2",
+   "titol": "7. CONVENI C ERES 9322801CG4492S0001IE",
+   "url": "https://ponts.eadministracio.cat/preview-document/0ba257ff-97cd-4f83-9660-7b2a0db18bbf",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/390b60d8-0bb3-4347-9bd0-0bec5d7a4850/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/0c4b9df5-0b4b-4e1a-821e-a6ae1f9bf0fc/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 7724,
-   "pagines": 21,
-   "extraccio": "text-natiu",
-   "sha256": "d1df765e634ecc4d1ce7bc8b132e39a7afaa8dcaf30f2502fff24c05f9280f05",
+   "paraules": 2481,
+   "pagines": 11,
+   "extraccio": "mixt",
+   "sha256": "bb335159a72db0f9fe15c214cf026367327159b595ed045042229f9409b34f94",
    "format": "pdf",
+   "avisos": "2 de 11 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ce33fb.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--589494.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--253bf9",
@@ -5700,23 +5700,38 @@
    }
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c7e19f",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f05ec",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25172",
-   "titol": "DECLARACIO D&#039;ACTIVITATS QUE PROPORCIONEN INGRESSOS",
-   "url": "https://ponts.eadministracio.cat/preview-document/71750c20-6a7b-4f6b-a0ea-89885c75ad9f",
+   "titol": "8. Ordenança fiscal taxa per la intervenció integral activitats",
+   "url": "https://ponts.eadministracio.cat/preview-document/6c5a6f73-43d0-4a21-8ea8-50b2d98d6c59",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/99476949-caed-4cca-8a59-e072b1f828c8/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/7b2a7b0d-23aa-43fa-b42a-186b41b49b7f/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 455,
-   "pagines": 2,
+   "paraules": 1470,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "a47a1ee5b0933459489653ef17fd7b99f41e082ae17edc116ae4be41f251624d",
+   "sha256": "1c10e2e143cb227af81cb754e155a38c83d99538f1f7622461eb4c2ef536dd7b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c7e19f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f05ec.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "8"
+     ]
+    },
+    "detall": "8. Ordenança fiscal taxa per la intervenció integral activitats"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd7110",
@@ -6779,40 +6794,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--422be4.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f05ec",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25172",
-   "titol": "8. Ordenança fiscal taxa per la intervenció integral activitats",
-   "url": "https://ponts.eadministracio.cat/preview-document/6c5a6f73-43d0-4a21-8ea8-50b2d98d6c59",
-   "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/7b2a7b0d-23aa-43fa-b42a-186b41b49b7f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1470,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "1c10e2e143cb227af81cb754e155a38c83d99538f1f7622461eb4c2ef536dd7b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f05ec.md",
-   "classificacio": {
-    "codis": [
-     "TX-ACTIVITATS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-ACTIVITATS": [
-      "8"
-     ]
-    },
-    "detall": "8. Ordenança fiscal taxa per la intervenció integral activitats"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f3c6f0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -6830,6 +6811,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f3c6f0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--932952",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25172",
+   "titol": "DECRET 2018-0007 [decret contractació]",
+   "url": "https://ponts.eadministracio.cat/preview-document/aa44cd23-afea-43cf-b9c2-2417886e1093",
+   "data": null,
+   "dins_de": "https://ponts.eadministracio.cat/transparency/c7f5c517-ff08-4a69-94d5-86375fc53ab8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 178,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c59422923eefffb1fe5c4621884a211a03d97577f8b8ec4aa62a7136ac07dbc8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--932952.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--32fb8c",
@@ -6870,23 +6870,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0688f6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--932952",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21b502",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25172",
-   "titol": "DECRET 2018-0007 [decret contractació]",
-   "url": "https://ponts.eadministracio.cat/preview-document/aa44cd23-afea-43cf-b9c2-2417886e1093",
+   "titol": "DECRET 2018-0010 [decret contractació]",
+   "url": "https://ponts.eadministracio.cat/preview-document/04368a22-dd22-438b-b412-3e3b858655be",
    "data": null,
    "dins_de": "https://ponts.eadministracio.cat/transparency/c7f5c517-ff08-4a69-94d5-86375fc53ab8/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 178,
+   "paraules": 174,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "c59422923eefffb1fe5c4621884a211a03d97577f8b8ec4aa62a7136ac07dbc8",
+   "sha256": "d67acdd457ac5d5b70a65d679184e9b55a81ad4d395be6f26cf9ffcb94f7b3c4",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--932952.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21b502.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--79f3b7",
@@ -7022,25 +7022,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f5a735.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21b502",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25172",
-   "titol": "DECRET 2018-0010 [decret contractació]",
-   "url": "https://ponts.eadministracio.cat/preview-document/04368a22-dd22-438b-b412-3e3b858655be",
-   "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/c7f5c517-ff08-4a69-94d5-86375fc53ab8/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 174,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d67acdd457ac5d5b70a65d679184e9b55a81ad4d395be6f26cf9ffcb94f7b3c4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21b502.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a94897",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -7077,6 +7058,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--41162a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2880a9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25172",
+   "titol": "DECRET 2018-0020 [Decret Parades Aprovades Ranxo 2018 (4)]",
+   "url": "https://ponts.eadministracio.cat/preview-document/bd983264-6abc-494a-9668-ebc3dbdff60f",
+   "data": null,
+   "dins_de": "https://ponts.eadministracio.cat/transparency/c7f5c517-ff08-4a69-94d5-86375fc53ab8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 147,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "dd7bb075a39beb5845e3f53e806bd41be9023d7c5cf5d02924bfca3233b703ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2880a9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--69038d",
@@ -7651,23 +7651,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--95e49f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2880a9",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--48a6d6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25172",
-   "titol": "DECRET 2018-0020 [Decret Parades Aprovades Ranxo 2018 (4)]",
-   "url": "https://ponts.eadministracio.cat/preview-document/bd983264-6abc-494a-9668-ebc3dbdff60f",
+   "titol": "DECRET 2019-0139 [2019-xxxx APROVACIO FACTURES LLOGUERS JULIOL]",
+   "url": "https://ponts.eadministracio.cat/preview-document/6f4cfbde-4dea-43f7-8303-edb909b9ace8",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/c7f5c517-ff08-4a69-94d5-86375fc53ab8/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/6e9c5737-cc29-437f-b6d5-41a77dc86581/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 147,
+   "paraules": 75,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "dd7bb075a39beb5845e3f53e806bd41be9023d7c5cf5d02924bfca3233b703ef",
+   "sha256": "0896b624907d26f9a9aee39481a56847fe69d09d26705e8a0fb62a6e1a05e06f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2880a9.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--48a6d6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--13dc95",
@@ -8164,23 +8164,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--043ea1.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--48a6d6",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a46f5b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25172",
-   "titol": "DECRET 2019-0139 [2019-xxxx APROVACIO FACTURES LLOGUERS JULIOL]",
-   "url": "https://ponts.eadministracio.cat/preview-document/6f4cfbde-4dea-43f7-8303-edb909b9ace8",
+   "titol": "DECRET 2020-0018 [Decret atraccions i/o parades]",
+   "url": "https://ponts.eadministracio.cat/preview-document/8202fe0e-4698-4ea4-9457-ebddc70d9321",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/6e9c5737-cc29-437f-b6d5-41a77dc86581/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/9c40ee37-1c76-4edf-8ea7-64c851779373/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 75,
+   "paraules": 95,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "0896b624907d26f9a9aee39481a56847fe69d09d26705e8a0fb62a6e1a05e06f",
+   "sha256": "1369778314961ba4298ae02014fb0a407c458c35b72b00377b2b347d1c38738d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--48a6d6.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a46f5b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--81c655",
@@ -10431,24 +10431,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d90548.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d5855a",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ce33fb",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25172",
-   "titol": "Donar compte de l’aprovació del pressupost 2021 – pressupost prorrogat 2020-.",
-   "url": "https://ponts.eadministracio.cat/preview-document/5703dffc-9496-4adf-bf8f-20cb77bde6c9",
+   "titol": "ACTA DEL PLE 2024-0005 [Esborrany d&#039;acta]",
+   "url": "https://ponts.eadministracio.cat/preview-document/8ad90957-1bb8-4100-ac8f-a26103c866c2",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/56789b2d-d356-451e-9203-a70fe6167fa0/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/390b60d8-0bb3-4347-9bd0-0bec5d7a4850/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 615,
-   "pagines": 3,
-   "extraccio": "mixt",
-   "sha256": "4bb6cc5b9a0265c4eb107f649cc2c30250cd522edd6d5df192984b7d5adb3f06",
+   "paraules": 7724,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "d1df765e634ecc4d1ce7bc8b132e39a7afaa8dcaf30f2502fff24c05f9280f05",
    "format": "pdf",
-   "avisos": "1 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d5855a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ce33fb.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f2eccb",
@@ -10584,23 +10583,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--abf2c7.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--dc4b90",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d5855a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "25172",
-   "titol": "Proposta de l&#039;alcaldia Moció",
-   "url": "https://ponts.eadministracio.cat/preview-document/adedf7e6-2a98-4e36-b816-9b87161cf8fb",
+   "titol": "Donar compte de l’aprovació del pressupost 2021 – pressupost prorrogat 2020-.",
+   "url": "https://ponts.eadministracio.cat/preview-document/5703dffc-9496-4adf-bf8f-20cb77bde6c9",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/e5a7a81c-19f4-4e67-bc5a-b7e052d2f90f/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/56789b2d-d356-451e-9203-a70fe6167fa0/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1261,
+   "paraules": 615,
    "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "ac543c54f4a2557cbae7ca8a9eb1c898daa7bcfd2cd5df2c73040cf84534a9b2",
+   "extraccio": "mixt",
+   "sha256": "4bb6cc5b9a0265c4eb107f649cc2c30250cd522edd6d5df192984b7d5adb3f06",
    "format": "pdf",
+   "avisos": "1 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--dc4b90.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d5855a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7b65fa",
@@ -11573,6 +11573,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--cd18ce.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--dc4b90",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25172",
+   "titol": "Proposta de l&#039;alcaldia Moció",
+   "url": "https://ponts.eadministracio.cat/preview-document/adedf7e6-2a98-4e36-b816-9b87161cf8fb",
+   "data": null,
+   "dins_de": "https://ponts.eadministracio.cat/transparency/e5a7a81c-19f4-4e67-bc5a-b7e052d2f90f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1261,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ac543c54f4a2557cbae7ca8a9eb1c898daa7bcfd2cd5df2c73040cf84534a9b2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--dc4b90.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--309370",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -11609,25 +11628,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--596bd7.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--893cc6",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25172",
-   "titol": "ESBORRANY ACTA PLE EXTRAORDINARI 17 MAIG 2022",
-   "url": "https://ponts.eadministracio.cat/preview-document/4230ec60-410f-422e-9f2e-d21cc66552a8",
-   "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/ef8e38e8-85be-4ad0-876b-92655327944d/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2931,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "9ee9ffd8a6696e2b59477fff3de4808b3b6a6eece3f6153754f278928ba6c67b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--893cc6.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--629b6f",
@@ -12187,23 +12187,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--439a75.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e1d788",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--893cc6",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "25172",
-   "titol": "Proposta d&#039;acord nomenament membres DEP",
-   "url": "https://ponts.eadministracio.cat/preview-document/389e027d-689f-41ca-afb9-a5a4c8defb42",
+   "titol": "ESBORRANY ACTA PLE EXTRAORDINARI 17 MAIG 2022",
+   "url": "https://ponts.eadministracio.cat/preview-document/4230ec60-410f-422e-9f2e-d21cc66552a8",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/89255c40-3f00-4375-ad40-27b187c95d8e/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/ef8e38e8-85be-4ad0-876b-92655327944d/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 783,
-   "pagines": 3,
+   "paraules": 2931,
+   "pagines": 10,
    "extraccio": "text-natiu",
-   "sha256": "b9e2ba372b84d4bfafb8ab066d847cb59e6246cb6e55019c082f6cd7932ca04f",
+   "sha256": "9ee9ffd8a6696e2b59477fff3de4808b3b6a6eece3f6153754f278928ba6c67b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e1d788.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--893cc6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--887c1f",
@@ -12612,23 +12612,23 @@
    "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a46f5b",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e1d788",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "25172",
-   "titol": "DECRET 2020-0018 [Decret atraccions i/o parades]",
-   "url": "https://ponts.eadministracio.cat/preview-document/8202fe0e-4698-4ea4-9457-ebddc70d9321",
+   "titol": "Proposta d&#039;acord nomenament membres DEP",
+   "url": "https://ponts.eadministracio.cat/preview-document/389e027d-689f-41ca-afb9-a5a4c8defb42",
    "data": null,
-   "dins_de": "https://ponts.eadministracio.cat/transparency/9c40ee37-1c76-4edf-8ea7-64c851779373/",
+   "dins_de": "https://ponts.eadministracio.cat/transparency/89255c40-3f00-4375-ad40-27b187c95d8e/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 95,
-   "pagines": 1,
+   "paraules": 783,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "1369778314961ba4298ae02014fb0a407c458c35b72b00377b2b347d1c38738d",
+   "sha256": "b9e2ba372b84d4bfafb8ab066d847cb59e6246cb6e55019c082f6cd7932ca04f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a46f5b.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e1d788.md"
   }
  ],
  "pendents": 17

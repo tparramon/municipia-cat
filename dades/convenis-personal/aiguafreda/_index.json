@@ -14,38 +14,39 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/aiguafreda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 1,
-  "amb_text": 1,
+  "amb_text": 0,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 6,
+  "errors": 1,
+  "pagines": 0,
   "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
   {
-   "id": "CV-2011-e81c11",
+   "id": "CV-2011-271ae7",
    "titol": "Ajuntament d'Aiguafreda, empleats públics",
    "data": "2011-09-22",
-   "url": "https://cido.diba.cat/convenis_collectius/16924",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/062011002845.pdf&559b26d14090d4058afbe6954ecf1af07d9f21e2fedc38ae8b16b5aefda144c1",
-   "fitxer": "documents/CV-2011-e81c11.md",
-   "pagines": 31,
-   "paraules": 3515,
-   "sha256": "2f88394ddd2f38f3",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (31 pàgines). S'ha transcrit el que fa referència a Aiguafreda (pàg. 1, 18–22); la resta del número són altres anuncis.",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/062011002845.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/062011002845.pdf (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/062011002845.pdf: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
-   "finestra": "1, 18–22",
-   "pagines_text": 6,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
