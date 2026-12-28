@@ -2337,3 +2337,45 @@ El que s'ha fet:
 
 Els tests de SEO no canvien de contracte: les rutes segueixen tenint títol i
 descripció, i el JSON-LD del municipi continua sent el mateix.
+
+## 89. El ritme vertical s'ajusta a 27" i una sola Archivo per a tot
+
+La revisió de la web en una pantalla de 27" va deixar clar que el problema no
+era la paleta sinó l'escala: l'espaiat i la tipografia havien pujat massa a la
+decisió 88 i la pàgina «respirava» amb un buit entre blocs de 72-128 px, amb
+títols de fins a 80 px que empenyien el contingut útil fora de la primera
+pantalla. El tipus de lletra també es llegia com una barreja de veus: pes 800
+en xifres, sobretítols i el wordmark, pes 700 als títols, i mides fixes de
+0,62–0,7 rem en taules i marques, algunes per sota de 12 px.
+
+S'han mirat webs de consulta i dades amb molta permanència (GOV.UK, Our World
+in Data, Idescat, Open Data Barcelona, data.europa.eu, data.gov.uk) i totes
+comparteixen el mateix patró: una sola família tipogràfica (GDS Transport,
+Lato, Open Sans, Inter) amb dos o tres pesos com a molt, cos de 16 px,
+jerarquia per mida i pes, i una escala d'espaiat de 16-40 px entre blocs.
+
+Això es tradueix aquí en:
+
+- **Una sola veu tipogràfica**: Archivo per a tot (la regla d'identitat no
+  canvia). Els títols van en 700 i el wordmark en 800, com manava l'identitat;
+  les xifres grans passen de 800 a 700 i els textos fixes de menys de 12 px
+  passen tots als tokens (`--t-2xs` o `--t-xs`). El mono queda només per a
+  identificadors i rutes, amb una mida relativa coherent (`0.9em`).
+- **Escala d'espaiat comprimida**: `--e-5` 1,25 rem, `--e-6` 1,75 rem,
+  `--e-7` 2,5 rem, `--e-8` 3,5 rem i `--e-9` 4,5 rem. El que abans era un
+  buit de 104 px entre seccions ara són 40 px; el ritme es manté perquè les
+  separacions internes (targetes, llistes, taules) també es redueixen.
+- **Escala tipogràfica continguda**: cos 16 px, `--t-l` 18 px, `--t-xl`
+  fins a 24 px, `--t-2xl` fins a 34 px i `--t-hero` fins a 52 px. El títol de
+  portada, els capçals de pàgina i els de secció comparteixen la mateixa
+  relació (~1,4×).
+- **Densitat de dades**: les targetes de xifres i els blocs passen a
+  `padding` de 16-20 px, les pestanyes i botons a 38-40 px d'alçada, i les
+  taules a 8 px de padding vertical. A 2560 px la graella de xifres ja no
+  deixa mitja fila buida i a 390 px les xifres van de dues en dues.
+- **Amplada**: `--ample` passa de 96 rem a 100 rem (1600 px) per aprofitar la
+  pantalla de 27" sense estirar les línies, que es queden dins `--mesura`
+  (68-72 ch) i `--mesura-text` (64-68 ch).
+
+Els canvis són només a `web/src/` (tokens i espaiat de les vistes); no toquen
+dades, rutes ni copy.

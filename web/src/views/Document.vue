@@ -624,7 +624,7 @@ const metode = computed(() => {
 <style scoped>
 .tornar {
   margin: 2.5rem 0 0;
-  font-size: 0.85rem;
+  font-size: var(--t-s);
 }
 
 .disposicio {
@@ -639,12 +639,12 @@ const metode = computed(() => {
 }
 
 .cap {
-  padding: var(--e-6) 0 var(--e-6);
+  padding: var(--e-5) 0 var(--e-5);
   border-bottom: 2px solid var(--ink);
 }
 
 .titol {
-  font-size: clamp(1.9rem, 3vw, 2.75rem);
+  font-size: clamp(1.625rem, 2.2vw, 2.125rem);
   line-height: 1.1;
   max-width: 42ch;
 }
@@ -727,7 +727,7 @@ const metode = computed(() => {
 .index-doc ol {
   margin: 0.75rem 0 0;
   padding-left: 1.1rem;
-  font-size: 0.85rem;
+  font-size: var(--t-s);
 }
 
 .index-doc li {
@@ -757,14 +757,14 @@ const metode = computed(() => {
 
 .text {
   max-width: var(--mesura-text);
-  padding: var(--e-6) 0 7rem;
-  line-height: 1.7;
+  padding: var(--e-5) 0 4.5rem;
+  line-height: 1.65;
 }
 
 .text :deep(h1),
 .text :deep(h2),
 .text :deep(h3) {
-  font-size: 1.2rem;
+  font-size: var(--t-l);
   margin: 2.25rem 0 0.85rem;
   scroll-margin-top: 1rem;
 }
@@ -790,7 +790,7 @@ const metode = computed(() => {
 .text :deep(table) {
   border-collapse: collapse;
   margin: 1.4rem 0;
-  font-size: 0.82rem;
+  font-size: var(--t-xs);
   font-variant-numeric: tabular-nums;
   display: block;
   width: max-content;
@@ -827,7 +827,7 @@ const metode = computed(() => {
 .text :deep(.marca-pagina) {
   display: inline-block;
   font-family: var(--mono);
-  font-size: 0.68rem;
+  font-size: var(--t-2xs);
   color: var(--ink-faint);
   border-left: 2px solid var(--groc);
   padding-left: 0.5rem;
@@ -842,7 +842,7 @@ const metode = computed(() => {
 }
 
 .procedencia h2 {
-  font-size: 0.95rem;
+  font-size: var(--t-m);
   margin: 0 0 0.75rem;
 }
 
@@ -928,13 +928,13 @@ const metode = computed(() => {
   justify-content: space-between;
   padding: 0.4rem 0.6rem;
   border-bottom: var(--vora);
-  font-size: 0.7rem;
+  font-size: var(--t-2xs);
   color: var(--ink-faint);
 }
 
 .tanca {
   font: inherit;
-  font-size: 0.72rem;
+  font-size: var(--t-2xs);
   background: none;
   border: 0;
   cursor: pointer;
@@ -972,7 +972,7 @@ const metode = computed(() => {
 
 .paginacio {
   margin: 0;
-  font-size: 0.78rem;
+  font-size: var(--t-xs);
   color: var(--paper);
   display: flex;
   align-items: center;
@@ -1008,7 +1008,7 @@ const metode = computed(() => {
 
 .boto-pdf {
   font: inherit;
-  font-size: 0.8rem;
+  font-size: var(--t-xs);
   font-weight: 600;
   cursor: pointer;
   background: var(--groc);
@@ -1043,7 +1043,7 @@ const metode = computed(() => {
   box-shadow: 0 2px 6px color-mix(in srgb, var(--ink) 16%, transparent);
   color: var(--ink);
   font-family: var(--mono);
-  font-size: 0.7rem;
+  font-size: var(--t-2xs);
   letter-spacing: 0.02em;
   /* El text de sota ha de continuar rebent el gest de selecció i el scroll. */
   pointer-events: none;
@@ -1057,7 +1057,7 @@ const metode = computed(() => {
 .boto-enllac {
   pointer-events: auto;
   font: inherit;
-  font-size: 0.66rem;
+  font-size: var(--t-2xs);
   line-height: 1.2;
   padding: 0.22rem 0.4rem;
   background: var(--groc);
