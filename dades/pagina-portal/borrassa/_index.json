@@ -18,17 +18,17 @@
   "pagines": 135,
   "pagines_text": 31,
   "documents": 286,
-  "documents_text": 228,
+  "documents_text": 234,
   "sense_text": 104,
-  "errors": 58,
-  "paraules": 328465,
+  "errors": 52,
+  "paraules": 337896,
   "actualitzat": "2026-12-24",
   "seccions_amb_data": 25,
   "seccions_antigues": 1,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": "2026-12-24",
-  "pagines_pdf": 660
+  "pagines_pdf": 681
  },
  "documents": [
   {
@@ -2192,60 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--28279f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17026",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1702680001/2026/20500d8f-fb9a-4190-9547-5be085f6becf/ACTA_PLE%20ACTA%2002.06.2026.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/1702680001/2026/20500d8f-fb9a-4190-9547-5be085f6becf/ACTA_PLE%20ACTA%2002.06.2026.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 887,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "9b8e804678fd3cceebe3a247ee0c276b14a7761c9bcf7a82e4fc57d8c5b003ee",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--28279f.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3d94f5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17026",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1702680001/2026/d3bc4d3c-3178-43a8-8150-b3568edec3dd/ACTA_PLE%20ORDINARI%2010.02.2026.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/1702680001/2026/d3bc4d3c-3178-43a8-8150-b3568edec3dd/ACTA_PLE%20ORDINARI%2010.02.2026.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1982,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "c75b7333ad12391b32ef9ac7530a80a31acfeac941719f44f11da88dee2539db",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3d94f5.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1ed5d7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17026",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1702680001/2026/b4b153ef-a105-4a4f-9d72-bd830afa6ccf/ACTA_PLE%20ORDINARI%2014.04.2026.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/1702680001/2026/b4b153ef-a105-4a4f-9d72-bd830afa6ccf/ACTA_PLE%20ORDINARI%2014.04.2026.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 937,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "f8d729d18b9e50db26da195cae6a5d803e54bec5b6f1f949d1286e845be76aaa",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1ed5d7.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--eb5526",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2262,6 +2208,44 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--eb5526.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--352a4f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 25)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf",
+   "data": "2025-02-06",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18926263",
+   "paraules": 7104,
+   "pagines": 29,
+   "extraccio": "text-natiu",
+   "sha256": "e081bf2cf0de396a23f6a07c19aeed1738fca975bc3de78119df41f76811ae01",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--352a4f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3aeb55",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 102)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf",
+   "data": "2026-05-29",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/21078936",
+   "paraules": 1870,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "fc0db23e93e878ea1c482ced17909bb7a82c60b0530dbdbefe6e51e8be70ff18",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3aeb55.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7cc279",
@@ -2302,23 +2286,58 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f6c5f3.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3aeb55",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3d94f5",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 102)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf",
-   "data": "2026-05-29",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/21078936",
-   "paraules": 1870,
-   "pagines": 4,
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1702680001/2026/d3bc4d3c-3178-43a8-8150-b3568edec3dd/ACTA_PLE%20ORDINARI%2010.02.2026.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/1702680001/2026/d3bc4d3c-3178-43a8-8150-b3568edec3dd/ACTA_PLE%20ORDINARI%2010.02.2026.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1982,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "fc0db23e93e878ea1c482ced17909bb7a82c60b0530dbdbefe6e51e8be70ff18",
+   "sha256": "c75b7333ad12391b32ef9ac7530a80a31acfeac941719f44f11da88dee2539db",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3aeb55.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3d94f5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--28279f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17026",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1702680001/2026/20500d8f-fb9a-4190-9547-5be085f6becf/ACTA_PLE%20ACTA%2002.06.2026.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/1702680001/2026/20500d8f-fb9a-4190-9547-5be085f6becf/ACTA_PLE%20ACTA%2002.06.2026.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 887,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9b8e804678fd3cceebe3a247ee0c276b14a7761c9bcf7a82e4fc57d8c5b003ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--28279f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1ed5d7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17026",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1702680001/2026/b4b153ef-a105-4a4f-9d72-bd830afa6ccf/ACTA_PLE%20ORDINARI%2014.04.2026.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/1702680001/2026/b4b153ef-a105-4a4f-9d72-bd830afa6ccf/ACTA_PLE%20ORDINARI%2014.04.2026.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 937,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f8d729d18b9e50db26da195cae6a5d803e54bec5b6f1f949d1286e845be76aaa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1ed5d7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--146d78",
@@ -2340,25 +2359,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--146d78.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--352a4f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 25)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf",
-   "data": "2025-02-06",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/18926263",
-   "paraules": 7104,
-   "pagines": 29,
-   "extraccio": "text-natiu",
-   "sha256": "e081bf2cf0de396a23f6a07c19aeed1738fca975bc3de78119df41f76811ae01",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--352a4f.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c1dfed",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -2376,63 +2376,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c1dfed.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--54a070",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 102)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/102/202510204754.pdf",
-   "data": "2025-05-29",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/102/202510204754.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/18926263",
-   "paraules": 1696,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "0240304857dcf03970b6f38bc74e0002b3c9150823016de293da604f1627fd6a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--54a070.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7c274e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 164)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf",
-   "data": "2025-08-28",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/18926263",
-   "paraules": 2517,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "2ec3282bafabd616ce6ecb9d74aa591b5098019b506ba4fb97998b31e695dc8e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7c274e.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5ba0eb",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 21)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210596.pdf",
-   "data": "2024-01-30",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210596.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/16804791",
-   "paraules": 7122,
-   "pagines": 21,
-   "extraccio": "text-natiu",
-   "sha256": "480ff10640fb89320c8f075d0c7756a71cb409af26838fa961615d4962a0bb48",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5ba0eb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--979dc1",
@@ -2549,25 +2492,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3d811f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e57452",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 23)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230686.pdf",
-   "data": "2022-02-03",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230686.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/12856774",
-   "paraules": 7004,
-   "pagines": 23,
-   "extraccio": "text-natiu",
-   "sha256": "5d655ca64ce32f32274ea468baa225fdc3a2b0edfe6637d4c9bf9f0373c91ba4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e57452.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0c0ae6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -2585,6 +2509,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0c0ae6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--54a070",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 102)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/102/202510204754.pdf",
+   "data": "2025-05-29",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/102/202510204754.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18926263",
+   "paraules": 1696,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0240304857dcf03970b6f38bc74e0002b3c9150823016de293da604f1627fd6a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--54a070.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7e6c08",
@@ -2914,6 +2857,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2d1cc3.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--770965",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2018 — Modificació — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 31)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf",
+   "data": "2018-02-13",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/7541036",
+   "paraules": 5819,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "b1bbd68c700d775a4a0d7e408d9a4cc7dad2b8e9e81e4b4d557fbef15e2bca58",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--770965.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3cba06",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -2950,25 +2912,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6cc5c7.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--770965",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2018 — Modificació — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 31)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf",
-   "data": "2018-02-13",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/7541036",
-   "paraules": 5819,
-   "pagines": 12,
-   "extraccio": "text-natiu",
-   "sha256": "b1bbd68c700d775a4a0d7e408d9a4cc7dad2b8e9e81e4b4d557fbef15e2bca58",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--770965.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ea58bb",
@@ -3028,25 +2971,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c6c590.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--69a0b2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 167)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/167/201716707412.pdf",
-   "data": "2017-08-31",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/167/201716707412.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/6812013",
-   "paraules": 2277,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "ac52c497fe70920b64d69987c68a38032acb61cf568b74410624bbc8ce88bbfc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--69a0b2.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ebc608",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -3064,6 +2988,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ebc608.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--69a0b2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 167)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/167/201716707412.pdf",
+   "data": "2017-08-31",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/167/201716707412.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/6812013",
+   "paraules": 2277,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ac52c497fe70920b64d69987c68a38032acb61cf568b74410624bbc8ce88bbfc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--69a0b2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--72320b",
@@ -3199,276 +3142,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--00dfae.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4330e6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 34)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070216/BOPG_20070216_010_011.pdf&a5fe0cf1f429dc2caef106e6528d721418ca945565b93e6df94b70b0f9563260",
-   "data": "2007-02-16",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/249222",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070216/BOPG_20070216_010_011.pdf&a5fe0cf1f429dc2caef106e6528d721418ca945565b93e6df94b70b0f9563260 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070216/BOPG_20070216_010_011.pdf&a5fe0cf1f429dc2caef106e6528d721418ca945565b93e6df94b70b0f9563260: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b4a369",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 37)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070221/BOPG_20070221_018_018.pdf&4339a00a4f12845438afe4c4484a56306a180e2cc5be9288df4903c730ea58fd",
-   "data": "2007-02-21",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/249222",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070221/BOPG_20070221_018_018.pdf&4339a00a4f12845438afe4c4484a56306a180e2cc5be9288df4903c730ea58fd (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070221/BOPG_20070221_018_018.pdf&4339a00a4f12845438afe4c4484a56306a180e2cc5be9288df4903c730ea58fd: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--659b8c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 68)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070405/BOPG_20070405_006_006.pdf&98aaff34085aff9213ffdadfa1d47240f0431231a34a8a0d58c59e5e6abe453b",
-   "data": "2007-04-05",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/249222",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070405/BOPG_20070405_006_006.pdf&98aaff34085aff9213ffdadfa1d47240f0431231a34a8a0d58c59e5e6abe453b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070405/BOPG_20070405_006_006.pdf&98aaff34085aff9213ffdadfa1d47240f0431231a34a8a0d58c59e5e6abe453b: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--bed6a1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 97)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070516/BOPG_20070516_011_012.pdf&8c16002ec5dd540a81fa39e8a1d9be622062e08d3802042d81c8bd8f0f5abd0c",
-   "data": "2007-05-16",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/249222",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070516/BOPG_20070516_011_012.pdf&8c16002ec5dd540a81fa39e8a1d9be622062e08d3802042d81c8bd8f0f5abd0c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070516/BOPG_20070516_011_012.pdf&8c16002ec5dd540a81fa39e8a1d9be622062e08d3802042d81c8bd8f0f5abd0c: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--78052b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 156)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/08/20070808/BOPG_20070808_007_008.pdf&a3a4fb5ddb1c9954af688a708fca51b35af60054656bb19022bce0ff122c7bc7",
-   "data": "2007-08-08",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/249222",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/08/20070808/BOPG_20070808_007_008.pdf&a3a4fb5ddb1c9954af688a708fca51b35af60054656bb19022bce0ff122c7bc7 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/08/20070808/BOPG_20070808_007_008.pdf&a3a4fb5ddb1c9954af688a708fca51b35af60054656bb19022bce0ff122c7bc7: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--456c4e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 53)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060316/BOPG_20060316_007_008.pdf&4e2a3719afd8712161342c547b9aaa6826e11f7ff4c735b327ad7ad248d31765",
-   "data": "2006-03-16",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/202461",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060316/BOPG_20060316_007_008.pdf&4e2a3719afd8712161342c547b9aaa6826e11f7ff4c735b327ad7ad248d31765 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060316/BOPG_20060316_007_008.pdf&4e2a3719afd8712161342c547b9aaa6826e11f7ff4c735b327ad7ad248d31765: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9bbb26",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 96)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060519/BOPG_20060519_028_029.pdf&4e8c51b331e039734e7c4305bf1a5a074c95f8a88ac4db3518f9b9a2e7a89986",
-   "data": "2006-05-19",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/202461",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060519/BOPG_20060519_028_029.pdf&4e8c51b331e039734e7c4305bf1a5a074c95f8a88ac4db3518f9b9a2e7a89986 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060519/BOPG_20060519_028_029.pdf&4e8c51b331e039734e7c4305bf1a5a074c95f8a88ac4db3518f9b9a2e7a89986: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a857d5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 99)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060524/BOPG_20060524_050_050.pdf&cd5e2d045c3fcb81327c856224dc63396c6f88e45d56aa53fa9b00e466ddfd45",
-   "data": "2006-05-24",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/202461",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060524/BOPG_20060524_050_050.pdf&cd5e2d045c3fcb81327c856224dc63396c6f88e45d56aa53fa9b00e466ddfd45 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060524/BOPG_20060524_050_050.pdf&cd5e2d045c3fcb81327c856224dc63396c6f88e45d56aa53fa9b00e466ddfd45: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d06ca1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 150)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/08/20060807/BOPG_20060807_020_021.pdf&8a5d6fba466e3994e59b660bff3a21970b53579f134a2342552ddf2043ad2d17",
-   "data": "2006-08-07",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/202461",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/08/20060807/BOPG_20060807_020_021.pdf&8a5d6fba466e3994e59b660bff3a21970b53579f134a2342552ddf2043ad2d17 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/08/20060807/BOPG_20060807_020_021.pdf&8a5d6fba466e3994e59b660bff3a21970b53579f134a2342552ddf2043ad2d17: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5c3b7e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 60)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_010_013.pdf&7829b9e83452c85ae931b723732509d7d23866c28fb736175821a5c891074b69",
-   "data": "2005-03-30",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/154021",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_010_013.pdf&7829b9e83452c85ae931b723732509d7d23866c28fb736175821a5c891074b69 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_010_013.pdf&7829b9e83452c85ae931b723732509d7d23866c28fb736175821a5c891074b69: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4271f3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 94)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050518/BOPG_20050518_008_009.pdf&60a89d9499b774f2f9b868afe26a131f0e617dfb611c9cb9332fa5509d5b3ea8",
-   "data": "2005-05-18",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/154021",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050518/BOPG_20050518_008_009.pdf&60a89d9499b774f2f9b868afe26a131f0e617dfb611c9cb9332fa5509d5b3ea8 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050518/BOPG_20050518_008_009.pdf&60a89d9499b774f2f9b868afe26a131f0e617dfb611c9cb9332fa5509d5b3ea8: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--63655d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 100)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050526/BOPG_20050526_013_013.pdf&2f127308ac078d72adbee731ec4e97b9f378cb06a608fda921dac74886f77dc4",
-   "data": "2005-05-26",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/154021",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050526/BOPG_20050526_013_013.pdf&2f127308ac078d72adbee731ec4e97b9f378cb06a608fda921dac74886f77dc4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050526/BOPG_20050526_013_013.pdf&2f127308ac078d72adbee731ec4e97b9f378cb06a608fda921dac74886f77dc4: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--36254a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 67)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/04/20040406/BOPG_20040406_011_013.pdf&082d25a8798f168c333b7b3edb0f3d6b08797df8021d7c7bfe258e04657880b6",
-   "data": "2004-04-06",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/109193",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/04/20040406/BOPG_20040406_011_013.pdf&082d25a8798f168c333b7b3edb0f3d6b08797df8021d7c7bfe258e04657880b6 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/04/20040406/BOPG_20040406_011_013.pdf&082d25a8798f168c333b7b3edb0f3d6b08797df8021d7c7bfe258e04657880b6: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--594076",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 99)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_066_066.pdf&9b813423cfba082e8482606198c26c7fc131d546de58901509541cba30c9a8cd",
-   "data": "2004-05-24",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/109193",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_066_066.pdf&9b813423cfba082e8482606198c26c7fc131d546de58901509541cba30c9a8cd (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_066_066.pdf&9b813423cfba082e8482606198c26c7fc131d546de58901509541cba30c9a8cd: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--21cc19",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 99)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_065_066.pdf&0d4c417b2c2c2b39def389b4b5c4bfb435ec8f02650d71882a4c093e7fc743de",
-   "data": "2004-05-24",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/109193",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_065_066.pdf&0d4c417b2c2c2b39def389b4b5c4bfb435ec8f02650d71882a4c093e7fc743de (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_065_066.pdf&0d4c417b2c2c2b39def389b4b5c4bfb435ec8f02650d71882a4c093e7fc743de: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--76dce9",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 194)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_020_020.pdf&7a049bec41eb7697012c2b9b2931a541be7e7e0cd21e5c8c131a26341bd5e9c9",
-   "data": "2004-10-06",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/109193",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_020_020.pdf&7a049bec41eb7697012c2b9b2931a541be7e7e0cd21e5c8c131a26341bd5e9c9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_020_020.pdf&7a049bec41eb7697012c2b9b2931a541be7e7e0cd21e5c8c131a26341bd5e9c9: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--884a19",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 194)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_019_019.pdf&3e2199dea4e0d1798804da097e82c47e1cfe5a398d842461c8551a7189c268cb",
-   "data": "2004-10-06",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/109193",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_019_019.pdf&3e2199dea4e0d1798804da097e82c47e1cfe5a398d842461c8551a7189c268cb (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_019_019.pdf&3e2199dea4e0d1798804da097e82c47e1cfe5a398d842461c8551a7189c268cb: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6a322d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17026",
-   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 78)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030424/BOPG_20030424_056_058.pdf&1c087c67c05a75f5fba34cdab4d30999a24d336f2c3bdb37defc89f922bd0e80",
-   "data": "2003-04-24",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/69381",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030424/BOPG_20030424_056_058.pdf&1c087c67c05a75f5fba34cdab4d30999a24d336f2c3bdb37defc89f922bd0e80 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030424/BOPG_20030424_056_058.pdf&1c087c67c05a75f5fba34cdab4d30999a24d336f2c3bdb37defc89f922bd0e80: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9dfc18",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -3486,6 +3159,288 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9dfc18.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e57452",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 23)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230686.pdf",
+   "data": "2022-02-03",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230686.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/12856774",
+   "paraules": 7004,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "5d655ca64ce32f32274ea468baa225fdc3a2b0edfe6637d4c9bf9f0373c91ba4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e57452.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7c274e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 164)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf",
+   "data": "2025-08-28",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18926263",
+   "paraules": 2517,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "2ec3282bafabd616ce6ecb9d74aa591b5098019b506ba4fb97998b31e695dc8e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7c274e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5ba0eb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 21)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210596.pdf",
+   "data": "2024-01-30",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210596.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/16804791",
+   "paraules": 7122,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "480ff10640fb89320c8f075d0c7756a71cb409af26838fa961615d4962a0bb48",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5ba0eb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b4a369",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 37)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070221/BOPG_20070221_018_018.pdf&4339a00a4f12845438afe4c4484a56306a180e2cc5be9288df4903c730ea58fd",
+   "data": "2007-02-21",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/249222",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070221/BOPG_20070221_018_018.pdf&4339a00a4f12845438afe4c4484a56306a180e2cc5be9288df4903c730ea58fd (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070221/BOPG_20070221_018_018.pdf&4339a00a4f12845438afe4c4484a56306a180e2cc5be9288df4903c730ea58fd: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--78052b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 156)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/08/20070808/BOPG_20070808_007_008.pdf&a3a4fb5ddb1c9954af688a708fca51b35af60054656bb19022bce0ff122c7bc7",
+   "data": "2007-08-08",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/249222",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/08/20070808/BOPG_20070808_007_008.pdf&a3a4fb5ddb1c9954af688a708fca51b35af60054656bb19022bce0ff122c7bc7 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/08/20070808/BOPG_20070808_007_008.pdf&a3a4fb5ddb1c9954af688a708fca51b35af60054656bb19022bce0ff122c7bc7: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--456c4e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 53)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060316/BOPG_20060316_007_008.pdf&4e2a3719afd8712161342c547b9aaa6826e11f7ff4c735b327ad7ad248d31765",
+   "data": "2006-03-16",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/202461",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060316/BOPG_20060316_007_008.pdf&4e2a3719afd8712161342c547b9aaa6826e11f7ff4c735b327ad7ad248d31765 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060316/BOPG_20060316_007_008.pdf&4e2a3719afd8712161342c547b9aaa6826e11f7ff4c735b327ad7ad248d31765: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4330e6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 34)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070216/BOPG_20070216_010_011.pdf&a5fe0cf1f429dc2caef106e6528d721418ca945565b93e6df94b70b0f9563260",
+   "data": "2007-02-16",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/249222",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070216/BOPG_20070216_010_011.pdf&a5fe0cf1f429dc2caef106e6528d721418ca945565b93e6df94b70b0f9563260 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070216/BOPG_20070216_010_011.pdf&a5fe0cf1f429dc2caef106e6528d721418ca945565b93e6df94b70b0f9563260: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--bed6a1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 97)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070516/BOPG_20070516_011_012.pdf&8c16002ec5dd540a81fa39e8a1d9be622062e08d3802042d81c8bd8f0f5abd0c",
+   "data": "2007-05-16",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/249222",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070516/BOPG_20070516_011_012.pdf&8c16002ec5dd540a81fa39e8a1d9be622062e08d3802042d81c8bd8f0f5abd0c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070516/BOPG_20070516_011_012.pdf&8c16002ec5dd540a81fa39e8a1d9be622062e08d3802042d81c8bd8f0f5abd0c: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a857d5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 99)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060524/BOPG_20060524_050_050.pdf&cd5e2d045c3fcb81327c856224dc63396c6f88e45d56aa53fa9b00e466ddfd45",
+   "data": "2006-05-24",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/202461",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060524/BOPG_20060524_050_050.pdf&cd5e2d045c3fcb81327c856224dc63396c6f88e45d56aa53fa9b00e466ddfd45 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060524/BOPG_20060524_050_050.pdf&cd5e2d045c3fcb81327c856224dc63396c6f88e45d56aa53fa9b00e466ddfd45: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--659b8c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 68)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070405/BOPG_20070405_006_006.pdf&98aaff34085aff9213ffdadfa1d47240f0431231a34a8a0d58c59e5e6abe453b",
+   "data": "2007-04-05",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/249222",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070405/BOPG_20070405_006_006.pdf&98aaff34085aff9213ffdadfa1d47240f0431231a34a8a0d58c59e5e6abe453b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070405/BOPG_20070405_006_006.pdf&98aaff34085aff9213ffdadfa1d47240f0431231a34a8a0d58c59e5e6abe453b: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5c3b7e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 60)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_010_013.pdf&7829b9e83452c85ae931b723732509d7d23866c28fb736175821a5c891074b69",
+   "data": "2005-03-30",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/154021",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_010_013.pdf&7829b9e83452c85ae931b723732509d7d23866c28fb736175821a5c891074b69 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_010_013.pdf&7829b9e83452c85ae931b723732509d7d23866c28fb736175821a5c891074b69: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d06ca1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 150)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/08/20060807/BOPG_20060807_020_021.pdf&8a5d6fba466e3994e59b660bff3a21970b53579f134a2342552ddf2043ad2d17",
+   "data": "2006-08-07",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/202461",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/08/20060807/BOPG_20060807_020_021.pdf&8a5d6fba466e3994e59b660bff3a21970b53579f134a2342552ddf2043ad2d17 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/08/20060807/BOPG_20060807_020_021.pdf&8a5d6fba466e3994e59b660bff3a21970b53579f134a2342552ddf2043ad2d17: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4271f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 94)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050518/BOPG_20050518_008_009.pdf&60a89d9499b774f2f9b868afe26a131f0e617dfb611c9cb9332fa5509d5b3ea8",
+   "data": "2005-05-18",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/154021",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050518/BOPG_20050518_008_009.pdf&60a89d9499b774f2f9b868afe26a131f0e617dfb611c9cb9332fa5509d5b3ea8 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050518/BOPG_20050518_008_009.pdf&60a89d9499b774f2f9b868afe26a131f0e617dfb611c9cb9332fa5509d5b3ea8: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--63655d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 100)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050526/BOPG_20050526_013_013.pdf&2f127308ac078d72adbee731ec4e97b9f378cb06a608fda921dac74886f77dc4",
+   "data": "2005-05-26",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/154021",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050526/BOPG_20050526_013_013.pdf&2f127308ac078d72adbee731ec4e97b9f378cb06a608fda921dac74886f77dc4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050526/BOPG_20050526_013_013.pdf&2f127308ac078d72adbee731ec4e97b9f378cb06a608fda921dac74886f77dc4: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--21cc19",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 99)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_065_066.pdf&0d4c417b2c2c2b39def389b4b5c4bfb435ec8f02650d71882a4c093e7fc743de",
+   "data": "2004-05-24",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/109193",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_065_066.pdf&0d4c417b2c2c2b39def389b4b5c4bfb435ec8f02650d71882a4c093e7fc743de (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_065_066.pdf&0d4c417b2c2c2b39def389b4b5c4bfb435ec8f02650d71882a4c093e7fc743de: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--594076",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 99)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_066_066.pdf&9b813423cfba082e8482606198c26c7fc131d546de58901509541cba30c9a8cd",
+   "data": "2004-05-24",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/109193",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_066_066.pdf&9b813423cfba082e8482606198c26c7fc131d546de58901509541cba30c9a8cd (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_066_066.pdf&9b813423cfba082e8482606198c26c7fc131d546de58901509541cba30c9a8cd: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--36254a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 67)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/04/20040406/BOPG_20040406_011_013.pdf&082d25a8798f168c333b7b3edb0f3d6b08797df8021d7c7bfe258e04657880b6",
+   "data": "2004-04-06",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/109193",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/04/20040406/BOPG_20040406_011_013.pdf&082d25a8798f168c333b7b3edb0f3d6b08797df8021d7c7bfe258e04657880b6 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/04/20040406/BOPG_20040406_011_013.pdf&082d25a8798f168c333b7b3edb0f3d6b08797df8021d7c7bfe258e04657880b6: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--76dce9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17026",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 194)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_020_020.pdf&7a049bec41eb7697012c2b9b2931a541be7e7e0cd21e5c8c131a26341bd5e9c9",
+   "data": "2004-10-06",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/109193",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_020_020.pdf&7a049bec41eb7697012c2b9b2931a541be7e7e0cd21e5c8c131a26341bd5e9c9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_020_020.pdf&7a049bec41eb7697012c2b9b2931a541be7e7e0cd21e5c8c131a26341bd5e9c9: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3e9cf8",
@@ -3853,42 +3808,34 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--08d4e0.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--51ec40",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6a322d",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "17026",
-   "titol": "Ordenança reguladora de la utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals — Aprovació definitiva (BOPG 14)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140243.pdf",
-   "data": "2024-01-19",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140243.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/16428670",
-   "paraules": 2598,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "eb23312137509a56ac0d3351b2cb96a6b48a92bcaa6e3a27a1e48462c0166f10",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--51ec40.md"
+   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 78)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030424/BOPG_20030424_056_058.pdf&1c087c67c05a75f5fba34cdab4d30999a24d336f2c3bdb37defc89f922bd0e80",
+   "data": "2003-04-24",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/69381",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030424/BOPG_20030424_056_058.pdf&1c087c67c05a75f5fba34cdab4d30999a24d336f2c3bdb37defc89f922bd0e80 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030424/BOPG_20030424_056_058.pdf&1c087c67c05a75f5fba34cdab4d30999a24d336f2c3bdb37defc89f922bd0e80: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c909c7",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--884a19",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "17026",
-   "titol": "Reglament per a la concessió d'honors i distincions — Aprovació inicial (DOGC 8801)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=943272&type=01&language=ca_ES",
-   "data": "2022-11-25",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=943272&type=01&language=ca_ES",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/14323756",
-   "paraules": 368,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "9ebc49feb9d5f5df80e35958a302d44ce4d1171f94e88a3cb5a62f7cfaa360f6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c909c7.md"
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 194)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_019_019.pdf&3e2199dea4e0d1798804da097e82c47e1cfe5a398d842461c8551a7189c268cb",
+   "data": "2004-10-06",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/109193",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_019_019.pdf&3e2199dea4e0d1798804da097e82c47e1cfe5a398d842461c8551a7189c268cb (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_019_019.pdf&3e2199dea4e0d1798804da097e82c47e1cfe5a398d842461c8551a7189c268cb: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--399089",
@@ -3948,23 +3895,42 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4c5254.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9d3d59",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c909c7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17026",
-   "titol": "Reglament del cementiri municipal — Aprovació inicial (DOGC 8047)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=866058&type=01&language=ca_ES",
-   "data": "2020-01-22",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=866058&type=01&language=ca_ES",
+   "titol": "Reglament per a la concessió d'honors i distincions — Aprovació inicial (DOGC 8801)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=943272&type=01&language=ca_ES",
+   "data": "2022-11-25",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=943272&type=01&language=ca_ES",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/9677369",
-   "paraules": 232,
+   "fitxa": "https://cido.diba.cat/normativa_local/14323756",
+   "paraules": 368,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "1effb9137396e7ee8abead5ebf2ff6f4dbdbfc12a0c72330f46db31d0cd3b60f",
+   "sha256": "9ebc49feb9d5f5df80e35958a302d44ce4d1171f94e88a3cb5a62f7cfaa360f6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9d3d59.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c909c7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--51ec40",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17026",
+   "titol": "Ordenança reguladora de la utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals — Aprovació definitiva (BOPG 14)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140243.pdf",
+   "data": "2024-01-19",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140243.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/16428670",
+   "paraules": 2598,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "eb23312137509a56ac0d3351b2cb96a6b48a92bcaa6e3a27a1e48462c0166f10",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--51ec40.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b29768",
@@ -3984,6 +3950,44 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b29768.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9d3d59",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17026",
+   "titol": "Reglament del cementiri municipal — Aprovació inicial (DOGC 8047)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=866058&type=01&language=ca_ES",
+   "data": "2020-01-22",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=866058&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/9677369",
+   "paraules": 232,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1effb9137396e7ee8abead5ebf2ff6f4dbdbfc12a0c72330f46db31d0cd3b60f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9d3d59.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e884a7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17026",
+   "titol": "Ordenança general reguladora del règim jurídic de subvencions — Aprovació inicial (BOPG 60)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/60/20196002156.pdf",
+   "data": "2019-03-26",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/60/20196002156.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/8940800",
+   "paraules": 150,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7fe3d4ae85dbe675ef2024ed17a32b200d3bfa6fe009fab05723abfc5653b81d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e884a7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3eb137",
@@ -4024,44 +4028,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--205077.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e884a7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17026",
-   "titol": "Ordenança general reguladora del règim jurídic de subvencions — Aprovació inicial (BOPG 60)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/60/20196002156.pdf",
-   "data": "2019-03-26",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/60/20196002156.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/8940800",
-   "paraules": 150,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "7fe3d4ae85dbe675ef2024ed17a32b200d3bfa6fe009fab05723abfc5653b81d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e884a7.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--45d563",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17026",
-   "titol": "Ordenança general reguladora del règim jurídic de subvencions — Aprovació definitiva (BOPG 0)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/111/201911104568.pdf",
-   "data": "2019-06-10",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/111/201911104568.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/8940800",
-   "paraules": 6936,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "1ee3af05f44d3a66a924bad68244c77fce58508d80922757217acf9205eb6f72",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--45d563.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8c140d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -4074,7 +4040,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/257968",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/06/20070606/DOGC_20070606_219_220.pdf&190b4e86402696a45a7f7673b3e89ff43fe30180aff36afeda84c7f6cb1e211f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/06/20070606/DOGC_20070606_219_220.pdf&190b4e86402696a45a7f7673b3e89ff43fe30180aff36afeda84c7f6cb1e211f: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/06/20070606/DOGC_20070606_219_220.pdf&190b4e86402696a45a7f7673b3e89ff43fe30180aff36afeda84c7f6cb1e211f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/06/20070606/DOGC_20070606_219_220.pdf&190b4e86402696a45a7f7673b3e89ff43fe30180aff36afeda84c7f6cb1e211f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0b702b",
@@ -4089,26 +4055,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/257968",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070611/BOPG_20070611_011_011.pdf&5e5cf3ab77fc7b74cb964799e161482fcb232f927455d08d7d0779e4f0863849 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070611/BOPG_20070611_011_011.pdf&5e5cf3ab77fc7b74cb964799e161482fcb232f927455d08d7d0779e4f0863849: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33a310",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17026",
-   "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil municipal (DUPROCIM) (BOPG 109)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/109/201810904852.pdf",
-   "data": "2018-06-06",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/109/201810904852.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/7867531",
-   "paraules": 217,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "617bb759b967a6ec74bccd961c563d894790cbc917b8c3b0558503ecc8660f7e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33a310.md"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070611/BOPG_20070611_011_011.pdf&5e5cf3ab77fc7b74cb964799e161482fcb232f927455d08d7d0779e4f0863849 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070611/BOPG_20070611_011_011.pdf&5e5cf3ab77fc7b74cb964799e161482fcb232f927455d08d7d0779e4f0863849: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7d3eb8",
@@ -4130,21 +4077,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7d3eb8.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--936aac",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17026",
-   "titol": "Pla d'acció local per a la sostenibilitat (PALS) — Aprovació inicial (BOPG 90)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/05/20080509/BOPG_20080509_027_027.pdf&ed7a2b4c3237173daf01c166f41c279503a8175447abb61675ecfa8bb4d0821a",
-   "data": "2008-05-09",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/303110",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/05/20080509/BOPG_20080509_027_027.pdf&ed7a2b4c3237173daf01c166f41c279503a8175447abb61675ecfa8bb4d0821a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/05/20080509/BOPG_20080509_027_027.pdf&ed7a2b4c3237173daf01c166f41c279503a8175447abb61675ecfa8bb4d0821a: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4a1ea4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -4162,6 +4094,21 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4a1ea4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--936aac",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17026",
+   "titol": "Pla d'acció local per a la sostenibilitat (PALS) — Aprovació inicial (BOPG 90)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/05/20080509/BOPG_20080509_027_027.pdf&ed7a2b4c3237173daf01c166f41c279503a8175447abb61675ecfa8bb4d0821a",
+   "data": "2008-05-09",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/303110",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/05/20080509/BOPG_20080509_027_027.pdf&ed7a2b4c3237173daf01c166f41c279503a8175447abb61675ecfa8bb4d0821a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/05/20080509/BOPG_20080509_027_027.pdf&ed7a2b4c3237173daf01c166f41c279503a8175447abb61675ecfa8bb4d0821a: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5b77a4",
@@ -4452,6 +4399,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--018438.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--11166a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17026",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 6/25 (BOPG 222)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/222/2025222010397.pdf",
+   "data": "2025-11-20",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/222/2025222010397.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/18561375",
+   "paraules": 156,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9c512949978cbddbbf1993645aa049468c098739524a91f6bc1d1c53ba0fc528",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--11166a.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--57c22c",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4548,28 +4519,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9f515b.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d20171",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--45d563",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 2/24 (BOPG 76)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/76/20247603135.pdf",
-   "data": "2024-04-18",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/76/20247603135.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/16653552",
-   "paraules": 153,
-   "pagines": 1,
+   "titol": "Ordenança general reguladora del règim jurídic de subvencions — Aprovació definitiva (BOPG 0)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/111/201911104568.pdf",
+   "data": "2019-06-10",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/111/201911104568.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/8940800",
+   "paraules": 6936,
+   "pagines": 11,
    "extraccio": "text-natiu",
-   "sha256": "998b776a3356aad8552bd0f266be42ca21abc179762371ba1943522ac90fbd09",
+   "sha256": "1ee3af05f44d3a66a924bad68244c77fce58508d80922757217acf9205eb6f72",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d20171.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--45d563.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0caa00",
@@ -5532,30 +5498,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bd39d2.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--11166a",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 6/25 (BOPG 222)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/222/2025222010397.pdf",
-   "data": "2025-11-20",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/222/2025222010397.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/18561375",
-   "paraules": 156,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "9c512949978cbddbbf1993645aa049468c098739524a91f6bc1d1c53ba0fc528",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--11166a.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c1b880",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5962,6 +5904,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d8be66.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e01b3d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17026",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació definitiva (BOPG 31)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/31/2019310942.pdf",
+   "data": "2019-02-13",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/31/2019310942.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/8329405",
+   "paraules": 341,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6da129c69e643fb3c02b1bb6ced4e00990f056cb598afee8f1662c997a952a75",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e01b3d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7d99bc",
@@ -6996,30 +6962,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e26031.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e01b3d",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació definitiva (BOPG 31)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/31/2019310942.pdf",
-   "data": "2019-02-13",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/31/2019310942.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/8329405",
-   "paraules": 341,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "6da129c69e643fb3c02b1bb6ced4e00990f056cb598afee8f1662c997a952a75",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e01b3d.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e6d220",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -7042,6 +6984,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e6d220.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ddfd44",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17026",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 1/14 (BOPG 138)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/138/201413807797.pdf",
+   "data": "2014-07-21",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/138/201413807797.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/448847",
+   "paraules": 115,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ffe32fdbd1f1617932a8148682242ef2bab9b929f7d3c79fbd53e2175d159ce5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ddfd44.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dd2cf8",
@@ -7068,28 +7034,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--dd2cf8.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4b7089",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d20171",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 2/14 (BOPG 199)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/199/2014199010947.pdf",
-   "data": "2014-10-17",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/199/2014199010947.pdf",
+   "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 2/24 (BOPG 76)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/76/20247603135.pdf",
+   "data": "2024-04-18",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/76/20247603135.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/448847",
-   "paraules": 115,
+   "fitxa": "https://cido.diba.cat/normativa_local/16653552",
+   "paraules": 153,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "ff297c45a430281f512ffb623e777c49241bad718c9d4f6c5de9b9474f09e8d0",
+   "sha256": "998b776a3356aad8552bd0f266be42ca21abc179762371ba1943522ac90fbd09",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4b7089.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d20171.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4ef88c",
@@ -7164,28 +7130,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3b00d4.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0be7f7",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33a310",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2014 — Informació pública del compte general (BOPG 47)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/47/20154702595.pdf",
-   "data": "2015-03-10",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/47/20154702595.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/448847",
-   "paraules": 113,
+   "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil municipal (DUPROCIM) (BOPG 109)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/109/201810904852.pdf",
+   "data": "2018-06-06",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/109/201810904852.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/7867531",
+   "paraules": 217,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "04b1951413f0b26326f15bed082c8083085f57603ac0f44544f51a48bf1c7653",
+   "sha256": "617bb759b967a6ec74bccd961c563d894790cbc917b8c3b0558503ecc8660f7e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0be7f7.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33a310.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0ae0f8",
@@ -7260,28 +7221,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f356fb.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--79877b",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4b7089",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 1/13 (BOPG 106)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/106/201310606255.pdf",
-   "data": "2013-06-03",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/106/201310606255.pdf",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 2/14 (BOPG 199)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/199/2014199010947.pdf",
+   "data": "2014-10-17",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/199/2014199010947.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/426067",
-   "paraules": 144,
+   "fitxa": "https://cido.diba.cat/normativa_local/448847",
+   "paraules": 115,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "a930d92e79bcf0f0b1212e5418be9168a43b4a070a7824c2112a6b95e395ed7e",
+   "sha256": "ff297c45a430281f512ffb623e777c49241bad718c9d4f6c5de9b9474f09e8d0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--79877b.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4b7089.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3a4f84",
@@ -7308,30 +7269,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3a4f84.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ddfd44",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 1/14 (BOPG 138)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/138/201413807797.pdf",
-   "data": "2014-07-21",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/138/201413807797.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/448847",
-   "paraules": 115,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "ffe32fdbd1f1617932a8148682242ef2bab9b929f7d3c79fbd53e2175d159ce5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ddfd44.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b65817",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -7354,6 +7291,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b65817.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9cd16c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17026",
+   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva de modificació pressupostària — 2/13 (BOPG 247)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/247/2013247014545.pdf",
+   "data": "2013-12-30",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/247/2013247014545.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/426067",
+   "paraules": 239,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ad67d668a69605477f5ffe941494700b2559866d5129abf1c98934e6d359a16c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9cd16c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3bf7b3",
@@ -7397,7 +7358,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/397100",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/12/20111229/BOPG_20111229_083_083.pdf&b110a54a60618185b701e535459c35018622d74d1df3725c6ef0d66ed71fdef3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/12/20111229/BOPG_20111229_083_083.pdf&b110a54a60618185b701e535459c35018622d74d1df3725c6ef0d66ed71fdef3: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/12/20111229/BOPG_20111229_083_083.pdf&b110a54a60618185b701e535459c35018622d74d1df3725c6ef0d66ed71fdef3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/12/20111229/BOPG_20111229_083_083.pdf&b110a54a60618185b701e535459c35018622d74d1df3725c6ef0d66ed71fdef3: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--654b60",
@@ -7417,7 +7378,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/397100",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120214/BOPG_20120214_048_049.pdf&02b6c0af87892b7f22e6c6e460c3d9b0415b441ef0977cdd40f962df904c820e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120214/BOPG_20120214_048_049.pdf&02b6c0af87892b7f22e6c6e460c3d9b0415b441ef0977cdd40f962df904c820e (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120214/BOPG_20120214_048_049.pdf&02b6c0af87892b7f22e6c6e460c3d9b0415b441ef0977cdd40f962df904c820e: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--caabe5",
@@ -7437,7 +7398,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/397100",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/05/20120502/BOPG_20120502_027_027.pdf&e3a7119e283d906b9ef2401613bd39c7fa3a8d4c6121d8a2dbcfbbc9180d19bb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/05/20120502/BOPG_20120502_027_027.pdf&e3a7119e283d906b9ef2401613bd39c7fa3a8d4c6121d8a2dbcfbbc9180d19bb (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/05/20120502/BOPG_20120502_027_027.pdf&e3a7119e283d906b9ef2401613bd39c7fa3a8d4c6121d8a2dbcfbbc9180d19bb: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5a4a8b",
@@ -7457,67 +7418,70 @@
    "fitxa": "https://cido.diba.cat/normativa_local/397100",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/06/20120612/BOPG_20120612_049_049.pdf&86f1d844e3aa53bd3585594e98cb1e6e73768c6e16a4d4d1e4d83ea2681b3b82 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/06/20120612/BOPG_20120612_049_049.pdf&86f1d844e3aa53bd3585594e98cb1e6e73768c6e16a4d4d1e4d83ea2681b3b82 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/06/20120612/BOPG_20120612_049_049.pdf&86f1d844e3aa53bd3585594e98cb1e6e73768c6e16a4d4d1e4d83ea2681b3b82: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--60e4f1",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--79877b",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària — 2/12 (BOPG 234)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2012/234/2012234013745.pdf",
-   "data": "2012-12-07",
-   "pdf": null,
+   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 1/13 (BOPG 106)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/106/201310606255.pdf",
+   "data": "2013-06-03",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/106/201310606255.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/397100",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/234/2012234013745.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/234/2012234013745.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "fitxa": "https://cido.diba.cat/normativa_local/426067",
+   "paraules": 144,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a930d92e79bcf0f0b1212e5418be9168a43b4a070a7824c2112a6b95e395ed7e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--79877b.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c69b20",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0be7f7",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva de modificació pressupostària — 2/12 (BOPG 10)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/10/2013100129.pdf",
-   "data": "2013-01-15",
-   "pdf": null,
+   "titol": "Pressupost i plantilla per a l'any 2014 — Informació pública del compte general (BOPG 47)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/47/20154702595.pdf",
+   "data": "2015-03-10",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/47/20154702595.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/397100",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/10/2013100129.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/10/2013100129.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "fitxa": "https://cido.diba.cat/normativa_local/448847",
+   "paraules": 113,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "04b1951413f0b26326f15bed082c8083085f57603ac0f44544f51a48bf1c7653",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0be7f7.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4e4afc",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9bbb26",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2012 — Informació pública del compte general (BOPG 179)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/179/2013179010371.pdf",
-   "data": "2013-09-18",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès pel Consell Comarcal de l'Alt Empordà (BOPG 96)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060519/BOPG_20060519_028_029.pdf&4e8c51b331e039734e7c4305bf1a5a074c95f8a88ac4db3518f9b9a2e7a89986",
+   "data": "2006-05-19",
    "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/397100",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/202461",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/179/2013179010371.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/179/2013179010371.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060519/BOPG_20060519_028_029.pdf&4e8c51b331e039734e7c4305bf1a5a074c95f8a88ac4db3518f9b9a2e7a89986 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060519/BOPG_20060519_028_029.pdf&4e8c51b331e039734e7c4305bf1a5a074c95f8a88ac4db3518f9b9a2e7a89986: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--125b0d",
@@ -7537,7 +7501,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/374588",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/01/20110111/BOPG_20110111_006_006.pdf&3f187df96f600ee22ce839b74778a244c6d4f9ec974125ee765ce7a1fc892117 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/01/20110111/BOPG_20110111_006_006.pdf&3f187df96f600ee22ce839b74778a244c6d4f9ec974125ee765ce7a1fc892117 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/01/20110111/BOPG_20110111_006_006.pdf&3f187df96f600ee22ce839b74778a244c6d4f9ec974125ee765ce7a1fc892117: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--36e6f0",
@@ -7557,7 +7521,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/374588",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/04/20110421/BOPG_20110421_062_063.pdf&a2dea51d616ddd28bd8a689c979822b8427adb9c23ad9c1aa0efc1327f1e34ee (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/04/20110421/BOPG_20110421_062_063.pdf&a2dea51d616ddd28bd8a689c979822b8427adb9c23ad9c1aa0efc1327f1e34ee (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/04/20110421/BOPG_20110421_062_063.pdf&a2dea51d616ddd28bd8a689c979822b8427adb9c23ad9c1aa0efc1327f1e34ee: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--741a12",
@@ -7577,7 +7541,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/374588",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/05/20110502/BOPG_20110502_049_049.pdf&456511e7eca607f436632e2d5c6f66873a49c949ea1b96cca7000f6a51b72f9b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/05/20110502/BOPG_20110502_049_049.pdf&456511e7eca607f436632e2d5c6f66873a49c949ea1b96cca7000f6a51b72f9b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/05/20110502/BOPG_20110502_049_049.pdf&456511e7eca607f436632e2d5c6f66873a49c949ea1b96cca7000f6a51b72f9b: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9e2734",
@@ -7597,7 +7561,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/374588",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/09/20110916/BOPG_20110916_020_020.pdf&7479d2b8034292a66171cb350a0b85e869cc1b86562cad0ea58592a347d815ef (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/09/20110916/BOPG_20110916_020_020.pdf&7479d2b8034292a66171cb350a0b85e869cc1b86562cad0ea58592a347d815ef (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/09/20110916/BOPG_20110916_020_020.pdf&7479d2b8034292a66171cb350a0b85e869cc1b86562cad0ea58592a347d815ef: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--194360",
@@ -7617,7 +7581,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/374588",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/11/20111118/BOPG_20111118_086_086.pdf&efcfb0310e3c893e0bff215bb47efa0e49835b4acb6b3bf29e2abfdec3fe8b53 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/11/20111118/BOPG_20111118_086_086.pdf&efcfb0310e3c893e0bff215bb47efa0e49835b4acb6b3bf29e2abfdec3fe8b53 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/11/20111118/BOPG_20111118_086_086.pdf&efcfb0310e3c893e0bff215bb47efa0e49835b4acb6b3bf29e2abfdec3fe8b53: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bbe73b",
@@ -7637,7 +7601,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/374588",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/11/20111129/BOPG_20111129_028_028.pdf&c754093eab30b90d1e2e7d92b83ad86851aa602f802dcad7b0cacdc0566e2a40 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/11/20111129/BOPG_20111129_028_028.pdf&c754093eab30b90d1e2e7d92b83ad86851aa602f802dcad7b0cacdc0566e2a40 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/11/20111129/BOPG_20111129_028_028.pdf&c754093eab30b90d1e2e7d92b83ad86851aa602f802dcad7b0cacdc0566e2a40: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5626ee",
@@ -7657,27 +7621,31 @@
    "fitxa": "https://cido.diba.cat/normativa_local/374588",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/12/20111223/BOPG_20111223_054_055.pdf&8282d60414aa32607403d27d76bd03fd302f0dbcf18384c714a368da1dbfa172 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/12/20111223/BOPG_20111223_054_055.pdf&8282d60414aa32607403d27d76bd03fd302f0dbcf18384c714a368da1dbfa172 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/12/20111223/BOPG_20111223_054_055.pdf&8282d60414aa32607403d27d76bd03fd302f0dbcf18384c714a368da1dbfa172: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--489e86",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c69b20",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2011 — Informació pública del compte general (BOPG 123)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2012/123/201212307426.pdf",
-   "data": "2012-06-26",
-   "pdf": null,
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva de modificació pressupostària — 2/12 (BOPG 10)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/10/2013100129.pdf",
+   "data": "2013-01-15",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/10/2013100129.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/374588",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/123/201212307426.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/123/201212307426.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "fitxa": "https://cido.diba.cat/normativa_local/397100",
+   "paraules": 273,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c4f0189b2b02f900b3c777553b0484a3c0103f53e3cf4fb00cc10e251feaa50b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c69b20.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--892fc3",
@@ -7697,7 +7665,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/351461",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/02/20100209/BOPG_20100209_058_058.pdf&65e57141eb2f58bdaecd7b42b5fd3ab4e843eb302d58558795fd7d2ba1221985 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/02/20100209/BOPG_20100209_058_058.pdf&65e57141eb2f58bdaecd7b42b5fd3ab4e843eb302d58558795fd7d2ba1221985 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/02/20100209/BOPG_20100209_058_058.pdf&65e57141eb2f58bdaecd7b42b5fd3ab4e843eb302d58558795fd7d2ba1221985: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--008dce",
@@ -7717,7 +7685,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/351461",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100419/BOPG_20100419_128_128.pdf&a1d97dc64b2d69f36f25b6c5472bb7aa5b559e805e8d4ce02602925fedac4b4f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100419/BOPG_20100419_128_128.pdf&a1d97dc64b2d69f36f25b6c5472bb7aa5b559e805e8d4ce02602925fedac4b4f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100419/BOPG_20100419_128_128.pdf&a1d97dc64b2d69f36f25b6c5472bb7aa5b559e805e8d4ce02602925fedac4b4f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7b188e",
@@ -7737,7 +7705,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/351461",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/07/20100729/BOPG_20100729_029_029.pdf&8869f696a181bda150f99436c3c4fbed751a6963de513938f1f3b42ce1127a35 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/07/20100729/BOPG_20100729_029_029.pdf&8869f696a181bda150f99436c3c4fbed751a6963de513938f1f3b42ce1127a35 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/07/20100729/BOPG_20100729_029_029.pdf&8869f696a181bda150f99436c3c4fbed751a6963de513938f1f3b42ce1127a35: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1a270e",
@@ -7757,7 +7725,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/351461",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/10/20101026/BOPG_20101026_031_031.pdf&4a3f61f19aaff547c1b58bac2b59efc3d10949fdadd3fc8d7fffe5fd5ebda545 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/10/20101026/BOPG_20101026_031_031.pdf&4a3f61f19aaff547c1b58bac2b59efc3d10949fdadd3fc8d7fffe5fd5ebda545 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/10/20101026/BOPG_20101026_031_031.pdf&4a3f61f19aaff547c1b58bac2b59efc3d10949fdadd3fc8d7fffe5fd5ebda545: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2c837d",
@@ -7777,7 +7745,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/351461",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/11/20101130/BOPG_20101130_141_141.pdf&48c63d5ed8ecf06799b0429b60ac67e9ea438174893d9df32e9e3d70f9b9770f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/11/20101130/BOPG_20101130_141_141.pdf&48c63d5ed8ecf06799b0429b60ac67e9ea438174893d9df32e9e3d70f9b9770f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/11/20101130/BOPG_20101130_141_141.pdf&48c63d5ed8ecf06799b0429b60ac67e9ea438174893d9df32e9e3d70f9b9770f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--960233",
@@ -7797,7 +7765,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/351461",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/02/20110201/BOPG_20110201_080_080.pdf&cc81ff9505510517c986dba9e325271afb8a12078be50e9883be678852967c74 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/02/20110201/BOPG_20110201_080_080.pdf&cc81ff9505510517c986dba9e325271afb8a12078be50e9883be678852967c74 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/02/20110201/BOPG_20110201_080_080.pdf&cc81ff9505510517c986dba9e325271afb8a12078be50e9883be678852967c74: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--55960a",
@@ -7817,7 +7785,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/351461",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/04/20110413/BOPG_20110413_127_127.pdf&3d9979842e53aa445560adc2954b5cace5eca6c9d459762fd3a1488f5b9515fa (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/04/20110413/BOPG_20110413_127_127.pdf&3d9979842e53aa445560adc2954b5cace5eca6c9d459762fd3a1488f5b9515fa (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/04/20110413/BOPG_20110413_127_127.pdf&3d9979842e53aa445560adc2954b5cace5eca6c9d459762fd3a1488f5b9515fa: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0a014d",
@@ -7837,7 +7805,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/325820",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/02/20090206/BOPG_20090206_025_025.pdf&b06cc865109a2e463dd9ecfb97927ba964808887df35cd9798820e4b92e82dcc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/02/20090206/BOPG_20090206_025_025.pdf&b06cc865109a2e463dd9ecfb97927ba964808887df35cd9798820e4b92e82dcc (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/02/20090206/BOPG_20090206_025_025.pdf&b06cc865109a2e463dd9ecfb97927ba964808887df35cd9798820e4b92e82dcc: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a921d7",
@@ -7857,7 +7825,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/325820",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090318/BOPG_20090318_057_057.pdf&a605fa9906ae1ad0a473a69627fafa3d97f1b5443736e743cf3d3ce532f29fbf (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090318/BOPG_20090318_057_057.pdf&a605fa9906ae1ad0a473a69627fafa3d97f1b5443736e743cf3d3ce532f29fbf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090318/BOPG_20090318_057_057.pdf&a605fa9906ae1ad0a473a69627fafa3d97f1b5443736e743cf3d3ce532f29fbf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--321f06",
@@ -7877,7 +7845,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/325820",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/12/20091221/BOPG_20091221_044_044.pdf&16b541547fdd6e25d55cae8dd08d7f8c0ced49f86b10f0104ac537346dd984f5 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/12/20091221/BOPG_20091221_044_044.pdf&16b541547fdd6e25d55cae8dd08d7f8c0ced49f86b10f0104ac537346dd984f5 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/12/20091221/BOPG_20091221_044_044.pdf&16b541547fdd6e25d55cae8dd08d7f8c0ced49f86b10f0104ac537346dd984f5: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f6e403",
@@ -7897,7 +7865,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/325820",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/06/20100622/BOPG_20100622_062_062.pdf&84db76e4453b27391238399d649be7cc87c59833678422c16fe2cbfb7e93c752 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/06/20100622/BOPG_20100622_062_062.pdf&84db76e4453b27391238399d649be7cc87c59833678422c16fe2cbfb7e93c752 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/06/20100622/BOPG_20100622_062_062.pdf&84db76e4453b27391238399d649be7cc87c59833678422c16fe2cbfb7e93c752: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dc71cf",
@@ -7917,7 +7885,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/267035",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/10/20071025/BOPG_20071025_010_010.pdf&6e58ad5e10f4c433fbabd2319064ac99896653e4cd6a433bac58cb77853355d2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/10/20071025/BOPG_20071025_010_010.pdf&6e58ad5e10f4c433fbabd2319064ac99896653e4cd6a433bac58cb77853355d2 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/10/20071025/BOPG_20071025_010_010.pdf&6e58ad5e10f4c433fbabd2319064ac99896653e4cd6a433bac58cb77853355d2: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4593a6",
@@ -7937,7 +7905,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/267035",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/04/20080414/BOPG_20080414_022_022.pdf&e0a5c1a69ee53564137d87876f302a7d8ae429605e00c1534fcd93272ab8cab8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/04/20080414/BOPG_20080414_022_022.pdf&e0a5c1a69ee53564137d87876f302a7d8ae429605e00c1534fcd93272ab8cab8 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/04/20080414/BOPG_20080414_022_022.pdf&e0a5c1a69ee53564137d87876f302a7d8ae429605e00c1534fcd93272ab8cab8: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--389e40",
@@ -7957,7 +7925,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/267035",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/10/20081027/BOPG_20081027_034_034.pdf&967f2b9f4a218c06ecbd6f81118b42a591f36754479f5d9e8bb164bda9806fcc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/10/20081027/BOPG_20081027_034_034.pdf&967f2b9f4a218c06ecbd6f81118b42a591f36754479f5d9e8bb164bda9806fcc (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/10/20081027/BOPG_20081027_034_034.pdf&967f2b9f4a218c06ecbd6f81118b42a591f36754479f5d9e8bb164bda9806fcc: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--41515e",
@@ -7977,27 +7945,31 @@
    "fitxa": "https://cido.diba.cat/normativa_local/267035",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/12/20081231/BOPG_20081231_098_099.pdf&051d624f7a21532284764b6e1e84448cd2578fea83892735422aa5d28e82bfe8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/12/20081231/BOPG_20081231_098_099.pdf&051d624f7a21532284764b6e1e84448cd2578fea83892735422aa5d28e82bfe8 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/12/20081231/BOPG_20081231_098_099.pdf&051d624f7a21532284764b6e1e84448cd2578fea83892735422aa5d28e82bfe8: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--68df1d",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--60e4f1",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2008 — Informació pública del compte general (BOPG 54)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090319/BOPG_20090319_040_040.pdf&21785d2269bd932c99c45ca4a29b04ccc34969143f90991faaa8ec5de94cf67b",
-   "data": "2009-03-19",
-   "pdf": null,
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària — 2/12 (BOPG 234)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2012/234/2012234013745.pdf",
+   "data": "2012-12-07",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2012/234/2012234013745.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/267035",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090319/BOPG_20090319_040_040.pdf&21785d2269bd932c99c45ca4a29b04ccc34969143f90991faaa8ec5de94cf67b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "fitxa": "https://cido.diba.cat/normativa_local/397100",
+   "paraules": 142,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3b10870fb66e2f5d1e43c17bbad93271538116ba047ce53aa6554f6321bf2c9c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--60e4f1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c8bb03",
@@ -8120,6 +8092,26 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b6871a.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--68df1d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17026",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Informació pública del compte general (BOPG 54)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090319/BOPG_20090319_040_040.pdf&21785d2269bd932c99c45ca4a29b04ccc34969143f90991faaa8ec5de94cf67b",
+   "data": "2009-03-19",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/267035",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090319/BOPG_20090319_040_040.pdf&21785d2269bd932c99c45ca4a29b04ccc34969143f90991faaa8ec5de94cf67b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090319/BOPG_20090319_040_040.pdf&21785d2269bd932c99c45ca4a29b04ccc34969143f90991faaa8ec5de94cf67b: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f52c88",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8137,31 +8129,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/258248",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070611/BOPG_20070611_011_011.pdf&ecc7cfeb76cd910b63fa94779d6773cdb3cc6bc3394d4a5a17bf3389f9db1568 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070611/BOPG_20070611_011_011.pdf&ecc7cfeb76cd910b63fa94779d6773cdb3cc6bc3394d4a5a17bf3389f9db1568: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5d70cd",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial (BOPG 42)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050302/BOPG_20050302_041_041.pdf&3e18788d69e32e781ea5a408559f0be536b863ec2178e38f3a253ace879be7ce",
-   "data": "2005-03-02",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_03_20050302_BOPG_20050302_041_041.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/152080",
-   "paraules": 871,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "00984e0381d30463c0d5036c6458058056b6c4a945bf0cd479f1de8922502bab",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5d70cd.md"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070611/BOPG_20070611_011_011.pdf&ecc7cfeb76cd910b63fa94779d6773cdb3cc6bc3394d4a5a17bf3389f9db1568 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070611/BOPG_20070611_011_011.pdf&ecc7cfeb76cd910b63fa94779d6773cdb3cc6bc3394d4a5a17bf3389f9db1568: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ebda16",
@@ -8188,6 +8156,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ebda16.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5d70cd",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17026",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial (BOPG 42)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050302/BOPG_20050302_041_041.pdf&3e18788d69e32e781ea5a408559f0be536b863ec2178e38f3a253ace879be7ce",
+   "data": "2005-03-02",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_03_20050302_BOPG_20050302_041_041.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/152080",
+   "paraules": 871,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "00984e0381d30463c0d5036c6458058056b6c4a945bf0cd479f1de8922502bab",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5d70cd.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7d20aa",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8205,27 +8197,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/102204",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/01/20040127/BOPG_20040127_033_033.pdf&c2af384332243bbbcc2ed61966833beb777a9adecb6e00f46492e6657ec71782 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/01/20040127/BOPG_20040127_033_033.pdf&c2af384332243bbbcc2ed61966833beb777a9adecb6e00f46492e6657ec71782: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a1d0f9",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació inicial de modificació pressupostària — 1/04 (BOPG 160)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040819/BOPG_20040819_028_028.pdf&839af5605141e28e82826278add855ea2ff7983b6fae76ac767dcf23e1869d74",
-   "data": "2004-08-19",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/102204",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040819/BOPG_20040819_028_028.pdf&839af5605141e28e82826278add855ea2ff7983b6fae76ac767dcf23e1869d74 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040819/BOPG_20040819_028_028.pdf&839af5605141e28e82826278add855ea2ff7983b6fae76ac767dcf23e1869d74: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/01/20040127/BOPG_20040127_033_033.pdf&c2af384332243bbbcc2ed61966833beb777a9adecb6e00f46492e6657ec71782 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/01/20040127/BOPG_20040127_033_033.pdf&c2af384332243bbbcc2ed61966833beb777a9adecb6e00f46492e6657ec71782: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c09dfc",
@@ -8348,23 +8320,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--88ba9c.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--064547",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a1d0f9",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "17026",
-   "titol": "1 plaça de Secretari classe tercera — Bases específiques. Convocatòria. Temari (BOPG 191)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/191/202519108941.pdf",
-   "data": "2025-10-07",
+   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació inicial de modificació pressupostària — 1/04 (BOPG 160)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040819/BOPG_20040819_028_028.pdf&839af5605141e28e82826278add855ea2ff7983b6fae76ac767dcf23e1869d74",
+   "data": "2004-08-19",
    "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/20383725",
+   "fitxa": "https://cido.diba.cat/normativa_local/102204",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/191/202519108941.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/191/202519108941.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040819/BOPG_20040819_028_028.pdf&839af5605141e28e82826278add855ea2ff7983b6fae76ac767dcf23e1869d74 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040819/BOPG_20040819_028_028.pdf&839af5605141e28e82826278add855ea2ff7983b6fae76ac767dcf23e1869d74: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2eed57",
@@ -8386,6 +8359,77 @@
    "motiu": "ValueError: Cap document a https://www.borrassa.cat/ca/noticies/1597-termini-per-presentar-curriculums-per-cobrir-.html"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--489e86",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17026",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Informació pública del compte general (BOPG 123)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2012/123/201212307426.pdf",
+   "data": "2012-06-26",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2012/123/201212307426.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/374588",
+   "paraules": 113,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3bb096fe5d2d93cdc8d9bc0155df211f0bd47364be3c9297b99a75c1c76389fa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--489e86.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--064547",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17026",
+   "titol": "1 plaça de Secretari classe tercera — Bases específiques. Convocatòria. Temari (BOPG 191)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/191/202519108941.pdf",
+   "data": "2025-10-07",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/191/202519108941.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/20383725",
+   "paraules": 6194,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "08316c1d2b9e65eb317baa2ffdd76b91e177fb4c854598c69a21f27400fdadd7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--064547.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4e4afc",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17026",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Informació pública del compte general (BOPG 179)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/179/2013179010371.pdf",
+   "data": "2013-09-18",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/179/2013179010371.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/397100",
+   "paraules": 113,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ef97a3a2b34ed53fb9622703033380f3450a6b43a133509966a4aa87dd65893f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4e4afc.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--59986a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -8393,41 +8437,21 @@
    "titol": "1 plaça de Peó Brigada — Bases específiques. Convocatòria (BOPG 71)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/71/20217102955.pdf",
    "data": "2021-04-15",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/71/20217102955.pdf",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11572026",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/71/20217102955.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/71/20217102955.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9cd16c",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "17026",
-   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva de modificació pressupostària — 2/13 (BOPG 247)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/247/2013247014545.pdf",
-   "data": "2013-12-30",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/247/2013247014545.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/426067",
-   "paraules": 239,
-   "pagines": 1,
+   "paraules": 2596,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "ad67d668a69605477f5ffe941494700b2559866d5129abf1c98934e6d359a16c",
+   "sha256": "4f760d9a33ba1d49f75695ba0b39b8790c04f1fb7c7e4ec87790fe2c9cf4b0d4",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9cd16c.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--59986a.md"
   }
  ],
- "pendents": 58
+ "pendents": 52
 }

@@ -1,0 +1,58 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--despeses-per-programa--5c32ee"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost/despeses-per-programa"
+municipi: "08236"
+titol: "Resum ingressos i despeses 2019"
+url: "https://seu-e.cat/documents/3442295/0/Resum+ingressos+i+despeses+2019.xlsx/50188c45-7d81-4874-8109-f48496b64b71"
+data: "2019"
+pdf: "https://seu-e.cat/documents/3442295/0/Resum+ingressos+i+despeses+2019.xlsx/50188c45-7d81-4874-8109-f48496b64b71"
+pagines: 1
+paraules: 113
+extraccio: "xlsx"
+motor: "6"
+---
+INGRESSOS
+
+CAPÍTOL I | IMPOSTOS DIRECTES | 1080000
+
+CAPÍTOL II | IMPOSTOS INDIRECTES | 16000
+
+CAPITOL III | TAXES, PREUS PÚBLICS I ALTRES INGRESSOS | 433475
+
+CAPÍTOL IV | TRANSFERÈNCIES CORRENTS | 888552.75
+
+CAPÍTOL V | INGRESSOS PATRIMONIALS | 14130
+
+TOTAL ORDINARI | | 2432157.75
+
+CAPÍTOL VII | TRANSFERÈNCIES DE CAPITAL | 227000
+
+CAPÍTOL VIII | ACTIUS FINANCERS | 0
+
+CAPÍTOL IX | PASSIUS FINANCERS | 0
+
+TOTAL | | 2659157.75
+
+DESPESES
+
+CAPÍTOL I | DESPESES DE PERSONAL | 940235.49
+
+CAPÍTOL II | DESPESES CORRENTS EN BÉNS I SERVEIS | 997772
+
+CAPITOL III | DESPESES FINANCERES | 11150
+
+CAPÍTOL IV | TRANSFERÈNCIES CORRENTS | 274129.55
+
+CAPÍTOL V | FONS DE CONTINGÈNCIA | 22829.55
+
+TOTAL ORDINARI | | 2246116.59
+
+CAPÍTOL VI | INVERSIONS REALS | 227000
+
+CAPÍTOL VII | TRANSFERÈNCIES DE CAPITAL | 0
+
+CAPÍTOL IX | PASSIUS FINANCERS | 186041.16
+
+TOTAL | | 2659157.75

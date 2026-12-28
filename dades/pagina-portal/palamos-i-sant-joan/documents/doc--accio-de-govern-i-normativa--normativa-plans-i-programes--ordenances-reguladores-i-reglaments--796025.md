@@ -1,0 +1,54 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--796025"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "17118"
+titol: "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic parc d'aventura al bosc (BOPG 189)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2016/189/201618908092.pdf"
+data: "2016-10-03"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2016/189/201618908092.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/6583877"
+pagines: 1
+paraules: 255
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Pàg. 59** 
+
+**Núm. 189 – 3 d’octubre de 2016** 
+
+# Núm. 8092 
+
+## **AJUntAment de PALAmós** 
+
+_Edicte d’aprovació inicial del Pla especial urbanístic parc d’aventura al bosc_ 
+
+02.- OBRES I URBANISME 0303.-PUBLICITAT OFICIAL 
+
+La Junta de Govern Local  en sessió de data 8 de setembre de 2016, va acordar aprovar inicialment el Pla especial urbanístic parc d’aventura al bosc, presentat per SURFBASUM SL. Exp. 297/16. 
+
+En compliment d’allò que disposa l’art. 85.4 del Text refós de la Llei d’urbanisme es fa constar, en relació a aquest expedient que se sotmet al tràmit d’informació pública, el següent : 
+
+- Termini d’exposició al públic del Pla especial urbanístic: un mes. 
+
+- Adreça i horari d’oficina en la qual es pot exercir el dret d’informació: Departament Urbanisme de la Casa de la Vila, carrer Major, 56 de Palamós, tel. 972 60 00 26, fax 972 31 61 10, codi postal 17230 de 09,00 a les 14,00 hores. 
+
+- Mitjà telemàtic on es pot consultar el Pla especial urbanístic: // seu.palamos.cat// - Urbanisme  - Planejament derivat en tràmit. O clicant aquí: 
+
+http://documents.palamos.cat/default.aspx?cat=15 
+
+Durant el termini a dalt indicat, totes les persones poden : 
+
+- a) Consultar la documentació, escrita i gràfica que integra el Pla especial urbanístic i  l’expedient administratiu i obtenir-ne còpia. 
+
+- b) Presentar al·legacions o suggeriments, així com els informes o documents  que considerin oportú aportar. 
+
+Palamós, 21 de setembre de 2016 
+
+Lluís Puig Martorell Alcalde 
+
+**Administració Local** Ajuntaments
+

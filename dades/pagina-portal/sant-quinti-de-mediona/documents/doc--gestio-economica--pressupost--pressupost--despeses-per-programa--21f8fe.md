@@ -1,0 +1,60 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--despeses-per-programa--21f8fe"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost/despeses-per-programa"
+municipi: "08236"
+titol: "Resum ingressos i despeses 2017"
+url: "https://seu-e.cat/documents/3442295/0/Resum+ingressos+i+despeses+2017.xlsx/e9debad8-1642-4875-8187-e85c3f306f75"
+data: "2017"
+pdf: "https://seu-e.cat/documents/3442295/0/Resum+ingressos+i+despeses+2017.xlsx/e9debad8-1642-4875-8187-e85c3f306f75"
+pagines: 1
+paraules: 111
+extraccio: "xlsx"
+motor: "6"
+---
+AJUNTAMENT DE SANT QUINTÍ DE MEDIONA
+
+PRESSUPOST 2017
+
+INGRESSOS
+
+CAPÍTOL I | IMPOSTOS DIRECTES | 969600
+
+CAPÍTOL II | IMPOSTOS INDIRECTES | 10000
+
+CAPITOL III | TAXES, PREUS PÚBLICS I ALTRES INGRESSOS | 413400
+
+CAPÍTOL IV | TRANSFERÈNCIES CORRENTS | 730803.71
+
+CAPÍTOL V | INGRESSOS PATRIMONIALS | 14650
+
+TOTAL ORDINARI | | 2138453.71
+
+CAPÍTOL VII | TRANSFERÈNCIES DE CAPITAL | 140000
+
+CAPÍTOL VIII | ACTIUS FINANCERS | 0
+
+CAPÍTOL IX | PASSIUS FINANCERS | 132000
+
+TOTAL | | 2410453.71
+
+DESPESES
+
+CAPÍTOL I | DESPESES DE PERSONAL | 797360.71
+
+CAPÍTOL II | DESPESES CORRENTS EN BÉNS I SERVEIS | 941793
+
+CAPITOL III | DESPESES FINANCERES | 4500
+
+CAPÍTOL IV | TRANSFERÈNCIES CORRENTS | 275100
+
+TOTAL ORDINARI | | 2018753.71
+
+CAPÍTOL VI | INVERSIONS REALS | 312200
+
+CAPÍTOL VII | TRANSFERÈNCIES DE CAPITAL
+
+CAPÍTOL IX | PASSIUS FINANCERS | 79500
+
+TOTAL | | 2410453.71

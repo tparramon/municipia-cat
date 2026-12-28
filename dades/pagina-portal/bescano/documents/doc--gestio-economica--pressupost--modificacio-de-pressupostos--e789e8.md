@@ -1,0 +1,77 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e789e8"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "17020"
+titol: "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva de modificació pressupostària — 2/20 (BOPG 186)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2020/186/202018606671.pdf"
+data: "2020-09-25"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2020/186/202018606671.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/9480294"
+pagines: 2
+paraules: 436
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Núm. Exp: 1627-2020-595  / INTERVENCIÓ,COMPTABILITAT I TRESORERIA 
+
+# **E D I C T E** 
+
+L'expedient d´aprovació inicial de la modificació de crèdits del pressupost **nº 2/2020** del pressupost vigent de la corporació, fou publicat en el B.O.P. nº **152** del dia **7 d´agost** , i durant el termini d´informació pública, no s’hi ha presentat cap reclamació ni cap suggeriment, quedant l´expedient definitivament aprovat. 
+
+<u>Normativa que regula la publicació de l´edicte:</u> 
+
+Reial Decret Legislatiu 2/2004 “Text refós de la Llei Reguladora de les Hisendes Locals”, apartat 2on. article 177. 
+
+Contra l´aprovació definitiva, les persones legitimades podran interposar recurs contenciós-administratiu davant la Sala Contenciosa Administrativa del Tribunal Superior de Justícia de Catalunya, en el trmini de dos mesos des de l´endemà de la publicació d´aquest anunci. 
+
+# <u>L´import dels crèdits i de les previsions definitives del pressupost a nivell de capítols és el següent:</u> 
+
+|**Capítols**|**Press.Inicial**|**Modif.nº 1**|**Modif.nº 2**|**Totals**|
+|---|---|---|---|---|
+|Ingressos|||||
+|Capítol 1|1.939.200,00|||1.939.200,00|
+|Capítol 2|90.000,00|||90.000,00|
+|Capitol 3|956.800,00|1.505.299,20||2.462.099,20|
+
+
+Plaça Joan Maragall, 3- 7162 Bescanó Tel.972440005- A/ e:ajuntament@bescano.cat
+
+<!-- pàgina 2 -->
+
+|Capitol 4|1.349.800,00|||1.349.800,00|
+|---|---|---|---|---|
+|Capítol 5|15.200,00|||15.200,00|
+|Capítol 6||||0,00|
+|Capítol 7||5.773,74|69.600,00|75.373,74|
+|Capítol 8||630.917,92|783.300,00|1.414.217,92|
+|Capítol 9|0,00|0,00|0,00|0,00|
+|Totals:|4.351.000,00|2.141.990,86|852.900,00|7.345.890,86|
+|Despeses|||||
+|Capítol 1|1.254.000,00||11.000,00|1.265.000,00|
+|Capítol 2|2.633.300,00||16.000,00|2.649.300,00|
+|Capitol 3|10.000,00|||10.000,00|
+|Capitol 4|244.200,00||140.500,00|384.700,00|
+|Capitol 5||||0,00|
+|Capítol 6|0,00|2.141.990,86|486.400,00|2.628.390,86|
+|Capítol 7|0,00||199.000,00|199.000,00|
+|Capítol 9|171.000,00|0,00|0,00|171.000,00|
+|Totals:|4.312.500,00|2.141.990,86|852.900,00|7.307.390,86|
+
+
+# Bescanó, a data de signatura digital . 
+
+L’ALCALDE 
+
+# Xavier Vinyoles Compta . 
+
+Plaça Joan Maragall, 3- 7162 Bescanó Tel.972440005- A/ e:ajuntament@bescano.cat 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per Xavier Vinyoles Compta - DNI  (TCAT) en data 17/09/2020
+
