@@ -416,9 +416,10 @@ function externUrl(d) {
   font: inherit;
   font-size: var(--t-xs);
   cursor: pointer;
-  background: transparent;
-  border: 1px solid var(--rule);
-  padding: 0.25rem 0.6rem;
+  background: var(--paper-alt);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r-p);
+  padding: 0.25rem 0.7rem;
   color: var(--ink-soft);
 }
 
@@ -487,7 +488,11 @@ function externUrl(d) {
   list-style: none;
   margin: 0;
   padding: 0;
-  border-top: 2px solid var(--ink);
+  background: var(--paper-alt);
+  border: var(--vora);
+  border-radius: var(--r-m);
+  box-shadow: var(--ombra-1);
+  overflow: hidden;
 }
 
 .doc {
@@ -495,6 +500,10 @@ function externUrl(d) {
   align-items: baseline;
   gap: 0.5rem;
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
+}
+
+.doc:last-child {
+  border-bottom: 0;
 }
 
 /* El text és l'enllaç principal; el PDF oficial queda a la vora, petit. */
@@ -536,7 +545,7 @@ function externUrl(d) {
 }
 
 a.doc-enllac:hover {
-  background: var(--paper-alt);
+  background: color-mix(in srgb, var(--groc) 14%, var(--paper-alt));
 }
 
 a.doc-enllac:hover .doc-titol {

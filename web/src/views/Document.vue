@@ -674,8 +674,9 @@ const metode = computed(() => {
   font-family: var(--mono);
   font-size: 0.7rem;
   letter-spacing: 0.03em;
-  padding: 0.2rem 0.45rem;
+  padding: 0.2rem 0.55rem;
   border: 1px solid var(--rule-strong);
+  border-radius: var(--r-p);
 }
 
 .estat.extret,
@@ -693,7 +694,9 @@ const metode = computed(() => {
   margin: 1.5rem 0 0;
   padding: 1rem 1.15rem;
   background: var(--paper-alt);
-  border-left: 3px solid var(--groc);
+  border: var(--vora);
+  border-left: 4px solid var(--groc);
+  border-radius: var(--r-s);
   color: var(--ink-soft);
   max-width: var(--mesura);
 }
@@ -706,7 +709,9 @@ const metode = computed(() => {
 .index-doc {
   margin-top: 1.5rem;
   border: var(--vora);
+  border-radius: var(--r-m);
   background: var(--paper-alt);
+  box-shadow: var(--ombra-1);
   padding: 0.75rem 1rem;
   max-width: var(--mesura-text);
 }

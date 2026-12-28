@@ -17,6 +17,7 @@
 //
 // Els fitxers generats no es versionen: surten de `dades/` a cada build.
 
+import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { mkdir, open, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
@@ -35,6 +36,53 @@ const AVUI = new Date().toISOString().slice(0, 10)
 
 const directori = JSON.parse(await readFile(resolve(DADES, 'municipis.json'), 'utf8'))
 const fitxaDe = new Map(directori.municipis.map((m) => [m.ine, m]))
+
+// L'empremta d'un document és el sha1 del blob de git del seu `.md`, que es pot
+// llegir de l'índex sense obrir el fitxer (issue #64). Amb 13 GB de corpus,
+// llegir-lo tot per calcular-ne el sha256 eren 144 s al runner. Els fitxers
+// modificats o sense versionar (en local, mentre s'edita) es calculen llegint-
+// los, perquè l'índex encara no els coneix. Només s'usa com a clau de cau de
+// `/text/...`: un canvi de fórmula no invalida res més.
+function empremtesDeGit() {
+  const mapa = new Map()
+  try {
+    const sortida = execFileSync('git', ['ls-files', '-s', '-z', '--', 'dades'], {
+      cwd: ARREL,
+      encoding: 'utf8',
+      maxBuffer: 512 * 1024 * 1024,
+    })
+    for (const entrada of sortida.split('\0')) {
+      if (!entrada) continue
+      const tab = entrada.indexOf('\t')
+      if (tab === -1) continue
+      const sha = entrada.slice(0, tab).split(/\s+/)[1]
+      if (sha) mapa.set(entrada.slice(tab + 1), sha.slice(0, 12))
+    }
+    // Un fitxer brut al disc no té per què coincidir amb el blob de l'índex.
+    const bruts = (args) => {
+      try {
+        return execFileSync('git', args, {
+          cwd: ARREL,
+          encoding: 'utf8',
+          maxBuffer: 64 * 1024 * 1024,
+        }).split('\0').filter(Boolean)
+      } catch {
+        return []
+      }
+    }
+    for (const cami of [
+      ...bruts(['diff', '--name-only', '-z', '--', 'dades']),
+      ...bruts(['diff', '--cached', '--name-only', '-z', '--', 'dades']),
+    ]) {
+      mapa.delete(cami)
+    }
+  } catch {
+    // Sense git (una còpia sense `.git`) es cau al càlcul llegint el fitxer.
+  }
+  return mapa
+}
+
+const empremtesGit = empremtesDeGit()
 
 // El portal de l'AOC respon al seu propi slug (`santjaumedellierca`), no al de la
 // carpeta (`sant-jaume-de-llierca`, que surt del nom). L'enllac `portal` del
@@ -226,15 +274,18 @@ for (const entrada of [...municipis.values()].sort((a, b) => a.ine.localeCompare
     // un text vell: `paraules` i `data` no canvien quan es corregeix una
     // transcripció sense tocar-ne la mida, i els documents transcrits a mà ni
     // tan sols els porten.
-    const empremta = createHash('sha256')
-      .update(await readFile(fitxer))
-      .digest('hex')
-      .slice(0, 12)
+    const rutaRelativa = relative(ARREL, fitxer).split(sep).join('/')
+    const empremta =
+      empremtesGit.get(rutaRelativa) ??
+      createHash('sha256')
+        .update(await readFile(fitxer))
+        .digest('hex')
+        .slice(0, 12)
     documents.push({
       ...meta,
       origen,
       // Ruta dins del repositori: es el que la funcio `/text/...` llegeix.
-      ruta: relative(ARREL, fitxer).split(sep).join('/'),
+      ruta: rutaRelativa,
       fitxer: `/text/${entrada.ine}/${nom}`,
       empremta,
     })
@@ -489,6 +540,7 @@ const pagines = [
   entradaSitemap(`${SITE}/cerca`, AVUI),
   entradaSitemap(`${SITE}/agents`, AVUI),
   entradaSitemap(`${SITE}/ordenances-fiscals`, AVUI),
+  entradaSitemap(`${SITE}/plans`, AVUI),
   entradaSitemap(`${SITE}/llms.txt`, AVUI),
 ]
 for (const m of resumMunicipis) {

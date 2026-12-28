@@ -1,6 +1,6 @@
 <script setup>
-import { computed, onMounted, ref } from 'vue'
-import { RouterLink } from 'vue-router'
+import { computed, onMounted, ref, watch } from 'vue'
+import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { carregaEstadistiques } from '@/lib/estadistiques.js'
 import { formataData, formataDecimal, formataNombre } from '@/lib/dades.js'
 import { FRANGES_POBLACIO, franjaPoblacio } from '@/lib/estat.js'
@@ -14,6 +14,43 @@ import Histograma from '@/components/Histograma.vue'
 // estàtic que es demana en obrir la vista (issue #69), no en arrencar l'app.
 const dades = ref(null)
 const carregant = ref(true)
+
+// Quatre vistes per no haver de recórrer una pàgina interminable. La vista va
+// a la URL (`?vista=portals`) perquè es pugui enllaçar.
+const VISTES = [
+  { clau: 'resum', nom: 'Resum' },
+  { clau: 'portals', nom: 'Portals' },
+  { clau: 'plens', nom: 'Plens' },
+  { clau: 'corpus', nom: 'Corpus' },
+]
+
+const route = useRoute()
+const router = useRouter()
+
+function vistaValida(valor) {
+  const text = String((Array.isArray(valor) ? valor[0] : valor) ?? '')
+  return VISTES.some((v) => v.clau === text) ? text : 'resum'
+}
+
+const vista = ref(vistaValida(route.query.vista))
+
+function triaVista(clau) {
+  if (vista.value === clau) return
+  vista.value = clau
+  const query = { ...route.query }
+  if (clau === 'resum') delete query.vista
+  else query.vista = clau
+  router.replace({ query }).catch(() => {})
+  document.getElementById('vistes')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+}
+
+watch(
+  () => route.query.vista,
+  (valor) => {
+    const nova = vistaValida(valor)
+    if (nova !== vista.value) vista.value = nova
+  }
+)
 
 onMounted(async () => {
   dades.value = await carregaEstadistiques()
@@ -346,8 +383,7 @@ const activitat = computed(() =>
       <p class="entradeta">
         Què s’ha pogut transcriure dels portals de transparència dels
         {{ formataNombre(xifres.municipis ?? 0) }} municipis, què s’hi publica i
-        què continua sent una pàgina buida. Totes les xifres surten de la
-        mateixa revisió dels portals.
+        què continua sent una pàgina buida.
       </p>
       <Xifres v-if="dades" :items="capcalera" />
     </header>
@@ -355,314 +391,299 @@ const activitat = computed(() =>
     <p v-if="carregant" class="buit" role="status">Carregant les dades del corpus…</p>
 
     <template v-else>
-      <section class="bloc-dades" aria-labelledby="dimensions-titol">
-        <div class="cap-seccio">
-          <h2 id="dimensions-titol" class="subtitular">Quatre dimensions, sense nota global</h2>
-          <p class="nota-dades">
-            Cada municipi té quatre xifres separades que es poden explicar una a
-            una: què publica l’ajuntament (cobertura i frescor) i què n’hem
-            pogut llegir nosaltres (lectura i fonts). No hi ha cap índex
-            compost ni cap número de 0 a 100 que les barregi. Cada rànquing va
-            per una dimensió i es pot filtrar per població i comarca.
+      <div id="vistes" class="pestanyes pestanyes-dades" role="group" aria-label="Vistes de les dades">
+        <button
+          v-for="v in VISTES"
+          :key="v.clau"
+          type="button"
+          class="pestanya"
+          :aria-pressed="vista === v.clau"
+          @click="triaVista(v.clau)"
+        >
+          {{ v.nom }}
+        </button>
+      </div>
+
+      <!-- ---------- Resum ---------- -->
+      <template v-if="vista === 'resum'">
+        <section class="bloc-dades" aria-labelledby="dimensions-titol">
+          <div class="cap-seccio">
+            <h2 id="dimensions-titol" class="subtitular">Quatre dimensions, sense nota global</h2>
+            <p class="nota-dades">
+              Cada municipi té quatre xifres separades: què publica l’ajuntament
+              (cobertura i frescor) i què n’hem pogut llegir nosaltres (lectura i
+              fonts). Cap índex compost no les barreja.
+            </p>
+          </div>
+          <Xifres :items="xifresDimensions" />
+          <p class="peu-dades">
+            Mitjanes sobre els municipis amb algun document. Cobertura i frescor
+            són baixes perquè gairebé la meitat dels apartats dels portals estan
+            en blanc; la lectura i les fonts depenen de nosaltres.
           </p>
-        </div>
-        <Xifres :items="xifresDimensions" />
-        <p class="peu-dades">
-          Les mitjanes són sobre els 944 municipis amb algun document. La
-          cobertura i la frescor ({{ xifres.dimensions?.cob ?? 0 }}% i
-          {{ xifres.dimensions?.fres ?? 0 }}%) són baixes perquè gairebé la
-          meitat dels apartats dels portals estan en blanc: és el que publiquen
-          els ajuntaments. La lectura ({{ xifres.dimensions?.lect ?? 0 }}%) i
-          les fonts depenen de nosaltres.
+        </section>
+
+        <section class="bloc-dades" aria-labelledby="ranquings-titol">
+          <div class="cap-seccio">
+            <h2 id="ranquings-titol" class="subtitular">Rànquings per dimensió</h2>
+            <p class="nota-dades">
+              Tria una dimensió i, si vols, una franja de població o una comarca.
+              El rànquing mostra els deu primers.
+            </p>
+          </div>
+
+          <div class="pestanyes" role="group" aria-label="Dimensió del rànquing">
+            <button
+              v-for="d in DIMENSIONS"
+              :key="d.clau"
+              type="button"
+              class="pestanya"
+              :aria-pressed="dimensio === d.clau"
+              @click="dimensio = d.clau"
+            >
+              {{ d.nom }}
+            </button>
+          </div>
+
+          <div class="eines filtres-ranquing">
+            <label class="camp">
+              <span class="etiqueta">Franja de població</span>
+              <select v-model="filtreFranja">
+                <option value="">Totes les franges</option>
+                <option v-for="f in FRANGES_POBLACIO" :key="f.id" :value="f.id">
+                  {{ f.nom }}
+                </option>
+              </select>
+            </label>
+            <label class="camp">
+              <span class="etiqueta">Comarca</span>
+              <select v-model="filtreComarca">
+                <option value="">Totes les comarques</option>
+                <option v-for="c in comarques" :key="c" :value="c">{{ c }}</option>
+              </select>
+            </label>
+            <button
+              v-if="filtreFranja || filtreComarca"
+              type="button"
+              class="boto"
+              @click="netejaFiltres"
+            >
+              Treu els filtres
+            </button>
+            <p class="recompte mono" aria-live="polite">
+              {{ formataNombre(quantsFiltrats) }} municipis
+            </p>
+          </div>
+
+          <p class="nota-dimensio">{{ dimensioActual.desc }}</p>
+
+          <Barres
+            v-if="barresDimensio.length"
+            :items="barresDimensio"
+            :etiqueta="`Rànquing de ${dimensioActual.nom}`"
+            llargues
+          />
+          <p v-else class="buit">No hi ha cap municipi amb aquests filtres.</p>
+        </section>
+      </template>
+
+      <!-- ---------- Portals ---------- -->
+      <template v-else-if="vista === 'portals'">
+        <section class="bloc-dades" aria-labelledby="seccions-titol">
+          <div class="cap-seccio">
+            <h2 id="seccions-titol" class="subtitular">Què hi ha a cada secció del portal</h2>
+            <p class="nota-dades">
+              Suma de les seccions dels {{ formataNombre(ingerits) }} municipis
+              revisats. Una pàgina en blanc no és informació: és un forat de
+              transparència.
+            </p>
+          </div>
+          <Barres :items="seccions" etiqueta="Seccions del portal per estat" llargues :numerada="false" />
+        </section>
+
+        <section class="bloc-dades" aria-labelledby="tipus-titol">
+          <div class="cap-seccio">
+            <h2 id="tipus-titol" class="subtitular">Què publiquen els ajuntaments</h2>
+            <p class="nota-dades">
+              Documents dels conjunts de dades oberts, per tipus, sumats als
+              {{ formataNombre(ingerits) }} municipis revisats.
+            </p>
+          </div>
+          <Barres :items="barresTipus" etiqueta="Documents per tipus" llargues />
+          <p class="peu-dades">
+            {{ formataNombre(documentsDeDades) }} documents venen dels conjunts de
+            dades i {{ formataNombre(documentsDePagina) }} són documents i
+            pàgines de la web oficial.
+          </p>
+        </section>
+
+        <section v-if="barresDominants.length" class="bloc-dades" aria-labelledby="dominant-titol">
+          <div class="cap-seccio">
+            <h2 id="dominant-titol" class="subtitular">De què va cada portal</h2>
+            <p class="nota-dades">
+              El tipus de document que cada ajuntament publica més, comptat per
+              municipis (no per volum de documents).
+            </p>
+          </div>
+          <Barres :items="barresDominants" etiqueta="Tipus dominant de cada municipi" llargues :numerada="false" />
+        </section>
+
+        <section v-if="manteniment" class="bloc-dades" aria-labelledby="manteniment-titol">
+          <div class="cap-seccio">
+            <h2 id="manteniment-titol" class="subtitular">Portals que no es mantenen</h2>
+            <p class="nota-dades">
+              De les seccions que declaren una data, quantes no s’han tocat des
+              del 2019.
+            </p>
+          </div>
+          <Histograma
+            :items="manteniment.franges"
+            etiqueta="Municipis per proporció de seccions parades"
+            destaca="primera"
+          />
+          <p class="peu-dades">
+            {{ formataNombre(xifres.portals_parats ?? 0) }} municipis tenen més de
+            la meitat de les seccions datades aturades.
+          </p>
+        </section>
+
+        <section v-if="activitat.length" class="bloc-dades" aria-labelledby="activitat-titol">
+          <div class="cap-seccio">
+            <h2 id="activitat-titol" class="subtitular">Quan van tocar el portal per última vegada</h2>
+            <p class="nota-dades">
+              Municipis segons l’any de la secció datada més recent que manté
+              l’ajuntament (sense els datasets que es refresquen sols).
+            </p>
+          </div>
+          <Histograma
+            :items="activitat"
+            etiqueta="Municipis per any de la darrera actualització pròpia"
+            destaca="cap"
+          />
+        </section>
+
+        <section class="bloc-dades" aria-labelledby="parats-titol">
+          <div class="cap-seccio">
+            <h2 id="parats-titol" class="subtitular">Els portals més parats</h2>
+            <p class="nota-dades">
+              Proporció de seccions amb data anterior al 2019, entre els
+              municipis amb almenys vint seccions datades.
+            </p>
+          </div>
+          <Barres :items="barresParats" etiqueta="Municipis amb més seccions parades" llargues />
+        </section>
+      </template>
+
+      <!-- ---------- Plens ---------- -->
+      <template v-else-if="vista === 'plens'">
+        <section class="bloc-dades" aria-labelledby="plens-titol">
+          <div class="cap-seccio">
+            <h2 id="plens-titol" class="subtitular">Plens per sota del mínim legal</h2>
+            <p class="nota-dades">
+              L’article 46.2.a de la Llei de bases del règim local demana una
+              sessió ordinària cada mes als municipis de més de 20.000 habitants,
+              cada dos mesos fins a 20.000 i cada tres mesos fins a 5.000.
+              {{ formataNombre(plens?.no_arriben ?? 0) }} municipis consten el
+              {{ anyActual }} per sota del mínim.
+            </p>
+          </div>
+          <Barres
+            v-if="barresPlens.length"
+            :items="barresPlens"
+            etiqueta="Municipis amb menys sessions ordinàries del Ple que el mínim legal"
+            llargues
+          />
+          <p class="peu-dades">
+            Això diu el que consta publicat, no el que passa a l’ajuntament: un
+            portal pot no penjar les actes o pot ser que no les hàgim trobat.
+          </p>
+        </section>
+
+        <section
+          v-if="plensSenseActa.length"
+          class="bloc-dades"
+          aria-labelledby="sense-acta-titol"
+        >
+          <div class="cap-seccio">
+            <h2 id="sense-acta-titol" class="subtitular">
+              Convocatòries de Ple sense acta publicada
+            </h2>
+            <p class="nota-dades">
+              Municipis que han convocat el Ple després de l’última acta que el
+              portal té publicada. La barra són els dies entre l’última acta i la
+              convocatòria. {{ formataNombre(plens?.sense_acta ?? 0) }} municipis.
+            </p>
+          </div>
+          <Barres
+            :items="plensSenseActa"
+            etiqueta="Municipis amb convocatòria de Ple posterior a l'última acta"
+            llargues
+          />
+          <p class="peu-dades">
+            És un senyal, no una acusació: la convocatòria pot ser recent i
+            l’acta encara no haver-se aprovat.
+          </p>
+        </section>
+      </template>
+
+      <!-- ---------- Corpus ---------- -->
+      <template v-else>
+        <section v-if="barresPerHabitant.length" class="bloc-dades" aria-labelledby="habitant-titol">
+          <div class="cap-seccio">
+            <h2 id="habitant-titol" class="subtitular">Qui publica més, per habitant</h2>
+            <p class="nota-dades">
+              Documents transcrits per cada mil habitants. En absolut sempre
+              guanyen les ciutats; per habitant es veu l’esforç de qui té menys
+              gent.
+            </p>
+          </div>
+          <Barres :items="barresPerHabitant" etiqueta="Documents per mil habitants" llargues />
+        </section>
+
+        <section class="bloc-dades" aria-labelledby="publica-titol">
+          <div class="cap-seccio">
+            <h2 id="publica-titol" class="subtitular">Qui publica més documents</h2>
+            <p class="nota-dades">
+              Els deu municipis amb més documents transcrits, de
+              {{ formataNombre(ingerits) }} revisats.
+            </p>
+          </div>
+          <Barres :items="barresDocuments" etiqueta="Municipis amb més documents transcrits" llargues />
+          <p class="peu-dades">
+            {{ formataNombre(totals.documents) }} documents i
+            {{ formataNombre(totals.pagines) }} pàgines en total.
+          </p>
+        </section>
+
+        <section v-if="rpuc" class="bloc-dades" aria-labelledby="rpuc-titol">
+          <div class="cap-seccio">
+            <h2 id="rpuc-titol" class="subtitular">El planejament urbanístic de tots els municipis</h2>
+            <p class="nota-dades">
+              El POUM o les normes subsidiàries no els publica l’ajuntament: són
+              al Registre de Planejament Urbanístic de Catalunya, de la
+              Generalitat. És l’única cosa que hi ha als 947 municipis.
+            </p>
+          </div>
+          <Xifres :items="xifresRpuc" />
+          <p class="peu-dades">
+            El planejament municipal és on hi ha els escaneigs: les NNSS dels
+            vuitanta no tenen capa de text.
+          </p>
+        </section>
+      </template>
+
+      <section class="acces-dades">
+        <p>
+          <strong>Aquestes xifres són obertes.</strong> Els documents i
+          l’històric complet també ho seran per als comptes.
         </p>
-      </section>
-
-      <!-- Rànquings per dimensió -->
-      <section class="bloc-dades" aria-labelledby="ranquings-titol">
-        <div class="cap-seccio">
-          <h2 id="ranquings-titol" class="subtitular">Rànquings per dimensió</h2>
-          <p class="nota-dades">
-            Tria una dimensió i, si vols, una franja de població o una comarca.
-            Mai no es comparen municipis de franges diferents quan es mira la
-            cobertura o la lectura.
-          </p>
-        </div>
-
-        <div class="pestanyes" role="group" aria-label="Dimensió del rànquing">
-          <button
-            v-for="d in DIMENSIONS"
-            :key="d.clau"
-            type="button"
-            class="pestanya"
-            :aria-pressed="dimensio === d.clau"
-            @click="dimensio = d.clau"
-          >
-            {{ d.nom }}
-          </button>
-        </div>
-
-        <div class="eines filtres-ranquing">
-          <label class="camp">
-            <span class="etiqueta">Franja de població</span>
-            <select v-model="filtreFranja">
-              <option value="">Totes les franges</option>
-              <option v-for="f in FRANGES_POBLACIO" :key="f.id" :value="f.id">
-                {{ f.nom }}
-              </option>
-            </select>
-          </label>
-          <label class="camp">
-            <span class="etiqueta">Comarca</span>
-            <select v-model="filtreComarca">
-              <option value="">Totes les comarques</option>
-              <option v-for="c in comarques" :key="c" :value="c">{{ c }}</option>
-            </select>
-          </label>
-          <button
-            v-if="filtreFranja || filtreComarca"
-            type="button"
-            class="boto"
-            @click="netejaFiltres"
-          >
-            Treu els filtres
-          </button>
-          <p class="recompte mono" aria-live="polite">
-            {{ formataNombre(quantsFiltrats) }} municipis
-          </p>
-        </div>
-
-        <p class="nota-dimensio">{{ dimensioActual.desc }}</p>
-
-        <Barres
-          v-if="barresDimensio.length"
-          :items="barresDimensio"
-          :etiqueta="`Rànquing de ${dimensioActual.nom}`"
-          llargues
-        />
-        <p v-else class="buit">No hi ha cap municipi amb aquests filtres.</p>
-        <p class="peu-dades">
-          El rànquing només mostra els deu primers del filtre triat i cap
-          posició global barreja dimensions. Les xifres de cada fila són les
-          mateixes quatre de la fitxa del municipi.
-        </p>
-      </section>
-
-      <section class="bloc-dades" aria-labelledby="seccions-titol">
-        <div class="cap-seccio">
-          <h2 id="seccions-titol" class="subtitular">Què hi ha a cada secció del portal</h2>
-          <p class="nota-dades">
-            Cada portal de transparència té les mateixes
-            {{ formataNombre(estadistiques.totals?.seccions ? Math.round(estadistiques.totals.seccions / ingerits) : 0) }}
-            seccions. Aquesta és la suma de les dels
-            {{ formataNombre(ingerits) }} municipis revisats.
-          </p>
-        </div>
-        <Barres :items="seccions" etiqueta="Seccions del portal per estat" llargues :numerada="false" />
-        <p class="peu-dades">
-          Una secció amb la pàgina en blanc no és informació: és un forat de
-          transparència. Les que només tenen el text de la pàgina tampoc no ho
-          són: hi ha la descripció de què hi hauria d’haver, no el document.
-        </p>
-      </section>
-
-      <section class="bloc-dades" aria-labelledby="tipus-titol">
-        <div class="cap-seccio">
-          <h2 id="tipus-titol" class="subtitular">Què publiquen els ajuntaments</h2>
-          <p class="nota-dades">
-            Documents dels conjunts de dades oberts, per tipus, sumats als
-            {{ formataNombre(ingerits) }} municipis revisats. La nota de sota diu
-            a quants municipis arriba cada tipus i quants documents en publica
-            cadascun.
-          </p>
-        </div>
-        <Barres :items="barresTipus" etiqueta="Documents per tipus" llargues />
-        <p class="peu-dades">
-          {{ formataNombre(documentsDeDades) }} documents venen dels conjunts de
-          dades (actes, pressupostos, ordenances…) i
-          {{ formataNombre(documentsDePagina) }} són documents i pàgines de la
-          web oficial, que no tenen un tipus comú.
-        </p>
-      </section>
-
-      <section v-if="barresDominants.length" class="bloc-dades" aria-labelledby="dominant-titol">
-        <div class="cap-seccio">
-          <h2 id="dominant-titol" class="subtitular">De què va cada portal</h2>
-          <p class="nota-dades">
-            El tipus de document que cada ajuntament publica més, comptat per
-            municipis. No és el mateix que la llista de dalt: un ajuntament amb
-            tres mil actes pot fer pujar el total sense que les actes siguin el
-            que més es publica al país.
-          </p>
-        </div>
-        <Barres :items="barresDominants" etiqueta="Tipus dominant de cada municipi" llargues :numerada="false" />
-      </section>
-
-      <section class="bloc-dades" aria-labelledby="plens-titol">
-        <div class="cap-seccio">
-          <h2 id="plens-titol" class="subtitular">Plens que consten per sota del mínim legal</h2>
-          <p class="nota-dades">
-            L’article 46.2.a de la Llei de bases del règim local demana al ple
-            una sessió ordinària cada mes als municipis de més de 20.000
-            habitants, cada dos mesos fins a 20.000 i cada tres mesos fins a
-            5.000. {{ formataNombre(plens?.no_arriben ?? 0) }} municipis amb
-            plens al corpus consten el {{ anyActual }} per sota del mínim.
-          </p>
-        </div>
-        <Barres
-          v-if="barresPlens.length"
-          :items="barresPlens"
-          etiqueta="Municipis amb menys sessions ordinàries del Ple que el mínim legal"
-          llargues
-        />
-        <p class="peu-dades">
-          Això diu el que consta publicat, no el que passa a l’ajuntament: un
-          portal pot no penjar les actes o pot ser que nosaltres no les hàgim
-          trobat. De {{ formataNombre(plens?.total_amb_dades ?? 0) }} municipis
-          amb alguna sessió al corpus, aquests són els que més lluny queden del
-          mínim.
-        </p>
-      </section>
-
-      <section
-        v-if="plensSenseActa.length"
-        class="bloc-dades"
-        aria-labelledby="sense-acta-titol"
-      >
-        <div class="cap-seccio">
-          <h2 id="sense-acta-titol" class="subtitular">
-            Convocatòries de Ple sense acta publicada
-          </h2>
-          <p class="nota-dades">
-            Municipis que han convocat el Ple després de l’última acta que el
-            portal té publicada. L’acta s’aprova a la sessió següent, així que
-            una convocatòria posterior vol dir que hi ha hagut una sessió de la
-            qual encara no consta l’acta. {{ formataNombre(plens?.sense_acta ?? 0) }}
-            municipis. La barra són els dies entre l’última acta i la
-            convocatòria.
-          </p>
-        </div>
-        <Barres
-          :items="plensSenseActa"
-          etiqueta="Municipis amb convocatòria de Ple posterior a l'última acta"
-          llargues
-        />
-        <p class="peu-dades">
-          És un senyal, no una acusació: la convocatòria pot ser d’una sessió
-          recent i l’acta encara no haver-se aprovat, o el portal pot no
-          publicar les actes. Es mira abans que el mínim legal de l’any surti
-          incomplert, i també quan ja no es veu (una sessió de desembre sense
-          acta no es nota fins l’any següent).
-        </p>
-      </section>
-
-      <section v-if="barresPerHabitant.length" class="bloc-dades" aria-labelledby="habitant-titol">
-        <div class="cap-seccio">
-          <h2 id="habitant-titol" class="subtitular">Qui publica més, per habitant</h2>
-          <p class="nota-dades">
-            Documents transcrits per cada mil habitants. En absolut sempre
-            guanyen les ciutats; per habitant es veu l’esforç de qui té menys
-            gent i menys pressupost.
-          </p>
-        </div>
-        <Barres :items="barresPerHabitant" etiqueta="Documents per mil habitants" llargues />
-      </section>
-
-      <section v-if="manteniment" class="bloc-dades" aria-labelledby="manteniment-titol">
-        <div class="cap-seccio">
-          <h2 id="manteniment-titol" class="subtitular">Portals que no es mantenen</h2>
-          <p class="nota-dades">
-            De les seccions que declaren una data, quantes no s’han tocat des
-            del 2019. Dels {{ formataNombre(manteniment.amb_contingut ?? ingerits) }}
-            municipis amb contingut, els {{ formataNombre(manteniment.amb_data) }}
-            que en declaren alguna.
-          </p>
-        </div>
-        <Histograma
-          :items="manteniment.franges"
-          etiqueta="Municipis per proporció de seccions parades"
-          destaca="primera"
-        />
-        <p class="peu-dades">
-          {{ formataNombre(xifres.portals_parats ?? 0) }} municipis tenen més de
-          la meitat de les seccions datades aturades. La data més recent del
-          portal no serveix per a això: les seccions que alimenta un dataset es
-          refresquen totes soles. Els altres
-          {{ formataNombre(manteniment.sense_data) }} dels
-          {{ formataNombre(manteniment.amb_contingut ?? ingerits) }} no
-          declaren cap data: no se’n pot dir res.
-        </p>
-      </section>
-
-      <section v-if="activitat.length" class="bloc-dades" aria-labelledby="activitat-titol">
-        <div class="cap-seccio">
-          <h2 id="activitat-titol" class="subtitular">Quan van tocar el portal per última vegada</h2>
-          <p class="nota-dades">
-            Municipis segons l’any de la secció datada més recent que manté
-            l’ajuntament. Les seccions que alimenta un dataset oficial es
-            refresquen totes soles i no diuen res de qui les manté.
-          </p>
-        </div>
-        <Histograma
-          :items="activitat"
-          etiqueta="Municipis per any de la darrera actualització pròpia"
-          destaca="cap"
-        />
-        <p class="peu-dades">
-          {{ formataNombre(manteniment?.amb_data_propia ?? 0) }} municipis
-          declaren alguna data pròpia. La resta no en declaren cap: no vol dir
-          que el portal estigui aturat, vol dir que no ho podem saber.
-        </p>
-      </section>
-
-      <section class="bloc-dades" aria-labelledby="parats-titol">
-        <div class="cap-seccio">
-          <h2 id="parats-titol" class="subtitular">Els portals més parats</h2>
-          <p class="nota-dades">
-            Municipis amb més proporció de seccions amb data anterior al 2019,
-            entre els que tenen almenys vint seccions datades.
-          </p>
-        </div>
-        <Barres :items="barresParats" etiqueta="Municipis amb més seccions parades" llargues />
-      </section>
-
-      <section v-if="rpuc" class="bloc-dades" aria-labelledby="rpuc-titol">
-        <div class="cap-seccio">
-          <h2 id="rpuc-titol" class="subtitular">El planejament urbanístic de tots els municipis</h2>
-          <p class="nota-dades">
-            El POUM o les normes subsidiàries no els publica l’ajuntament: són al
-            Registre de Planejament Urbanístic de Catalunya, que és de la
-            Generalitat. És l’única cosa que hi ha als 947 municipis.
-          </p>
-        </div>
-        <Xifres :items="xifresRpuc" />
-        <p class="peu-dades">
-          El planejament municipal és on hi ha els escaneigs: les NNSS dels
-          vuitanta no tenen capa de text. La transcripció hi va per tandes, i el
-          que queda pendent s’apunta a l’informe d’OCR.
-        </p>
-      </section>
-
-      <section class="bloc-dades" aria-labelledby="publica-titol">
-        <div class="cap-seccio">
-          <h2 id="publica-titol" class="subtitular">Qui publica més documents</h2>
-          <p class="nota-dades">
-            Els deu municipis amb més documents transcrits, de
-            {{ formataNombre(ingerits) }} revisats. La nota diu la comarca i la
-            població.
-          </p>
-        </div>
-        <Barres :items="barresDocuments" etiqueta="Municipis amb més documents transcrits" llargues />
-        <p class="peu-dades">
-          {{ formataNombre(totals.documents) }} documents i
-          {{ formataNombre(totals.pagines) }} pàgines en total. Un ajuntament
-          petit amb un portal complet en pot tenir més que un de gran que no hi
-          penja res.
-        </p>
+        <RouterLink class="boto-groc" to="/plans">Veure els plans</RouterLink>
       </section>
 
       <p class="enllac-dades">
         <RouterLink to="/">Torna al directori</RouterLink> ·
-        <RouterLink to="/cerca">Cerca dins del text</RouterLink>
+        <RouterLink to="/cerca">Cerca dins del text</RouterLink> ·
+        <RouterLink to="/agents">Per a agents d’IA</RouterLink>
       </p>
     </template>
   </div>
@@ -674,8 +695,29 @@ const activitat = computed(() =>
   border-bottom: 2px solid var(--ink);
 }
 
+.cap-dades .titular {
+  max-width: 22ch;
+}
+
 .cap-dades .xifres {
   margin-top: 2rem;
+}
+
+#vistes {
+  /* Les pestanyes són enganxoses sota la capçalera: enllaçar-hi no ha de
+     quedar tapat pel capdamunt. */
+  scroll-margin-top: 6rem;
+}
+
+.pestanyes-dades {
+  position: sticky;
+  top: 4.25rem;
+  z-index: 3;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(8px);
+  padding: var(--e-3) 0;
+  margin-bottom: 0;
+  border-bottom: var(--vora);
 }
 
 .bloc-dades {
@@ -695,38 +737,6 @@ const activitat = computed(() =>
   margin-top: var(--e-4);
 }
 
-/* ---- Pestanyes i filtres del rànquing ---- */
-
-.pestanyes {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0;
-  border: 1px solid var(--ink);
-  margin-bottom: var(--e-3);
-}
-
-.pestanya {
-  flex: 1 1 auto;
-  min-height: 44px;
-  padding: 0.5rem 0.9rem;
-  font: inherit;
-  font-size: var(--t-s);
-  background: var(--paper-alt);
-  color: var(--ink);
-  border: 0;
-  border-right: 1px solid var(--ink);
-  cursor: pointer;
-}
-
-.pestanya:last-child {
-  border-right: 0;
-}
-
-.pestanya[aria-pressed="true"] {
-  background: var(--ink);
-  color: var(--paper);
-}
-
 .filtres-ranquing {
   border-bottom: 0;
   padding-top: 0;
@@ -740,15 +750,42 @@ const activitat = computed(() =>
   color: var(--ink-soft);
 }
 
-.enllac-dades {
-  margin: 2.5rem 0 0;
+.acces-dades {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e-4);
+  margin: var(--e-6) 0 0;
+  padding: var(--e-5);
+  background: var(--paper-alt);
+  border: var(--vora);
+  border-left: 6px solid var(--groc);
+  border-radius: var(--r-m);
+  box-shadow: var(--ombra-1);
+}
+
+.acces-dades p {
+  margin: 0;
+  max-width: 56ch;
   font-size: var(--t-s);
+  color: var(--ink-soft);
+}
+
+.enllac-dades {
+  margin: var(--e-6) 0 0;
+  font-size: var(--t-s);
+}
+
+@media (max-width: 760px) {
+  .pestanyes-dades {
+    position: static;
+  }
 }
 
 @media (max-width: 640px) {
   .pestanya {
     flex: 1 1 40%;
-    border-bottom: 1px solid var(--ink);
   }
 }
 </style>

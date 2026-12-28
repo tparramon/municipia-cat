@@ -440,9 +440,10 @@ function teOrdre(sessio) {
   font-family: var(--mono);
   font-size: 0.75rem;
   cursor: pointer;
-  background: transparent;
-  border: 1px solid var(--rule);
-  padding: 0.25rem 0.6rem;
+  background: var(--paper-alt);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r-p);
+  padding: 0.25rem 0.7rem;
   color: var(--ink-soft);
 }
 
@@ -463,9 +464,11 @@ function teOrdre(sessio) {
 .selector select,
 .cerca input {
   font: inherit;
-  font-size: 0.85rem;
-  padding: 0.35rem 0.6rem;
-  border: 1px solid var(--rule-strong);
+  font-size: var(--t-s);
+  min-height: 44px;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--ink-faint);
+  border-radius: var(--radi);
   background: var(--paper-alt);
   color: var(--ink);
 }
