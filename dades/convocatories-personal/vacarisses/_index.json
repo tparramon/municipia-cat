@@ -16,13 +16,13 @@
  },
  "revisat": "2026-12-28",
  "resum": {
-  "total": 385,
-  "amb_text": 229,
+  "total": 386,
+  "amb_text": 230,
   "sense_document": 48,
   "sense_text": 0,
   "pendent_ocr": 15,
   "errors": 93,
-  "pagines": 1044,
+  "pagines": 1046,
   "ocr": 0,
   "pendents": 0
  },
@@ -6266,6 +6266,26 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/8216525",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2018-86c6bd",
+   "titol": "1 plaça de Monitor de casal i gent gran",
+   "data": "2018-11-12",
+   "url": "https://cido.diba.cat/oposicions/8216548",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&11/022018021777.pdf&1&9b014196545e77e1a281fe9cb4ed01b42111e10e8ee323880eb1c0446481463e",
+   "fitxer": "documents/CP-2018-86c6bd.md",
+   "pagines": 2,
+   "paraules": 693,
+   "sha256": "9521b05ece134fdb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
    "revisat_obsolet": null
   },
   {
