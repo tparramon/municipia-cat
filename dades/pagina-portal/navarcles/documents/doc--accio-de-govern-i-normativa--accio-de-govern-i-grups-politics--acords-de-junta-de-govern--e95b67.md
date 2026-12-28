@@ -1,0 +1,122 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e95b67"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08140"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/849881/4039348/2023-10-17_Extracte+acords+JGL/582325f0-b1e6-4add-a42f-63fb901ab07d"
+data: "2023-10-17"
+pdf: "https://www.seu-e.cat/documents/849881/4039348/2023-10-17_Extracte+acords+JGL/582325f0-b1e6-4add-a42f-63fb901ab07d"
+pagines: 2
+paraules: 607
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# Ajuntament de Navarcles 
+
+## **EXPOSICIÓ PÚBLICA** 
+
+### **EN COMPLIMENT DEL QUE ES DETERMINA A L’ARTICLE 75 d) DEL ROM MITJANÇANT AQUEST DOCUMENT S’EXPOSA AL PÚBLIC EXTRACTE DELS ACORDS ADOPTATS PER LA JUNTA DE GOVERN EN SESSIÓ DEL DIA 17/10/2023** 
+
+### **1.0.- APROVACIÓ DE L'ACTA DE LA SESSIÓ ANTERIOR DE DATA 10/10/2023** 
+
+### **2.0.- ÀREA DE SERVEIS AL TERRITORI** 
+
+2.1.- ATORGAMENT LLICÈNCIA URBANÍSTICA C/ FRANCESC MACIÀ, 1 I BONIFICACIÓ ICIO PER INSTAL.LACIÓ DE PLAQUES FOTOVOLTAIQUES 
+
+2.2.- ATORGAMENT LLICÈNCIA URBANÍSTICA C/ MONTCAU, 14 I BONIFICACIÓ ICIO PER 
+
+- INSTAL.LACIÓ DE PLAQUES FOTOVOLTAIQUES 
+
+2.3.- ATORGAMENT DEVOLUCIÓ FIANCES OBRA C/ SANTPEDOR, 29_720€ 
+
+- 2.4.-  APROVAR MEMÒRIA VALORADA INTERVENCIÓ EN EL TALÚS DEL PARC MARCEL.LÍ MONRÓS 
+
+### **3.0.- ÀREA DE SERVEIS GENERALS** 
+
+3.1.- PRORROGA CONTRACTE BASAT ACORD MARC EQUIPS D'IMPRESIÓ_ d’1any a comptar 
+
+des de l’1 de novembre de 2023. 
+
+<u>3.2.- PROPOSTA REDISTRIBUCIO HORES DEL CONTRACTE DE NETEJA DELS EDIFICIS</u> 
+
+|**LLOC SERVEI**|**REALITZACIÓ**<br>**SERVEI**|**HORES**<br>**SERVEI**<br>**DIÀRIES**|**HORES**<br>**SETMANA**|**MESOS**<br>**SERVEI**|
+|---|---|---|---|---|
+|**CASA DE LA VILA**|DILLUNS A<br>DIVENDRES|2,5|12,5|12|
+|**JUTJAT**|DILLUNS-DIMECRES|1|2|12|
+|**CEIP VERMELL**|DILLUNS A<br>DIVENDRES|11|55|10,25|
+|**CEIP VERD**|DILLUNS A<br>DIVENDRES|11|55|10,25|
+|**ESCOLA DE MUSICA**|DILLUNS A<br>DIVENDRES|2|10|10,5|
+|**BIBLIOTECA**|DILLUNS A<br>DIVENDRES|4|20|11,25|
+|**CENTRE CULTURAL:**|||||
+|**LAVABOS/BAR/PASSADISSOS**<br>**ACCÉS/KATNA NOU**|DILLUNS A<br>DIVENDRES|2,5|12,5|12|
+|**TEATRE AUDITORI**|DIVENDRES|4|4|12|
+|**LLAR INFANTS TINET**|DILLUNS A<br>DIVENDRES|7|35|11,25|
+|**ESPLAI D´AVIS**|DILLUNS-<br>DIMECRES-<br>DIVENDRES|1|3|12|
+|**SERVEIS SOCIALS**|DILLUNS A<br>DIVENDRES|1,5|7,5|12|
+|**KATNA VELL**|DILLUNS-<br>DIMECRES-<br>DIVENDRES|1|3|12|
+|**EDIFICI BRIGADA**|DILLUNS A<br>DIVENDRES|1|5|12|
+|**CEMENTIRI**|DIVENDRES|1|1|12|
+|**Complex esportiu 3 Pins**<br>(per comptes KATNA estiu)|DIMECRES|2|2|12|
+|**Reforç Centre Cultural**|DIVENDRES|1|1|12|
+
+
+Plaça de la Vila, 1  08270  Navarcles  Telf: 93 831 00 11  Fax: 93 827 01 14 e-mail: navarcles@diba.cat   www.navarcles.cat
+
+<!-- pàgina 2 -->
+
+# Ajuntament de Navarcles 
+
+|(per comptes KATNA estiu)|||
+|---|---|---|
+|**Menjador escola vermella**|DILLUNS A|1<br>5<br>10,25|
+|<br>(per comptes espais antic CAP)|DIVENDRES||
+|**VIDRES**|8 hores setmana +<br>3h/mes cada 3 mesos||
+
+
+### **4.0.- ÀREA DE SERVEIS A LES PERSONES** 
+
+### 4.1.- ATORGAMENT AJUTS INDIVIDUALITZATS 
+
+### <u>Atorgar</u> 
+
+|Núm. Expedient|DNI|CONCEPTE|Import|
+|---|---|---|---|
+|2021/1151|****4631*|Menjador escolar<br>(Endossatari)|67,98 €|
+
+
+Denegar 
+
+|Núm. Expedient|DNI|CONCEPTE|Import|
+|---|---|---|---|
+|2021/1441|***4264**|Subministramentllum|DENEGADA|
+|2021/1441|***8165**|Aliments|DENEGADA|
+
+
+### **5.0.- DIVERSOS** 
+
+5.1.- AUTORITZACIÓ RESERVA D'ESTACIONAMENT PER A PERSONES DE MOBILITAT REDUÏDA C/ UBACH, 21 
+
+5.2.- AUTORITZACIÓ INSTAL.LACIÓ CARPA INFORMATIVA I IL.LUMINACIÓ FAÇANA AJUNTAMENT DEL 19 AL 22 D'OCTUBRE DE 2023 
+
+5.3.- AUTORITZACIÓ ÚS TEMPORAL PISTA ATLETISME EL 22 D'OCTUBRE DE 2023 AL CLUB MOTOR NAVARCLES 2012 
+
+- 5.4.- AUTORITZAR PAS TERME MUNICIPAL ESCUDERIA MATHC "4A PUJADA A LA MATA" EL 18/11/2023 
+
+5.5.- AUTORITZACIÓ PAS TERME MUNICIPAL RALLYE 2000 VIRATGES  26/11/2023 
+
+### **6.0.- ASSUMPTES SOBREVINGUTS** 
+
+- 6.1.- PROPOSTA APROVACIO CONTRACTE MENOR CONSISTENT EN LA REDACCIO DEL PLA LOCAL DE SALUT DEL MUNICIPI DE NAVARCLES 
+
+6.2.- APROVACIÓ BASES I CONVOCATÒRIA TÈCNIC MITJÀ DE GESTIÓ DE SERVEIS GENERALS. OPO 23/07 
+
+### **7.0.- INFORMACIÓ DE SECRETARIA** 
+
+NO N’HI VA HAVER 
+
+Plaça de la Vila, 1  08270  Navarcles  Telf: 93 831 00 11  Fax: 93 827 01 14 e-mail: navarcles@diba.cat   www.navarcles.cat
+

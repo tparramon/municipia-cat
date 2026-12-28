@@ -1,0 +1,1066 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ffb5b6"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08235"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/4769266/18471211/JGL+2025-07.pdf/54d60e41-5b40-44db-9ac6-8d4cfc5c4b07"
+data: "2025"
+pdf: "https://www.seu-e.cat/documents/4769266/18471211/JGL+2025-07.pdf/54d60e41-5b40-44db-9ac6-8d4cfc5c4b07"
+pagines: 23
+paraules: 11300
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ACTA DE LA SESSIÓ ORDINÀRIA DE LA JUNTA  DE GOVERN LOCAL DE  DATA 17 DE FEBRER DE 2025 NÚM. JGL2025/7** 
+
+# **Identificació sessió** 
+
+**Caràcter** : ordinària **Data:** 17 de febrer de 2025 **Horari:** 18:00 a 18:30 h. **Lloc:** Sala de Plens 
+
+**Assisteixen:** 
+
+# **Alcaldessa** 
+
+Montserrat Garrido Romera 
+
+# **Tinents d’Alcalde** 
+
+1r Tinent d’alcalde Andreu Tresserras Sauleda 
+
+2n Tinenta d’alcalde Marta Boada Josep 
+
+3r Tinent d’alcalde Josep Parada Rafael 
+
+4r Tinenta d’alcalde Marta Romà Serra 
+
+# **Regidors convidats** 
+
+Mariona Massaguer Estruch 
+
+# **Secretari** 
+
+Miquel Sigalat Navarro 
+
+Existeix, en conseqüència, el “quòrum”  legal que fixa  l’article 112 del D.L. 2/2003, de 28 d’abril, pel qual s’aprova el Text Refós de la Llei municipal i de règim local de Catalunya, per a la vàlida celebració de la sessió per prendre acords en qualsevol majoria. 
+
+Per part de l’Alcaldia Presidència, es declara oberta la sessió i es passa a despatxar els assumptes que integren l’ordre del dia, resolent-se tots ells en els termes que a continuació es relacionen i per unanimitat, llevat que es digui el contrari. 
+
+# **Ordre del dia** 
+
+1. APROVACIÓ ESBORRANY ACTA SESSIÓ ANTERIOR 
+
+2. INTERVENCIÓ-COMPTABILITAT 
+
+3. ÀREA DE RECURSOS HUMANS 
+
+4. ÀREA D’URBANISME I HABITATGE 
+
+5. ÀREA DE PROMOCIÓ ECONÒMICA I TURISME 
+
+6. ASSABENTATS i INSTÀNCIES 
+
+
+1 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 2 -->
+
+# **1. APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR** 
+
+S’APROVA l’acta de la sessió ordinària de Junta de Govern Local de data 10 de febrer de 2025. 
+
+# **2. HISENDA** 
+
+# **2.1 PROPOSTA APLICAR TARIFA REDUÏDA DE LA TAXA DE RESIDUS DOMÈSTICS PER L’EXERCICI 2025 PER ÚS DE LA DEIXALLERIA MUNICIPAL.** 
+
+Aquest ajuntament d’acord amb les dades facilitades pel departament de medi ambient,  ha confeccionat el llistat de tots aquells habitatges que se’ls ha d’aplicar la tarifa reduïda de la taxa de residus domèstics per l’exercici 2025 per ús continuat dels seus usuaris a la deixalleria municipal durant tot l’any 2024. 
+
+Disposa l’article 5 de l’Ordenança Fiscal núm. 29, reguladora de la taxa per la prestació del servei de gestió de residus municipal que  la quota tributària consistirà en una quantitat fixa, per unitat de local, que es determinarà en funció de la naturalesa i el destí dels immobles i de la categoria del lloc, la plaça, el carrer o la via pública on estiguin situats. 
+
+El mateix article, en els punts de 2.1.A a 2.1.H,  disposa que per cada habitatge d’acord amb la seves característiques ( habitatges sense jardí, habitatges amb jardí inferior a 100 m2, habitatges amb jardí superior a 100m2, masies, disseminats i comunitats veïnals) se’ls aplicarà la tarifa corresponent d’acord amb el nombre de viatges que s’han fet a la deixalleria municipal, amb l’aplicació d’un 5% en el cas de 6 a 10 viatges i del 10% en el cas de més de 10 viatges. 
+
+En data 30 de desembre de 2024 el Ple d’aquest ajuntament va aprovar l’acord de delegar, clarificar, revocar i alhora especificar les funcions de gestió, inspecció i recaptació de determinats tributs i altres ingressos de dret públic, delegades a favor de la Diputació de Barcelona. En el punt novè disposa que  l’ajuntament es reserva la facultat de realitzar per si mateix i sense necessitat d’avocar de forma expressa la competència, les facultats d’aprovar determinades actuacions singulars de recaptació, concedir beneficis fiscals, realitzar liquidacions per a determinar els deutes tributaris o aprovar l’anul·lació total o parcial, de les liquidacions, respecte d’alguns dels tributs o ingressos de dret públic la gestió dels quals ha estat delegada en la Diputació de Barcelona, quan circumstàncies organitzatives, tècniques o de distribució competencial dels serveis municipals, ho facin convenient. 
+
+Vist l’informe emès pel secretari en data 13 de febrer de 2025 en sentit favorable a l’aplicació de la tarifa reduïda de la taxa de residus domèstics, padró 2025, per ús en més de 5 viatges durant l’any 2024 a  la deixalleria municipal. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcaldessa d’aquest Ajuntament, mitjançant Decret 517/23 de data 14 de juliol de 2023. 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+
+2 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 3 -->
+
+**PRIMER.-** APLICAR la tarifa reduïda de la taxa per la prestació del servei de gestió de residus domèstics per **<u>l’exercici 2025</u>** <u>d’acord amb la relació que figura a continuació</u> que comença per c. Abat Deàs, 27 2n i acaba per c. Xaloc, 8, amb un total de 461 habitatges, on s’especifica la tarifa a aplicar segons el nombre de viatges realitzats pels seus ocupants, propietaris o llogaters, a la deixalleria municipal durant l’any 2024. 
+
+**SEGON** .- NOTIFICAR el present acord a l’ORGT de la Diputació de Barcelona als efectes oportuns. 
+
+## **<u>BONIFICACIÓ DE TAXA RESIDUS DOMÈSTICS  PER US DEIXALLERIA - EXERCICI 2025</u>** 
+
+|**Núm.**|**REF. CADASTRAL**|**OBJECTE TRIBUTARI**|**Coef. bonif**|
+|---|---|---|---|
+|1|8557020 DG6085N-9003/|ABAT DEAS, 27 -2|10%|
+|2|8657208 DG6085N-0001/WD|ABAT DEAS, 3|10%|
+|3|8557016 DG6085N-0014/AM|ABAT DEAS, 33 -01 001 2|5%|
+|4|8557016 DG6085N-0010/UL|ABAT DEAS, 33 -01 EN 1|10%|
+|5|8556101 DG6085N-0009/GZ|ABAT DEAS, 36 -01 003 2|10%|
+|6|8657736 DG6085N-0001/OD|ABAT DEAS, 4|5%|
+|7|8456104 DG6085N-0002/BF|ABAT DEAS, 41 -01 002 1|5%|
+|8|8456109 DG6085N-0001/KD|ABAT DEAS, 49|10%|
+|9|8456114 DG6085N-0003/GG|ABAT DEAS, 63 -A 001 2|10%|
+|10|8456114 DG6085N-0005/JJ|ABAT DEAS, 63 -A AT 2|10%|
+|11|8456114 DG6085N-0022/TT|ABAT DEAS, 63 -D AT 1|5%|
+|12|8456808 DG6085N-0001/FD|ABAT DEAS, 68|10%|
+|13|7753013 DG6075S-0004/BB|AMADEU VIVES, 17 -01 00 17|5%|
+|14|7554601 DG6075S-0001/RJ|AMADEU VIVES, 23 -A|5%|
+|15|7554601 DG6075S-0003/YL|AMADEU VIVES, 23 -C|5%|
+|16|7956603 DG6075N-0001/MO|AMADEU VIVES, 4|10%|
+|17|7855611 DG6075N-0001/WO|AMADEU VIVES, 5|10%|
+|18|7856608 DG6075N-0001/UO|AMADEU VIVES, 6|10%|
+|19|7754408 DG6075S-0001/BJ|ANGEL GUIMERA, 11 -01 00 11|5%|
+|20|7754401 DG6075S-0005/UZ|ANGEL GUIMERA, 22 -01 BJ 1|5%|
+|21|8861507 DG6086S-0003/LJ|ANSELM CLAVE, 3 -01 001 2|10%|
+|22|7753013 DG6075S-0001/JJ|ANTONI GAUDI, 7 -01 00 7|10%|
+|23|9060406 DG6096S-0001/UL|ANTONI MAS BROSSA, 2 -A|10%|
+|24|9060407 DG6096S-0001/HL|ANTONI MAS BROSSA, 4|5%|
+|25|9060401 DG6096S-0001/IL|ANTONI MAS BROSSA, 8|5%|
+|26|6461201 DG6066S-0001/EU|BELLAVISTA-BELLAGUARDA, 23|5%|
+|27|6460404 DG6066S-0001/PU|BELLAVISTA-BELLAGUARDA, 23|10%|
+|28|8860016 DG6086S-0001/MG|BONAVENTURA ADROHER, 5|10%|
+|29|8860402 DG6086S-0009/JM|BONAVENTURA ADROHER, 6 -01 00 18|10%|
+|30|8860402 DG6086S-0010/GZ|BONAVENTURA ADROHER, 6 -01 00 20|10%|
+|31|8658353 DG6085N-0100/UG|BONAVISTA  7 -F  1 1|5%|
+|32|8658302 DG6085N-0003/TG|BONAVISTA, 11 -01 00 3|5%|
+|33|8759009 DG6085N-9002/|BONAVISTA, 14 -001|10%|
+
+
+3 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 4 -->
+
+|34|8759013 DG6085N-0007/BL|BONAVISTA,22 -01 002 2|5%|
+|---|---|---|---|
+|35|8760614 DG6086S-0002/GH|BONAVISTA, 28 -01 00 1|5%|
+|36|8760612 DG6086S-0002/BH|BONAVISTA, 32 -01 00 1|10%|
+|37|8760604 DG6086S-0001/BG|BONAVISTA, 48 -01 00 1|10%|
+|38|8760603 DG6086S-0002/SH|BONAVISTA, 50 -01 00 1|5%|
+|39|8760601 DG6086S-0001/HG|BONAVISTA, 54|5%|
+|40|8759006 DG6085N-0003/EG|BONAVISTA, 8 -01 00 2|5%|
+|41|8759014 DG6085N-0009/IZ|BUENOS AIRES, 3 -01 001 3|5%|
+|42|8658353 DG6085N-0087/ZY|BUENOS AIRES, 5 -E 001  2|5%|
+|43|0025049 00DG60H-0001/GL|CAN GASOFIA, 0|10%|
+|44|8863322 DG6086S-0001/IG|CAN PI, 2|10%|
+|45|8863323 DG6086S-0001/JG|CAN PI, 5|10%|
+|46|0008020 00DG60F-0001/YQ|CAN ROCA, 0|5%|
+|47|7754405 DG6075S-0003/KL|SANTIAGO RUSIÑOL, 16|10%|
+|48|7754404 DG6075S-0003/OL|SANTIAGO RUSIÑOL, 6|5%|
+|49|8761106DG6086S-0023/HD|Carretera Nacional 2 Nº9 3º2ª, 0|5%|
+|50|8761104 DG6086S-0020/KT|CARRETERA NACIONAL II, 13 -01 001 1|5%|
+|51|8761104 DG6086S-0024/XO|CARRETERA NACIONAL II, 13 -01 002 1|5%|
+|52|8761104 DG6086S-0027/WS|CARRETERA NACIONAL II, 13 -01 002 4|10%|
+|53|8761104 DG6086S-0097/TG|CARRETERA NACIONAL II, 13 -03 00 3|10%|
+|54|8761104 DG6086S-0050/HE|CARRETERA NACIONAL II, 15 -02 00 1|10%|
+|55|8761104 DG6086S-0051/JR|CARRETERA NACIONAL II, 15 -02 00 2|10%|
+|56|8761104 DG6086S-0074/AZ|CARRETERA NACIONAL II, 15 -02 005 4|5%|
+|57|8960002 DG6086S-0004/AK|CARRETERA NACIONAL II, 19 -A 002 1|10%|
+|58|8960008 DG6086S-0002/JH|CARRETERA NACIONAL II, 21 -01 00 1|10%|
+|59|8960007 DG6086S-0002/IH|CARRETERA NACIONAL II, 23 -01 001 1|5%|
+|60|8761106 DG6086S-0004/EK|CARRETERA NACIONAL II, 9 -Bx 4|5%|
+|61|8761106 DG6086S-0022/GU|CARRETERA NACIONAL II, 9-3 -1|5%|
+|62|9262010 DG6096S-0001/JL|COMTE BORRELL, 12|10%|
+|63|9262015 DG6096S-0002/JB|COMTE BORRELL, 22 -01 00 2|5%|
+|64|8657014 DG6085N-0009/YZ|CONSOLAT DE MAR, 18 -01 004 2|5%|
+|65|8657015 DG6085N-0001/UD|CONSOLAT DE MAR, 22|10%|
+|66|8657001 DG6085N-9001/|CONSOLAT DE MAR, 28 -001|10%|
+|67|8657723 DG6085N-0002/SF|CONSOLAT DE MAR, 45 -01 00 1|5%|
+|68|8657748 DG6085N-0002/XF|CONSOLAT DE MAR, 49 -01 001 1|10%|
+|69|8657008 DG6085N-0001/JD|CONSOLAT DE MAR, 6|5%|
+|70|8657731 DG6085N-0001/PD|CONSOLAT DE MAR, 61|10%|
+|71|8657009 DG6085N-9001/|CONSOLAT DE MAR, 8 -001 2|5%|
+|72|8560701 DG6086S-0023/YI|CONXITA BADIA, 1 -1B 001 2|10%|
+|73|8360407 DG6086S-0001/WG|CONXITA BADIA, 11 -A 001 1|5%|
+|74|8560228 DG6086S-0001/ZG|CONXITA BADIA, 12|5%|
+|75|8360407 DG6086S-0010/IZ|CONXITA BADIA, 13 -B 002 2|5%|
+
+
+4 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 5 -->
+
+|76|8560219 DG6086S-0001/DG|CONXITA BADIA, 14|10%|
+|---|---|---|---|
+|77|8360407 DG6086S-0014/SW|CONXITA BADIA, 15 -C 001 2|10%|
+|78|8360406 DG6086S-0024/PO|CONXITA BADIA, 17 -01 002 B|10%|
+|79|8360408 DG6086S-0004/FK|CONXITA BADIA, 23 -A 002 2|5%|
+|80|8360408 DG6086S-0012/LM|CONXITA BADIA, 25 -B 003 2|10%|
+|81|8560701 DG6086S-0053/RY|CONXITA BADIA, 3 -2B 001 2|5%|
+|82|8560701 DG6086S-0055/YI|CONXITA BADIA, 3 -2B 001 4|5%|
+|83|8560701 DG6086S-0059/PS|CONXITA BADIA, 3 -2B 002 4|5%|
+|84|8461713 DG6086S-0001/GG|CONXITA BADIA, 30|10%|
+|85|8461729 DG6086S-0001/JG|CONXITA BADIA, 32|10%|
+|86|8461712 DG6086S-0001/YG|CONXITA BADIA, 36|10%|
+|87|8461724 DG6086S-0001/KG|CONXITA BADIA, 38|10%|
+|88|8461711 DG6086S-0001/BG|CONXITA BADIA, 40|5%|
+|89|8461728 DG6086S-0001/IG|CONXITA BADIA, 42|10%|
+|90|8461710 DG6086S-0001/AG|CONXITA BADIA, 44|5%|
+|91|8360405 DG6086S-0015/KE|CONXITA BADIA, 5 -C 00 2|10%|
+|92|8360405 DG6086S-0004/PK|CONXITA BADIA, 9 -A 001 1|10%|
+|93|8360405 DG6086S-0007/DZ|CONXITA BADIA, 9 -A 002 2|10%|
+|94|8761106DG6086S-0016/SR|Crta Nacional II, 9 2n 2a , 0|5%|
+|95|9160604 DG6096S-0001/SL|DE LA MARINA, 8|5%|
+|96|7056813 DG6075N-0001/TO|DEL FARELL, 10|5%|
+|97|6956014 DG6065N-0001/ST|DEL FARELL, 11|10%|
+|98|6956009 DG6065N-0001/JT|DEL FARELL, 23|5%|
+|99|6956007 DG6065N-0001/XT|DEL FARELL, 27|10%|
+|100|6956005 DG6065N-0001/RT|DEL FARELL, 31|10%|
+|101|6956016 DG6065N-0001/UT|DEL FARELL, 7|10%|
+|102|7056814 DG6075N-0001/FO|DEL FARELL, 8|5%|
+|103|0007009 00DG60F-0001/WQ|DISSEMINATS, 0|10%|
+|104|0009032 00DG60F-0001/MQ|DISSEMINATS, 0|5%|
+|105|0013016 00DG60F-0001/UQ|DISSEMINATS, 0|10%|
+|106|0008018 00DG60F-0001/GQ|DISSEMINATS, 17|10%|
+|107|8958613 DG6085N-0007/ML|DOCTOR FUREST, 10 -01 001 1|5%|
+|108|8958613 DG6085N-0012/WZ|DOCTOR FUREST, 10 -01 003 2|10%|
+|109|8958611 DG6085N-0027/LP|DOCTOR FUREST, 16 -03 005 2|5%|
+|110|8958611 DG6085N-0034/MF|DOCTOR FUREST, 17 -04 004 1|5%|
+|111|8958610 DG6085N-0025/II|DOCTOR FUREST, 18 -01 002 1|10%|
+|112|8958608 DG6085N-0028/BA|DOCTOR FUREST, 23 -01 003 2|5%|
+|113|8958607 DG6085N-0005/JJ|DOCTOR FUREST, 23 -B 01 004 1|5%|
+|114|8958602 DG6085N-0003/HG|DOCTOR FUREST, 27 -01 002 1|10%|
+|115|8958624 DG6085N-0009/TZ|DOCTOR FUREST, 28 -01 002 C|10%|
+|116|8958624 DG6085N-0014/UM|DOCTOR FUREST, 28 -01 004 B|5%|
+|117|8958615 DG6085N-0003/FG|DOCTOR FUREST, 9 -01 002 1|10%|
+
+
+5 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 6 -->
+
+|118|7056801 DG6075N-0001/HO|DOCTOR MARQUES,10|10%|
+|---|---|---|---|
+|119|6958503 DG6065N-0001/HT|DOCTOR MARQUES, 14|10%|
+|120|7056803 DG6075N-0001/AO|DOCTOR MARQUES, 6|10%|
+|121|8862317 DG6086S-0046/KW|DOCTOR RIERA VAQUER, 1 -01 003 3|5%|
+|122|8862805 DG6086S-0015/RE|DOCTOR RIERA VAQUER, 12 -01 002 4|10%|
+|123|8862805 DG6086S-0018/UY|DOCTOR RIERA VAQUER, 12 -01 003 3|10%|
+|124|8862806 DG6086S-0008/OX|DOCTOR RIERA VAQUER, 14 -01 003 2|10%|
+|125|8862310 DG6086S-0001/FG|DOCTOR RIERA VAQUER, 15 -01 00 1|5%|
+|126|8862309 DG6086S-0001/OG|DOCTOR RIERA VAQUER, 17 -01 00 1|10%|
+|127|8862309 DG6086S-0004/SK|DOCTOR RIERA VAQUER, 17 -01 002 2|5%|
+|128|8862316 DG6086S-0010/TZ|DOCTOR RIERA VAQUER, 3 -01 003 1|5%|
+|129|8862315 DG6086S-0002/FH|DOCTOR RIERA VAQUER, 5 -01 00 2|5%|
+|130|8862314 DG6086S-0010/PZ|DOCTOR RIERA VAQUER, 7 -01 003 1|10%|
+|131|8862313 DG6086S-0008/WX|DOCTOR RIERA VAQUER, 9 -01 002 4|5%|
+|132|8862313 DG6086S-0011/WX|DOCTOR RIERA VAQUER, 9 -01 003 3|5%|
+|133|7753202 DG6075S-0009/UW|DOMÈNECH I MONTANER, 24 -01 00 1|10%|
+|134|7753202 DG6075S-0002/MK|DOMÈNECH I MONTANER, 38 -01 00 1|5%|
+|135|9462009 DG6096S-0001/LL|ENRIC MORERA, 11|10%|
+|136|9462007 DG6096S-0001/QL|ENRIC MORERA, 13|5%|
+|137|9462003 DG6096S-0001/AL|ENRIC MORERA, 23|10%|
+|138|9462002 DG6096S-0001/WL|ENRIC MORERA, 25|10%|
+|139|9462010 DG6096S-0001/QL|ENRIC MORERA, 9|5%|
+|140|7552305 DG6075S-0001/KJ|FARELL DEL, 8|10%|
+|141|8858101 DG6085N-9003/|FERROCARRIL, 2 -002 1|5%|
+|142|8858103 DG6085N-0002/SF|FERROCARRIL, 6 -01 001 1|5%|
+|143|8059608 DG6085N-0001/UD|GARBÍ, 2 -A 00 1|10%|
+|144|8059608 DG6085N-0011/FB|GARBÍ, 22 -A 00 1|10%|
+|145|8059608 DG6085N-0019/XT|GARBÍ, 3 -A 00 1|10%|
+|146|8059608 DG6085N-0002/IF|GARBÍ, 4 -A 00 1|5%|
+|147|8059608 DG6085N-0017/BE|GARBÍ, 7 -A 00 1|5%|
+|148|8059608 DG6085N-0004/PH|GARBÍ, 8 -A 00 1|5%|
+|149|8660810 DG6086S-0001/JG|GARROFERS, 16|10%|
+|150|8660813 DG6086S-0001/ZG|GARROFERS, 17|10%|
+|151|8660814 DG6086S-0001/UG|GARROFERS, 18|10%|
+|152|8660817 DG6086S-0001/AG|GARROFERS, 19|10%|
+|153|8559202 DG6085N-0001/SD|GARROFERS, 2|10%|
+|154|8660818 DG6086S-0001/BG|GARROFERS, 20|10%|
+|155|8559207 DG6085N-0001/AD|GARROFERS, 3|10%|
+|156|8559209 DG6085N-0001/YD|GARROFERS, 5|10%|
+|157|8759409 DG6085N-0001/ZD|HAVANA, 14|5%|
+|158|8759401 DG6085N-0010/QL|HAVANA, 2 -01 002 2|10%|
+|159|8759401 DG6085N-0014/TM|HAVANA, 2 -01 004 2|10%|
+
+
+6 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 7 -->
+
+|160|8759405 DG6085N-0001/ID|HAVANA,6|5%|
+|---|---|---|---|
+|161|8862824 DG6086S-9001/|HEROIS FRAGATA NUMÀNCIA, 10 -BX|5%|
+|162|8862317 DG6086S-0042/FZ|HEROIS FRAGATA NUMÀNCIA, 14 -01 002 9|5%|
+|163|8863320 DG6086S-0001/DG|HEROIS FRAGATA NUMÀNCIA, 18 -01 00 1|10%|
+|164|8862820 DG6086S-0010/AZ|HEROIS FRAGATA NUMÀNCIA, 2 -01 003 2|5%|
+|165|8863320 DG6086S-0002/FH|HEROIS FRAGATA NUMÀNCIA, 20 -01 00 2|10%|
+|166|8863320 DG6086S-0003/GJ|HEROIS FRAGATA NUMÀNCIA, 22 -01 00 3|10%|
+|167|8863321 DG6086S-0003/QJ|HEROIS FRAGATA NUMÀNCIA, 30 -03|10%|
+|168|8866214 DG6086N-0001/BU|HEROIS FRAGATA NUMÀNCIA, 46|10%|
+|169|8862821 DG6086S-0004/JK|HEROIS FRAGATA NUMÀNCIA, 6 -01 002 1|10%|
+|170|7856609 DG6075N-0001/HO|IGNASI IGLESIAS, 1|10%|
+|171|7956601 DG6075N-0001/TO|IGNASI IGLESIAS, 6|5%|
+|172|7856602 DG6075N-0001/XO|IGNASI IGLESIAS, 9|10%|
+|173|8457611 DG6085N-0060/YI|IGNASI MAS MORELL, 15 -01 002 1|10%|
+|174|8556109 DG6085N-0004/DH|IGNASI MAS MORELL, 2 -01 00 1|5%|
+|175|8557005 DG6085N-0002/XF|JACINT VERDAGUER, 22 -01 002 1|5%|
+|176|8558701 DG6085N-0386/LF|JACINT VERDAGUER, 34 -02 007 3|5%|
+|177|8457820 DG6085N-0019/LT|JACINT VERDAGUER, 9 -01 004 2|10%|
+|178|8457820 DG6085N-0062/QP|JACINT VERDAGUER, 9 -03 001 1|10%|
+|179|9060501 DG6096S-9001/|JAUME BALMES, 11|5%|
+|180|8961215 DG6086S-0003/ZJ|JAUME BALMES, 15|5%|
+|181|9059106 DG6095N-0001/TJ|JAUME BALMES, 2|10%|
+|182|8961214 DG6086S-0002/AH|JAUME BALMES, 25 -01 00 2|10%|
+|183|8961214 DG6086S-0004/DK|JAUME BALMES, 25 -01 00 4|10%|
+|184|9062019 DG6096S-0001/XL|JAUME I, 11 -A|10%|
+|185|9163610 DG6096S-0001/IL|JAUME I, 14|10%|
+|186|9062015 DG6096S-0001/OL|JAUME I, 15 -A|5%|
+|187|8559211 DG6085N-0001/BD|JOAN COROMINES, 10|5%|
+|188|8559215 DG6085N-0001/PD|JOAN COROMINES, 14|5%|
+|189|8559203 DG6085N-0001/ZD|JOAN COROMINES, 2|5%|
+|190|8561705 DG6086S-0001/IG|JOAN COROMINES, 21|5%|
+|191|8660803 DG6086S-0001/RG|JOAN COROMINES, 22|5%|
+|192|8660804 DG6086S-0001/DG|JOAN COROMINES, 24|10%|
+|193|8462604 DG6086S-0003/PJ|JOAN COROMINES, 35 -01 00 3|5%|
+|194|8660816 DG6086S-0001/WG|JOAN COROMINES, 36|10%|
+|195|8559204 DG6085N-0001/UD|JOAN COROMINES, 4|5%|
+|196|8660820 DG6086S-0001/AG|JOAN COROMINES, 40|10%|
+|197|8462603 DG6086S-0002/MH|JOAN COROMINES, 43 -02 00 1|5%|
+|198|8462603 DG6086S-0005/EL|JOAN COROMINES, 49 -05 00 1|10%|
+|199|8561409 DG6086S-0001/OG|JOAN COROMINES, 50|5%|
+|200|8561404 DG6086S-0001/PG|JOAN COROMINES, 52|10%|
+|201|8462602 DG6086S-0003/GJ|JOAN COROMINES, 55 -03 00 1|5%|
+
+
+7 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 8 -->
+
+|202|8561403 DG6086S-0002/WH|JOAN COROMINES, 56|10%|
+|---|---|---|---|
+|203|8462602 DG6086S-0004/HK|JOAN COROMINES, 57 -04 00 1|10%|
+|204|8561402 DG6086S-0001/GG|JOAN COROMINES, 58|10%|
+|205|8560223 DG6086S-0001/XG|JOAN COROMINES, 7|10%|
+|206|8562804 DG6086S-0001/IG|JOAN COROMINES, 82|5%|
+|207|8562802 DG6086S-0001/DG|JOAN COROMINES, 86|10%|
+|208|8560208 DG6086S-0001/PG|JOAN COROMINES, 9|10%|
+|209|8457807 DG6085N-0013/LX|JOAN MARAGALL, 12 -01 003 2|5%|
+|210|8457805 DG6085N-0013/QX|JOAN MARAGALL, 16 -01 001 2|10%|
+|211|8457805 DG6085N-0017/TE|JOAN MARAGALL, 16 -01 002 2|5%|
+|212|9463004 DG6096S-0001/WL|JOAQUIM POU I MAS, 12|10%|
+|213|8665118 DG6086N-0002/KI|JORDI CARRASCO I AZEMAR, 11|10%|
+|214|8665129 DG6086N-0002/ZI|JORDI CARRASCO I AZEMAR, 12 -B|10%|
+|215|8665119 DG6086N-0002/RI|JORDI CARRASCO I AZEMAR, 13 -B 00 1|10%|
+|216|8665130 DG6086N-0002/EI|JORDI CARRASCO I AZEMAR, 14 -B 01 BJ 1|5%|
+|217|8665120 DG6086N-0001/IU|JORDI CARRASCO I AZEMAR, 15 -A|10%|
+|218|8665120 DG6086N-0002/OI|JORDI CARRASCO I AZEMAR, 15 -B|10%|
+|219|8665131 DG6086N-0002/SI|JORDI CARRASCO I AZEMAR, 16 -B|5%|
+|220|8665123 DG6086N-0001/SU|JORDI CARRASCO I AZEMAR, 21 -A|10%|
+|221|8665115 DG6086N-0002/FI|JORDI CARRASCO I AZEMAR, 5 -B|10%|
+|222|8059635 DG6085N-0001/ID|JOSE M.TARRIDAS, 10|10%|
+|223|8059634 DG6085N-0001/XD|JOSE M.TARRIDAS, 12|10%|
+|224|8059638 DG6085N-0001/SD|JOSE M.TARRIDAS, 2|5%|
+|225|8059636 DG6085N-0001/JD|JOSE M.TARRIDAS, 6|5%|
+|226|7753010 DG6075S-0002/FK|JOSEP PLA, 7 -01 001 1|5%|
+|227|7554601 DG6075S-0007/PM|JOSEP TRUETA, 1|10%|
+|228|7554601 DG6075S-0013/DE|JOSEP TRUETA, 13|5%|
+|229|7554601 DG6075S-0009/SW|JOSEP TRUETA, 5|5%|
+|230|8456801 DG6085N-0006/WK|LA RIERA, 12 -01 001 2|5%|
+|231|8356207 DG6085N-0003/FG|LA RIERA, 16 -00 1|5%|
+|232|8356205 DG6085N-0003/LG|LA RIERA, 18 -01 001 1|10%|
+|233|8456807 DG6085N-0001/TD|LA RIERA, 5|5%|
+|234|8456805 DG6085N-9001/|LA RIERA, 8 -BX|10%|
+|235|8158202 DG6085N-0005/BJ|LLEVANT, 12 -01 001 1|5%|
+|236|8158202 DG6085N-0006/ZK|LLEVANT, 14 -01 001 2|5%|
+|237|8158218 DG6085N-0001/KD|LLEVANT, 18|10%|
+|238|8659724 DG6085N-0001/UD|MANUEL CARR.I FORMIGUERA, 12|10%|
+|239|8659727 DG6085N-0001/AD|MANUEL CARR.I FORMIGUERA, 14|5%|
+|240|8659709 DG6085N-0010/QL|MANUEL CARR.I FORMIGUERA, 19-2 -1        1|10%|
+|241|8659726 DG6085N-0001/WD|MANUEL CARR.I FORMIGUERA, 23|10%|
+|242|8558701 DG6085N-0293/BG|MANUEL CARR.I FORMIGUERA, 6 -01 001 1|5%|
+|243|8558701 DG6085N-0301/RX|MANUEL CARR.I FORMIGUERA, 6 -01 001 9|5%|
+
+
+8 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 9 -->
+
+|244|8558701 DG6085N-0307/PT|MANUEL CARR.I FORMIGUERA, 6 -01 002 4|10%|
+|---|---|---|---|
+|245|8558701 DG6085N-0292/LF|MANUEL CARR.I FORMIGUERA, 6 -01 BX 11|5%|
+|246|8659709DG6085N0013RX|Manuel Carrasco i Formiguera, 19 -2 2|10%|
+|247|8659709 DG6085N-0011/WB|Manuel Carrasco i Formiguera, 19-2 -1 2|5%|
+|248|8758031 DG6085N-0002/EF|MANZANILLO, 16 -01 001 1|10%|
+|249|8557033 DG6085N-0002/OF|MANZANILLO, 17 -01 00 1|5%|
+|250|8658327 DG6085N-0001/DD|MANZANILLO, 21 -01 00 1|10%|
+|251|8658325 DG6085N-0001/KD|MANZANILLO, 25|10%|
+|252|8658323 DG6085N-0002/QF|MANZANILLO, 29 -01 00 1|10%|
+|253|8658323 DG6085N-0004/EH|MANZANILLO, 29 -01 002 1|5%|
+|254|8557026 DG6085N-0001/KD|MANZANILLO, 3|5%|
+|255|8658322 DG6085N-9000/|MANZANILLO, 31 -BX|10%|
+|256|8658319 DG6085N-0001/FD|MANZANILLO, 37|10%|
+|257|8658315 DG6085N-0015/SQ|MANZANILLO, 45 -01 003 3|10%|
+|258|8758048 DG6085N-0004/HH|MANZANILLO, 46 -01 002 2|5%|
+|259|8758041 DG6085N-0001/LD|MANZANILLO, 48|10%|
+|260|8658313 DG6085N-0001/YD|MANZANILLO, 53|5%|
+|261|8658312 DG6085N-0001/BD|MANZANILLO, 55|5%|
+|262|8657210 DG6085N-0001/HD|MAR, 7|10%|
+|263|6348458 DG6064N-0001/JA|MARCH PASTOR, 16|10%|
+|264|9262022 DG6096S-0001/YL|MARESME, 18|10%|
+|265|9262019 DG6096S-0001/YL|MARESME, 24|5%|
+|266|8861214 DG6086S-0001/KG|MARIA PI, 10|10%|
+|267|8861215 DG6086S-0001/RG|MARIA PI, 12 -01 00 1|10%|
+|268|8862807 DG6086S-0006/HB|MARIA PI, 19 -A 002 1|5%|
+|269|8861210 DG6086S-0002/YH|MARIA PI, 2 -01 00 1|5%|
+|270|8862812 DG6086S-0001/YG|MARIA PI, 23|5%|
+|271|8862818 DG6086S-9999/|MARIA PI, 7 -2|5%|
+|272|8862826 DG6086S-0023/YI|MARIA PI, 9 -01 002 1|5%|
+|273|0012011 00DG60F-0001/EQ|MAS TORPI, 0|10%|
+|274|8964307 DG6086S-0001/HG|MEDITERRANI, 19|10%|
+|275|9164206 DG6096S-0001/AL|MEDITERRANI, 35|10%|
+|276|9062008 DG6096S-0001/LL|MEDITERRANI, 4|10%|
+|277|9164219 DG6096S-0001/OL|MEDITERRANI, 49|10%|
+|278|9265820 DG6096N-0001/SA|MEDITERRANI, 54|10%|
+|279|8964314 DG6086S-0001/YG|MEDITERRANI, 9|5%|
+|280|7456503 DG6075N-0001/DO|MERCE RODOREDA, 12|5%|
+|281|7456506 DG6075N-0001/JO|MERCE RODOREDA, 6|10%|
+|282|7456802 DG6075N-0001/HO|MERCE RODOREDA, 7|10%|
+|283|8462605 DG6086S-0004/BK|MIRADOR, 2 -04 00 1|10%|
+|284|9265825 DG6096N-0001/AA|MONTNEGRE, 6|5%|
+|285|9362603 DG6096S-0027/JH|MORÉ, 1 -01 008 3|10%|
+
+
+9 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 10 -->
+
+|286|9362603 DG6096S-0042/EW|MORÉ, 1 -02 004 3|10%|
+|---|---|---|---|
+|287|9362603 DG6096S-0029/LK|MORÉ, 1 -02 EN 2|5%|
+|288|9262016 DG6096S-0001/WL|NARCÍS MONTURIOL, 2|10%|
+|289|9265811 DG6096N-0001/RA|NARCÍS MONTURIOL, 3|10%|
+|290|8758608 DG6085N-0010/ZL|NOU, 16 -01 004 1|5%|
+|291|8758609 DG6085N-0001/QD|NOU, 18|5%|
+|292|8758610 DG6085N-0001/YD|NOU, 20|5%|
+|293|8758617 DG6085N-0007/YL|NOU, 34 -01 002 2|10%|
+|294|8758012 DG6085N-0005/RJ|NOU, 35 -01 001 2|10%|
+|295|8758012 DG6085N-0008/UB|NOU, 35 -01 002 1|10%|
+|296|8758619 DG6085N-0002/LF|NOU, 38 -01 00 2|10%|
+|297|8758619 DG6085N-0005/XJ|NOU, 38 -01 003 1|10%|
+|298|8758619 DG6085N-0006/MK|NOU, 38 -01 004 1|5%|
+|299|8758621 DG6085N-0001/OD|NOU, 42|10%|
+|300|8758622 DG6085N-0004/ZH|NOU, 44 -01 001 1|5%|
+|301|8858107 DG6085N-0007/UL|NOU, 52 -07 002 1|10%|
+|302|8758004 DG6085N-0006/YK|NOU, 55 -01 002 2|5%|
+|303|8461705 DG6086S-0001/HG|ONZE DE SETEMBRE, 14|5%|
+|304|8261416 DG6086S-0001/MG|ONZE DE SETEMBRE, 17|10%|
+|305|8261410 DG6086S-0001/GG|ONZE DE SETEMBRE, 19|10%|
+|306|8360408 DG6086S-0014/ZW|ONZE DE SETEMBRE, 2 -C 001 2|5%|
+|307|8360408 DG6086S-0015/XE|ONZE DE SETEMBRE, 2 -C 002 1|5%|
+|308|8360408 DG6086S-0017/QT|ONZE DE SETEMBRE, 2 -C 003 1|10%|
+|309|8261408 DG6086S-0001/QG|ONZE DE SETEMBRE, 25|5%|
+|310|8261407 DG6086S-0002/HH|ONZE DE SETEMBRE, 29 -B 00 1|10%|
+|311|8461726 DG6086S-0001/DG|ONZE DE SETEMBRE, 30|10%|
+|312|8261403 DG6086S-0001/WG|ONZE DE SETEMBRE, 45|10%|
+|313|8261401 DG6086S-0001/UG|ONZE DE SETEMBRE, 53|10%|
+|314|8560212 DG6086S-0001/LG|ONZE DE SETEMBRE, 54|10%|
+|315|8462605 DG6086S-0001/JG|ONZE DE SETEMBRE, 57 -01 00 1|5%|
+|316|8561703 DG6086S-0001/DG|ONZE DE SETEMBRE, 75|5%|
+|317|7754406 DG6075S-0002/EK|PAU CASALS, 4 -01 00 4|5%|
+|318|8859409 DG6085N-0004/HH|PAU SIMÓN, 18 -01 001 1|10%|
+|319|7355414 DG6075N-0001/GO|PERE COROMINES, 11|10%|
+|320|7555702 DG6075N-0001/XO|PERE COROMINES, 3 -00 1|10%|
+|321|7555701 DG6075N-0001/DO|PERE COROMINES, 5|5%|
+|322|7355415 DG6075N-0001/QO|PERE COROMINES, 9|10%|
+|323|8658353 DG6085N-0069/OJ|Plaça Sant Crsitòfol, 3 -B 1 001|10%|
+|324|8658353 DG6085N-0073/PK|Plaça Sant Crsitòfol, 4 -C 00-01|10%|
+|325|8557705 DG6085N-0008/PB|PLAÇA, 16 -01 00 1|5%|
+|326|8557705 DG6085N-0007/OL|PLAÇA, 16 -01 003 1|5%|
+|327|8657707 DG6085N-0001/DD|PLAÇA, 3|10%|
+
+
+10 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 11 -->
+
+|328|8556104 DG6085N-0003/DG|PLAÇA, 6 -01 002 1|10%|
+|---|---|---|---|
+|329|9562404 DG6096S-0001/TL|POMPEU FABRA, 1|10%|
+|330|6348402 DG6064N-0018/UW|PONENT, 2 -B 003 1|5%|
+|331|8859707 DG6085N-0002/IF|PUJADA DE SANT PAU, 1 -01 001 1|10%|
+|332|8859707 DG6085N-0003/OG|PUJADA DE SANT PAU, 1 -01 002 1|5%|
+|333|8859707 DG6085N-0004/PH|PUJADA DE SANT PAU, 1 -01 003 1|10%|
+|334|8858014 DG6085N-0001/PD|PUJADA DE SANT PAU, 20|10%|
+|335|8859413 DG6085N-0010/TL|PUJADA DE SANT PAU, 23 -01 002 2|5%|
+|336|8859705 DG6085N-0004/GH|PUJADA DE SANT PAU, 5 -01 003 1|5%|
+|337|9161804 DG6096S-0001/WL|RAMON BERENGUER, 8|10%|
+|338|7959205 DG6075N-0001/JO|RAMON PLANIOL CLARAMUNT, 1|10%|
+|339|8059604 DG6085N-0001/JD|RAMON PLANIOL CLARAMUNT, 15|5%|
+|340|8059606 DG6085N-0001/SD|RAMON PLANIOL CLARAMUNT, 21|5%|
+|341|8059607 DG6085N-0001/ZD|RAMON PLANIOL CLARAMUNT, 23|10%|
+|342|7959209 DG6075N-0001/UO|RAMON PLANIOL CLARAMUNT, 5 -A|10%|
+|343|7959208 DG6075N-0001/ZO|RAMON PLANIOL CLARAMUNT, 5 -B|5%|
+|344|8059616 DG6085N-0001/YD|RAMON PLANIOL CLARAMUNT, 6|10%|
+|345|08235A0 0100038-0001/DQ|ROCAS BLANCAS, 0|10%|
+|346|8760403 DG6086S-0005/UL|ROGER DE FLOR, 21 -01 002 1|10%|
+|347|8760403 DG6086S-0007/OZ|ROGER DE FLOR, 21 -01 003 1|10%|
+|348|8760403 DG6086S-0012/AM|ROGER DE FLOR, 21 -02 001 2|10%|
+|349|8860704 DG6086S-0004/LK|ROGER DE FLOR, 26 -01 001 1|5%|
+|350|8860710 DG6086S-0003/XJ|ROGER DE FLOR, 38 -01 002 1|10%|
+|351|9163622 DG6096S-0001/BL|ROGER DE LLURIA, 12|10%|
+|352|9163621 DG6096S-0001/AL|ROGER DE LLURIA, 14|10%|
+|353|9163111 DG6096S-0001/BL|ROGER DE LLURIA, 3|10%|
+|354|6550705 DG6065S-0001/AD|ROQUES BLANQUES, 10|5%|
+|355|6550706 DG6065S-0001/BD|ROQUES BLANQUES, 2 -A 00 1|10%|
+|356|6550706 DG6065S-0005/QJ|ROQUES BLANQUES, 4 -B 00 1|5%|
+|357|6550702 DG6065S-0001/UD|ROQUES BLANQUES, 5|10%|
+|358|6550706 DG6065S-0009/TZ|ROQUES BLANQUES, 6 -C 00 1|5%|
+|359|6550703 DG6065S-0001/HD|ROQUES BLANQUES, 7|5%|
+|360|6550704 DG6065S-0001/WD|ROQUES BLANQUES, 9|5%|
+|361|7754411 DG6075S-0002/ZK|SALVADOR ESPRIU, 27 -01 00 27|5%|
+|362|0018022 00DG60F-0001/DQ|SANT CEBRIÀ, 0|10%|
+|363|8059630 DG6085N-0004/SH|SANT CEBRIÀ, 6 -01 002 1|10%|
+|364|8658353 DG6085N-0079/HQ|SANT CRISTÒFOL, 5 - D 0 1|10%|
+|365|8457604 DG6085N-0001/ZD|SANT JAUME, 12|5%|
+|366|8457819 DG6085N-0001/XD|SANT JAUME, 27|10%|
+|367|8457605 DG6085N-0001/UD|SANT JAUME, 8|10%|
+|368|8457811 DG6085N-0001/LD|SANT JAUME, 9|5%|
+|369|8958304 DG6085N-0001/BD|SANT PAU, 0|5%|
+
+
+11 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 12 -->
+
+|370|8958306 DG6085N-0001/GD|SANT PAU,1|10%|
+|---|---|---|---|
+|371|8859106 DG6085N-0001/BD|SANT PAU, 31|5%|
+|372|8859105 DG6085N-0001/AD|SANT PAU, 33|10%|
+|373|8860010 DG6086S-0001/GG|SANT PAU, 44|5%|
+|374|8859425 DG6085N-0001/AD|SANT PAU, 8|10%|
+|375|8255107 DG6085N-0018/WR|SANT POL RESIDENCIAL, 0 -A 002 2|5%|
+|376|8255105 DG6085N-0022/IT|SANT POL RESIDENCIAL, 0 -B 001 2|10%|
+|377|8255105 DG6085N-0023/OY|SANT POL RESIDENCIAL, 0 -B 002 1|5%|
+|378|8255105 DG6085N-0024/PU|SANT POL RESIDENCIAL, 0 -B 002 2|10%|
+|379|8658336 DG6085N-0001/ZD|SANTA CLARA, 18|10%|
+|380|8659709 DG6085N-0002/LF|Santa Clara, 25 -2|10%|
+|381|8658339 DG6085N-0001/WD|SANTA CLARA, 26|10%|
+|382|8659718 DG6085N-0001/ED|SANTA CLARA, 3|5%|
+|383|8658343 DG6085N-9000/|SANTA CLARA, 34 -BX|5%|
+|384|8659704 DG6085N-0001/LD|SANTA CLARA, 37 -01 00 1|5%|
+|385|8658330 DG6085N-0001/DD|SANTA CLARA, 4|10%|
+|386|8658331 DG6085N-0001/XD|SANTA CLARA, 6|5%|
+|387|8659716 DG6085N-0002/OF|SANTA CLARA, 7 -01 001 1|5%|
+|388|8557033 DG6085N-0003/PG|SANTA VICTÒRIA, 1 -01 001 1|10%|
+|389|8658328 DG6085N-0004/WH|SANTA VICTÒRIA, 2 -01 003 1|10%|
+|390|8558701 DG6085N-0391/ZH|SANTA VICTÒRIA, 9 -03 001 2|10%|
+|391|8558701 DG6085N-0404/PT|SANTA VICTÒRIA, 9 -03 002 11|5%|
+|392|8558701 DG6085N-0405/AY|SANTA VICTÒRIA, 9 -03 002 12|5%|
+|393|8558701 DG6085N-0430/RX|SANTA VICTÒRIA, 9 -03 004 11|10%|
+|394|8558701 DG6085N-0452/BG|SANTA VICTÒRIA, 9 -03 006 7|10%|
+|395|8558701 DG6085N-0454/XJ|SANTA VICTÒRIA, 9 -03 006 9|10%|
+|396|7753010 DG6075S-0005/JZ|SANTIAGO RUSIÑOL, 1 -01 00 4|10%|
+|397|7753008 DG6075S-0003/QL|SANTIAGO RUSIÑOL, 13|5%|
+|398|7753016 DG6075S-0001/ZJ|SANTIAGO RUSIÑOL, 17|5%|
+|399|8761108 DG6086S-0034/LH|SENIA LA, 1 -01 003 1|10%|
+|400|8665114 DG6086N-0090/BM|SENIA LA, 2 -A 001 2|10%|
+|401|8665114 DG6086N-0098/TI|SENIA LA, 2 -B 001 2|10%|
+|402|8665114 DG6086N-0103/OS|SENIA LA, 2 -C 00 1|10%|
+|403|8665114 DG6086N-0107/DH|SENIA LA, 2 -C 002 1|10%|
+|404|8665114 DG6086N-0112/GK|SENIA LA, 2 -D 00 2|10%|
+|405|8665114 DG6086N-0118/ZQ|SENIA LA, 2 -D 003 2|10%|
+|406|8360401 DG6086S-0055/PI|SOT DE LA COMA, 10 -C 002 2|5%|
+|407|8360401 DG6086S-0050/TE|SOT DE LA COMA, 10 -C BJ 1|10%|
+|408|8360401 DG6086S-0062/FS|SOT DE LA COMA, 12 -D 002 1|10%|
+|409|8360403 DG6086S-0021/EY|SOT DE LA COMA, 14 -03 002 1|5%|
+|410|8360403 DG6086S-0009/BM|SOT DE LA COMA, 16 -02 00 1|5%|
+|411|8360403 DG6086S-0011/LX|SOT DE LA COMA, 16 -02 001 1|5%|
+
+
+12 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 13 -->
+
+|412|8560701 DG6086S-0001/DG|SOT DE LA COMA,2 -1A 00 1|10%|
+|---|---|---|---|
+|413|8560701 DG6086S-0005/JL|SOT DE LA COMA, 2 -1A 001 1|5%|
+|414|8360404 DG6086S-0109/OE|SOT DE LA COMA, 20 -A 002 2|5%|
+|415|8360404 DG6086S-0150/SY|SOT DE LA COMA, 20 -F 003 1|5%|
+|416|8360404 DG6086S-0144/OE|SOT DE LA COMA, 20 -F BJ 1|5%|
+|417|8360404 DG6086S-0159/ZG|SOT DE LA COMA, 20 -G 003 2|5%|
+|418|8360401 DG6086S-0038/XB|SOT DE LA COMA, 6 -A 002 1|5%|
+|419|8360401 DG6086S-0035/LJ|SOT DE LA COMA, 6 -A BJ 2|10%|
+|420|8360401 DG6086S-0044/WM|SOT DE LA COMA, 8 -B 001 1|10%|
+|421|8859804 DG6085N-0004/PH|TOBELLA, 13 -01 002 1|5%|
+|422|8859117 DG6085N-0002/QF|TOBELLA, 14 -01 00 1|5%|
+|423|8859808 DG6085N-0001/BD|TOBELLA, 21|5%|
+|424|8758001 DG6085N-0001/BD|TOBELLA, 3|10%|
+|425|8860703 DG6086S-9000/|TOBELLA, 31 -001|5%|
+|426|8859104 DG6085N-0008/OB|TOBELLA, 36 -01 002 1|5%|
+|427|8860706 DG6086S-0001/AG|TOBELLA, 37|5%|
+|428|8859103 DG6085N-1001/FA|TOBELLA, 38 -01 00 1|5%|
+|429|8859703 DG6085N-0019/OT|TOBELLA, 4 -01 +1 3|10%|
+|430|8859703 DG6085N-0013/EX|TOBELLA, 4 -01 003 1|5%|
+|431|8158214 DG6085N-0007/AL|TRAMUNTANA, 3 -01 001 4|10%|
+|432|8861217 DG6086S-0002/MH|VERGE DE MONTSERRAT, 12 -01 00 1|5%|
+|433|8861217 DG6086S-0003/QJ|VERGE DE MONTSERRAT, 12 -01 001 1|10%|
+|434|8961223 DG6086S-0001/KG|VERGE DE MONTSERRAT, 13|10%|
+|435|8961226 DG6086S-0001/XG|VERGE DE MONTSERRAT, 13 -B|10%|
+|436|8961221 DG6086S-0002/QH|VERGE DE MONTSERRAT, 19 -01 00 1|5%|
+|437|8961215 DG6086S-0001/LG|VERGE DE MONTSERRAT, 25|10%|
+|438|8961215 DG6086S-0010/WZ|VERGE DE MONTSERRAT, 27 -00 2|5%|
+|439|8961218 DG6086S-0001/MG|VERGE DE MONTSERRAT, 29 -01 00 1|5%|
+|440|8960005 DG6086S-0001/SG|VERGE DE MONTSERRAT, 42|10%|
+|441|8862303 DG6086S-0005/TL|VERGE DE MONTSERRAT, 5 -01 002 1|10%|
+|442|8861201 DG6086S-0003/XJ|VERGE DE MONTSERRAT, 6 -01 002 1|5%|
+|443|8862311 DG6086S-0005/RL|VERGE LA MERCE, 14 -01 BJ 1|10%|
+|444|8863310 DG6086S-0001/LG|VERGE LA MERCE, 17|10%|
+|445|8862306 DG6086S-0003/UJ|VERGE LA MERCE, 24 -01 00 1|10%|
+|446|8862306 DG6086S-0005/OL|VERGE LA MERCE, 28 -01 00 1|5%|
+|447|8863317 DG6086S-0001/DG|VERGE LA MERCE, 3|10%|
+|448|8862306 DG6086S-0006/PB|VERGE LA MERCE, 30 -01 00 1|10%|
+|449|8863305 DG6086S-0003/EJ|VERGE LA MERCE, 31 -03 00 1|10%|
+|450|8863304 DG6086S-0001/GG|VERGE LA MERCE, 39|10%|
+|451|8863315 DG6086S-0001/KG|VERGE LA MERCE, 7|5%|
+|452|8864242 DG6086S-0001/BG|VIA AUGUSTA, 13|5%|
+|453|8864251 DG6086S-0001/TG|VIA AUGUSTA, 17|10%|
+
+
+13 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 14 -->
+
+|454|8863301 DG6086S-0001/AG|VIA AUGUSTA,18|5%|
+|---|---|---|---|
+|455|8964301 DG6086S-0001/IG|VIA AUGUSTA, 20|10%|
+|456|8864246 DG6086S-0001/PG|VIA AUGUSTA, 5 -A|5%|
+|457|8864244 DG6086S-0001/GG|VIA AUGUSTA, 9 -A 01 00 1|10%|
+|458|7955601 DG6075N-0001/MO|VILLAR GRAU, 13|10%|
+|459|7754402 DG6075S-0005/HZ|VILLAR GRAU, 22 -01 00 22|10%|
+|460|7753006 DG6075S-0002/TK|VILLAR GRAU, 33|10%|
+|461|8158211 DG6085N-0001/QD|XALOC, 8|10%|
+
+
+# **2.2 PROPOSTA MODIFICACIÓ TARIFA PER HABITATGE D’ÚS TURÍSTIC DE LA TAXA PER PRESTACIÓ DE SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS, PADRÓ DE L’EXERCICI 2025.** 
+
+Aquest ajuntament ha confeccionat un llistat de baixes i modificacions per canvi d’ús de tots aquells habitatges que han estat exclosos i han sofert modificacions per canvi de titularitat durant l’exercici 2024 del padró corresponent a habitatges d’ús turístic (HUT),  a fi que s’excloguin i modifiquin del padró corresponent a la taxa per la prestació del servei de gestió de residus municipals per a **l’exercici 2025** , fet que suposarà una reducció, en els casos de baixa,  de tarifa d’un 10% per cada un dels habitatges, en funció de la classificació de cada tipus d’habitatge. 
+
+Disposa l’article 5 de l’Ordenança Fiscal núm. 29, reguladora de la taxa per la prestació del servei de gestió de residus municipal que la quota tributària consistirà en una quantitat fixa, per unitat de local, que es determinarà en funció de la naturalesa i el destí dels immobles i de la categoria del lloc, la plaça, el carrer o la via pública on estiguin situats. 
+
+El mateix article en el punt 2.1.H. disposa que per cada habitatge d’ús turístic, s’augmentarà un 10% la tarifa en funció de la seva classificació. 
+
+En data 30 de desembre de 2024 el Ple d’aquest ajuntament va aprovar l’acord de delegar, clarificar, revocar i alhora especificar les funcions de gestió, inspecció i recaptació de determinats tributs i altres ingressos de dret públic, delegades a favor de la Diputació de Barcelona. En el punt novè disposa que  l’ajuntament es reserva la facultat de realitzar per si mateix i sense necessitat d’avocar de forma expressa la competència, les facultats d’aprovar determinades actuacions singulars de recaptació, concedir beneficis fiscals, realitzar liquidacions per a determinar els deutes tributaris o aprovar l’anul·lació total o parcial, de les liquidacions, respecte d’alguns dels tributs o ingressos de dret públic la gestió dels quals ha estat delegada en la Diputació de Barcelona, quan circumstàncies organitzatives, tècniques o de distribució competencial dels serveis municipals, ho facin convenient. 
+
+Vist l’informe emès pel secretari en data 13 de febrer de 2025 en sentit favorable a l’aplicació de modificació de tarifes per les baixes i modificacions d’habitatges d’ús turístic pel padró de residus municipals de 2025. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcaldessa d’aquest Ajuntament, mitjançant Decret 517/23 de data 14 de juliol de 2023. 
+
+
+14 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 15 -->
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER.-** INCLOURE en el padró corresponent a la taxa per la prestació del servei de gestió de residus municipals de l’exercici 2025 la relació que figura a continuació, on 
+
+|**NÚM **|**OBJ.TRIBUTARI**|**REF. CADASTRAL**|**NIF**|**NIF**|**TARIFA**|**MODIFICACIONS**|
+|---|---|---|---|---|---|---|
+|1|CL SERRAT D'EN MAS   21|8866203DG6086N9002|XXX347XXX|XXX264XXX|5.2.1.C + HUT|CANVI TITULAR|
+|2|CL SERRAT D'EN MAS   23|8866203DG6086N9003|XXX347XXX|XXX264XXX|5.2.1.C + HUT|CANVI TITULAR|
+
+
+s’especifica cada un dels habitatges que han causat baixa i modificació per canvi de titularitat  durant l’exercici 2024 com habitatges d’ús turístic. 
+
+# **CANVI TITULARITAT HUT EFECTES 1 DE GENER DE 2025** 
+
+# **BAIXES HUT EFECTES 1 DE GENER DE 2025** 
+
+|**NÚM OBJ.TRIBUTÀRI**|**REF.CADASTRAL**|**TARIFA**|**MODIFICACIONS**|
+|---|---|---|---|
+|1 CL JAUME BALMES   29 B 001 2|8961231DG6086S0034KH|5.2.1.B|BAIXA HUT|
+|2 CL JAUME BALMES   29 C 00 1|8961231DG6086S0037ZL|5.2.1.B|BAIXA HUT|
+|3 CL VILLAR GRAU   46 A 00 3|7753014DG6075S0003TL|5.2.1.C|BAIXA HUT|
+
+
+**SEGON** .- NOTIFICAR el present acord a l’ORGT de la Diputació de Barcelona als efectes oportuns. 
+
+# **2.3 PROPOSTA D’ALTES, BAIXES I MODIFICACIONS DEL PADRÓ DE LA TAXA RESIDUS COMERCIALS, EXERCICI 2025** 
+
+Aquest ajuntament ha confeccionat les altes, baixes i modificacions de la taxa per la prestació del servei municipal complementari de recollida, tractament i eliminació de residus comercials pel padró corresponent a l’exercici 2025 d’acord amb les alteracions del padró d’activitats a data 1 de gener de 2025 
+
+Disposa l’article 8 de l’Ordenança Fiscal núm. 29, reguladora de la taxa per la prestació del servei municipal complementari de recollida, tractament i eliminació de residus comercials que constitueix el fet imposable de la taxa pel servei de gestió de residus comercials, la seva prestació per recollida, transport i tractament de residus comercials no perillosos, generats per l’activitat pròpia del comerç. 
+
+L’article 12è de la mateixa ordenança disposa que la prestació del servei de recollida, transport i tractament de residus comercials es merita en el moment que es sol·licita la prestació del servei. El període impositiu comprendrà l’any natural, excepte els supòsits d’inici o cessament en la prestació en que s’aplicarà: 
+
+- a) Quan s’iniciï l’activitat en el primer semestre, s’abonarà en concepte de taxa corresponent a aquell exercici la quota íntegra. Si l’inici de l’activitat té lloc en el segon semestre de l’exercici es liquidarà la meitat de la quota anual. 
+
+- b) Si es cessa en l’activitat durant el primer semestre de l’exercici procedirà la devolució parcial de quota ( la meitat). Si el cessament té lloc en el segon semestre, no procedirà retornar quantitat alguna. 
+
+En data 30 de desembre de 2024 el Ple d’aquest ajuntament va aprovar l’acord de delegar, clarificar, revocar i alhora especificar les funcions de gestió, inspecció i 
+
+
+15 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 16 -->
+
+recaptació de determinats tributs i altres ingressos de dret públic, delegades a favor de la Diputació de Barcelona. En el punt novè disposa que  l’ajuntament es reserva la facultat de realitzar per si mateix i sense necessitat d’avocar de forma expressa la competència, les facultats d’aprovar determinades actuacions singulars de recaptació, concedir beneficis fiscals, realitzar liquidacions per a determinar els deutes tributaris o aprovar l’anul·lació total o parcial, de les liquidacions, respecte d’alguns dels tributs o ingressos de dret públic la gestió dels quals ha estat delegada en la Diputació de Barcelona, quan circumstàncies organitzatives, tècniques o de distribució competencial dels serveis municipals, ho facin convenient. 
+
+Vist l’informe emès pel secretari  de data 14 de febrer de 2025 en sentit favorable a les modificacions, altes i baixes de de la taxa residus comercials, padró 2025. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcaldessa d’aquest Ajuntament, mitjançant Decret 517/23 de data 14 de juliol de 2023 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER.-** PROCEDIR A DONAR D’ALTA, BAIXES I MODIFICACIONS del padró corresponent a la taxa per la prestació del servei municipal complementari de recollida, tractament i eliminació de residus comercials de l’exercici 2025 d’acord amb la relació que figura a continuació que comença per l’ Av. Doctor Furest, 22 01 00 3 i acaba en cl. Consolat de Mar, 49 01 LC 1, amb un total de 15 registres. 
+
+|**L**|**LISTA T M ODIFICA CIONS A L **|**PA DR**|**Ó DE RE**|**SIDUS COM ERCIA LS -**|**EX ERCICI**|**2 0 2 5**||
+|---|---|---|---|---|---|---|---|
+|N.<br>**SITUA CIÓ LOCA L**|**REF. CA DA STRA L**|**B A IX A **|**A LTA**|**DESCRIP.COM PLEM .**|**M 2 A CT. **|**GRUP **|**M ODIFICA CIÓ**|
+|1 AV DOCTOR FUREST   22 01 00 3|8958608DG6085N0002 i 0003|||Restaurant|||Descripció complementària|
+|2 CL ABAT DEAS   34 01 00 1|8657704DG6085N0001OD|||Psicologa - Gabriela Diaz|||Descripció complementària|
+|3 CL FERROCARRIL    4 01 00 1|8858102DG6085N0001WD|BAIXA|||||Local tancat|
+|4 CL IGNASI M AS M ORELL   15 01 00 E|8457611DG6085N0050XQ||ALTA|Fisioterapia-Daniel de Celis|25|D|Alta activitat|
+|5 CL M ANZANILLO   15|8557032DG6085N0001XD||||160|F|M odif. Superfície|
+|6 CL NOU   13 01 00 1|8758023DG6085N0001ED|||Alimentació Dayrana 786 SL|102|F|Descripció complementària- Gruprebuig|
+|7 CL NOU   15 01 00 1|8758022DG6085N0001JP|BAIXA|||||Local tancat|
+|8 CL NOU   20|8758610DG6085N0001YD|BAIXA|||||Local tancat|
+|9 CL SANT GALDERIC   22|7166206DG6076N0003BT|||M agatzem industria|||Descripció complementària|
+|10 CL TOBELLA    2 B 001|8859708DG6085N9002|BAIXA|||||Local tancat|
+|11 M S AFORES ZONA|*002924GU90000|BAIXA|||||Local tancat|
+|12 PZ ANSELM CLAVE    1 BX-1 I BX-2|8861505DG6086S9001 i 9002||||60|C|M odificar superfície|
+|13 SANTA VICTORIA,5|8557034DG6085N0001JD|BAIXA|||||Local tancat|
+|14 TOBELLA,31|8860703DG6086S0001UG|||Restaurant Ca la M anolita|||Descripció complementària|
+|15 CL CONSOLAT DE M AR   49 01 LC 1|8657748DG6085N0001ZD|BAIXA|||||Local tancat|
+
+
+**SEGON** .- NOTIFICAR el present acord a l’ORGT de la Diputació de Barcelona als efectes oportuns. 
+
+# **3. RECURSOS HUMANS** 
+
+# **ADSCRIPCIÓ PROVISIONAL D’UNA FUNCIONÀRIA DE CARRERA, ADMINISTRATIVA C1, SRA. MARIA JOSÉ BENÍTEZ (EXP. 2025/32)** 
+
+# **Fets** 
+
+1. Mitjançant proposta de Junta de Govern Local, en data 25 de juny de 2024 es va disposar el nomenament de la senyora <mark>,</mark> amb DNI 
+
+***6550**, com a funcionària de carrera, de la plaça d’administrativa, grup de 
+
+
+16 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 17 -->
+
+classificació C, subgrup C1, nivell de destinació 19, amb data d’efectes 1 de juliol de 2024, a jornada completa amb disponibilitat, de dilluns a diumenge amb els descansos previstos a la llei, segons la jornada ordinària establerta a la corporació. 
+
+2. La Sra. ocupava, fins a 31 de gener de 2025, el lloc de treball codificat amb el número 6 a la RLT de l’Ajuntament, com a administrativa de l’OAC. El règim jurídic establert és de funcionari, de l’escala Administració General i subescala Administrativa que correspon al grup C1, amb un CD 19. 
+
+3. Per tal d’aconseguir l’adequada i eficient assignació dels recursos humans de què disposa l’Ajuntament, es va realitzar una valoració tècnica de gestió d’aquests recursos humans per part de l’àrea del mateix nom, juntament amb el suport especialitzat de la Diputació de Barcelona, amb la finalitat, també, de comparar la càrrega de treball i les funcions encomandes a les diferents unitats amb l’estructura administrativa i els recursos humans adscrits, i detectar possibles desequilibris en matèria de personal, analitzant especialment les funcions dels diversos llocs de treball d’atenció a la ciutadania així com el perfil de cadascuna de les persones que ocupen aquests llocs (amb qui s’ha mantingut entrevistes) i les seves habilitats relacionals i comunicatives. 
+
+4. De les valoracions tècniques anteriors s’ha resolt prioritzar alguns canvis d’adscripció de llocs de treball, els quals es poden produir dins de les mateixes unitats o també entre unitats diferents. 
+
+5. En data 11 de juny de 2024, mitjançant instància amb registre d’entrada núm. 2024/4594, la Sra. <mark>,</mark> va sol·licitar un canvi de lloc de treball dins del mateix Ajuntament de Sant Pol de Mar. 
+
+6. L’Ajuntament de Sant Pol de Mar disposava, des d’1 d’agost de 2024, d’una plaça vacant amb dotació pressupostària en la categoria d’administrativa C1 a l’àrea de Benestar Social, fet que va fer possible l’adscripció de la Sra. al lloc de treball esmentat amb data d’efectes 1 de febrer de 2025. 
+
+7. Actualment l’Ajuntament de Sant Pol de Mar disposa d’una plaça vacant amb dotació pressupostària en la categoria d’administrativa C1 a l’àrea de Serveis Municipals, que hauria de ser coberta de forma àgil en previsió de la futura jubilació de l’actual auxiliar administrativa, fet que fa possible adscriure-hi la Sra. amb data d’efectes 1 de març de 2025. 
+
+8. El canvi d’adscripció de llocs de treball té fonament legal a l’article 81 del TREBEP. L’apartat segon d’aquest precepte assenyala que “Les administracions públiques, de manera motivada, poden traslladar els seus funcionaris, per necessitats de servei o funcionals, a unitats, departaments o organismes públics o entitats diferents dels de la seva destinació, respectant les seves retribucions, condicions essencials de treball, modificant, si escau, l'adscripció dels llocs de treball de què siguin titulars”. La planificació dels Recursos Humans ha de basar-se en la consecució de la major eficàcia en la prestació del servei públic que té encomanat, mitjançant les tècniques i mesures previstes en la legislació vigent. El TREBEP en el seu capítol I del Títol V article 69 regula els instruments i tècniques de la planificació assenyalant en el seu apartat primer que: 
+
+
+17 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 18 -->
+
+_“La planificació dels recursos humans a les administracions públiques té com a objectiu contribuir a la consecució de l’eficàcia en la prestació dels serveis i de l’eficiència en la utilització dels recursos econòmics disponibles mitjançant la dimensió adequada dels seus efectius, la seva millor distribució, formació, promoció professional i mobilitat.”_ 
+
+9. Addicionalment, la Disposició Addicional 21ª de la Llei 30/1984, de 2 d’agost, de mesures per a la reforma de la funció pública, la qual no ha estat derogada pel TREBEP i, en conseqüència, manté la seva vigència, possibilita, tant a les comunitats autònomes com a les entitats locals, de conformitat amb les seves capacitats d’autoorganització, l’adopció de sistemes d’estructuració dels recursos humans mitjançant programes adaptats a les seves necessitats, mitjançant moltes de les mesures establertes en l’article 18 de la mateixa LMRFP. Per tant, la planificació i ordenació del personal té com a objectiu la consecució de l’eficàcia en la prestació dels serveis a la ciutadania i l’eficiència en la utilització dels recursos personals, econòmics, materials i tecnològics disponibles, sota criteris de coherència organitzativa, mitjançant la determinació dels efectius necessaris i la seva millor distribució. 
+
+10. L’Acord regulador de les condicions de treball dels empleats públics de l’Ajuntament de Sant Pol de Mar, en el seu Capítol 2, article 6, estableix el següent en referència a l’organització del treball: 
+
+“1. _L'organització del treball és competència de l'Ajuntament i té com a finalitat la distribució del personal en els diferents llocs de treball i l'assignació de feines i funcions corresponents, així com efectuar els canvis i les modificacions justificades que es creguin convenients per al millor desenvolupament dels treballs i la millor organització del personal._ 
+
+_2. La Corporació podrà assignar al seu personal funcions, tasques o responsabilitats diferents a les corresponents al lloc de treball que desenvolupen sempre que resultin adequades a la seva classificació, grau o categoria, quan les necessitats del servei ho justifiquin i sense disminució de les seves retribucions.”_ 
+
+11. Atenent a tot l’exposat fins ara, i a la situació anòmala i de necessitat de l’Ajuntament, s’han analitzat els sistemes extraordinaris de provisió de llocs de treball que poden permetre donar solució a la problemàtica plantejada, com són, la redistribució d’efectius, la permuta, l’assignació de funcions i, si s’escau, la modificació de l’RLT. 
+
+12. La Sra. compleix els requisits per ocupar el lloc de treball codificat amb el número 44 a la RLT de l’Ajuntament, el règim jurídic del qual és funcionarial i correspon al grup C1, amb un CD 19, i ha acceptat la nova adscripció. 
+
+# **Fonaments de dret** 
+
+- L’article 18 i la Disposició Addicional 21ª de la Llei 30/1984, de 2 d’agost, de mesures per a la reforma de la funció pública. 
+
+- La llei 23/1988, de 28 de juliol. 
+
+
+18 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 19 -->
+
+- El Decret 214/1990, de 30 de juliol, pel qual s'aprova el Reglament del personal al servei de les entitats locals. 
+
+- L’article 2 del Reial decret 28/1990, de 15 de gener. 
+
+- Els articles 59 i 61.1. del Reial decret 364/1995. 
+
+- El Decret 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública. 
+
+- El Decret legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el text refós de la Llei municipal i de règim local de Catalunya. 
+
+- L’article 91 de la Llei 3/2007, que regula el canvi d’adscripció de lloc de treball i les garanties respecte al personal en cas de canvi d’adscripció de lloc. 
+
+- Els articles 69 i 81 del text refós de la Llei de l’estatut bàsic de l’empleat públic (RDL 5/2015 de 30 d’octubre) 
+
+- L’article 6, capítol 2, de l’acord regulador de les condicions de treball dels empleats públics de l’Ajuntament de Sant Pol de Mar. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcaldessa d’aquest Ajuntament, mitjançant decret 2023/452, de data  27 de juny de 2023. 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER** . Adscriure, provisionalment, la Sra. <mark>,</mark> al lloc de treball codificat amb el número 44 a la RLT de l’Ajuntament de Sant Pol de Mar, com a funcionària de carrera, de l’escala d’administració general, grup C, subescala Administrativa C1, nivell de destinació 19. 
+
+**SEGON** . Establir la data d’efectes de l’adscripció el dia 1 de març de 2025. 
+
+**TERCER** . Imputar la despesa a càrrec de les partides corresponents del pressupost municipal vigent. 
+
+**QUART** . Notificar el present acord a la persona interessada, així com a les àrees d’Intervenció i Recursos Humans. 
+
+# **4. URBANISME** 
+
+# **4.1 PROPOSTA NO COMUNICADA EXP. 2025/11** 
+
+En data 7 de gener de 2025 amb RE 2025/55, s’ha rebut la instància i la documentació presentades per la Sra. <mark>,</mark> en nom i representació del Sr. realitzant una COMUNICACIÓ PRÈVIA D’OBRES per reforma 
+
+interior del menjador comú. 
+
+En data 31 de gener de 2025, l’arquitecte tècnica municipal ha emès informe de deficiències en el qual es conclou: 
+
+_“Vista la documentació presentada per a la sol·licitud de la llicència d’obres de referència, per poder continuar la tramitació de l’expedient caldrà esmenar las següents deficiències:_ 
+
+
+19 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 20 -->
+
+_- Les obres que es sol·liciten de Reforma interior menjador comú són obres que no estan contemplades dins de l'Ordenança reguladora d'obres subjectes a règim de comunicació prèvia, ja que es modifiquen envans interiors._ 
+
+_Per tant, no es pot autoritzar aquesta sol·licitud de llicència d'obres, de Reforma interior menjador comú.”_ 
+
+En data 12 de febrer de 2025, la Tècnica d’Administració General efectuà informe DESFAVORABLE la  sol.licitud presentada de comunicació prèvia d’obres sol·licitada per <mark>,</mark> per efectuar les obres de REFORMA INTERIOR MENJADOR COMÚ, al C/ SANT GALDERIC, 23 d’aquesta vila. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcaldessa d’aquest Ajuntament, mitjançant Decret 2023/452, de data 27 de juny de 2023. 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER.-** ENTENDRE com a **NO COMUNICADA** la comunicació d’obres, expedient número 2025/11, a nom de <mark>,</mark> per a reforma interior del menjador comú _,_ al c/ Sant Galderic, 23 _,_ pel següent **MOTIU:** 
+
+**1.** Per no  donar compliment de la Ordenança reguladora d'obres subjectes a règim de comunicació prèvia municipal. 
+
+**SEGON** .- COMUNICAR a la persona interessada que per poder realitzar les obres, cal, prèvia a la seva execució, obtenir la corresponent llicència d'obres municipal (no en RCP), presentant a l'Ajuntament la documentació tècnica de la reforma, juntament amb l'Assumeix del tècnic corresponent. 
+
+**TERCER.-** NOTIFICAR aquest decret a la persona interessat 
+
+# **4.2 PRORROGA FINALITZACIÓ OBRA, LLICÈNCIA OBRES 2021/1327** 
+
+A la Junta de Govern Local celebrada amb data 24 de febrer de 2022 s’atorga llicència d’obres majors a SELPRO, S.L., per a la construcció d’un HABITATGE UNIFAMILIAR AÏLLAT al C/ VIA AUGUSTA, 17 A d’aquesta vila. 
+
+En data 29 de gener de 2025 amb RE 2025/611, l’interessat sol·licita pròrroga per finalitzar  les obres. 
+
+D'acord amb els antecedents exposats, la TAG informa favorablement la pròrroga de la llicència 2021/1327, establint un termini màxim per finalitzar les obres de 18 mesos. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcaldessa d’aquest Ajuntament, mitjançant Decret 2023/452, de data 27 de juny de 2023. 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+
+20 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 21 -->
+
+**PRIMER.-** ATORGAR la pròrroga per finalitzar les obres de 18 mesos a la llicència d’obres amb núm. 2021/1327, sol·licitada per SELPRO, SL, amb NIF B58572645, per portar a terme la CONSTRUCCIÓ D’HABITATGE  UNIFAMILIAR AÏLLAT, al C/ Via Augusta, 17 A. 
+
+**SEGON.-** APROVAR provisionalment la liquidació tributària dels següents conceptes: 
+
+Base impossable  11.926,86€ 
+
+- Taxa per llicències urbanístiques 135,97€ 
+
+**TERCER** .- NOTIFICAR el present acord a l’organisme de gestió tributària i a  la persona interessada en forma reglamentària. 
+
+# **4.3 INFORME ANNEX 8 PLA DE SEGURETAT I SALUT DE L’OBRA “AMPLIACIÓ DE L'ESCOLA SANT PAU PER A RECONVERSIÓ EN INSTITUT-ESCOLA” (Exp. 2022/778)** 
+
+En data 29 de setembre de 2023 el Ple Municipal aprova definitivament el projecte “ **AMPLIACIÓ DE L'ESCOLA SANT PAU PER A RECONVERSIÓ EN INSTITUTESCOLA”.** 
+
+En data 11 de desembre de 2023, la Junta de Govern Local va aprovar l'informe i el Pla de seguretat i salut de les obres d'ampliació de l'Escola Sant Pau per a reconversió en Institut-Escola. 
+
+En data 10 de febrer de 2025, el Coordinador de Seguretat i Salut de les obres esmentades, Moisés Regalón Rejas, presenta l'Informe d'aprovació de l'annex 8 del Pla de Seguretat per a obres per a l'administració pública, juntament amb l'annex 8 del Pla de seguretat de salut, treballs en talús, redactat per l'empresa adjudicatària de les obres, CONSTRUCTORA D'ARO, SA. L'informe presentat és favorable, i demana que sigui considerat per a l'aprovació de l'annex 8 del Pla de seguretat i salut de l'obra per part de l'administració local. 
+
+Vist l’informe emès per l’arquitecta tècnica municipal, de data 13 de febrer de 2025. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcaldessa d’aquest Ajuntament, mitjançant Decret 2023/452, de data 27 de juny de 2023. 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER** .- APROVAR l’informe Annex 8, emès pel coordinador de seguretat i salut de l’obra de “ **AMPLIACIÓ DE L'ESCOLA SANT PAU PER A RECONVERSIÓ EN INSTITUT-ESCOLA”.** 
+
+**SEGON** .- APROVAR l’Annex 8 del Pla de seguretat i salut de l’obra “ **AMPLIACIÓ DE L'ESCOLA SANT PAU PER A RECONVERSIÓ EN INSTITUT-ESCOLA”.** 
+
+
+21 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 22 -->
+
+# **5. PROMOCIÓ ECONÒMICA** 
+
+# **PROPOSTA D’ACORD SOBRE LIQUIDACIÓ DE L’OCUPACIÓ DE LA VIA PÚBLICA AMB TAULES I CADIRES (Ca la Manolita) anualitat 2025** 
+
+Amb data 5 de febrer de 2025 (RE 854), la societat limitada STBOU, SL, amb CIF núm. B75407502 i adreça al C/ Tobella, 31, de Sant Pol de Mar, sol·licita llicència per ocupar part de la vorera enfront del seu establiment “Ca la Manolita”  amb 4 taules i 16 cadires, tal i com tenia l’anterior propietari de l’establiment “La Toma”, ubicades al C/ Tobella, 31 d’aquesta vila, durant tot l’any. 
+
+Vist l’informe favorable de l’enginyer municipal data 16 de gener de 2024, el qual es transcriu a continuació: 
+
+_“(...,), s’informa favorable a la implantació de les taules i cadires a la via pública al carrer Tobella, 31, amb_ _<u>un màxim de 3 taules entre escocell d’arbres i una altre taula al costat esquerre, amb un total de 16 cadires.</u>_ 
+
+_Estan prohibides les taules, cadires i ombrel·les amb publicitat segons el fixat a l’article 79 de l’ordenança de civisme publicada al BOPB el 15 d’octubre del 2012, (...,)._ 
+
+_Les ombrel·les no podran sobrevolar la calçada ni el pas peatonal lliure que ha de quedar de 1,80.”_ 
+
+Atès l’art. 57.2 del Decret 336/1988, de 17 d’octubre, pel qual s’aprova el Reglament de Patrimoni dels Ens Locals. 
+
+Vist el que disposa l’article 79.5 de la vigent Ordenança Municipal reguladora de la convivència a Sant Pol de Mar, on s’especifica que estan expressament prohibides les taules, les cadires i les ombrel·les amb publicitat. 
+
+Atès que és d’obligat compliment la resta  d’articulat sobre les terrasses a la via pública, recollit en la mateixa ordenança Municipal reguladora de la convivència a Sant Pol de Mar, en el seu _<u>Capítol XVI Ús comú especial de la via pública (arts. 75 a 89).</u>_ 
+
+Vist el que disposa l’article 6 de la vigent Ordenança Fiscal núm. 11, reguladora de la taxa per l’ocupació de terrenys d’ús públic amb taules i cadires amb finalitat lucrativa. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcalde d’aquest Ajuntament, mitjançant Decret 2023/452, de data 27 de juny de 2023. 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER:** Aprovar la liquidació de la taxa per ocupació de la via pública amb taules i cadires amb finalitat lucrativa per l’anualitat 2025, per a la Societat Limitada  STBOU, SL, amb CIF núm. B75407502 i adreça al C/ Tobella, 31, de Sant Pol de Mar, per ocupar part de la vorera enfront del seu l’establiment “Ca la Manolita”  amb 4 taules i 16 cadires, ubicades al C/ Tobella, 31 d’aquesta vila, durant tot l’any. 
+
+
+22 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 23 -->
+
+|**CONCEPTE**|**PREU per 1**|**Número de taules i**|**TOTAL A LIQUIDAR**|
+|---|---|---|---|
+||**taula i 4**<br>**cadires**|**cadires**||
+|Ocupació mitjançant taules i cadires|120 € (tot l’any)|4 taules i 16 cadires|**480,00 €**|
+
+
+**SEGON:** L’autorització queda condicionada a la presentación de la pòlissa de responsabilitat civil, conforme els elements que es disposin a la terrassa (taules, cadires i ombrel·les) estan assegurats. 
+
+**TERCER:** Notificar el present acord a l’interessat en la forma reglamentària, així  com a l’Organisme de Gestió Tributària de la Diputació de Barcelona per tal que procedeixi a la gestió del tribut liquidat en el present acord. 
+
+# **6. ASSABENTATS i INSTÀNCIES** 
+
+Es dóna compte dels documents i sol·licituds entrats per registre d’entrada des del núm.  971 fins el 1220 ambdós inclosos, donant-se els regidors per assabentats. 
+
+I sense més assumptes que tractar, la Sra. Alcaldessa aixeca la sessió, de la qual, com a Secretari, estenc aquesta acta. 
+
+**Alcaldessa** 
+
+**_Montserrat Garrido Romera_** 
+
+# **Secretari** 
+
+# **_Miquel Sigalat Navarro_** 
+
+
+23 
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació Url de validació Metadades** 
+
+_https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Classificador:Acta  -     Origen: Origen administració    Estat d'elaboració: Original**
+

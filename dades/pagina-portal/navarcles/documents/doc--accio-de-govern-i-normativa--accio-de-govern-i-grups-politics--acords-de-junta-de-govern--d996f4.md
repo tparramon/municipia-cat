@@ -1,0 +1,150 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d996f4"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08140"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/849881/16904238/2024-07-16_Extracte_acords_JGL/ae4c4bb6-09b9-442e-98e4-6f8abc301998"
+data: "2024-07-16"
+pdf: "https://www.seu-e.cat/documents/849881/16904238/2024-07-16_Extracte_acords_JGL/ae4c4bb6-09b9-442e-98e4-6f8abc301998"
+pagines: 3
+paraules: 845
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# Ajuntament de Navarcles 
+
+## **EXPOSICIÓ PÚBLICA** 
+
+### **EN COMPLIMENT DEL QUE ES DETERMINA A L’ARTICLE 75 d) DEL ROM MITJANÇANT AQUEST DOCUMENT S’EXPOSA AL PÚBLIC EXTRACTE DELS ACORDS ADOPTATS PER LA JUNTA DE GOVERN EN SESSIÓ DEL DIA 16/07/2024** 
+
+### **1.0.- APROVACIÓ DE L'ACTA DE LA SESSIÓ ANTERIOR** 
+
+Es va aprovar l’acta de la sessió anterior de data 09/07/2024 
+
+### **2.0.- ÀREA DE SERVEIS AL TERRITORI** 
+
+2.1.- APROVACIÓ INICIAL PROJECTE EXECUTIU INSTAL·LACIÓ FOTOVOLTAICA DE 90,055 KWP AUTOCOSUM COMPARTIT TEATRE-AUDITORI (RETIRAT DE LA JGL – NO ESTAVA PREVIST AL PRESSUPOST, LA SEVA APROVACIÓ LI CORRESPON AL PLE) 
+
+- 2.2.PROPOSTA APROVACIÓ INICIAL PROJECTE INSTAL·LACIÓ SOLAR FOTOVOLTAICA DE 98,4 KWP PER AUTOCONSUM COL·LECTIU AMB COMPENSACIÓ D’EXCEDENTS- PISTA COBERTA ESCOLA CATALUNYA (RETIRAT DE LA JGL – NO ESTAVA PREVIST AL PRESSUPOST, LA SEVA APROVACIÓ LI CORRESPON AL PLE) 
+
+### **3.0.- ÀREA DE SERVEIS GENERALS** 
+
+3.1.- DESESTIMAR LA SOL·LICITUD DE DEVOLUCIÓ DE FIANCES C/ VALENTÍ VINTRÓ, 
+
+46 
+
+3.2.- APROVACIÓ RELACIÓ DE FACTURES O/2024/27 
+
+**APROVAR** , de conformitat amb el que s’estableix a la base número 21 de les bases d’execució del pressupost la relació de factures número O/2024/27, que ascendeix a l’import de **(137.367,22€)** . 
+
+3.3.- ACCEPTACIÓ SUBVENCIONS RECURS ECONÒMIC CULTURA 2024 
+
+**ACCEPTAR** les subvencions atorgades per la Diputació de Barcelona en el marc del Catàleg 2024-2027: Xarxa de Governs Locals 2024 dels recursos Activitats culturals de la Festa Major de 2457,00€, Finançament de tallers i activitats formatives d’àmbit cultural de 2250,00€ Projectes culturals, Festivals artístics de 1500,00€ cadascuna 
+
+### **4.0.- ÀREA DE SERVEIS A LES PERSONES** 
+
+4.1.- ATORGAMENT SAD/O SAT 
+
+|**Núm.**|**DNI**|**Servei**|**Import taxa**|
+|---|---|---|---|
+|**Expedient**||||
+|2003/26|***0863**|Teleassistència|7,53 €|
+|2024/23|***9865**|Teleassistència|7,53 €|
+|2016/1479|***4089**|Teleassistència|7,53 €|
+|2015/877|***1496**|Teleassistència|Gratuït|
+
+
+4.2.- BONIFICACIÓ CASAL ESTIU 2024 
+
+Plaça de la Vila, 1  08270  Navarcles  Telf: 93 831 00 11  Fax: 93 827 01 14 e-mail: navarcles@diba.cat   www.navarcles.cat
+
+<!-- pàgina 2 -->
+
+# Ajuntament de Navarcles 
+
+|**COGNOMS, NOM NEN/A **|**IMPORT BECA**|**%**|**OBSERVACIONS**|
+|---|---|---|---|
+|MORAL PEÑA,IVAN|112,00 €|100%||
+|REGALADO BRETO,SONIA|192,00 €|100%||
+|REGALADO BRETO,MANUEL|182,40 €|100%||
+|IKER RAYA CUELLO|112,00 €|100%||
+|PAULA RAYA CUELLO|106,40 €|100%||
+|LOOR MORALES,ZOE AILIN|230,00 €|100%||
+|LOOR MORALES,KHLOE ISABEL|218,50 €|100%||
+|CAIZ MARTINEZ,MARIA|230,00 €|100%||
+|CAIZ MARTINEZ,SERGI|218,50 €|100%||
+|JULIA SARAIVA PALAU|0,00 €|0|DENEGADA(SUPERA EL LLINDAR)|
+|CARLA CORCOLES ABASCAL|230,00 €|100%||
+|BERTA CORCOLES ABASCAL|218,50 €|100%||
+|ADRIÀ PET SUÁREZ|0,00 €|0|DENEGADA(SUPERA EL LLINDAR)|
+|ERIC LOPEZ GARABOA|230,00 €|100%||
+|AISSA BARMOU LOUKILI|218,50 €|100%||
+|NABIL BARMOU LOUKILI|230,00 €|100%||
+|AMIR AISSAOUI SARIH|230,00 €|100%||
+|DAVID GRAU BELEN|230,00 €|100%||
+|SAMUEL CARDENAS SUAREZ|230,00 €|100%||
+|INASSE ATTAIBI|230,00 €|100%||
+|ISLAM ATTAIBI|218,50 €|100%||
+|RAYAN ATTAIBI|218,50 €|100%||
+|NERMIN BENABBOU|230,00 €|100%||
+|YASMIN BENNABBOU|218,50 €|100%||
+|ANWAR BENABBOU|218,50 €|100%||
+|IBRAHIM BENABBOU|218,50 €|100%||
+|AXEL RUBIRA MANCHADO|230,00 €|100%||
+|YOUSSEF EL OUASTANI|0,00 €|0|DENEGADA(SUPERA EL LLINDAR)|
+|FATIMAZHARA EL OUASTANI|0,00 €|0|DENEGADA(SUPERA EL LLINDAR)|
+|IMRANE EL OUASTANI|0,00 €|0|DENEGADA(SUPERA EL LLINDAR)|
+|ALAIN DUOCASTELLA VALLECILLOS|112,00 €|100%||
+|LLUC LOPEZ PAZ|230,00 €|100%||
+|WALTER URQUILLA RIVERA|0,00 €|0|DENEGADA(MANCA DOCUMENTACIÓ)|
+|AITANA URQUILLA RIVERA|0,00 €|0|DENEGADA(MANCA DOCUMENTACIÓ)|
+|GUILHERME ÁVILA MORAIS|0,00 €|0|DENEGADA(MANCA DOCUMENTACIÓ)|
+|LILA CANAL MERINO|230,00 €|100%||
+|JORDI CANAL URO|218,50 €|100%||
+|FLAVIA ITZANIA LOPEZ|230,00 €|100%||
+|MARIANA STEFANIV|192,00 €|100%||
+
+
+Plaça de la Vila, 1  08270  Navarcles  Telf: 93 831 00 11  Fax: 93 827 01 14 e-mail: navarcles@diba.cat   www.navarcles.cat
+
+<!-- pàgina 3 -->
+
+# Ajuntament de Navarcles 
+
+|EL KHALDI ROMAISSAE|230,00 €|100%|
+|---|---|---|
+|EL KHALDI BILAL|218,50 €|100%|
+|ALEX CORTES VILA|192,00 €|100%|
+|JEFERSOM FERNANDEZ CHAVARRIA|64,00 €|100%|
+|FADIMA SOW|230,00 €|100%|
+|KAMILA FERNANDA TUESTA LÓPEZ|230,00 €|100%|
+|WASSIM FACHAT ABBADI|230,00 €|100%|
+|RAFAEL VALERA BRUNIS|230,00 €|100%|
+|ALEX VALERA BRUNIS|218,50 €|100%|
+|GIANMARCO JAREF BEDON REINOSO|162,00 €|100%|
+|NEREA SERNA MUÑOZ|112,00 €|100%|
+|JOAN ALONSO LOPEZ|192,00 €|100%|
+|**TOTAL**|**8.722,80 €**||
+
+
+4.3.- APROVACIÓ JUSTIFICANTS SUBVENCIÓ COMERÇ "PEIXATERIA" 
+
+|**EXERCICI**|**BENEFICIARI**|**FINALITAT**|**QUANTIA**<br>**SUBVENCIO**|**EXPEDIENT**|**Aplicació**<br>**pressup. **|
+|---|---|---|---|---|---|
+|2023|Núria Liso Ballvé|Subvencionar el lloguer del<br>local per l’obertura de<br>comerç d’una peixateria<br>Dolors|1.529,40|X2023001581|4330<br>48903|
+
+
+### **5.0.- ASSUMPTES SOBREVINGUTS** 
+
+5.1.- ATORGAMENT LLICÈNCIA URBANÍSTICA C/ SARDANA, 10 5.2.- ATORGAMENT LLICÈNCIA URBANÍSTICA CRTA/ TALAMANCA, 13 5.3.- ATORGAMENT LLICÈNCIA URBANÍSTICA C/ SERRA DEL CADI, 4 5.4.- CONFORMITAT SUBCONTRACTACIÓ OBRA MAS AGUILAR. ACTUACIONS SEGUIMENT CONTRACTE 
+
+### **6.0.- INFORMACIÓ DE SECRETARIA** 
+
+NO N’HI VA HAVER 
+
+Plaça de la Vila, 1  08270  Navarcles  Telf: 93 831 00 11  Fax: 93 827 01 14 e-mail: navarcles@diba.cat   www.navarcles.cat
+
