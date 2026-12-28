@@ -1,0 +1,43 @@
+---
+id: "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--67adfc"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
+municipi: "08030"
+titol: "Despesa publicitat institucional (2023)"
+url: "https://seu-e.cat/documents/2298189/22071995/Despesa+publicitat+institucional++-+2023.pdf/1dbe6aa2-dc71-4358-8e9e-ae30ff82cfe6"
+data: "2023"
+pdf: "https://seu-e.cat/documents/2298189/22071995/Despesa+publicitat+institucional++-+2023.pdf/1dbe6aa2-dc71-4358-8e9e-ae30ff82cfe6"
+pagines: 1
+paraules: 450
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANY 2023** 
+
+|**Data**<br>**Aplicació**|**Import**|**Nom terc.**|**Text lliure**|
+|---|---|---|---|
+|22/02/2023 2023 491 22602|356,95 €|JOSEP MARIA PONCE ARABIA|JOSEP MARIA PONCE 1/2pàgina horitzontal de mides 203mm x 132mm - Anunciprogramació La Fabrica|
+|22/03/2023 2023 491 22602|317,55 €|EM 25 GLOBAL CREATIVITY S.L|EM25 GLOBAL- COL.LABORACIÓ PUBLICITARIA PANXING MARESME EDIC.187 FEBRER.23|
+|22/03/2023 2023 491 22602|163,35 €|EM 25 GLOBAL CREATIVITY S.L|EM25 GLOBAL- COL.LABORACIÓ PUBLICITARIA PANXING MARESME EDIC.188 MARÇ.23 ""FEM POP""|
+|02/05/2023 2023 491 22602|242,00 €|JOSEP MARIA PONCE ARABIA|JOSEP MARIA PONCE ARABIA- 1/4 depàgina horitzontal de mides 203mm x 64mm - Anunci Vila del llibre|
+|02/05/2023 2023 491 22602|338,80 €|EM 25 GLOBAL CREATIVITY S.L|EM 25 GLOBAL CREATIVITY SL COL.LABORACIÓ PUBLICITARIA PANXING MARESME EDIC.189 ABRIL.23 ""FESTA MAJOR DE CABRILS""|
+|02/05/2023 2023 491 22602|726,00 €|FRIMU XXI COMUNICACIO|FRIMU XXI Reportatge especial 2pàgines Entitats i Club Tennis Cabrils edició revista nº 62 / abril 2023|
+|31/05/2023 2023 491 22602|242,00 €|JOSEP MARIA PONCE ARABIA|JOSEP MARIA PONCE ARABIA-1/4 depàgina vertical de mides 99,5x132mm|
+|22/08/2023 2023 491 22602|318,23 €|EM 25 GLOBAL CREATIVITY S.L|EM25 GLOBAL CREATIVITY- COL.LABORACIÓ PANXING TOT MARESME JUL.23 EDIC.192 ""MUSICAB""|
+|22/08/2023 2023 491 22602|242,00 €|JOSEP MARIA PONCE ARABIA|JOSEP MARIA PONCE 1/4 depàgina vertical 99,5x132mm a Tribuna Maresme edició dejuliol(TM 391)|
+|06/09/2023 2023 491 22602|338,80 €|EM 25 GLOBAL CREATIVITY S.L|EM25 GLOBAL COL.LABORACIÓ PUBLICITARIA PANXING MARESME EDIC.193 AGOST.23 ""FESTA MAJOR STA.HELENA""|
+|20/09/2023 2023 491 22602|786,50 €|JOSEP MARIA PONCE ARABIA|JOSEP M. PONC Portada 235x73mm Anunci Mostra Gastronòmica + 1/4 depàgina vertical 99,5x132mm / 1/4 depàgina vertical 9|
+|17/10/2023 2023 491 22602|363,00 €|FRIMU XXI COMUNICACIO|FRIMU Reportatgepublicitari Nit de l'Esport de Cabrils - edició revista nº 66 / setembre 2023|
+|28/12/2023 2023 491 22602|318,23 €|EM 25 GLOBAL CREATIVITY S.L|EM 25 GLOBAL CRATIVITY- COL.LABORACIÓ PUBLICITARIA PANXING MARESME EDIC.197 DESEMBRE 2023 NADAL 2023|
+|30/12/2023 2023 491 22602|1.250,66 €|DIFUSIONS MARESME, S.L.|DIFUSIONS MARESME- PUBLICACIONS DE JUNY A DESEMBRE 2023|
+|20/09/2023 2023 491 22299|2.667,81 €|DIFUSIONS MARESME, S.L.|DIFUSIONS MARESME- PUBLICACIONS DE GENER A MAIG 2023|
+|Desglossatper cobrador|IMPORT|||
+|JOSEP MARIA PONCE ARABIA|1.869,45 €|||
+|EM 25 GLOBAL CREATIVITY S.L|1.794,96 €|||
+|FRIMU XXI COMUNICACIO|1.089,00 €|||
+|DIFUSIONS MARESME, S.L.|3.918,47 €|||
+|**Gast total**|8.671,88 €|||
+
