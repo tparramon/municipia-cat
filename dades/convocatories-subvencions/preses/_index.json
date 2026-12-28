@@ -14,15 +14,15 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/lespreses/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 12,
-  "amb_text": 1,
-  "sense_document": 1,
+  "amb_text": 2,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 10,
-  "pagines": 2,
+  "pagines": 4,
   "ocr": 0,
   "pendents": 0
  },
@@ -39,13 +39,14 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "lespreses.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-4a79f8",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-149991",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-ca9cb9",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-038035",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-18ea9e",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-d74437",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-53fd49",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-02c256",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-30609a",
@@ -216,26 +225,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-08b390",
    "titol": "XI Concurs literari de relats curt de les Preses, 2020 — Aprovació inicial (BOPG 34)",
    "data": "2020-02-19",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/34/20203401068.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/34/20203401068.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/34/20203401068.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/34/20203401068.pdf",
+   "fitxer": "documents/CS-2020-08b390.md",
+   "pagines": 2,
+   "paraules": 904,
+   "sha256": "a595b7d39669529c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/9793302",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-9e4eb3",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/8520961"
+   "fitxa": "https://cido.diba.cat/subvencions/8520961",
+   "revisat_obsolet": null
   }
  ]
 }

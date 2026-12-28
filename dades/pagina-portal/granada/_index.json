@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 701,
   "pagines": 135,
   "pagines_text": 54,
   "documents": 566,
-  "documents_text": 394,
+  "documents_text": 414,
   "sense_text": 94,
-  "errors": 150,
-  "paraules": 3098618,
+  "errors": 130,
+  "paraules": 3114408,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 50,
   "seccions_antigues": 3,
   "actualitzat_propi": "2026-07-29",
   "seccions_propies_amb_data": 16,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 6403
+  "pagines_pdf": 6419
  },
  "documents": [
   {
@@ -2246,22 +2246,22 @@
    "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b11cb1)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b14475",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c34ec5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08094",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2026/720fabea-5618-4d84-bd43-7a5c47607923/ACTA%20NUM%203%20PLE%20EXTRAORDINARI%2028-7-2026.pdf",
-   "data": "2026-07-28",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2026/720fabea-5618-4d84-bd43-7a5c47607923/ACTA%20NUM%203%20PLE%20EXTRAORDINARI%2028-7-2026.pdf",
+   "url": "https://media.seu-e.cat/acteca/809450006/2026/486b6429-c315-40ce-aacf-ef1ed8eade55/ACTA%20PLE%20ORDINARI%20NUM%202%20DEL%2026-5-2026.pdf",
+   "data": "2026-05-26",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2026/486b6429-c315-40ce-aacf-ef1ed8eade55/ACTA%20PLE%20ORDINARI%20NUM%202%20DEL%2026-5-2026.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2645,
-   "pagines": 6,
+   "paraules": 7006,
+   "pagines": 16,
    "extraccio": "text-natiu",
-   "sha256": "7220212c42666e3d2a9fd11ac48086ae69fcba66d4d6f79d5371eebd56171ead",
+   "sha256": "6b4b0f8630ff486816f560cc716e6267074604b65ea4dbb8a763e727202e445d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b14475.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c34ec5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c69714",
@@ -2300,24 +2300,6 @@
    "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e8a2b1)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c34ec5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08094",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2026/486b6429-c315-40ce-aacf-ef1ed8eade55/ACTA%20PLE%20ORDINARI%20NUM%202%20DEL%2026-5-2026.pdf",
-   "data": "2026-05-26",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2026/486b6429-c315-40ce-aacf-ef1ed8eade55/ACTA%20PLE%20ORDINARI%20NUM%202%20DEL%2026-5-2026.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 7006,
-   "pagines": 16,
-   "extraccio": "text-natiu",
-   "sha256": "6b4b0f8630ff486816f560cc716e6267074604b65ea4dbb8a763e727202e445d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c34ec5.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ef4de",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2334,6 +2316,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ef4de.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--660719",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08094",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/809450006/2025/e8aa8465-589a-4b03-a793-d20939698f04/ACTA%20PLE%20EXTRAORDINARI%20NUM%204%20DEL%208-7-2025.pdf",
+   "data": "2025-07-08",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2025/e8aa8465-589a-4b03-a793-d20939698f04/ACTA%20PLE%20EXTRAORDINARI%20NUM%204%20DEL%208-7-2025.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 3075,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "2f3d1c430154d3982d274ce6c87472270904f83a5910b217c30267b8974fc6ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--660719.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--586f6a",
@@ -2390,24 +2390,6 @@
    "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e93d21)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--660719",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08094",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2025/e8aa8465-589a-4b03-a793-d20939698f04/ACTA%20PLE%20EXTRAORDINARI%20NUM%204%20DEL%208-7-2025.pdf",
-   "data": "2025-07-08",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2025/e8aa8465-589a-4b03-a793-d20939698f04/ACTA%20PLE%20EXTRAORDINARI%20NUM%204%20DEL%208-7-2025.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 3075,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "2f3d1c430154d3982d274ce6c87472270904f83a5910b217c30267b8974fc6ee",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--660719.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e97d3b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2460,6 +2442,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a1881e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b14475",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08094",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/809450006/2026/720fabea-5618-4d84-bd43-7a5c47607923/ACTA%20NUM%203%20PLE%20EXTRAORDINARI%2028-7-2026.pdf",
+   "data": "2026-07-28",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2026/720fabea-5618-4d84-bd43-7a5c47607923/ACTA%20NUM%203%20PLE%20EXTRAORDINARI%2028-7-2026.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2645,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "7220212c42666e3d2a9fd11ac48086ae69fcba66d4d6f79d5371eebd56171ead",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b14475.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--085549",
@@ -2516,22 +2516,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--388d8f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27ed7b",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--012fca",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08094",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2024/011b4bf2-a503-4a46-8928-cf06a6b6739d/ACTA%20PLE%20EXTRAORDINARI%20NUM%202%20DEL%2015-4-2024.pdf",
-   "data": "2024-04-15",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2024/011b4bf2-a503-4a46-8928-cf06a6b6739d/ACTA%20PLE%20EXTRAORDINARI%20NUM%202%20DEL%2015-4-2024.pdf",
+   "url": "https://media.seu-e.cat/acteca/809450006/2024/01beed8d-0fa7-45cd-a82b-1a8b8b2d446b/acta%20ple%206-3-2024.pdf",
+   "data": "2024-03-06",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2024/01beed8d-0fa7-45cd-a82b-1a8b8b2d446b/acta%20ple%206-3-2024.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 845,
-   "pagines": 3,
+   "paraules": 1096,
+   "pagines": 17,
    "extraccio": "text-natiu",
-   "sha256": "bfd6da040cc7be02821c03978e888218dd750980d33dd9ca66cbe2cae9f1e755",
+   "sha256": "e027a02df9aa66901f19b37c972f565af0ef69d70c0743e7dc50f467c0b1f102",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27ed7b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--012fca.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4fe390",
@@ -2552,24 +2552,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4fe390.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--012fca",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08094",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2024/01beed8d-0fa7-45cd-a82b-1a8b8b2d446b/acta%20ple%206-3-2024.pdf",
-   "data": "2024-03-06",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2024/01beed8d-0fa7-45cd-a82b-1a8b8b2d446b/acta%20ple%206-3-2024.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1096,
-   "pagines": 17,
-   "extraccio": "text-natiu",
-   "sha256": "e027a02df9aa66901f19b37c972f565af0ef69d70c0743e7dc50f467c0b1f102",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--012fca.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--502f7f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2586,6 +2568,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--502f7f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87b147",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08094",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/809450006/2023/126d1a87-527a-4c8c-bd6c-0339afff9300/ACTA%20PLE%20NUM%2011%20DEL%2027-12-2023.pdf",
+   "data": "2023-12-27",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2023/126d1a87-527a-4c8c-bd6c-0339afff9300/ACTA%20PLE%20NUM%2011%20DEL%2027-12-2023.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 8145,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "7a35310dd1835e210e809391dd872bb2a3da966522225ca0e061e91c3301e5bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87b147.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--39b58d",
@@ -3954,23 +3954,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f7e68c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7968b4",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27ed7b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08094",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2015/5d68cc84-732c-4868-91e0-c98614d0428b/ACTA%20PLE%2016%20DESEMBRE%202015.pdf",
-   "data": "2015",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2015/5d68cc84-732c-4868-91e0-c98614d0428b/ACTA%20PLE%2016%20DESEMBRE%202015.pdf",
+   "url": "https://media.seu-e.cat/acteca/809450006/2024/011b4bf2-a503-4a46-8928-cf06a6b6739d/ACTA%20PLE%20EXTRAORDINARI%20NUM%202%20DEL%2015-4-2024.pdf",
+   "data": "2024-04-15",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2024/011b4bf2-a503-4a46-8928-cf06a6b6739d/ACTA%20PLE%20EXTRAORDINARI%20NUM%202%20DEL%2015-4-2024.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1689,
-   "pagines": 4,
+   "paraules": 845,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "9d1cadfe2af6d375db4dd7479c4d8b69d12238ee611b7312ac0c40be1a62ebc6",
+   "sha256": "bfd6da040cc7be02821c03978e888218dd750980d33dd9ca66cbe2cae9f1e755",
    "format": "pdf",
-   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7968b4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27ed7b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1186d3",
@@ -5733,23 +5732,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a5699d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6da310",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7968b4",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08094",
-   "titol": "Calendari i padrons fiscals per a l'any 2018 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&05/022018009317.pdf&1",
-   "data": "2018-05-02",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&05/022018009317.pdf&1",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/7498963",
-   "paraules": 3562,
-   "pagines": 12,
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/809450006/2015/5d68cc84-732c-4868-91e0-c98614d0428b/ACTA%20PLE%2016%20DESEMBRE%202015.pdf",
+   "data": "2015",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2015/5d68cc84-732c-4868-91e0-c98614d0428b/ACTA%20PLE%2016%20DESEMBRE%202015.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1689,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "5cb9eb1f7261e84e7c37bf3c6ad68cfc012afdad03a08d2e51131eb1b8726158",
+   "sha256": "9d1cadfe2af6d375db4dd7479c4d8b69d12238ee611b7312ac0c40be1a62ebc6",
    "format": "pdf",
+   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6da310.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7968b4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--673a09",
@@ -5809,23 +5808,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e91bc9.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--27c202",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6da310",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08094",
-   "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Matrícula de la quota municipal de l'IAE / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&03/022016004080.pdf&1",
-   "data": "2016-03-29",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&03/022016004080.pdf&1",
+   "titol": "Calendari i padrons fiscals per a l'any 2018 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&05/022018009317.pdf&1",
+   "data": "2018-05-02",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&05/022018009317.pdf&1",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/6317804",
-   "paraules": 1217,
-   "pagines": 6,
+   "fitxa": "https://cido.diba.cat/normativa_local/7498963",
+   "paraules": 3562,
+   "pagines": 12,
    "extraccio": "text-natiu",
-   "sha256": "7d4acbb9f396190c2306772c23a5f1ca9822c73b65ae4e22c0d0cd976106fd7e",
+   "sha256": "5cb9eb1f7261e84e7c37bf3c6ad68cfc012afdad03a08d2e51131eb1b8726158",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--27c202.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6da310.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f74a03",
@@ -5885,23 +5884,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a10395.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--871746",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--27c202",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08094",
-   "titol": "Calendari i padrons fiscals per a l'any 2014 — Exposició al públic — Matrícula de la quota municipal de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2014&03/022014006747.pdf&1",
-   "data": "2014-03-28",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2014&03/022014006747.pdf&1",
+   "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Matrícula de la quota municipal de l'IAE / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&03/022016004080.pdf&1",
+   "data": "2016-03-29",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2016&03/022016004080.pdf&1",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/445226",
-   "paraules": 1143,
+   "fitxa": "https://cido.diba.cat/normativa_local/6317804",
+   "paraules": 1217,
    "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "53a4bc5661dc9728a4799abe53524baecab9305ac8877d0bc04e786f5996c0ce",
+   "sha256": "7d4acbb9f396190c2306772c23a5f1ca9822c73b65ae4e22c0d0cd976106fd7e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--871746.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--27c202.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--31ab43",
@@ -6018,6 +6017,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--aa0570.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--871746",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08094",
+   "titol": "Calendari i padrons fiscals per a l'any 2014 — Exposició al públic — Matrícula de la quota municipal de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2014&03/022014006747.pdf&1",
+   "data": "2014-03-28",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2014&03/022014006747.pdf&1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/445226",
+   "paraules": 1143,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "53a4bc5661dc9728a4799abe53524baecab9305ac8877d0bc04e786f5996c0ce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--871746.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5896ca",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6063,21 +6081,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051230/B903_20051230_031_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051230/B903_20051230_031_041.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b34fa7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "08094",
-   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 71)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/03/20060324/BOPB_20060324_013_015.pdf",
-   "data": "2006-03-24",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/203529",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/03/20060324/BOPB_20060324_013_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/03/20060324/BOPB_20060324_013_015.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--29f30a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6093,19 +6096,19 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041231/B911_20041231_003_018.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041231/B911_20041231_003_018.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--bd8a65",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b34fa7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08094",
-   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 66)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050318/BOPB_20050318_046_047.pdf",
-   "data": "2005-03-18",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 71)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/03/20060324/BOPB_20060324_013_015.pdf",
+   "data": "2006-03-24",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/146669",
+   "fitxa": "https://cido.diba.cat/normativa_local/203529",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050318/BOPB_20050318_046_047.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050318/BOPB_20050318_046_047.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/03/20060324/BOPB_20060324_013_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/03/20060324/BOPB_20060324_013_015.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--040493",
@@ -6123,19 +6126,19 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/B906_20031230_022_032.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/B906_20031230_022_032.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d81505",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--bd8a65",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08094",
-   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 76)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040329/BOPB_20040329_026_028.pdf",
-   "data": "2004-03-29",
+   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 66)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050318/BOPB_20050318_046_047.pdf",
+   "data": "2005-03-18",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/108497",
+   "fitxa": "https://cido.diba.cat/normativa_local/146669",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040329/BOPB_20040329_026_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040329/BOPB_20040329_026_028.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050318/BOPB_20050318_046_047.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050318/BOPB_20050318_046_047.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3145a8",
@@ -6153,19 +6156,19 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/06/20040622/BOPB_20040622_026_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/06/20040622/BOPB_20040622_026_026.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--deb576",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d81505",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08094",
-   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 310)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf",
-   "data": "2002-12-27",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 76)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040329/BOPB_20040329_026_028.pdf",
+   "data": "2004-03-29",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/53688",
+   "fitxa": "https://cido.diba.cat/normativa_local/108497",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040329/BOPB_20040329_026_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040329/BOPB_20040329_026_028.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7977d9",
@@ -6221,23 +6224,19 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--2169d0.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--36acb6",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--deb576",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08094",
-   "titol": "PROJECTE BASICI I EXECUTIU REFORMA I TANCAMENT PISTA",
-   "url": "https://seu-e.cat/documents/811778/19939464/PROJECTE+BASICI+I+EXECUTIU+REFORMA+I+TANCAMENT+PISTA/0959a975-c2a5-4618-9b11-2535334ecdac",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/811778/19939464/PROJECTE+BASICI+I+EXECUTIU+REFORMA+I+TANCAMENT+PISTA/0959a975-c2a5-4618-9b11-2535334ecdac",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "paraules": 6417,
-   "pagines": 23,
-   "extraccio": "mixt",
-   "sha256": "20f163e9c5211a43abe4b9abf11c5af6dcec3274743a9fec0895632ca36c79b6",
-   "format": "pdf",
-   "avisos": "2 de 23 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--36acb6.md"
+   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 310)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf",
+   "data": "2002-12-27",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/53688",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--5d5836",
@@ -6477,22 +6476,69 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87b147",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--654333",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08094",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2023/126d1a87-527a-4c8c-bd6c-0339afff9300/ACTA%20PLE%20NUM%2011%20DEL%2027-12-2023.pdf",
-   "data": "2023-12-27",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2023/126d1a87-527a-4c8c-bd6c-0339afff9300/ACTA%20PLE%20NUM%2011%20DEL%2027-12-2023.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 8145,
-   "pagines": 17,
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 5 sobre taxes (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3842148",
+   "data": "2025-10-27",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3842148",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "seccions": [
+    "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/20499390",
+   "paraules": 357,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "7a35310dd1835e210e809391dd872bb2a3da966522225ca0e061e91c3301e5bd",
+   "sha256": "5ba29ceab273b2e9b842de922f01d78f705417290edbdd7ac24f479fc27a161c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87b147.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--654333.md",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "16"
+     ],
+     "TX-EQUIPAMENTS": [
+      "23"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7ba9e",
@@ -7353,6 +7399,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--52b2da.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--36acb6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "08094",
+   "titol": "PROJECTE BASICI I EXECUTIU REFORMA I TANCAMENT PISTA",
+   "url": "https://seu-e.cat/documents/811778/19939464/PROJECTE+BASICI+I+EXECUTIU+REFORMA+I+TANCAMENT+PISTA/0959a975-c2a5-4618-9b11-2535334ecdac",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/811778/19939464/PROJECTE+BASICI+I+EXECUTIU+REFORMA+I+TANCAMENT+PISTA/0959a975-c2a5-4618-9b11-2535334ecdac",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "paraules": 6417,
+   "pagines": 23,
+   "extraccio": "mixt",
+   "sha256": "20f163e9c5211a43abe4b9abf11c5af6dcec3274743a9fec0895632ca36c79b6",
+   "format": "pdf",
+   "avisos": "2 de 23 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--36acb6.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2bfbbc",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -7381,25 +7446,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a http://www.lagranada.com/web/mesures-urgents-pel-covid19-en-materia-dhabitatge/"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--886a52",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08094",
-   "titol": "Reglament orgànic municipal — Aprovació inicial de modificació (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019017015.pdf&1",
-   "data": "2019-10-04",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019017015.pdf&1",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/9273211",
-   "paraules": 205,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "f1bccd2778dd16bd7e65b9f2c0bca2073c209e352f6ccac76766602599f56cec",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--886a52.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1fdbc7",
@@ -7486,19 +7532,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4c74e8.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e2f936",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--886a52",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08094",
-   "titol": "Pla d'acció d'energia sostenible (PAES) — Aprovació definitiva (TA 0)",
-   "url": "https://www.ajtransparencia.com/lagranada/wp-content/uploads/Acci%C3%B3_Govern/Estrat%C3%A8gies_i_plans/DOCUMENT-IV-s%C3%ADntesi.pdf",
-   "data": "2014-05-01",
-   "pdf": null,
+   "titol": "Reglament orgànic municipal — Aprovació inicial de modificació (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019017015.pdf&1",
+   "data": "2019-10-04",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019017015.pdf&1",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/19075887",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.ajtransparencia.com/lagranada/wp-content/uploads/Acci%C3%B3_Govern/Estrat%C3%A8gies_i_plans/DOCUMENT-IV-s%C3%ADntesi.pdf (https://www.ajtransparencia.com/lagranada/wp-content/uploads/Acci%C3%B3_Govern/Estrat%C3%A8gies_i_plans/DOCUMENT-IV-s%C3%ADntesi.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "fitxa": "https://cido.diba.cat/normativa_local/9273211",
+   "paraules": 205,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f1bccd2778dd16bd7e65b9f2c0bca2073c209e352f6ccac76766602599f56cec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--886a52.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--587277",
@@ -7539,6 +7589,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cc89a1.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e2f936",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08094",
+   "titol": "Pla d'acció d'energia sostenible (PAES) — Aprovació definitiva (TA 0)",
+   "url": "https://www.ajtransparencia.com/lagranada/wp-content/uploads/Acci%C3%B3_Govern/Estrat%C3%A8gies_i_plans/DOCUMENT-IV-s%C3%ADntesi.pdf",
+   "data": "2014-05-01",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/19075887",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.ajtransparencia.com/lagranada/wp-content/uploads/Acci%C3%B3_Govern/Estrat%C3%A8gies_i_plans/DOCUMENT-IV-s%C3%ADntesi.pdf (https://www.ajtransparencia.com/lagranada/wp-content/uploads/Acci%C3%B3_Govern/Estrat%C3%A8gies_i_plans/DOCUMENT-IV-s%C3%ADntesi.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e55242",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -7569,21 +7634,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040318/BOPB_20040318_055_055.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040318/BOPB_20040318_055_055.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6e70bf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08094",
-   "titol": "Ordenança reguladora de l'atorgament de llicències de primera utilització o ocupació dels edificis — Aprovació definitiva (BOPB 39)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/02/20060215/BOPB_20060215_030_031.pdf",
-   "data": "2006-02-15",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/107365",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/02/20060215/BOPB_20060215_030_031.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/02/20060215/BOPB_20060215_030_031.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8892e7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -7599,19 +7649,19 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/02/20020205/BOPB_20020205_033_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/02/20020205/BOPB_20020205_033_033.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6d80b4",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6e70bf",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08094",
-   "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació inicial d'adhesió (BOPB 146)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/06/19990619/BOPB_19990619_059_059.pdf",
-   "data": "1999-06-19",
+   "titol": "Ordenança reguladora de l'atorgament de llicències de primera utilització o ocupació dels edificis — Aprovació definitiva (BOPB 39)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/02/20060215/BOPB_20060215_030_031.pdf",
+   "data": "2006-02-15",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/2084",
+   "fitxa": "https://cido.diba.cat/normativa_local/107365",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/06/19990619/BOPB_19990619_059_059.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/06/19990619/BOPB_19990619_059_059.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/02/20060215/BOPB_20060215_030_031.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/02/20060215/BOPB_20060215_030_031.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aba0b3",
@@ -7627,6 +7677,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/02/19990212/BOPB_19990212_047_047.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/02/19990212/BOPB_19990212_047_047.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6d80b4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08094",
+   "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació inicial d'adhesió (BOPB 146)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/06/19990619/BOPB_19990619_059_059.pdf",
+   "data": "1999-06-19",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/2084",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/06/19990619/BOPB_19990619_059_059.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/06/19990619/BOPB_19990619_059_059.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c6b207",
@@ -7657,21 +7722,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/05/19980523/BOPB_19980523_036_036.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/05/19980523/BOPB_19980523_036_036.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bbe546",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08094",
-   "titol": "Ordenança reguladora de la circulació de motocicletes i ciclomotors i dels sorolls causats per aquests — Aprovació definitiva (BOPB 98)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/04/19970424/BOPB_19970424_051_051.pdf",
-   "data": "1997-04-24",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/73466",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/04/19970424/BOPB_19970424_051_051.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/04/19970424/BOPB_19970424_051_051.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals--55a717",
@@ -7752,23 +7802,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--197e12.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9395d9",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bbe546",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08094",
-   "titol": "enllaç",
-   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1469/2025_11_1469_0.pdf",
-   "data": "2025",
-   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1469/2025_11_1469_0.pdf",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 718,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "f6d97949c9b19c3fde01a42726d864c55b6a80a3a77ff3f9c4ccd606be421a7a",
-   "format": "pdf",
-   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9395d9.md"
+   "titol": "Ordenança reguladora de la circulació de motocicletes i ciclomotors i dels sorolls causats per aquests — Aprovació definitiva (BOPB 98)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/04/19970424/BOPB_19970424_051_051.pdf",
+   "data": "1997-04-24",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/73466",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/04/19970424/BOPB_19970424_051_051.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/04/19970424/BOPB_19970424_051_051.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2be105",
@@ -8044,87 +8090,41 @@
    "motiu": "El document no te text llegible ni per OCR."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--654333",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08094",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 5 sobre taxes (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3842148",
-   "data": "2025-10-27",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3842148",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "seccions": [
-    "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-    "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/20499390",
-   "paraules": 357,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5ba29ceab273b2e9b842de922f01d78f705417290edbdd7ac24f479fc27a161c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--654333.md",
-   "classificacio": {
-    "codis": [
-     "ICIO",
-     "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-ACTIVITATS",
-     "TX-OVP-MATERIALS",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "8"
-     ],
-     "TX-DOCUMENTS": [
-      "6"
-     ],
-     "TX-ACTIVITATS": [
-      "15"
-     ],
-     "TX-OVP-MATERIALS": [
-      "16"
-     ],
-     "TX-EQUIPAMENTS": [
-      "23"
-     ]
-    },
-    "exercici": 2026,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "1 ordenança fiscal sobre impostos i 5 sobre taxes",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
-   }
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--dc4411",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b9e92e",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08094",
    "titol": "enllaç",
-   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2011/2018_11_2011_0.pdf",
-   "data": "2018",
-   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2011/2018_11_2011_0.pdf",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1604/2019_11_1604_0.pdf",
+   "data": "2019",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1604/2019_11_1604_0.pdf",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 16125,
-   "pagines": 21,
+   "paraules": 1733,
+   "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "9906bb5c693d7832163818b6e3b81ebf1144e33343dabc0a46f9b69d97b11f73",
+   "sha256": "7f88a84e9bcc08b90b316eb4a0ee7e6041bd5c1ef4c279fb80acc4e82f98de3e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--dc4411.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b9e92e.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9395d9",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08094",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1469/2025_11_1469_0.pdf",
+   "data": "2025",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1469/2025_11_1469_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 718,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f6d97949c9b19c3fde01a42726d864c55b6a80a3a77ff3f9c4ccd606be421a7a",
+   "format": "pdf",
+   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9395d9.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--eb6283",
@@ -8294,19 +8294,22 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--b18201.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--0338d3",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--dc4411",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08094",
-   "titol": "Subvencions en matèria de foment de projectes de cultura, esports, promoció de la infància, social i comunicació, any 2023 — Convocatòria (TA 0)",
-   "url": "http://www.lagranada.com/web/subvencioentitats2023/",
-   "data": "2023-03-27",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/15092871",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/subvencioentitats2023/"
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2011/2018_11_2011_0.pdf",
+   "data": "2018",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2011/2018_11_2011_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 16125,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "9906bb5c693d7832163818b6e3b81ebf1144e33343dabc0a46f9b69d97b11f73",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--dc4411.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--057175",
@@ -8354,6 +8357,21 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.lagranada.com/web/wp-content/uploads/2022/11/20221201-Bases-campanya-Per-Nadal-comerc-local-2022.pdf (http://www.lagranada.com/web/wp-content/uploads/2022/11/20221201-Bases-campanya-Per-Nadal-comerc-local-2022.pdf: HTTP Error 404: Not Found)"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--0338d3",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08094",
+   "titol": "Subvencions en matèria de foment de projectes de cultura, esports, promoció de la infància, social i comunicació, any 2023 — Convocatòria (TA 0)",
+   "url": "http://www.lagranada.com/web/subvencioentitats2023/",
+   "data": "2023-03-27",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/15092871",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/subvencioentitats2023/"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--eabbce",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
@@ -8382,21 +8400,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a http://www.lagranada.com/web/actes-de-la-castanyada-terrorifica-2022-i-concurs-de-decoracio-de-facanes/"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--3e9f1a",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "08094",
-   "titol": "Ajuts individuals per a la pràctica esportiva, 2022-2023 — Convocatòria (TA 0)",
-   "url": "http://www.lagranada.com/web/el-12-de-setembre-obre-el-termini-per-sollicitar-els-ajuts-individuals-per-a-la-practica-esportiva/",
-   "data": "2022-09-07",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/13914365",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/el-12-de-setembre-obre-el-termini-per-sollicitar-els-ajuts-individuals-per-a-la-practica-esportiva/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--865f24",
@@ -8527,19 +8530,19 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2022/Convocat%C3%B2ria-subvencions-foment-projectes-cultura-esports-inf%C3%A0ncia-social-comunicacio.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2022/Convocat%C3%B2ria-subvencions-foment-projectes-cultura-esports-inf%C3%A0ncia-social-comunicacio.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--0452f0",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--3e9f1a",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08094",
-   "titol": "Subvencions en matèria de foment de projectes de cultura, esports, promoció de la infància, social i comunicació, any 2022 — Convocatòria (TA 0)",
-   "url": "http://www.lagranada.com/web/subvencioentitats2022/",
-   "data": "2022-03-28",
+   "titol": "Ajuts individuals per a la pràctica esportiva, 2022-2023 — Convocatòria (TA 0)",
+   "url": "http://www.lagranada.com/web/el-12-de-setembre-obre-el-termini-per-sollicitar-els-ajuts-individuals-per-a-la-practica-esportiva/",
+   "data": "2022-09-07",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/13110615",
+   "fitxa": "https://cido.diba.cat/subvencions/13914365",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/subvencioentitats2022/"
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/el-12-de-setembre-obre-el-termini-per-sollicitar-els-ajuts-individuals-per-a-la-practica-esportiva/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--3f5cdc",
@@ -8576,19 +8579,19 @@
    "motiu": "ValueError: Cap document a https://www.pap.hacienda.gob.es/bdnstrans/GE/ca/convocatorias/617057/concesiones"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c85cfd",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--0452f0",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08094",
-   "titol": "Beca per al casal d'estiu 2022 — Bases. Convocatòria (TA 0)",
-   "url": "http://www.lagranada.com/web/del-4-al-10-dabril-es-pot-sollicitar-la-beca-per-al-casal-destiu-2022/",
-   "data": "2022-03-29",
+   "titol": "Subvencions en matèria de foment de projectes de cultura, esports, promoció de la infància, social i comunicació, any 2022 — Convocatòria (TA 0)",
+   "url": "http://www.lagranada.com/web/subvencioentitats2022/",
+   "data": "2022-03-28",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/13116765",
+   "fitxa": "https://cido.diba.cat/subvencions/13110615",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/del-4-al-10-dabril-es-pot-sollicitar-la-beca-per-al-casal-destiu-2022/"
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/subvencioentitats2022/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4284f5",
@@ -8621,19 +8624,19 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2021/Alimentaci%C3%B3_Covid/Resoluci%C3%B3-ajuts-extraordinaris-alimentaci%C3%B3.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2021/Alimentaci%C3%B3_Covid/Resoluci%C3%B3-ajuts-extraordinaris-alimentaci%C3%B3.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c2ef97",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c85cfd",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08094",
-   "titol": "Ajut extraordinari per a l'adquisició d'aliments bàsics i productes de primera necessitat com a conseqüència de la situació del coronavirus (COVID-19) — Convocatòria — Extraordinària (TA 0)",
-   "url": "http://www.lagranada.com/web/del-22-al-28-de-novembre-podeu-sollicitar-lajut-extraordinari-per-a-ladquisicio-daliments-basics-i-productes-de-primera-necessitat-com-a-consequencia-de-la-situacio-del-coronavirus/",
-   "data": "2021-11-20",
+   "titol": "Beca per al casal d'estiu 2022 — Bases. Convocatòria (TA 0)",
+   "url": "http://www.lagranada.com/web/del-4-al-10-dabril-es-pot-sollicitar-la-beca-per-al-casal-destiu-2022/",
+   "data": "2022-03-29",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/11578823",
+   "fitxa": "https://cido.diba.cat/subvencions/13116765",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/del-22-al-28-de-novembre-podeu-sollicitar-lajut-extraordinari-per-a-ladquisicio-daliments-basics-i-productes-de-primera-necessitat-com-a-consequencia-de-la-situacio-del-coronavirus/"
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/del-4-al-10-dabril-es-pot-sollicitar-la-beca-per-al-casal-destiu-2022/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--0a1830",
@@ -8651,19 +8654,19 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2021/Alimentaci%C3%B3_Covid/Ajuts-urg%C3%A8ncia-covid-19-situacions-de-vulnerabilitat-2021.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2021/Alimentaci%C3%B3_Covid/Ajuts-urg%C3%A8ncia-covid-19-situacions-de-vulnerabilitat-2021.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ce6f04",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c2ef97",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08094",
-   "titol": "Ajuts individuals per a la pràctica esportiva, 2021-2022 — Convocatòria (TA 0)",
-   "url": "http://www.lagranada.com/web/ajuts-individuals-per-a-la-practica-esportiva-2/",
-   "data": "2021-09-13",
+   "titol": "Ajut extraordinari per a l'adquisició d'aliments bàsics i productes de primera necessitat com a conseqüència de la situació del coronavirus (COVID-19) — Convocatòria — Extraordinària (TA 0)",
+   "url": "http://www.lagranada.com/web/del-22-al-28-de-novembre-podeu-sollicitar-lajut-extraordinari-per-a-ladquisicio-daliments-basics-i-productes-de-primera-necessitat-com-a-consequencia-de-la-situacio-del-coronavirus/",
+   "data": "2021-11-20",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/12239464",
+   "fitxa": "https://cido.diba.cat/subvencions/11578823",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/ajuts-individuals-per-a-la-practica-esportiva-2/"
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/del-22-al-28-de-novembre-podeu-sollicitar-lajut-extraordinari-per-a-ladquisicio-daliments-basics-i-productes-de-primera-necessitat-com-a-consequencia-de-la-situacio-del-coronavirus/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--eb3973",
@@ -8681,19 +8684,19 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2021/Beques-esportives/Beques-per-a-la-pr%C3%A0ctica-esportiva-temporada-21-22.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2021/Beques-esportives/Beques-per-a-la-pr%C3%A0ctica-esportiva-temporada-21-22.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--1b64bc",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ce6f04",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08094",
-   "titol": "V Concurs de guarniment de façanes de Nadal — Bases. Convocatòria (TA 0)",
-   "url": "http://www.lagranada.com/web/v-concurs-de-guarniment-de-facanes-de-nadal/",
-   "data": "2021-12-02",
+   "titol": "Ajuts individuals per a la pràctica esportiva, 2021-2022 — Convocatòria (TA 0)",
+   "url": "http://www.lagranada.com/web/ajuts-individuals-per-a-la-practica-esportiva-2/",
+   "data": "2021-09-13",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/12594344",
+   "fitxa": "https://cido.diba.cat/subvencions/12239464",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/v-concurs-de-guarniment-de-facanes-de-nadal/"
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/ajuts-individuals-per-a-la-practica-esportiva-2/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--bf0a81",
@@ -8711,19 +8714,19 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.lagranada.com/web/wp-content/uploads/2021/12/20211116-Bases-campanya-Per-Nadal-comer%C3%A7-local.pdf (http://www.lagranada.com/web/wp-content/uploads/2021/12/20211116-Bases-campanya-Per-Nadal-comer%C3%A7-local.pdf: HTTP Error 404: Not Found)"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--1511dd",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--1b64bc",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08094",
-   "titol": "Beca per al casal d'estiu 2021 — Bases. Convocatòria (TA 0)",
-   "url": "http://www.lagranada.com/web/sollicitud-de-beca-per-al-casal-destiu-2021/",
-   "data": "2021-05-31",
+   "titol": "V Concurs de guarniment de façanes de Nadal — Bases. Convocatòria (TA 0)",
+   "url": "http://www.lagranada.com/web/v-concurs-de-guarniment-de-facanes-de-nadal/",
+   "data": "2021-12-02",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/11809694",
+   "fitxa": "https://cido.diba.cat/subvencions/12594344",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/sollicitud-de-beca-per-al-casal-destiu-2021/"
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/v-concurs-de-guarniment-de-facanes-de-nadal/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d89ed5",
@@ -8873,6 +8876,21 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2020/Ajuts_covid_families/Ajuts-durg%C3%A8ncia-covid-19-situacions-de-vulnerabilitat-2020.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2020/Ajuts_covid_families/Ajuts-durg%C3%A8ncia-covid-19-situacions-de-vulnerabilitat-2020.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--1511dd",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08094",
+   "titol": "Beca per al casal d'estiu 2021 — Bases. Convocatòria (TA 0)",
+   "url": "http://www.lagranada.com/web/sollicitud-de-beca-per-al-casal-destiu-2021/",
+   "data": "2021-05-31",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/11809694",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/sollicitud-de-beca-per-al-casal-destiu-2021/"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--a7905d",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
@@ -8886,21 +8904,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a http://www.lagranada.com/web/carnavallagranada2020/"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--554010",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "08094",
-   "titol": "Concurs de disfresses del Carnaval 2021 — Concessió (TA 0)",
-   "url": "http://www.lagranada.com/web/giovanna-quesada-i-daniel-jimenez-guanyadors-del-concurs-de-disfresses/",
-   "data": "2021-02-23",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/11275122",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/giovanna-quesada-i-daniel-jimenez-guanyadors-del-concurs-de-disfresses/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--293b4e",
@@ -8933,19 +8936,19 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2020/Altres_ajudes_socials/Beques-al-Casa-destiu-2020.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2020/Altres_ajudes_socials/Beques-al-Casa-destiu-2020.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--f37bc0",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--554010",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08094",
-   "titol": "Ajuts escolars per al curs 2020-2021 — Bases. Convocatòria (TA 0)",
-   "url": "http://www.lagranada.com/web/ajutescolar2020/",
-   "data": "2020-06-29",
+   "titol": "Concurs de disfresses del Carnaval 2021 — Concessió (TA 0)",
+   "url": "http://www.lagranada.com/web/giovanna-quesada-i-daniel-jimenez-guanyadors-del-concurs-de-disfresses/",
+   "data": "2021-02-23",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/10342077",
+   "fitxa": "https://cido.diba.cat/subvencions/11275122",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/ajutescolar2020/"
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/giovanna-quesada-i-daniel-jimenez-guanyadors-del-concurs-de-disfresses/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7dbd74",
@@ -8963,6 +8966,21 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2020/Altres_ajudes_socials/Beques-escolars-curs-2020-21.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2020/Altres_ajudes_socials/Beques-escolars-curs-2020-21.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--f37bc0",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08094",
+   "titol": "Ajuts escolars per al curs 2020-2021 — Bases. Convocatòria (TA 0)",
+   "url": "http://www.lagranada.com/web/ajutescolar2020/",
+   "data": "2020-06-29",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/10342077",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/ajutescolar2020/"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--fd534c",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
@@ -8976,21 +8994,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a http://www.lagranada.com/web/concursinstagram2020/"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c29243",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "08094",
-   "titol": "Concurs de guarniment de façanes de Nadal 2020 — Bases. Convocatòria (TA 0)",
-   "url": "http://www.lagranada.com/web/concursnadal2020/",
-   "data": "2020-12-02",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/10986198",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/concursnadal2020/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--473e35",
@@ -9047,19 +9050,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--618a9a.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--9571db",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c29243",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08094",
-   "titol": "Ajuts individuals per a la pràctica esportiva, any 2020 — Convocatòria (TA 0)",
-   "url": "http://www.lagranada.com/web/ajuts-individuals-per-a-la-practica-esportiva/",
-   "data": "2020-09-21",
+   "titol": "Concurs de guarniment de façanes de Nadal 2020 — Bases. Convocatòria (TA 0)",
+   "url": "http://www.lagranada.com/web/concursnadal2020/",
+   "data": "2020-12-02",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/7710897",
+   "fitxa": "https://cido.diba.cat/subvencions/10986198",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/ajuts-individuals-per-a-la-practica-esportiva/"
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/concursnadal2020/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c5910a",
@@ -9194,6 +9197,21 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.lagranada.com/web/wp-content/uploads/2020/05/20200529-Bases-reguladores-ajut-extraordinari-COVID-19.pdf (http://www.lagranada.com/web/wp-content/uploads/2020/05/20200529-Bases-reguladores-ajut-extraordinari-COVID-19.pdf: HTTP Error 404: Not Found)"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--9571db",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08094",
+   "titol": "Ajuts individuals per a la pràctica esportiva, any 2020 — Convocatòria (TA 0)",
+   "url": "http://www.lagranada.com/web/ajuts-individuals-per-a-la-practica-esportiva/",
+   "data": "2020-09-21",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/7710897",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/ajuts-individuals-per-a-la-practica-esportiva/"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e842fd",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
@@ -9207,21 +9225,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a http://www.lagranada.com/web/nova-edicio-del-concurs-per-determinar-la-portada-de-la-festa-major/"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--42271a",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "08094",
-   "titol": "Concurs Pinta la Festa Major 2019 — Concessió (TA 0)",
-   "url": "http://www.lagranada.com/web/rosa-alias-torna-a-guanyar-el-concurs-de-la-portada-de-la-festa-major/",
-   "data": "2019-06-19",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/8908362",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/rosa-alias-torna-a-guanyar-el-concurs-de-la-portada-de-la-festa-major/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c87db8",
@@ -9258,19 +9261,19 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2019/Resolucio-subvencions-entitats_DA-35_2019.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Subvencions/2019/Resolucio-subvencions-entitats_DA-35_2019.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--fbae8b",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--42271a",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08094",
-   "titol": "Concurs de guarniment de façanes de Nadal 2018 — Bases. Convocatòria (TA 0)",
-   "url": "http://www.lagranada.com/web/segon-concurs-de-guarniment-de-facanes-de-nadal/",
-   "data": "2018-11-20",
+   "titol": "Concurs Pinta la Festa Major 2019 — Concessió (TA 0)",
+   "url": "http://www.lagranada.com/web/rosa-alias-torna-a-guanyar-el-concurs-de-la-portada-de-la-festa-major/",
+   "data": "2019-06-19",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/8263329",
+   "fitxa": "https://cido.diba.cat/subvencions/8908362",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/segon-concurs-de-guarniment-de-facanes-de-nadal/"
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/rosa-alias-torna-a-guanyar-el-concurs-de-la-portada-de-la-festa-major/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--1381fc",
@@ -9303,19 +9306,19 @@
    "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=161723&idens=809450006"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--62a75d",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--fbae8b",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08094",
-   "titol": "3r Concurs fotogràfic de Festa Major a les xarxes socials, any 2018 — Aprovació definitiva. Convocatòria (TA 0)",
-   "url": "http://www.lagranada.com/web/tercer-concurs-fotografic-de-festa-major-a-les-xarxes-socials/",
-   "data": "2018-07-02",
+   "titol": "Concurs de guarniment de façanes de Nadal 2018 — Bases. Convocatòria (TA 0)",
+   "url": "http://www.lagranada.com/web/segon-concurs-de-guarniment-de-facanes-de-nadal/",
+   "data": "2018-11-20",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/7938555",
+   "fitxa": "https://cido.diba.cat/subvencions/8263329",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/tercer-concurs-fotografic-de-festa-major-a-les-xarxes-socials/"
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/segon-concurs-de-guarniment-de-facanes-de-nadal/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7901ea",
@@ -9331,6 +9334,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=157911&idens=809450006"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--62a75d",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08094",
+   "titol": "3r Concurs fotogràfic de Festa Major a les xarxes socials, any 2018 — Aprovació definitiva. Convocatòria (TA 0)",
+   "url": "http://www.lagranada.com/web/tercer-concurs-fotografic-de-festa-major-a-les-xarxes-socials/",
+   "data": "2018-07-02",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/7938555",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/tercer-concurs-fotografic-de-festa-major-a-les-xarxes-socials/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--073b90",
@@ -9355,11 +9373,15 @@
    "titol": "RELACIO PROVEÏDORS 2018",
    "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2018/4b5b3032-17f9-49ed-9edb-ac26ec18325a",
    "data": "2018",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2018/4b5b3032-17f9-49ed-9edb-ac26ec18325a",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2018/4b5b3032-17f9-49ed-9edb-ac26ec18325a (https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2018/4b5b3032-17f9-49ed-9edb-ac26ec18325a: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2018/4b5b3032-17f9-49ed-9e)"
+   "paraules": 587,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "da04d8833e0f78d2f0ab4a61f5e8e810263f3f8fc691cf84ac8757cd0a4e2032",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--c01904.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--4ff070",
@@ -9369,11 +9391,15 @@
    "titol": "RELACIO PROVEÏDORS 2019",
    "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2019/611c451a-0457-4aed-9d2b-a57710ad8c5f",
    "data": "2019",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2019/611c451a-0457-4aed-9d2b-a57710ad8c5f",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2019/611c451a-0457-4aed-9d2b-a57710ad8c5f (https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2019/611c451a-0457-4aed-9d2b-a57710ad8c5f: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2019/611c451a-0457-4aed-9d)"
+   "paraules": 594,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "b47369bbb0fdb8348ce1a9e5c97bb28e3d5d789ddf533bba9db3784266365f71",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--4ff070.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--0e42ef",
@@ -9383,11 +9409,15 @@
    "titol": "RELACIO PROVEÏDORS 2020",
    "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2020/d7732130-cc86-406e-b23f-f38f6835c1b6",
    "data": "2020",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2020/d7732130-cc86-406e-b23f-f38f6835c1b6",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2020/d7732130-cc86-406e-b23f-f38f6835c1b6 (https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2020/d7732130-cc86-406e-b23f-f38f6835c1b6: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2020/d7732130-cc86-406e-b2)"
+   "paraules": 518,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "ad8f447d67a5b827b840dde52de6571382a605a1feeceda26e2fc012b7e79482",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--0e42ef.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--67ca4b",
@@ -9397,25 +9427,15 @@
    "titol": "RELACIO PROVEÏDORS 2021",
    "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2021/1298d694-4c4c-4a71-9324-a9cd97d0e13e",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2021/1298d694-4c4c-4a71-9324-a9cd97d0e13e",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2021/1298d694-4c4c-4a71-9324-a9cd97d0e13e (https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2021/1298d694-4c4c-4a71-9324-a9cd97d0e13e: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2021/1298d694-4c4c-4a71-93)"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--27f345",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "ine": "08094",
-   "titol": "RELACIO PROVEÏDORS 2022",
-   "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2022/d2931d53-e598-4e46-83f0-2ee076fc7dcb",
-   "data": "2022",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2022/d2931d53-e598-4e46-83f0-2ee076fc7dcb (https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2022/d2931d53-e598-4e46-83f0-2ee076fc7dcb: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2022/d2931d53-e598-4e46-83)"
+   "paraules": 554,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "8114b3b83326e99c822853edec0798f3a28dc66ad3e32586f77b000b2448fd07",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--67ca4b.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--e5bc23",
@@ -9425,25 +9445,33 @@
    "titol": "RELACIO PROVEÏDORS 2023",
    "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2023/5d367343-e7b0-47b1-a15b-1c34e8ef664b",
    "data": "2023",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2023/5d367343-e7b0-47b1-a15b-1c34e8ef664b",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2023/5d367343-e7b0-47b1-a15b-1c34e8ef664b (https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2023/5d367343-e7b0-47b1-a15b-1c34e8ef664b: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2023/5d367343-e7b0-47b1-a1)"
+   "paraules": 707,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "92e5446758cdfa4815dffcfa1760145435312cf4fee71e1ca97488253cbaefa7",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--e5bc23.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--e4f4e5",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--27f345",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
    "ine": "08094",
-   "titol": "RELACIO PROVEÏDORS_2024",
-   "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS_2024/e2afc84b-5fb4-45d7-afab-47b1960a955e",
-   "data": null,
-   "pdf": null,
+   "titol": "RELACIO PROVEÏDORS 2022",
+   "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2022/d2931d53-e598-4e46-83f0-2ee076fc7dcb",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2022/d2931d53-e598-4e46-83f0-2ee076fc7dcb",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS_2024/e2afc84b-5fb4-45d7-afab-47b1960a955e (https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS_2024/e2afc84b-5fb4-45d7-afab-47b1960a955e: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS_2024/e2afc84b-5fb4-45d7-af)"
+   "paraules": 647,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "0c1f9edd7df64b9c7c8cb301b5414390e6db8c273e18fab612bc5991059baca2",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--27f345.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--79bd53",
@@ -9453,25 +9481,33 @@
    "titol": "INVENTARI DE VEHICLES OFICIALS 2024",
    "url": "https://seu-e.cat/documents/811778/19938859/INVENTARI+DE+VEHICLES+OFICIALS+2024/47fef5c8-8e77-412c-8b74-85947e84dbc7",
    "data": "2024",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19938859/INVENTARI+DE+VEHICLES+OFICIALS+2024/47fef5c8-8e77-412c-8b74-85947e84dbc7",
    "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19938859/INVENTARI+DE+VEHICLES+OFICIALS+2024/47fef5c8-8e77-412c-8b74-85947e84dbc7 (https://seu-e.cat/documents/811778/19938859/INVENTARI+DE+VEHICLES+OFICIALS+2024/47fef5c8-8e77-412c-8b74-85947e84dbc7: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19938859/INVENTARI+DE+VEHICLES+OFICIALS+2024/47fef5c8-8e77-)"
+   "paraules": 81,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "8f0867cf68b0d23cdbbd503458f654df198a2168110fbe60cce0adfc9002623b",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--79bd53.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--191c70",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--e4f4e5",
    "classe": "document",
-   "seccio": "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
    "ine": "08094",
-   "titol": "INVENTARI VEHICLES OFICIALS 2025",
-   "url": "https://seu-e.cat/documents/811778/19938859/INVENTARI+VEHICLES+OFICIALS+2025/07de91c6-0620-427c-bb28-3d6937eb4cc1",
-   "data": "2025",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19938859/INVENTARI+VEHICLES+OFICIALS+2025/07de91c6-0620-427c-bb28-3d6937eb4cc1 (https://seu-e.cat/documents/811778/19938859/INVENTARI+VEHICLES+OFICIALS+2025/07de91c6-0620-427c-bb28-3d6937eb4cc1: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19938859/INVENTARI+VEHICLES+OFICIALS+2025/07de91c6-0620-427)"
+   "titol": "RELACIO PROVEÏDORS_2024",
+   "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS_2024/e2afc84b-5fb4-45d7-afab-47b1960a955e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS_2024/e2afc84b-5fb4-45d7-afab-47b1960a955e",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
+   "paraules": 737,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "55d522cc0bafaf5f43c7a481dee1eced20b75e98b734ab7288f789cca96aad1f",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--e4f4e5.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--43d30f",
@@ -9481,25 +9517,33 @@
    "titol": "INVENTARI GENERAL DEL PATRIMONI 2025",
    "url": "https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2025/c7462e1d-edd1-4cb9-9e96-e7c3ffb77797",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2025/c7462e1d-edd1-4cb9-9e96-e7c3ffb77797",
    "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2025/c7462e1d-edd1-4cb9-9e96-e7c3ffb77797 (https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2025/c7462e1d-edd1-4cb9-9e96-e7c3ffb77797: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2025/c7462e1d-edd1)"
+   "paraules": 4627,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "138aeca79462b6ddaebd434343846fa874bfbbf4a8a649d9c0c3e400bd66fa99",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--43d30f.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--5afe19",
+   "id": "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--191c70",
    "classe": "document",
-   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+   "seccio": "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
    "ine": "08094",
-   "titol": "INVENTARI GENERAL DEL PATRIMONI 2024",
-   "url": "https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2024/27889de0-7d70-4a4c-9ed5-3177d57b3bf0",
-   "data": "2024",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2024/27889de0-7d70-4a4c-9ed5-3177d57b3bf0 (https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2024/27889de0-7d70-4a4c-9ed5-3177d57b3bf0: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2024/27889de0-7d70)"
+   "titol": "INVENTARI VEHICLES OFICIALS 2025",
+   "url": "https://seu-e.cat/documents/811778/19938859/INVENTARI+VEHICLES+OFICIALS+2025/07de91c6-0620-427c-bb28-3d6937eb4cc1",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/811778/19938859/INVENTARI+VEHICLES+OFICIALS+2025/07de91c6-0620-427c-bb28-3d6937eb4cc1",
+   "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
+   "paraules": 90,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "30ee77d3917a361056e6b46112153221898d79614cba15e181b119034d9db809",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--191c70.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--520567",
@@ -9718,6 +9762,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--ba5eba.md"
   },
   {
+   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--5afe19",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+   "ine": "08094",
+   "titol": "INVENTARI GENERAL DEL PATRIMONI 2024",
+   "url": "https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2024/27889de0-7d70-4a4c-9ed5-3177d57b3bf0",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2024/27889de0-7d70-4a4c-9ed5-3177d57b3bf0",
+   "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
+   "paraules": 501,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "8e4a3169a27512efa903f8cd977f8b62dd0f45f1d1adf55fc2896bbc89462691",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--5afe19.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--7c36d1",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals",
@@ -9725,11 +9787,15 @@
    "titol": "Material divulgatiu",
    "url": "https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+material+divulgatiu+%281%29.xlsx/9cdf59d4-b3c7-4378-8562-c29fd95c6704",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+material+divulgatiu+%281%29.xlsx/9cdf59d4-b3c7-4378-8562-c29fd95c6704",
    "dins_de": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+material+divulgatiu+%281%29.xlsx/9cdf59d4-b3c7-4378-8562-c29fd95c6704 (https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+material+divulgatiu+%281%29.xlsx/9cdf59d4-b3c7-4378-8562-c29fd95c6704: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+material+divulgatiu+%281%29.xls)"
+   "paraules": 26,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "470f959c080255109bfae670b809fd64ebe37a83f92ac0b49c9c38ef01b631de",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--7c36d1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--1cb6f4",
@@ -9739,25 +9805,15 @@
    "titol": "Anuncis en mitjans de comunicació",
    "url": "https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+publicitat+%281%29.xlsx/b08dc4af-932e-4d12-acb9-33cab85d588e",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+publicitat+%281%29.xlsx/b08dc4af-932e-4d12-acb9-33cab85d588e",
    "dins_de": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+publicitat+%281%29.xlsx/b08dc4af-932e-4d12-acb9-33cab85d588e (https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+publicitat+%281%29.xlsx/b08dc4af-932e-4d12-acb9-33cab85d588e: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+publicitat+%281%29.xlsx/b08dc4a)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--96fce6",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08094",
-   "titol": "MODIFICACIÓ DE CRÈDIT 01-2025",
-   "url": "https://seu-e.cat/documents/811778/19938778/MODIFICACI%C3%93+DE+CR%C3%88DIT+01-2025/9a3a1b24-e698-4061-abf6-d5563323aba0",
-   "data": "2025",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/811778/19938778/MODIFICACI%C3%93+DE+CR%C3%88DIT+01-2025/9a3a1b24-e698-4061-abf6-d5563323aba0"
+   "paraules": 129,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "1a9feb42812d7a43eb32268b3d513a50a9e86bbbd576a60edf671a698bbb7cd0",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--1cb6f4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f1ae86",
@@ -9886,24 +9942,18 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--cd86e1.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--56a58c",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--96fce6",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08094",
-   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial (BOPB 0)",
-   "url": "https://bop.diba.cat/anunci/3715573/",
-   "data": "2025-01-03",
+   "titol": "MODIFICACIÓ DE CRÈDIT 01-2025",
+   "url": "https://seu-e.cat/documents/811778/19938778/MODIFICACI%C3%93+DE+CR%C3%88DIT+01-2025/9a3a1b24-e698-4061-abf6-d5563323aba0",
+   "data": "2025",
    "pdf": null,
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/18685107",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://bop.diba.cat/anunci/3715573/"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/811778/19938778/MODIFICACI%C3%93+DE+CR%C3%88DIT+01-2025/9a3a1b24-e698-4061-abf6-d5563323aba0"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9e76c8",
@@ -10794,13 +10844,13 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f9ff11.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8bce24",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--56a58c",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08094",
-   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 1/14 i 2/14 (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025274.pdf&1",
-   "data": "2014-10-10",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial (BOPB 0)",
+   "url": "https://bop.diba.cat/anunci/3715573/",
+   "data": "2025-01-03",
    "pdf": null,
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
@@ -10808,10 +10858,10 @@
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/451341",
+   "fitxa": "https://cido.diba.cat/normativa_local/18685107",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025274.pdf&1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025274.pdf&1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: Cap document a https://bop.diba.cat/anunci/3715573/"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d0df03",
@@ -10845,7 +10895,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació — 3/14 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022014035177.pdf&1",
    "data": "2015-01-07",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022014035177.pdf&1",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -10853,9 +10903,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/451341",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022014035177.pdf&1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022014035177.pdf&1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 137,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3a8a05d8f0052aa7e57db9afa7f5083137c443252e56bea75eadc3f2d6b4b0be",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ded0f5.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7d9e6f",
@@ -10937,7 +10991,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Informació pública del compte general (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&05/022014011258.pdf&1",
    "data": "2014-05-08",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&05/022014011258.pdf&1",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -10945,9 +10999,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/439255",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&05/022014011258.pdf&1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&05/022014011258.pdf&1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 140,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "83b17dc625a93a1495b10b7a5a8e055f96a2f73ac05b55e020496ac85cc61864",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7945fe.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--be1f63",
@@ -12309,23 +12367,28 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0b293e.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c1484e",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8bce24",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08094",
-   "titol": "1 plaça d'Auxiliar administratiu — Resolució de la convocatòria (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3707985",
-   "data": "2024-12-17",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 1/14 i 2/14 (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025274.pdf&1",
+   "data": "2014-10-10",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025274.pdf&1",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/13739357",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
+   "fitxa": "https://cido.diba.cat/normativa_local/451341",
+   "paraules": 139,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "11ec3f5aebe42e8b6806bd2e54dbd7b087fdc49b3ffccc171862fdc599ee43d9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8bce24.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--58dbeb",
@@ -12575,23 +12638,28 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1fa081.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--00d60f",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c1484e",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "08094",
-   "titol": "1 plaça de Tècnic d'intervenció — Llista d'admesos i exclosos (TA 0)",
-   "url": "http://www.lagranada.com/web/llistat-provisional-de-persones-admeses-i-excloses-per-la-seleccio-una-placa-de-tecnic-a-dintervencio/",
-   "data": "2022-07-21",
-   "pdf": null,
+   "titol": "1 plaça d'Auxiliar administratiu — Resolució de la convocatòria (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3707985",
+   "data": "2024-12-17",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3707985",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/13573192",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/llistat-provisional-de-persones-admeses-i-excloses-per-la-seleccio-una-placa-de-tecnic-a-dintervencio/"
+   "fitxa": "https://cido.diba.cat/oposicions/13739357",
+   "paraules": 111,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ebaffe80d5351036d7a330794230594b67568885656bc4ae5b82eeacacdc8bd4",
+   "format": "pdf",
+   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c1484e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c5f1b6",
@@ -12701,23 +12769,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d732ae.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--06e7d8",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--00d60f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "08094",
-   "titol": "1 plaça de Peó de manteniment — Bases específiques. Convocatòria (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023165.pdf&1",
-   "data": "2020-01-02",
+   "titol": "1 plaça de Tècnic d'intervenció — Llista d'admesos i exclosos (TA 0)",
+   "url": "http://www.lagranada.com/web/llistat-provisional-de-persones-admeses-i-excloses-per-la-seleccio-una-placa-de-tecnic-a-dintervencio/",
+   "data": "2022-07-21",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/9605721",
+   "fitxa": "https://cido.diba.cat/oposicions/13573192",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023165.pdf&1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023165.pdf&1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: Cap document a http://www.lagranada.com/web/llistat-provisional-de-persones-admeses-i-excloses-per-la-seleccio-una-placa-de-tecnic-a-dintervencio/"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1ecf4f",
@@ -12736,7 +12804,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/9605721",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Convocat%C3%B2ria-i-basesPe%C3%B3-na-manteniment-brigada.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Convocat%C3%B2ria-i-basesPe%C3%B3-na-manteniment-brigada.pdf: <urlopen error timed out>)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Convocat%C3%B2ria-i-basesPe%C3%B3-na-manteniment-brigada.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Convocat%C3%B2ria-i-basesPe%C3%B3-na-manteniment-brigada.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3b734e",
@@ -12755,7 +12823,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/9605721",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Decret-4_2020_Admesos_es-i-exclosos_es-29012020.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Decret-4_2020_Admesos_es-i-exclosos_es-29012020.pdf: <urlopen error timed out>)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Decret-4_2020_Admesos_es-i-exclosos_es-29012020.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Decret-4_2020_Admesos_es-i-exclosos_es-29012020.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2548a6",
@@ -12774,26 +12842,30 @@
    "fitxa": "https://cido.diba.cat/oposicions/9605721",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Qualificaci%C3%B3-proc%C3%A9s-definitiva.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Qualificaci%C3%B3-proc%C3%A9s-definitiva.pdf: <urlopen error timed out>)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Qualificaci%C3%B3-proc%C3%A9s-definitiva.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Qualificaci%C3%B3-proc%C3%A9s-definitiva.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--efb9a6",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--06e7d8",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "08094",
-   "titol": "2 places de Peó de Brigada (PFO) — Bases específiques. Convocatòria (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019004924.pdf&1",
-   "data": "2019-04-01",
-   "pdf": null,
+   "titol": "1 plaça de Peó de manteniment — Bases específiques. Convocatòria (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023165.pdf&1",
+   "data": "2020-01-02",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023165.pdf&1",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/8691626",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019004924.pdf&1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019004924.pdf&1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
+   "fitxa": "https://cido.diba.cat/oposicions/9605721",
+   "paraules": 2696,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f19155ba34e27357d0ccee515391ac48311ed958d054770062aad88ede135fe3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--06e7d8.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0290fd",
@@ -12948,11 +13020,15 @@
    "titol": "2026_Retribucio empleats publics",
    "url": "https://seu-e.cat/documents/811778/19938468/2026_Retribucio+empleats+publics.xlsx/4500d971-7526-4819-b395-3dd5f3e0af43",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19938468/2026_Retribucio+empleats+publics.xlsx/4500d971-7526-4819-b395-3dd5f3e0af43",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19938468/2026_Retribucio+empleats+publics.xlsx/4500d971-7526-4819-b395-3dd5f3e0af43 (https://seu-e.cat/documents/811778/19938468/2026_Retribucio+empleats+publics.xlsx/4500d971-7526-4819-b395-3dd5f3e0af43: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19938468/2026_Retribucio+empleats+publics.xlsx/4500d971-752)"
+   "paraules": 35,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "82bf0fd71a3980532c4a01666f857b61a7d159dfcd6f057a82fa76508950e39f",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--84158d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--847592",
@@ -13199,23 +13275,28 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--536da5.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b9e92e",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--efb9a6",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "08094",
-   "titol": "enllaç",
-   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1604/2019_11_1604_0.pdf",
-   "data": "2019",
-   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1604/2019_11_1604_0.pdf",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 1733,
-   "pagines": 8,
+   "titol": "2 places de Peó de Brigada (PFO) — Bases específiques. Convocatòria (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019004924.pdf&1",
+   "data": "2019-04-01",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019004924.pdf&1",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/8691626",
+   "paraules": 2734,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "7f88a84e9bcc08b90b316eb4a0ee7e6041bd5c1ef4c279fb80acc4e82f98de3e",
+   "sha256": "8197bba2dabbd255394b549e4e583d790229a21bdc2a89e38a2f3ee2aee4924c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b9e92e.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--efb9a6.md"
   }
  ],
- "pendents": 150
+ "pendents": 130
 }

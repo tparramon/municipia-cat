@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 1116,
   "pagines": 135,
   "pagines_text": 54,
   "documents": 981,
-  "documents_text": 762,
+  "documents_text": 775,
   "sense_text": 81,
-  "errors": 211,
-  "paraules": 4584263,
+  "errors": 198,
+  "paraules": 4591768,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 51,
   "seccions_antigues": 0,
   "actualitzat_propi": "2026-07-21",
   "seccions_propies_amb_data": 18,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 8940
+  "pagines_pdf": 8969
  },
  "documents": [
   {
@@ -13444,7 +13444,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — X2024005218 - Institut Ramon Muntaner (BOPG 52)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245202005.pdf",
    "data": "2024-03-13",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245202005.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13452,9 +13452,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/16510995",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245202005.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245202005.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 194,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ad4912e85519940db3c3df52041b0feb5e02f7abdd22df46f30e641cb907bf88",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--807bbe.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ac6669",
@@ -17648,7 +17652,7 @@
    "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació inicial de modificació pressupostària — 12/17 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017023367.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2017-12-07",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017023367.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -17656,9 +17660,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6751884",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017023367.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017023367.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 217,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "51a183e9b30444395ca340458bad77ecc85abf0ad24eacde15dc4dcd475a21af",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2d985c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--41aefe",
@@ -17678,7 +17686,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6751884",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017023362.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017023362.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017023362.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017023362.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4f1f93",
@@ -17698,7 +17706,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6751884",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&01/022018001141.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&01/022018001141.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&01/022018001141.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&01/022018001141.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--429b7e",
@@ -17718,7 +17726,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6751884",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&08/022018017371.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&08/022018017371.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&08/022018017371.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&08/022018017371.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2a622e",
@@ -17738,7 +17746,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6261215",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015028186.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015028186.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015028186.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015028186.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5d97e6",
@@ -17758,7 +17766,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6261215",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000878.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000878.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000878.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000878.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2f402b",
@@ -17778,7 +17786,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6261215",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016009116.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016009116.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016009116.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016009116.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--39a7a0",
@@ -17798,7 +17806,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6261215",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016011282.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016011282.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016011282.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016011282.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--96dd68",
@@ -17818,7 +17826,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6261215",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016018566.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016018566.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016018566.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016018566.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--52d71a",
@@ -17838,7 +17846,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6261215",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016018565.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016018565.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016018565.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016018565.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0f1eb8",
@@ -17858,7 +17866,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6261215",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016021078.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016021078.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016021078.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016021078.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bd6aaa",
@@ -17878,7 +17886,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6261215",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016021079.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016021079.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016021079.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016021079.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--52df4e",
@@ -17898,7 +17906,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6261215",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022016022874.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022016022874.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022016022874.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022016022874.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a0b159",
@@ -17918,7 +17926,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6261215",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&02/022017001889.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&02/022017001889.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&02/022017001889.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&02/022017001889.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--913f00",
@@ -17938,7 +17946,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6261215",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&08/022017015207.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&08/022017015207.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&08/022017015207.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&08/022017015207.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--940189",
@@ -17958,7 +17966,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1653864",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&11/022014030902.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&11/022014030902.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&11/022014030902.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&11/022014030902.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6689cb",
@@ -17978,7 +17986,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1653864",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014033787.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014033787.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014033787.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014033787.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4c5732",
@@ -17998,7 +18006,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1653864",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015002248.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015002248.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015002248.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015002248.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b7341d",
@@ -18018,7 +18026,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1653864",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015015776.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015015776.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015015776.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015015776.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7145db",
@@ -18038,7 +18046,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1653864",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015018926.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015018926.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015018926.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015018926.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8f9589",
@@ -18058,7 +18066,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1653864",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&09/022015021888.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&09/022015021888.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&09/022015021888.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&09/022015021888.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d3d7bf",
@@ -18078,7 +18086,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1653864",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&10/022015023775.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&10/022015023775.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&10/022015023775.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&10/022015023775.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a301dc",
@@ -18098,7 +18106,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1653864",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&10/022015023619.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&10/022015023619.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&10/022015023619.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&10/022015023619.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a1a5e5",
@@ -18118,7 +18126,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1653864",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015025932.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015025932.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015025932.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015025932.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e9a725",
@@ -18138,7 +18146,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1653864",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016013973.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016013973.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016013973.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016013973.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c82441",
@@ -18182,7 +18190,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/442514",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&11/022013026995.pdf&c3a964b0c9b8bfb1b89d01e70d77950022a0763cd7f711d37efbceff2b3e0562 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&11/022013026995.pdf&c3a964b0c9b8bfb1b89d01e70d77950022a0763cd7f711d37efbceff2b3e0562: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&11/022013026995.pdf&c3a964b0c9b8bfb1b89d01e70d77950022a0763cd7f711d37efbceff2b3e0562 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&11/022013026995.pdf&c3a964b0c9b8bfb1b89d01e70d77950022a0763cd7f711d37efbceff2b3e0562: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dce93e",
@@ -18226,7 +18234,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/442514",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030471.pdf&7ca0f67246cacf453201079502f3db1ac7f542775ee20d90a1f3e63ba39948bf (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030471.pdf&7ca0f67246cacf453201079502f3db1ac7f542775ee20d90a1f3e63ba39948bf: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030471.pdf&7ca0f67246cacf453201079502f3db1ac7f542775ee20d90a1f3e63ba39948bf (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030471.pdf&7ca0f67246cacf453201079502f3db1ac7f542775ee20d90a1f3e63ba39948bf: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b52140",
@@ -18246,7 +18254,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/442514",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&09/022014024021.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&09/022014024021.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&09/022014024021.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&09/022014024021.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ed4e62",
@@ -18266,7 +18274,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/442514",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014027117.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014027117.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014027117.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014027117.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c8e115",
@@ -18286,7 +18294,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/442514",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015015887.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015015887.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015015887.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015015887.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--336b84",
@@ -18306,7 +18314,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/418584",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012024590.pdf&a0904b526fb26a18da2fd46d3f3362bccd26c9ce812baa0f29a20f4211cfe055 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012024590.pdf&a0904b526fb26a18da2fd46d3f3362bccd26c9ce812baa0f29a20f4211cfe055: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012024590.pdf&a0904b526fb26a18da2fd46d3f3362bccd26c9ce812baa0f29a20f4211cfe055 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012024590.pdf&a0904b526fb26a18da2fd46d3f3362bccd26c9ce812baa0f29a20f4211cfe055: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--426502",
@@ -18326,7 +18334,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/418584",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012027750.pdf&dc5589b3c42f66fbdc5868b82bdfa1be6a4dc1417bb0d1bca16bf842b93494f8 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012027750.pdf&dc5589b3c42f66fbdc5868b82bdfa1be6a4dc1417bb0d1bca16bf842b93494f8: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012027750.pdf&dc5589b3c42f66fbdc5868b82bdfa1be6a4dc1417bb0d1bca16bf842b93494f8 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012027750.pdf&dc5589b3c42f66fbdc5868b82bdfa1be6a4dc1417bb0d1bca16bf842b93494f8: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d62fd1",
@@ -18346,7 +18354,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/418584",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013015831.pdf&81ffa6afa4daf151143b5ba711a801c8ef2a281ae198c95258564f3e9b1391a9 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013015831.pdf&81ffa6afa4daf151143b5ba711a801c8ef2a281ae198c95258564f3e9b1391a9: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013015831.pdf&81ffa6afa4daf151143b5ba711a801c8ef2a281ae198c95258564f3e9b1391a9 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013015831.pdf&81ffa6afa4daf151143b5ba711a801c8ef2a281ae198c95258564f3e9b1391a9: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--af9c8d",
@@ -18366,7 +18374,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/418584",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013018581.pdf&6bde8050c88867d466d9e9e8c542494d4f102822f2b8f179c262c48e1fc35dc7 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013018581.pdf&6bde8050c88867d466d9e9e8c542494d4f102822f2b8f179c262c48e1fc35dc7: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013018581.pdf&6bde8050c88867d466d9e9e8c542494d4f102822f2b8f179c262c48e1fc35dc7 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013018581.pdf&6bde8050c88867d466d9e9e8c542494d4f102822f2b8f179c262c48e1fc35dc7: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--170251",
@@ -18386,7 +18394,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/418584",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013029923.pdf&c6ba6b5d8290ce1e258eb13f9dd8a973a9d96d20c61026bb3bc574a17c7c7599 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013029923.pdf&c6ba6b5d8290ce1e258eb13f9dd8a973a9d96d20c61026bb3bc574a17c7c7599: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013029923.pdf&c6ba6b5d8290ce1e258eb13f9dd8a973a9d96d20c61026bb3bc574a17c7c7599 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013029923.pdf&c6ba6b5d8290ce1e258eb13f9dd8a973a9d96d20c61026bb3bc574a17c7c7599: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8bea0c",
@@ -18406,7 +18414,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/418584",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013032741.pdf&8cbeac44ec4f1e018c3845246f73a9cbea8014c63e608dfe9d9fc89bf3299eaa (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013032741.pdf&8cbeac44ec4f1e018c3845246f73a9cbea8014c63e608dfe9d9fc89bf3299eaa: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013032741.pdf&8cbeac44ec4f1e018c3845246f73a9cbea8014c63e608dfe9d9fc89bf3299eaa (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013032741.pdf&8cbeac44ec4f1e018c3845246f73a9cbea8014c63e608dfe9d9fc89bf3299eaa: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c4cf65",
@@ -18426,7 +18434,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/418584",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&06/022014016489.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&06/022014016489.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&06/022014016489.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&06/022014016489.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--db2bb6",
@@ -18470,7 +18478,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/398908",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&01/022012000967.pdf&6d1d033f0b45ba8cceebc28ec21d520f17053a6fff5b3614d9271d18e9b787f0 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&01/022012000967.pdf&6d1d033f0b45ba8cceebc28ec21d520f17053a6fff5b3614d9271d18e9b787f0: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&01/022012000967.pdf&6d1d033f0b45ba8cceebc28ec21d520f17053a6fff5b3614d9271d18e9b787f0 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&01/022012000967.pdf&6d1d033f0b45ba8cceebc28ec21d520f17053a6fff5b3614d9271d18e9b787f0: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5b734f",
@@ -18514,7 +18522,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/398908",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&02/022012003693.pdf&4d7b08b76d72d188d7031c6904aa6e9d45f4fc92bcea1a20061db40b35677b80 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&02/022012003693.pdf&4d7b08b76d72d188d7031c6904aa6e9d45f4fc92bcea1a20061db40b35677b80: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&02/022012003693.pdf&4d7b08b76d72d188d7031c6904aa6e9d45f4fc92bcea1a20061db40b35677b80 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&02/022012003693.pdf&4d7b08b76d72d188d7031c6904aa6e9d45f4fc92bcea1a20061db40b35677b80: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4fd97f",
@@ -18534,7 +18542,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/398908",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012007034.pdf&679c1760b6f1196e05d10678c881c69f4ce10951457570caa66b8989c3a172aa (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012007034.pdf&679c1760b6f1196e05d10678c881c69f4ce10951457570caa66b8989c3a172aa: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012007034.pdf&679c1760b6f1196e05d10678c881c69f4ce10951457570caa66b8989c3a172aa (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012007034.pdf&679c1760b6f1196e05d10678c881c69f4ce10951457570caa66b8989c3a172aa: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b6c9a5",
@@ -18554,7 +18562,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/398908",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&05/022012009495.pdf&2a1866f311b8473fd929aa3a4771d98476bba51ca4f87e5935a5115424240545 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&05/022012009495.pdf&2a1866f311b8473fd929aa3a4771d98476bba51ca4f87e5935a5115424240545: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&05/022012009495.pdf&2a1866f311b8473fd929aa3a4771d98476bba51ca4f87e5935a5115424240545 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&05/022012009495.pdf&2a1866f311b8473fd929aa3a4771d98476bba51ca4f87e5935a5115424240545: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4db68e",
@@ -18574,7 +18582,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/398908",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&07/022012016056.pdf&e56bac858f849f2ad45b7eeb7ecdbab5767724fb3518948c860392d12b53caf7 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&07/022012016056.pdf&e56bac858f849f2ad45b7eeb7ecdbab5767724fb3518948c860392d12b53caf7: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&07/022012016056.pdf&e56bac858f849f2ad45b7eeb7ecdbab5767724fb3518948c860392d12b53caf7 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&07/022012016056.pdf&e56bac858f849f2ad45b7eeb7ecdbab5767724fb3518948c860392d12b53caf7: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--cd2521",
@@ -18594,7 +18602,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/398908",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&09/022012020415.pdf&93f4aa2434660fab194f9f20573868b5e56a91917292e5c3f9260af4da440dd4 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&09/022012020415.pdf&93f4aa2434660fab194f9f20573868b5e56a91917292e5c3f9260af4da440dd4: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&09/022012020415.pdf&93f4aa2434660fab194f9f20573868b5e56a91917292e5c3f9260af4da440dd4 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&09/022012020415.pdf&93f4aa2434660fab194f9f20573868b5e56a91917292e5c3f9260af4da440dd4: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3b7478",
@@ -18614,7 +18622,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/398908",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012024589.pdf&f192ffced580ba062e6eda899eac91477dd6d8421113f6004cc70a4d4db94f49 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012024589.pdf&f192ffced580ba062e6eda899eac91477dd6d8421113f6004cc70a4d4db94f49: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012024589.pdf&f192ffced580ba062e6eda899eac91477dd6d8421113f6004cc70a4d4db94f49 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012024589.pdf&f192ffced580ba062e6eda899eac91477dd6d8421113f6004cc70a4d4db94f49: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1cd752",
@@ -18634,7 +18642,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/398908",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028378.pdf&9d0e61e59b51af553694786d2b595f3d7327dd9bd74f51f40723b7b799d2e708 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028378.pdf&9d0e61e59b51af553694786d2b595f3d7327dd9bd74f51f40723b7b799d2e708: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028378.pdf&9d0e61e59b51af553694786d2b595f3d7327dd9bd74f51f40723b7b799d2e708 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028378.pdf&9d0e61e59b51af553694786d2b595f3d7327dd9bd74f51f40723b7b799d2e708: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b1f85f",
@@ -18654,7 +18662,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/398908",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012027747.pdf&10938fb60c857736c3ae0df450a9116d7b0b6a3bc8075d685d33ac979b4e6f52 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012027747.pdf&10938fb60c857736c3ae0df450a9116d7b0b6a3bc8075d685d33ac979b4e6f52: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012027747.pdf&10938fb60c857736c3ae0df450a9116d7b0b6a3bc8075d685d33ac979b4e6f52 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012027747.pdf&10938fb60c857736c3ae0df450a9116d7b0b6a3bc8075d685d33ac979b4e6f52: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ff57a5",
@@ -18674,7 +18682,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/398908",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013015764.pdf&4440f724d8eb9fb434ba84d8064e4fba7b7a73d06b814e25ed473f7497db5a44 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013015764.pdf&4440f724d8eb9fb434ba84d8064e4fba7b7a73d06b814e25ed473f7497db5a44: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013015764.pdf&4440f724d8eb9fb434ba84d8064e4fba7b7a73d06b814e25ed473f7497db5a44 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013015764.pdf&4440f724d8eb9fb434ba84d8064e4fba7b7a73d06b814e25ed473f7497db5a44: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5319f9",
@@ -18694,7 +18702,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/376272",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&02/022011002347.pdf&3f4b0660d3749cf850e4c5fffe922820d74154090481ae9e77bf1bfeac1a3930 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&02/022011002347.pdf&3f4b0660d3749cf850e4c5fffe922820d74154090481ae9e77bf1bfeac1a3930: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&02/022011002347.pdf&3f4b0660d3749cf850e4c5fffe922820d74154090481ae9e77bf1bfeac1a3930 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&02/022011002347.pdf&3f4b0660d3749cf850e4c5fffe922820d74154090481ae9e77bf1bfeac1a3930: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9e13f3",
@@ -18714,7 +18722,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/376272",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&02/022011004965.pdf&707e5afe866621254e884ddaa4e9ed925a310e10e12ea8305939ba820c6a0a70 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&02/022011004965.pdf&707e5afe866621254e884ddaa4e9ed925a310e10e12ea8305939ba820c6a0a70: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&02/022011004965.pdf&707e5afe866621254e884ddaa4e9ed925a310e10e12ea8305939ba820c6a0a70 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&02/022011004965.pdf&707e5afe866621254e884ddaa4e9ed925a310e10e12ea8305939ba820c6a0a70: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--402adc",
@@ -18734,7 +18742,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/376272",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&04/022011008450.pdf&2f431f78c111cd1a5dc9c9b1079a44ec52e11d38508970620e3e03b4c591379f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&04/022011008450.pdf&2f431f78c111cd1a5dc9c9b1079a44ec52e11d38508970620e3e03b4c591379f: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&04/022011008450.pdf&2f431f78c111cd1a5dc9c9b1079a44ec52e11d38508970620e3e03b4c591379f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&04/022011008450.pdf&2f431f78c111cd1a5dc9c9b1079a44ec52e11d38508970620e3e03b4c591379f: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--121407",
@@ -18754,7 +18762,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/376272",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011011073.pdf&b69903157c04baf7ba7bf6931fd0b456a029c6a6a0176da2ca7e553db5028691 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011011073.pdf&b69903157c04baf7ba7bf6931fd0b456a029c6a6a0176da2ca7e553db5028691: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011011073.pdf&b69903157c04baf7ba7bf6931fd0b456a029c6a6a0176da2ca7e553db5028691 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011011073.pdf&b69903157c04baf7ba7bf6931fd0b456a029c6a6a0176da2ca7e553db5028691: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6b7f57",
@@ -18774,7 +18782,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/376272",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011013373.pdf&75e6c77e02e5705cc653949db54bdc5ce3244256c5b8913e1550247fe3a545e5 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011013373.pdf&75e6c77e02e5705cc653949db54bdc5ce3244256c5b8913e1550247fe3a545e5: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011013373.pdf&75e6c77e02e5705cc653949db54bdc5ce3244256c5b8913e1550247fe3a545e5 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011013373.pdf&75e6c77e02e5705cc653949db54bdc5ce3244256c5b8913e1550247fe3a545e5: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9d78cb",
@@ -18794,7 +18802,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/376272",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&06/022011016179.pdf&7ad79359d395534f3aab5fe910f92ef7be05cb667732096c6dda31bc092be6c3 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&06/022011016179.pdf&7ad79359d395534f3aab5fe910f92ef7be05cb667732096c6dda31bc092be6c3: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&06/022011016179.pdf&7ad79359d395534f3aab5fe910f92ef7be05cb667732096c6dda31bc092be6c3 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&06/022011016179.pdf&7ad79359d395534f3aab5fe910f92ef7be05cb667732096c6dda31bc092be6c3: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--00eea1",
@@ -18814,7 +18822,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/376272",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/022011023032.pdf&38f48ce46f0b8aae13cac2b60fa4df41c50cbdbd387f6c5174aee9c90df29ec4 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/022011023032.pdf&38f48ce46f0b8aae13cac2b60fa4df41c50cbdbd387f6c5174aee9c90df29ec4: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/022011023032.pdf&38f48ce46f0b8aae13cac2b60fa4df41c50cbdbd387f6c5174aee9c90df29ec4 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/022011023032.pdf&38f48ce46f0b8aae13cac2b60fa4df41c50cbdbd387f6c5174aee9c90df29ec4: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8acba7",
@@ -18834,7 +18842,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/376272",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011026132.pdf&e530b5336fdfbadd4e726d953dd388e9a2a8f8a687ede6dbf7f5892ebf438887 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011026132.pdf&e530b5336fdfbadd4e726d953dd388e9a2a8f8a687ede6dbf7f5892ebf438887: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011026132.pdf&e530b5336fdfbadd4e726d953dd388e9a2a8f8a687ede6dbf7f5892ebf438887 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011026132.pdf&e530b5336fdfbadd4e726d953dd388e9a2a8f8a687ede6dbf7f5892ebf438887: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f535ac",
@@ -18854,7 +18862,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/376272",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011025774.pdf&bf03506ebceb16a16ddcb02875ed83c7a0e604e02b3c1e4270b04926d328455f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011025774.pdf&bf03506ebceb16a16ddcb02875ed83c7a0e604e02b3c1e4270b04926d328455f: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011025774.pdf&bf03506ebceb16a16ddcb02875ed83c7a0e604e02b3c1e4270b04926d328455f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011025774.pdf&bf03506ebceb16a16ddcb02875ed83c7a0e604e02b3c1e4270b04926d328455f: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--03671b",
@@ -18874,7 +18882,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/376272",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011028803.pdf&959d72a0e1f02f9c5e4afe0462f17420b8090ef8564d0d32a4abb60fc7537925 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011028803.pdf&959d72a0e1f02f9c5e4afe0462f17420b8090ef8564d0d32a4abb60fc7537925: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011028803.pdf&959d72a0e1f02f9c5e4afe0462f17420b8090ef8564d0d32a4abb60fc7537925 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011028803.pdf&959d72a0e1f02f9c5e4afe0462f17420b8090ef8564d0d32a4abb60fc7537925: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--db6120",
@@ -18894,7 +18902,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/376272",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012018397.pdf&029f9dac9ef373baf017a2958ccd451562522e8d708fd5430484500d98d2308f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012018397.pdf&029f9dac9ef373baf017a2958ccd451562522e8d708fd5430484500d98d2308f: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012018397.pdf&029f9dac9ef373baf017a2958ccd451562522e8d708fd5430484500d98d2308f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012018397.pdf&029f9dac9ef373baf017a2958ccd451562522e8d708fd5430484500d98d2308f: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2d0063",
@@ -19014,7 +19022,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/347017",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&07/022010022094.pdf&cde96708000624c3f459092ba33cf7084ad3d0e9d257fbf72f80826e011a72f5 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&07/022010022094.pdf&cde96708000624c3f459092ba33cf7084ad3d0e9d257fbf72f80826e011a72f5: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&07/022010022094.pdf&cde96708000624c3f459092ba33cf7084ad3d0e9d257fbf72f80826e011a72f5 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&07/022010022094.pdf&cde96708000624c3f459092ba33cf7084ad3d0e9d257fbf72f80826e011a72f5: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f91d4d",
@@ -19034,7 +19042,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/347017",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&07/022010022092.pdf&30cb25ba13328fcc68ea7b3769e74e40b4b2351150458e6ba90a93f2aac7e394 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&07/022010022092.pdf&30cb25ba13328fcc68ea7b3769e74e40b4b2351150458e6ba90a93f2aac7e394: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&07/022010022092.pdf&30cb25ba13328fcc68ea7b3769e74e40b4b2351150458e6ba90a93f2aac7e394 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&07/022010022092.pdf&30cb25ba13328fcc68ea7b3769e74e40b4b2351150458e6ba90a93f2aac7e394: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5b42ea",
@@ -19054,7 +19062,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/347017",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/022010025957.pdf&f7009630d05b7b4a82e13bd30e3d5cd2c377424d69cfe78378a49a88d6c81edd (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/022010025957.pdf&f7009630d05b7b4a82e13bd30e3d5cd2c377424d69cfe78378a49a88d6c81edd: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/022010025957.pdf&f7009630d05b7b4a82e13bd30e3d5cd2c377424d69cfe78378a49a88d6c81edd (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/022010025957.pdf&f7009630d05b7b4a82e13bd30e3d5cd2c377424d69cfe78378a49a88d6c81edd: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7040b7",
@@ -19074,7 +19082,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/347017",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&10/022010028918.pdf&d9fca11534ef2bb01201b1eac2aaf48c20e99472755d4687eba6556b73b96e87 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&10/022010028918.pdf&d9fca11534ef2bb01201b1eac2aaf48c20e99472755d4687eba6556b73b96e87: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&10/022010028918.pdf&d9fca11534ef2bb01201b1eac2aaf48c20e99472755d4687eba6556b73b96e87 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&10/022010028918.pdf&d9fca11534ef2bb01201b1eac2aaf48c20e99472755d4687eba6556b73b96e87: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5c3618",
@@ -19094,7 +19102,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/347017",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010031757.pdf&a3460e990b8bcaef19bf5a56b263c81a80ea29ea492f05ec686f5597187a2fcd (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010031757.pdf&a3460e990b8bcaef19bf5a56b263c81a80ea29ea492f05ec686f5597187a2fcd: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010031757.pdf&a3460e990b8bcaef19bf5a56b263c81a80ea29ea492f05ec686f5597187a2fcd (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010031757.pdf&a3460e990b8bcaef19bf5a56b263c81a80ea29ea492f05ec686f5597187a2fcd: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--698e4b",
@@ -19114,7 +19122,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/347017",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&08/022011020683.pdf&de46f29b9e5d6408e321ffee679f3dd8ff53c5dcdda74dab5aaa9a6fa1843b61 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&08/022011020683.pdf&de46f29b9e5d6408e321ffee679f3dd8ff53c5dcdda74dab5aaa9a6fa1843b61: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&08/022011020683.pdf&de46f29b9e5d6408e321ffee679f3dd8ff53c5dcdda74dab5aaa9a6fa1843b61 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&08/022011020683.pdf&de46f29b9e5d6408e321ffee679f3dd8ff53c5dcdda74dab5aaa9a6fa1843b61: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e80856",
@@ -19134,7 +19142,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/347017",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012005794.pdf&9da30af6517d9b30f42f959b664768ed72e730461bfcb8e2fc4ce2d8e5923129 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012005794.pdf&9da30af6517d9b30f42f959b664768ed72e730461bfcb8e2fc4ce2d8e5923129: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012005794.pdf&9da30af6517d9b30f42f959b664768ed72e730461bfcb8e2fc4ce2d8e5923129 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012005794.pdf&9da30af6517d9b30f42f959b664768ed72e730461bfcb8e2fc4ce2d8e5923129: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--99ccab",
@@ -19304,7 +19312,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/322475",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/022010024365.pdf&ed4b26e99bb927137237f9ec54048a2f242b88930859368631de6e9b1c5d7eb1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/022010024365.pdf&ed4b26e99bb927137237f9ec54048a2f242b88930859368631de6e9b1c5d7eb1: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/022010024365.pdf&ed4b26e99bb927137237f9ec54048a2f242b88930859368631de6e9b1c5d7eb1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/022010024365.pdf&ed4b26e99bb927137237f9ec54048a2f242b88930859368631de6e9b1c5d7eb1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--202d4c",
@@ -20313,7 +20321,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/22604812",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--872dcb",
@@ -20332,7 +20340,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/22604812",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--487701",
@@ -20397,7 +20405,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/22604812",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--830066",
@@ -20439,7 +20447,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/21114029",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c26df4",
@@ -20458,7 +20466,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/20683178",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7db6f9",
@@ -20477,7 +20485,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/20683178",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--898b1f",
@@ -20519,7 +20527,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/20683178",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eba5b6",
@@ -20538,7 +20546,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/20683178",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3ae163",
@@ -20571,16 +20579,20 @@
    "titol": "1 plaça de Mestre d'educació infantil — Llista d'admesos i exclosos (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=633089",
    "data": "2026-06-10",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/a7caa4b9-81ea-411e-b000-f18c79714508/info?ens=802530008",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/20683178",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=633089"
+   "paraules": 373,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "0eacb6c3f72e62954de616cc27e316fceae7aedf650b11c71b119be6677486ba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5037dd.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--caa460",
@@ -20590,16 +20602,20 @@
    "titol": "1 plaça de Mestre d'educació infantil — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=638555",
    "data": "2026-07-10",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/f0208469-9855-4efb-a843-33c33d305456/info?ens=802530008",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/20683178",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=638555"
+   "paraules": 632,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c62b53d169e32f28075b5b4f94720965f7e2971f90daebe1895feb5e889c17b2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--caa460.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4d9e51",
@@ -20609,16 +20625,20 @@
    "titol": "1 plaça de Mestre d'educació infantil — Modificació — anunci 10/07/2026 (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=639300",
    "data": "2026-07-14",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/9bdd6130-d8b4-43ab-a512-59d4ac3e299a/info?ens=802530008",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/20683178",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=639300"
+   "paraules": 772,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ab6284617c935ec5ec876db28cbc6195b97bbc860bcf127148d15a612e215686",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4d9e51.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--298bba",
@@ -20660,7 +20680,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/21278974",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5b3a5d",
@@ -20693,16 +20713,20 @@
    "titol": "2 places d'Auxiliar administratiu — Llista d'admesos i exclosos (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=629500",
    "data": "2026-05-26",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/b437496e-af41-41ef-8980-1d44883fd348/info?ens=802530008",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21278974",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=629500"
+   "paraules": 582,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4113e75774c44011552fbae5890aa9810d8422ebc7a72f252a378aefe7c87710",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--33bd76.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a6d0ce",
@@ -20712,16 +20736,20 @@
    "titol": "2 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=633077",
    "data": "2026-06-10",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/1c9e53c3-601f-4d98-80b6-e7d0ed70014f/info?ens=802530008",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21278974",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=633077"
+   "paraules": 1011,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "e55cd793ed0992b16e908880389b039192182ccc6733d719121f2b629d0a8801",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a6d0ce.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--421049",
@@ -20731,16 +20759,20 @@
    "titol": "2 places d'Auxiliar administratiu — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=638018",
    "data": "2026-07-08",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/ca2fa722-3f98-4064-9e06-04b56a5c9534/info?ens=802530008",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21278974",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=638018"
+   "paraules": 892,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "316dcd12156c5824508da253e776b2c2286a669389c86b0cde2a87e03573b223",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--421049.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0b6290",
@@ -20759,7 +20791,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/19585758",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a8bcbd",
@@ -20792,16 +20824,20 @@
    "titol": "1 plaça d'Enginyer tècnic — Llista d'admesos i exclosos (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=609576",
    "data": "2026-01-29",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/028a7e73-7384-4a5a-9d0f-9fa3e8d25a13/info?ens=802530008",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19585758",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=609576"
+   "paraules": 239,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "741f83b9308c16120b171dab1d11737b3cecf5456128a32f018e99961b11c1de",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c399ff.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--940b40",
@@ -20811,16 +20847,20 @@
    "titol": "1 plaça d'Enginyer tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=615781",
    "data": "2026-03-05",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/7666414c-3a27-4c57-a727-a2ce7a641781/info?ens=802530008",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19585758",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=615781"
+   "paraules": 580,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1ec6b2b970fd86fde63a4f852ac2af23f911d09229dfcc324d4430afa265fad8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--940b40.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cb0fdf",
@@ -20830,16 +20870,20 @@
    "titol": "1 plaça d'Enginyer tècnic — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=618582",
    "data": "2026-03-23",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/bc499505-3aae-4370-ac6f-439feca72210/info?ens=802530008",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19585758",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=618582"
+   "paraules": 849,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "35c90d61594e30e57bc3c9721b805fdf81922326e9fbfa02de5cb8458fe09fde",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cb0fdf.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6a252d",
@@ -20849,16 +20893,20 @@
    "titol": "1 plaça de Peó polivalent — Bases específiques. Convocatòria (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=599857",
    "data": "2025-11-26",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/776f4ea7-072a-4f0e-b459-f7243ffe3ef7/info?ens=802530008",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/20688057",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=802530008&idEdicte=599857"
+   "paraules": 622,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "136cb8971f8045b978c3e6bb740f30e60f14dce81af670916a78704c051b26f2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6a252d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--86aba2",
@@ -20877,7 +20925,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/13347725",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1d9936",
@@ -20919,7 +20967,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/13347725",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f70e24",
@@ -20938,7 +20986,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/13347725",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--614b31",
@@ -20971,16 +21019,20 @@
    "titol": "1 plaça de Tècnic d'administració general — Llista d'admesos i exclosos (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=527637&idens=802530008",
    "data": "2024-10-24",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/d84d237f-d7e8-4ba9-bf8b-886e7a038954/info?ens=802530008",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13347725",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=527637&idens=802530008"
+   "paraules": 542,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "37750be5a631d7f13643ec286808cfde1182118494251f8a5fb28e5188fc11f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c9e899.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--362839",
@@ -23695,5 +23747,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--eedaab.md"
   }
  ],
- "pendents": 211
+ "pendents": 104,
+ "en_curs": true
 }

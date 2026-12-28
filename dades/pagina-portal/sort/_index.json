@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 835,
@@ -2192,18 +2192,23 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--de81a7",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bb190a",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25209",
-   "titol": "Consulta pública modificació ordenança fiscal domini públic",
-   "url": "https://seu-e.cat/documents/970680/0/Consulta+p%C3%BAblica+modificaci%C3%B3+ordenan%C3%A7a+fiscal+domini+p%C3%BAblic/928e66f1-ee2f-4b55-bea3-1c8fd282aae1",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/970680/0/Consulta+p%C3%BAblica+modificaci%C3%B3+ordenan%C3%A7a+fiscal+domini+p%C3%BAblic/928e66f1-ee2f-4b55-bea3-1c8fd282aae1"
+   "titol": "Acta Ple de 16 de juliol de 2018",
+   "url": "https://seu-e.cat/documents/970680/7809230/Acta+Ple+de+16+de+juliol+de+2018/93091103-8aef-4110-bfa7-3ac10b41a43e",
+   "data": "2018-07-16",
+   "pdf": "https://seu-e.cat/documents/970680/7809230/Acta+Ple+de+16+de+juliol+de+2018/93091103-8aef-4110-bfa7-3ac10b41a43e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2160,
+   "pagines": 7,
+   "extraccio": "ocr",
+   "sha256": "61b1df17ee636fafbc88144d9015564fe9280842332990ee5583fce9524cadda",
+   "format": "pdf",
+   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bb190a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--db1999",
@@ -2224,25 +2229,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--db1999.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bb190a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25209",
-   "titol": "Acta Ple de 16 de juliol de 2018",
-   "url": "https://seu-e.cat/documents/970680/7809230/Acta+Ple+de+16+de+juliol+de+2018/93091103-8aef-4110-bfa7-3ac10b41a43e",
-   "data": "2018-07-16",
-   "pdf": "https://seu-e.cat/documents/970680/7809230/Acta+Ple+de+16+de+juliol+de+2018/93091103-8aef-4110-bfa7-3ac10b41a43e",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2160,
-   "pagines": 7,
-   "extraccio": "ocr",
-   "sha256": "61b1df17ee636fafbc88144d9015564fe9280842332990ee5583fce9524cadda",
-   "format": "pdf",
-   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bb190a.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--73d2f2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2259,6 +2245,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--73d2f2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0f2e7d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25209",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2520940003/2026/ded35009-407c-4cc7-98b6-ca51be6ef14f/2026-2.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/2520940003/2026/ded35009-407c-4cc7-98b6-ca51be6ef14f/2026-2.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 409,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ca578d4cdbddab1ddf1b41919751ec4a27618cf6c1099bba39da59b5ca11a0bf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0f2e7d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--530851",
@@ -3144,22 +3148,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ae1255.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0f2e7d",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a0f30c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25209",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2520940003/2026/ded35009-407c-4cc7-98b6-ca51be6ef14f/2026-2.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/2520940003/2026/ded35009-407c-4cc7-98b6-ca51be6ef14f/2026-2.pdf",
+   "url": "https://media.seu-e.cat/acteca/2520940003/2021/6c47ee42-0b61-4c42-9dbe-97b6d0bd5ea4/Acta%20Sessi%f3%20extraordinaria%2003.06.2021.pdf",
+   "data": "2021",
+   "pdf": "https://media.seu-e.cat/acteca/2520940003/2021/6c47ee42-0b61-4c42-9dbe-97b6d0bd5ea4/Acta%20Sessi%f3%20extraordinaria%2003.06.2021.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 409,
-   "pagines": 3,
+   "paraules": 6381,
+   "pagines": 16,
    "extraccio": "text-natiu",
-   "sha256": "ca578d4cdbddab1ddf1b41919751ec4a27618cf6c1099bba39da59b5ca11a0bf",
+   "sha256": "49c2553aac03bc4e92f4664621c1e7433fc5b621d29d0a11776ef5b2516ea257",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0f2e7d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a0f30c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--caed53",
@@ -5856,22 +5860,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--453dc9.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a0f30c",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--dce3be",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "25209",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2520940003/2021/6c47ee42-0b61-4c42-9dbe-97b6d0bd5ea4/Acta%20Sessi%f3%20extraordinaria%2003.06.2021.pdf",
-   "data": "2021",
-   "pdf": "https://media.seu-e.cat/acteca/2520940003/2021/6c47ee42-0b61-4c42-9dbe-97b6d0bd5ea4/Acta%20Sessi%f3%20extraordinaria%2003.06.2021.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 6381,
-   "pagines": 16,
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de la taxa pel subministrament d'aigua, 2n semestre (BOPL 248)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_249_11370",
+   "data": "2022-12-30",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_249_11370",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/12799690",
+   "paraules": 412,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "49c2553aac03bc4e92f4664621c1e7433fc5b621d29d0a11776ef5b2516ea257",
+   "sha256": "d08700cbc045a45035353fc4073d231818304e115207af18d748ae2e11a12ecc",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a0f30c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--dce3be.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a96d4b",
@@ -5893,25 +5898,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a96d4b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--dce3be",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25209",
-   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de la taxa pel subministrament d'aigua, 2n semestre (BOPL 248)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_249_11370",
-   "data": "2022-12-30",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_249_11370",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/12799690",
-   "paraules": 412,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d08700cbc045a45035353fc4073d231818304e115207af18d748ae2e11a12ecc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--dce3be.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--958fa2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -5929,25 +5915,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--958fa2.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f79f47",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25209",
-   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari de cobrança de 3 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 35)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_35_1273",
-   "data": "2021-02-22",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_35_1273",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/11077609",
-   "paraules": 1860,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "9534410c5819549d2b1345aec4ea1c49a2b3ddc11d74e60f1c8f1780dc39e65b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f79f47.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e87fe7",
@@ -5969,23 +5936,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e87fe7.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--09baf4",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f79f47",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "25209",
-   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — 2 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 80)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_80_3327",
-   "data": "2021-04-28",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_80_3327",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari de cobrança de 3 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 35)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_35_1273",
+   "data": "2021-02-22",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_35_1273",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/11077609",
-   "paraules": 1357,
-   "pagines": 2,
+   "paraules": 1860,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "4249a1b78a4665c879e8287ff5a5e3cc0fcf967a00ec0effcb6c2db984bd3c9d",
+   "sha256": "9534410c5819549d2b1345aec4ea1c49a2b3ddc11d74e60f1c8f1780dc39e65b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--09baf4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f79f47.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--74af14",
@@ -6007,6 +5974,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--74af14.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--09baf4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25209",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — 2 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 80)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_80_3327",
+   "data": "2021-04-28",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_80_3327",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/11077609",
+   "paraules": 1357,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "4249a1b78a4665c879e8287ff5a5e3cc0fcf967a00ec0effcb6c2db984bd3c9d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--09baf4.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ff6e78",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6024,6 +6010,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ff6e78.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--97bfa4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25209",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de la taxa d'ocupació de la via pública (BOPL 131)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_131_5647",
+   "data": "2021-07-09",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_131_5647",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/11077609",
+   "paraules": 433,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cde8ab954a67dc52bd8c64f449a2495f9c8df0a33e1983dcb4714676c8fe1cb6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--97bfa4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c0f7d7",
@@ -8131,23 +8136,73 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--ad548a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--97bfa4",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c7126",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25209",
-   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de la taxa d'ocupació de la via pública (BOPL 131)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_131_5647",
-   "data": "2021-07-09",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_131_5647",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/11077609",
-   "paraules": 433,
-   "pagines": 1,
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 5 sobre taxes i 1 sobre preu públic / Inclou derogació de l'OF núm. 23 i l'OF núm. 29 (BOPL 211)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/211/202621109199.pdf",
+   "data": "2026-11-04",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/211/202621109199.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437858",
+   "paraules": 507,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "cde8ab954a67dc52bd8c64f449a2495f9c8df0a33e1983dcb4714676c8fe1cb6",
+   "sha256": "224a5b04ccd94dbe96ddaada910c9b5289f23eda55c15124b0ffa74f390e8b67",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--97bfa4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c7126.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "21"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "30"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ],
+     "TX-ESPECTACLES": [
+      "29"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "derogacio",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 5 sobre taxes i 1 sobre preu públic / Inclou derogació de l'OF núm. 23 i l'OF núm. 29",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 211
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--65650a",
@@ -10096,73 +10151,23 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/01/20120105/BOPL_20120105_047_047.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/01/20120105/BOPL_20120105_047_047.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c7126",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--201cc2",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25209",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 5 sobre taxes i 1 sobre preu públic / Inclou derogació de l'OF núm. 23 i l'OF núm. 29 (BOPL 211)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/211/202621109199.pdf",
-   "data": "2026-11-04",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/211/202621109199.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/22437858",
-   "paraules": 507,
-   "pagines": 2,
+   "titol": "Reglament del servei d'abastament d'aigua potable — Aprovació inicial de modificació (BOPL 226)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_226_8225",
+   "data": "2017-11-23",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_226_8225",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/334065",
+   "paraules": 276,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "224a5b04ccd94dbe96ddaada910c9b5289f23eda55c15124b0ffa74f390e8b67",
+   "sha256": "6f8c318b94207e2612e0615937f275a1999024bb73e20c2b2b03b279515eaf8f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c7126.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "TX-AIGUA",
-     "TX-DOCUMENTS",
-     "TX-GUALS",
-     "TX-PARADES",
-     "TX-ESTACIONAMENT",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "TX-AIGUA": [
-      "21"
-     ],
-     "TX-DOCUMENTS": [
-      "7"
-     ],
-     "TX-GUALS": [
-      "20"
-     ],
-     "TX-PARADES": [
-      "30"
-     ],
-     "TX-ESTACIONAMENT": [
-      "31"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "23"
-     ],
-     "TX-ESPECTACLES": [
-      "29"
-     ]
-    },
-    "exercici": 2027,
-    "fase": "derogacio",
-    "modificacio": true,
-    "detall": "1 ordenança fiscal sobre impostos, 5 sobre taxes i 1 sobre preu públic / Inclou derogació de l'OF núm. 23 i l'OF núm. 29",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 211
-    }
-   }
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--201cc2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf3805",
@@ -10182,25 +10187,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf3805.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--201cc2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25209",
-   "titol": "Reglament del servei d'abastament d'aigua potable — Aprovació inicial de modificació (BOPL 226)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_226_8225",
-   "data": "2017-11-23",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_226_8225",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/334065",
-   "paraules": 276,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "6f8c318b94207e2612e0615937f275a1999024bb73e20c2b2b03b279515eaf8f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--201cc2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--38e75e",
@@ -10224,6 +10210,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--38e75e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e0cf03",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25209",
+   "titol": "Ordenança general de subvencions — Aprovació definitiva (BOPL 99)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_99_3690",
+   "data": "2017-05-24",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_99_3690",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "seccions": [
+    "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6921919",
+   "paraules": 7223,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "c04e07e00d4939e4a30e26fe54d41440e30f6844bf3f865402d6311f39201b42",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e0cf03.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--657dc8",
@@ -10516,29 +10525,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/03/20010329/BOPL_20010329_032_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/03/20010329/BOPL_20010329_032_035.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e0cf03",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25209",
-   "titol": "Ordenança general de subvencions — Aprovació definitiva (BOPL 99)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_99_3690",
-   "data": "2017-05-24",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_99_3690",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "seccions": [
-    "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-    "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6921919",
-   "paraules": 7223,
-   "pagines": 15,
-   "extraccio": "text-natiu",
-   "sha256": "c04e07e00d4939e4a30e26fe54d41440e30f6844bf3f865402d6311f39201b42",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e0cf03.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--1dc5e8",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
@@ -10555,25 +10541,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--1dc5e8.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7d2865",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "25209",
-   "titol": "Subvencions en matèria d'activitats socioculturals, any 2026 — Convocatòria (BOPL 137)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/137/202613706110.pdf",
-   "data": "2026-07-21",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/137/202613706110.pdf",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/21942879",
-   "paraules": 3136,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "e8dc42a02a6e1bfbcf8e30090f692c1c59b446c26e5ccc32a2bff6c5af126c95",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7d2865.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--3ae830",
@@ -10595,23 +10562,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--3ae830.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4a6e0f",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7d2865",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "25209",
-   "titol": "Subvencions en matèria d'activitats socioculturals, any 2025 — Convocatòria (TA 0)",
-   "url": "https://tauler.seu-e.cat/detall?idEns=2520940003&idEdicte=563962",
-   "data": "2025-05-13",
-   "pdf": "https://tauler.seu-e.cat/api/documents/8ca08146-90a5-4bd6-808a-829941de9335/info?ens=2520940003",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--df70e9",
-   "fitxa": "https://cido.diba.cat/subvencions/19413232",
-   "paraules": 3107,
-   "pagines": 7,
+   "titol": "Subvencions en matèria d'activitats socioculturals, any 2026 — Convocatòria (BOPL 137)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/137/202613706110.pdf",
+   "data": "2026-07-21",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/137/202613706110.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/21942879",
+   "paraules": 3136,
+   "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "cd458984104acf97587bc5ad03c587a9e74b8230bffdcb6f6704f5c1cc98adcd",
+   "sha256": "e8dc42a02a6e1bfbcf8e30090f692c1c59b446c26e5ccc32a2bff6c5af126c95",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--df70e9)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7d2865.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--df70e9",
@@ -10631,6 +10598,44 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--df70e9.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4a6e0f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "25209",
+   "titol": "Subvencions en matèria d'activitats socioculturals, any 2025 — Convocatòria (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=2520940003&idEdicte=563962",
+   "data": "2025-05-13",
+   "pdf": "https://tauler.seu-e.cat/api/documents/8ca08146-90a5-4bd6-808a-829941de9335/info?ens=2520940003",
+   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--df70e9",
+   "fitxa": "https://cido.diba.cat/subvencions/19413232",
+   "paraules": 3107,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "cd458984104acf97587bc5ad03c587a9e74b8230bffdcb6f6704f5c1cc98adcd",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--df70e9)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d9de85",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "25209",
+   "titol": "Subvencions en matèria d'activitats socioculturals, any 2025 — Convocatòria (BOPL 92)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/92/20259203894.pdf",
+   "data": "2025-05-16",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/92/20259203894.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/19413232",
+   "paraules": 3101,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "25289f63b74855a6625aa91cefdb03d8270e403de145aafa06d0a7cef69afc64",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d9de85.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4dfa4a",
@@ -10690,19 +10695,18 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--36c004.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--b1b6bd",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--de81a7",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
    "ine": "25209",
-   "titol": "Subvencions per a projectes de l'Àrea de Cultura per a l'any 2024 — Bases. Convocatòria (TA 0)",
-   "url": "https://sort.cat/ajuts-cultura-2024/",
-   "data": "2024-05-17",
+   "titol": "Consulta pública modificació ordenança fiscal domini públic",
+   "url": "https://seu-e.cat/documents/970680/0/Consulta+p%C3%BAblica+modificaci%C3%B3+ordenan%C3%A7a+fiscal+domini+p%C3%BAblic/928e66f1-ee2f-4b55-bea3-1c8fd282aae1",
+   "data": null,
    "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/17400856",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://sort.cat/ajuts-cultura-2024/"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/970680/0/Consulta+p%C3%BAblica+modificaci%C3%B3+ordenan%C3%A7a+fiscal+domini+p%C3%BAblic/928e66f1-ee2f-4b55-bea3-1c8fd282aae1"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--a61c5f",
@@ -10724,19 +10728,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--a61c5f.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--da0398",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--b1b6bd",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "25209",
-   "titol": "Concurs de facit de Carnaval — Bases. Convocatòria (TA 0)",
-   "url": "https://sort.cat/bases-del-concurs-de-facit-de-carnaval/",
-   "data": "2024-01-31",
+   "titol": "Subvencions per a projectes de l'Àrea de Cultura per a l'any 2024 — Bases. Convocatòria (TA 0)",
+   "url": "https://sort.cat/ajuts-cultura-2024/",
+   "data": "2024-05-17",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/16814092",
+   "fitxa": "https://cido.diba.cat/subvencions/17400856",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://sort.cat/bases-del-concurs-de-facit-de-carnaval/"
+   "motiu": "ValueError: Cap document a https://sort.cat/ajuts-cultura-2024/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--f4cb37",
@@ -10777,23 +10781,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--b080e6.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d9de85",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--24b428",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "25209",
-   "titol": "Subvencions en matèria d'activitats socioculturals, any 2025 — Convocatòria (BOPL 92)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/92/20259203894.pdf",
-   "data": "2025-05-16",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/92/20259203894.pdf",
+   "titol": "Subvencions per a projectes de l'Àrea de Cultura per a l'any 2023 — Aprovació inicial. Convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=448881&idens=2520940003",
+   "data": "2023-08-31",
+   "pdf": "https://tauler.seu-e.cat/api/documents/c6653d3c-92a9-4997-bc39-26529898e43c/info?ens=2520940003",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/19413232",
-   "paraules": 3101,
-   "pagines": 7,
+   "fitxa": "https://cido.diba.cat/subvencions/15972357",
+   "paraules": 310,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "25289f63b74855a6625aa91cefdb03d8270e403de145aafa06d0a7cef69afc64",
+   "sha256": "d2c75169d6dee285d2387d040a70fb1bf8e81aafc04e6e25d195cb34380ea194",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d9de85.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--24b428.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--31059f",
@@ -10834,19 +10838,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--b1b653.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--5d6ecd",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--da0398",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "25209",
-   "titol": "Subvencions per a projectes de l'Àrea de Cultura per a l'any 2022 — Convocatòria (TA 0)",
-   "url": "https://sort.cat/oberta-la-convocatoria-dajuts-a-cultura-2022/",
-   "data": "2022-06-08",
+   "titol": "Concurs de facit de Carnaval — Bases. Convocatòria (TA 0)",
+   "url": "https://sort.cat/bases-del-concurs-de-facit-de-carnaval/",
+   "data": "2024-01-31",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/13347573",
+   "fitxa": "https://cido.diba.cat/subvencions/16814092",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://sort.cat/oberta-la-convocatoria-dajuts-a-cultura-2022/"
+   "motiu": "ValueError: Cap document a https://sort.cat/bases-del-concurs-de-facit-de-carnaval/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--5e4004",
@@ -10983,6 +10987,21 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--bb8165.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--5d6ecd",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "25209",
+   "titol": "Subvencions per a projectes de l'Àrea de Cultura per a l'any 2022 — Convocatòria (TA 0)",
+   "url": "https://sort.cat/oberta-la-convocatoria-dajuts-a-cultura-2022/",
+   "data": "2022-06-08",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/13347573",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://sort.cat/oberta-la-convocatoria-dajuts-a-cultura-2022/"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--5f3cf2",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
@@ -10996,21 +11015,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://sort.cat/ajuts-cultura-2019/"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--89b83f",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "25209",
-   "titol": "Subvencions per a projectes de l'Àrea de Cultura per a l'any 2019 — Concessió (TA 0)",
-   "url": "file:///C:/Users/Tatis/Downloads/edicte%20-%202020-06-10T093353.786.pdf",
-   "data": "2020-06-09",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/9433661",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir file:///C:/Users/Tatis/Downloads/edicte%20-%202020-06-10T093353.786.pdf (file:///C:/Users/Tatis/Downloads/edicte%20-%202020-06-10T093353.786.pdf: <urlopen error [Errno 2] No such file or directory: '/C:/Users/Tatis/Downloads/edicte - 2020-06-10T093353.786.pdf'>)"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--a17de5",
@@ -11028,6 +11032,21 @@
    "motiu": "ValueError: Cap document a https://sort.cat/concurs-cambuleta-contes-infantils/"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--89b83f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "25209",
+   "titol": "Subvencions per a projectes de l'Àrea de Cultura per a l'any 2019 — Concessió (TA 0)",
+   "url": "file:///C:/Users/Tatis/Downloads/edicte%20-%202020-06-10T093353.786.pdf",
+   "data": "2020-06-09",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/9433661",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir file:///C:/Users/Tatis/Downloads/edicte%20-%202020-06-10T093353.786.pdf (file:///C:/Users/Tatis/Downloads/edicte%20-%202020-06-10T093353.786.pdf: <urlopen error [Errno 2] No such file or directory: '/C:/Users/Tatis/Downloads/edicte - 2020-06-10T093353.786.pdf'>)"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--9ab35a",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
@@ -11041,21 +11060,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://sort.cat/xii-concurs-fotografic-de-la-vall-dassua/"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--8c02e1",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "25209",
-   "titol": "4t Concurs d'Instagram Festa Major de Sort 2018 — Aprovació definitiva. Convocatòria (TA 0)",
-   "url": "https://sort.cat/4t-concurs-instagram-festa-major-sort/",
-   "data": "2018-08-01",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/8015301",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://sort.cat/4t-concurs-instagram-festa-major-sort/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e4d408",
@@ -11092,19 +11096,19 @@
    "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=150283&idens=2520940003"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ad9e5b",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--8c02e1",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "25209",
-   "titol": "Concurs Instagram Carnaval Sort 2018 — Aprovació definitiva. Convocatòria (TA 0)",
-   "url": "https://sort.cat/concurs-instagram-carnaval-sort-2018/",
-   "data": "2018-02-06",
+   "titol": "4t Concurs d'Instagram Festa Major de Sort 2018 — Aprovació definitiva. Convocatòria (TA 0)",
+   "url": "https://sort.cat/4t-concurs-instagram-festa-major-sort/",
+   "data": "2018-08-01",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/7567420",
+   "fitxa": "https://cido.diba.cat/subvencions/8015301",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://sort.cat/concurs-instagram-carnaval-sort-2018/"
+   "motiu": "ValueError: Cap document a https://sort.cat/4t-concurs-instagram-festa-major-sort/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--9566ba",
@@ -11175,19 +11179,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--48ef4f.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--132398",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ad9e5b",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "25209",
-   "titol": "XI Concurs fotogràfic de la Vall d'Àssua — Aprovació definitiva. Convocatòria (TA 0)",
-   "url": "http://sort.cat/xi-concurs-fotografic-de-la-vall-dassua/",
-   "data": "2017-08-07",
+   "titol": "Concurs Instagram Carnaval Sort 2018 — Aprovació definitiva. Convocatòria (TA 0)",
+   "url": "https://sort.cat/concurs-instagram-carnaval-sort-2018/",
+   "data": "2018-02-06",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/7210768",
+   "fitxa": "https://cido.diba.cat/subvencions/7567420",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://sort.cat/xi-concurs-fotografic-de-la-vall-dassua/"
+   "motiu": "ValueError: Cap document a https://sort.cat/concurs-instagram-carnaval-sort-2018/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ced24c",
@@ -11205,19 +11209,19 @@
    "motiu": "ValueError: Cap document a http://sort.cat/3r-concurs-instagram-festa-major-sort/"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--61f728",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--132398",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "25209",
-   "titol": "4t Certamen Literari Dia de les Dones — Aprovació definitiva. Convocatòria (TA 0)",
-   "url": "http://sort.cat/4t-certamen-literari-dia-de-les-dones/",
-   "data": "2017-03-08",
+   "titol": "XI Concurs fotogràfic de la Vall d'Àssua — Aprovació definitiva. Convocatòria (TA 0)",
+   "url": "http://sort.cat/xi-concurs-fotografic-de-la-vall-dassua/",
+   "data": "2017-08-07",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/6892490",
+   "fitxa": "https://cido.diba.cat/subvencions/7210768",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://sort.cat/4t-certamen-literari-dia-de-les-dones/"
+   "motiu": "ValueError: Cap document a http://sort.cat/xi-concurs-fotografic-de-la-vall-dassua/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--1fb7c9",
@@ -11235,19 +11239,19 @@
    "motiu": "ValueError: Cap document a http://sort.cat/2n-concurs-instagram-carnaval-sort/"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--50d71e",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--61f728",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "25209",
-   "titol": "2n Concurs de Fotografa d'Instagram de la Festa Major — Aprovació definitiva. Convocatòria (TA 0)",
-   "url": "http://sort.cat/2n-concurs-instagram-festa-major-sort/",
-   "data": "2016-07-26",
+   "titol": "4t Certamen Literari Dia de les Dones — Aprovació definitiva. Convocatòria (TA 0)",
+   "url": "http://sort.cat/4t-certamen-literari-dia-de-les-dones/",
+   "data": "2017-03-08",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/6500276",
+   "fitxa": "https://cido.diba.cat/subvencions/6892490",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://sort.cat/2n-concurs-instagram-festa-major-sort/"
+   "motiu": "ValueError: Cap document a http://sort.cat/4t-certamen-literari-dia-de-les-dones/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--011bf8",
@@ -13169,6 +13173,21 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/970680/5672975/Ingressos+Ajuntament+2016/5c12f2e3-b7e3-4c37-b761-4017932df2a6"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--50d71e",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "25209",
+   "titol": "2n Concurs de Fotografa d'Instagram de la Festa Major — Aprovació definitiva. Convocatòria (TA 0)",
+   "url": "http://sort.cat/2n-concurs-instagram-festa-major-sort/",
+   "data": "2016-07-26",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/6500276",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a http://sort.cat/2n-concurs-instagram-festa-major-sort/"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--61f825",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -13195,20 +13214,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/970680/5672975/Pressupost+Ingressos+PMLlar+d%27Infants+2016/cd2d9eb4-d085-4115-9a49-d56e2efcfcb8"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--bdc985",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25209",
-   "titol": "Pressupost de despeses PMLlar d'Infants 2016",
-   "url": "https://seu-e.cat/documents/970680/5672975/Pressupost+de+despeses+PMLlar+d%27Infants+2016/7ceecb82-99b4-4cc5-9335-4f4ccee0ecec",
-   "data": "2016",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--pressupost",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/970680/5672975/Pressupost+de+despeses+PMLlar+d%27Infants+2016/7ceecb82-99b4-4cc5-9335-4f4ccee0ecec"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1645bc",
@@ -15141,23 +15146,18 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--16a1fb.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--24b428",
+   "id": "doc--gestio-economica--pressupost--pressupost--bdc985",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "25209",
-   "titol": "Subvencions per a projectes de l'Àrea de Cultura per a l'any 2023 — Aprovació inicial. Convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=448881&idens=2520940003",
-   "data": "2023-08-31",
-   "pdf": "https://tauler.seu-e.cat/api/documents/c6653d3c-92a9-4997-bc39-26529898e43c/info?ens=2520940003",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/15972357",
-   "paraules": 310,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d2c75169d6dee285d2387d040a70fb1bf8e81aafc04e6e25d195cb34380ea194",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--24b428.md"
+   "titol": "Pressupost de despeses PMLlar d'Infants 2016",
+   "url": "https://seu-e.cat/documents/970680/5672975/Pressupost+de+despeses+PMLlar+d%27Infants+2016/7ceecb82-99b4-4cc5-9335-4f4ccee0ecec",
+   "data": "2016",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--pressupost",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/970680/5672975/Pressupost+de+despeses+PMLlar+d%27Infants+2016/7ceecb82-99b4-4cc5-9335-4f4ccee0ecec"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d72add",
@@ -15183,25 +15183,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d72add.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ee53d0",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25209",
-   "titol": "2 places d'Educador de la Llar d'infants — Convocatòria (TA 0)",
-   "url": "https://sort.cat/convocatoria-educadors-llar-infants/",
-   "data": "2022-08-05",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13628285",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://sort.cat/convocatoria-educadors-llar-infants/"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cc4da4",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15225,29 +15206,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cc4da4.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--df8cfc",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25209",
-   "titol": "1 plaça d'Auxiliar administratiu per a l'execució del programa \"Treball a les comarques\" — Bases específiques. Convocatòria (BOPL 190)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_190_7863",
-   "data": "2022-10-03",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_190_7863",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/14029587",
-   "paraules": 3925,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "56f3cfeca7896933eeb2579f1c50980e5a3ea45493f2f12fcf37a79496bd4ea1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--df8cfc.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--94815a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15269,6 +15227,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--94815a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--df8cfc",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25209",
+   "titol": "1 plaça d'Auxiliar administratiu per a l'execució del programa \"Treball a les comarques\" — Bases específiques. Convocatòria (BOPL 190)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_190_7863",
+   "data": "2022-10-03",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_190_7863",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/14029587",
+   "paraules": 3925,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "56f3cfeca7896933eeb2579f1c50980e5a3ea45493f2f12fcf37a79496bd4ea1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--df8cfc.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--10c300",
@@ -15317,6 +15298,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b0a2cc.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--80f69c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25209",
+   "titol": "1 plaça d'Auxiliar administratiu per a l'execució del programa \"Treball a les comarques\" — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=388808&idens=2520940003",
+   "data": "2022-10-28",
+   "pdf": "https://tauler.seu-e.cat/api/documents/a8676df2-54dc-4b72-8c13-521d02258cca/info?ens=2520940003",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/14029587",
+   "paraules": 496,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "22bb334d85e1bcd2b505f7c321a20e04f9b53617fe1895680a074f1413f67266",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--80f69c.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a852d1",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15361,29 +15365,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9e3420.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--80f69c",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25209",
-   "titol": "1 plaça d'Auxiliar administratiu per a l'execució del programa \"Treball a les comarques\" — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=388808&idens=2520940003",
-   "data": "2022-10-28",
-   "pdf": "https://tauler.seu-e.cat/api/documents/a8676df2-54dc-4b72-8c13-521d02258cca/info?ens=2520940003",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/14029587",
-   "paraules": 496,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "22bb334d85e1bcd2b505f7c321a20e04f9b53617fe1895680a074f1413f67266",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--80f69c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2ba722",
@@ -15432,29 +15413,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8168bc.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--37c491",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25209",
-   "titol": "Borsa de treball de places d'Educador de la Llar d'Infants — Bases específiques. Convocatòria (BOPL 159)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_159_6727",
-   "data": "2021-08-18",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_159_6727",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/12162928",
-   "paraules": 6692,
-   "pagines": 14,
-   "extraccio": "text-natiu",
-   "sha256": "5bb83f6a849801072d1496600b496359e61f263f05c79ce9e7b8861f10da98cc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--37c491.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ef590f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15476,6 +15434,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ef590f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--37c491",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25209",
+   "titol": "Borsa de treball de places d'Educador de la Llar d'Infants — Bases específiques. Convocatòria (BOPL 159)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_159_6727",
+   "data": "2021-08-18",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_159_6727",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12162928",
+   "paraules": 6692,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "5bb83f6a849801072d1496600b496359e61f263f05c79ce9e7b8861f10da98cc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--37c491.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5d5f65",
@@ -15520,6 +15501,29 @@
    "motiu": "HTTPError: HTTP Error 404: Not Found"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fda8a0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25209",
+   "titol": "Borsa de treball de places d'Educador de la Llar d'Infants — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=319393&idens=2520940003",
+   "data": "2021-09-13",
+   "pdf": "https://tauler.seu-e.cat/api/documents/b34bc8e0-5539-4d57-aaff-d417d15381f3/info?ens=2520940003",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12162928",
+   "paraules": 513,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b4d8add94e209d2626944ba498c9009d5e688490878aec5ed2ed07d17d3b5969",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fda8a0.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--41ed81",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15543,27 +15547,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--41ed81.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fda8a0",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ee53d0",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25209",
-   "titol": "Borsa de treball de places d'Educador de la Llar d'Infants — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=319393&idens=2520940003",
-   "data": "2021-09-13",
-   "pdf": "https://tauler.seu-e.cat/api/documents/b34bc8e0-5539-4d57-aaff-d417d15381f3/info?ens=2520940003",
+   "titol": "2 places d'Educador de la Llar d'infants — Convocatòria (TA 0)",
+   "url": "https://sort.cat/convocatoria-educadors-llar-infants/",
+   "data": "2022-08-05",
+   "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/12162928",
-   "paraules": 513,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "b4d8add94e209d2626944ba498c9009d5e688490878aec5ed2ed07d17d3b5969",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fda8a0.md"
+   "fitxa": "https://cido.diba.cat/oposicions/13628285",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://sort.cat/convocatoria-educadors-llar-infants/"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c88f33",
@@ -15612,25 +15612,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--19103e.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a78f1d",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25209",
-   "titol": "2 places de Socorrista — Convocatòria (TA 0)",
-   "url": "https://sort.cat/convocatoria-2-places-socorrista/",
-   "data": "2021-05-24",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/11760148",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://sort.cat/convocatoria-2-places-socorrista/"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e7a4c6",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15673,6 +15654,30 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c44303.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--157c4b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25209",
+   "titol": "2 places de Socorrista — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=316389&idens=2520940003",
+   "data": "2021-08-11",
+   "pdf": "https://tauler.seu-e.cat/api/documents/6158f1b2-77af-462c-b579-b795bc77cd6a/info?ens=2520940003",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/11760148",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7f9d93be0adec43bef45ab629193142ff323cb6f9e68817db435e8423e007d65",
+   "format": "pdf",
+   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1bbb27",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15696,28 +15701,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1bbb27.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--157c4b",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1adcc9",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25209",
-   "titol": "2 places de Socorrista — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=316389&idens=2520940003",
-   "data": "2021-08-11",
-   "pdf": "https://tauler.seu-e.cat/api/documents/6158f1b2-77af-462c-b579-b795bc77cd6a/info?ens=2520940003",
+   "titol": "Borsa de treball de places de Taquiller de la piscina municipal — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=252165&idens=2520940003",
+   "data": "2020-06-17",
+   "pdf": "https://tauler.seu-e.cat/api/documents/5c9d641a-9c17-4b50-bdc7-20bcc1402883/info?ens=2520940003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/11760148",
-   "paraules": 0,
-   "pagines": 1,
+   "fitxa": "https://cido.diba.cat/oposicions/10206918",
+   "paraules": 529,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "7f9d93be0adec43bef45ab629193142ff323cb6f9e68817db435e8423e007d65",
+   "sha256": "c5064b6d682986f75ed159283da4821f222606ea0ca6dd37b266b2dbc0e35ae5",
    "format": "pdf",
-   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1adcc9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--915214",
@@ -15781,27 +15785,27 @@
    "motiu": "HTTPError: HTTP Error 404: Not Found"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1adcc9",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c7a9e0",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25209",
-   "titol": "Borsa de treball de places de Taquiller de la piscina municipal — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=252165&idens=2520940003",
-   "data": "2020-06-17",
-   "pdf": "https://tauler.seu-e.cat/api/documents/5c9d641a-9c17-4b50-bdc7-20bcc1402883/info?ens=2520940003",
+   "titol": "Borsa de treball de places de Peó de la brigada municipal — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=218862&idens=2520940003",
+   "data": "2019-08-20",
+   "pdf": "https://tauler.seu-e.cat/api/documents/a20d9d87-0ccb-419f-81d4-77ec46995725/info?ens=2520940003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/10206918",
-   "paraules": 529,
-   "pagines": 2,
+   "fitxa": "https://cido.diba.cat/oposicions/8837138",
+   "paraules": 557,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "c5064b6d682986f75ed159283da4821f222606ea0ca6dd37b266b2dbc0e35ae5",
+   "sha256": "4e3d655efdb6f13ed8451985ccd51fa95f54846738ab3083f1345527717b7464",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1adcc9.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c7a9e0.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5ce7d4",
@@ -15827,27 +15831,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5ce7d4.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c7a9e0",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6b5acd",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25209",
-   "titol": "Borsa de treball de places de Peó de la brigada municipal — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=218862&idens=2520940003",
-   "data": "2019-08-20",
-   "pdf": "https://tauler.seu-e.cat/api/documents/a20d9d87-0ccb-419f-81d4-77ec46995725/info?ens=2520940003",
+   "titol": "1 plaça de Coordinador del Casal d'Estiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=208490&idens=2520940003",
+   "data": "2019-06-04",
+   "pdf": "https://tauler.seu-e.cat/api/documents/242e79ab-2d62-46a6-bd74-a1e392d2afe9/info?ens=2520940003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/8837138",
-   "paraules": 557,
-   "pagines": 3,
+   "fitxa": "https://cido.diba.cat/oposicions/8837227",
+   "paraules": 1092,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "4e3d655efdb6f13ed8451985ccd51fa95f54846738ab3083f1345527717b7464",
+   "sha256": "02d7afc72b250ea0f01adb53727617590e0591712dce4f4fddab74f68243067e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c7a9e0.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6b5acd.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--53fa87",
@@ -15873,27 +15877,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--53fa87.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6b5acd",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--857bde",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25209",
-   "titol": "1 plaça de Coordinador del Casal d'Estiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=208490&idens=2520940003",
-   "data": "2019-06-04",
-   "pdf": "https://tauler.seu-e.cat/api/documents/242e79ab-2d62-46a6-bd74-a1e392d2afe9/info?ens=2520940003",
+   "titol": "1 plaça de Coordinador del Casal d'Estiu — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=209454&idens=2520940003",
+   "data": "2019-06-11",
+   "pdf": "https://tauler.seu-e.cat/api/documents/afad3ffb-ef2e-46b2-838a-b18d4b646eab/info?ens=2520940003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/8837227",
-   "paraules": 1092,
-   "pagines": 4,
+   "paraules": 481,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "02d7afc72b250ea0f01adb53727617590e0591712dce4f4fddab74f68243067e",
+   "sha256": "4a6ff664a0dbe67e345dd880c9cbc40ef58865d35f62fb986cf04e00016ab89d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6b5acd.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--857bde.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--33cde9",
@@ -15961,29 +15965,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8c7d70.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--857bde",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25209",
-   "titol": "1 plaça de Coordinador del Casal d'Estiu — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=209454&idens=2520940003",
-   "data": "2019-06-11",
-   "pdf": "https://tauler.seu-e.cat/api/documents/afad3ffb-ef2e-46b2-838a-b18d4b646eab/info?ens=2520940003",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/8837227",
-   "paraules": 481,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "4a6ff664a0dbe67e345dd880c9cbc40ef58865d35f62fb986cf04e00016ab89d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--857bde.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--51ec73",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -16026,25 +16007,6 @@
    "motiu": "HTTPError: HTTP Error 404: Not Found"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ca13c9",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25209",
-   "titol": "1 plaça de Suport a la brigada d'obres i serveis, Programa Garantia Juvenil — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://sort.cat/oferta-laboral-joves-en-practiques/",
-   "data": "2018-10-11",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/8162841",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://sort.cat/oferta-laboral-joves-en-practiques/"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c53866",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -16068,23 +16030,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c53866.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2d9975",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a78f1d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25209",
-   "titol": "1 plaça de Tècnic de joventut, festes, cultura i altres serveis — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://app.box.com/s/3egpz29kxa73vp6erlfw4gsfd1zgki41",
-   "data": "2018-10-04",
+   "titol": "2 places de Socorrista — Convocatòria (TA 0)",
+   "url": "https://sort.cat/convocatoria-2-places-socorrista/",
+   "data": "2021-05-24",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/8139512",
+   "fitxa": "https://cido.diba.cat/oposicions/11760148",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://app.box.com/s/3egpz29kxa73vp6erlfw4gsfd1zgki41"
+   "motiu": "ValueError: Cap document a https://sort.cat/convocatoria-2-places-socorrista/"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0f19cc",
@@ -16108,6 +16070,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0f19cc.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ca13c9",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25209",
+   "titol": "1 plaça de Suport a la brigada d'obres i serveis, Programa Garantia Juvenil — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://sort.cat/oferta-laboral-joves-en-practiques/",
+   "data": "2018-10-11",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/8162841",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://sort.cat/oferta-laboral-joves-en-practiques/"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2fffde",
@@ -16171,25 +16152,6 @@
    "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=169164&idens=2520940003"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4aa887",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25209",
-   "titol": "1 plaça de Suport a la brigada, Programa de Garantia Juvenil — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://sort.cat/oferta-de-treball-de-garantia-juvenil/",
-   "data": "2017-11-17",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/7390350",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://sort.cat/oferta-de-treball-de-garantia-juvenil/"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--05aeb9",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -16207,6 +16169,25 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=169531&idens=2520940003"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2d9975",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25209",
+   "titol": "1 plaça de Tècnic de joventut, festes, cultura i altres serveis — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://app.box.com/s/3egpz29kxa73vp6erlfw4gsfd1zgki41",
+   "data": "2018-10-04",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/8139512",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://app.box.com/s/3egpz29kxa73vp6erlfw4gsfd1zgki41"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4c9801",
@@ -16270,25 +16251,6 @@
    "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=127943&idens=2520940003"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--75c47f",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25209",
-   "titol": "1 plaça de Jove inscrit al Programa Garantia Juvenil — Bases específiques. Convocatòria (TA 0)",
-   "url": "http://sort.cat/contracte-en-practiques-de-garantia-juvenil/",
-   "data": "2016-11-07",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/6655019",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://sort.cat/contracte-en-practiques-de-garantia-juvenil/"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d68c83",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -16312,46 +16274,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d68c83.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--acfe29",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4aa887",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25209",
-   "titol": "1 plaça de Secretari - interventor — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://app.box.com/s/7t4ks6pq3buav9n0p4fpmixs3d33ymd5",
-   "data": "2016-03-09",
+   "titol": "1 plaça de Suport a la brigada, Programa de Garantia Juvenil — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://sort.cat/oferta-de-treball-de-garantia-juvenil/",
+   "data": "2017-11-17",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/6330595",
+   "fitxa": "https://cido.diba.cat/oposicions/7390350",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://app.box.com/s/7t4ks6pq3buav9n0p4fpmixs3d33ymd5"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--323b0d",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25209",
-   "titol": "1 plaça de Secretari - interventor — Convocatòria (BOPL 51)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_51_1836",
-   "data": "2016-03-15",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_51_1836",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/6330595",
-   "paraules": 188,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d1b2c50e65ae09d89884750af4b9647f4bfd90232cef498c1a386a10b11cae3d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--323b0d.md"
+   "motiu": "ValueError: Cap document a https://sort.cat/oferta-de-treball-de-garantia-juvenil/"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--25db00",
@@ -16377,23 +16316,88 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--25db00.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a20b80",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--75c47f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25209",
-   "titol": "5 places de Monitor de lleure per al Casal d'estiu — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://app.box.com/s/t42w1zhcsagkhrmq0il4b4s7i1bjare2",
-   "data": "2015-06-11",
+   "titol": "1 plaça de Jove inscrit al Programa Garantia Juvenil — Bases específiques. Convocatòria (TA 0)",
+   "url": "http://sort.cat/contracte-en-practiques-de-garantia-juvenil/",
+   "data": "2016-11-07",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/6099729",
+   "fitxa": "https://cido.diba.cat/oposicions/6655019",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://app.box.com/s/t42w1zhcsagkhrmq0il4b4s7i1bjare2"
+   "motiu": "ValueError: Cap document a http://sort.cat/contracte-en-practiques-de-garantia-juvenil/"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--323b0d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25209",
+   "titol": "1 plaça de Secretari - interventor — Convocatòria (BOPL 51)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_51_1836",
+   "data": "2016-03-15",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_51_1836",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/6330595",
+   "paraules": 188,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d1b2c50e65ae09d89884750af4b9647f4bfd90232cef498c1a386a10b11cae3d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--323b0d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--83f025",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25209",
+   "titol": "1 plaça de Secretari - interventor — Modificació. Ampliació de termini (BOPL 58)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_58_2069",
+   "data": "2016-03-24",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_58_2069",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/6330595",
+   "paraules": 3421,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "f07d05b730246a7b34a40081666dda5338920608268f6ea9be99f978a6380c71",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--83f025.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--acfe29",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25209",
+   "titol": "1 plaça de Secretari - interventor — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://app.box.com/s/7t4ks6pq3buav9n0p4fpmixs3d33ymd5",
+   "data": "2016-03-09",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/6330595",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://app.box.com/s/7t4ks6pq3buav9n0p4fpmixs3d33ymd5"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics--31359e",
@@ -16640,27 +16644,23 @@
    "fitxer": "documents/doc--serveis-i-tramits--tramits--gestio-tributaria--407ad2.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--83f025",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a20b80",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25209",
-   "titol": "1 plaça de Secretari - interventor — Modificació. Ampliació de termini (BOPL 58)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_58_2069",
-   "data": "2016-03-24",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_58_2069",
+   "titol": "5 places de Monitor de lleure per al Casal d'estiu — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://app.box.com/s/t42w1zhcsagkhrmq0il4b4s7i1bjare2",
+   "data": "2015-06-11",
+   "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/6330595",
-   "paraules": 3421,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "f07d05b730246a7b34a40081666dda5338920608268f6ea9be99f978a6380c71",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--83f025.md"
+   "fitxa": "https://cido.diba.cat/oposicions/6099729",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://app.box.com/s/t42w1zhcsagkhrmq0il4b4s7i1bjare2"
   }
  ],
  "pendents": 118

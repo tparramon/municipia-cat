@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/fonollosa/govern-obert-i-transparencia/gestio-eco
 data: "2026-11-05"
 font_ens: "https://www.hacienda.gob.es"
 pagines: 1
-paraules: 64
+paraules: 216
 extraccio: "html"
 motor: "6"
 ---
@@ -34,3 +34,17 @@ motor: "6"
 [Informe d'estabilitat pressupostària - Any 2017](https://www.seu-e.cat/documents/2891741/11207406/INFORME+ESTABILITAT+2017/cb464236-3ff5-46be-82cc-014ebff67a2d)
 
 [Informe d'estabilitat pressupostària - Any 2016](https://www.seu-e.cat/documents/2891741/11207406/INFORME+ESTABILITAT+2016/d9c066e7-2e1e-4ba0-a3c5-53f9b963151a)
+
+| ANY | COMPLIMENT_OBJECTIUS | IMPORT_BALANC_NO_FINANCER | REMISSIO_INFORMACIO | DATA_REMISSIO |
+| --- | --- | --- | --- | --- |
+| 2024 | No compleix | -908461.13 | Sí | 2025-05-15T00:00:00 |
+| 2023 | Necessitat de finançament | -863312.07 | Sí | 2024-05-27T00:00:00 |
+| 2022 | Capacitat de finançament | 2983559.44 | Sí | 2023-04-25T00:00:00 |
+| 2021 | Capacitat de finançament | 219293.61 | Sí | 2022-03-21T00:00:00 |
+| 2020 | Capacitat de finançament | 339917.74 | Sí | 2021-03-16T00:00:00 |
+| 2019 | Compleix | 185933.46 | Sí | 2020-09-10T00:00:00 |
+| 2018 | No compleix | -373294.83 | Sí | 2019-09-23T00:00:00 |
+| 2017 | Compleix | 196816.59 | Sí | 2018-11-26T00:00:00 |
+| 2016 | Compleix | 271454.17 | Sí | 2017-09-07T00:00:00 |
+| 2015 | Desconegut |  | No |  |
+| 2025 | No compleix | -1500013.8 | Sí | 2026-05-19T00:00:00 |

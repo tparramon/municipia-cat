@@ -50,7 +50,7 @@
    }
   ]
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 15,
@@ -70,6 +70,26 @@
   "pagines_pdf": 92
  },
  "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2544ac",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08146",
+   "titol": "Projecte d'ordenança general reguladora de la concessió de subvencions",
+   "url": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/POJECTE_APROVACIO_ORDENANcA_GENERAL_DE_SUBVENCIONS.pdf",
+   "data": null,
+   "pdf": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/POJECTE_APROVACIO_ORDENANcA_GENERAL_DE_SUBVENCIONS.pdf",
+   "dins_de": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/normativa/consulta-previa",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6912,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "198100db40be4027131fa7688ed3d95c28eabfc0a13fcc4b0565f8c780c7d987",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2544ac.md"
+  },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--205032",
    "classe": "document",
@@ -151,26 +171,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--446567.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--028260",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08146",
-   "titol": "Reglament de teletreball de l'Ajuntament d'Olesa de Bonesvalls.",
-   "url": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20220705_PROJECTE_REGLAMENT_TELETREBALL.pdf",
-   "data": null,
-   "pdf": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20220705_PROJECTE_REGLAMENT_TELETREBALL.pdf",
-   "dins_de": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/normativa/consulta-previa",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 2929,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "52724d52c2826fc098e0b6f9461157e7e73ba47bf885b20491266695c97fd3a8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--028260.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--018be6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -191,44 +191,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--018be6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2544ac",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--028260",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08146",
-   "titol": "Projecte d'ordenança general reguladora de la concessió de subvencions",
-   "url": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/POJECTE_APROVACIO_ORDENANcA_GENERAL_DE_SUBVENCIONS.pdf",
+   "titol": "Reglament de teletreball de l'Ajuntament d'Olesa de Bonesvalls.",
+   "url": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20220705_PROJECTE_REGLAMENT_TELETREBALL.pdf",
    "data": null,
-   "pdf": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/POJECTE_APROVACIO_ORDENANcA_GENERAL_DE_SUBVENCIONS.pdf",
+   "pdf": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20220705_PROJECTE_REGLAMENT_TELETREBALL.pdf",
    "dins_de": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/normativa/consulta-previa",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 6912,
-   "pagines": 17,
+   "paraules": 2929,
+   "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "198100db40be4027131fa7688ed3d95c28eabfc0a13fcc4b0565f8c780c7d987",
+   "sha256": "52724d52c2826fc098e0b6f9461157e7e73ba47bf885b20491266695c97fd3a8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2544ac.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9cc20f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08146",
-   "titol": "Projecte ordenança municipal reguladora del règim intern de l'Escola Bressol Municipal Marrec",
-   "url": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20220706_ORDENANcA_MUNICIPAL_REGULADORA_DEL_REGIM_INTERN_DE_L_ESCOLA_BRESSOL_MUNICIPAL_MARREC.pdf",
-   "data": null,
-   "pdf": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20220706_ORDENANcA_MUNICIPAL_REGULADORA_DEL_REGIM_INTERN_DE_L_ESCOLA_BRESSOL_MUNICIPAL_MARREC.pdf",
-   "dins_de": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/normativa/consulta-previa",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 8655,
-   "pagines": 21,
-   "extraccio": "text-natiu",
-   "sha256": "b60c90fc98c26f4067c9b1dc7c813f42c2e3bef99dbf690fc450442bac06daf3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9cc20f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--028260.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ef1a6",
@@ -251,24 +231,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ef1a6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27d0bf",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9cc20f",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08146",
-   "titol": "Ple ordinari de 24 de novembre de 2026",
-   "url": "https://www.olesadebonesvalls.cat/media/repository/ajuntament/plens/convocatories/20261119_Resolucio_DECRETS_ALCALDIA_2026-0297__Decret_de_la_convocatoria_.pdf",
-   "data": "2026",
-   "pdf": "https://www.olesadebonesvalls.cat/media/repository/ajuntament/plens/convocatories/20261119_Resolucio_DECRETS_ALCALDIA_2026-0297__Decret_de_la_convocatoria_.pdf",
-   "dins_de": "https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/ple-municipal/ple-ordinari-de-24-de-novembre-de-2026-.html",
+   "titol": "Projecte ordenança municipal reguladora del règim intern de l'Escola Bressol Municipal Marrec",
+   "url": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20220706_ORDENANcA_MUNICIPAL_REGULADORA_DEL_REGIM_INTERN_DE_L_ESCOLA_BRESSOL_MUNICIPAL_MARREC.pdf",
+   "data": null,
+   "pdf": "https://www.olesadebonesvalls.cat/media/repository/documents_oficials/ORDENANCES_I_REGLAMENTS/20220706_ORDENANcA_MUNICIPAL_REGULADORA_DEL_REGIM_INTERN_DE_L_ESCOLA_BRESSOL_MUNICIPAL_MARREC.pdf",
+   "dins_de": "https://www.olesadebonesvalls.cat/ajuntament/informacio-oficial/normativa/consulta-previa",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 239,
-   "pagines": 2,
+   "paraules": 8655,
+   "pagines": 21,
    "extraccio": "text-natiu",
-   "sha256": "a25b215c722fd2d785243d4a1d963fe32c5acaf99cc805c0c2e28253b67c67d2",
+   "sha256": "b60c90fc98c26f4067c9b1dc7c813f42c2e3bef99dbf690fc450442bac06daf3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27d0bf.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9cc20f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4aac83",
@@ -369,6 +349,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--10d732.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27d0bf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08146",
+   "titol": "Ple ordinari de 24 de novembre de 2026",
+   "url": "https://www.olesadebonesvalls.cat/media/repository/ajuntament/plens/convocatories/20261119_Resolucio_DECRETS_ALCALDIA_2026-0297__Decret_de_la_convocatoria_.pdf",
+   "data": "2026",
+   "pdf": "https://www.olesadebonesvalls.cat/media/repository/ajuntament/plens/convocatories/20261119_Resolucio_DECRETS_ALCALDIA_2026-0297__Decret_de_la_convocatoria_.pdf",
+   "dins_de": "https://www.olesadebonesvalls.cat/ajuntament/organs-de-govern/ple-municipal/ple-ordinari-de-24-de-novembre-de-2026-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 239,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a25b215c722fd2d785243d4a1d963fe32c5acaf99cc805c0c2e28253b67c67d2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27d0bf.md"
   }
  ],
  "pendents": 0

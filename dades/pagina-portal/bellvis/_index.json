@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 188,
@@ -2276,6 +2276,39 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10bc50",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25052",
+   "titol": "3. IMPOST CONSTRUCCIONS, INSTAL·LACIONS I OBRES",
+   "url": "https://seu-e.cat/documents/3084397/0/3.+IMPOST+CONSTRUCCIONS%2C+INSTAL%C2%B7LACIONS+I+OBRES.pdf/ec0693fb-3430-4adf-8106-108421da0e56",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3084397/0/3.+IMPOST+CONSTRUCCIONS%2C+INSTAL%C2%B7LACIONS+I+OBRES.pdf/ec0693fb-3430-4adf-8106-108421da0e56",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 923,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "be483fe4a2359638b1537bc8e0c157533f820206e9f9e297e1cd6ac2720b1e52",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10bc50.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "detall": "3. IMPOST CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb515e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2342,39 +2375,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dd62a7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25052",
-   "titol": "6. Taxa pel subminist. d'aigua",
-   "url": "https://seu-e.cat/documents/3084397/0/6.+Taxa+pel+subminist.+d%27aigua.pdf/c99dcc3b-94c3-4a4a-94df-dab9874974df",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/0/6.+Taxa+pel+subminist.+d%27aigua.pdf/c99dcc3b-94c3-4a4a-94df-dab9874974df",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1457,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "96877ab2bf0f78b93d01c277d84c8414fbee1f88d31a7018f0ab0d57517f1fb3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dd62a7.md",
-   "classificacio": {
-    "codis": [
-     "TX-AIGUA"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-AIGUA": [
-      "6"
-     ]
-    },
-    "detall": "6. Taxa pel subminist. d'aigua"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71590a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2405,6 +2405,39 @@
      ]
     },
     "detall": "7. Taxa de Clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dd62a7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25052",
+   "titol": "6. Taxa pel subminist. d'aigua",
+   "url": "https://seu-e.cat/documents/3084397/0/6.+Taxa+pel+subminist.+d%27aigua.pdf/c99dcc3b-94c3-4a4a-94df-dab9874974df",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3084397/0/6.+Taxa+pel+subminist.+d%27aigua.pdf/c99dcc3b-94c3-4a4a-94df-dab9874974df",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1457,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "96877ab2bf0f78b93d01c277d84c8414fbee1f88d31a7018f0ab0d57517f1fb3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dd62a7.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "6"
+     ]
+    },
+    "detall": "6. Taxa pel subminist. d'aigua"
    }
   },
   {
@@ -2540,39 +2573,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3d219",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25052",
-   "titol": "12. Taxa per la prestació de serveis de la piscina municipal_",
-   "url": "https://seu-e.cat/documents/3084397/6332591/12.+Taxa+per+la+prestaci%C3%B3+de+serveis+de+la+piscina+municipal_/f5c1e28c-e164-403b-872d-8b279bbd8cad",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/6332591/12.+Taxa+per+la+prestaci%C3%B3+de+serveis+de+la+piscina+municipal_/f5c1e28c-e164-403b-872d-8b279bbd8cad",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 718,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "64366fcb685bd7144df344b3461196a9e25a26b2e7945d99847480d92b2673ef",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3d219.md",
-   "classificacio": {
-    "codis": [
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-ESPORTS": [
-      "12"
-     ]
-    },
-    "detall": "12. Taxa per la prestació de serveis de la piscina municipal_"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--31ceee",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2606,36 +2606,36 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--530fd7",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3d219",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25052",
-   "titol": "14. Taxa per expedició de documents administratius",
-   "url": "https://seu-e.cat/documents/3084397/0/14.+Taxa+per+expedici%C3%B3+de+documents+administratius/7b480efa-a1d0-4ae1-9b0a-21eb77e5aa7d",
+   "titol": "12. Taxa per la prestació de serveis de la piscina municipal_",
+   "url": "https://seu-e.cat/documents/3084397/6332591/12.+Taxa+per+la+prestaci%C3%B3+de+serveis+de+la+piscina+municipal_/f5c1e28c-e164-403b-872d-8b279bbd8cad",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/0/14.+Taxa+per+expedici%C3%B3+de+documents+administratius/7b480efa-a1d0-4ae1-9b0a-21eb77e5aa7d",
+   "pdf": "https://seu-e.cat/documents/3084397/6332591/12.+Taxa+per+la+prestaci%C3%B3+de+serveis+de+la+piscina+municipal_/f5c1e28c-e164-403b-872d-8b279bbd8cad",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1244,
-   "pagines": 4,
+   "paraules": 718,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "2ea74797bff0762d61972b8b5390ff1bf4810d1499590c8112482f8191ee78b6",
+   "sha256": "64366fcb685bd7144df344b3461196a9e25a26b2e7945d99847480d92b2673ef",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--530fd7.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3d219.md",
    "classificacio": {
     "codis": [
-     "TX-DOCUMENTS"
+     "TX-ESPORTS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "TX-DOCUMENTS": [
-      "14"
+     "TX-ESPORTS": [
+      "12"
      ]
     },
-    "detall": "14. Taxa per expedició de documents administratius"
+    "detall": "12. Taxa per la prestació de serveis de la piscina municipal_"
    }
   },
   {
@@ -2673,6 +2673,39 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--530fd7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25052",
+   "titol": "14. Taxa per expedició de documents administratius",
+   "url": "https://seu-e.cat/documents/3084397/0/14.+Taxa+per+expedici%C3%B3+de+documents+administratius/7b480efa-a1d0-4ae1-9b0a-21eb77e5aa7d",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3084397/0/14.+Taxa+per+expedici%C3%B3+de+documents+administratius/7b480efa-a1d0-4ae1-9b0a-21eb77e5aa7d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1244,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "2ea74797bff0762d61972b8b5390ff1bf4810d1499590c8112482f8191ee78b6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--530fd7.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "14"
+     ]
+    },
+    "detall": "14. Taxa per expedició de documents administratius"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6dbc7e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2703,39 +2736,6 @@
      ]
     },
     "detall": "16. Taxa per servei de bàscula municipal i omplidor de botes"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--13832e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25052",
-   "titol": "17. Taxa per ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa",
-   "url": "https://seu-e.cat/documents/3084397/6332591/17.+Taxa+per+ocupaci%C3%B3+de+terrenys+d%27%C3%BAs+p%C3%BAblic+amb+taules+i+cadires+amb+finalitat+lucrativa.pdf/2b6bf7f1-3864-497e-9d6c-abd01bdb31cd",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/6332591/17.+Taxa+per+ocupaci%C3%B3+de+terrenys+d%27%C3%BAs+p%C3%BAblic+amb+taules+i+cadires+amb+finalitat+lucrativa.pdf/2b6bf7f1-3864-497e-9d6c-abd01bdb31cd",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1198,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "e7f889dc0feb1f258bbdf118a8bf06fa6bede51ce6d412e4b95febcf009746d4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--13832e.md",
-   "classificacio": {
-    "codis": [
-     "TX-TAULES"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-TAULES": [
-      "17"
-     ]
-    },
-    "detall": "17. Taxa per ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa"
    }
   },
   {
@@ -2770,6 +2770,39 @@
      ]
     },
     "detall": "18. Taxa per ocupació de terrenys amb parades"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--13832e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25052",
+   "titol": "17. Taxa per ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa",
+   "url": "https://seu-e.cat/documents/3084397/6332591/17.+Taxa+per+ocupaci%C3%B3+de+terrenys+d%27%C3%BAs+p%C3%BAblic+amb+taules+i+cadires+amb+finalitat+lucrativa.pdf/2b6bf7f1-3864-497e-9d6c-abd01bdb31cd",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3084397/6332591/17.+Taxa+per+ocupaci%C3%B3+de+terrenys+d%27%C3%BAs+p%C3%BAblic+amb+taules+i+cadires+amb+finalitat+lucrativa.pdf/2b6bf7f1-3864-497e-9d6c-abd01bdb31cd",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1198,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "e7f889dc0feb1f258bbdf118a8bf06fa6bede51ce6d412e4b95febcf009746d4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--13832e.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "17"
+     ]
+    },
+    "detall": "17. Taxa per ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa"
    }
   },
   {
@@ -2938,37 +2971,55 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10bc50",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99c849",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25052",
-   "titol": "3. IMPOST CONSTRUCCIONS, INSTAL·LACIONS I OBRES",
-   "url": "https://seu-e.cat/documents/3084397/0/3.+IMPOST+CONSTRUCCIONS%2C+INSTAL%C2%B7LACIONS+I+OBRES.pdf/ec0693fb-3430-4adf-8106-108421da0e56",
+   "titol": "24. Taxa aprofitament especial del domini públic",
+   "url": "https://seu-e.cat/documents/3084397/6332591/24.+Taxa+aprofitament+especial+del+domini+p%C3%BAblic.pdf/aa1a551b-2e26-49c3-9bd5-9fe34e7b4044",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/0/3.+IMPOST+CONSTRUCCIONS%2C+INSTAL%C2%B7LACIONS+I+OBRES.pdf/ec0693fb-3430-4adf-8106-108421da0e56",
+   "pdf": "https://seu-e.cat/documents/3084397/6332591/24.+Taxa+aprofitament+especial+del+domini+p%C3%BAblic.pdf/aa1a551b-2e26-49c3-9bd5-9fe34e7b4044",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 923,
-   "pagines": 3,
+   "paraules": 1365,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "be483fe4a2359638b1537bc8e0c157533f820206e9f9e297e1cd6ac2720b1e52",
+   "sha256": "1cdd7ff349277006d6c98bb107628f150b0ada3a821413ad88852057066e28b0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10bc50.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99c849.md",
    "classificacio": {
     "codis": [
-     "ICIO"
+     "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 1.0,
+    "confianca": 0.85,
     "contingut": "base",
     "numeros": {
-     "ICIO": [
-      "3"
+     "TX-SUBMINISTRAMENTS": [
+      "24"
      ]
     },
-    "detall": "3. IMPOST CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
+    "detall": "24. Taxa aprofitament especial del domini públic"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edc417",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25052",
+   "titol": "Reglament Mercat setmanal Bellvís",
+   "url": "https://seu-e.cat/documents/3084397/6333184/Reglament+Mercat+setmanal+Bellv%C3%ADs.pdf/6c3edb27-47fe-48d3-8c10-5da6b4535dd9",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3084397/6333184/Reglament+Mercat+setmanal+Bellv%C3%ADs.pdf/6c3edb27-47fe-48d3-8c10-5da6b4535dd9",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 5835,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "333fac94e4003a1ce5a4257211ffbd912947d8d4fb8707e1d92cf6c8a8ac0ab4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edc417.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11c510",
@@ -3002,24 +3053,6 @@
     },
     "detall": "25. Taxa trànsit de bestiar sobre víes públiques o terrenys de domini públic"
    }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edc417",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25052",
-   "titol": "Reglament Mercat setmanal Bellvís",
-   "url": "https://seu-e.cat/documents/3084397/6333184/Reglament+Mercat+setmanal+Bellv%C3%ADs.pdf/6c3edb27-47fe-48d3-8c10-5da6b4535dd9",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/6333184/Reglament+Mercat+setmanal+Bellv%C3%ADs.pdf/6c3edb27-47fe-48d3-8c10-5da6b4535dd9",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 5835,
-   "pagines": 18,
-   "extraccio": "text-natiu",
-   "sha256": "333fac94e4003a1ce5a4257211ffbd912947d8d4fb8707e1d92cf6c8a8ac0ab4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edc417.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e5dbf8",
@@ -3095,24 +3128,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--31a077.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--42d529",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25052",
-   "titol": "Reglament de creació i funcionament de la seu electrònica de L",
-   "url": "https://seu-e.cat/documents/3084397/6333184/Reglament+de+creaci%C3%B3+i+funcionament+de+la+seu+electr%C3%B2nica+de+L.pdf/70f45b54-303c-4e41-b993-abaff713980f",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/6333184/Reglament+de+creaci%C3%B3+i+funcionament+de+la+seu+electr%C3%B2nica+de+L.pdf/70f45b54-303c-4e41-b993-abaff713980f",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 870,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "fb434f7289d06f0d5dd1fb282be42310a9a1cd813657425ae1e85f0827227ea2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--42d529.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--faa741",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3167,22 +3182,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7e4434.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9a5e8f",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--42d529",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25052",
-   "titol": "Reglament general del servei Llar d'Infants Municipal i documents annexes",
-   "url": "https://seu-e.cat/documents/3084397/6333184/Reglament+general+del+servei+Llar+d%27Infants+Municipal+i+documents+annexes.pdf/a8daa28b-2f25-46a0-ae41-e02da62b99d0",
+   "titol": "Reglament de creació i funcionament de la seu electrònica de L",
+   "url": "https://seu-e.cat/documents/3084397/6333184/Reglament+de+creaci%C3%B3+i+funcionament+de+la+seu+electr%C3%B2nica+de+L.pdf/70f45b54-303c-4e41-b993-abaff713980f",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/6333184/Reglament+general+del+servei+Llar+d%27Infants+Municipal+i+documents+annexes.pdf/a8daa28b-2f25-46a0-ae41-e02da62b99d0",
+   "pdf": "https://seu-e.cat/documents/3084397/6333184/Reglament+de+creaci%C3%B3+i+funcionament+de+la+seu+electr%C3%B2nica+de+L.pdf/70f45b54-303c-4e41-b993-abaff713980f",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 7971,
-   "pagines": 28,
+   "paraules": 870,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "df604ac0c49560bec3ba12ca4fff266f64d2926a7b9335430870c46a67487871",
+   "sha256": "fb434f7289d06f0d5dd1fb282be42310a9a1cd813657425ae1e85f0827227ea2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9a5e8f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--42d529.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d37909",
@@ -3203,6 +3218,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d37909.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9a5e8f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25052",
+   "titol": "Reglament general del servei Llar d'Infants Municipal i documents annexes",
+   "url": "https://seu-e.cat/documents/3084397/6333184/Reglament+general+del+servei+Llar+d%27Infants+Municipal+i+documents+annexes.pdf/a8daa28b-2f25-46a0-ae41-e02da62b99d0",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3084397/6333184/Reglament+general+del+servei+Llar+d%27Infants+Municipal+i+documents+annexes.pdf/a8daa28b-2f25-46a0-ae41-e02da62b99d0",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 7971,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "df604ac0c49560bec3ba12ca4fff266f64d2926a7b9335430870c46a67487871",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9a5e8f.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f3a0f2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3219,24 +3252,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f3a0f2.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a4cda3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25052",
-   "titol": "Bases subvencions a les entitats de bellvís per al foment d'activitats",
-   "url": "https://seu-e.cat/documents/3084397/6333184/Bases+subvencions+a+les+entitats+de+bellv%C3%ADs+per+al+foment+d%27activitats.pdf/8a5071bc-4863-409e-947b-be0637d1085d",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/6333184/Bases+subvencions+a+les+entitats+de+bellv%C3%ADs+per+al+foment+d%27activitats.pdf/8a5071bc-4863-409e-947b-be0637d1085d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 2503,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "565ed11410304c1d5fe06438be12c92df93db5bd51773dc30bf129ae929dcc20",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a4cda3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fec4fc",
@@ -3350,6 +3365,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--649d8b.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a4cda3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25052",
+   "titol": "Bases subvencions a les entitats de bellvís per al foment d'activitats",
+   "url": "https://seu-e.cat/documents/3084397/6333184/Bases+subvencions+a+les+entitats+de+bellv%C3%ADs+per+al+foment+d%27activitats.pdf/8a5071bc-4863-409e-947b-be0637d1085d",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3084397/6333184/Bases+subvencions+a+les+entitats+de+bellv%C3%ADs+per+al+foment+d%27activitats.pdf/8a5071bc-4863-409e-947b-be0637d1085d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 2503,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "565ed11410304c1d5fe06438be12c92df93db5bd51773dc30bf129ae929dcc20",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a4cda3.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f7b7b2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -3367,24 +3400,6 @@
    "avisos": "28 de 112 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f7b7b2.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--77821e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "25052",
-   "titol": "VOLUM IV",
-   "url": "https://seu-e.cat/documents/3084397/19325431/VOLUM+IV/6c687c5d-06fb-4716-a2ac-383c1ce73478",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/19325431/VOLUM+IV/6c687c5d-06fb-4716-a2ac-383c1ce73478",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 79190,
-   "pagines": 209,
-   "extraccio": "text-natiu",
-   "sha256": "f0ab279e67467de474db7a9bb7fbea12b24b9bf2376623066566157abfd1b90d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--77821e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f274ef",
@@ -3420,22 +3435,22 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3084397/19325431/VOLUM+VI/26c3e1e5-66b8-4ab2-9f8d-0456e6b15b95"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--db68cd",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--77821e",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
    "ine": "25052",
-   "titol": "Pla estratègic de subvencions 2024",
-   "url": "https://seu-e.cat/documents/3084397/0/Pla+estrat%C3%A8gic+de+subvencions+2024/810f35bd-ef5b-4b2b-85c9-b174d3de4450",
-   "data": "2024",
-   "pdf": "https://seu-e.cat/documents/3084397/0/Pla+estrat%C3%A8gic+de+subvencions+2024/810f35bd-ef5b-4b2b-85c9-b174d3de4450",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "paraules": 3742,
-   "pagines": 14,
+   "titol": "VOLUM IV",
+   "url": "https://seu-e.cat/documents/3084397/19325431/VOLUM+IV/6c687c5d-06fb-4716-a2ac-383c1ce73478",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3084397/19325431/VOLUM+IV/6c687c5d-06fb-4716-a2ac-383c1ce73478",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 79190,
+   "pagines": 209,
    "extraccio": "text-natiu",
-   "sha256": "d05db41e31cc9d66c1f03225de7d407f59d62de795a8f2009b19d3c71d6bee77",
+   "sha256": "f0ab279e67467de474db7a9bb7fbea12b24b9bf2376623066566157abfd1b90d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--db68cd.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--77821e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--368049",
@@ -3457,23 +3472,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--368049.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--8d72a3",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--db68cd",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "25052",
-   "titol": "Acord de Ple - Codi de conducta",
-   "url": "https://seu-e.cat/documents/3084397/0/Acord+de+Ple+-+Codi+de+conducta/a393b9a0-910b-487c-ab12-96977d2ca30b",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/0/Acord+de+Ple+-+Codi+de+conducta/a393b9a0-910b-487c-ab12-96977d2ca30b",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
-   "paraules": 563,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "76fb642a75789476ae5894e19c8c1930a7fda179247b8ef887dea7cd7f05e3b1",
+   "titol": "Pla estratègic de subvencions 2024",
+   "url": "https://seu-e.cat/documents/3084397/0/Pla+estrat%C3%A8gic+de+subvencions+2024/810f35bd-ef5b-4b2b-85c9-b174d3de4450",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/3084397/0/Pla+estrat%C3%A8gic+de+subvencions+2024/810f35bd-ef5b-4b2b-85c9-b174d3de4450",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "paraules": 3742,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "d05db41e31cc9d66c1f03225de7d407f59d62de795a8f2009b19d3c71d6bee77",
    "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--8d72a3.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--db68cd.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--418f8e",
@@ -3494,37 +3508,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--418f8e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99c849",
+   "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--8d72a3",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
    "ine": "25052",
-   "titol": "24. Taxa aprofitament especial del domini públic",
-   "url": "https://seu-e.cat/documents/3084397/6332591/24.+Taxa+aprofitament+especial+del+domini+p%C3%BAblic.pdf/aa1a551b-2e26-49c3-9bd5-9fe34e7b4044",
+   "titol": "Acord de Ple - Codi de conducta",
+   "url": "https://seu-e.cat/documents/3084397/0/Acord+de+Ple+-+Codi+de+conducta/a393b9a0-910b-487c-ab12-96977d2ca30b",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/6332591/24.+Taxa+aprofitament+especial+del+domini+p%C3%BAblic.pdf/aa1a551b-2e26-49c3-9bd5-9fe34e7b4044",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1365,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "1cdd7ff349277006d6c98bb107628f150b0ada3a821413ad88852057066e28b0",
+   "pdf": "https://seu-e.cat/documents/3084397/0/Acord+de+Ple+-+Codi+de+conducta/a393b9a0-910b-487c-ab12-96977d2ca30b",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "paraules": 563,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "76fb642a75789476ae5894e19c8c1930a7fda179247b8ef887dea7cd7f05e3b1",
    "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99c849.md",
-   "classificacio": {
-    "codis": [
-     "TX-SUBMINISTRAMENTS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "TX-SUBMINISTRAMENTS": [
-      "24"
-     ]
-    },
-    "detall": "24. Taxa aprofitament especial del domini públic"
-   }
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--8d72a3.md"
   }
  ],
  "pendents": 1

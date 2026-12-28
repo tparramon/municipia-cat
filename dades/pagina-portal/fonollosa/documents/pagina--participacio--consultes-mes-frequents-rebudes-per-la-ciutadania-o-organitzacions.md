@@ -19,7 +19,7 @@ Telèfon: 938 366 005
 
 Fax: 938 366 106
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#16707978797a7a79657756707978797a7a79657738757762)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#096f6667666565667a68496f6667666565667a68276a687d)
 
 Horari: Dilluns a divendres, de les 9:00 a les 14:00 h. Dijous, de les 16:00 a les 19:30 h. [Durant els mesos d'estiu, juliol i agost, per les tardes romandrà tancat]
 
