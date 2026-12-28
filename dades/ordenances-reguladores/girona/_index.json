@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-28",
  "resum": {
-  "total": 563,
-  "amb_text": 453,
+  "total": 565,
+  "amb_text": 455,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 109,
-  "pagines": 5177,
+  "pagines": 5568,
   "ocr": 12,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-1ff302",
@@ -5869,6 +5869,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "OR-2018-30519c",
+   "titol": "Pla local de salut",
+   "data": "2018-04-16",
+   "url": "https://web.girona.cat/documents/20147/212232/PLS.pdf",
+   "pdf": "https://web.girona.cat/documents/20147/212232/PLS.pdf",
+   "fitxer": "documents/OR-2018-30519c.md",
+   "pagines": 242,
+   "paraules": 65341,
+   "sha256": "d2f1bb3652898c36",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "S'ha fet OCR de 0 pagines i 27 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 242,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19431459",
+   "revisat_obsolet": null
+  },
+  {
    "id": "OR-2018-d33f38",
    "titol": "Planejament urbanístic — Aprovació definitiva de modificació — 13a modificació del Pla general d'ordenació urbana, PA-100 Pedret / Anunci emès pel Departament de Territori i Sostenibilitat (DOGC 7598)",
    "data": "2018-04-13",
@@ -7046,6 +7066,26 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/10264",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2017-16b0da",
+   "titol": "Pla d'acció per a l'energia sostenible i el clima (PAESC)",
+   "data": "2017-01-01",
+   "url": "https://web.girona.cat/documents/20147/280355/Pla_PACES_GIRONA.pdf",
+   "pdf": "https://web.girona.cat/documents/20147/280355/Pla_PACES_GIRONA.pdf",
+   "fitxer": "documents/OR-2017-16b0da.md",
+   "pagines": 151,
+   "paraules": 46230,
+   "sha256": "6bcd3ba7eddcf846",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 149,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19431433",
    "revisat_obsolet": null
   },
   {

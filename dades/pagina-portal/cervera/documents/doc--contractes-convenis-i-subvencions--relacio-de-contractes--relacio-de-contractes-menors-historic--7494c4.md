@@ -1,0 +1,192 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--7494c4"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+municipi: "25072"
+titol: "Informació relativa a la contractació no menor 2019"
+url: "https://seu-e.cat/documents/28875/10941265/Informaci%C3%B3+relativa+a+la+contractaci%C3%B3+no+menor+2019/c98f99f4-0f10-4861-8395-e6dcd0ad8121"
+data: "2019"
+pdf: "https://seu-e.cat/documents/28875/10941265/Informaci%C3%B3+relativa+a+la+contractaci%C3%B3+no+menor+2019/c98f99f4-0f10-4861-8395-e6dcd0ad8121"
+pagines: 1
+paraules: 2048
+extraccio: "xlsx"
+motor: "6"
+---
+CONTRACTES DE LA PAERIA DE CERVERA-2019
+
+FAIG CONSTAR.- Que el llistat següent conté la relació de contractes de Paeria de Cervera -2019 (aquells no inclosos en la relació de contractes menors) i que la seva publicació prové de l'obligació legal de publicació de l'article 13 de la Llei 19/2014, del 29 de desembre, de Transparència, art. 8.a)
+
+de la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern, i article 63.4 de la Llei 9/2017, de 8 de novembre, de Contractes del sector públic.
+
+Que el següent llistat no comprèn la informació econòmica derivada de les factures inferiors a 3.000,00 €.
+
+La secretària,
+
+Neus Roura i Serra
+
+Cervera, 13 d'agost de 2019
+
+Nom de l'adjudicatari | Objecte del contracte | Import (Eur) | Descripció de l'aplicació pressupostària | Document comptable | C. Orgànica | C. Programa | C. Econòmica | Subpartida | Tipus Acord | Data de l'acord
+
+ASSOCIACIÓ CULTURAL LA FAMIGLIA | GUIÓ, PERSONAL ARTÍSTIC, DIRECCIÓ MUSICAL MEM | 20000 | Cervera, capital de la Cultura 2019 | ADO | 1 | 334 | 2260914 | 1 | JUNTA GOVERN LOCAL | 43515
+
+COMES RIFA, MARC | DIRECCIÓ ARTÍSTICA CCCC19 MAIG | 3097.6 | Cervera, capital de la Cultura 2019 | ADO | 1 | 334 | 2260914 | 1 | JUNTA GOVERN LOCAL | 43628
+
+COMES RIFA, MARC | DIRECCIÓ ARTÍSTICA MARÇ - CCCC19 | 3267 | Cervera, capital de la Cultura 2019 | ADO | 1 | 334 | 2260914 | 1 | JUNTA GOVERN LOCAL | 43613
+
+COMES RIFA, MARC | DIRECCIÓ ARTÍSTICA FEBRER - CCCC19 | 3363.8 | Cervera, capital de la Cultura 2019 | ADO | 1 | 334 | 2260914 | 1 | JUNTA GOVERN LOCAL | 43613
+
+COMES RIFA, MARC | DIRECCIÓ ARTÍSTICA CCCC19 GENER | 3388 | Cervera, capital de la Cultura 2019 | ADO | 1 | 334 | 2260914 | 1 | JUNTA GOVERN LOCAL | 43571
+
+COMES RIFA, MARC | DIRECCIÓ ARTÍSTICA CCCC19 ABRIL | 3388 | Cervera, capital de la Cultura 2019 | ADO | 1 | 334 | 2260914 | 1 | JUNTA GOVERN LOCAL | 43620
+
+16504.400000000001
+
+CONSELL COMARCAL DE LA SEGARRA | APORTACIO 2ON. TRIMESTRE 2019 | 22761.93 | CCS serveis socials. | ADO | 1 | 231 | 2500002 | 1 | JUNTA GOVERN LOCAL | 43599
+
+CONSELL COMARCAL DE LA SEGARRA | SERVEIS COMARCALS LIQUIDACIÓ 2018 | 29687.72 | CCS serveis socials. | ADO | 1 | 231 | 2500002 | 1 | JUNTA GOVERN LOCAL | 43557
+
+CONSELL COMARCAL DE LA SEGARRA | APORTACIO EFECTIVA SERVEIS SOCIALS 2019 | 68315.789999999994 | CCS serveis socials. | AD | 1 | 231 | 2500002 | 1 | RESOLUCIO | 43543
+
+120765.44
+
+CONSTRUCCIONS CODINA-VALL, S.L. | CONTRACTE SERVEIS FUNERARIS JULIOL A DESEMBRE | 13975.5 | Treballs gestió cementiri. | AD | 1 | 164 | 2279910 | 1 | JUNTA GOVERN LOCAL | 42920
+
+CONSULTORS DE GESTIÓ PÚBLICA, S.L. | (Ref: MF219) Quarta i darrera factura corresponen | 6265.38 | Valoració i catalogació dels llocs de treball. | ADO | 1 | 920 | 2279917 | 1 | JUNTA GOVERN LOCAL | 43620
+
+EMPRESA D'AIGUES I SERVEIS DE CERVERA I SEGARRA, S.L. | ATRIBUCIO FONS PROV. DESP. DIRECTES I INDIRECTES | 8359.27 | Empresa Municipal d'Aigües, gestió EDAR | AD | 1 | 160 | 2279915 | 1 | RESOLUCIO REGIDOR D'HISENDA | 43497
+
+EMPRESA D'AIGUES I SERVEIS DE CERVERA I SEGARRA, S.L. | Reposició i Millores (III) Depura | 10986 | Empresa Municipal d'Aigües, gestió EDAR | ADO | 1 | 160 | 2279915 | 1 | JUNTA GOVERN LOCAL | 43620
+
+EMPRESA D'AIGUES I SERVEIS DE CERVERA I SEGARRA, S.L. | ATRIBUCIÓ DE FONS PROV. REPOSICIO I MILLORES 2019 | 11129.92 | Empresa Municipal d'Aigües, gestió EDAR | AD | 1 | 160 | 2279915 | 1 | RESOLUCIO REGIDOR D'HISENDA | 43581
+
+EMPRESA D'AIGUES I SERVEIS DE CERVERA I SEGARRA, S.L. | Reposició i Millores (V) Depurado | 12198.26 | Empresa Municipal d'Aigües, gestió EDAR | ADO | 1 | 160 | 2279915 | 1 | JUNTA GOVERN LOCAL | 43620
+
+EMPRESA D'AIGUES I SERVEIS DE CERVERA I SEGARRA, S.L. | DESPESES DEPURADORA NOVEMBRE 2018 | 12456.41 | Empresa Municipal d'Aigües, gestió EDAR | ADO | 1 | 160 | 2279915 | 1 | JUNTA GOVERN LOCAL | 43628
+
+EMPRESA D'AIGUES I SERVEIS DE CERVERA I SEGARRA, S.L. | DESPESES DE LA DEPURADORA OCTUBRE 18 | 17489.41 | Empresa Municipal d'Aigües, gestió EDAR | ADO | 1 | 160 | 2279915 | 1 | JUNTA GOVERN LOCAL | 43543
+
+EMPRESA D'AIGUES I SERVEIS DE CERVERA I SEGARRA, S.L. | DESPESES DE LA DEPURADORA DESEMBRE 18 | 20869.150000000001 | Empresa Municipal d'Aigües, gestió EDAR | ADO | 1 | 160 | 2279915 | 1 | JUNTA GOVERN LOCAL | 43543
+
+EMPRESA D'AIGUES I SERVEIS DE CERVERA I SEGARRA, S.L. | Reposició i Millores (I) Depurado | 56100.03 | Empresa Municipal d'Aigües, gestió EDAR | ADO | 1 | 160 | 2279915 | 1 | JUNTA GOVERN LOCAL | 43620
+
+EMPRESA D'AIGUES I SERVEIS DE CERVERA I SEGARRA, S.L. | Reposició i Millores (IV) Depurad | 109378.12 | Empresa Municipal d'Aigües, gestió EDAR | ADO | 1 | 160 | 2279915 | 1 | JUNTA GOVERN LOCAL | 43620
+
+EMPRESA D'AIGUES I SERVEIS DE CERVERA I SEGARRA, S.L. | ATRIBUCIO FONS PROV. DESP. DIRECTES I INDIRECTES | 151986.68 | Empresa Municipal d'Aigües, gestió EDAR | AD | 1 | 160 | 2279915 | 1 | RESOLUCIO REGIDOR D'HISENDA | 43497
+
+410953.25
+
+ENDESA ENERGIA, S.A. UNIPERSONAL | ENLLUMENAT PÚBLIC MAIG | 15110.02 | Enellumenat públic. | ADO | 1 | 165 | 2210004 | 1 | DECRET D'ALCALDIA | 43644
+
+ENDESA ENERGIA, S.A. UNIPERSONAL | SUBMINISTRE ENLLUMENAT PÚBLIC GENER | 15448.82 | Enellumenat públic. | ADO | 1 | 165 | 2210004 | 1 | JUNTA GOVERN LOCAL | 43529
+
+ENDESA ENERGIA, S.A. UNIPERSONAL | ENLLUMENAT PÚBLIC ABRIL | 25766.880000000001 | Enellumenat públic. | ADO | 1 | 165 | 2210004 | 1 | JUNTA GOVERN LOCAL | 43620
+
+ENDESA ENERGIA, S.A. UNIPERSONAL | ENLLUMENAT PÚBLIC 01.12.18 - 31.12.2018 | 30999.09 | Enellumenat públic. | ADO | 1 | 165 | 2210004 | 1 | JUNTA GOVERN LOCAL | 43500
+
+87324.81
+
+ESTACIONAMIENTOS Y SERVICIOS, S.A.U. | LLOGUERS JUNY A DESEMBRE 2019 | 15141.1 | Manteniment parquímetres, via pública. A | AD | 1 | 133 | 2279913 | 1 | ACORD DE PLE | 37988
+
+FUNDACIO XAVIER PAULES | 408 HORES SERVEI NETEJA VIÀRIA GENER | 4757.28 | Contractes pel manteniment de parcs i jardins | ADO | 1 | 171 | 2279902 | 1 | JUNTA GOVERN LOCAL | 43557
+
+FUNDACIO XAVIER PAULES | 413 hores servei neteja via pública juny | 4815.58 | Contractes pel manteniment de parcs i jardins | ADO | 1 | 171 | 2279902 | 1 | JUNTA GOVERN LOCAL | 43669
+
+FUNDACIO XAVIER PAULES | 446 HORES PRESTACIÓ NETEJA VIA PÚBLICA | 5200.3599999999997 | Contractes pel manteniment de parcs i jardins | ADO | 1 | 171 | 2279902 | 1 | JUNTA GOVERN LOCAL | 43557
+
+FUNDACIO XAVIER PAULES | 482 HORES SERVEI NETEJA VIA PÚBLICA MARÇ | 5620.12 | Contractes pel manteniment de parcs i jardins | ADO | 1 | 171 | 2279902 | 1 | JUNTA GOVERN LOCAL | 43599
+
+FUNDACIO XAVIER PAULES | 496 HORES SERVEI NETEJA VIÀRIA ABRIL | 5783.36 | Contractes pel manteniment de parcs i jardins | ADO | 1 | 171 | 2279902 | 1 | JUNTA GOVERN LOCAL | 43613
+
+FUNDACIO XAVIER PAULES | 515 HORES SERVEI NETEJA VIA PÚBLICA MAIG | 6004.9 | Contractes pel manteniment de parcs i jardins | ADO | 1 | 171 | 2279902 | 1 | DECRET D'ALCALDIA | 43644
+
+32181.599999999999
+
+INSTITUT CATALA DEL SOL | ARRENDAMENT MES D'AGOST A DESEMBRE NAU AV. GARRIGU | 8833.83 | Arrendament magatzem | AD | 1 | 153 | 20202 | 1 | RESOLUCIO | 39990
+
+INSTITUT CATALA DEL SOL | ARRENDAMENT MES D'AGOST A DESEMBRE NAU AV. GARRIGU | 6720 | Arrendament nau viver empreses innovadores. | AD | 1 | 439 | 20204 | 1 | RESOLUCIO | 39990
+
+LLOP GESTIO ESPORTIVA, S.L. | ADJUDICACIÓ CONTRACTE SERVEIS COMPLEX ESPORTIU MUN | 492899.32 | Contracte serveis complex esportiu | AD | 1 | 342 | 2279930 | 1 | ACORD DE PLE | 43433
+
+MARTI FALIP, ANTONI | ADEQUACIÓ ESPAIS FARINERA 18 - IOC | 30004 | Rehabilitació Sindicat. Adequació d'espais. | AD | 1 | 336 | 62507 | 1 | RESOLUCIO | 43599
+
+MECANO CAMP, S.A. | SUBMINISTRAMENT PLATAFORMA ELEVADORA PORTAFERETRES | 30492 | Adquisició plataforma elevadora Cementiri | ADO | 1 | 164 | 62328 | 1 | Junta Govern Local - propostes | 43571
+
+MIRO ROSELL, CARLES | ESBROSSAR HERBES DIVERSOS CARRERS | 3441.24 | Conservació vies públiques. | ADO | 1 | 153 | 21003 | 1 | DECRET D'ALCALDIA | 43644
+
+MIRO ROSELL, CARLES | TREBALLS DIVERSOS CARRERS P.I. | 3945.5 | Conservació vies públiques. | ADO | 1 | 153 | 21003 | 1 | JUNTA GOVERN LOCAL | 43543
+
+MIRO ROSELL, CARLES | TREBALLS DIVERSOS URBANITZACIÓ ONDARA | 5639.5 | Conservació vies públiques. | ADO | 1 | 153 | 21003 | 1 | JUNTA GOVERN LOCAL | 43543
+
+MIRO ROSELL, CARLES | NETEJA AMB AIGUA A PRESSIÓ CARRERS DIVERSOS CERVER | 6712.47 | Conservació vies públiques. | ADO | 1 | 153 | 21003 | 1 | JUNTA GOVERN LOCAL | 43515
+
+19738.71
+
+NEGOCIOS PUERTO 1975, S.L. ( LA CYCA) | Esporga de formació de l`arbrat viari amb platafor | 4501.2 | Contractes pel manteniment de parcs i jardins | ADO | 1 | 171 | 2279902 | 1 | JUNTA GOVERN LOCAL | 43543
+
+NEGOCIOS PUERTO 1975, S.L. ( LA CYCA) | CONTRACTE ESPORGA 2018 IOC | 17718.34 | Contractes pel manteniment de parcs i jardins | AD | 1 | 171 | 2279902 | 1 | RESOLUCIO | 43599
+
+22219.54
+
+ORGAMISME AUT.NOM DE GEST. I RECAPTACIO | PREVISIO PREMI DE COBRANÇA 2ON- 3ER. I LIQUIDACIO | 205000 | OAGRTL servei de recaptació. | AD | 1 | 932 | 2500000 | 1 | RESOLUCIO REGIDOR D'HISENDA | 43662
+
+PARRA VILLAROYA, ALBERT | PLEC CLÀUSULES ADM. DIRECCIÓ ARTÍSTICA AQUELARRE | 32000 | Festa Aquelarre. | D | 1 | 338 | 2269980 | 1 | JUNTA GOVERN LOCAL | 43571
+
+TRADE UNIVERSAL ENERGY, S.A. | SUBMINISTRE ELÈCTRIC PISCINA COBERTA ABRIL | 3538.61 | Energia elèctricacomplex piscina coberta | ADO | 1 | 342 | 2210036 | 1 | JUNTA GOVERN LOCAL | 43613
+
+TRADE UNIVERSAL ENERGY, S.A. | SUBMINISTRE ELÈCTRIC FEBRER PISCINA COBERTA | 3727.22 | Energia elèctricacomplex piscina coberta | ADO | 1 | 342 | 2210036 | 1 | JUNTA GOVERN LOCAL | 43543
+
+TRADE UNIVERSAL ENERGY, S.A. | SUBMINISTRE ELÈCTRIC PISCINA COBERTA MARÇ | 3744.13 | Energia elèctricacomplex piscina coberta | ADO | 1 | 342 | 2210036 | 1 | JUNTA GOVERN LOCAL | 43592
+
+TRADE UNIVERSAL ENERGY, S.A. | SUBMINISTRE ELÈCTRIC PISCINA COBERTA DESEMBRE | 4211.28 | Energia elèctricacomplex piscina coberta | ADO | 1 | 342 | 2210036 | 1 | JUNTA GOVERN LOCAL | 43543
+
+TRADE UNIVERSAL ENERGY, S.A. | SUBMINISTRE LLUM PISCINA COBERTA JUNY | 4424.45 | Energia elèctricacomplex piscina coberta | ADO | 1 | 342 | 2210036 | 1 | JUNTA GOVERN LOCAL | 43669
+
+TRADE UNIVERSAL ENERGY, S.A. | SUBMINISTRE ELÈCTRIC PISCINA COBERTA MAIG | 4439.82 | Energia elèctricacomplex piscina coberta | ADO | 1 | 342 | 2210036 | 1 | DECRET D'ALCALDIA | 43644
+
+TRADE UNIVERSAL ENERGY, S.A. | SUBMINISTRE ELÈCTRIC PISCINA COBERTA GENER | 4693.0600000000004 | Energia elèctricacomplex piscina coberta | ADO | 1 | 342 | 2210036 | 1 | JUNTA GOVERN LOCAL | 43529
+
+28778.57
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | SERVEIS ENERGETICS I MANTENIMENT JUNY DESEMBRE | 8573.74 | Arrendament renovació instal.lacions consumidores energia. | AD | 1 | 920 | 20301 | 1 | DECRET D'ALCALDIA | 40143
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | SUBMINISTRAMENT ENERGIA EDIFICIS MUNICIPALS FEBRER | 3111.19 | Consum energètic edificis municipals. | ADO | 1 | 920 | 2210024 | 1 | JUNTA GOVERN LOCAL | 43571
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | CONSUM ENERGIA DESEMBRE 18 | 3615.25 | Consum energètic edificis municipals. | ADO | 1 | 920 | 2210024 | 1 | JUNTA GOVERN LOCAL | 43500
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | CONSUM ENERGÈTIC EDIFICIS MUNICIAPALS GENER | 7291.24 | Consum energètic edificis municipals. | ADO | 1 | 920 | 2210024 | 1 | JUNTA GOVERN LOCAL | 43571
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | SERVEIS ENERGETICS I MANTENIMENT JUNY DESEMBRE | 12550 | Consum energètic edificis municipals. | AD | 1 | 920 | 2210024 | 1 | DECRET D'ALCALDIA | 40143
+
+26567.68
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | SERVEIS ENERGETICS I MANTENIMENT JUNY DESEMBRE | 8992.34 | Garantia total Instal.lacions consumidores d' energia. | AD | 1 | 920 | 21308 | 1 | DECRET D'ALCALDIA | 40143
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | MANTENIMIENTO Y GARANTIA TOTAL R2 ENERO 19 | 7337.54 | Gas complex piscina coberta | ADO | 1 | 342 | 2210211 | 1 | JUNTA GOVERN LOCAL | 43529
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | MANTENIMIENTO Y GARANTIA TOTAL FEBRERO | 7337.54 | Gas complex piscina coberta | ADO | 1 | 342 | 2210211 | 1 | JUNTA GOVERN LOCAL | 43543
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | MANTENIMIENTO Y GARANTIA TOTAL R2 CORRESPONDIENTE | 7337.54 | Gas complex piscina coberta | ADO | 1 | 342 | 2210211 | 1 | JUNTA GOVERN LOCAL | 43592
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | MANTENIMIENTO Y GARANTIA TOTAL R2 CORRESPONDIENTE | 7337.54 | Gas complex piscina coberta | ADO | 1 | 342 | 2210211 | 1 | JUNTA GOVERN LOCAL | 43599
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | MANTENIMENT I ENERGIA TERMICA MAIG | 7337.54 | Gas complex piscina coberta | ADO | 1 | 342 | 2210211 | 1 | JUNTA GOVERN LOCAL | 43628
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | MANTENIMIENTO Y GARANTIA TOTAL R2 JUNY PISCINA COB | 7337.54 | Gas complex piscina coberta | ADO | 1 | 342 | 2210211 | 1 | JUNTA GOVERN LOCAL | 43669
+
+44025.24
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | MANTENIMENT SERVEIS ENERGÈTICS GENER | 5238.7 | Manteniment energètic edificis municipals. | ADO | 1 | 920 | 21305 | 1 | JUNTA GOVERN LOCAL | 43529
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | SERVEIS ENERGÈTICS EDIFICIS MUNICIPALS MARÇ | 5238.7 | Manteniment energètic edificis municipals. | ADO | 1 | 920 | 21305 | 1 | JUNTA GOVERN LOCAL | 43571
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | SERVEIS ENERGÈTICS I MANTENIMENT EDIFICIS FEBRER | 5238.7 | Manteniment energètic edificis municipals. | ADO | 1 | 920 | 21305 | 1 | JUNTA GOVERN LOCAL | 43557
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | SERVEIS ENERGÈTICS I MANTENIMENT MAIG | 5238.7 | Manteniment energètic edificis municipals. | ADO | 1 | 920 | 21305 | 1 | JUNTA GOVERN LOCAL | 43628
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | SERVICIOS ENERGETICOS Y MANTENIMIENTO EDIFICIONS M | 5238.7 | Manteniment energètic edificis municipals. | ADO | 1 | 920 | 21305 | 1 | JUNTA GOVERN LOCAL | 43606
+
+VEOLIA SERVEIS CATALUNYA, S.A.U. | SERVEIS ENERGETICS I MANTENIMENT JUNY DESEMBRE | 36670.9 | Manteniment energètic edificis municipals. | AD | 1 | 920 | 21305 | 1 | DECRET D'ALCALDIA | 40143
+
+62864.4

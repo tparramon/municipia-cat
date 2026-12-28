@@ -1,0 +1,49 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--9f532e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "25072"
+titol: "Ajuts econòmics a infants i joves per a activitats extraescolars — Aprovació inicial (BOPL 195)"
+url: "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_195_6666"
+data: "2016-10-10"
+pdf: "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_195_6666"
+fitxa: "https://cido.diba.cat/subvencions/6597845"
+pagines: 1
+paraules: 192
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Número 195 
+
+**Butlletí Oficial** de la Província de Lleida 
+
+Dilluns, 10 d’octubre de 2016 
+
+
+Número de registre 6810 
+
+# **AJUNTAMENT DE CERVERA** 
+
+_Edicte d’aprovació inicial del Reglament d’ajuts d’activitats extraescolars_ 
+
+Es fa públic per al coneixement general que el Ple de la Paeria en sessió ordinària celebrada en data 28 de setembre de 2016 ha acordat l’aprovació inicial del Reglament per la concessió d’ajuts econòmics a infants i joves per activitats extraescolars al municipi de Cervera. 
+
+L’expedient sencer se sotmet a informació pública pel termini de 30 dies perquè els interessats puguin examinar­lo i formular les reclamacions i suggeriments que estimin pertinents. Es podrà consultar al web <u>www.cerverapaeria.cat</u> , <u>https://tauler.seu.cat/inici.do?idens=2507290004</u> i a la regidoria d’Aquelarre. 
+
+En el supòsit de que no es presentin reclamacions o suggeriments contra aquest acord, la modificació del Reglament s’entendrà definitivament aprovat. 
+
+Cervera, 4 d’octubre de 2016 
+
+El paer en cap, Ramon Royes i Guàrdia 
+
+——— 
+
+Digitally signed by e-bop Date: 2016.10.07 12:45:04 CEST Reason: Location: es_ca 
+
+Administració Local 
+
+36
+
