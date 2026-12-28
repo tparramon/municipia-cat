@@ -1,0 +1,34 @@
+---
+id: "doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--20bdad"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+municipi: "08192"
+titol: "Període mitjà de pagament a proveïdors"
+url: "https://seu-e.cat/documents/1829519/19853667/1r+trim+2025.pdf/14a101fe-910b-4027-a355-b2c232ab729c"
+data: "2025"
+pdf: "https://seu-e.cat/documents/1829519/19853667/1r+trim+2025.pdf/14a101fe-910b-4027-a355-b2c232ab729c"
+pagines: 1
+paraules: 74
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+## **Santpedor** 
+
+# **<u>PERIODO MEDIO DE PAGO A PROVEEDORES TRIMESTRAL DETALLE POR ENTIDADES</u>** 
+
+## **TRIMESTRE PRIMER TRIMESTRE AÑO 2025** 
+
+En días 
+
+|Código de Entidad|Entidad|Ratio de<br>Operaciones<br>Pagadas|Ratio de<br>Operaciones<br>Pendientes de<br>Pago|Periodo Medio de<br>Pago Trimestral|
+|---|---|---|---|---|
+|09-08-192-AA-000|Santpedor|23,56|32,09|24,34|
+
+
+Entidades que no han remitido sus datos a tiempo para la elaboración del informe: 
+
+NINGUNA.
+
