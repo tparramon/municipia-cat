@@ -1,0 +1,737 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8c13dd"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08235"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/4769266/11289227/ACTA+JGL+2021-08.pdf/ea4ce931-d0f7-4ae7-abad-de3f2bafca58"
+data: "2021"
+pdf: "https://www.seu-e.cat/documents/4769266/11289227/ACTA+JGL+2021-08.pdf/ea4ce931-d0f7-4ae7-abad-de3f2bafca58"
+pagines: 25
+paraules: 9734
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ACTA DE LA SESSIÓ ORDINÀRIA DE LA JUNTA  DE GOVERN LOCAL DE  DATA 25 DE FEBRER DE 2021 NÚM. JGL2021/8** 
+
+# **Identificació sessió** 
+
+**Caràcter** : ordinària **Data:** 25 de febrer de 2021 **Horari:** 17:30 a 18:25 h. **Lloc:** Despatx de l’Alcaldia de la Casa Consistorial 
+
+# **Assisteixen:** 
+
+# **Alcalde** 
+
+Albert Zanca i Brossa (ERC-AM) 
+
+# **Tinents d’Alcalde** 
+
+1r Tinenta d’alcalde Isabel Llari Joya (CUP) 
+
+2n Tinent d’alcalde Albert Font Lacambra (ERC-AM) 
+
+3r Tinent d’alcalde David Hernández Teixidó (CUP) 
+
+4r Tinenta d’alcalde Eva Pujol Boronat (ERC-AM) 
+
+# **Regidors convidats** 
+
+Sra.  Gemma Olivé Mercadé (ERC-AM) Sra. Anna Losantos Sistach (CUP) 
+
+# **Secretària accidental** 
+
+Lídia Sagristà Vilà 
+
+Existeix, en conseqüència, el “quòrum”  legal que fixa  l’article 112 del D.L. 2/2003, de 28 d’abril, pel qual s’aprova el Text Refós de la Llei municipal i de règim local de Catalunya, per a la vàlida celebració de la sessió per prendre acords en qualsevol majoria. 
+
+Per part de l’Alcaldia Presidència, es declara oberta la sessió i es passa a despatxar els assumptes que integren l’ordre del dia, resolent-se tots ells en els termes que a continuació es relacionen i per unanimitat, llevat que es digui el contrari. 
+
+# **Ordre del dia** 
+
+1. APROVACIÓ ESBORRANY ACTA SESSIÓ ANTERIOR 
+
+2. INTERVENCIÓ-COMPTABILITAT 
+
+3. ÀREA D’URBANISME I HABITATGE 
+
+4. ÀREA DE MEDI AMBIENT 
+
+5. ÀREA DE SERVEIS SOCIALS 
+
+6. ÀREA DE SECRETARIA 
+
+7. ASSABENTATS i INSTÀNCIES 
+
+1
+
+<!-- pàgina 2 -->
+
+# **1. APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR** 
+
+S’APROVA l’acta de la sessió ordinària de Junta de Govern Local de data 18 de febrer de 2021. 
+
+# **2. HISENDA** 
+
+# **2.1 DONAR COMPTE DELS DECRETS NÚM.71, D’APROVACIÓ DE DESPESA EXP. 2021/171 I DECRET NÚM. 84 EXP. 2021/203** 
+
+# **_“_ DECRET** 
+
+# **Assumpte** 
+
+Vist el que estableixen les regles 34 a 43 de la Ordre HAP/1781/2013, per la que s’aprova la instrucció del model normal de comptabilitat local i el que estableixen les bases d’execució del pressupost vigent respecte a les autoritzacions i justificació de les anotacions comptables i pressupostàries. 
+
+Vist l’informe preceptiu i/o presa de raó de la Intervenció de Fons municipals. D’acord amb el decret d’Alcaldia 2019/338, de 28 de juny de 2019, 
+
+## **RESOLC** 
+
+**PRIMER** - aprovar les <u>propostes de despesa següents:</u> 
+
+|220210000314|DOUBLET IBERICA, S.A.|CPV:<br>34928400-2<br>CARTELLERA<br>ESCOLA SANT PAU|446,49€|
+|---|---|---|---|
+|220210000315|SEGURETAT VEGA I PUIG, S.L.|CPV:<br>35121700-5<br>MANTENIMENT<br>ALARMA ARXIU 2021<br>|375,10€|
+|220210000316|ANTONI BUCH CARBONELL|CPV: 33000000-0 ALBARÀ NUM. 17411<br>UN ZUM,MATAFORMIGUES<br>|13,90€|
+|220210000317|ARISERVIS SA|POSADA EN MARXA BÀSCULA|1.579,05€|
+|220210000319|IMPREMPTA<br>GRAUPERA<br>MEDINA, S.L.|<br>CPV:<br>03222320200-60<br>000<br>IMAN<br>OBSEQUI CAMPANYA DONACIÓ DE<br>SANG<br>|195,12€|
+|220210000320|AJUNTAMENT DE MALGRAT DE<br>MAR|<br>PREU PÚBLIC PER A L'ÚS DE LA<br>GALERIA DE TIR PER A PRÀCTIQUES<br>AGENTS PL<br>|214,17€|
+|220210000321|MARINA TURRO CASANOVAS|CPV: 79822500-7 IDENTITAT GRÀFICA<br>PER MARCA SANT POL KM0|562,65€|
+|220210000322|MANUEL ROMERO GARCIA|CPV:90910000-9<br>NETEJA<br>VEHICLES<br>POLICIA LOCAL MES DE GENER 2021|43,34€|
+|220210000323 <br>|TRANSBEDTORRES SL<br>|CPV: 60000000-8 TANSPORT LLIBRES<br>BIBLIOTECA FEBRER 2021|20,27€|
+|220210000324|GALP ENERGIA ESPAÑA, S.A.|CPV:09100000-0 BENZINA VEHICLES<br>POLICIALS MES DE GENER DE 2020<br>|669,24€|
+|220210000325|ARISERVIS SA|TERMINAL ELÈCTRICO|1.046,65€|
+|220210000326|PERE ROURA - LLIBRERIA L'ONA|CPV: 22100000-1 LLIBRES PER LA<br>BIBLIOTECA|2.500,00€|
+|220210000327|IMPREMPTA<br>GRAUPERA|<br>CPV:30199730-6<br>PRESSUPOST|105,74€|
+||MEDINA, S.L.|21P0019<br>DE<br>15/01/21<br>TARGETES<br>POLICIA<br>LOCAL<br>UNA<br>TINTA,<br>PER<br>CANVI D'UBICACIÓ COMISSARIA,||
+
+
+2
+
+<!-- pàgina 3 -->
+
+|220210000328|RAMON SERRA JULIA,SL|CPV:92512100-4<br>2/2/202,<br>DOCUMENTACIÓ<br>ARXIUS ANYS 2009|PRESSUPOST DE<br>DESTRUCCIÓ<br>POLICIA<br>LOCAL<br>-2014|108,90€|
+|---|---|---|---|---|
+|220210000329|SYNLAB<br>DIAGNOSTICOS<br>GLOBALES SA|<br>CPV:30199730-6<br>INCAUTACIÓ DROG|ANALITICA<br>KIT<br>UES|242,00€|
+|220210000330|CORREU DEL MARESME I SELVA<br>SL|<br>CPV: 64111000-7<br>BÚSTIES I COMER<br>MUNICIPAL<br>ENS<br>GENER/ABRIL/JULI<br>|DISTRIBUCIO PER<br>ÇOS DE LA REVISTA<br> <br>2021,<br>EDICIONS<br>OL/OCTUBRE<br>|1.442,32€|
+|220210000331 <br>|IMPREMTA PAGES SL<br>|CPV: 79800000-2 I<br>ENS GENER 2021 4<br>|MPRESSIÓ REVISTA<br>.000 EXEMPLARS<br>|2.387,33€|
+|220210000332|HERMES COMUNICACIONS, S.A.|CPV: 22200000-2 S<br>2021 DIARI EL PUN|UBSCRIPCIÓ ANUAL<br>T AVUI|517,61€|
+|220210000333|JUAN MANUEL GARCIA LOBATO|MOCADORS FACIA|LS I DESINFECTANT|21,85€|
+
+
+**SEGON.-** .Aprovar les relacions d’operacions del pressupost de despeses núm. <u>O/2021/5 d’import  11.456,08€</u> 
+
+|220210000318|CONSELL<br>COMARCAL<br>DEL<br>MARESME|DECRET<br>NÚM.<br>17/21<br>DEL<br>3/2/21<br>APORTACIÓ ECONÒ.PER LA PARTICIP<br>A LA XXXVII EDICIÓ DE LA MOSTRA<br>LITERARIA DEL  MARESME 2020<br>|600,00€|
+|---|---|---|---|
+|220210000337|HERMES COMUNICACIONS, S.A.|AOC:94146094<br>EL<br>PUNT<br>AVUI<br>-<br>SUBSCRIPCIÓ:<br>43686900<br>AJUNTAMENT DE SANT POL DE MAR<br>SUBSCRIPCIÓ<br>DEL<br>01/01/2021<br>AL<br>31/12/2021<br>|517,60€|
+|220210000338|ESTER SAULEDA SERRA|PLASTIFICAT<br>CARTELL<br>POLICIA<br>LOCAL<br>|21,60€|
+|220210000339|SALTOKI GRANOLLERS SL|AOC:94472625<br>1502094023|ENLACE<br>ROSCA H LATON POLIETILENO 25X3/4<br>/<br>1502094523|ENLACE<br>ROSCA<br>M<br>LATON POLIETILENO 25X3/4 / 1<br>|415,90€|
+|220210000340|FERRER & OJEDA ASOCIADOS<br>CORREDURIA DE SEGUROS, SL|<br>AOC:94574226<br>FIATC<br>MUTUA<br>DE<br>SEGUROS<br>GENERALES:20-6676772<br>8391KGN TOYOTA C-HR 125 CVT<br>ACTIVE 5 PUERTAS<br>|1.901,96€|
+|220210000341|TALLER MECANIC MANEL SL|AOC:94684126 PER  COMPROVAR  I<br>REPARAR  PROBLEMA  ELECTRIC. / **<br>CITROEN C4     - 6252HRR - / FUSIBLE /<br>CONTROL DIAGNO<br>|66,20€|
+|220210000342|YAPA CONSULTING SL|AOC:94496075<br>HONORARIS<br>CORRESPONENTS<br>AL<br>DISSENY<br>I<br>IMPARTICIÓ<br>DE<br>LA<br>FORMACIÓ<br>""PRESENTACIÓ ORAL DEL TREBALL<br>DE RECERCA: CO<br>|125,00€|
+|220210000343|ESTER SAULEDA SERRA|ENQUARDENACIÓ,<br>PILES,<br>POLICIA<br>LOCAL<br>|198,69€|
+|220210000344|TALLER MECANIC MANEL SL|AOC:94744086 **  NISSAN  NV200     -<br>8361HXH - / BOMBETA HALOGENA -4   -<br>CURTA  DRETA<br>|6,87€|
+
+
+3
+
+<!-- pàgina 4 -->
+
+|220210000345|ROBOTICS SA|AOC:94724913<br>CUOTA<br>SOFTWARE<br>SAAS / CUOTA TERMINALES SAAS<br>|476,74€|
+|---|---|---|---|
+|220210000346|USISGUIRAO  SL|AOC:94763994 PINZA CLICK FAST CON<br>CORCHETE<br>|200,56€|
+|220210000347|ALBERTO TURON MARTINEZ|AOC:94776997 1º HORA DE SERVEI DE<br>NETEJA / DESEMBOSSAR I NETEJAR<br>C/ DOCTOR FUREST.<br>|385,00€|
+|220210000348|ALBERTO TURON MARTINEZ|AOC:94777021 1º HORA DE SERVEI DE<br>NETEJA / NETEJA DE TUBERIA DEL<br>CAMP DE FUTBOL ( TUBERIA PLENA<br>DE SORRA)VESTUARIS VEL<br>|231,00€|
+|220210000349|ALBERTO TURON MARTINEZ|AOC:94777040 1º HORA DE SERVEI DE<br>NETEJA<br>/<br>BUIDAR<br>I<br>NETEJAR<br>BOMBAMENT DEL C/ BON REPOS<br>SECTOR A ROQUES BLANQUES  .<br>PORTA<br>|1.166,00€|
+|220210000350|SERVISET - PLAGAS, S.L.|AOC:94807280 PLAGUES AL MUNICIPI<br>MES EN CURS.<br>|540,27€|
+|220210000351|DOUBLET IBERICA, S.A.|AOC:94857581<br>VITRINA<br>CORCHO<br>1000X1500MM / GESTIO DE COMANDA,<br>EMBALATGE I TRANSPORT<br>|446,49€|
+|220210000352|ESTUDI<br>DE<br>COMUNICACIO<br>INTUS SL|<br>AOC:94943011 GENER 2021 - SERVEI<br>DE<br>PRODUCCIÓ<br>DE<br>CONTINGUT<br>RADIOFÒNIC PER A RÀDIO SANT POL<br>|2.595,45€|
+|220210000353|CONSORCI LOCAL LOCALRET|AOC:94980818 QUOTA 2021<br>|619,98€|
+|220210000354|ENTITAT AUTONOMA DEL DIARI<br>OFIC.I PUBLI.|<br>21.018.001<br>-<br>ANUNCI<br>3/21,<br>CONVOCATÒRIA PROCÉS SELECTIU<br>D'UN/A ENGINYER/A PER PROGRAMA -<br>PLA D'ACCIÓ PER A L'ENERGIA SOSTE<br>|218,40€|
+|220210000355|MIQUEL CARRERAS PERA|FEBRER/21 LLOGUER LOCAL ABAD<br>DEAS<br>|722,37€|
+
+
+## **“DECRET** 
+
+# **Assumpte** 
+
+Vist el que estableixen les regles 34 a 43 de la ordre hap/1781/2013, per la que s’aprova la instrucció del model normal de comptabilitat local i el que estableixen les bases d’execució del pressupost vigent respecte a les autoritzacions i justificació de les anotacions comptables i pressupostàries. 
+
+Vist l’informe preceptiu i/o presa de raó de la intervenció de fons municipaLS. D’acord amb el decret d’alcaldia 2019/338, de 28 de juny de 2019, 
+
+# **RESOLC** 
+
+**PRIMER** - Aprovar les propostes de despesa  següents: 
+
+|220210000381|IMPREMPTA<br>MEDINA, S.L.|GRAUPERA<br>CPV:<br>30192170-3<br>PRESSUPOST<br>21P0098 DE 9/02/21 TAULELL ANUNCIS<br>120X90 CM COLOR BLAU|108,90€|
+|---|---|---|---|
+|220210000382|JAPAND 21 SLU|CPV:50112000-3<br>BATERIA<br>45AH<br>I<br>ALTRES RECANVIS|483,38€|
+
+
+**SEGON.-** Aprovar les relacions d’operacions del pressupost de despeses núm. o/2021/2 d’import  2.716,00€ corresponent a factures amb data 2020; o/2021/6 d’import 17.480,99€ 
+
+4
+
+<!-- pàgina 5 -->
+
+|220210000372|ENDESA ENERGIA, S.A.|AOC:94234530 FACTURACIÓ CONSUM<br>PERÍODE P1 ( URB FARELL PARK 29<br>JUNT-N-II,<br>KM.662<br>MOT<br>EN<br>FACHADA;08395;SANT POL DE MAR;BA|145,73€|
+|---|---|---|---|
+|220210000373|ENDESA ENERGIA, S.A.|AOC:94234591<br>FACTURACIÓ<br>DEL<br>CONSUM ( IGNASI MAS MORELL 12<br>ARXIU;08395;SANT<br>POL<br>DE<br>MAR;BARCELONA;ESP ) / POTÈNCIA (<br>IGNAS<br>|49,23€|
+|220210000374|ENDESA ENERGIA, S.A.|AOC:94234596<br>FACTURACIÓ<br>DEL<br>CONSUM ( PLACA VILA 1 JUNT-E.T.<br>43532 OFICINA AJUN;08395;SANT POL<br>DE MAR;BARCELONA;ESP)/ P|502,68€|
+|220210000375|ENDESA ENERGIA, S.A.|AOC:94234599 FACTURACIÓ CONSUM<br>PERÍODE P1 ( SOT DE LA COMA 1-<br>LLAR INFANTS;08395;SANT POL DE<br>MAR;BARCELONA;ESP)/ FACTUR|596,30€|
+|220210000376|ENDESA ENERGIA, S.A.|AOC:94235142<br>FACTURACIÓ<br>DEL<br>CONSUM ( IGNASI MAS MORELL 5-CA<br>L¿ARTURO<br>C.CULTURAL;08395;SANT<br>POL DE MAR;BARCELONA;ESP)/|605,99€|
+|220210000377|ENDESA ENERGIA, S.A.|AOC:94235449<br>FACTURACIÓ<br>DEL<br>CONSUM ( PLACA ANTONI SAULEDA-<br>S/N SERV.SOCIALS;08395;SANT POL<br>DE MAR;BARCELONA;ESP)/ POTÈN|276,04€|
+|220210000378|ENDESA ENERGIA, S.A.|AOC:94235414<br>FACTURACIÓ<br>DEL<br>CONSUM<br>(<br>JACINT<br>VERDAGUER<br>3;08395;SANT<br>POL<br>DE<br>MAR;BARCELONA;ESP ) / POTÈNCIA (<br>JACINT VERDAG|51,20€|
+|220210000379|ENDESA ENERGIA, S.A.|AOC:94235458<br>FACTURACIÓ<br>DEL<br>CONSUM ( PASSATGE DOMENECH I<br>MONTANER 40;08395;SANT POL DE<br>MAR;BARCELONA;ESP)/ POTÈNCIA(|232,56€|
+|220210000380|ENDESA ENERGIA, S.A.|AOC:94235576<br>FACTURACIÓ<br>DEL<br>CONSUM<br>(<br>BON<br>REPOS-<br>DEPOS.BOMBEO;08395;SANT POL DE<br>MAR;BARCELONA;ESP ) / POTÈNCIA (<br>BON REPOS|256,27€|
+|220210000372|ENDESA ENERGIA, S.A.|AOC:94234530 FACTURACIÓ CONSUM<br>PERÍODE P1 ( URB FARELL PARK 29<br>JUNT-N-II,<br>KM.662<br>MOT<br>EN<br>FACHADA;08395;SANT<br>POL<br>DE<br>MAR;BA<br>|145,73€|
+|220210000373|ENDESA ENERGIA, S.A.|AOC:94234591<br>FACTURACIÓ<br>DEL<br>CONSUM ( IGNASI MAS MORELL 12<br>ARXIU;08395;SANT<br>POL<br>DE<br>MAR;BARCELONA;ESP ) / POTÈNCIA (<br>IGNAS<br>|49,23€|
+
+
+5
+
+<!-- pàgina 6 -->
+
+|220210000374|ENDESA ENERGIA, S.A.|AOC:94234596<br>FACTURACIÓ<br>DEL<br>CONSUM ( PLACA VILA 1 JUNT-E.T.<br>43532 OFICINA AJUN;08395;SANT POL<br>DE MAR;BARCELONA;ESP)/ P|502,68€|
+|---|---|---|---|
+|220210000375|ENDESA ENERGIA, S.A.|AOC:94234599 FACTURACIÓ CONSUM<br>PERÍODE P1 ( SOT DE LA COMA 1-<br>LLAR INFANTS;08395;SANT POL DE<br>MAR;BARCELONA;ESP)/ FACTUR|596,30€|
+|220210000376|ENDESA ENERGIA, S.A.|AOC:94235142<br>FACTURACIÓ<br>DEL<br>CONSUM ( IGNASI MAS MORELL 5-CA<br>L¿ARTURO<br>C.CULTURAL;08395;SANT<br>POL DE MAR;BARCELONA;ESP)/|605,99€|
+|220210000377|ENDESA ENERGIA, S.A.|AOC:94235449<br>FACTURACIÓ<br>DEL<br>CONSUM ( PLACA ANTONI SAULEDA-<br>S/N SERV.SOCIALS;08395;SANT POL<br>DE MAR;BARCELONA;ESP)/ POTÈN|276,04€|
+|220210000378|ENDESA ENERGIA, S.A.|AOC:94235414<br>FACTURACIÓ<br>DEL<br>CONSUM<br>(<br>JACINT<br>VERDAGUER<br>3;08395;SANT<br>POL<br>DE<br>MAR;BARCELONA;ESP ) / POTÈNCIA (<br>JACINT VERDAG|51,20€|
+|220210000379|ENDESA ENERGIA, S.A.|AOC:94235458<br>FACTURACIÓ<br>DEL<br>CONSUM ( PASSATGE DOMENECH I<br>MONTANER 40;08395;SANT POL DE<br>MAR;BARCELONA;ESP)/ POTÈNCIA(|232,56€|
+|220210000380|ENDESA ENERGIA, S.A.|AOC:94235576<br>FACTURACIÓ<br>DEL<br>CONSUM<br>(<br>BON<br>REPOS-<br>DEPOS.BOMBEO;08395;SANT POL DE<br>MAR;BARCELONA;ESP ) / POTÈNCIA (<br>BON REPOS|256,27€|
+|220210000383|ENDESA ENERGIA, S.A.|AOC:94091657 FACTURACIÓ CONSUM<br>PERÍODE P1 ( PASSATGE DOMENECH<br>I<br>MONTANER<br>3-CT-375<br>QU032;08395;SANT<br>POL<br>DE<br>MAR;BARCELONA;|174,32€|
+|220210000384|SGAB SAU|AOC:94143477<br>(A08000234)<br>CÀNON<br>AIGUA<br>ACA<br>(GENERALITAT<br>DE<br>CATALUNYA)-CONSUM<br>GENERAL-<br>CONSUM GENERAL ( PROPIETARI:<br>SGAB,S.|3,28€|
+|220210000385|SGAB SAU|AOC:94143470<br>(A08000234)<br>CÀNON<br>AIGUA<br>ACA<br>(GENERALITAT<br>DE<br>CATALUNYA)-CONSUM<br>GENERAL-<br>CONSUM GENERAL ( PROPIETARI:<br>SGAB,S.|16,12€|
+|220210000386|SGAB SAU|AOC:94143581<br>(A08000234)<br>CÀNON<br>AIGUA<br>ACA<br>(GENERALITAT<br>DE<br>CATALUNYA)-CONSUM<br>GENERAL-<br>CONSUM GENERAL ( PROPIETARI:<br>SGAB,S.|10,91€|
+
+
+6
+
+<!-- pàgina 7 -->
+
+|220210000387|SGAB SAU|AOC:94143515<br>(A08000<br>AIGUA<br>ACA<br>(GENE<br>CATALUNYA)-CONSUM<br>CONSUM GENERAL (<br>SGAB,S.|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|6,37€|
+|---|---|---|---|---|
+|220210000388|SGAB SAU|AOC:94143557<br>(A08000<br>AIGUA<br>ACA<br>(GENE<br>CATALUNYA)-CONSUM<br>CONSUM GENERAL (<br>SGAB,S.|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br> <br>|19,65€|
+|220210000389|SGAB SAU|AOC:94143516<br>(A08000<br>AIGUA<br>ACA<br>(GENE<br>CATALUNYA)-CONSUM-C<br>TRAM(PROPIETARI: SG|234)<br>CÀNON<br>RALITAT<br>DE<br>ONSUM<br>1<br>AB,S.A.U.. CIF|9,77€|
+|220210000390|SGAB SAU|AOC:94143572<br>(A08000<br>AIGUA<br>ACA<br>(GENE<br>CATALUNYA)-CONSUM<br>CONSUM GENERAL (<br>SGAB,S.|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|3,28€|
+|220210000391|SGAB SAU|AOC:94143504<br>(A08000<br>AIGUA<br>ACA<br>(GENE<br>CATALUNYA)-CONSUM<br>CONSUM GENERAL (<br>SGAB,S.|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|145,05€|
+|220210000392|SGAB SAU|AOC:94143586<br>(A08000<br>AIGUA<br>ACA<br>(GENE<br>CATALUNYA)-CONSUM<br>CONSUM GENERAL (<br>SGAB,S.|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br> <br>|251,61€|
+|220210000393|SGAB SAU|AOC:94143549<br>(A08000<br>AIGUA<br>ACA<br>(GENE<br>CATALUNYA)-CONSUM<br>CONSUM GENERAL (<br>SGAB,S.|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000394|SGAB SAU|AOC:94143554<br>(A08000<br>AIGUA<br>ACA<br>(GENE<br>CATALUNYA)-CONSUM<br>CONSUM GENERAL (<br>SGAB,S.|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000395|SGAB SAU|AOC:94143633<br>(A08000<br>AIGUA<br>ACA<br>(GENE<br>CATALUNYA)-CONSUM<br>CONSUM GENERAL (<br>SGAB,S.|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000396|SGAB SAU|AOC:94143634<br>(A08000<br>AIGUA<br>ACA<br>(GENE<br>CATALUNYA)-CONSUM<br>CONSUM GENERAL (<br>SGAB,S.|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000397|SGAB SAU|AOC:94143602<br>(A08000<br>AIGUA<br>ACA<br>(GENE<br>CATALUNYA)-CONSUM|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-|3,28€|
+
+
+7
+
+<!-- pàgina 8 -->
+
+|||CONSUM GEN<br>SGABS.|ERAL (|PROPIETARI:||
+|---|---|---|---|---|---|
+|220210000398|SGAB SAU|, <br>AOC:94143604<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|3,28€|
+|220210000399|SGAB SAU|AOC:94143598<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|26,86€|
+|220210000400|SGAB SAU|AOC:94143628<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|249,82€|
+|220210000401|SGAB SAU|AOC:94143645<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|16,12€|
+|220210000402|SGAB SAU|AOC:94143612<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|16,12€|
+|220210000403|SGAB SAU|AOC:94143648<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000404|SGAB SAU|AOC:94143613<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|562,31€|
+|220210000405|SGAB SAU|AOC:94143614<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000406|SGAB SAU|AOC:94143661<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000407|SGAB SAU|AOC:94143671<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|18,01€|
+
+
+8
+
+<!-- pàgina 9 -->
+
+|220210000408|SGAB SAU|AOC:94143778<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|3,28€|
+|---|---|---|---|---|---|
+|220210000409|SGAB SAU|AOC:94143836<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000410|SGAB SAU|AOC:94143780<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000411|SGAB SAU|AOC:94143904<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|381,44€|
+|220210000412|SGAB SAU|AOC:94143816<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|21,49€|
+|220210000413|SGAB SAU|AOC:94143835<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|37,61€|
+|220210000414|SGAB SAU|AOC:94143834<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|32,21€|
+|220210000415|SGAB SAU|AOC:94143894<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000416|SGAB SAU|AOC:94143783<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000417|SGAB SAU|AOC:94143821<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|16,12€|
+
+
+9
+
+<!-- pàgina 10 -->
+
+|220210000418|SGAB SAU|AOC:94143837<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br> <br>|16,12€|
+|---|---|---|---|---|---|
+|220210000419|SGAB SAU|AOC:94143819<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|3,28€|
+|220210000420|SGAB SAU|AOC:94143914<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|16,12€|
+|220210000421|SGAB SAU|AOC:94143824<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|3,28€|
+|220210000422|SGAB SAU|AOC:94143788<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|16,12€|
+|220210000423|SGAB SAU|AOC:94143825<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|16,12€|
+|220210000424|SGAB SAU|AOC:94143912<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|8,01€|
+|220210000425|SGAB SAU|AOC:94143925<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|4,73€|
+|220210000426|SGAB SAU|AOC:94143948<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|3,28€|
+|220210000427|SGAB SAU|AOC:94143944<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|3,28€|
+
+
+10
+
+<!-- pàgina 11 -->
+
+|220210000428|SGAB SAU|AOC:94143941<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|3,45€|
+|---|---|---|---|---|---|
+|220210000429|SGAB SAU|AOC:94143928<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000430|SGAB SAU|AOC:94143947<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|393,09€|
+|220210000431|SGAB SAU|AOC:94143945<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000432|SGAB SAU|AOC:94143923<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000433|SGAB SAU|AOC:94143942<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000434|SGAB SAU|AOC:94143926<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|10,01€|
+|220210000435|SGAB SAU|AOC:94143930<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|16,12€|
+|220210000436|SGAB SAU|AOC:94143917<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|16,12€|
+|220210000437|SGAB SAU|AOC:94143921<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|16,12€|
+
+
+11
+
+<!-- pàgina 12 -->
+
+|220210000438|SGAB SAU|AOC:94143970<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br> <br>|10,37€|
+|---|---|---|---|---|---|
+|220210000439|SGAB SAU|AOC:94143990<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|18,74€|
+|220210000440|SGAB SAU|AOC:94143965<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|3,28€|
+|220210000441|SGAB SAU|AOC:94143996<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|40,29€|
+|220210000442|SGAB SAU|AOC:94143966<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|3,28€|
+|220210000443|SGAB SAU|AOC:94143995<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|16,12€|
+|220210000444|SGAB SAU|AOC:94143952<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|3,28€|
+|220210000445|SGAB SAU|AOC:94143951<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|3,28€|
+|220210000446|SGAB SAU|AOC:94143961<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|4,55€|
+|220210000447|SGAB SAU|AOC:94143988<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>SGAB,S.|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:<br>|3,28€|
+
+
+12
+
+<!-- pàgina 13 -->
+
+|220210000448|SGAB SAU|AOC:94143950<br>(A08000234)<br>CÀNON<br>AIGUA<br>ACA<br>(GENERALITAT<br>DE<br>CATALUNYA)-CONSUM<br>GENERAL-<br>CONSUM GENERAL ( PROPIETARI:<br>SGAB,S.|18,80€|
+|---|---|---|---|
+|220210000449|SGAB SAU|AOC:94144004<br>(A08000234)<br>CÀNON<br>AIGUA<br>ACA<br>(GENERALITAT<br>DE<br>CATALUNYA)-CONSUM<br>GENERAL-<br>CONSUM GENERAL ( PROPIETARI:<br>SGAB,S.<br>|127,17€|
+|220210000450|SGAB SAU|AOC:94143998<br>(A08000234)<br>CÀNON<br>AIGUA<br>ACA<br>(GENERALITAT<br>DE<br>CATALUNYA)-CONSUM<br>GENERAL-<br>CONSUM GENERAL ( PROPIETARI:<br>SGAB,S.|38,94€|
+|220210000451|SGAB SAU|AOC:94144074<br>(A08000234)<br>CÀNON<br>AIGUA<br>ACA<br>(GENERALITAT<br>DE<br>CATALUNYA)-CONSUM<br>GENERAL-<br>CONSUM GENERAL ( PROPIETARI:<br>SGAB,S.|3,28€|
+|220210000452|SGAB SAU|AOC:94144072<br>(A08000234)<br>CÀNON<br>AIGUA<br>ACA<br>(GENERALITAT<br>DE<br>CATALUNYA)-CONSUM<br>GENERAL-<br>CONSUM GENERAL ( PROPIETARI:<br>SGAB,S.|16,12€|
+|220210000453|ENDESA ENERGIA, S.A.|AOC:94234525 FACTURACIÓ CONSUM<br>PERÍODE P1 ( CONSOLAT DE MAR 9<br>EDIFICI-FUNDACIO<br>P.C;08395;SANT<br>POL DE MAR;BARCELONA;ESP)|1.757,83€|
+|220210000454|ENDESA ENERGIA, S.A.|AOC:94234529 FACTURACIÓ CONSUM<br>PERÍODE<br>P1<br>(<br>AVDA<br>PERE<br>COROMINES<br>ENLLPUBLIC-JARDINS|281,36€|
+|||POL;08395;SANT<br>POL<br>DE<br>MAR;BARCELONA;E||
+|220210000455|ENDESA ENERGIA, S.A.|AOC:94234605 FACTURACIÓ CONSUM<br>PERÍODE P1 ( CARRETERA BV 5128-<br>DEIXALLERIA;08395;SANT<br>POL<br>DE<br>MAR;BARCELONA;ESP)/ FACTUR|132,23€|
+|220210000456|ENDESA ENERGIA, S.A.|AOC:94234612 FACTURACIÓ CONSUM<br>PERÍODE<br>P1<br>(<br>PARC<br>LITORAL<br>ENLLPUBLIC-PONT<br>FERRO|633,93€|
+|||QU031;08395;SANT<br>POL<br>DE<br>MAR;BARCELONA;ESP||
+|220210000457|ENDESA ENERGIA, S.A.|AOC:94234621 FACTURACIÓ CONSUM<br>PERÍODE P1 ( HEROIS FRAGATA<br>NUMANCIA-SOBRE<br>TENNIS<br>QU03;08395;SANT<br>POL<br>DE<br>MAR;BARCELONA;ES|60,78€|
+|220210000458|ENDESA ENERGIA, S.A.|AOC:94234619<br>FACTURACIÓ<br>POTÈNCIA<br>PERÍODE<br>P1<br>(<br>URB<br>ROQUES<br>BLANQUES-EST.BOMBEIG<br>MOT;08395;SANT<br>POL<br>DE|219,77€|
+
+
+13
+
+<!-- pàgina 14 -->
+
+|||MAR;BARCELO|NA;ESP )|||
+|---|---|---|---|---|---|
+|220210000459|ENDESA ENERGIA, S.A.|AOC:94234615<br>PERÍODE P1 (<br>II<br>JUNT<br>ESCOLA;08395;<br>MAR;BARCELO|FACTURA<br>CARRETE<br>-CAMP<br>SANT<br>N|CIÓ CONSUM<br>RA NACIONAL<br>FUTBOL<br>POL<br>DE|1.099,20€|
+|220210000460|ENDESA ENERGIA, S.A.|AOC:94234626<br>PERÍODE P1 (<br>AZEMAR<br>QU004;08395;SA<br>MAR;BARCELO|FACTURA<br>JORDI<br>EN<br>NT<br>NA|CIÓ CONSUM<br>CARRASCO I<br>LLPUBLIC-S/N<br>POL<br>DE|59,53€|
+|220210000461|ENDESA ENERGIA, S.A.|AOC:94234623<br>PERÍODE P1 (<br>POLIESPORTIV;<br>MAR;BARCELO|FACTURA<br>AVDA<br>08395;SA<br>NA;ESP)|CIÓ CONSUM<br>LA RIERA-S/N<br>NT POL DE<br>/ FACTU|649,96€|
+|220210000462|ENDESA ENERGIA, S.A.|AOC:94234620<br>PERÍODE P1<br>CEBRIA-SOT<br>FUTBOL;08395;<br>MAR;BARCELO<br>|FACTURA<br>( CARR<br>SANT<br>NA;ESP<br>|CIÓ CONSUM<br>ETERA SANT<br>BAGUENY<br>POL<br>DE<br>|901,74€|
+|220210000463|ENDESA ENERGIA, S.A.|AOC:94235249<br>PERÍODE P1 ( P<br>CT-9606 QU01<br>MAR;BARCELO|FACTURA<br>LACA AN<br>2;08395;S<br>NA;ESP)|CIÓ CONSUM<br>SELM CLAVE-<br>ANT POL DE<br>/ FAC|244,31€|
+|220210000464|ENDESA ENERGIA, S.A.|AOC:94235617<br>PERÍODE P1 (<br>POLICIA;08395;<br>MAR;BARCELO<br>FACTURACIÓ|FACTURA<br>ROGER<br>SANT<br>NA;ESP|CIÓ CONSUM<br>DE FLOR 25-<br>POL<br>DE<br>)<br>/|1.693,43€|
+|220210000465|SGAB SAU|AOC:94288238<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>AGBAR. C|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|15,83€|
+|220210000466|SGAB SAU|AOC:94288249<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>AGBAR. C|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000467|SGAB SAU|AOC:94288241<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>AGBAR. C|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|40,29€|
+|220210000468|SGAB SAU|AOC:94288243<br>AIGUA<br>ACA<br>CATALUNYA)-C<br>CONSUM GEN<br>AGBAR. C|(A08000<br>(GENE<br>ONSUM<br>ERAL (|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-<br>PROPIETARI:|3,28€|
+|220210000469|SGAB SAU|AOC:94288245<br>AIGUA<br>ACA<br>CATALUNYA)-C|(A08000<br>(GENE<br>ONSUM|234)<br>CÀNON<br>RALITAT<br>DE<br>GENERAL-|12,01€|
+
+
+14
+
+<!-- pàgina 15 -->
+
+|||CONSUM GENERAL ( PROPIETARI:<br>AGBAR. C<br>||
+|---|---|---|---|
+|220210000470|SGAB SAU|AOC:94288250<br>(A08000234)<br>CÀNON<br>AIGUA<br>ACA<br>(GENERALITAT<br>DE<br>CATALUNYA)-CONSUM<br>GENERAL-<br>CONSUM GENERAL ( PROPIETARI:<br>AGBAR. C<br>|78,80€|
+|220210000471|SGAB SAU|AOC:94288244<br>(A08000234)<br>CÀNON<br>AIGUA<br>ACA<br>(GENERALITAT<br>DE<br>CATALUNYA)-CONSUM<br>GENERAL-<br>CONSUM GENERAL ( PROPIETARI:<br>AGBAR. C<br>|90,44€|
+|220210000472|SGAB SAU|AOC:94288247<br>(A08000234)<br>CÀNON<br>AIGUA<br>ACA<br>(GENERALITAT<br>DE<br>CATALUNYA)-CONSUM<br>GENERAL-<br>CONSUM GENERAL ( PROPIETARI:<br>AGBAR. C<br>|3,28€|
+|220210000473|SGAB SAU|AOC:94288336<br>(A08000234)<br>CÀNON<br>AIGUA<br>ACA<br>(GENERALITAT<br>DE<br>CATALUNYA)-CONSUM<br>GENERAL-<br>CONSUM GENERAL ( PROPIETARI:<br>AGBAR. C|3,28€|
+|220210000474|CONSORCIO MAYORISTA, S.A.|AOC:94410480 REDUCTOR PRESION<br>CALEFFI C/T 5334 1/2|52,50€|
+|220210000475|EXCAVACIONS<br>GERMANS<br>CASAS, S.L.|<br>AOC:94558313 TN. RUNA NETA (CER<br>170107) / TN. RUNA NETA (CER<br>170107)|270,56€|
+|220210000476|RUSCALLEDA, S A U|AOC:94561638 ACONDICIONAMENT DE<br>LES TERRES DAVANT ELS VESTIDORS<br>DEL CAMP DE FUTBOL  EXCAVACIÓ<br>DE VÀRIES RASES I RETIRAR|3.431,56€|
+|220210000477|TALLER MECANIC MANEL SL|AOC:94615559 **  MAQUINA NETEJAR<br>- E9937BHD - / AD  BLUE  UREA|18,76€|
+|220210000478|TALLER MECANIC MANEL SL|AOC:94684152 REPARAR  MANETA<br>EXTERIOR  (  NO  TANCA  AMB  LA<br>CLAU ).     DESTAPISSAR  PORTA<br>DAVANT  ESQUERRA,CANVIA|73,51€|
+
+
+# **2.2. APROVACIÓ PADRÓ EXERCICI 2021 DE LA TAXA DE MANTENIMENT PER LA CONSERVACIÓ I NETEJA DEL CEMENTIRI MUNICIPAL.** 
+
+Aquest ajuntament ha elaborat el  Padró de la taxa de manteniment per la conservació i neteja del cementiri, de l’exercici 2021, que comença per Gilliland, AP, i acaba per Castañé R,M, amb un import total de 13.122,50 €uros, total rebuts 687. 
+
+Els rebuts resultants del padró elaborat s’ajusten a l’Ordenança fiscal núm. 23 reguladora de la Taxa per prestació dels Serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local. 
+
+El dictamen del Ple Municipal per ampliar la Delegació de funcions en la Diputació de Barcelona i alhora confirmar i clarificar l’abast d’anteriors acords de Delegació, aprovat en data 25 de setembre de 2017 va acordar en el punt segon delegar la gestió de les 
+
+15
+
+<!-- pàgina 16 -->
+
+taxes per la prestació de serveis en cementiris locals, conducció de cadàvers i altres Serveis fúnebres de caràcter local, a l’Organisme de Gestió tributària de la Diputació de Barcelona, però no les funcions d’elaboració i emissió del padró anual. 
+
+Vist l’informe emès per la secretària accidental en data  19 de febrer de 2021, en sentit favorable a l’aprovació del padró 2021 de la taxa de manteniment per la conservació i neteja del cementiri municipal. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcalde d’aquest ajuntament, mitjançant Decret 401/2019 de data 2 d’agost de 2019. 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER.-** APROVAR el Padró de la taxa de manteniment per la conservació i neteja del cementiri de l’exercici 2021 per un import de 13.122,50 €uros, identificat com a: 
+
+- TAXA CEMENTIRI MUNICIPAL – 2021.xlsx 
+
+**SEGON.-** El termini de pagament en període voluntari estarà comprés entre el dia 3 de maig de 2021 i el dia 5 de juliol de 2021 ( càrrec en compte per a les domiciliacions el dia 1 de juliol de 2021), en els llocs i condicions publicats per l’Organisme de Gestió 10 de desembre de 2020. 
+
+**TERCER.-** Sotmetre-ho a informació pública i audiència dels interessats per un termini de vint dies naturals. 
+
+**QUART.-** Notificar l’acord a l’ORGT de la Diputació de Barcelona als efectes de la gestió corresponent. 
+
+# **2.3 MODIFICACIÓ TARIFA PER HABITATGES D’ÚS TURÍSTIC, DE LA TAXA PER PRESTACIÓ DE SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS, PADRÓ DE L’EXERCICI 2021.** 
+
+Aquest ajuntament ha confeccionat un llistat d’altes i baixes de tots aquells habitatges que han estat inclosos i exclosos durant l’exercici 2020 al padró corresponent a habitatges d’ús turístic (HUT),  a fi que s’incloguin o s’excloguin del padró corresponent a la taxa per la prestació del servei de gestió de residus municipals per a l’exercici 2021, que suposarà un increment o reducció per cada un dels habitatges d’un 10% de tarifa, en funció de la classificació de cada tipus d’habitatge 
+
+Disposa l’article 5 de l’Ordenança Fiscal núm. 29, reguladora de la taxa per la prestació del servei de gestió de residus municipal que  la quota tributària consistirà en una quantitat fixa, per unitat de local, que es determinarà en funció de la naturalesa i el destí dels immobles i de la categoria del lloc, la plaça, el carrer o la via pública on estiguin situats. 
+
+El mateix article en el punt 2.1.H. disposa que per cada habitatge d’ús turístic, s’augmentarà un 10% de la tarifa en funció de la seva classificació. 
+
+16
+
+<!-- pàgina 17 -->
+
+Vist l’informe emès per la secretària accidental en data 22 de febrer de 2021 en sentit favorable a l’aplicació de modificació de tarifes per a les altes d’habitatges d’ús turístic pel padró de residus municipals de 2021. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcalde d’aquest Ajuntament, mitjançant Decret 401/19 de data 2 d’agost de 2019. 
+
+# **LA JUNTA DE GOVERN LOCAL ACODA:** 
+
+**PRIMER.-** INCLOURE en el padró corresponent a la taxa per la prestació del servei de gestió de residus municipals de l’exercici 2021 la relació que figura a continuació, on s’especifica cada un dels habitatges que han causat alta o baixa  durant l’exercici 2020 com habitatges d’ús turístic. 
+
+**SEGON** .- NOTIFICAR el present acord a l’ORGT de la Diputació de Barcelona als efectes oportuns. 
+
+|||**Adreça**|**NUM**|**PIS**|**PORTA**|**REF. CADASTRAL**|**TARIFA**|
+|---|---|---|---|---|---|---|---|
+|Alta|C.|Maresme|48|||9062007DG6096S0001PL|2.1.D|
+|Alta|Av.|La Riera|20|3|1|8356203DG6085N0007TL|2.1.B|
+|Alta|C.|Ponent|2 C|4|1|6348402DG6064N0037BG|2.1.B|
+|Alta|C.|Onze de setembre|81|||8561709DG6086S0001ZG|2.1.C|
+|Alta|C.|Pompeu Fabra|4|||9461302DG6096S0002PB|2.1.D|
+|Alta|C.|Bonavista|27|1|1|8760704DG6086S0003EJ|2.1.B|
+|Alta|C.|Roger de Llúria|22|||9163619DG6096S0001BL|2.1.D|
+|Alta|C.|Ponent|2C|3|2|6348402DG6064N0051TM|2.1.B|
+|Alta|C.|Carretera Nacional II|15|bx|4|8761104DG6086S0053LY|2.1.B|
+|Alta|C.|Jaume Balmes|29 A|1|2|8961231DG6086S0028GD|2.1.B|
+|Alta|C.|Joan Maragall|28 A|3|2|8457801DG6085N0030XP|2.1.B|
+|Alta|C.|Joan Coromines|57|||8462602DG6086S0004HK|2.1.C|
+|Alta|C.|Jaume Balmes|29 C|bx|1|8961231DG6086S0037ZL|2.1.B|
+|Alta|C.|Jaume Balmes|29 B|1|2|8961231DG6086S0034KM|2.1.B|
+|Alta|C.|Joan Coromines|37|||8462604DG6086S0004ak|2.1.C|
+|Alta|Av.|Maresme|30|1|2|9262025DG6096S0018QP|2.1.B|
+|Alta|Av.|Maresme|30|2|6|9262025DG6096S0030UH|2.1.B|
+|Alta|Av.|Maresme|30|3|1|9262025DG6096S0033PL|2.1.B|
+|Alta|Av.|Doctor Furest|22|2|1|8958608DG6085N0015PQ|2.1.B|
+|Baixa|C.|Mercè Rodoreda|9|||7456801DG6075N0001UO|2.1.D.H|
+|Baixa|C.|Jaume I|15|B||9062014DG6096S0001ML|2.1.C.H|
+|Baixa|C.|Maria Pi|9|bx|4|8862826DG6086S0016WR|2.1.B.H|
+|Baixa|C.|Pujada Sant Pau|5|3|1|8859705DG6085N0004GH|2.1.B.H|
+
+
+17
+
+<!-- pàgina 18 -->
+
+# **3. URBANISME** 
+
+# **3.1 RETORN DE FIANÇA EXP. OBRES 2020/1105** 
+
+Vista la sol·licitud de data  16-12-2020, RE 2020/7152, presentada  per   MANTO TOTAL SL de retorn de fiances, corresponent a l’expedient de LLICÈNCIES D'OBRES 2020/1105, de REFORMA PIS, a la finca ubicada al C/ LA CÈNIA, 2 E BX-1. 
+
+Vist l’informe tècnic de data 17-2-2021, en sentit favorable al retorn de les fiances. 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER.-** APROVAR el corresponent retorn de la fiança dipositada per import de 500,00 €, relatives a les obres de l’expedient de LLICÈNCIES D'OBRES 2020/1105, sol·licitada per MANTO TOTAL SL per portar a terme les obres MAJ REFORMA PIS a la finca ubicada al C/ LA CÈNIA, 2 E BX-1. 
+
+**SEGON.-** NOTIFICAR el present acord a l’interessat en la forma reglamentària, així com al Servei municipal d’Intervenció per tal de que efectuïn el corresponent retorn de fiança. 
+
+# **3.2 RETORN DE FIANÇA EXP. OBRES 2019/706** 
+
+Vista la sol·licitud de data 1-2-2021, RE 2021/602, presentada  per   HPG de retorn de fiances, corresponent a l’expedient de LLICÈNCIES D'OBRES 2019/706, de REMUNTA HABITATGE UNIFAMILIAR ENTRE MITGERES, a la finca ubicada al C/ PAU SIMÓN, 26. 
+
+Vist l’informe tècnic de data 23-2-2021, en sentit favorable al retorn de les fiances. 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER.-** APROVAR el corresponent retorn de la fiança dipositada per import de 901,52€, relatives a les obres de l’expedient de LLICÈNCIES D'OBRES 2019/706, sol·licitada per HPG per portar a terme les obres  REMUNTA HABITATGE UNIFAMILIAR ENTRE MITGERES a la finca ubicada al C/ PAU SIMÓN, 26. 
+
+**SEGON.-** NOTIFICAR el present acord a l’interessat en la forma reglamentària, així com al Servei municipal d’Intervenció per tal de que efectuïn el corresponent retorn de fiança. 
+
+# **3.3 RETORN DE FIANÇA EXP. OBRES 2020/622** 
+
+Vista la sol·licitud de data 17-2-2021, RE 2021/1014 , presentada  per   GGC de retorn de fiances, corresponent a l’expedient de LLICÈNCIES D'OBRES 2020/622, de TELECOMUNICACIONS, a la finca ubicada al C/ MANUEL CARRASCO I FORMIGUERA, 23. 
+
+Vist l’informe tècnic de data 23-2-2021, en sentit favorable al retorn de les fiances. 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+18
+
+<!-- pàgina 19 -->
+
+**PRIMER.-** APROVAR el corresponent retorn de la fiança dipositada per import de 150,00€, relatives a les obres de l’expedient de LLICÈNCIES D'OBRES 2020/622, sol·licitada per GGC per portar a terme les obres  TELECOMUNICACIONS a la finca ubicada al C/ MANUEL CARRASCO I FORMIGUERA, 23. 
+
+**SEGON.-** NOTIFICAR el present acord a l’interessat en la forma reglamentària, així com al Servei municipal d’Intervenció per tal de que efectuïn el corresponent retorn de fiança. 
+
+# **3.4 RETORN DE FIANÇA EXP. OBRES 2020/176** 
+
+Vista la sol·licitud de data 10-2-2021, RE 2021/860 , presentada  per   CPB de retorn de fiances, corresponent a l’expedient de LLICÈNCIES D'OBRES 2020/176, d’INSTAL.LACIÓ BASTIDA PER REPARAR VOLADIU I COBERTA, a la finca ubicada al C/ SÈNIA, 4. 
+
+Vist l’informe tècnic de data 23-2-2021, en sentit favorable al retorn de les fiances. 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER.-** APROVAR el corresponent retorn de la fiança dipositada per import de 500,00€, relatives a les obres de l’expedient de LLICÈNCIES D'OBRES 2020/176, sol·licitada per CPB per portar a terme les obres  INSTAL.LACIÓ BASTIDA PER REPARAR VOLADIU I COBERTA a la finca ubicada al C/ SÈNIA, 4. 
+
+**SEGON.-** NOTIFICAR el present acord a l’interessat en la forma reglamentària, així com al Servei municipal d’Intervenció per tal de que efectuïn el corresponent retorn de fiança. 
+
+# **3.5 RETORN DE FIANÇA EXP. OBRES 2019/558** 
+
+Vista la sol·licitud de data 3-12-2019, RE 2019/7316, presentada  per   COMUNITAT DE PROPIETARIS - RESIDENCIAL LA RIERA de retorn de fiances, corresponent a l’expedient de LLICÈNCIES D'OBRES 2019/558, de REGATA PER CANALITZAR CABLE FIBRA ÒPTICA CARRER, a la finca ubicada al C/ XALOC,. 
+
+Vist l’informe tècnic de data 23-2-2021 en sentit favorable al retorn de les fiances. 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER.-** APROVAR el corresponent retorn de la fiança dipositada per import de 150,00€, relatives a les obres de l’expedient de LLICÈNCIES D'OBRES 2019/558, sol·licitada per COMUNITAT DE PROPIETARIS - RESIDENCIAL LA RIERA per portar a terme les obres REGATA PER CANALITZAR CABLE FIBRA ÒPTICA CARRER a la finca ubicada al C/ XALOC. 
+
+**SEGON.-** NOTIFICAR el present acord a l’interessat en la forma reglamentària, així com al Servei municipal d’Intervenció per tal de que efectuïn el corresponent retorn de fiança. 
+
+19
+
+<!-- pàgina 20 -->
+
+# **3.6 DENEGACIÓ LLICÈNCIA OBRES 2020/766** 
+
+En data 3 de juliol de 2020, fou presentada per part de M. TTTS, sol·licitud de llicència municipal d’obres, expedient 2020/766, per a la CONSTRUCCIÓ DE PISCINA I MUR DE CONTENCIÓ a la finca situada al MAS JUNCAROL, 23 d’aquest terme municipal. 
+
+Instruït l’expedient oportú, han estat emesos els informes tècnic i jurídic preceptius en sentit desfavorable a l’aprovació de la llicència sol·licitada atès que les obres es volen executar en un terreny que està qualificat, segons el PGOM; de sòl no urbanitzable, zona de sòl rústic (Clau 22), amb incompliment dels paràmetres fixats per la normativa urbanística. 
+
+Alhora, de l’informe de la técnica municipal se’n desprén que no consta a l’arxiu municipal la concessió de la llicència urbanística preceptiva per a la construcció d’un habitatge unifamiliar aïllat a la finca referenciada, motiu pel qual, i segons disposa l’article 108,7 del Text Refós de la Llei d’urbanisme, l’habitatge es troba en situació de fora d’ordenació, donat que fou implantat il·legalment en el sòl no urbanitzable. 
+
+Així, el mateix article, a l’apartat 2n aclareix: “En les construccions i les instal·lacions que estan fora d’ordenació no es poden autoritzar obres de consolidació ni d’augment de volum però sí les reparacions que exigeixin la salubritat pública, la seguretat de les persones o la bona conservació de les dites  construccions i instal·lacions”. 
+
+Atès que la construcció de la piscina i mur de contenció s’admeteria com a construcció a l’aire lliure complementària de l’habitatge, però vist que aquest es troba en situació de fora d’ordenació. 
+
+Atès el decret número 339/2015, de delegació de competències de l’alcaldia a la Junta de Govern Local. 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PIMER.-** DENEGAR la sol·licitud de llicència municipal d’obres, expedient 2020/766, a instàncies de M. TTS per a construcció de piscina i mur de contenció, al Mas Juncarol, 23 d’aquest terme municipal atès que no compleix amb els paràmetres fixats pel Pla General d’Ordenació Municipal i no s’adequa a les prescripcions i requisits exigits per la normativa vigent. 
+
+**SEGON.-** APROVAR provisionalment la liquidació tributària pels conceptes següents: Base imposable: 19.215,00 €. - Taxa per llicències urbanístiques 219,05 € 
+
+**TERCER.-** NOTIFICAR a l’Organisme de Gestió Tributària de la Diputació de Barcelona que procedeixi a la gestió dels tributs aprovats. 
+
+**QUART.** - NOTIFICAR el present acord a l’interessat en forma reglamentària. 
+
+# **4. MEDI AMBIENT** 
+
+20
+
+<!-- pàgina 21 -->
+
+# **PROPOSTA D’ACORD DE SOL·LICITUD DE SUBVENCIÓ A L’AGÈNCIA CATALANA DE RESIDUS  PER A PROJECTES DE PREVENCIÓ I PREPARACIÓ PER AL REUTILITZACIÓ DE RESIDUS MUNICIPALS.** 
+
+Vista la Resolució TES/3208/2020,de 4 de desembre, per la qual s’aproven les bases i es fa pública la convocatòria d’ajuts per a projectes de prevenció i preparació per a la reutilització de residus municipals. 
+
+Atès que és voluntat de la Regidoria de Medi Ambient  abordar el tema de la generació de residus no només des del punt de vista del reciclatge i tractament dels mateixos sinó des de una perspectiva més àmplia  de prevenció , d’ús eficient dels recursos, per això la redacció d’un Pla Local de prevenció de residus esdevindrà una eina bàsica que ens permetrà establir una planificació en un marc temporal per assolir aquests objectius. 
+
+Atès que l’Ajuntament de Sant Pol de Mar ha recuperat a partir de l’1 de gener de 2021 la gestió directa de la deixalleria , amb l’objectiu no només de millorar la gestió dels residus sinó d’aconseguir d’instaurar un sistema de reutilització d’objectes que asseguri un funcionament controlat i sostenible en el temps. 
+
+Atès que aquest projecte de reutilització ens ha de permetre : 
+
+- Fomentar i promoure la reutilització i reparació d’objectes. 
+
+- Oferir formació sobre la importància de la reutilització i l’ús eficient dels recursos. 
+
+- Facilitar, visibilitzar i sensibilitzar a la població en general sobre el consum responsable i la reducció de residus, enfortint l’ús de la deixalleria i altres serveis municipals. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcalde d’aquest Ajuntament, mitjançant Decret 2019/338, de data 28 de juny de 2019”. 
+
+# **LAJUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER:** : Aprovar la sol·licitud d’una subvenció a l’Agència Catalana de Residus   per un import de 9.092,33 equivalent al 75% del pressupost total de l’actuació. 
+
+**SEGON:** Adaptar la llicència d’activitats de la deixalleria per esdevenir centre de recuperació i reutilització. 
+
+**TERCER:** Facultar al  Sr. Alcalde tan àmpliament com en dret sigui possible per a la signatura de tota documentació que sigui necessària per a fer efectiu dit acord. 
+
+# **5. SERVEIS SOCIALS** 
+
+21
+
+<!-- pàgina 22 -->
+
+# **5.1 SUBVENCIÓ SOCIAL  -  Exp. ABS  2021/41** 
+
+# **IDENTIFICACIÓ DE L’EXPEDIENT** 
+
+Expedient núm. 2021/41, relatiu a l’atorgament d’una subvenció social, d’acord amb la sol·licitud presentada en data 13 de gener de  2021, R.E. núm. 2021/255. 
+
+# **FONAMENTS DE DRET** 
+
+Vistes les bases reguladores per ajuts socials aprovades pel Ple municipal del dia 1 d’abril de 2019 i publicades al BOPB amb data 11 d’abril de 2019. 
+
+Vistes les modificacions de les esmenades bases aprovades pel Ple del dia 30 de juliol de 2020 i publicades al BOPB del dia 19 d’agost de 2020. 
+
+Vist el Decret d’Alcaldia núm. 10/2021, del dia 13 de gener de 2021, d’aprovació de la convocatòria de les subvencions per ajuts socials per a l’any 2021 i publicada al BOP del dia 18 de gener de 2021. 
+
+Vist l’informe dels serveis socials municipals de data 18 de febrer de 2021, en el que d’acord amb la valoració efectuada es valora favorable que s’atorgui la quantitat de 100,00 € en concepte de material escolar i colònies. Pagament a l’ Escola Sant Pau de Sant Pol de Mar. 
+
+Vist que existeix consignació pressupostària a la partida 50 23100 4800001, d’ Ajuts Individualitzats i Familiars del Pressupost Municipal de 2021. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcalde d’aquest Ajuntament, mitjançant Decret núm. 338/2019, de data 28 de juny de 2019. 
+
+# Per tot això, **ES PROPOSA A LA JUNTA DE GOVERN LOCAL L’ADOPCIÓ DELS SEGÜENTS ACORDS :** 
+
+**PRIMER.-** Atorgar una subvenció social a la persona que s’especifica a l’informe adjunt, per import de 100,00  € en concepte de material escolar i colònies. 
+
+**SEGON.-** Autoritzar i disposar l’import de 100,00 €, amb càrrec a la partida 50 23100 4800001 _,_ d’ Adjuts Individualitzats i Familiars del Pressupost Municipal 2021. 
+
+**TERCER.-** Autoritzar i disposar el pagament a l’Escola Sant Pau de Sant Pol de Mar. 
+
+**QUART-** Notificar els anteriors acords a l’interessada. 
+
+# **5.2 SUBVENCIÓ SOCIAL  -  Exp. ABS  2021/163** 
+
+# **IDENTIFICACIÓ DE L’EXPEDIENT** 
+
+22
+
+<!-- pàgina 23 -->
+
+Expedient núm. 2021/163, relatiu a l’atorgament d’una subvenció social, d’acord amb la sol·licitud presentada en data 10 de febrer de  2021, R.E. núm. 2021/743. 
+
+# **FONAMENTS DE DRET** 
+
+Vistes les bases reguladores per ajuts socials aprovades pel Ple municipal del dia 1 d’abril de 2019 i publicades al BOPB amb data 11 d’abril de 2019. Vistes les modificacions de les esmenades bases aprovades pel Ple del dia 30 de juliol de 2020 i publicades al BOPB del dia 19 d’agost de 2020. 
+
+Vist el Decret d’Alcaldia núm. 10/2021, del dia 13 de gener de 2021, d’aprovació de la convocatòria de les subvencions per ajuts socials per a l’any 2021 i publicada al BOP del dia 18 de gener de 2021. 
+
+Vist l’informe dels serveis socials municipals de data 18 de febrer de 2021, en el que d’acord amb la valoració efectuada es valora favorable que s’atorgui la quantitat de 992,07 € en concepte de: 
+
+- Targeta moneder: 320,00€ 
+
+- Subministres, factura Naturgy:  112,07€ 
+
+- Quota lloguer: 560,00€ 
+
+Vist que existeix consignació pressupostària a la partida 50 23100 4800004, d’ Urgències socials del Pressupost Municipal de 2021. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcalde d’aquest Ajuntament, mitjançant Decret núm. 338/2019, de data 28 de juny de 2019. 
+
+Per tot això, **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER.-** Atorgar una subvenció social a la persona que s’especifica a l’informe adjunt, per import de 992,07  € en concepte de alimentació, subministres i quota lloguer. 
+
+**SEGON.-** Autoritzar i disposar l’ import de 992,07 €, amb càrrec a la partida 50 23100 4800004 _,_ d’ Urgències socials del Pressupost Municipal de 2021. 
+
+**TERCER.-** Autoritzar i disposar el pagament al interessat i a la subministradora. 
+
+**QUART-** Notificar els anteriors acords a l’interessat. 
+
+# **5.3 SUBVENCIÓ SOCIAL  -  Exp. ABS  2021/164** 
+
+# **IDENTIFICACIÓ DE L’EXPEDIENT** 
+
+Expedient núm. 2021/164, relatiu a l’atorgament d’una subvenció social, d’acord amb la sol·licitud presentada en data 4 de febrer de  2021, R.E. núm. 2021/710. 
+
+# **FONAMENTS DE DRET** 
+
+23
+
+<!-- pàgina 24 -->
+
+Vistes les bases reguladores per ajuts socials aprovades pel Ple municipal del dia 1 d’abril de 2019 i publicades al BOPB amb data 11 d’abril de 2019. 
+
+Vistes les modificacions de les esmenades bases aprovades pel Ple del dia 30 de juliol de 2020 i publicades al BOPB del dia 19 d’agost de 2020. 
+
+Vist el Decret d’Alcaldia núm. 10/2021, del dia 13 de gener de 2021, d’aprovació de la convocatòria de les subvencions per ajuts socials per a l’any 2021 i publicada al BOP del dia 18 de gener de 2021. 
+
+Vist l’informe dels serveis socials municipals de data 18 de febrer de 2021, en el que d’acord amb la valoració efectuada es valora favorable que s’atorgui la quantitat de 237,50 € en concepte de quota de lloguer. 
+
+Vist que existeix consignació pressupostària a la partida 50 23100 4800004, d’ Urgències socials del Pressupost Municipal de 2021. 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcalde d’aquest Ajuntament, mitjançant Decret núm. 338/2019, de data 28 de juny de 2019. 
+
+Per tot això, **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER.-** Atorgar una subvenció social a la persona que s’especifica a l’informe adjunt, per import de 237,50  € en concepte de quota de lloguer 
+
+**SEGON.-** Autoritzar i disposar l’ import de 237,50 €, amb càrrec a la partida 50 23100 4800004 _,_ d’ Urgències socials del Pressupost Municipal de 2021. 
+
+**TERCER.-** Autoritzar i disposar el pagament a Finques Sauleda. 
+
+**QUART-** Notificar els anteriors acords a l’interessada. 
+
+# **6. SECRETARIA** 
+
+**PROPOSTA D’ADJUDICACIÓ DE CONTRACTE MENOR DE SERVEIS, CONTRACTACIO  MENOR -AVANTPROJECTE AMPLIACIO INSTITUT ESCOLA 2A FASE  -  Núm. d’expedient** : 2021/218 
+
+# **Relació de fets** 
+
+L’àrea de Serveis Tècnics Municipals sol·licita la contractació menor de l’AVANTPROJECTE AMPLIACIO INSTITUT ESCOLA 2A FASE 
+
+Es demana pressupost a: 
+
+SIERRA ROZAS ARQUITECTES SCP. NIF J62578158 import 8.925,0€ (IVA no inclòs) 
+
+La justificació de la necessitat d’aquesta contractació menor consta en l’informe d’inici d’expedient. 
+
+# **Fonaments de dret** 
+
+24
+
+<!-- pàgina 25 -->
+
+1. L’objecte de la contractació correspon als anomenats contractes de serveis, d’acord amb el previst a l’art. 17 de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic. 
+
+2. Atès que l’import pressupostat com a màxim per a la realització del servei és inferior a 15.000,00 euros, exclòs l’IVA, estem davant d’un contracte menor, d’acord amb el previst als articles 118 i 131.3 de la norma abans esmentada. 
+
+3. Es preveu crèdit suficient a l’aplicació pressupostària 41 15100 2270600 del vigent pressupost . 
+
+Atès que l’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de les delegacions efectuades per l’alcalde d’aquest Ajuntament, mitjançant Decret 2019/338, de data 28 de juny de 2019. 
+
+# **LA JUNTA DE GOVERN LOCAL ACORDA:** 
+
+**PRIMER:** Aprovar l’informe de data 23/2/21 referent a la motivació de la necessitat del contracte 
+
+**SEGON:** Aprovar i adjudicar la contractació menor de serveis, de l’AVANTPROJECTE AMPLIACIO INSTITUT ESCOLA 2A FASE, a l’empresa SIERRA ROZAS ARQUITECTES SCP, amb NIF J62578158 per un import de 8.925,0.€ (IVA no inclòs) 
+
+**TERCER:** Termini d’execució del contracte un mes. 
+
+**QUART:** Autoritzar i disposar a favor de l’empresa SIERRA ROZAS ARQUITECTES SCP l’import de 10.799,25 € IVA inclòs per la contractació menor de L’AVANTPROJECTE AMPLIACIO INSTITUT ESCOLA 2A FASE, a càrrec de l’aplicació pressupostària 41 15100 2270600 del vigent pressupost. 
+
+**CINQUÈ:** Notificar aquest acord a l’empresa adjudicatària. 
+
+# **7. SSABENTATS i INSTÀNCIES** 
+
+Es dóna compte dels documents i sol·licituds entrats per registre d’entrada des del núm. 1008 fins el 1144  ambdós inclosos, donant-se els regidors per assabentats. 
+
+I sense més assumptes que tractar, el Sr. Alcalde aixeca la sessió, de la qual, com a Secretària accidental, estenc aquesta acta. 
+
+**Alcalde Secretària accidental** 
+
+**_Albert Zanca i Brossa Lídia Sagristà Vilà_** 
+
+25
+

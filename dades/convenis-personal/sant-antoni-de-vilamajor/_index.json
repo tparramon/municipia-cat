@@ -1,0 +1,52 @@
+{
+ "municipi": {
+  "ine": "08198",
+  "nom": "Sant Antoni de Vilamajor",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.santantonidevilamajor.cat",
+  "slug_portal": "santantonidevilamajor"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santantonidevilamajor/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-28",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 45,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2019-b183ef",
+   "titol": "Ajuntament de Sant Antoni de Vilamajor, empleats públics",
+   "data": "2019-12-27",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/062019000606.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/062019000606.pdf&1",
+   "fitxer": "documents/CV-2019-b183ef.md",
+   "pagines": 45,
+   "paraules": 24768,
+   "sha256": "cdb1ca1e60e55ed4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 45,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/9589488",
+   "revisat_obsolet": null
+  }
+ ]
+}
