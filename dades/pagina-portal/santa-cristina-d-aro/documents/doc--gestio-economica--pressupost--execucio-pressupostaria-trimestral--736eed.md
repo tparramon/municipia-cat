@@ -1,0 +1,65 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--736eed"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "17181"
+titol: "Estat execució 4t trimestre"
+url: "https://www.seu-e.cat/documents/29488/11394253/ESTAT+EXECUCIO+4+TRIM+2021/2c610854-5564-41b5-baa5-4f5afa220de1"
+data: "2021"
+pdf: "https://www.seu-e.cat/documents/29488/11394253/ESTAT+EXECUCIO+4+TRIM+2021/2c610854-5564-41b5-baa5-4f5afa220de1"
+pagines: 1
+paraules: 601
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció24/02/2022_ 
+
+_17:25:00_ 
+
+_1_ 
+
+# **AJUNTAMENT DE SANTA CRISTINA D´ARO** 
+
+# PRESSUPOST D´INGRESSOS 
+
+# 2021 
+
+_Pàg._ 
+
+# **ESTAT D´EXECUCIÓ** 
+
+|Classificació|DENOMINACIÓ DELS CAPÍTOLS|Previsions|Modificacions|Previsions|Drets nets|Ingressos|Devolucions|Recaptació|Pendent de|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|CAPÍTOL||inicials||definitives||realitzats|d´ingressos|líquida|cobr.||
+|1|IMPOSTOS DIRECTES|4.584.000,00||4.584.000,00|5.652.431,74|5.158.435,22|34.535,06|5.123.900,16|528.531,58|1.068.431,74<br>|
+|2|IMPOSTOS INDIRECTES|175.000,00||175.000,00|271.666,53|237.313,32|10.995,06|226.318,26|45.348,27|96.666,53<br>|
+|3|TAXES, PREUS PÚBLICS I ALTRES INGRESSOS|1.219.550,00|30.794,50|1.250.344,50|1.443.785,11|1.296.207,16|4.808,10|1.291.399,06|152.386,05|193.440,61<br>|
+|4|TRANSFERÈNCIES CORRENTS|1.820.718,00|49.826,01|1.870.544,01|2.034.716,81|1.957.507,82|14.715,38|1.942.792,44|91.924,37|164.172,80<br>|
+|5|INGRESSOS PATRIMONIALS|6.190,00||6.190,00|11.483,58|11.483,58||11.483,58||5.293,58|
+|7|TRANSFERÈNCIES DE CAPITAL||549.830,92|549.830,92|407.491,04|407.491,04||407.491,04||-142.339,88|
+|8|ACTIUS FINANCERS||3.220.712,78|3.220.712,78||||||-3.220.712,78|
+||Suma total ingressos|7.805.458,00|3.851.164,21|11.656.622,21|9.821.574,81|9.068.438,14|65.053,60|9.003.384,54|818.190,27|-1.835.047,40<br>|
+
+
+# PRESSUPOST DE DESPESES 
+
+# 2021 
+
+# **ESTAT D´EXECUCIÓ** 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Crèdits inicials|Modificacions|Crèdits totals|Obligacions<br>reconegudes|Pag. realitzats|Reintegr. de<br>despeses|Pag. líquids|Pendent de<br>pag.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|DESPESES DE PERSONAL|4.213.663,52|1.446,50|4.215.110,02|4.085.425,14|4.085.395,14||4.085.395,14|30,00|129.684,88|
+|2|DESPESES CORRENSTS EN BÉNS I<br>SERVEIS|2.888.440,00|551.273,63|3.439.713,63|2.794.991,99|2.621.059,14|317,08|2.620.742,06|174.249,93|644.721,64|
+|3|DESPESES FINANCERES|17.400,00||17.400,00|16.271,98|16.207,32||16.207,32|64,66|1.128,02|
+|4|TRANSFERÈNCIES CORRENTS|543.871,48|145.537,54|689.409,02|463.055,82|429.281,48|20,00|429.261,48|33.794,34|226.353,20|
+|5|FONS DE CONTINGÈNCIA I ALTRES<br>IMPREVISTOS|20.000,00||20.000,00||||||20.000,00|
+|6|INVERSIONS REALES|29.536,00|3.139.906,54|3.169.442,54|1.353.868,22|1.088.922,70||1.088.922,70|264.945,52|1.815.574,32|
+|7|TRANSFERÈNCIES DE CAPITAL|10.588,00|13.000,00|23.588,00|8.000,00|5.000,00||5.000,00|3.000,00|15.588,00|
+|9|PASSIUS FINANCERS|81.959,00||81.959,00|81.957,82|73.570,72||73.570,72|8.387,10|1,18|
+||**Suma total despeses**|7.805.458,00|3.851.164,21|11.656.622,21|8.803.570,97|8.319.436,50|337,08|8.319.099,42|484.471,55|2.853.051,24|
+||**Diferència. . .**||||1.018.003,84|749.001,64|64.716,52|684.285,12|333.718,72|1.018.003,84|
+
