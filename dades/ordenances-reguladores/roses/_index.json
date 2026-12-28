@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-28",
  "resum": {
-  "total": 308,
-  "amb_text": 201,
+  "total": 312,
+  "amb_text": 205,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 106,
-  "pagines": 1427,
-  "ocr": 3,
-  "pendents": 4
+  "pagines": 2180,
+  "ocr": 4,
+  "pendents": 0
  },
- "pendents": 4,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-228823",
@@ -3769,6 +3769,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "OR-2012-4dff94",
+   "titol": "Ordenança reguladora de la senyalització informativa privada a la via pública — Aprovació definitiva (BOPG 188)",
+   "data": "2012-09-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2012/188/2012188010784.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2012/188/2012188010784.pdf",
+   "fitxer": "documents/OR-2012-4dff94.md",
+   "pagines": 4,
+   "paraules": 1826,
+   "sha256": "563bddb9d73b6d85",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/409280",
+   "revisat_obsolet": null
+  },
+  {
    "id": "OR-2012-57a29f",
    "titol": "Pla de protecció civil — Aprovació inicial — Camcat, Neucat i Sismicat (BOPG 186)",
    "data": "2012-09-26",
@@ -3889,6 +3909,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "OR-2012-87dc60",
+   "titol": "Reglament regulador del règim de cessió dels espais i/o instal·lacions municipals — Aprovació definitiva (BOPG 157)",
+   "data": "2012-08-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2012/157/201215709458.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2012/157/201215709458.pdf",
+   "fitxer": "documents/OR-2012-87dc60.md",
+   "pagines": 3,
+   "paraules": 855,
+   "sha256": "c24a70d34ea99845",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/408116",
+   "revisat_obsolet": null
+  },
+  {
    "id": "OR-2012-98f445",
    "titol": "Reglament d'ús i serveis de la biblioteca municipal Jaume Vicens Vives — Aprovació inicial (BOPG 137)",
    "data": "2012-07-16",
@@ -3946,6 +3986,26 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/336881",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2012-50724f",
+   "titol": "Reglament regulador del servei públic local d'aparcament en superfície controlat per parquímetres — Aprovació definitiva (BOPG 127)",
+   "data": "2012-07-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2012/127/201212707903.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2012/127/201212707903.pdf",
+   "fitxer": "documents/OR-2012-50724f.md",
+   "pagines": 4,
+   "paraules": 1611,
+   "sha256": "4a3b4f6d933e30f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/406464",
    "revisat_obsolet": null
   },
   {
@@ -5986,6 +6046,26 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2003-390579",
+   "titol": "Pla d'acció local per a la sostenibilitat (PALS)",
+   "data": "2003-03-03",
+   "url": "https://www.roses.cat/la-vila/urbanisme/fitxers/gi/2003/gi03001en/arodoc3-plaaccio.pdf",
+   "pdf": "https://www.roses.cat/la-vila/urbanisme/fitxers/gi/2003/gi03001en/arodoc3-plaaccio.pdf",
+   "fitxer": "documents/OR-2003-390579.md",
+   "pagines": 782,
+   "paraules": 145248,
+   "sha256": "9c9a422ba6c9e3b9",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "24 de 782 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 742,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21172400",
    "revisat_obsolet": null
   },
   {
