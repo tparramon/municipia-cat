@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 218,
+  "total": 220,
   "pagines": 135,
   "pagines_text": 75,
-  "documents": 83,
-  "documents_text": 72,
+  "documents": 85,
+  "documents_text": 74,
   "sense_text": 71,
   "errors": 0,
-  "paraules": 1734482,
+  "paraules": 1825486,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 74,
   "seccions_antigues": 2,
   "actualitzat_propi": "2026-12-01",
   "seccions_propies_amb_data": 35,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 3585
+  "pagines_pdf": 3818
  },
  "documents": [
   {
@@ -3766,8 +3766,46 @@
    "avisos": "21 de 105 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ae0c3b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2e5c46",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17181",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/29488/18483585/ACTA+JGL+19-03-2025/52930208-0d4b-46a1-aa43-ef39d8a3fa61",
+   "data": "2025-03-19",
+   "pdf": "https://www.seu-e.cat/documents/29488/18483585/ACTA+JGL+19-03-2025/52930208-0d4b-46a1-aa43-ef39d8a3fa61",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 46228,
+   "pagines": 116,
+   "extraccio": "mixt",
+   "sha256": "45f6470d9260cbd2cb4518e13bdb36e5f4a2283a2b207d98800fb43dd6f19982",
+   "format": "pdf",
+   "avisos": "16 de 116 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2e5c46.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--37e2d2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17181",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/29488/18483585/ACTA+JGL+12-03-2025/857ea702-323a-44c2-9f33-b982f71e60c4",
+   "data": "2025-03-12",
+   "pdf": "https://www.seu-e.cat/documents/29488/18483585/ACTA+JGL+12-03-2025/857ea702-323a-44c2-9f33-b982f71e60c4",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 44776,
+   "pagines": 117,
+   "extraccio": "mixt",
+   "sha256": "f5ab364ddc79334aea64321816420fffcdead5e6310e4e29e38b41709f537621",
+   "format": "pdf",
+   "avisos": "16 de 117 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--37e2d2.md"
   }
  ],
- "pendents": 2347,
+ "pendents": 2345,
  "en_curs": true
 }

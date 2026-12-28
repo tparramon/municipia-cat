@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 378,
+  "total": 379,
   "pagines": 135,
   "pagines_text": 74,
-  "documents": 243,
-  "documents_text": 212,
+  "documents": 244,
+  "documents_text": 213,
   "sense_text": 84,
   "errors": 4,
-  "paraules": 2200951,
+  "paraules": 2260815,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 71,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-10-16",
   "seccions_propies_amb_data": 37,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 5592
+  "pagines_pdf": 5808
  },
  "documents": [
   {
@@ -6581,8 +6581,26 @@
    "avisos": "2 de 396 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--62758c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e11f47",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08300",
+   "titol": "Decrets setembre",
+   "url": "https://seu-e.cat/documents/824122/17210258/DECRETS+SETEMBRE.PDF/12bc604b-73a1-4e03-a7c8-0fe2ddd887f5",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/824122/17210258/DECRETS+SETEMBRE.PDF/12bc604b-73a1-4e03-a7c8-0fe2ddd887f5",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 59864,
+   "pagines": 216,
+   "extraccio": "text-natiu",
+   "sha256": "dfcb64f73ded18bdee605fc7c77795c7d9a85427896fc2226d850ae6ab61919a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e11f47.md"
   }
  ],
- "pendents": 1733,
+ "pendents": 1732,
  "en_curs": true
 }

@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 299,
+  "total": 302,
   "pagines": 135,
   "pagines_text": 74,
-  "documents": 164,
-  "documents_text": 164,
+  "documents": 167,
+  "documents_text": 167,
   "sense_text": 61,
   "errors": 0,
-  "paraules": 3116148,
+  "paraules": 3168833,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 70,
   "seccions_antigues": 4,
   "actualitzat_propi": "2026-12-21",
   "seccions_propies_amb_data": 34,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 6726
+  "pagines_pdf": 6848
  },
  "documents": [
   {
@@ -5180,8 +5180,60 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b79fbb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1a1022",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08191",
+   "titol": "ACTA JGL 17 25.04.2023",
+   "url": "https://seu-e.cat/documents/864309/17250693/ACTA+JGL+17+25.04.2023.pdf/cb05f67b-e919-4f86-a65c-c6e45b27b933",
+   "pagines": 34,
+   "paraules": 13998,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1a1022.md",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/864309/17250693/ACTA+JGL+17+25.04.2023.pdf/cb05f67b-e919-4f86-a65c-c6e45b27b933"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--12bff4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08191",
+   "titol": "ACTA JGL 20 16.05.2023",
+   "url": "https://seu-e.cat/documents/864309/17250693/ACTA+JGL+20+16.05.2023.pdf/0dc3de09-f39c-47f5-9490-93d0e39ac928",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/864309/17250693/ACTA+JGL+20+16.05.2023.pdf/0dc3de09-f39c-47f5-9490-93d0e39ac928",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 15558,
+   "pagines": 34,
+   "extraccio": "text-natiu",
+   "sha256": "83c37146f2c9ed7919114998ee011a0f0d6bd65b766b9c20f82689c04a5364a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--12bff4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b020e1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08191",
+   "titol": "ACTA JGL 19 9.05.2023",
+   "url": "https://seu-e.cat/documents/864309/17250693/ACTA+JGL+19+9.05.2023.pdf/788e0efd-9259-4e6c-b515-236114b903c6",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/864309/17250693/ACTA+JGL+19+9.05.2023.pdf/788e0efd-9259-4e6c-b515-236114b903c6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 23129,
+   "pagines": 54,
+   "extraccio": "text-natiu",
+   "sha256": "bebd04b5df4183c6d2e251362a2328e78764e4f26bf681ad34ea2b2df33dd233",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b020e1.md"
   }
  ],
- "pendents": 2967,
+ "pendents": 2964,
  "en_curs": true
 }
