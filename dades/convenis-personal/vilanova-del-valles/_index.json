@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/vilanovadelvalles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 8,
-  "amb_text": 0,
+  "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 8,
-  "pagines": 0,
+  "errors": 7,
+  "pagines": 23,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,19 +33,20 @@
    "titol": "Ajuntament de Vilanova del Vallès, empleats públics",
    "data": "2024-07-17",
    "url": "http://bop.diba.cat/anunci/3653277",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3653277",
+   "fitxer": "documents/CV-2024-c26e1b.md",
+   "pagines": 23,
+   "paraules": 12597,
+   "sha256": "1a1489f39d70dabc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 23,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/convenis_collectius/17788504",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2009-8c25a4",
@@ -59,12 +60,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090709/BOPB_20090709_106_106.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090709/BOPB_20090709_106_106.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090709/BOPB_20090709_106_106.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090709/BOPB_20090709_106_106.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2009-baa279",
@@ -78,12 +80,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090508/09076141.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090508/09076141.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090508/09076141.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090508/09076141.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2009-d95674",
@@ -97,12 +100,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090508/09076132.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090508/09076132.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090508/09076132.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090508/09076132.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2007-f8c03b",
@@ -116,12 +120,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/11/20071115/DOGC_20071115_303_320.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/11/20071115/DOGC_20071115_303_320.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/11/20071115/DOGC_20071115_303_320.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/11/20071115/DOGC_20071115_303_320.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2007-987510",
@@ -135,12 +140,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/10/20071022/DOGC_20071022_664_681.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/10/20071022/DOGC_20071022_664_681.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/10/20071022/DOGC_20071022_664_681.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/10/20071022/DOGC_20071022_664_681.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2002-52c1f2",
@@ -154,12 +160,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/11/20021120/DOGC_20021120_023_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/11/20021120/DOGC_20021120_023_027.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/11/20021120/DOGC_20021120_023_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/11/20021120/DOGC_20021120_023_027.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2002-9b272d",
@@ -173,12 +180,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/11/20021119/DOGC_20021119_071_075.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/11/20021119/DOGC_20021119_071_075.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/11/20021119/DOGC_20021119_071_075.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/11/20021119/DOGC_20021119_071_075.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

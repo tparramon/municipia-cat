@@ -17,12 +17,12 @@
  "revisat": "2026-12-27",
  "resum": {
   "total": 7,
-  "amb_text": 5,
+  "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 2,
-  "pagines": 12,
+  "errors": 0,
+  "pagines": 14,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,38 +33,40 @@
    "titol": "Estatuts de la Residència Municipal per a la Gent Gran Vall de Ribes",
    "data": "2019-03-19",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/55/20195501870.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/55/20195501870.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/55/20195501870.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/55/20195501870.pdf",
+   "fitxer": "documents/ET-2019-113998.md",
+   "pagines": 1,
+   "paraules": 115,
+   "sha256": "4fffaa66e96196bc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/57779",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2019-6f0476",
    "titol": "Estatuts de la Residència Municipal per a la Gent Gran Vall de Ribes — Aprovació inicial de dissolució (BOPG 45)",
    "data": "2019-03-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/45/20194501490.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/45/20194501490.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/45/20194501490.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/45/20194501490.pdf",
+   "fitxer": "documents/ET-2019-6f0476.md",
+   "pagines": 1,
+   "paraules": 127,
+   "sha256": "4f2eea30c8bcfb10",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/57779",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2006-0bf2a5",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/57779"
+   "fitxa": "https://cido.diba.cat/normativa_local/57779",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2006-05b6a6",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/57779"
+   "fitxa": "https://cido.diba.cat/normativa_local/57779",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2006-ef809a",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/57779"
+   "fitxa": "https://cido.diba.cat/normativa_local/57779",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2003-cefbe9",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/57779"
+   "fitxa": "https://cido.diba.cat/normativa_local/57779",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2002-e92fc7",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/57779"
+   "fitxa": "https://cido.diba.cat/normativa_local/57779",
+   "revisat_obsolet": null
   }
  ]
 }
