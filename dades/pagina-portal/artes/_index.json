@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 1335,
+  "total": 1342,
   "pagines": 135,
   "pagines_text": 79,
-  "documents": 1200,
-  "documents_text": 738,
+  "documents": 1207,
+  "documents_text": 745,
   "sense_text": 61,
   "errors": 447,
-  "paraules": 5398045,
+  "paraules": 5456494,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 74,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-09-16",
   "seccions_propies_amb_data": 35,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 9487
+  "pagines_pdf": 9594
  },
  "documents": [
   {
@@ -25251,7 +25251,169 @@
    "avisos": "21 de 21 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--2aed95.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a8a852",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08010",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria (DOGC 9271)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=997450&type=01&language=ca_ES",
+   "data": "2024-10-18",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=997450&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/18250492",
+   "paraules": 10862,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "2ae5ab606773acbed4f9539fce8c4d625cf2a7ce0508ade99a6f9b23224a4ca2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a8a852.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--157eb3",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08010",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3684200",
+   "data": "2024-10-18",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3684200",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/18250492",
+   "paraules": 10782,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "cf688b01901e4a36ec9a309753dfb2b4c4eb4de793b9569f6820d6c819b16ed0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--157eb3.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9332ee",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08010",
+   "titol": "1 plaça d'Administratiu — Oferta pública (DOGC 8975)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=966788&type=01&language=ca_ES",
+   "data": "2023-08-08",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=966788&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/15901825",
+   "paraules": 467,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "63bfe347a29c7708fde8b143c40d377c06ac2a3efbdd173f7f66c4d5485bdb67",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9332ee.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d0da66",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08010",
+   "titol": "1 plaça de Tècnic superior de recursos humans, organització i assessorament jurídic — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3688189",
+   "data": "2024-10-23",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3688189",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/18276941",
+   "paraules": 11621,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "1123da6684dc50141c99c14be981db0a5ab7345a9d64532d3c2b0e85d682307f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d0da66.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--afe5f1",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08010",
+   "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (DOGC 9212)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=991101&type=01&language=ca_ES",
+   "data": "2024-07-25",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=991101&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/15901825",
+   "paraules": 12177,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "dcfdb80630d747dba13072a1fdd6da3ee7b8e862181f2f4c58c7958588806e7b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--afe5f1.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b71582",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08010",
+   "titol": "1 plaça d'Administratiu — Convocatòria (BOE 208)",
+   "url": "https://www.boe.es/boe/dias/2024/08/28/pdfs/BOE-A-2024-17434.pdf",
+   "data": "2024-08-28",
+   "pdf": "https://www.boe.es/boe/dias/2024/08/28/pdfs/BOE-A-2024-17434.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/15901825",
+   "paraules": 366,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ca2ccfd4bcd41464be35ed5f05fd01bd4a537076977b1851eb21abda6836cb8d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b71582.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d64d01",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08010",
+   "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "url": "http://bop.diba.cat/anuncio/3656631",
+   "data": "2024-07-25",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3656631",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/15901825",
+   "paraules": 12174,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "ded04cde771812d63b78599de970863b63c9298c857582cb5c60a4da456d5148",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d64d01.md"
   }
  ],
- "pendents": 787
+ "pendents": 333,
+ "en_curs": true
 }
