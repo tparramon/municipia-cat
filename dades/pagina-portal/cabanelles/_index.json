@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 769,
   "pagines": 135,
   "pagines_text": 42,
   "documents": 634,
-  "documents_text": 240,
+  "documents_text": 341,
   "sense_text": 96,
-  "errors": 390,
-  "paraules": 1170372,
+  "errors": 289,
+  "paraules": 1369395,
   "actualitzat": "2026-12-26",
   "seccions_amb_data": 40,
   "seccions_antigues": 0,
   "actualitzat_propi": "2026-12-22",
   "seccions_propies_amb_data": 8,
   "actualitzat_extern": "2026-12-26",
-  "pagines_pdf": 3092
+  "pagines_pdf": 3596
  },
  "documents": [
   {
@@ -5001,12 +5001,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 29)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/29/20262901040.pdf",
    "data": "2026-02-12",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/29/20262901040.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/21078933",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/29/20262901040.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/29/20262901040.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 11135,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "aa28ca0c6bf2f6dec91dd3615801c65b4f0dbf4fefeaaa55f388205d39f481f1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7cc279.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f6c5f3",
@@ -5016,12 +5020,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 49)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/49/20264901947.pdf",
    "data": "2026-03-12",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/49/20264901947.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/21078933",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/49/20264901947.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/49/20264901947.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1672,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "dae18c964b43108919635fd770c237c6dda9b17bf9a4527ee48607561f909326",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f6c5f3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--514e3b",
@@ -5031,12 +5039,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa d'aigua, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 80)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/80/20268003371.pdf",
    "data": "2026-04-28",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/80/20268003371.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/21078933",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/80/20268003371.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/80/20268003371.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 706,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1a7c43d8f34b00b256c58278ab9b624d992652999224f0c53353629cd24b731e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--514e3b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3aeb55",
@@ -5046,12 +5058,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 102)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf",
    "data": "2026-05-29",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/21078933",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1870,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "fc0db23e93e878ea1c482ced17909bb7a82c60b0530dbdbefe6e51e8be70ff18",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3aeb55.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f8f75a",
@@ -5061,12 +5077,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa d'aigua, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 146)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/146/202614606765.pdf",
    "data": "2026-07-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/146/202614606765.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/21078933",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/146/202614606765.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/146/202614606765.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 717,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e4986503e4e8979cdc2e21adb38bf95032f074fc68fa5ecae1f129e2196113de",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f8f75a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--146d78",
@@ -5076,12 +5096,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 165)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507545.pdf",
    "data": "2026-08-27",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507545.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/21078933",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507545.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507545.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2548,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "d034d5943ee5cd73da6f0dcc66eb95631add93a0f9eae051352c1a56139ecedf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--146d78.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--976af8",
@@ -5091,12 +5115,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa d'aigua, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 209)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/209/202620909257.pdf",
    "data": "2026-10-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/209/202620909257.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/21078933",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/209/202620909257.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/209/202620909257.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 711,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "0bb19db4cc0aac0434cd50a397a209fd68a474c651b2262d2a474f7436f2d1f0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--976af8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--352a4f",
@@ -5106,12 +5134,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 25)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf",
    "data": "2025-02-06",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18926266",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 7104,
+   "pagines": 29,
+   "extraccio": "text-natiu",
+   "sha256": "e081bf2cf0de396a23f6a07c19aeed1738fca975bc3de78119df41f76811ae01",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--352a4f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c1dfed",
@@ -5121,12 +5153,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 49)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/49/20254902022.pdf",
    "data": "2025-03-12",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/49/20254902022.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18926266",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/49/20254902022.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/49/20254902022.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2769,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "409cb687ce5c160cb4f351b98602229b1fef7631bf5aae23413688e06f7b0f5f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c1dfed.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--bdb151",
@@ -5136,12 +5172,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de l'aigua / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 82)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/82/20258203791.pdf",
    "data": "2025-04-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/82/20258203791.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18926266",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/82/20258203791.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/82/20258203791.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 709,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "09b8c36d52bfd3b39918b3e646fe0f7edd444e461b4d89cf7e4cdd76bc5dcfb7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--bdb151.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--54a070",
@@ -5151,12 +5191,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 102)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/102/202510204754.pdf",
    "data": "2025-05-29",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/102/202510204754.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18926266",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/102/202510204754.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/102/202510204754.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1696,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0240304857dcf03970b6f38bc74e0002b3c9150823016de293da604f1627fd6a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--54a070.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--32d8c2",
@@ -5166,12 +5210,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de l'aigua, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 144)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/144/202514406914.pdf",
    "data": "2025-07-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/144/202514406914.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18926266",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/144/202514406914.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/144/202514406914.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 717,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "15f1a69fb59fd54452a2f0a1d5aec3b362d369e8612e9ed0a492097c45c4dfe3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--32d8c2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7c274e",
@@ -5181,12 +5229,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 164)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf",
    "data": "2025-08-28",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18926266",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2517,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "2ec3282bafabd616ce6ecb9d74aa591b5098019b506ba4fb97998b31e695dc8e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7c274e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a3e5e5",
@@ -5196,12 +5248,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de l'aigua / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 208)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/208/202520809817.pdf",
    "data": "2025-10-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/208/202520809817.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18926266",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/208/202520809817.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/208/202520809817.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 716,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "602d8eeffffd36eaee01deeffe6570911b169878a14a1558052e8b6645209cf9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a3e5e5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--29fb23",
@@ -5211,12 +5267,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa d'aigua, 4t trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 20)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200560.pdf",
    "data": "2026-01-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200560.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18926266",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200560.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200560.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 688,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d5cd9a6adb8a8862ff993afb50f613042de6aa08432430002b033153d1b78e1c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--29fb23.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5ba0eb",
@@ -5226,12 +5286,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 21)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210596.pdf",
    "data": "2024-01-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210596.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16804782",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210596.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210596.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 7122,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "480ff10640fb89320c8f075d0c7756a71cb409af26838fa961615d4962a0bb48",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5ba0eb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--979dc1",
@@ -5241,12 +5305,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 52)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245202003.pdf",
    "data": "2024-03-13",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245202003.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16804782",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245202003.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/52/20245202003.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1660,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ba7072d1092c5000911baeb83ff27b610a59cf1d438d0307f0aab92d8d96c55c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--979dc1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--be0c49",
@@ -5256,12 +5324,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de l'aigua, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 83)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/83/20248303641.pdf",
    "data": "2024-04-29",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/83/20248303641.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16804782",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/83/20248303641.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/83/20248303641.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 714,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ffecb48db6f85bdd547e3c985ca0f1c3362737e864ff0f4a1b18d84f6f1b5553",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--be0c49.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b134ee",
@@ -5271,12 +5343,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 106)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/106/202410604666.pdf",
    "data": "2024-05-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/106/202410604666.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16804782",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/106/202410604666.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/106/202410604666.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1900,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "4ea57f058a83a685f819a481b468c99d0204d22736ed632faaaa72e80bb1fd3c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b134ee.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--aaa7f1",
@@ -5286,12 +5362,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de l'aigua, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 147)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/147/202414706678.pdf",
    "data": "2024-07-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/147/202414706678.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16804782",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/147/202414706678.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/147/202414706678.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 734,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "325c17258e2820038a82c18519eecdf47f064f7e706ffb50ae8fbaa3da7b228e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--aaa7f1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--393417",
@@ -5301,12 +5381,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 166)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/166/202416607562.pdf",
    "data": "2024-08-28",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/166/202416607562.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16804782",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/166/202416607562.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/166/202416607562.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2502,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "969f205a92b7953d0ec249363b46231e7485c10c9d3caf7afe36d322ce98fd5b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--393417.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b9128f",
@@ -5316,12 +5400,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de l'aigua, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 210)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/210/202421009396.pdf",
    "data": "2024-10-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/210/202421009396.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16804782",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/210/202421009396.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/210/202421009396.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 715,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ab4c82e5f6c68f6f45b2a2d1c105426b6401995964bd2411386216cf0d8d7f6a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b9128f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1fc507",
@@ -5331,12 +5419,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró d'aigües, 4rt trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 21)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/21/2025210704.pdf",
    "data": "2025-01-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/21/2025210704.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16804782",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/21/2025210704.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/21/2025210704.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 707,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "07e458ea15ac1a2edba4ba7126011451f88b40493e0f65b00911c01639625a79",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1fc507.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--74b328",
@@ -5346,12 +5438,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 21)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210644.pdf",
    "data": "2023-01-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210644.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/15072448",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210644.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210644.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 6911,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "8f318f93d5371eacc211de00cd2aca9906ca7b163adcce7165912e067d87949e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--74b328.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--31e954",
@@ -5361,12 +5457,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 50)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/50/20235001874.pdf",
    "data": "2023-03-13",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/50/20235001874.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/15072448",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/50/20235001874.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/50/20235001874.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1638,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "2dca6b79955b53a148f0a1aedf8c0de2b4dcab1627e443ae7581b0974034cb68",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--31e954.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cf353f",
@@ -5376,12 +5476,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró d'aigües, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 84)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/84/20238403482.pdf",
    "data": "2023-05-02",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/84/20238403482.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/15072448",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/84/20238403482.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/84/20238403482.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 714,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ca638986b79107a2c3a3adf95dc3422501f48301883ff3dcbff5eab5684d9cdd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cf353f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3d811f",
@@ -5391,12 +5495,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 102)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/102/202310204429.pdf",
    "data": "2023-05-26",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/102/202310204429.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/15072448",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/102/202310204429.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/102/202310204429.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1883,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "68d1de1f342bfe2630386356d585c69b8ed3363b3157e5ec9b68bd8a941f3e9c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3d811f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--054500",
@@ -5406,12 +5514,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de l'aigua, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 147)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/147/202314706460.pdf",
    "data": "2023-07-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/147/202314706460.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/15072448",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/147/202314706460.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/147/202314706460.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 669,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "21c619a2cb9b35c690773df6d082a998c3b34638e5161f5bbd2de7502d01ca93",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--054500.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0c0ae6",
@@ -5421,12 +5533,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 160)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/160/202316007229.pdf",
    "data": "2023-08-18",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/160/202316007229.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/15072448",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/160/202316007229.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/160/202316007229.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2547,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "b59280d34f2fa2bca9e4741979ced1bd8869f65bde076b348f9b9590c2c7e2c0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0c0ae6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--027397",
@@ -5436,12 +5552,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de l'aigua, 4t trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 21)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210597.pdf",
    "data": "2024-01-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210597.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/15072448",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210597.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/21/2024210597.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 711,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "34e475ba80d0aca5f128b43e478d13a12ff86a8e1f1ee5e2f9e2b235b4b34150",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--027397.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e57452",
@@ -5451,12 +5571,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 23)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230686.pdf",
    "data": "2022-02-03",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230686.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/12856765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230686.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230686.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 7004,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "5d655ca64ce32f32274ea468baa225fdc3a2b0edfe6637d4c9bf9f0373c91ba4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e57452.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7e6c08",
@@ -5466,12 +5590,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 48)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/48/20224801808.pdf",
    "data": "2022-03-10",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/48/20224801808.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/12856765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/48/20224801808.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/48/20224801808.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1634,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "e395448dfd1148c2729687169a74a83c976ec5dd971245de9b392f18c4687deb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7e6c08.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b3290f",
@@ -5481,12 +5609,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de l'aigua, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 82)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/82/20228203494.pdf",
    "data": "2022-04-29",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/82/20228203494.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/12856765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/82/20228203494.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/82/20228203494.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 702,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6d0969c0877e1956feee3639bfc99286d445249bbefd8a048f7a6b9078910073",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b3290f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2119b3",
@@ -5496,12 +5628,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de BICE / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 101)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104561.pdf",
    "data": "2022-05-26",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104561.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/12856765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104561.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104561.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1796,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "143c428e57dbd716c0802e299c255628f10d5485895b483c2ff6af43fda28c8e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2119b3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0893e4",
@@ -5511,12 +5647,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de l'IBIU / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 101)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104560.pdf",
    "data": "2022-05-26",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104560.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/12856765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104560.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104560.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 610,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8ed5c8d17d0bd82270adc0aef725fb8c80bc969352b84dbabf832a8b1a84ee24",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0893e4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6757cd",
@@ -5526,12 +5666,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de subministrament d'aigua, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 146)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/146/202214606940.pdf",
    "data": "2022-08-02",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/146/202214606940.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/12856765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/146/202214606940.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/146/202214606940.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 701,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ded046ad0fe7e29d6e9238b5f0c457107f6925dfb2cde09115768195c8bcacc3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6757cd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c1ee74",
@@ -5541,12 +5685,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 162)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf",
    "data": "2022-08-25",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/12856765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2463,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "bd4df3b02ae02268fdbd8add86e102f60a326d1eb0fd1e3544e034daf702bedb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c1ee74.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--eb2dbf",
@@ -5556,12 +5704,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de subministrament d'aigua, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 208)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/208/202220809486.pdf",
    "data": "2022-10-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/208/202220809486.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/12856765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/208/202220809486.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/208/202220809486.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 702,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "752a8ede2a461de804b6aeb375df08d545953be37306293201bb6547d22069cb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--eb2dbf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d0bd73",
@@ -5571,12 +5723,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró d'aigües, 4t trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 21)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210663.pdf",
    "data": "2023-01-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210663.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/12856765",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210663.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210663.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 699,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e9e47616d878c833faf751b30abd87d710de4f229f4c89a6b9ce45909846e806",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d0bd73.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--198bbc",
@@ -5586,12 +5742,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 25)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf",
    "data": "2021-02-08",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/11264484",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 6632,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "195205e8f3e0d1062ca341410138fd0b6fa7ebad149d1c03adf53101128d8d46",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--198bbc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c5b06e",
@@ -5601,12 +5761,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 49)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/49/20214901963.pdf",
    "data": "2021-03-12",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/49/20214901963.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/11264484",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/49/20214901963.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/49/20214901963.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1243,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0a830d4b2a377ff2d4b780ee228e831a0f407dde07bffa256e689ffed997db43",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c5b06e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d7e1ea",
@@ -5616,12 +5780,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de l'AIG031, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 81)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/81/20218103470.pdf",
    "data": "2021-04-29",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/81/20218103470.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/11264484",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/81/20218103470.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/81/20218103470.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 701,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "56d773fed2110d6ce3a0c74055bf638f51a84448fd10b4440feb8459ed4ef664",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d7e1ea.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--312707",
@@ -5631,12 +5799,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 102)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf",
    "data": "2021-05-28",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/11264484",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1764,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0b783295c2f8a205ba6190030e0b8db83c2f46bc7620b8296a0b52c01b0238c6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--312707.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--75b505",
@@ -5646,12 +5818,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró d'aigua, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 147)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/147/202114706789.pdf",
    "data": "2021-08-03",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/147/202114706789.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/11264484",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/147/202114706789.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/147/202114706789.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 683,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "75e7f0b9e98b4f6ec2a0750d97dff699e6e43a173573ace5dae9d63b630e4d6d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--75b505.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1e3195",
@@ -5661,12 +5837,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 164)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf",
    "data": "2021-08-26",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/11264484",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2384,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "13e5fb7c3790ad4ee3a040d21fd44a1f91a8d2138644fba4d6cd9851eaa0be66",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1e3195.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--325e32",
@@ -5676,12 +5856,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de l'aigua, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 211)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/211/202121109138.pdf",
    "data": "2021-11-04",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/211/202121109138.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/11264484",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/211/202121109138.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/211/202121109138.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 701,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "0235f32cd50d407dbf253a6d17fffad56c141d9dc66d8bf9bd8ad44354639757",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--325e32.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7bf461",
@@ -5691,12 +5875,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de l'aigua, 4t trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 23)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230681.pdf",
    "data": "2022-02-03",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230681.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/11264484",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230681.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230681.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 690,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "9a4410399ce1438a9cba32f425753a0ac63616442eb5fc35aeb6f0195e7b9bc2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7bf461.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--80dfec",
@@ -5706,12 +5894,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 21)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf",
    "data": "2020-01-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9721642",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 6311,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "2f36b4f83a3b8630f7bb60e28c911baf0c34141bc4544a174137a2dea70162cf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--80dfec.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a5922f",
@@ -5721,12 +5913,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 52)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/52/20205201934.pdf",
    "data": "2020-03-13",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/52/20205201934.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9721642",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/52/20205201934.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/52/20205201934.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1249,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6c6ca3a0d1017f6d35df0bccd9c386edd6858165e8b2f9ef7f900780e219fd3e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a5922f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8f38fe",
@@ -5736,16 +5932,20 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 78)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf",
    "data": "2020-04-22",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "seccions": [
     "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
     "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9721642",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 5886,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "ceecd21702401097af837d34f92d9b3c6f7f1b6e7b1dd4036ebe2f74e7224134",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8f38fe.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9e3ac1",
@@ -5755,12 +5955,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró de l'AIG031, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 85)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/85/20208502621.pdf",
    "data": "2020-05-04",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/85/20208502621.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9721642",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/85/20208502621.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/85/20208502621.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 671,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "de0d8a647d6a5ec9f0dd7e65d99b9dbb60aab68f3f3a7cf57044b6c700503047",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9e3ac1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ea19f1",
@@ -5770,12 +5974,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 116)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf",
    "data": "2020-06-17",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9721642",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 3145,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "81bb63e8491a38fd32d070d7ce438ea205036d2fdaa0b5e2762f83d80c15903b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ea19f1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--426caf",
@@ -5785,12 +5993,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró pel subministrament d'aigua, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 146)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/146/202014605323.pdf",
    "data": "2020-07-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/146/202014605323.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9721642",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/146/202014605323.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/146/202014605323.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 679,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a805dad9ec3d1ce547da8f2d47594604577b61e89375808ad5a5c8e042fe1425",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--426caf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--706c84",
@@ -5800,12 +6012,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 168)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf",
    "data": "2020-08-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9721642",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2714,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f82ee1f9f1d3dd59e3f6fe455b7c81fe1f977b33625d42b1c97d5d5e1ea6623d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--706c84.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d453f8",
@@ -5815,12 +6031,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró de l'aigua, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 211)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/211/202021107850.pdf",
    "data": "2020-11-03",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/211/202021107850.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9721642",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/211/202021107850.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/211/202021107850.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 586,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "96ac199fca770c5694ca541278e84efe5d7b735cdd248459583723848f9a03a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d453f8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ad8f54",
@@ -5830,12 +6050,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró de l'AIG031, 4t trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 21)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/21/2021210612.pdf",
    "data": "2021-02-02",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/21/2021210612.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9721642",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/21/2021210612.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/21/2021210612.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 660,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "be034fbe2bce8e087937f03272579d299b4fd24a0a4aeead4e1df2e758e949f2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ad8f54.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cc4836",
@@ -5845,12 +6069,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 18)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/18/2019180471.pdf",
    "data": "2019-01-25",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/18/2019180471.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/8458826",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/18/2019180471.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/18/2019180471.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 6361,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "11fe681040db463f9729fc8cd48989f4271eb6165e43d2b4e1b148f994f670df",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cc4836.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--85a459",
@@ -5860,12 +6088,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 53)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/53/20195301914.pdf",
    "data": "2019-03-15",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/53/20195301914.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/8458826",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/53/20195301914.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/53/20195301914.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1290,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "e5c9f844a36a668dd77c464f81ee222b7be231cb9ca34dedf9b92cabe4d51e19",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--85a459.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f68ef8",
@@ -5875,12 +6107,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de l'AIG031, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 82)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/82/20198203218.pdf",
    "data": "2019-04-29",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/82/20198203218.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/8458826",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/82/20198203218.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/82/20198203218.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 659,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8a256d9dc4292695f0d50e105d55f807181535664c2695493ab33efa3ca0d7c2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f68ef8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--405190",
@@ -5890,12 +6126,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 105)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf",
    "data": "2019-05-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/8458826",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1843,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d780a627b5ef72def0dc45a9374be1924abc977bb63ab083092b79d265b6456f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--405190.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2079b6",
@@ -5905,12 +6145,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de l'AIG031, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 148)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/148/201914806159.pdf",
    "data": "2019-08-02",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/148/201914806159.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/8458826",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/148/201914806159.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/148/201914806159.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 611,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f05eaa186dd55e55f90a1546bd134fbc1649680f094e31b9dbb986c3e5747c5b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2079b6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--34a551",
@@ -5920,12 +6164,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 167)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf",
    "data": "2019-08-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/8458826",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2604,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d39ed8bf75d99a5939be5f66cda9ea6b91bfad44cd042cf4ffc3c5beaff73cb7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--34a551.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4af648",
@@ -5935,12 +6183,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de l'AIG031, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 209)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/209/201920908484.pdf",
    "data": "2019-10-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/209/201920908484.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/8458826",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/209/201920908484.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/209/201920908484.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 669,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "32e6bc084422f6dd485e7390245783cccd963484e84e3291c52d7c995019112e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4af648.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7c35a3",
@@ -5950,12 +6202,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de l'AIG031, 4t trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 19)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/19/2020190532.pdf",
    "data": "2020-01-29",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/19/2020190532.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/8458826",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/19/2020190532.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/19/2020190532.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 692,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "55fb16757e27a4f31647a814400bd3503af0414ebe92605c584185c26889fb87",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7c35a3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2d1cc3",
@@ -5965,12 +6221,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 18)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf",
    "data": "2018-01-25",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7541042",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 6305,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "be0e5a4fa8435e2448249eba39a978c11d2f00c0547d18361b2d7144f44bec59",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2d1cc3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--770965",
@@ -5980,12 +6240,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Modificació — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 31)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf",
    "data": "2018-02-13",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7541042",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 5819,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "b1bbd68c700d775a4a0d7e408d9a4cc7dad2b8e9e81e4b4d557fbef15e2bca58",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--770965.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3cba06",
@@ -5995,12 +6259,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 51)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/51/20185102211.pdf",
    "data": "2018-03-13",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/51/20185102211.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7541042",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/51/20185102211.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/51/20185102211.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1238,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6bf779f6a79dee9208526d06f37316fc1b35d4a14d8044651705c312c825b4ce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3cba06.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4058a0",
@@ -6010,12 +6278,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Padró de l'AIG031, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 87)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/87/20188703938.pdf",
    "data": "2018-05-07",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/87/20188703938.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7541042",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/87/20188703938.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/87/20188703938.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 631,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3777ec13865f3cd2db20f1b824485f7ace30908519bc67c3198b257e5e9a9bf9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4058a0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6cc5c7",
@@ -6025,12 +6297,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 105)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/105/201810504762.pdf",
    "data": "2018-05-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/105/201810504762.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7541042",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/105/201810504762.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/105/201810504762.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1968,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0d37eca6922d83027391b4a4eaac80ce077998a264e9075ae85cec754088d68a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6cc5c7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--42037e",
@@ -6040,12 +6316,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Padró de AIG031, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 147)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/147/201814706773.pdf",
    "data": "2018-07-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/147/201814706773.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7541042",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/147/201814706773.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/147/201814706773.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 660,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e31c8797095ae697875378dc0d30526f4d3c4da5420596730c67c5a7fc403223",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--42037e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ea58bb",
@@ -6055,12 +6335,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 169)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/169/201816907685.pdf",
    "data": "2018-08-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/169/201816907685.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7541042",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/169/201816907685.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/169/201816907685.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2390,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "5012764e5072a160ba4aa90ba8514a238c1ed16929bceb5ca898b2b2ba574f47",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ea58bb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d64f8d",
@@ -6070,12 +6354,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Padró de AIG031, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 209)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/209/201820909239.pdf",
    "data": "2018-10-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/209/201820909239.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7541042",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/209/201820909239.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/209/201820909239.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 660,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "fdc3db1a7ed386b422f221225417915bf057a6b9e5b3b48ee5a1d008701e8a50",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d64f8d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--898838",
@@ -6085,12 +6373,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Padró de l'AIG031, 4t trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 22)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/22/2019220660.pdf",
    "data": "2019-01-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/22/2019220660.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7541042",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/22/2019220660.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/22/2019220660.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 659,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7e43b299b21af62a44677fdf8f00b4940ad292daca229255b49d82a1e2f040a2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--898838.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--798e0b",
@@ -6100,12 +6392,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 20)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/20/2017200674.pdf",
    "data": "2017-01-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/20/2017200674.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6812036",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/20/2017200674.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/20/2017200674.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 5831,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "f56773edec9ac8b7fde25a42207319a34ef08df80c96f46d49750ceb167ff47e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--798e0b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c6c590",
@@ -6115,12 +6411,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 52)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/52/20175202047.pdf",
    "data": "2017-03-15",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/52/20175202047.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6812036",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/52/20175202047.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/52/20175202047.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1421,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b0e91fcdc677903396b2aa05de5b86bc3ca5f7b62491971973145457ff628d59",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c6c590.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--013a16",
@@ -6130,12 +6430,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — Padró de AIG031, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 86)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/86/20178603660.pdf",
    "data": "2017-05-05",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/86/20178603660.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6812036",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/86/20178603660.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/86/20178603660.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 630,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "dfaeda1a6d340d77ec57eb7241770d880baeac5d63094cd22cce5f59cedfae17",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--013a16.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ebc608",
@@ -6145,12 +6449,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — Padrons de BICE i IBIU / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 103)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/103/201710304488.pdf",
    "data": "2017-05-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/103/201710304488.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6812036",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/103/201710304488.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/103/201710304488.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2030,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "667749d89e8b8d9294b2ca54287450760603dbf9fe32f546e025184bbd7a8a72",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ebc608.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6780a9",
@@ -6160,12 +6468,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — Padró de l'AIG031, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 143)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/143/201714306445.pdf",
    "data": "2017-07-27",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/143/201714306445.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6812036",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/143/201714306445.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/143/201714306445.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 678,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "592e70ee7174b7e2d937bb4d7dc222b6c857a83df93d93a3529ada87f95ffbce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6780a9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--69a0b2",
@@ -6175,12 +6487,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 167)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/167/201716707412.pdf",
    "data": "2017-08-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/167/201716707412.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6812036",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/167/201716707412.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/167/201716707412.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2277,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ac52c497fe70920b64d69987c68a38032acb61cf568b74410624bbc8ce88bbfc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--69a0b2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--571ff5",
@@ -6190,12 +6506,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — Padró de AIG041, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 208)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/208/201720809061.pdf",
    "data": "2017-10-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/208/201720809061.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6812036",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/208/201720809061.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/208/201720809061.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 684,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "123d007af6d0eec7bda4af20ada39b317a433ee8e73efceccf352da292b9554c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--571ff5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2e3eb1",
@@ -6205,12 +6525,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — Padró de AIG031, 4r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 23)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/23/2018230772.pdf",
    "data": "2018-02-01",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/23/2018230772.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6812036",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/23/2018230772.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/23/2018230772.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 645,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "41d65590f75fefef6324a5c89a82fe10ba740c8ba8fc7b8c68819771096a31e4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2e3eb1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--72320b",
@@ -6220,12 +6544,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 22)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf",
    "data": "2016-02-03",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6291476",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 5435,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "3cca3c8cbca128f5de85dce2fe5fa10e0dd6204bb3a919e2814756852c4269e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--72320b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b777c8",
@@ -6235,12 +6563,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Padró de l'AIG / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 24)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/24/2016240870.pdf",
    "data": "2016-02-05",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/24/2016240870.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6291476",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/24/2016240870.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/24/2016240870.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 659,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c6f9e76d746d2705101e31f3ce5eb0bce13488c54a8e69740bec8f2671fcc1fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b777c8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6082fc",
@@ -6250,12 +6582,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 50)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/50/20165001993.pdf",
    "data": "2016-03-14",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/50/20165001993.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6291476",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/50/20165001993.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/50/20165001993.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1245,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ac7877c7925e789b614643867e9e2dbb46afb6f1db50b946883b30a74de654da",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6082fc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--360049",
@@ -6265,12 +6601,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Padró de l'AIG031, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 83)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/83/20168303548.pdf",
    "data": "2016-05-02",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/83/20168303548.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6291476",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/83/20168303548.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/83/20168303548.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 671,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "664fa044f95878db0232e0ba30b5d67168ea65262a3099d87d19b600911175f7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--360049.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fe52c7",
@@ -6280,12 +6620,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 103)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/103/201610304507.pdf",
    "data": "2016-05-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/103/201610304507.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6291476",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/103/201610304507.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/103/201610304507.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1785,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6122ea4d2841e179ca9e33c6e5972f293ffa813332e46784c98e3d3f49a79641",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fe52c7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--19b0f9",
@@ -6295,12 +6639,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Padró de l'AIG031, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 146)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/146/201614606585.pdf",
    "data": "2016-08-02",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/146/201614606585.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6291476",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/146/201614606585.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/146/201614606585.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 681,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "531d31c408080749f3d77696610f04d9dae40283456bc57522e6a40f29432e47",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--19b0f9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f830c8",
@@ -6310,12 +6658,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 166)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/166/201616607424.pdf",
    "data": "2016-08-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/166/201616607424.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6291476",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/166/201616607424.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/166/201616607424.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2357,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "528fdd9afa4c3210a7e14d1bf7d24e984062cfa7808c1be4873cc21d007354f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f830c8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--901388",
@@ -6325,12 +6677,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Padró de l'AIG031, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 208)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/208/201620809040.pdf",
    "data": "2016-10-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/208/201620809040.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6291476",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/208/201620809040.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/208/201620809040.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 666,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "0a8aaa98f8892894bf4bf712eae637981995804c32aac621431823d2a9e4fa7f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--901388.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7b7b6c",
@@ -6340,12 +6696,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Padró de l'AIG031, 4t trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 22)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/22/2017220741.pdf",
    "data": "2017-02-01",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/22/2017220741.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6291476",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/22/2017220741.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/22/2017220741.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 676,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d7f8a27350e3fb4a660aeb51d2672d8c2e53d35feeb3fcb74d3694d4356b7adb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7b7b6c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a0c9d7",
@@ -6392,12 +6752,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — Padrons del 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 85)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/85/20158504921.pdf",
    "data": "2015-05-05",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/85/20158504921.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/1709402",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/85/20158504921.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/85/20158504921.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 671,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "51e07b5151ff4a2df13b0239d8d00175185282c1e7cb5fd0f58698ba47ac2094",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--87354c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--00dfae",
@@ -6407,12 +6771,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — Padró del BICE i de l'IBIU / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 103)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/103/201510306062.pdf",
    "data": "2015-05-29",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/103/201510306062.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/1709402",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/103/201510306062.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/103/201510306062.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1916,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b4691c03946bb1baf57e6d6949b3fae842a7eed2556febbf849ac3f46dbf49b7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--00dfae.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c3ba42",
@@ -6422,12 +6790,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — Padrons del 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 148)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/148/201514808023.pdf",
    "data": "2015-08-03",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/148/201514808023.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/1709402",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/148/201514808023.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/148/201514808023.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 662,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a52a58735122209987effdaa50b185a9b78c3804486e2e1ca6684422c54fb027",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c3ba42.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9dfc18",
@@ -6437,12 +6809,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 169)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/169/201516908686.pdf",
    "data": "2015-09-01",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/169/201516908686.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/1709402",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/169/201516908686.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/169/201516908686.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2255,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "71bd5348a6b24c4a8aa756b6dab6f3fac8f0ac934ee1ae7ee334af25ad4fd834",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9dfc18.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--da07db",
@@ -6452,12 +6828,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — Padró d'AIG031, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 209)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/209/2015209010089.pdf",
    "data": "2015-10-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/209/2015209010089.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/1709402",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/209/2015209010089.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/209/2015209010089.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 651,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ed9d33886a96d6788c8a69735d2edeea8860310ab3e23c8eb144898b6e1ef0ba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--da07db.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5eb8fd",
@@ -6467,12 +6847,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2014 — Exposició al públic — 1 padró fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (BOPG 148)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/148/201414808556.pdf",
    "data": "2014-08-05",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/148/201414808556.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/1589131",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/148/201414808556.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/148/201414808556.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 654,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "da79d63cce2a76242c374cb25dc8aef59b48e2e9ab0be5e9b2a005155da410d6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5eb8fd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fdb257",
@@ -6482,12 +6866,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2014 — Exposició al públic — 1 padró fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (BOPG 209)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/209/2014209011732.pdf",
    "data": "2014-11-03",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/209/2014209011732.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/1589131",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/209/2014209011732.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/209/2014209011732.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 608,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3c3b98fba389d2f4dfac1581b5a5530f1fa1853486c374bc14a7c6518e9839fd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fdb257.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--10b217",
@@ -6497,12 +6885,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2014 — Exposició al públic — 1 padró fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (BOPG 23)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/23/20152301116.pdf",
    "data": "2015-02-04",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/23/20152301116.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/1589131",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/23/20152301116.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/23/20152301116.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 600,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "785f4430c629e1a8c1dd55d72778f7dd77ec374364ca8fbd2dc7b29383ae58e3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--10b217.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--36b33e",
@@ -6517,7 +6909,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249223",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070216/BOPG_20070216_010_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070216/BOPG_20070216_010_011.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070216/BOPG_20070216_010_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070216/BOPG_20070216_010_011.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7b207e",
@@ -6532,7 +6924,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249223",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070221/BOPG_20070221_018_018.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070221/BOPG_20070221_018_018.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070221/BOPG_20070221_018_018.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070221/BOPG_20070221_018_018.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d3bdb0",
@@ -6547,7 +6939,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249223",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070222/BOPG_20070222_035_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070222/BOPG_20070222_035_035.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070222/BOPG_20070222_035_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070222/BOPG_20070222_035_035.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3f88e0",
@@ -6562,7 +6954,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249223",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070405/BOPG_20070405_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070405/BOPG_20070405_006_006.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070405/BOPG_20070405_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070405/BOPG_20070405_006_006.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ca1bc3",
@@ -6577,7 +6969,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249223",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070516/BOPG_20070516_011_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070516/BOPG_20070516_011_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070516/BOPG_20070516_011_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/05/20070516/BOPG_20070516_011_012.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9e1f91",
@@ -6592,7 +6984,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249223",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/08/20070808/BOPG_20070808_007_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/08/20070808/BOPG_20070808_007_008.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/08/20070808/BOPG_20070808_007_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/08/20070808/BOPG_20070808_007_008.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2e56c5",
@@ -6607,7 +6999,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249223",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/08/20070829/BOPG_20070829_028_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/08/20070829/BOPG_20070829_028_028.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/08/20070829/BOPG_20070829_028_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/08/20070829/BOPG_20070829_028_028.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--475b6d",
@@ -6622,7 +7014,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249223",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/10/20071019/BOPG_20071019_011_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/10/20071019/BOPG_20071019_011_011.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/10/20071019/BOPG_20071019_011_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/10/20071019/BOPG_20071019_011_011.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fc5085",
@@ -6637,7 +7029,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249223",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/02/20080229/BOPG_20080229_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/02/20080229/BOPG_20080229_008_008.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/02/20080229/BOPG_20080229_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/02/20080229/BOPG_20080229_008_008.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ad696e",
@@ -6652,7 +7044,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/202462",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060316/BOPG_20060316_007_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060316/BOPG_20060316_007_008.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060316/BOPG_20060316_007_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060316/BOPG_20060316_007_008.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e52e70",
@@ -6667,7 +7059,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/202462",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060328/BOPG_20060328_047_047.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060328/BOPG_20060328_047_047.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060328/BOPG_20060328_047_047.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060328/BOPG_20060328_047_047.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--737ab4",
@@ -6682,7 +7074,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/202462",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060519/BOPG_20060519_028_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060519/BOPG_20060519_028_029.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060519/BOPG_20060519_028_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060519/BOPG_20060519_028_029.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--defb2e",
@@ -6697,7 +7089,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/202462",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060524/BOPG_20060524_050_050.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060524/BOPG_20060524_050_050.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060524/BOPG_20060524_050_050.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/05/20060524/BOPG_20060524_050_050.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b4bf02",
@@ -6712,7 +7104,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/202462",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/06/20060622/BOPG_20060622_004_004.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/06/20060622/BOPG_20060622_004_004.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/06/20060622/BOPG_20060622_004_004.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/06/20060622/BOPG_20060622_004_004.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0d9a3b",
@@ -6727,7 +7119,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/202462",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/08/20060807/BOPG_20060807_020_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/08/20060807/BOPG_20060807_020_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/08/20060807/BOPG_20060807_020_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/08/20060807/BOPG_20060807_020_021.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4c03d3",
@@ -6742,7 +7134,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/202462",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/09/20060922/BOPG_20060922_014_014.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/09/20060922/BOPG_20060922_014_014.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/09/20060922/BOPG_20060922_014_014.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/09/20060922/BOPG_20060922_014_014.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cb634d",
@@ -6757,7 +7149,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/202462",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/01/20070111/BOPG_20070111_005_005.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/01/20070111/BOPG_20070111_005_005.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/01/20070111/BOPG_20070111_005_005.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/01/20070111/BOPG_20070111_005_005.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--70b302",
@@ -6772,7 +7164,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/202462",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070417/BOPG_20070417_021_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070417/BOPG_20070417_021_022.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070417/BOPG_20070417_021_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/04/20070417/BOPG_20070417_021_022.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7a0e10",
@@ -6787,7 +7179,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/153958",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_035_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_035_035.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_035_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_035_035.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a5de15",
@@ -6802,7 +7194,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/153958",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_010_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_010_013.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_010_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050330/BOPG_20050330_010_013.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9cf161",
@@ -6817,7 +7209,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/153958",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050518/BOPG_20050518_008_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050518/BOPG_20050518_008_009.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050518/BOPG_20050518_008_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050518/BOPG_20050518_008_009.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f825cf",
@@ -6832,7 +7224,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/153958",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050526/BOPG_20050526_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050526/BOPG_20050526_013_013.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050526/BOPG_20050526_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/05/20050526/BOPG_20050526_013_013.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1bb45c",
@@ -6847,7 +7239,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/153958",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/06/20050622/BOPG_20050622_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/06/20050622/BOPG_20050622_008_008.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/06/20050622/BOPG_20050622_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/06/20050622/BOPG_20050622_008_008.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7f97d8",
@@ -6862,7 +7254,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/153958",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/07/20050715/BOPG_20050715_033_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/07/20050715/BOPG_20050715_033_033.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/07/20050715/BOPG_20050715_033_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/07/20050715/BOPG_20050715_033_033.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f90070",
@@ -6877,7 +7269,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/153958",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/10/20051004/BOPG_20051004_009_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/10/20051004/BOPG_20051004_009_009.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/10/20051004/BOPG_20051004_009_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/10/20051004/BOPG_20051004_009_009.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d7d065",
@@ -6892,7 +7284,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/153958",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/01/20060123/BOPG_20060123_033_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/01/20060123/BOPG_20060123_033_033.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/01/20060123/BOPG_20060123_033_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/01/20060123/BOPG_20060123_033_033.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--17c0ea",
@@ -6907,7 +7299,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/153958",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060329/BOPG_20060329_033_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060329/BOPG_20060329_033_033.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060329/BOPG_20060329_033_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060329/BOPG_20060329_033_033.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a74044",
@@ -6922,7 +7314,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109194",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/04/20040406/BOPG_20040406_011_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/04/20040406/BOPG_20040406_011_013.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/04/20040406/BOPG_20040406_011_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/04/20040406/BOPG_20040406_011_013.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7659a0",
@@ -6937,7 +7329,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109194",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_065_066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_065_066.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_065_066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_065_066.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0d7b89",
@@ -6952,7 +7344,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109194",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_066_066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_066_066.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_066_066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040524/BOPG_20040524_066_066.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a69cca",
@@ -6967,7 +7359,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109194",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/07/20040727/BOPG_20040727_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/07/20040727/BOPG_20040727_006_006.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/07/20040727/BOPG_20040727_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/07/20040727/BOPG_20040727_006_006.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--20a32b",
@@ -6982,7 +7374,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109194",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040819/BOPG_20040819_047_047.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040819/BOPG_20040819_047_047.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040819/BOPG_20040819_047_047.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040819/BOPG_20040819_047_047.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--317002",
@@ -6997,7 +7389,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109194",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_019_019.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_019_019.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1f2abc",
@@ -7012,7 +7404,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109194",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_020_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041006/BOPG_20041006_020_020.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2d1c04",
@@ -7027,7 +7419,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109194",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041026/BOPG_20041026_026_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041026/BOPG_20041026_026_026.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041026/BOPG_20041026_026_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/10/20041026/BOPG_20041026_026_026.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--02d40b",
@@ -7042,7 +7434,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109194",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050304/BOPG_20050304_010_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050304/BOPG_20050304_010_010.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050304/BOPG_20050304_010_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050304/BOPG_20050304_010_010.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6ea020",
@@ -7057,7 +7449,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/69382",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030424/BOPG_20030424_056_058.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030424/BOPG_20030424_056_058.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030424/BOPG_20030424_056_058.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/04/20030424/BOPG_20030424_056_058.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68571f",
@@ -7067,12 +7459,16 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans i per la realització d'activitats jurídic-administratives de competència local i expedició de documents administratius (BOPG 214)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409776.pdf",
    "data": "2024-11-07",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409776.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18371754",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409776.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409776.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 2280,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "e2c4f0cccd69c806942f78f112959272146c6e682513423f47b68142a962df39",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68571f.md",
    "classificacio": {
     "codis": [
      "TX-RESIDUS",
@@ -7100,12 +7496,16 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per la recollida, tractament i eliminació d'escombraries i altres residus urbans i per la realització d'activitats jurídic-administratives de competència local i expedició de documents administratius (BOPG 248)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011498.pdf",
    "data": "2024-12-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011498.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18371754",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011498.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011498.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 4609,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "0ae63f7b3dc5a3e28457aa0b3fc87eaee7d50f5a6efa6eba528b9f5c367fa362",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4bc88.md",
    "classificacio": {
     "codis": [
      "TX-RESIDUS",
@@ -7114,7 +7514,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -7133,12 +7533,16 @@
    "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 3 ordenances fiscals sobre taxes i 1 sobre preus públics (BOPG 211)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/211/202321109100.pdf",
    "data": "2023-11-03",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/211/202321109100.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16311228",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/211/202321109100.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/211/202321109100.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 275,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "df15234ed24d2c6762ff458ca17dcf8e37b591486653b026611e76961f365fcb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e40e64.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -13775,5 +14179,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--ec0381.md"
   }
  ],
- "pendents": 390
+ "pendents": 251,
+ "en_curs": true
 }

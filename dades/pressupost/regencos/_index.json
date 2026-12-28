@@ -14,15 +14,15 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/regencos/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 134,
-  "amb_text": 12,
+  "amb_text": 52,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 122,
-  "pagines": 32,
+  "errors": 82,
+  "pagines": 79,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,114 +33,120 @@
    "titol": "Pressupost i plantilla per a l'any 2026",
    "data": "2026-11-10",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/216/202621609512.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/216/202621609512.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/216/202621609512.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/216/202621609512.pdf",
+   "fitxer": "documents/PR-2026-c4eb3e.md",
+   "pagines": 1,
+   "paraules": 310,
+   "sha256": "2e4d01db2af29df6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21060014",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-44f86b",
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 3/26 (BOPG 192)",
    "data": "2026-10-06",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/192/202619208458.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/192/202619208458.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/192/202619208458.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/192/202619208458.pdf",
+   "fitxer": "documents/PR-2026-44f86b.md",
+   "pagines": 1,
+   "paraules": 161,
+   "sha256": "ebce61d5e1b11d65",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21060014",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-ba4ee0",
    "titol": "Pressupost i plantilla per a l'any 2025",
    "data": "2026-08-03",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/147/202614706673.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/147/202614706673.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/147/202614706673.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/147/202614706673.pdf",
+   "fitxer": "documents/PR-2026-ba4ee0.md",
+   "pagines": 1,
+   "paraules": 178,
+   "sha256": "6a76c0af2670d7a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18900883",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-afc37a",
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 2/26 (BOPG 137)",
    "data": "2026-07-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/137/202613706249.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/137/202613706249.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/137/202613706249.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/137/202613706249.pdf",
+   "fitxer": "documents/PR-2026-afc37a.md",
+   "pagines": 1,
+   "paraules": 309,
+   "sha256": "bdde5b4158941664",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21060014",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-f7c740",
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 2/26 (BOPG 108)",
    "data": "2026-06-08",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/108/202610804752.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/108/202610804752.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/108/202610804752.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/108/202610804752.pdf",
+   "fitxer": "documents/PR-2026-f7c740.md",
+   "pagines": 1,
+   "paraules": 161,
+   "sha256": "a724b7fdf55e5c2a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21060014",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-ab1fe6",
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva (BOPG 50)",
    "data": "2026-03-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/50/20265001825.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/50/20265001825.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/50/20265001825.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/50/20265001825.pdf",
+   "fitxer": "documents/PR-2026-ab1fe6.md",
+   "pagines": 2,
+   "paraules": 667,
+   "sha256": "e64d0f71c684baff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21060014",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-db62d1",
@@ -159,140 +165,148 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21060014"
+   "fitxa": "https://cido.diba.cat/normativa_local/21060014",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-2974b3",
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial (BOPG 27)",
    "data": "2026-02-10",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/27/2026270846.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/27/2026270846.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/27/2026270846.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/27/2026270846.pdf",
+   "fitxer": "documents/PR-2026-2974b3.md",
+   "pagines": 1,
+   "paraules": 145,
+   "sha256": "e43be66df7bb9c72",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21060014",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-b79cda",
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 3/25 (BOPG 212)",
    "data": "2025-11-06",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/212/202521209913.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/212/202521209913.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/212/202521209913.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/212/202521209913.pdf",
+   "fitxer": "documents/PR-2025-b79cda.md",
+   "pagines": 1,
+   "paraules": 310,
+   "sha256": "87db6e85e32b5ad0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18900883",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-3f00a4",
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 3/25 (BOPG 190)",
    "data": "2025-10-06",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008812.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008812.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008812.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008812.pdf",
+   "fitxer": "documents/PR-2025-3f00a4.md",
+   "pagines": 1,
+   "paraules": 161,
+   "sha256": "128819f2b9795938",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18900883",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-8dcc19",
    "titol": "Pressupost i plantilla per a l'any 2024",
    "data": "2025-09-01",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/166/202516607997.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/166/202516607997.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/166/202516607997.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/166/202516607997.pdf",
+   "fitxer": "documents/PR-2025-8dcc19.md",
+   "pagines": 1,
+   "paraules": 178,
+   "sha256": "4f3599a7d33547ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16844025",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-52b727",
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 1/25 (BOPG 141)",
    "data": "2025-07-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/141/202514106670.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/141/202514106670.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/141/202514106670.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/141/202514106670.pdf",
+   "fitxer": "documents/PR-2025-52b727.md",
+   "pagines": 1,
+   "paraules": 306,
+   "sha256": "a1e5bcb187b0c71a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18900883",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-b9e811",
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 1/25 (BOPG 110)",
    "data": "2025-06-10",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/110/202511005063.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/110/202511005063.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/110/202511005063.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/110/202511005063.pdf",
+   "fitxer": "documents/PR-2025-b9e811.md",
+   "pagines": 1,
+   "paraules": 161,
+   "sha256": "6e66f72a4043044f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18900883",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-5eaabe",
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva (BOPG 50)",
    "data": "2025-03-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/50/20255001984.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/50/20255001984.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/50/20255001984.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/50/20255001984.pdf",
+   "fitxer": "documents/PR-2025-5eaabe.md",
+   "pagines": 2,
+   "paraules": 670,
+   "sha256": "e3d6b12bcd94eac7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18900883",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-206c13",
@@ -311,102 +325,108 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18900883"
+   "fitxa": "https://cido.diba.cat/normativa_local/18900883",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-15ba36",
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial (BOPG 28)",
    "data": "2025-02-11",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/28/2025280927.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/28/2025280927.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/28/2025280927.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/28/2025280927.pdf",
+   "fitxer": "documents/PR-2025-15ba36.md",
+   "pagines": 1,
+   "paraules": 145,
+   "sha256": "3596e37023fe8ccb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18900883",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-879bc4",
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva de modificació pressupostària — 3/24 (BOPG 171)",
    "data": "2024-09-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/171/202417107643.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/171/202417107643.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/171/202417107643.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/171/202417107643.pdf",
+   "fitxer": "documents/PR-2024-879bc4.md",
+   "pagines": 1,
+   "paraules": 311,
+   "sha256": "797b15a91aa2d5a7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16844025",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-59acb1",
    "titol": "Pressupost i plantilla per a l'any 2023",
    "data": "2024-09-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/171/202417107742.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/171/202417107742.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/171/202417107742.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/171/202417107742.pdf",
+   "fitxer": "documents/PR-2024-59acb1.md",
+   "pagines": 1,
+   "paraules": 178,
+   "sha256": "65e056bd860399e0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14891296",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-e601c8",
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 3/24 (BOPG 150)",
    "data": "2024-08-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/150/202415006752.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/150/202415006752.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/150/202415006752.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/150/202415006752.pdf",
+   "fitxer": "documents/PR-2024-e601c8.md",
+   "pagines": 1,
+   "paraules": 161,
+   "sha256": "ff3f58766a611a54",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16844025",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-f689e7",
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva (BOPG 49)",
    "data": "2024-03-08",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/49/20244901761.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/49/20244901761.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/49/20244901761.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/49/20244901761.pdf",
+   "fitxer": "documents/PR-2024-f689e7.md",
+   "pagines": 2,
+   "paraules": 679,
+   "sha256": "cfc631d7581f6241",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16844025",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-9cf480",
@@ -425,178 +445,188 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16844025"
+   "fitxa": "https://cido.diba.cat/normativa_local/16844025",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-9da180",
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial (BOPG 27)",
    "data": "2024-02-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/27/2024270834.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/27/2024270834.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/27/2024270834.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/27/2024270834.pdf",
+   "fitxer": "documents/PR-2024-9da180.md",
+   "pagines": 1,
+   "paraules": 151,
+   "sha256": "d72ea2f3d9476d37",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16844025",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-ace452",
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 4/23 (BOPG 9)",
    "data": "2024-01-12",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/9/20249095.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/9/20249095.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/9/20249095.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/9/20249095.pdf",
+   "fitxer": "documents/PR-2024-ace452.md",
+   "pagines": 1,
+   "paraules": 308,
+   "sha256": "bf2ad12d5bf89dfe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14891296",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-329ebb",
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 4/23 (BOPG 232)",
    "data": "2023-12-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/232/2023232010113.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/232/2023232010113.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/232/2023232010113.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/232/2023232010113.pdf",
+   "fitxer": "documents/PR-2023-329ebb.md",
+   "pagines": 1,
+   "paraules": 162,
+   "sha256": "fed4f6022cfff58f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14891296",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-97a710",
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 3/23 (BOPG 223)",
    "data": "2023-11-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/223/202322309683.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/223/202322309683.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/223/202322309683.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/223/202322309683.pdf",
+   "fitxer": "documents/PR-2023-97a710.md",
+   "pagines": 1,
+   "paraules": 308,
+   "sha256": "67f82e7582c96277",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14891296",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-018bc8",
    "titol": "Pressupost i plantilla per a l'any 2022",
    "data": "2023-10-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/204/202320408865.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/204/202320408865.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/204/202320408865.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/204/202320408865.pdf",
+   "fitxer": "documents/PR-2023-018bc8.md",
+   "pagines": 1,
+   "paraules": 178,
+   "sha256": "37ffb1e4d06d815d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/13219258",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-dae228",
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 3/23 (BOPG 195)",
    "data": "2023-10-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/195/202319508299.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/195/202319508299.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/195/202319508299.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/195/202319508299.pdf",
+   "fitxer": "documents/PR-2023-dae228.md",
+   "pagines": 1,
+   "paraules": 162,
+   "sha256": "65027bea1d7d550e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14891296",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-b31536",
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 1/23 (BOPG 195)",
    "data": "2023-10-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/195/202319508298.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/195/202319508298.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/195/202319508298.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/195/202319508298.pdf",
+   "fitxer": "documents/PR-2023-b31536.md",
+   "pagines": 1,
+   "paraules": 267,
+   "sha256": "d15ada7bde7a41fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14891296",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-6fa744",
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 1/23 (BOPG 164)",
    "data": "2023-08-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/164/202316407255.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/164/202316407255.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/164/202316407255.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/164/202316407255.pdf",
+   "fitxer": "documents/PR-2023-6fa744.md",
+   "pagines": 1,
+   "paraules": 162,
+   "sha256": "486a2c21cc9b49dc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14891296",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-beccc1",
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva (BOPG 54)",
    "data": "2023-03-17",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/54/20235401956.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/54/20235401956.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/54/20235401956.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/54/20235401956.pdf",
+   "fitxer": "documents/PR-2023-beccc1.md",
+   "pagines": 3,
+   "paraules": 667,
+   "sha256": "4f7ca3546ed5595a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14891296",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-fb2507",
@@ -615,26 +645,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14891296"
+   "fitxa": "https://cido.diba.cat/normativa_local/14891296",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-b72044",
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial (BOPG 31)",
    "data": "2023-02-14",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/31/2023310995.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/31/2023310995.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/31/2023310995.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/31/2023310995.pdf",
+   "fitxer": "documents/PR-2023-b72044.md",
+   "pagines": 1,
+   "paraules": 151,
+   "sha256": "3a3ab59910f1a4b5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14891296",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-0333da",
@@ -653,121 +685,128 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14891296"
+   "fitxa": "https://cido.diba.cat/normativa_local/14891296",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-7d2fe7",
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 3/22 (BOPG 235)",
    "data": "2022-12-12",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/235/2022235010776.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/235/2022235010776.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/235/2022235010776.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/235/2022235010776.pdf",
+   "fitxer": "documents/PR-2022-7d2fe7.md",
+   "pagines": 1,
+   "paraules": 305,
+   "sha256": "c7d157998a9cf947",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/13219258",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-ddfbdd",
    "titol": "Pressupost i plantilla per a l'any 2021",
    "data": "2022-11-16",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/219/2022219010019.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/219/2022219010019.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/219/2022219010019.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/219/2022219010019.pdf",
+   "fitxer": "documents/PR-2022-ddfbdd.md",
+   "pagines": 1,
+   "paraules": 178,
+   "sha256": "5f5f449843e69c5e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11487874",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-e429a5",
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 3/22 (BOPG 212)",
    "data": "2022-11-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/212/202221209583.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/212/202221209583.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/212/202221209583.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/212/202221209583.pdf",
+   "fitxer": "documents/PR-2022-e429a5.md",
+   "pagines": 1,
+   "paraules": 162,
+   "sha256": "5b1782260dd9c36e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/13219258",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-55651b",
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 2/22 (BOPG 196)",
    "data": "2022-10-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/196/202219608843.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/196/202219608843.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/196/202219608843.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/196/202219608843.pdf",
+   "fitxer": "documents/PR-2022-55651b.md",
+   "pagines": 1,
+   "paraules": 267,
+   "sha256": "bfcdd125297d047d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/13219258",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-317929",
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 2/22 (BOPG 171)",
    "data": "2022-09-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/171/202217107828.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/171/202217107828.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/171/202217107828.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/171/202217107828.pdf",
+   "fitxer": "documents/PR-2022-317929.md",
+   "pagines": 1,
+   "paraules": 161,
+   "sha256": "510c4108591ee099",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/13219258",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-4f2f6f",
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva (BOPG 100)",
    "data": "2022-05-25",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/100/202210004357.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/100/202210004357.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/100/202210004357.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/100/202210004357.pdf",
+   "fitxer": "documents/PR-2022-4f2f6f.md",
+   "pagines": 2,
+   "paraules": 319,
+   "sha256": "3888686516bb4d14",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/13219258",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-a1ea0a",
@@ -786,121 +825,128 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/13219258"
+   "fitxa": "https://cido.diba.cat/normativa_local/13219258",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-ff803c",
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial (BOPG 77)",
    "data": "2022-04-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/77/20227703136.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/77/20227703136.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/77/20227703136.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/77/20227703136.pdf",
+   "fitxer": "documents/PR-2022-ff803c.md",
+   "pagines": 1,
+   "paraules": 145,
+   "sha256": "235604573b81f832",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/13219258",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-46e335",
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva de modificació pressupostària — 3/21 (BOPG 183)",
    "data": "2021-09-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/183/202118307910.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/183/202118307910.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/183/202118307910.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/183/202118307910.pdf",
+   "fitxer": "documents/PR-2021-46e335.md",
+   "pagines": 1,
+   "paraules": 271,
+   "sha256": "f2d3ec70292602d7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11487874",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-f9445a",
    "titol": "Pressupost i plantilla per a l'any 2020",
    "data": "2021-09-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/174/202117407656.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/174/202117407656.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/174/202117407656.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/174/202117407656.pdf",
+   "fitxer": "documents/PR-2021-f9445a.md",
+   "pagines": 1,
+   "paraules": 178,
+   "sha256": "f9677e84e7ed2d9f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/10350271",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-da2fb1",
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial de modificació pressupostària — 3/21 (BOPG 160)",
    "data": "2021-08-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/160/202116007272.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/160/202116007272.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/160/202116007272.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/160/202116007272.pdf",
+   "fitxer": "documents/PR-2021-da2fb1.md",
+   "pagines": 1,
+   "paraules": 161,
+   "sha256": "a2ffded44a16f7d3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11487874",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-efb1f9",
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva (BOPG 85)",
    "data": "2021-05-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/85/20218503493.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/85/20218503493.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/85/20218503493.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/85/20218503493.pdf",
+   "fitxer": "documents/PR-2021-efb1f9.md",
+   "pagines": 2,
+   "paraules": 321,
+   "sha256": "cb22a2d47404ec10",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11487874",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-3ce9ae",
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial (BOPG 59)",
    "data": "2021-03-26",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/59/20215902279.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/59/20215902279.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/59/20215902279.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/59/20215902279.pdf",
+   "fitxer": "documents/PR-2021-3ce9ae.md",
+   "pagines": 1,
+   "paraules": 166,
+   "sha256": "726e47c7793a07a2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11487874",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-bfb134",
@@ -919,7 +965,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-73b271",
@@ -938,7 +985,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-980ca6",
@@ -957,7 +1005,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-35bb8e",
@@ -976,7 +1025,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10350271"
+   "fitxa": "https://cido.diba.cat/normativa_local/10350271",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-519052",
@@ -995,7 +1045,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-698d4b",
@@ -1014,7 +1065,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-d1c299",
@@ -1033,7 +1085,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-9b6103",
@@ -1052,7 +1105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-449a43",
@@ -1071,7 +1125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-eb61e8",
@@ -1090,7 +1145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8744601"
+   "fitxa": "https://cido.diba.cat/normativa_local/8744601",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-550600",
@@ -1109,7 +1165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-ac5077",
@@ -1128,7 +1185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-1f048c",
@@ -1147,7 +1205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-294144",
@@ -1166,7 +1225,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-cf8976",
@@ -1185,7 +1245,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-490f4b",
@@ -1204,7 +1265,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-3d0109",
@@ -1223,7 +1285,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7622848"
+   "fitxa": "https://cido.diba.cat/normativa_local/7622848",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-ba15c4",
@@ -1242,7 +1305,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-b09ef7",
@@ -1261,7 +1325,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-13d77d",
@@ -1280,7 +1345,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-475ebf",
@@ -1299,7 +1365,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-4df26b",
@@ -1318,7 +1385,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-0a22d2",
@@ -1337,7 +1405,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-822df0",
@@ -1356,7 +1425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-a3c4f2",
@@ -1375,7 +1445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-14faab",
@@ -1394,7 +1465,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-be3ce9",
@@ -1413,7 +1485,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-20e3ed",
@@ -1432,7 +1505,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-63003d",
@@ -1451,7 +1525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-f6ef0e",
@@ -1470,7 +1545,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6335332"
+   "fitxa": "https://cido.diba.cat/normativa_local/6335332",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-d27a3c",
@@ -1489,7 +1565,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-d2d320",
@@ -1508,7 +1585,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-d9e281",
@@ -1527,7 +1605,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-b59c5c",
@@ -1546,7 +1625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-2c04e8",
@@ -1565,7 +1645,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6006822"
+   "fitxa": "https://cido.diba.cat/normativa_local/6006822",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-ac6aef",
@@ -1584,7 +1665,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-029193",
@@ -1603,7 +1685,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-7fc480",
@@ -1622,7 +1705,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-a69c6b",
@@ -1641,7 +1725,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-8bc0da",
@@ -1660,7 +1745,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-19911a",
@@ -1679,7 +1765,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-058da6",
@@ -1698,7 +1785,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1461950"
+   "fitxa": "https://cido.diba.cat/normativa_local/1461950",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-b1ed4e",
@@ -1717,7 +1805,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-55d0b1",
@@ -1736,7 +1825,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-732394",
@@ -1755,7 +1845,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-0ce0ad",
@@ -1774,7 +1865,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-0f9c30",
@@ -1793,7 +1885,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-c9df92",
@@ -1812,7 +1905,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2012-f06beb",
@@ -1831,7 +1925,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2012-64c23a",
@@ -1850,7 +1945,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2012-089af1",
@@ -1869,7 +1965,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2012-1014f3",
@@ -1888,7 +1985,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2012-bb573b",
@@ -1907,7 +2005,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2011-56332f",
@@ -1926,7 +2025,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2011-76c20a",
@@ -1945,7 +2045,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2011-614f3d",
@@ -1964,7 +2065,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2011-eec41c",
@@ -1983,7 +2085,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2010-f92a99",
@@ -2002,7 +2105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2010-8cd614",
@@ -2021,7 +2125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2010-c1d29f",
@@ -2040,7 +2145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2009-9a16b7",
@@ -2059,7 +2165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2009-028dcc",
@@ -2078,7 +2185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2009-0d26c3",
@@ -2097,7 +2205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2009-0e47cf",
@@ -2116,7 +2225,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2009-7e9aa6",
@@ -2135,7 +2245,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2008-6e8852",
@@ -2154,7 +2265,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2008-caf6cd",
@@ -2173,7 +2285,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2008-1df808",
@@ -2192,7 +2305,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2008-7eb30d",
@@ -2211,7 +2325,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2008-0f3330",
@@ -2230,7 +2345,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2007-a64514",
@@ -2249,7 +2365,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2007-a7f3bd",
@@ -2268,7 +2385,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2007-1d9968",
@@ -2287,7 +2405,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2007-3f0a78",
@@ -2306,7 +2425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-2323d2",
@@ -2325,7 +2445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-bea816",
@@ -2344,7 +2465,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-7b7dfa",
@@ -2363,7 +2485,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2004-28a5cc",
@@ -2382,7 +2505,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2004-8a93ef",
@@ -2401,7 +2525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-e45c8a",
@@ -2420,7 +2545,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-e3eaea",
@@ -2439,7 +2565,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-ee4322",
@@ -2458,7 +2585,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-06eca8",
@@ -2477,7 +2605,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-41efb2",
@@ -2496,7 +2625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2002-a91fe4",
@@ -2515,7 +2645,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2002-7e62a3",
@@ -2534,7 +2665,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2002-18c1d0",
@@ -2553,7 +2685,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2002-daec00",
@@ -2572,7 +2705,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

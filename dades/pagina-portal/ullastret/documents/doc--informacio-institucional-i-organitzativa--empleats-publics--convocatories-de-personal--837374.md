@@ -1,0 +1,323 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--837374"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "17205"
+titol: "1 plaça d'Arquitecte — Modificació — Temari (BOPG 97)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2021/97/20219704435.pdf"
+data: "2021-05-21"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2021/97/20219704435.pdf"
+fitxa: "https://cido.diba.cat/oposicions/11230809"
+pagines: 6
+paraules: 4236
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **AJUNTAMENT D’ULLASTRET** 
+
+C/ Rectoria, 5 17114 – ULLASTRET Tel. 972 75 77 67 E-mail: ajuntament@ullastret.cat NIF  P-1721800I 
+
+
+## **EDICTE ESMENA TEMARI 2 PLACES FUNCIONARI DE CARRERA** 
+
+Per fer constar que en l’anunci d’aquest Ajuntament publicat al BOP núm. 38 del 25 de febrer de 2021, al DOGC de data 8 de març de 2021 i al Boletin Oficial del Estado de data 22 de març de 2021, i edicte d’esmena publicat al BOP núm. 3431 de 28 d’abril de 2021, relatiu a les  bases reguladores per la qual es convoquen les proves per la selecció, mitjançant concurs-oposició de dues places de funcionari tècnic **A1** , en règim de funcionari de carrera, es procedeix mitjançant el present edicte a esmenar els annexos amb els temes que conformen el temari 
+
+## **ANNEX 1 – TEMARI PER A LA PLAÇA DE FUNCIONARI DE TÈCNIC D’ADMINISTRACIÓ GENERAL (A1)** 
+
+1.- L'administrat: concepte i classes. La capacitat dels administrats i les seves causes modificatives. Drets dels ciutadans en les seves relacions amb les administracions públiques. 
+
+2.- L'acte administratiu. Concepte. Elements. Classes. Requisits: la motivació i la forma. L'eficàcia dels actes administratius: el principi d'autotutela declarativa. Condicions. La notificació: contingut, termini i pràctica. La notificació defectuosa. La publicació. L'aprovació per una altra Administració. La demora i la retroactivitat de l'eficàcia. 
+
+3.- La invalidesa de l'acte administratiu. Supòsits de nul·litat de ple dret i d'anul·labilitat. El principi de conservació de l'acte administratiu. La revisió d'actes i disposicions per la pròpia Administració: supòsits. L'acció de nul·litat: procediment i límits. La declaració de lesivitat. La revocació d'actes. La rectificació d'errors materials o de fet. 4.- Disposicions generals sobre els procediments administratius i normes reguladores dels diferents procediments. Classes d'interessats en el procediment. Drets dels administrats. 5.- La iniciació del procediment: classes, esmena i millora de sol·licituds. Presentació de sol·licituds, escrits i comunicacions. Les oficines d'assistència en matèria de registres. Terminis: còmput, ampliació i tramitació d'urgència. Ordenació. Instrucció: intervenció dels interessats, prova i informes. 
+
+6.- Finalització del procediment. L'obligació de resoldre. Contingut de la resolució expressa: principis de congruència i de no-agreujament de la situació inicial. La falta de resolució expressa: el règim del silenci administratiu. El desistiment i la renúncia. La caducitat. 
+
+7.- Recursos administratius: principis generals. Actes susceptibles de recurs administratiu. Regles generals de tramitació dels recursos administratius. Classes de recursos. 
+
+8.- La jurisdicció contenciosa administrativa: naturalesa, extensió i límits. El recurs contenciós administratiu: subjectes i objecte del procés. Actuacions impugnables. Òrgans jurisdiccionals i competència. El procés contenciós administratiu: fases. Recursos contra les sentències. L'execució de sentències. 
+
+9.- La responsabilitat patrimonial de l'Administració: règim jurídic. Especialitats del procediment de responsabilitat patrimonial de l'Administració. La responsabilitat de les autoritats i funcionaris. 
+
+10.- Transparència i accés a la informació pública: principis generals. Regulació de la transparència en l'activitat pública. 
+
+11.- El portal de la transparència. L'accés a la informació pública. El sistema de garanties de la transparència. El dret d'accés a la informació pública. La Comissió de Garantia del Dret d'Accés a la Informació Pública. 
+
+12.- Protecció de dades de caràcter personal. Normativa de protecció de dades. La conservació i l'eliminació de les dades personals a l'Administració. El Registre d'activitats de tractament. El delegat de protecció de dades. L'avaluació d'impacte de privacitat. L'anàlisi de riscos i l'aplicació de mesures de seguretat. Infraccions i sancions. 13.- Els contractes del sector públic: l'òrgan de contractació. L'empresari: capacitat, solvència i l'exigència de classificació. 
+
+14.- Pressupost base de licitació, valor estimat i preu del contracte. La garantia definitiva: supòsits, càlcul i reajustament. Aprovació de l'expedient de contractació. El procediment obert i les seves variants. Criteris d'adjudicació. 
+
+15.- El perfil de contractant. Capacitat i solvència de l'empresari. 
+
+16.- Racionalització tècnica de la contractació: Acords marc, i centrals de contractació. La invalidesa dels contractes. Recurs especial en matèria de contractació. Perfeccionament i formalització del contracte. 17.- Execució i modificació dels contractes administratius. Prerrogatives de l'Administració. La cessió dels contractes i la subcontractació. L'extinció dels contractes administratius. 
+
+18.- El contracte d'obres. L'aprovació i supervisió del projecte d'obres. El replanteig i la seva comprovació. Les certificacions d'obres i la seva cessió. El subcontracte d'obres. Execució d'obres per la mateixa Administració. 19.-El contracte de concessió d'obra pública: concepte. 
+
+20.- El contracte de subministrament: règim jurídic. Execució, modificació, compliment i resolució. 
+
+21.- El contracte de serveis: règim jurídic. Execució, modificació, compliment i resolució. El contracte de concessió de serveis: concepte i distinció amb el contracte de serveis. Les prestacions patrimonials publiques de caràcter no tributari. 
+
+22.- L'expropiació forçosa. Subjectes, objecte i causa. El procediment general. Tramitació d'urgència. 
+
+23.- Els béns de les entitats locals. Classes. L'inventari. Prerrogatives i potestats de les entitats locals en relació amb els seus béns. 
+
+24.- Els béns comunals. Béns de domini públic. Afectació i mutacions demanials. Règim jurídic del domini públic. Utilització: reserva i concessió. Béns patrimonials. Adquisició i alienació. Cessió.
+
+<!-- pàgina 2 -->
+
+# **AJUNTAMENT D’ULLASTRET** 
+
+
+25.- El caràcter bifront en la regulació dels ens locals. 
+
+26.- La potestat normativa de les entitats locals: reglaments i ordenances no fiscals. Procediment d'elaboració segons el Reglament d'obres, activitats i serveis dels ens locals i el Codi de consum de Catalunya. El reglament orgànic. Els bans. 
+
+27.- El municipi: concepte i elements. El terme municipal. Alteració i delimitació de termes. La població municipal. El padró d'habitants. L'estatut dels veïns. Drets dels estrangers. 
+
+28.- L'organització municipal. Els municipis de règim comú. Òrgans necessaris: l'alcalde, els tinents d'alcalde i el Ple. La Junta de Govern Local. Òrgans complementaris: comissions informatives i altres òrgans. Els grups polítics. La participació veïnal en la gestió municipal. El consell obert. 
+
+29.- Les competències municipals: sistema de determinació. Competències pròpies, delegades i diferents de les pròpies. Els serveis mínims. 
+
+30.- La prevenció i control ambiental de les activitats. Règims d'intervenció administrativa. La tramitació de les llicències ambientals. La regulació de les activitats amb impacte ambiental a Catalunya. Les comunicacions prèvies i les declaracions responsables en matèria d'activitats. La verificació. La intervenció administrativa específica en matèria d'incendis. L'acte de comprovació. 
+
+31.- Els espectacles públics i les activitats recreatives. Règims d'intervenció administrativa. Tramitació de les llicències. 
+
+32.- Les obres municipals. Aprovació. Informes i control. 33.- Les diputacions i les comarques: competències en matèria de cooperació i assistència al municipi. Les entitats municipals descentralitzades. Les mancomunitats de municipis. 
+
+34.- Les eleccions locals: funcions dels secretaris i les secretàries. Proclamació dels electes i presa de possessió. L'elecció dels alcaldes i les alcaldesses. La qüestió de confiança. La moció de censura a l'àmbit local. L'estatut dels membres electius de les corporacions locals. 
+
+35.- Règim de sessions i acords dels òrgans de govern local. Actes, certificacions, comunicacions, notificacions i publicació dels acords. 
+
+36.- Les retribucions dels membres de la corporació. Les indemnitzacions per raó de servei. 
+
+37.- El règim de valoracions. La funció social de la propietat i la gestió del sòl. Aspectes financers, pressupostaris i comptables de l'urbanisme. Contribucions especials i quotes d'urbanització. Els convenis urbanístics. 
+
+38.- L'urbanisme. L'articulació entre l'ordenació del territori i l'urbanisme. El text refós de la Llei d'urbanisme. 
+
+39.- Les administracions amb competències urbanístiques. El règim urbanístic del sòl. El règim jurídic del patrimoni municipal del sòl i l'habitatge. 
+
+40.- Instruments de planejament urbanístic general. Plans d'ordenació urbanística municipal. Instruments de planejament urbanístic derivat. Plans parcials urbanístics. Plans especials urbanístics. Plans de millora urbana. 41.- Elaboració i aprovació de plans. Competència i procediment. Efectes de l'aprovació. Iniciativa i col·laboració dels particulars. Publicitat. Modificació i revisió de plans. Supòsits indemnitzatoris. 
+
+42.- Execució del planejament. El principi d'equidistribució i les seves tècniques. Pressupòsits de l'execució urbanística: la delimitació de polígons i la tria del sistema d'actuació. Actuacions urbanístiques integrades i aïllades. El projecte d'urbanització. 
+
+43.- El sistema de reparcel·lació. Modalitats. El projecte de reparcel·lació. Les juntes de compensació. Obtenció de terrenys dotacionals. El sistema d'expropiació. Peculiaritats de les expropiacions urbanístiques. 
+
+44.- Intervenció administrativa en l'ús del sòl, el subsol i les edificacions. La llicència urbanística: actes subjectes a llicència, naturalesa i règim jurídic. Procediment de tramitació dels projectes d'actuacions específiques d'interès públic en sòl no urbanitzable i de les llicències per construccions vinculades a activitats agrícoles i ramaderes. 
+
+45.- Deure de conservació. Les ordres d'execució. Règim de la declaració de ruïna. La sol·licitud d'entrada a domicili. 46.- Protecció de la legalitat urbanística. Obres sense llicència o contràries a les seves condicions. 
+
+47.- Llicències il·legals. Infraccions i sancions urbanístiques. L'acció pública. Els delictes contra l'ordenació del territori. 
+
+48.- Activitat subvencional de les administracions públiques. Procediments de concessió i gestió de les subvencions. Reintegrament de subvencions. Control financer. 
+
+49.- La tramitació d’ajuts al Pla únic d’obres i serveis de Catalunya. Modelatge. Casuística. Justificació. 
+
+51.- El personal al servei de les entitats locals: classes i règim jurídic. La plantilla i la relació de llocs de treball. L'oferta pública d'ocupació. Adquisició de la condició de personal funcionari al servei de les entitats locals. 52.- Drets i deures del personal al servei de les entitats locals. Drets individuals. Carrera administrativa. Pèrdua de la condició de personal funcionari al servei de les entitats locals. El règim disciplinari del personal al servei de les entitats locals. Faltes i sancions. Procediment disciplinari. 
+
+53.- Incompatibilitats del personal en l’Administració Pública. Aspectes principals de la Llei 53/1984. 
+
+54.- Selecció, formació i avaluació de recursos humans en l'àmbit local. Les borses de treball. El contracte de treball. Prevenció de riscos laborals. Situacions administratives. Drets econòmics i Seguretat Social. Negociació col·lectiva. Règim d'incompatibilitats. 
+
+55.- El salari. Modificació, suspensió i extinció del contracte de treball. El Fons de Garantia Salarial.
+
+<!-- pàgina 3 -->
+
+# **AJUNTAMENT D’ULLASTRET** 
+
+
+56.- La nòmina. El procediment de pagament de les retribucions. Les indemnitzacions per raó de servei. 57.- El règim retributiu dels funcionaris. Conceptes retributius. Procediment per a la determinació de les retribucions complementàries. 
+
+58.- Gestió del temps. Tècniques d'administració del temps. Organització i productivitat personal. Priorització d'objectius, classificació i planificació de tasques. 
+
+59.- Sistema de direcció: Concepte i estructura. Administració per objectius. Planificació, control i informació. La presa de decisions. El procés decisori. La presa de decisions en un entorn de treball en equip. 60.- Gestió d'equips de treball. Lideratge personal. Lideratge en la gestió dels equips. Eines de motivació en el lideratge d'equips. Tècniques de negociació davant conflictes. 
+
+61.- Responsabilitat penal dels funcionaris públics: els delictes comesos per funcionaris públics. Delictes contra l'Administració pública. Examen concret de la prevaricació, la desobediència i la denegació d'auxili, la infidelitat en la custòdia de documents, la violació de secrets, el suborn, el tràfic d'influències i la malversació de cabals públics. 62.- Secretaria, intervenció i tresoreria: concepte. Classificació. Funcions. Règim jurídic. 
+
+63.- Secretari municipal. Sistema de provisió. La fe pública. El control de la legalitat. La incidència de la llei 27/2013 en el secretari municipal. 
+
+64.- Estabilitat pressupostària i sostenibilitat financera. Principis generals. Objectius d'estabilitat pressupostària, i de la regla de la despesa per a les corporacions locals: establiment i conseqüències associades al seu incompliment. 65.- Els plans econòmics financers i els de sanejament financer: contingut, tramitació i seguiment. Subministrament d'informació financera. 
+
+66.- L'extinció de l'obligació tributària. El pagament: requisits, mitjans de pagament i efectes del pagament. Conseqüències de la falta de pagament i consignació. La prescripció. La insolvència. La compensació i la formalització en comptabilitat. 
+
+67.- La recaptació de tributs. Òrgans de recaptació. 
+
+68.- El procediment de recaptació en via de constrenyiment: desenvolupament del procediment de constrenyiment. L'embargament de béns. Alienació, imputació de pagaments. 
+
+69.- La gestió i liquidació de recursos. La revisió en via administrativa dels actes de gestió dictats en materia d'hisendes locals. La devolució d'ingressos indeguts. 
+
+70.- El pressupost general de les entitats locals. Estructura pressupostària. Elaboració i aprovació: especial referència a les bases d'execució del pressupost. La pròrroga del pressupost. 
+
+71.- Els crèdits del pressupost de despeses: delimitació, situació i nivells de vinculació jurídica. Les modificacions de crèdit: concepte, classes, finançament i tramitació. 
+
+72.- L'execució del pressupost de despeses i d'ingressos: les seves fases. Els pagaments a justificar. Les bestretes de caixa fixa. Les despeses de caràcter pluriennal. La tramitació anticipada de despeses. Els projectes de despeses. Les despeses amb finançament afectat: especial referència a les desviacions de finançament. 
+
+73.- La liquidació del pressupost. Tramitació. El resultat pressupostari. El romanent de tresoreria: càlcul. La consolidació pressupostària. 
+
+74.- La tresoreria dels ens locals. Règim jurídic. El principi d'unitat de caixa. Funcions de la tresoreria. El compliment del termini de pagament i les conseqüències del seu incompliment. 
+
+75.- El sistema de comptabilitat de l'Administració local: principis, competències i finalitats de la comptabilitat. Les instruccions de comptabilitat: àmbit d'aplicació de cadascuna. 
+
+76.- El compte general de les entitats locals. Els estats i comptes anuals annexos de l'entitat local i dels seus organismes autònoms: contingut i justificació. Els comptes de les societats mercantils. Tramitació i tramesa del compte general. El control extern de l'activitat economicofinancera del sector públic local. La responsabilitat comptable: concepte i règim 77.- El control intern de l'activitat economicofinancera de les entitats locals i dels seus ens dependents. La funció interventora: àmbit subjectiu, àmbit objectiu i modalitats. Especial referència al règim de fiscalització i intervenció limitada prèvia de requisits bàsics. Les objeccions i les observacions complementàries i la resolució de discrepàncies. Comprovació material de les inversions. L'omissió de la funció interventora. 
+
+78.- El crèdit local. Classes d'operacions de crèdit. Naturalesa jurídica dels contractes: tramitació. Les operacions de crèdit a llarg termini. Finalitat i durada. Competència. Límits i requisits per a la concertació d'operacions de crèdit a llarg termini. 
+
+79.- Els recursos dels municipis en el text refós de la Llei reguladora de les hisendes locals. La imposició i ordenació de tributs i l'establiment de recursos no tributaris. L'estudi tècnic econòmic. 
+
+80.- Taxes. Tipologia de fets imposables. Supòsits de no-subjecció i exempció. Subjectes passius. Quota tributària. Meritació. Gestió. 
+
+81.- Els preus públics. Concepte i distinció amb les taxes. Import. Cobrament. Fixació. 
+
+82.- Les contribucions especials. Fet imposable. Base imposable. Quota i meritació. Imposició i ordenació. Bestreta i ajornament de quotes. Col·laboració ciutadana. 
+
+83.- L'impost sobre béns immobles. Fet imposable. Bonificacions. Meritació i període impositiu. Gestió cadastral. L'impost sobre activitats econòmiques. Fet imposable. Subjecte passiu. Exempcions. Meritació i període impositiu. Gestió censal.
+
+<!-- pàgina 4 -->
+
+# **AJUNTAMENT D’ULLASTRET** 
+
+
+84.- L'impost sobre vehicles de tracció mecànica. Naturalesa i fet imposable. Bonificacions. Període impositiu i meritació. 
+
+85.- L'impost sobre construccions, instal·lacions i obres. Fet imposable. Subjecte passiu. Base imposable. Quota. Meritació. Gestió tributària. Bonificacions. 
+
+86.- L'impost sobre l'increment de valor dels terrenys de naturalesa urbana. Naturalesa i fet imposable. Supòsits de no-subjecció. Base imposable. Tipus de gravamen i quotes. Meritació. Gestió tributària de l'impost. 
+
+87.- La Llei Orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes. 
+
+88. La Llei 11/2007, de 22 de juny, d’accés electrònic dels ciutadans als serveis públics i normativa de desenvolupament. 
+
+89. L’administració digital a les lleis 39/2015 i 40/2015. 
+
+90.- Identificació i signatura electròniques. El certificat digital. Tipus de certificats digitals a les administracions catalanes. La representació electrònica dels ciutadans en el procediment administratiu. **ANNEX 2 – TEMARI PER A LA PLAÇA DE FUNCIONARI DE TÈCNIC D’ADMINISTRACIÓ ESPECIAL –** 
+
+## **ARQUITECTE (A1)** 
+
+Tema 1. La Constitució espanyola de 1978. Estructura i principis generals. 
+
+Tema 2. Drets i deures fonamentals dels espanyols. La seva garantia i suspensió. El Tribunal Constitucional. Tema 3. El poder legislatiu, el poder executiu i el poder judicial. 
+
+Tema 4. Organització territorial de l’Estat. Les comunitats autònomes: distribució de 
+
+competències entre l’Estat i les Comunitats Autònomes. 
+
+Tema 5. L’Estatut d’Autonomia de Catalunya. Contingut. Els òrgans de govern de la Generalitat de Catalunya. Tema 6. L’Administració local. Ens que l’integren. 
+
+Tema 7. El municipi: concepte i elements. El terme municipal. La població i l’empadronament. Tema 8. L’organització municipal: òrgans de l’Ajuntament. Les competències municipals. Funcionament i competències dels òrgans col·legiats municipals. 
+
+Tema 9. L’Administració Pública: Conceptes i principis. El dret administratiu. Les fonts del dret administratiu. Tema 10. L’acte administratiu. Concepte i elements. Actes nuls i anul·lables. L’eficàcia dels actes administratius. La notificació i la publicació. 
+
+Tema 11. El procediment administratiu: Estructura. Iniciació, instrucció i finalització. Tema 12. Els recursos administratius: principis generals. Actes susceptibles de recurs administratius. Classes de recursos. 
+
+Tema 13. La responsabilitat de l’Administració Pública: característiques. Els pressupòsits de la responsabilitat. Danys rescabalables. L’acció i el procediment administratiu en matèria de responsabilitat. 
+
+Tema 14. Els contractes del sector públic: delimitació dels tipus contractuals. Contractes administratius i contractes privats. Contingut mínim, perfecció i forma del contracte. Les parts en els contractes del sector públic. L’òrgan de contractació. L’empresari: capacitat, prohibicions, solvència i classificació. Objecte, preu i quantia dels contractes del sector públic. Tema 15. La preparació dels contractes. L’expedient de contractació: classes. La selecció del contractista i l’adjudicació dels contractes.Execució i modificació dels contractes. Prerrogatives de l’Administració. L’extinció dels contractes administratius. Compliment i resolució. La cessió dels contractes i subcontractació. Tema 16. Els béns de les entitats locals. Classes. Prerrogatives i potestats de les entitats locals en relació amb els seus béns. 
+
+Tema 17. El personal al servei de l’Administració local. L’ingrés a la funció pública. La carrera administrativa. Adquisició i pèrdua de la condició de funcionari. El personal laboral. Tema 18. Les hisendes locals: recursos dels municipis. 
+
+Tema 19. Els pressupostos de les entitats locals. Principis i documents que integren el pressupost. Procés d’aprovació del pressupost local. PLANEJAMENT URBANÍSTIC: 
+
+20. La legislació urbanística a Catalunya. 
+
+21. La distribució de competències entre l'Estat, les comunitats autònomes i l'administració local en matèria d'urbanisme. 
+
+22. Reial decret legislatiu 2/2008, de 20 de juny, pel qual s'aprova el text refós de la Llei del sòl. 23. Decret legislatiu 1/2010, de 3 d'agost, pel qual s'aprova el text refós de la Llei d'urbanisme a Catalunya. Finalitats. Estructura i principis informadors. 
+
+24. El règim urbanístic del sòl. Classificació i qualificació urbanística. 
+
+25. Sòl urbà. Règim jurídic. Criteris de classificació. Característiques. Drets i deures dels propietaris. 26. Sòl urbanitzable. Règim jurídic. Criteris de classificació. Característiques. Drets i deures dels propietaris. 
+
+27. Sòl no urbanitzable. Règim jurídic. Criteris de classificació. Característiques. Drets i
+
+<!-- pàgina 5 -->
+
+# **AJUNTAMENT D’ULLASTRET** 
+
+
+deures dels propietaris. 28. Instruments de planejament general. Classes i determinacions. 29. Instruments de planejament urbanístic derivat. Classes i determinacions. 30. Formulació i tramitació de les figures de planejament urbanístic. Competències per a la seva aprovació. 31. Vigència dels instruments de planejament urbanístic. Executivitat. Obligatorietat. La declaració d'utilitat pública i la necessitat d'ocupació del sòl. 32. Els sistemes generals locals en el planejament urbanístic. L'obtenció de sistemes dotacionals segons les classes de sòl. 33. Concepte de zona. Paràmetres urbanístics. 34. L'habitatge protegit en el planejament urbanístic. 35. El certificat d'aprofitament urbanístic. Contingut i procediment. 36. El visat col·legiat. GESTIÓ URBANÍSTICA. 
+
+37. L'execució del planejament. La gestió urbanística integrada i la gestió urbanística aïllada. Els polígons d'actuació urbanística i la seva delimitació. 38. Els sistemes d'actuació urbanística. Tipus. Elecció i canvi de sistema. 39. L'execució de sistemes no inclosos en polígons ni unitats d'actuació. Procediment. Les actuacions aïllades en sòl urbà. 
+
+40. El sistema de reparcel·lació en la modalitat de cooperació. 41. La reparcel·lació per compensació: modalitats de compensació bàsica compensació per concertació. 
+
+42. El sistema d'expropiació. Concepte i procediments. 
+
+43. Els convenis urbanístics. Concepte, règim jurídic i tipus. 
+
+44. La Llei d'expropiació forçosa. Objecte. El reglament de la Llei d'expropiació forçosa. 45. La participació de la comunitat en les plusvàlues. Les plusvàlues generades per l'acció urbanística. El principi constitucional. Instruments. Cessió obligatòria de part de l'aprofitament urbanístic. 46. El repartiment de beneficis i càrregues derivats del planejament urbanístic, l'equidistribució de beneficis i càrregues. L'aprofitament urbanístic. 47. Instruments de política de sòl i habitatge I. Reserves de terrenys. Els patrimonis municipals de sòl i habitatge. Constitució, bens que l'integren i destí. 
+
+48. Instruments de política de sòl i habitatge II. Drets de tempteig i retracte. Obligació d'edificar i d'urbanitzar i conseqüències de l'incompliment d'aquesta obligació. 49. El projecte de reparcel·lació. Contingut i criteris. 
+
+50. El projecte d'urbanització. Contingut i criteris. 
+
+51. La determinació del valor del sòl a efectes urbanístics i expropiatoris: el valor cadastral, el valor de mercat, el valor de repercussió. 
+
+52. Valoració del sòl urbanitzat. 
+
+53. Valoració del sòl rural. 
+
+54. El valor de l'aprofitament urbanístic. El valor de repercussió. LLICÈNCIES URBANÍSTIQUES. 55. Llicències urbanístiques: actes subjectes a llicència, naturalesa i règim jurídic. Procediment per a l'atorgament de les llicències urbanístiques. 
+
+56. Les parcel·lacions urbanístiques. La llicència de parcel·lació: requisits, presumpció i indivisibilitat de parcel·les. 
+
+57. Les llicències de primera ocupació. Naturalesa i procediment per a l'atorgament. 
+
+58. La revisió d'ofici de les llicències urbanístiques. 
+
+59. Condicions d'habitabilitat dels habitatges, regulació i definició dels paràmetres per fixar els mínims d'habitabilitat objectiva. 
+
+60. El codi tècnic de l'edificació. Règim d'aplicació. Disposicions generals. Condicions tècniques i administratives. 
+
+61. El codi tècnic de l'edificació. Exigències bàsiques de seguretat estructural. CTE DB SE. 62. El codi tècnic de l'edificació. Exigències bàsiques de seguretat en cas d'incendi. CTE DB SI. 63. El codi tècnic de l'edificació. Exigències bàsiques de seguretat d'utilització. CTE DB SU. 64. El codi tècnic de l'edificació. Exigències bàsiques de salubritat. CTE DB HS. 65. El codi tècnic de l'edificació. Exigències bàsiques de protecció front el soroll. CTE DB HR. 
+
+66. El codi tècnic de l'edificació. Exigències bàsiques d'estalvi energètic. CTE DB HE. 
+
+67. Accessibilitat al medi físic. Supressió de barreres arquitectòniques. Decret 135/1995. Codi d'accessibilitat de Catalunya.
+
+<!-- pàgina 6 -->
+
+# **AJUNTAMENT D’ULLASTRET** 
+
+
+68. El decret d'ecoeficiència dels edificis. PROTECCIÓ DE LA LEGALITAT URBANÍSTICA: 
+
+69. Deure de conservació i règim de declaració de ruïna. Ordres d'execució. 70. Protecció de la legalitat urbanística I. Ordres de suspensió d'obres i i de llicències. Restauració de la realitat física alterada i de l'ordre jurídic vulnerat. 
+
+71. Protecció de la legalitat urbanística II. Disciplina urbanística. Infraccions urbanístiques i sancions. Persones interessades. PROJECTES D'OBRES LOCALS. 72. El reglament d'obres, activitats i serveis dels ens locals. Classificació de les obres ordinàries. Tramitació d'obres locals ordinàries. 73. El projecte d'obres locals I. Avantprojectes i estudis previs. Contingut del projecte. Aprovació, modificació i revisió dels projectes. 
+
+74. El projecte d'obres locals II. Execució de les obres: replanteig, direcció de les obres.Certificacions. 75. El projecte d'obres locals III. Acabament de les obres: recepció, liquidació, documentació i garantia. 
+
+76. Els contractes d'obres. Procediments i formes d'adjudicació. 
+
+77. Els plecs de condicions tècniques en els procediments de contractació. 
+
+78. La modificació del contracte d'obra. 
+
+79. Els contractes de serveis. Procediments i formes d'adjudicació. 
+
+80. La realització i la supervisió dels projectes. Fases i documentació. Bases legals de la supervisió. Aspectes que cal considerar en l'informe de supervisió. 
+
+81. La direcció de les obres. Concepte legal, competències, responsabilitat i tasques de la direcció facultativa. El replantejament. Les certificacions d'obres. Modificacions d'obra i projectes reformats. Revisió de preus. 82. El control administratiu de les obres públiques. Bases legals. Desenvolupament de les obres. Acta d'inici d'obra i replanteig. Recepcions i liquidacions. 83. La Llei 38/1999, de 5 de novembre, d'ordenació de l'edificació (LOE): els agents de l'edificació. Responsabilitats. 
+
+84. Accessibilitat en espais urbans, en els edificis d'ús públic i en els edificis d'ús privat. 85. La Llei de l'habitatge. Emplaçament i construcció dels habitatges. Transmissió de l'habitatge. L'ús, la conservació i la rehabilitació i adaptació de l'habitatge. Foment públic de l'habitatge. 86. Habitatges de protecció oficial de promoció pública. Concepte i classes. Superfície i requisits. Competències. Legislació que cal aplicar. Promoció directa i promoció convinguda. 
+
+87. El finançament de les inversions en obres i serveis de titularitat municipal. 
+
+88. El Pla General d’ordenació urbanística d’Ullastret: Unitats d’actuació i ordenació de les diferents zones en sòl urbà. 
+
+89. El Pla General d’ordenació urbanística d’Ullastret: ordenació de les diferents zones en sòl no urbanitzable. 90. La declaració de BCIN i la protecció del patrimoni històric, arquitectònic i paisatgístic d’Ullastret. 
+
+D’acord a l’article 45 de la Llei 39/2015 LPAC, les successives publicacions relacionades amb aquesta convocatòria de procediment selectiu  s’efectuarà en la web municipal <u>www.ullastret.cat</u> 
+
+Així ho disposo i mano com Alcalde d’Ullastret, 
+
+Josep Miquel Gatius Callís 
+
+Alcalde d’Ullastret 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per JOSEP MIQUEL GATIUS CALLIS - DNI  (AUT) en data 20/05/2021
+

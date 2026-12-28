@@ -14,14 +14,14 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/mediona/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 58,
   "amb_text": 25,
-  "sense_document": 2,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 31,
+  "errors": 32,
   "pagines": 166,
   "ocr": 2,
   "pendents": 0
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/22253818"
+   "fitxa": "https://cido.diba.cat/subvencions/22253818",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-eb2757",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21542080"
+   "fitxa": "https://cido.diba.cat/subvencions/21542080",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-94bf12",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/20337776"
+   "fitxa": "https://cido.diba.cat/subvencions/20337776",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-d3dd98",
@@ -97,12 +100,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2024/05/BASES-BEQUES-ESCOLARS.pdf (https://mediona.cat/wp-content/uploads/2024/05/BASES-BEQUES-ESCOLARS.pdf: <urlopen error timed out>)",
+   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2024/05/BASES-BEQUES-ESCOLARS.pdf (https://mediona.cat/wp-content/uploads/2024/05/BASES-BEQUES-ESCOLARS.pdf: mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-0ca500",
@@ -115,13 +119,14 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-556c8e",
@@ -140,7 +145,8 @@
    "finestra": "1–44",
    "pagines_text": 44,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/18916566"
+   "fitxa": "https://cido.diba.cat/subvencions/18916566",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-37fa56",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/18916566"
+   "fitxa": "https://cido.diba.cat/subvencions/18916566",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-0f085c",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/18916566"
+   "fitxa": "https://cido.diba.cat/subvencions/18916566",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-a687f8",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/17340362"
+   "fitxa": "https://cido.diba.cat/subvencions/17340362",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-edb255",
@@ -211,12 +220,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2024/11/bases-beques-esportives-1.pdf (https://mediona.cat/wp-content/uploads/2024/11/bases-beques-esportives-1.pdf: <urlopen error timed out>)",
+   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2024/11/bases-beques-esportives-1.pdf (https://mediona.cat/wp-content/uploads/2024/11/bases-beques-esportives-1.pdf: mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-c74fed",
@@ -230,12 +240,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2024/05/ANUNCI-BEQUES-ESCOLARS.pdf (https://mediona.cat/wp-content/uploads/2024/05/ANUNCI-BEQUES-ESCOLARS.pdf: mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2024/05/ANUNCI-BEQUES-ESCOLARS.pdf (https://mediona.cat/wp-content/uploads/2024/05/ANUNCI-BEQUES-ESCOLARS.pdf: mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-2f02d0",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/17340317"
+   "fitxa": "https://cido.diba.cat/subvencions/17340317",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-2fd708",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 20,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/17340317"
+   "fitxa": "https://cido.diba.cat/subvencions/17340317",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-3c7f02",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/17340317"
+   "fitxa": "https://cido.diba.cat/subvencions/17340317",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-6bc695",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 20,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/22253818"
+   "fitxa": "https://cido.diba.cat/subvencions/22253818",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-8e950c",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/22253818"
+   "fitxa": "https://cido.diba.cat/subvencions/22253818",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-62d39e",
@@ -344,12 +360,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-ad239c",
@@ -363,12 +380,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-154da2",
@@ -387,7 +405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15985023"
+   "fitxa": "https://cido.diba.cat/subvencions/15985023",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-8eb29e",
@@ -401,12 +420,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2022/09/bequesesportives_bases.pdf (https://mediona.cat/wp-content/uploads/2022/09/bequesesportives_bases.pdf: mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2022/09/bequesesportives_bases.pdf (https://mediona.cat/wp-content/uploads/2022/09/bequesesportives_bases.pdf: mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-f4ec52",
@@ -425,7 +445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15502686"
+   "fitxa": "https://cido.diba.cat/subvencions/15502686",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-98cdea",
@@ -439,12 +460,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2023/05/AJM_beques2324_BASES-BEQUES-ESCOLES-MAIG-2023-I-SEGUENTS.pdf (https://mediona.cat/wp-content/uploads/2023/05/AJM_beques2324_BASES-BEQUES-ESCOLES-MAIG-2023-I-SEGUENTS.pdf: mediona.cat: 10 fallades seguides; no es torna a provar en aq",
+   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2023/05/AJM_beques2324_BASES-BEQUES-ESCOLES-MAIG-2023-I-SEGUENTS.pdf (https://mediona.cat/wp-content/uploads/2023/05/AJM_beques2324_BASES-BEQUES-ESCOLES-MAIG-2023-I-SEGUENTS.pdf: mediona.cat: 15 fallades seguides; no es torna a provar en aq",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-247e33",
@@ -463,7 +485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15502686"
+   "fitxa": "https://cido.diba.cat/subvencions/15502686",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-885cba",
@@ -482,7 +505,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15502686"
+   "fitxa": "https://cido.diba.cat/subvencions/15502686",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-0c5942",
@@ -496,12 +520,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-c493b0",
@@ -515,12 +540,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-7ed59b",
@@ -534,12 +560,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-93a189",
@@ -558,7 +585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13499539"
+   "fitxa": "https://cido.diba.cat/subvencions/13499539",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-265085",
@@ -577,7 +605,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13499364"
+   "fitxa": "https://cido.diba.cat/subvencions/13499364",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-57459e",
@@ -596,7 +625,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13499364"
+   "fitxa": "https://cido.diba.cat/subvencions/13499364",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-7bfcf7",
@@ -615,7 +645,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13499364"
+   "fitxa": "https://cido.diba.cat/subvencions/13499364",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-9294c1",
@@ -629,12 +660,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2022/06/AJM_beques2022_bases.pdf (https://mediona.cat/wp-content/uploads/2022/06/AJM_beques2022_bases.pdf: mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2022/06/AJM_beques2022_bases.pdf (https://mediona.cat/wp-content/uploads/2022/06/AJM_beques2022_bases.pdf: mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-2f6acc",
@@ -653,7 +685,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13354693"
+   "fitxa": "https://cido.diba.cat/subvencions/13354693",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-277ffc",
@@ -667,12 +700,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-aad9fd",
@@ -686,12 +720,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-11f7b3",
@@ -705,12 +740,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2020/10/BASES-REGULADORES-AJUTS-INDIVIDUALS-ESPORTS.-PLE-21012020.pdf (https://mediona.cat/wp-content/uploads/2020/10/BASES-REGULADORES-AJUTS-INDIVIDUALS-ESPORTS.-PLE-21012020.pdf: mediona.cat: 10 fallades seguides; no es torna a provar en ",
+   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2020/10/BASES-REGULADORES-AJUTS-INDIVIDUALS-ESPORTS.-PLE-21012020.pdf (https://mediona.cat/wp-content/uploads/2020/10/BASES-REGULADORES-AJUTS-INDIVIDUALS-ESPORTS.-PLE-21012020.pdf: mediona.cat: 15 fallades seguides; no es torna a provar en ",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-b18df1",
@@ -724,12 +760,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-6640ac",
@@ -743,12 +780,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-7ed299",
@@ -762,12 +800,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://mediona.cat/web/wp-content/uploads/2017/09/BASES-BEQUES-ESCOLES.-maig-2018.pdf (https://mediona.cat/web/wp-content/uploads/2017/09/BASES-BEQUES-ESCOLES.-maig-2018.pdf: mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://mediona.cat/web/wp-content/uploads/2017/09/BASES-BEQUES-ESCOLES.-maig-2018.pdf (https://mediona.cat/web/wp-content/uploads/2017/09/BASES-BEQUES-ESCOLES.-maig-2018.pdf: mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-cfa53b",
@@ -781,12 +820,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-c645e6",
@@ -800,12 +840,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-ef1708",
@@ -819,12 +860,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2020/05/ANUNCI-MOD-BASES-PRESTACIO-COVID-19.pdf (https://mediona.cat/wp-content/uploads/2020/05/ANUNCI-MOD-BASES-PRESTACIO-COVID-19.pdf: mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2020/05/ANUNCI-MOD-BASES-PRESTACIO-COVID-19.pdf (https://mediona.cat/wp-content/uploads/2020/05/ANUNCI-MOD-BASES-PRESTACIO-COVID-19.pdf: mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-b44e23",
@@ -838,12 +880,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-200d4e",
@@ -857,12 +900,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2020/05/Anunci-Base-reguladora.pdf (https://mediona.cat/wp-content/uploads/2020/05/Anunci-Base-reguladora.pdf: mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2020/05/Anunci-Base-reguladora.pdf (https://mediona.cat/wp-content/uploads/2020/05/Anunci-Base-reguladora.pdf: mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-f5e023",
@@ -876,12 +920,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-69d9ed",
@@ -895,12 +940,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2019/10/BASES_REGULADORES_AJUTS_INDIVIDUALS_PRACTICA_ESPORTIVA.pdf (https://mediona.cat/wp-content/uploads/2019/10/BASES_REGULADORES_AJUTS_INDIVIDUALS_PRACTICA_ESPORTIVA.pdf: mediona.cat: 10 fallades seguides; no es torna a provar en aquest",
+   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2019/10/BASES_REGULADORES_AJUTS_INDIVIDUALS_PRACTICA_ESPORTIVA.pdf (https://mediona.cat/wp-content/uploads/2019/10/BASES_REGULADORES_AJUTS_INDIVIDUALS_PRACTICA_ESPORTIVA.pdf: mediona.cat: 15 fallades seguides; no es torna a provar en aquest",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-e38e66",
@@ -914,12 +960,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-16302f",
@@ -933,12 +980,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-017977",
@@ -952,12 +1000,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2018-d081db",
@@ -976,7 +1025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/8018121"
+   "fitxa": "https://cido.diba.cat/subvencions/8018121",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2018-e5d941",
@@ -995,7 +1045,8 @@
    "finestra": "1–2, 7–10, 12–13, 19–20, 22–24, 28–29, 32–33",
    "pagines_text": 17,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/8018121"
+   "fitxa": "https://cido.diba.cat/subvencions/8018121",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2018-4842a9",
@@ -1014,7 +1065,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/8018121"
+   "fitxa": "https://cido.diba.cat/subvencions/8018121",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2018-42017d",
@@ -1033,7 +1085,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2018-99a67b",
@@ -1047,12 +1100,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2017-68257a",
@@ -1066,12 +1120,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://www.mediona.cat/web/wp-content/uploads/2017/10/BASES-REGULADORES-AJUTS-INDIVIDUALS-PRACTICA-ESPORTIVA.pdf (http://www.mediona.cat/web/wp-content/uploads/2017/10/BASES-REGULADORES-AJUTS-INDIVIDUALS-PRACTICA-ESPORTIVA.pdf: mediona.cat: 10 fallades seguides; no es torna a pr",
+   "error": "No s'ha pogut llegir http://www.mediona.cat/web/wp-content/uploads/2017/10/BASES-REGULADORES-AJUTS-INDIVIDUALS-PRACTICA-ESPORTIVA.pdf (http://www.mediona.cat/web/wp-content/uploads/2017/10/BASES-REGULADORES-AJUTS-INDIVIDUALS-PRACTICA-ESPORTIVA.pdf: mediona.cat: 15 fallades seguides; no es torna a pr",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2017-dce076",
@@ -1085,12 +1140,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2016-a5975f",
@@ -1104,12 +1160,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://www.mediona.cat/web/wp-content/uploads/2015/03/BASES-BEQUES-ESCOLES-2016-2017.docx (http://www.mediona.cat/web/wp-content/uploads/2015/03/BASES-BEQUES-ESCOLES-2016-2017.docx: mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir http://www.mediona.cat/web/wp-content/uploads/2015/03/BASES-BEQUES-ESCOLES-2016-2017.docx (http://www.mediona.cat/web/wp-content/uploads/2015/03/BASES-BEQUES-ESCOLES-2016-2017.docx: mediona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2016-70592a",
@@ -1128,7 +1185,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/6440976"
+   "fitxa": "https://cido.diba.cat/subvencions/6440976",
+   "revisat_obsolet": null
   }
  ]
 }
