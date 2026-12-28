@@ -6,14 +6,19 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/agend
 municipi: "08222"
 titol: "Agenda institucional dels alts càrrecs"
 url: "https://seu-e.cat/ca/web/santllorencdhortons/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-institucional-dels-alts-carrecs"
-data: "2026-12-14"
+data: "2026-12-21"
 pagines: 1
-paraules: 22561
+paraules: 22743
 extraccio: "html"
 motor: "6"
 ---
 | Data | Lloc | Horari | Tipus activitat | Grup d'interès | Activitat | Tema | Alt càrrec | Càrrec | Assistents entitat | Altres assistents |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 19-12-2026 | c. Raval | 11.30h | Institucional |  | Acte | acte homenatge a Antoni Esteve Torruella, hortonenc deportat al camp de concentració de Mathausen | YOLANDA MAURI SANCHEZ | 3a Tinent d'Alcalde |  |  |
+| 19-12-2026 | Ajuntament de Vilafranca | 08.00h | Institucional |  | Acte | inauguració de la Fira del Gall | JORDI CATALAN JULIA | Alcalde President |  |  |
+| 18-12-2026 | Sala Taronja | 12.00h | Altres |  | Reunió | Reunió periòdica entre el personal i els polítics | RAMON JULIA BARCELO | 2n Tinent d'Alcalde | Anaïs Boldú Gil |  |
+| 16-12-2026 | Sala Taronja | 17.00h | Institucional |  | Reunió | Junta de Govern | JORDI CATALAN JULIA | Alcalde President | resta de regidors i regidores membres de la Junta de Govern |  |
+| 15-12-2026 | Sala Taronja | 11.00h | Altres |  | Reunió | Comissió paritària Mesa de Negociació | JORDI CATALAN JULIA | Alcalde President | Cristina Ferrer, Ramon Julià i els representants del personal laboral i del personal funcionari |  |
 | 11-12-2026 | CC Joana Raspall | 19.00h | Institucional |  | Reunió | Reunió amb el veïnat del nucli de població | JORDI CATALAN JULIA | Alcalde President | resta de regidors i regidores de l'equip de govern |  |
 | 09-12-2026 | CC Joana Raspall | 20.00h | Altres |  | Reunió | Club de lectura | YOLANDA MAURI SANCHEZ | 3a Tinent d'Alcalde |  |  |
 | 09-12-2026 | Sala Taronja | 17.00h | Institucional |  | Reunió | Junta de Govern | JORDI CATALAN JULIA | Alcalde President | resta de regidors i regidores que formen part de la Junta de Govern |  |

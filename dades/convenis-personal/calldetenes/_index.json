@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/calldetenes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 1,
+  "total": 3,
   "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 2,
   "pagines": 1,
   "ocr": 0,
   "pendents": 0
@@ -29,12 +29,32 @@
  "pendents": 0,
  "documents": [
   {
-   "id": "CV-2022-4eb3ad",
+   "id": "CV-2022-e6cb56",
    "titol": "Ajuntament de Calldetenes, empleats públics",
    "data": "2022-05-19",
-   "url": "https://cido.diba.cat/convenis_collectius/12156255",
+   "url": "http://bop.diba.cat/anunci/3238681",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2021-3539be",
+   "titol": "Ajuntament de Calldetenes, empleats públics — Adhesió (DOGC 8486)",
+   "data": "2021-08-24",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=909197&type=01&language=ca_ES",
    "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=909197&type=01&language=ca_ES",
-   "fitxer": "documents/CV-2022-4eb3ad.md",
+   "fitxer": "documents/CV-2021-3539be.md",
    "pagines": 1,
    "paraules": 271,
    "sha256": "e176295ebeaeabc3",
@@ -45,7 +65,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/convenis_collectius/12156255",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2021-7e56c1",
+   "titol": "Ajuntament de Calldetenes, empleats públics — Adhesió (BOPB 0)",
+   "data": "2021-08-16",
+   "url": "http://bop.diba.cat/anunci/3114347",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

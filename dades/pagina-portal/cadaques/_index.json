@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 237,
@@ -2207,6 +2207,20 @@
    "pdf": "https://www.seu-e.cat/documents/667397/17319053/CERTIFICAT_AI.pdf/7e9a4337-5f35-439f-b498-cf58a714d772"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6e0fba",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17032",
+   "titol": "Ordenança municipal reguladora de les mesures aplicables a l’abastament d’aigua potable i als usos de l’aigua en situació de sequera de l’Ajuntament de Cadaqués - AI",
+   "url": "https://www.seu-e.cat/documents/667397/17319053/Ordenan%C3%A7a_municipal_reguladora_pla_de_sequera.signada.pdf/2f0f9927-a803-4a4c-9e57-7e39ed8243f3",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.seu-e.cat/documents/667397/17319053/Ordenan%C3%A7a_municipal_reguladora_pla_de_sequera.signada.pdf/2f0f9927-a803-4a4c-9e57-7e39ed8243f3 (https://www.seu-e.cat/documents/667397/17319053/Ordenan%C3%A7a_municipal_reguladora_pla_de_sequera.signada.pdf/2f0f9927-a803-4a4c-9e57-7e39ed8243f3: HTTP Error 404: Not Found)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--02b668",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2220,20 +2234,6 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--02b668.md",
    "pdf": "https://www.seu-e.cat/documents/667397/17318700/ANUNCI_CONSULTA_P%C3%9ABLICA_REGLAMENT_DEIXALLERIA.pdf/d74dbbf0-b425-44a6-9fec-23de09f2ee2f"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6e0fba",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17032",
-   "titol": "Ordenança municipal reguladora de les mesures aplicables a l’abastament d’aigua potable i als usos de l’aigua en situació de sequera de l’Ajuntament de Cadaqués - AI",
-   "url": "https://www.seu-e.cat/documents/667397/17319053/Ordenan%C3%A7a_municipal_reguladora_pla_de_sequera.signada.pdf/2f0f9927-a803-4a4c-9e57-7e39ed8243f3",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.seu-e.cat/documents/667397/17319053/Ordenan%C3%A7a_municipal_reguladora_pla_de_sequera.signada.pdf/2f0f9927-a803-4a4c-9e57-7e39ed8243f3 (https://www.seu-e.cat/documents/667397/17319053/Ordenan%C3%A7a_municipal_reguladora_pla_de_sequera.signada.pdf/2f0f9927-a803-4a4c-9e57-7e39ed8243f3: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4640a7",
@@ -2252,22 +2252,6 @@
    "pdf": "https://www.seu-e.cat/documents/667397/17319053/AI+DOGC+9135+04042024.pdf/2321d3a0-30ec-485e-a818-24e51d2405d5"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2123d3",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17032",
-   "titol": "Anunci AI BOP 64 de 02.04.2024",
-   "url": "https://www.seu-e.cat/documents/667397/17319053/AI_BOP_64_04042024.pdf/1ab14094-bc9a-40f2-9bc8-74cd2e8e370c",
-   "pagines": 1,
-   "paraules": 355,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2123d3.md",
-   "data": "2024",
-   "pdf": "https://www.seu-e.cat/documents/667397/17319053/AI_BOP_64_04042024.pdf/1ab14094-bc9a-40f2-9bc8-74cd2e8e370c"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--72943c",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2282,6 +2266,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--72943c.md",
    "data": "2024",
    "pdf": "https://www.seu-e.cat/documents/667397/17319053/AD_BOP_99_DE_22052024.pdf/22c79d0e-d4c2-40e5-a0d2-f3f9dd8020a3"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--768bea",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17032",
+   "titol": "Ordenança municipal reguladora de les mesures aplicables a l'abastament d'aigua potable i als usos de l'aigua en situació de sequera de l’Ajuntament de Cadaqués - APROVACIÓ DEFINITIVA",
+   "url": "https://www.seu-e.cat/documents/667397/17319053/Ord_Sequera__DEF_.pdf/c59794fb-1d88-42bc-a214-cea47c73ab1f",
+   "pagines": 11,
+   "paraules": 5693,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--768bea.md",
+   "pdf": "https://www.seu-e.cat/documents/667397/17319053/Ord_Sequera__DEF_.pdf/c59794fb-1d88-42bc-a214-cea47c73ab1f"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--50fcc2",
@@ -2300,21 +2299,6 @@
    "pdf": "https://www.seu-e.cat/documents/667397/17318700/CERT_PLE_PLA_ANUAL_NORMATIU.pdf/fff31caf-b82c-49be-ba96-92c1a1fac85b"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--768bea",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17032",
-   "titol": "Ordenança municipal reguladora de les mesures aplicables a l'abastament d'aigua potable i als usos de l'aigua en situació de sequera de l’Ajuntament de Cadaqués - APROVACIÓ DEFINITIVA",
-   "url": "https://www.seu-e.cat/documents/667397/17319053/Ord_Sequera__DEF_.pdf/c59794fb-1d88-42bc-a214-cea47c73ab1f",
-   "pagines": 11,
-   "paraules": 5693,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--768bea.md",
-   "pdf": "https://www.seu-e.cat/documents/667397/17319053/Ord_Sequera__DEF_.pdf/c59794fb-1d88-42bc-a214-cea47c73ab1f"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c10231",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2331,21 +2315,6 @@
    "pdf": "https://www.seu-e.cat/documents/667397/17318700/PLA_ANUAL_NORMATIU_2025_signat.pdf/9f72df0f-0917-463a-8d20-47768572823e"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--4018aa",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
-   "ine": "17032",
-   "titol": "PLA DE PREVENCIO D'INCENDIS FORESTALS DE CADAQUES",
-   "url": "https://www.seu-e.cat/documents/667397/0/PPIF_PLA_PREVENCIO_INCENDIS_FORESTALS_CADAQUES.pdf/eecdcdd1-2d5d-489b-84c6-72e34a959b09",
-   "pagines": 99,
-   "paraules": 38542,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--4018aa.md",
-   "pdf": "https://www.seu-e.cat/documents/667397/0/PPIF_PLA_PREVENCIO_INCENDIS_FORESTALS_CADAQUES.pdf/eecdcdd1-2d5d-489b-84c6-72e34a959b09"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--ee73ca",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2359,6 +2328,21 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--ee73ca.md",
    "pdf": "https://www.seu-e.cat/documents/667397/19781501/PROGRAMA_GESTIO_COLONIES_FELINES_CADAQUES.pdf/2a12e228-11d8-4aa2-b722-d85234b2b449"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--4018aa",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "17032",
+   "titol": "PLA DE PREVENCIO D'INCENDIS FORESTALS DE CADAQUES",
+   "url": "https://www.seu-e.cat/documents/667397/0/PPIF_PLA_PREVENCIO_INCENDIS_FORESTALS_CADAQUES.pdf/eecdcdd1-2d5d-489b-84c6-72e34a959b09",
+   "pagines": 99,
+   "paraules": 38542,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--4018aa.md",
+   "pdf": "https://www.seu-e.cat/documents/667397/0/PPIF_PLA_PREVENCIO_INCENDIS_FORESTALS_CADAQUES.pdf/eecdcdd1-2d5d-489b-84c6-72e34a959b09"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--cab28c",
@@ -2407,20 +2391,6 @@
    "pdf": "https://www.seu-e.cat/documents/667397/20051076/PROTOCOL+D%27ABORDATGE+DE+LES+VIOL%C3%88NCIES+MASCLISTES+I+LGTBIF%C3%92BIQUES+ALS+ESPAIS+P%C3%9ABLICS+D%27OCI+DE+L%27ALT+EMPORD%C3%80.pdf/588f8bfe-7e95-4b61-98bb-604147f0608d"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--fa6df7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
-   "ine": "17032",
-   "titol": "PROTOCOL DE SEGURETAT CONTRA LES VIOLÈNCIES SEXUALS EN ENTORNS D'OCI, ESPAI PÚBLIC I TRANSPORTS",
-   "url": "https://seu-e.cat/documents/667397/0/PROTOCOL_SEGURETAT_CONTRA_VIOLENCIES_SEXUALS_ENTORN_OCI.pdf/7b2d5f8a-e2d1-4e8e-ae42-31519f65c9c7",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/667397/0/PROTOCOL_SEGURETAT_CONTRA_VIOLENCIES_SEXUALS_ENTORN_OCI.pdf/7b2d5f8a-e2d1-4e8e-ae42-31519f65c9c7 (https://seu-e.cat/documents/667397/0/PROTOCOL_SEGURETAT_CONTRA_VIOLENCIES_SEXUALS_ENTORN_OCI.pdf/7b2d5f8a-e2d1-4e8e-ae42-31519f65c9c7: HTTP Error 404: Not Found)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--d7ca0c",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2434,6 +2404,20 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--d7ca0c.md",
    "pdf": "https://seu-e.cat/documents/667397/0/LEGALITZACIO_CAMERES_VIDEOVIGIL%C3%80NCIA.pdf/d0513e03-aeaf-4318-a4af-3a4be8fba2b1"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--fa6df7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "17032",
+   "titol": "PROTOCOL DE SEGURETAT CONTRA LES VIOLÈNCIES SEXUALS EN ENTORNS D'OCI, ESPAI PÚBLIC I TRANSPORTS",
+   "url": "https://seu-e.cat/documents/667397/0/PROTOCOL_SEGURETAT_CONTRA_VIOLENCIES_SEXUALS_ENTORN_OCI.pdf/7b2d5f8a-e2d1-4e8e-ae42-31519f65c9c7",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/667397/0/PROTOCOL_SEGURETAT_CONTRA_VIOLENCIES_SEXUALS_ENTORN_OCI.pdf/7b2d5f8a-e2d1-4e8e-ae42-31519f65c9c7 (https://seu-e.cat/documents/667397/0/PROTOCOL_SEGURETAT_CONTRA_VIOLENCIES_SEXUALS_ENTORN_OCI.pdf/7b2d5f8a-e2d1-4e8e-ae42-31519f65c9c7: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--d33c81",
@@ -3956,6 +3940,22 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia--f2a565.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2123d3",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17032",
+   "titol": "Anunci AI BOP 64 de 02.04.2024",
+   "url": "https://www.seu-e.cat/documents/667397/17319053/AI_BOP_64_04042024.pdf/1ab14094-bc9a-40f2-9bc8-74cd2e8e370c",
+   "pagines": 1,
+   "paraules": 355,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2123d3.md",
+   "data": "2024",
+   "pdf": "https://www.seu-e.cat/documents/667397/17319053/AI_BOP_64_04042024.pdf/1ab14094-bc9a-40f2-9bc8-74cd2e8e370c"
   }
  ],
  "pendents": 2

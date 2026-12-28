@@ -14,15 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/lavalldenbas/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 176,
-  "amb_text": 65,
+  "amb_text": 105,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 111,
-  "pagines": 1018,
+  "errors": 71,
+  "pagines": 1159,
   "ocr": 1,
   "pendents": 0
  },
@@ -33,95 +33,100 @@
    "titol": "Reglament d'ús del magatzem d'entitats",
    "data": "2026-12-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010491.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010491.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010491.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010491.pdf",
+   "fitxer": "documents/OR-2026-0701b4.md",
+   "pagines": 1,
+   "paraules": 233,
+   "sha256": "06c44b9b284dec43",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/22625912",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-02381e",
    "titol": "Planejament urbanístic — Aprovació inicial — 18a modificació del Pla d'ordenació urbanística municipal (BOPG 236)",
    "data": "2026-12-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010492.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010492.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010492.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010492.pdf",
+   "fitxer": "documents/OR-2026-02381e.md",
+   "pagines": 1,
+   "paraules": 278,
+   "sha256": "1f6555fc62d6a83f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-f6ae33",
    "titol": "Planejament urbanístic",
    "data": "2026-12-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010481.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010481.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010481.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/236/2026236010481.pdf",
+   "fitxer": "documents/OR-2026-f6ae33.md",
+   "pagines": 1,
+   "paraules": 207,
+   "sha256": "e6892cd01e33e169",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-ddb94d",
    "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic per a la rehabilitació del Mas els Bertrans (BOPG 194)",
    "data": "2026-10-08",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/194/202619408546.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/194/202619408546.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/194/202619408546.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/194/202619408546.pdf",
+   "fitxer": "documents/OR-2026-ddb94d.md",
+   "pagines": 1,
+   "paraules": 225,
+   "sha256": "c689adaf58cfd0d9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-ce368b",
    "titol": "Ordenança de l'ús de la pista municipal de pàdel de Sant Privat d'en Bas",
    "data": "2026-10-08",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/194/202619408545.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/194/202619408545.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/194/202619408545.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/194/202619408545.pdf",
+   "fitxer": "documents/OR-2026-ce368b.md",
+   "pagines": 1,
+   "paraules": 243,
+   "sha256": "6a878f72b2c7a5ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/22298687",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-34c39d",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-64e7d2",
@@ -159,26 +165,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21464873"
+   "fitxa": "https://cido.diba.cat/normativa_local/21464873",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-10f86b",
    "titol": "Reglament del servei d'abastament d'aigua potable i clavegueram — Aprovació definitiva (BOPG 181)",
    "data": "2026-09-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/181/202618108084.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/181/202618108084.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/181/202618108084.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/181/202618108084.pdf",
+   "fitxer": "documents/OR-2026-10f86b.md",
+   "pagines": 96,
+   "paraules": 39155,
+   "sha256": "911ea12f69e9b50a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 96,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21464873",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-66720a",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-cc22c1",
@@ -216,45 +225,48 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-e06c37",
    "titol": "Planejament urbanístic — Aprovació inicial — Pla de millora urbana per a la regulació de la composició volumètrica de l'àmbit de Can Casas (Can Trona) (BOPG 155)",
    "data": "2026-08-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/155/202615507153.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/155/202615507153.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/155/202615507153.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/155/202615507153.pdf",
+   "fitxer": "documents/OR-2026-e06c37.md",
+   "pagines": 1,
+   "paraules": 198,
+   "sha256": "c1a0167cb8d661b8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-44ef2f",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — 17a modificació del Pla d'ordenació urbanística municipal (POUM) (BOPG 154)",
    "data": "2026-08-12",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/154/202615407125.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/154/202615407125.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/154/202615407125.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/154/202615407125.pdf",
+   "fitxer": "documents/OR-2026-44ef2f.md",
+   "pagines": 1,
+   "paraules": 282,
+   "sha256": "dd8b21d0d586cb3b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-ac2d64",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-9f15f1",
@@ -292,26 +305,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6271428"
+   "fitxa": "https://cido.diba.cat/normativa_local/6271428",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-0e83d1",
    "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic Can Iglesias (BOPG 107)",
    "data": "2026-06-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/107/202610704721.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/107/202610704721.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/107/202610704721.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/107/202610704721.pdf",
+   "fitxer": "documents/OR-2026-0e83d1.md",
+   "pagines": 1,
+   "paraules": 197,
+   "sha256": "715135436e1b2c6d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-c2cc4c",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-1edf57",
@@ -349,26 +365,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-d4350f",
    "titol": "Reglament del servei d'abastament d'aigua potable i clavegueram — Aprovació inicial (BOPG 78)",
    "data": "2026-04-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/78/20267803156.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/78/20267803156.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/78/20267803156.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/78/20267803156.pdf",
+   "fitxer": "documents/OR-2026-d4350f.md",
+   "pagines": 1,
+   "paraules": 464,
+   "sha256": "2ae185092a67f315",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21464873",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-953524",
@@ -387,7 +405,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21464873"
+   "fitxa": "https://cido.diba.cat/normativa_local/21464873",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-fcb392",
@@ -406,7 +425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-1c766f",
@@ -425,7 +445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-2f8fef",
@@ -444,7 +465,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-940c08",
@@ -463,7 +485,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-af2b12",
@@ -482,7 +505,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-29b5b5",
@@ -501,7 +525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-f6fef4",
@@ -520,7 +545,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-486ca8",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-c8215a",
@@ -558,45 +585,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-4bb79a",
    "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic per ajustar l'ordenació dels usos de la zona d'equipaments de Sant Privat d'en Bas (BOPG 71)",
    "data": "2025-04-11",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/71/20257103068.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/71/20257103068.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/71/20257103068.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/71/20257103068.pdf",
+   "fitxer": "documents/OR-2025-4bb79a.md",
+   "pagines": 1,
+   "paraules": 245,
+   "sha256": "367d822ea7ce1d2f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-2cd517",
    "titol": "Planejament urbanístic — Aprovació inicial — 16a modificació del Pla d'ordenació urbanística municipal (POUM) (BOPG 71)",
    "data": "2025-04-11",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/71/20257103078.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/71/20257103078.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/71/20257103078.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/71/20257103078.pdf",
+   "fitxer": "documents/OR-2025-2cd517.md",
+   "pagines": 1,
+   "paraules": 279,
+   "sha256": "ff921129cc57ddc7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-00a48b",
@@ -615,7 +645,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-8f4def",
@@ -634,7 +665,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-725a72",
@@ -653,7 +685,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-d56efd",
@@ -672,7 +705,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-5c0ed6",
@@ -691,7 +725,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-168b2c",
@@ -710,7 +745,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-39bff6",
@@ -729,7 +765,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-4594cb",
@@ -748,7 +785,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11263524"
+   "fitxa": "https://cido.diba.cat/normativa_local/11263524",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-88151e",
@@ -767,7 +805,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-ea4cd8",
@@ -786,45 +825,48 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-ef36cc",
    "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic Can Guidic (BOPG 156)",
    "data": "2024-08-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607112.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607112.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607112.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607112.pdf",
+   "fitxer": "documents/OR-2024-ef36cc.md",
+   "pagines": 1,
+   "paraules": 210,
+   "sha256": "d9a8a5db9746b579",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-95333e",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — 15a modificació del Pla d'ordenació urbanística municipal (POUM) (BOPG 154)",
    "data": "2024-08-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/154/202415407029.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/154/202415407029.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/154/202415407029.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/154/202415407029.pdf",
+   "fitxer": "documents/OR-2024-95333e.md",
+   "pagines": 1,
+   "paraules": 279,
+   "sha256": "0b1be31cab6ce9ec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-18a8d2",
@@ -843,26 +885,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-dba082",
    "titol": "Planejament urbanístic — Aprovació inicial — 14a modificació del Pla d'ordenació urbanística municipal (POUM) (BOPG 116)",
    "data": "2024-06-14",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/116/202411605112.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/116/202411605112.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/116/202411605112.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/116/202411605112.pdf",
+   "fitxer": "documents/OR-2024-dba082.md",
+   "pagines": 1,
+   "paraules": 282,
+   "sha256": "5b932491ee9eab6c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-da21fe",
@@ -881,7 +925,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-2b3789",
@@ -900,7 +945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16861536"
+   "fitxa": "https://cido.diba.cat/normativa_local/16861536",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-094f0f",
@@ -919,7 +965,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16861256"
+   "fitxa": "https://cido.diba.cat/normativa_local/16861256",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-c9f496",
@@ -938,7 +985,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-5eddf3",
@@ -957,7 +1005,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-d0ea6c",
@@ -976,7 +1025,8 @@
    "finestra": null,
    "pagines_text": 741,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19484133"
+   "fitxa": "https://cido.diba.cat/normativa_local/19484133",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-cd12f0",
@@ -995,26 +1045,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-32dcf0",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — 13a modificació del Pla d'ordenació urbanística municipal (BOPG 29)",
    "data": "2024-02-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/29/2024290933.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/29/2024290933.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/29/2024290933.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/29/2024290933.pdf",
+   "fitxer": "documents/OR-2024-32dcf0.md",
+   "pagines": 1,
+   "paraules": 278,
+   "sha256": "d64ba19ac41759c2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-6a9936",
@@ -1033,26 +1085,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-d1a830",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla de millora urbana PMU- j1 Nucli antic de Joanetes (BOPG 244)",
    "data": "2023-12-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/244/2023244010798.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/244/2023244010798.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/244/2023244010798.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/244/2023244010798.pdf",
+   "fitxer": "documents/OR-2023-d1a830.md",
+   "pagines": 1,
+   "paraules": 181,
+   "sha256": "db90bd37649f3121",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-655e68",
@@ -1071,7 +1125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15940906"
+   "fitxa": "https://cido.diba.cat/normativa_local/15940906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-7cc824",
@@ -1090,7 +1145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-a0a969",
@@ -1109,7 +1165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15478848"
+   "fitxa": "https://cido.diba.cat/normativa_local/15478848",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-de3dee",
@@ -1128,7 +1185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-d9bf0b",
@@ -1147,7 +1205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15478889"
+   "fitxa": "https://cido.diba.cat/normativa_local/15478889",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-282081",
@@ -1166,7 +1225,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-bc8f29",
@@ -1185,7 +1245,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-36b085",
@@ -1204,7 +1265,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-d16cda",
@@ -1223,7 +1285,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-702e47",
@@ -1242,7 +1305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14222063"
+   "fitxa": "https://cido.diba.cat/normativa_local/14222063",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-e5a194",
@@ -1261,7 +1325,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-2e82cd",
@@ -1280,7 +1345,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-9f048a",
@@ -1299,7 +1365,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-9f1f0a",
@@ -1318,7 +1385,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-705ce3",
@@ -1337,7 +1405,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-250c06",
@@ -1356,26 +1425,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-6aede3",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — 12a modificació del Pla d'ordenació urbanística municipal (BOPG 73)",
    "data": "2022-04-14",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/73/20227302944.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/73/20227302944.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/73/20227302944.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/73/20227302944.pdf",
+   "fitxer": "documents/OR-2022-6aede3.md",
+   "pagines": 1,
+   "paraules": 274,
+   "sha256": "276a822734734e6b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-37248a",
@@ -1394,7 +1465,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-9eee45",
@@ -1413,26 +1485,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12358264"
+   "fitxa": "https://cido.diba.cat/normativa_local/12358264",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-e51f1a",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — Conveni de gestió urbanística per l'adquisició de la Rectoria de Sant Privat i terrenys adjacents (BOPG 242)",
    "data": "2021-12-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/242/2021242010501.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/242/2021242010501.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/242/2021242010501.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/242/2021242010501.pdf",
+   "fitxer": "documents/OR-2021-e51f1a.md",
+   "pagines": 1,
+   "paraules": 243,
+   "sha256": "21216677ad923701",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-3d694c",
@@ -1451,7 +1525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-f1af80",
@@ -1470,7 +1545,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-9bae79",
@@ -1489,7 +1565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12171256"
+   "fitxa": "https://cido.diba.cat/normativa_local/12171256",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-c9d086",
@@ -1508,26 +1585,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-240b1b",
    "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic d'ordenació dels volums de la casa i la cabanya del mas Els Goigs (BOPG 198)",
    "data": "2021-10-14",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/198/202119808503.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/198/202119808503.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/198/202119808503.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/198/202119808503.pdf",
+   "fitxer": "documents/OR-2021-240b1b.md",
+   "pagines": 1,
+   "paraules": 204,
+   "sha256": "77103ee1575dfd3b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-a233ac",
@@ -1546,7 +1625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-06e8e6",
@@ -1565,7 +1645,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-028d70",
@@ -1584,45 +1665,48 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-dfa914",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — 11a modificació del Pla d'ordenació urbanística municipal (POUM) (BOPG 101)",
    "data": "2021-05-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/101/202110104377.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/101/202110104377.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/101/202110104377.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/101/202110104377.pdf",
+   "fitxer": "documents/OR-2021-dfa914.md",
+   "pagines": 1,
+   "paraules": 355,
+   "sha256": "00b0fce3e8d2d697",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-d5b577",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — 10a modificació del Pla d'ordenació urbanística municipal (POUM) (BOPG 101)",
    "data": "2021-05-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/101/202110104375.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/101/202110104375.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/101/202110104375.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/101/202110104375.pdf",
+   "fitxer": "documents/OR-2021-d5b577.md",
+   "pagines": 1,
+   "paraules": 283,
+   "sha256": "7aa386ba038f39a8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-7db14b",
@@ -1641,7 +1725,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-d35b32",
@@ -1660,7 +1745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-45b3f4",
@@ -1679,7 +1765,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-0645e7",
@@ -1698,7 +1785,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-fe9190",
@@ -1717,7 +1805,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-ec6b9e",
@@ -1736,7 +1825,8 @@
    "finestra": null,
    "pagines_text": 65,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19456895"
+   "fitxa": "https://cido.diba.cat/normativa_local/19456895",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-278a60",
@@ -1755,26 +1845,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-9d376d",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla especial urbanístic SAT Pascol 877 CAT (BOPG 201)",
    "data": "2020-10-19",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/201/202020107367.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/201/202020107367.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/201/202020107367.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/201/202020107367.pdf",
+   "fitxer": "documents/OR-2020-9d376d.md",
+   "pagines": 1,
+   "paraules": 193,
+   "sha256": "31404d395a1d2e6f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-b96f94",
@@ -1793,7 +1885,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10259264"
+   "fitxa": "https://cido.diba.cat/normativa_local/10259264",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-b356f2",
@@ -1812,7 +1905,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10259280"
+   "fitxa": "https://cido.diba.cat/normativa_local/10259280",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-2cb7fa",
@@ -1831,7 +1925,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-2a5b5f",
@@ -1850,7 +1945,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-8ac4ef",
@@ -1869,7 +1965,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-53ee8a",
@@ -1888,7 +1985,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9977587"
+   "fitxa": "https://cido.diba.cat/normativa_local/9977587",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-ff86d7",
@@ -1907,7 +2005,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-99b24a",
@@ -1926,7 +2025,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-e6045e",
@@ -1945,7 +2045,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9977587"
+   "fitxa": "https://cido.diba.cat/normativa_local/9977587",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-478b7b",
@@ -1964,26 +2065,28 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9977587"
+   "fitxa": "https://cido.diba.cat/normativa_local/9977587",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-6a5a76",
    "titol": "Planejament urbanístic — Aprovació inicial — 2a modificació del Pla especial urbanístic Mas la Coromina (BOPG 75)",
    "data": "2020-04-17",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/75/20207502404.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/75/20207502404.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/75/20207502404.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/75/20207502404.pdf",
+   "fitxer": "documents/OR-2020-6a5a76.md",
+   "pagines": 1,
+   "paraules": 156,
+   "sha256": "1fa41063684656c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-2b0f2b",
@@ -2002,7 +2105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-9431d0",
@@ -2021,7 +2125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9977587"
+   "fitxa": "https://cido.diba.cat/normativa_local/9977587",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-f6b838",
@@ -2040,7 +2145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-347c93",
@@ -2059,26 +2165,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-7ddfb2",
    "titol": "Planejament urbanístic — Aprovació inicial — Pla de millora urbana Muse4 - Can Rafalot (BOPG 27)",
    "data": "2020-02-10",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/27/2020270792.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/27/2020270792.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/27/2020270792.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/27/2020270792.pdf",
+   "fitxer": "documents/OR-2020-7ddfb2.md",
+   "pagines": 1,
+   "paraules": 145,
+   "sha256": "d51a81d92215f4c2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-0305be",
@@ -2097,7 +2205,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-00f757",
@@ -2116,7 +2225,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-95b566",
@@ -2135,7 +2245,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-3c0cdc",
@@ -2154,7 +2265,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-a8fc00",
@@ -2173,26 +2285,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-a441af",
    "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic entorn de Mas Sobeies (BOPG 97)",
    "data": "2019-05-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/97/20199703871.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/97/20199703871.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/97/20199703871.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/97/20199703871.pdf",
+   "fitxer": "documents/OR-2019-a441af.md",
+   "pagines": 1,
+   "paraules": 116,
+   "sha256": "bd63f9c6e051a114",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-67389f",
@@ -2211,26 +2325,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-5a5d99",
    "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic Can Periques - Les Brides (BOPG 97)",
    "data": "2019-05-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/97/20199703870.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/97/20199703870.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/97/20199703870.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/97/20199703870.pdf",
+   "fitxer": "documents/OR-2019-5a5d99.md",
+   "pagines": 1,
+   "paraules": 116,
+   "sha256": "181e5e5ff0f31741",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-4c6387",
@@ -2249,26 +2365,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-a6e868",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — 9a modificació del Pla d'ordenació urbanística municipal (BOPG 97)",
    "data": "2019-05-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/97/20199703868.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/97/20199703868.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/97/20199703868.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/97/20199703868.pdf",
+   "fitxer": "documents/OR-2019-a6e868.md",
+   "pagines": 1,
+   "paraules": 117,
+   "sha256": "a9f7c7a83a221a92",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-c37505",
@@ -2287,26 +2405,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-758215",
    "titol": "Reglament d'ús dels locals socials — Aprovació inicial de modificació (BOPG 72)",
    "data": "2019-04-11",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/72/20197202665.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/72/20197202665.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/72/20197202665.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/72/20197202665.pdf",
+   "fitxer": "documents/OR-2019-758215.md",
+   "pagines": 1,
+   "paraules": 202,
+   "sha256": "6dd913896d05e47a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6271428",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-5822dc",
@@ -2325,7 +2445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-37ccdb",
@@ -2344,7 +2465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7956202"
+   "fitxa": "https://cido.diba.cat/normativa_local/7956202",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-66e571",
@@ -2363,7 +2485,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-675b11",
@@ -2382,7 +2505,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-65bacb",
@@ -2401,7 +2525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-82ae31",
@@ -2420,7 +2545,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7956202"
+   "fitxa": "https://cido.diba.cat/normativa_local/7956202",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-7c0604",
@@ -2439,26 +2565,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-0ce823",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla de millora urbana de Joanetes (PMUj1) (BOPG 92)",
    "data": "2018-05-14",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/92/20189204078.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/92/20189204078.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/92/20189204078.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/92/20189204078.pdf",
+   "fitxer": "documents/OR-2018-0ce823.md",
+   "pagines": 1,
+   "paraules": 116,
+   "sha256": "6922a6ffe42b0165",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-f2bbec",
@@ -2477,7 +2605,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-d0faaf",
@@ -2496,7 +2625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-47d413",
@@ -2515,7 +2645,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-8a250b",
@@ -2534,7 +2665,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-c26c93",
@@ -2553,7 +2685,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7494309"
+   "fitxa": "https://cido.diba.cat/normativa_local/7494309",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-522f66",
@@ -2572,7 +2705,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-b23279",
@@ -2591,26 +2725,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-6c2bd7",
    "titol": "Planejament urbanístic — Aprovació inicial — Conveni urbanístic de gestió anticipada de terrenys destinats a zona verda (Polígon de La Serra) (BOPG 221)",
    "data": "2017-11-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/221/201722109553.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/221/201722109553.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/221/201722109553.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/221/201722109553.pdf",
+   "fitxer": "documents/OR-2017-6c2bd7.md",
+   "pagines": 1,
+   "paraules": 106,
+   "sha256": "d86c5949c44742b3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-e3c449",
@@ -2629,26 +2765,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-75f465",
    "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic de Can Periques-Les Brides (BOPG 150)",
    "data": "2017-08-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/150/201715006768.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/150/201715006768.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/150/201715006768.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/150/201715006768.pdf",
+   "fitxer": "documents/OR-2017-75f465.md",
+   "pagines": 1,
+   "paraules": 87,
+   "sha256": "6d401c7df0d1c5b4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-568a5e",
@@ -2667,7 +2805,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-bba2ee",
@@ -2686,45 +2825,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-b9183c",
    "titol": "Planejament urbanístic — Aprovació inicial — Conveni de gestió urbanística de cessió de la rectoria de Sant Privat d'en Bas i terrenys adjacents (BOPG 114)",
    "data": "2017-06-15",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/114/201711404999.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/114/201711404999.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/114/201711404999.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/114/201711404999.pdf",
+   "fitxer": "documents/OR-2017-b9183c.md",
+   "pagines": 1,
+   "paraules": 109,
+   "sha256": "775c12ac71d25ac1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-e45a6d",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — 9a modificació del Pla d'ordenació urbanística municipal relativa a diverses esmenes arran de les previsions del PE dels Hostalets (BOPG 114)",
    "data": "2017-06-15",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/114/201711405003.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/114/201711405003.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/114/201711405003.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/114/201711405003.pdf",
+   "fitxer": "documents/OR-2017-e45a6d.md",
+   "pagines": 1,
+   "paraules": 133,
+   "sha256": "6dfeba77da153bb7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-4fc8fd",
@@ -2743,26 +2885,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-9d3856",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — 7a modificació del Pla d'ordenació urbanística municipal relativa a la zona industrial la Serra (BOPG 62)",
    "data": "2017-03-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/62/20176202391.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/62/20176202391.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/62/20176202391.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/62/20176202391.pdf",
+   "fitxer": "documents/OR-2017-9d3856.md",
+   "pagines": 1,
+   "paraules": 121,
+   "sha256": "82002ccaf60396b8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-7d596c",
@@ -2781,26 +2925,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-e27f83",
    "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic d'ampliació de les instal·lacions ramaderes de l'explotació Tinosell (BOPG 45)",
    "data": "2017-03-06",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/45/20174501658.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/45/20174501658.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/45/20174501658.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/45/20174501658.pdf",
+   "fitxer": "documents/OR-2017-e27f83.md",
+   "pagines": 1,
+   "paraules": 94,
+   "sha256": "6ffccfded34b40ec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-db24eb",
@@ -2819,26 +2965,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-75b900",
    "titol": "Reglament d'ús dels locals socials — Aprovació inicial de modificació (BOPG 10)",
    "data": "2017-01-16",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/10/2017100106.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/10/2017100106.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/10/2017100106.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/10/2017100106.pdf",
+   "fitxer": "documents/OR-2017-75b900.md",
+   "pagines": 1,
+   "paraules": 103,
+   "sha256": "f28427bd52788d1a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6271428",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-39ee8c",
@@ -2857,26 +3005,28 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6589471"
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-1c5463",
    "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic Mas l'Estornella de Joanetes (BOPG 191)",
    "data": "2016-10-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/191/201619108187.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/191/201619108187.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/191/201619108187.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/191/201619108187.pdf",
+   "fitxer": "documents/OR-2016-1c5463.md",
+   "pagines": 1,
+   "paraules": 113,
+   "sha256": "eb6680feea45885a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6589471",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-4495e6",
@@ -2895,7 +3045,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-77d237",
@@ -2914,7 +3065,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-5b80cd",
@@ -2933,26 +3085,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-1b7e8c",
    "titol": "Reglament d'ús dels locals socials — Aprovació definitiva (BOPG 45)",
    "data": "2016-03-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/45/20164501649.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/45/20164501649.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/45/20164501649.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/45/20164501649.pdf",
+   "fitxer": "documents/OR-2016-1b7e8c.md",
+   "pagines": 7,
+   "paraules": 2720,
+   "sha256": "32a7097d0bd8a1b8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6271428",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-3ac7e1",
@@ -2971,26 +3125,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-a263e6",
    "titol": "Reglament d'ús dels locals socials — Aprovació inicial (BOPG 8)",
    "data": "2016-01-14",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/8/20168036.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/8/20168036.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/8/20168036.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/8/20168036.pdf",
+   "fitxer": "documents/OR-2016-a263e6.md",
+   "pagines": 1,
+   "paraules": 96,
+   "sha256": "54a69edb04dd3537",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6271428",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-4f1046",
@@ -3009,7 +3165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-c9b642",
@@ -3028,7 +3185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-66c58e",
@@ -3047,7 +3205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-789c2c",
@@ -3066,7 +3225,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-331a5f",
@@ -3085,7 +3245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/401539"
+   "fitxa": "https://cido.diba.cat/normativa_local/401539",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-7987a3",
@@ -3104,7 +3265,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-48fdf9",
@@ -3123,7 +3285,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-954e66",
@@ -3142,7 +3305,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-d2a734",
@@ -3161,7 +3325,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-f54ce4",
@@ -3180,7 +3345,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-cec304",
@@ -3199,7 +3365,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-a9f57f",
@@ -3218,7 +3385,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-915efe",
@@ -3237,7 +3405,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2007-5ef762",
@@ -3256,7 +3425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2007-38eb27",
@@ -3275,7 +3445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2007-951b3b",
@@ -3294,7 +3465,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2006-cb388a",
@@ -3313,7 +3485,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2004-1a4d82",
@@ -3332,7 +3505,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2004-d88735",
@@ -3351,7 +3525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2001-0bfa0e",
@@ -3370,7 +3545,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

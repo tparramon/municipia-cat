@@ -1,0 +1,72 @@
+{
+ "municipi": {
+  "ine": "25038",
+  "nom": "Aitona",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.aitona.cat",
+  "slug_portal": "aitona"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/aitona/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-28",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 37,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2015-3c853e",
+   "titol": "Ajuntament d'Aitona, personal laboral",
+   "data": "2015-04-23",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_77_3848",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_77_3848",
+   "fitxer": "documents/CV-2015-3c853e.md",
+   "pagines": 19,
+   "paraules": 9630,
+   "sha256": "a1b5ecf954bafd8a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/6053341",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2015-45aade",
+   "titol": "Ajuntament d'Aitona, personal funcionari",
+   "data": "2015-04-23",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_77_3847",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_77_3847",
+   "fitxer": "documents/CV-2015-45aade.md",
+   "pagines": 18,
+   "paraules": 9150,
+   "sha256": "6e66e0c49ccaa861",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/6053347",
+   "revisat_obsolet": null
+  }
+ ]
+}

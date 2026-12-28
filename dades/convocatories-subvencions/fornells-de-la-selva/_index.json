@@ -14,15 +14,15 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/fornellsdelaselva/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 11,
-  "amb_text": 2,
+  "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 9,
-  "pagines": 5,
+  "errors": 6,
+  "pagines": 13,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21770298"
+   "fitxa": "https://cido.diba.cat/subvencions/21770298",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-4ee093",
@@ -64,26 +65,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-21c4a1",
    "titol": "Pla estratègic de subvencions",
    "data": "2022-03-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/58/20225802266.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/58/20225802266.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/58/20225802266.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/58/20225802266.pdf",
+   "fitxer": "documents/CS-2022-21c4a1.md",
+   "pagines": 1,
+   "paraules": 147,
+   "sha256": "6dd9064d94d59aee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/13091665",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-a42858",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-0977b2",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-3746dd",
@@ -140,45 +145,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10914423"
+   "fitxa": "https://cido.diba.cat/subvencions/10914423",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-be7b08",
    "titol": "Subvencions destinades a estètiques, perruqueries, bars, restaurants, hostals, cases de turisme rural, botigues d'alimentació, estancs i farmàcies per a la reactivació de l'activitat econòmica afectats per la COVID-19 — Convocatòria — BDNS: 533754 (BOPG 222)",
    "data": "2020-11-18",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/222/202022208619.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/222/202022208619.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/222/202022208619.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/222/202022208619.pdf",
+   "fitxer": "documents/CS-2020-be7b08.md",
+   "pagines": 2,
+   "paraules": 678,
+   "sha256": "bdc220335bc11222",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/10914423",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-b131fd",
    "titol": "Subvencions destinades a estètiques, perruqueries, bars, restaurants, hostals, cases de turisme rural, botigues d'alimentació, estancs i farmàcies per a la reactivació de l'activitat econòmica afectats per la COVID-19 — Aprovació inicial. Convocatòria (BOPG 222)",
    "data": "2020-11-18",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/222/202022208611.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/222/202022208611.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/222/202022208611.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/222/202022208611.pdf",
+   "fitxer": "documents/CS-2020-b131fd.md",
+   "pagines": 5,
+   "paraules": 2811,
+   "sha256": "3b655769031ced6a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/10914423",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-372dec",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-c931b4",
@@ -216,7 +225,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2016-e98b87",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
