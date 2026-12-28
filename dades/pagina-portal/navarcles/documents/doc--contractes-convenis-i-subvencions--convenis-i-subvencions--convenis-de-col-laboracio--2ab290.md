@@ -1,0 +1,65 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2ab290"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08140"
+titol: "enllaç"
+url: "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2876/2024_11_2876_0.pdf"
+data: "2024"
+pdf: "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2876/2024_11_2876_0.pdf"
+pagines: 2
+paraules: 62
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# Ajuntament de Navarcles 
+
+## **<u>   </u>** 
+
+
+### ** ** 
+
+
+### ** ** 
+
+    
+
+
+ 
+
+ 
+
+-
+
+-
+
+
+** ** 
+
+
+### ** ** 
+
+Plaça de la Vila, 1  08270  Navarcles  Telf: 93 831 00 11  Fax: 93 827 01 14 e-mail: navarcles@diba.cat   www.navarcles.cat
+
+<!-- pàgina 2 -->
+
+# Ajuntament de Navarcles 
+
+** **   
+
+** ** 
+
+** ** 
+
+
+** ** 
+
+
+ 
+
+
+Plaça de la Vila, 1  08270  Navarcles  Telf: 93 831 00 11  Fax: 93 827 01 14 e-mail: navarcles@diba.cat   www.navarcles.cat
+

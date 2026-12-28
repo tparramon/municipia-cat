@@ -1,0 +1,84 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--36611c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08251"
+titol: "DECRET CONVOCATÒRIA PLE 5 DE MAIG.pdf"
+url: "https://seu-e.cat/documents/1181309/18407648/DECRET+CONVOCAT%C3%92RIA+PLE+5+DE+MAIG.pdf/16bb4059-6f2a-4765-99ee-de8ccccf0c89"
+data: "2025-05-05"
+pdf: "https://seu-e.cat/documents/1181309/18407648/DECRET+CONVOCAT%C3%92RIA+PLE+5+DE+MAIG.pdf/16bb4059-6f2a-4765-99ee-de8ccccf0c89"
+pagines: 2
+paraules: 402
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# DECRET 
+
+|**Expedient núm.**|**Òrgan col·legiat**|
+|---|---|
+|PL/2025/4|El ple|
+
+
+## **ESTHER MARMANEU DOMINGO, EN QUALITAT DE PRESIDENTA D’AQUEST ÒRGAN, DISPOSO:** 
+
+**PRIMER.** Que es convoqui la propera sessió d’aquest òrgan col·legiat: 
+
+## **DADES DE LA CONVOCATÒRIA** 
+
+**Tipus de convocatòria:** Ordinària 
+
+**Data i hora:** 
+
+5 de maig de 2025 a les 19:00 hores. 
+
+## **Lloc:** 
+
+Casa Cultura Mas Catarro 
+
+**SEGON.** Que es duguin a terme els tràmits legals oportuns per a efectuar la convocatòria i la notificació als membres d’aquest òrgan col·legiat. 
+
+**TERCER.** Fixar l’ordre del dia següent: 
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1.  APROVACIÓ DE L'ACTA DE LA SESSIÓ ANTERIOR 
+
+## **B) ACTIVITAT DE CONTROL** 
+
+2.  Expedient 216/2025. RECTIFICACIÓ D’ERRADA MATERIAL DE L’ACORD PLENARI DE DATA 3 DE FEBRER DE 2025 RELATIU A L’APROVACIÓ DE LES BASES REGULADORES PER A LA CONCESSIÓ DE SUBVENCIONS A EMPRESES DE SANTA MARGARIDA I ELS MONJOS PER AL FOMENT DE L’OCUPACIÓ LOCAL 2025 
+
+3.  Expedient 6417/2024. APROVACIÓ INICIAL DEL REGLAMENT DEL CONSELL MUNICIPAL DE JOVES DE SANTA MARGARIDA I ELS MONJOS
+
+<!-- pàgina 2 -->
+
+4.  Expedient 2133/2025. APROVACIÓ INICIAL DE LA MODIFICACIÓ DE L’ORDENANÇA MUNICIPAL SOBRE LA CONVIVÈNCIA CIUTADANA I LA PROTECCIÓ DE L’ ENTORN DE SANTA MARGARIDA I ELS MONJOS 
+
+5.  Expedient 1658/2025. RECONEIXEMENT EXTRAJUDICIAL DE CRÈDITS 
+
+6.  Expedient 1644/2025. APROVACIÓ INICIAL DE L’EXPEDIENT DE MODIFICACIÓ DE CRÈDIT NÚM. 06-2025 DEL PRESSUPOST GENERAL PER A L’EXERCICI 2025 
+
+7.  Expedient 2178/2025. APROVACIÓ INICIAL DE L’EXPEDIENT DE MODIFICACIÓ DE CRÈDIT NÚM. 8-2025 DEL PRESSUPOST GENERAL PER A L’EXERCICI 2025 
+
+8.  Expedient 368/2025. APROVACIÓ DEL CANVI DE FINANÇAMENT D’INVERSIONS CONSIGNADES A PRESSUPOST 2025. 
+
+9.  DACIÓ DE COMPTES DECRETS D'ALCALDIA 
+
+10.  Expedient 2264/2025. MOCIÓ QUE PRESENTA EL GRUP MUNICIPAL POBLE ACTIU SMM EN SUPORT AL DRET A MORIR DIGNAMENT. 
+
+11.  Expedient 2287/2025. MOCIÓ QUE PRESENTA EL GRUP MUNICIPAL POBLE ACTIU SMM PER GARANTIR LA QUALITAT I DIGNITAT EN EL SERVEI DE LES ESCOLES BRESSOL 
+
+12.  Expedient 2386/2025. MOCIÓ EN DEFENSA DE LA UNIÓ EUROPEA I ELS SEUS VALORS 
+
+13.  Expedient 2396/2025. MOCIÓ PER EL GOVERN AUTONÒMIC COMPETENT EN EDUCACIÓ GENERALITAT DE CATALUNYA PER LA INCORPORACIÓ A ESCOLES I INSTITUTS DE PERSONAL FORMAT PER L’ACOMPANYAMENT A NENS I NENES AMB DIABETIS MELLITUS DE TIPUS 1 (DMT1) 
+
+## **C) PRECS I PREGUNTES** 
+
+No hi ha assumptes 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

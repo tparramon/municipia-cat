@@ -1,0 +1,83 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--cb0b95"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08251"
+titol: "CONVOCATÒRIA PLE 6 DE MAIG DE 2024.pdf"
+url: "https://seu-e.cat/documents/1181309/17226308/CONVOCAT%C3%92RIA+PLE+6+DE+MAIG+DE+2024.pdf/c201ea6b-cd92-4cb3-a72f-107ea0a3f16f"
+data: "2024-05-06"
+pdf: "https://seu-e.cat/documents/1181309/17226308/CONVOCAT%C3%92RIA+PLE+6+DE+MAIG+DE+2024.pdf/c201ea6b-cd92-4cb3-a72f-107ea0a3f16f"
+pagines: 2
+paraules: 395
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# DECRET 
+
+**Expedient núm. Òrgan col·legiat** PL/2024/4 El ple 
+
+**IMMA FERRET RAVENTOS, EN QUALITAT DE PRESIDENTA D’AQUEST ÒRGAN, DISPOSO:** 
+
+**PRIMER.** Que es convoqui la propera sessió d’aquest òrgan col·legiat: 
+
+## **DADES DE LA CONVOCATÒRIA** 
+
+**Tipus de convocatòria:** Ordinària 
+
+**Data i hora:** 
+
+6 de maig de 2024 a les 19:00 hores 
+
+## **Lloc:** 
+
+Sala de Plens 
+
+## **Participació a distància:** 
+
+No admet participació a distància 
+
+**SEGON.** Que es duguin a terme els tràmits legals oportuns per a efectuar la convocatòria i la notificació als membres d’aquest òrgan col·legiat. 
+
+**TERCER.** Fixar l’ordre del dia següent: 
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1.  APROVACIÓ DE L'ACTA DE LA SESSIÓ ORDINÀRIA DEL DIA 18 DE MARÇ DE 2024 
+
+2.  APROVACIÓ DE L'ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL DIA 15 D'ABRIL DE 2024 
+
+## **B) ACTIVITAT DE CONTROL** 
+
+3.  Expedient 2419/2024. MODIFICACIÓ DE LA RELACIÓ DE LLOCS DE TREBALL DE L’ AJUNTAMENT DE SANTA MARGARIDA I ELS MONJOS
+
+<!-- pàgina 2 -->
+
+4.  Expedient 2418/2024. APROVAR LA MODIFICACIÓ DE LA PLANTILLA DE PERSONAL 2024 
+
+5.  EXPEDIENT 910/2024. APROVACIO CONVENI ADHESIO CONSORCI PROMOCIO TURISTICA PENEDES 
+
+6.  Expedient 1969/2024. APROVACIÓ DE L’ADDENDA AL CONVENI ENTRE ELS AJUNTAMENTS DE SANTA MARGARIDA I ELS MONJOS I D’OLÈRDOLA PER A LA CONTRACTACIÓ D’OBRES I EL SUBMINISTRAMENT EN ALTA D’AIGUA A LA RESIDÈNCIA MASIA ESPITLLES I ELS HABITATGES DEL CARRER ESPITLLES I DE LA MASIA DE PENYAFEL DEL NUCLI DE SANTA MARGARIDA I ELS MONJOS. 
+
+7.  Expedient 906/2024. APROVACIÓ INICIAL DE L’ORDENANÇA MUNICIPAL REGULADORA DE LES MESURES APLICABLES A L’ABASTAMENT D’AIGUA POTABLE I ALS USOS DE L’AIGUA EN SITUACIÓ DE SEQUERA. 
+
+8.  Expedient 1570/2024. APROVACIÓ INICIAL DE L’ORDENANÇA MUNICIPAL REGULADORA DE L’ESTACIONAMENT I ÚS DE L’ÀREA DE RECREATIONAL VEHICLES “RV” DE SANTA MARGARIDA I ELS MONJOS. 
+
+9.  Expedient 449/2024. APROVACIÓ PLEC DE CLÀUSULES I INICI DE LICITACIÓ DEL PROCEDIMENT OBERT ORDINARI SUBJECTE A REGULACIÓ HARMONITZADA PER A LA CONTRACTACIÓ DEL SERVEI DE NETEJA VIÀRIA A SANTA MARGARIDA I ELS MONJOS 
+
+10.  APROVACIÓ INICIAL DE L’EXPEDIENT DE MODIFICACIÓ DE CRÈDIT NÚM. 062024 DEL PRESSUPOST GENERAL PER A L’EXERCICI 2024. Expedient: 2517/2024 
+
+11.  Expedient 2080/2024. RECONEIXEMENT EXTRAJUDICIAL DE CRÈDITS 
+
+12.  DACIÓ DE COMPTES DECRETS D'ALCALDIA 
+
+## **C) PRECS I PREGUNTES** 
+
+No hi ha assumptes 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

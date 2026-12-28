@@ -18,10 +18,10 @@
  "resum": {
   "total": 42,
   "amb_text": 12,
-  "sense_document": 0,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 30,
+  "errors": 29,
   "pagines": 22,
   "ocr": 0,
   "pendents": 0
@@ -179,8 +179,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "gombren.cat: 18 fallades seguides; no es torna a provar en aquesta tasca",
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

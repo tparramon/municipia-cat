@@ -1,0 +1,42 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--293e3d"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-de-vehicles-oficials"
+municipi: "08140"
+titol: "Inventari de vehicles de l'Ajuntament de Navarcles 2025"
+url: "https://seu-e.cat/documents/849881/20281211/Inventari+de+vehicles+de+l%27Ajuntament+de+Navarcles+2025/23eb55a1-b944-4bf7-bb79-6571977fa2ae"
+data: "2025"
+pdf: "https://seu-e.cat/documents/849881/20281211/Inventari+de+vehicles+de+l%27Ajuntament+de+Navarcles+2025/23eb55a1-b944-4bf7-bb79-6571977fa2ae"
+pagines: 1
+paraules: 129
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Inventari de vehicles de l'Ajuntament de Navarcles** 
+
+|**DESCRIPCIÓ**|**MARCA**|**MODEL**|**DEPARTAMENT DE DESTÍ**|
+|---|---|---|---|
+|ESCOMBRADORA|RAVO|340 CD EU3|NETEJA VIARIA|
+|CARREGADORA|BOBCAT|BOBCAT S130F|BRIGADA|
+|CAMIÓ AMB PLATAFORMA ELEVADORA MÒBIL DE PERSONAL|NISSAN|CABSTAR|BRIGADA|
+|CAMIO BASCULANT|NISSAN|CABSTAR|BRIGADA|
+|COTXE|FIAT|DOBLO 1.3|CONSERGE|
+|COTXE|DACIA|DUSTER|VIGILANTS|
+|CARRETÓ ELEVADOR|NISSAN|FD02AD25Q|BRIGADA|
+|CAMIONET|GOUPIL|G4 LITIO|BRIGADA|
+|FURGONETA|NISSAN|INTERSTAR|BRIGADA|
+|FURGONETA|IVECO|IVECO 30E10|BRIGADA|
+|FURGONETA|CITROEN|JUMPER 2.2 HDI|BRIGADA|
+|FURGONETA|RENAULT|KANGOO|BRIGADA|
+|FURGONETA|RENAULT|KANGOO|BRIGADA|
+|FURGONETA|NISSAN|KUBISTAR|BRIGADA|
+|FURGONETA|RENAULT|MASTER 125.35|BRIGADA|
+|CAMIÓ BASCULANT|NISSAN|NISSAN TRADE 2.0|BRIGADA|
+|CAMIO|ISUZI|NNR 85|NETEJA VIARIA|
+|MOTO|SUZUKI|UH200|VIGILANTS|
+|COTXE|NISSAN|X-TRAIL|VIGILANTS/SERVEIS TÈCNICS|
+|CARRETÓ ELEVADOR|NISSAN|FD02A25Q|BRIGADA/SERVEIS TÈCNICS|
+

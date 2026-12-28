@@ -1,0 +1,45 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dcb34b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "17050"
+titol: "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 33/22 (BOPG 168)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2022/168/202216807744.pdf"
+data: "2022-09-02"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2022/168/202216807744.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/12618387"
+pagines: 1
+paraules: 175
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+```
+Ajuntament de Cervià de Ter
+```
+
+
+C/Priorat,29. 17464 Cervià de Ter Telèfon: 972 49 61 01 E-mail: ajuntament@cerviadeter.cat   Web: http://webspobles2.ddgi.cat **CIF P1705500E** 
+
+
+# **Edicte d’aprovació inicial d’un expedient de modificació de crèdit** 
+
+El Ple Municipal en sessió celebrada el dia 13 de juliol de 2022, va aprovar inicialment  l’expedient núm. 03/2022 de modificació de crèdit del pressupost 2022. 
+
+De conformitat amb allò que disposen els articles 177 i 181 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les Hisendes Locals, s’exposa al públic en el termini de quinze dies hàbils des de la publicació al BOP, durant els quals s'admetran reclamacions davant d'aquesta corporació. 
+
+En el supòsit de no produir-se’n, s’entendrà definitivament aprovat. 
+
+Cervià de Ter, 11 d’agost de  de 2022 
+
+L’ALCALDESSA 
+
+Roser Estañol Torrent 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per ROSER ESTAÑOL TORRENT en data 25/08/2022
+
