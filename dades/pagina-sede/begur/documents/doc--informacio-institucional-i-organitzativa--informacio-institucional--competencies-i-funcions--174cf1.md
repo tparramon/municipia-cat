@@ -1,0 +1,86 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--174cf1"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+municipi: "17013"
+titol: "JGL 07-01-2026 - Certificat d&#039;acord PUNT 12.- Llista provisional d’admesos i exclosos del procés selectiu per a la cobertura d’una plaça d’Interventor/a, personal funcionari interí, mitjançant concurs-oposició lliure (Exp. 3914/2025)."
+url: "https://begur.eadministracio.cat/preview-document/c46fd840-501b-4ee4-9cf6-e7073bd2d0a3"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgRgPr3fCyvMuUuf_XLwbt-RvHGyQ8s7BMKOokwz70d4eE0cY9N415qA3GqVI9lw4mxBcahb6P1Bdm4H3A-xDMyzBKJkQdUKVXVh_QZn146JfSputl02ddksKJ07A2JI3DlGFD4yCwBXVUrkUfVfpUM.pdf"
+pagines: 2
+paraules: 577
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Begur** 
+
+
+# CERTIFICAT 
+
+|**EXPEDIENT NÚM.**|**ÒRGAN COL·LEGIAT**|**DATA DE LA SESSIÓ**|
+|---|---|---|
+|3914/2025|LA JUNTA DE GOVERN LOCAL|07/01/2026|
+
+
+JORDI BARCONS PUJOL, Secretari de l’Ajuntament de Begur (Baix Empordà), 
+
+### **CERTIFICO:** 
+
+La Junta de Govern Local, en sessió duta a terme en la data indicada a l’encapçalament, va acordar en la part que interessa el següent: 
+
+**12.- LLISTA PROVISIONAL D’ADMESOS I EXCLOSOS DEL PROCÉS SELECTIU PER A LA COBERTURA D’UNA PLAÇA D’INTERVENTOR/A, PERSONAL FUNCIONARI INTERÍ, MITJANÇANT CONCURS-OPOSICIÓ LLIURE (EXP. 3914/2025).** 
+
+Favorable Tipus de votació: Unanimitat/Assentiment 
+
+## **FETS I FONAMENTS DE DRET** 
+
+Vista la proposta de resolució PR/2026/15 de 7 / de gener / 2026. 
+
+## **RESOLUCIÓ** 
+
+
+De conformitat amb les bases que regeixen les proves selectives per a la cobertura d’una plaça d’Interventor/a, personal funcionari interí, aprovades per la Junta de Govern Local en sessió duta a terme el dia 25 de novembre de 2025 (publicades al Butlletí Oficial de la Província de Girona núm. 223 edicte 10956 de 5 de desembre de 2025, al Diari Oficial de la Generalitat de Catalunya núm. 9563 de 15 de desembre de 2025 i al tauler d’anuncis de la seu electrònica municipal. 
+
+Atès el que disposen els articles 286 i ss. del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim de local de Catalunya, 76 i ss. del Reglament de personal al servei dels ens locals aprovat per Decret 214/90, de 20 de juliol, s’ acorda per unanimitat: 
+
+PRIMER.- Aprovar la LLISTA provisional d’admesos/es i exclosos/es: 
+
+### ADMESOS/ES: 
+
+**ASPIRANT PROVA CATALÀ**
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Begur** 
+
+
+EUDALD CALVO CATALÀ NO JORDI SANCHEZ GIFRE NO 
+
+EXCLOSOS/ES: 
+
+|**ASPIRANT**|**MOTIU**|
+|---|---|
+|ALBERT<br>FIGUERAS<br>NUÑEZ|**2.i)**No haver satisfet el pagament de la taxa dels drets d’examen (*).|
+|LOURDES<br>FARRERAS<br>MAYOLAS|**2.i)**No haver satisfet el pagament de la taxa dels drets d’examen (*).|
+|NÚRIA<br>LLAUSAS LARA|**3.1)**Manca informe de vida laboral, emès en el termini màxim d’un mes<br>anterior a la finalització de presentació de sol·licituds.|
+|SAMUEL<br>BLÁZQUEZ<br>CORTÉS|**3.1)**Manca currículum vitae i informe de vida laboral, emès en el termini<br>màxim d’un mes anterior a la finalització de presentació de sol·licituds.|
+
+
+(*) En el cas de no haver satisfet el pagament dels drets d’examen, serà motiu d’exclusió en no fer-ho dins el termini i en la forma escaient, tal com disposa la base 2 de les bases que regeixen aquesta convocatòria, i no serà esmenable. 
+
+SEGON.- Concedir un termini de deu dies hàbils als aspirants exclosos per a esmenes o possibles reclamacions. La presentació de la documentació en el termini indicat implicarà automàticament la seva admissió. 
+
+TERCER.- Publicar aquest acord en la seu electrònica municipal (www.begur.cat - tauler d’ anuncis) i que es traslladi a les persones interessades. 
+
+I perquè així consti i tingui els efectes que corresponguin, expedeixo el present, d'ordre i amb el vistiplau de la Sra. Alcaldessa, a reserva dels termes que resultin de l'aprovació de l'acta, de conformitat amb el que determina l'art. 206 del Reglament d'Organització, Funcionament i Règim Jurídic de les Entitats Locals aprovat per Reial decret 2568/1986, de 28 de novembre. 
+
+BEGUR, _document signat electrònicament_ . 
+
+Vistiplau 
+
+L'ALCALDESSA,                                                                                    EL SECRETARI, 
+
+### **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+
