@@ -247,7 +247,7 @@ function percentatgeDe(part, total) {
 // ---- Aquesta setmana ----
 
 const setmana = computed(() => novetatsSetmana.value?.setmana ?? null)
-const novetatsRecents = computed(() => (novetatsSetmana.value?.novetats ?? []).slice(0, 10))
+const novetatsRecents = computed(() => (novetatsSetmana.value?.novetats ?? []).slice(0, 8))
 
 function enllacNovetat(n) {
   if (['extret', 'publicada'].includes(n.estat) && n.id) {
@@ -345,9 +345,11 @@ onMounted(async () => {
 
 <template>
   <div class="marc">
-    <section class="portada">
-      <p class="eyebrow">Informació pública dels ajuntaments</p>
-      <h1 class="titular">Els {{ totalMunicipis }} municipis de Catalunya, en un sol lloc</h1>
+    <section class="heroi">
+      <p class="eyebrow">Informació pública dels ajuntaments de Catalunya</p>
+      <h1 class="titular heroi-titular">
+        Els {{ totalMunicipis }} municipis de Catalunya, en un sol lloc
+      </h1>
 
       <div class="portada-cos">
         <p class="entradeta">
@@ -386,6 +388,7 @@ onMounted(async () => {
         <button type="button" class="boto-pla" @click="atzar">
           Un municipi a l’atzar
         </button>
+        <RouterLink class="boto-pla" to="/plans">Què hi haurà als comptes</RouterLink>
       </p>
 
       <!-- Sempre ocupa el lloc de la nota perquè, quan arriba la xifra, no
@@ -394,6 +397,56 @@ onMounted(async () => {
         {{ formataNombre(senseDocuments) }} municipis encara no tenen cap document
         transcrit. La resta ja es pot llegir i cercar aquí.
       </p>
+    </section>
+
+    <!-- Per a qui és: ciutadania, empreses i agents d'IA -->
+    <section class="casos" aria-labelledby="casos-titol">
+      <h2 id="casos-titol" class="subtitular">Què hi pots fer</h2>
+      <div class="casos-graella">
+        <RouterLink class="targeta targeta-enllac cas" to="/cerca">
+          <span class="cas-etiqueta">Particulars</span>
+          <h3 class="cas-titol">Saber què fa el teu ajuntament</h3>
+          <p class="cas-text">
+            Plens, pressupostos, ordenances i urbanisme en text clar, sense obrir
+            cent trenta-cinc pestanyes ni baixar PDFs.
+          </p>
+          <span class="cas-accio">Cerca dins del text →</span>
+        </RouterLink>
+
+        <RouterLink class="targeta targeta-enllac cas" to="/ordenances-fiscals">
+          <span class="cas-etiqueta">Empreses i professionals</span>
+          <h3 class="cas-titol">Comparar municipis abans de decidir</h3>
+          <p class="cas-text">
+            Quines ordenances fiscals té cada ajuntament, quina cobertura
+            publica i quin planejament urbanístic és vigent.
+          </p>
+          <span class="cas-accio">Veure ordenances fiscals →</span>
+        </RouterLink>
+
+        <RouterLink class="targeta targeta-enllac cas" to="/agents">
+          <span class="cas-etiqueta">Agents d’IA</span>
+          <h3 class="cas-titol">Text pla, llest per citar</h3>
+          <p class="cas-text">
+            Catàlegs JSON, documents en markdown, llms.txt i feeds Atom sense
+            autenticació, amb la font oficial a cada entrada.
+          </p>
+          <span class="cas-accio">Com hi accedeix una IA →</span>
+        </RouterLink>
+      </div>
+    </section>
+
+    <!-- Ganxo per als comptes futurs: ara tot és obert i es diu així -->
+    <section class="acces-band" aria-labelledby="acces-titol">
+      <div>
+        <p class="eyebrow">Accés</p>
+        <h2 id="acces-titol" class="subtitular">Avui tot és obert. Properament, comptes.</h2>
+        <p class="nota-dades">
+          Les mètriques i el directori continuaran sent gratuïts i oberts. Els
+          comptes serviran per guardar municipis, rebre alertes i desbloquejar
+          l’històric complet de documents.
+        </p>
+      </div>
+      <RouterLink class="boto-groc" to="/plans">Veure els plans</RouterLink>
     </section>
 
     <!-- Aquesta setmana: què ha canviat (issue #73) -->
@@ -405,7 +458,6 @@ onMounted(async () => {
           documents nous a
           <strong>{{ formataNombre(setmana.municipis) }}</strong>
           municipis, del {{ formataData(setmana.desde) }} al {{ formataData(setmana.fins) }}.
-          Sortint dels que han publicat coses noves.
         </p>
       </div>
       <ol class="setmana-llista">
@@ -454,8 +506,8 @@ onMounted(async () => {
       <div class="cap-seccio">
         <h2 id="comarques-titol" class="subtitular">Les comarques amb més cobertura</h2>
         <p class="nota-dades">
-          Mitjana de la cobertura dels municipis de la comarca que ja tenen
-          documents. Fes clic per veure només els seus municipis.
+          Mitjana dels municipis de la comarca que ja tenen documents. Fes clic
+          per filtrar el directori.
         </p>
       </div>
       <Barres
@@ -464,11 +516,6 @@ onMounted(async () => {
         :clica="triaComarca"
         llargues
       />
-      <p class="peu-dades">
-        La xifra de cada comarca és la mitjana dels seus municipis amb
-        documents, no el total: sumar documents afavoriria sempre la comarca més
-        poblada. Un poble on encara no hem entrat no compta com un portal buit.
-      </p>
     </section>
 
     <section id="directori" class="directori" aria-labelledby="directori-titol">
@@ -575,23 +622,35 @@ onMounted(async () => {
 <style scoped>
 /* ---- Portada ---------------------------------------------------------- */
 
-.portada {
-  padding: var(--e-7) 0 var(--e-5);
+.heroi {
+  position: relative;
+  padding: var(--e-7) 0 var(--e-6);
   border-bottom: 2px solid var(--ink);
+  background: radial-gradient(
+      48rem 26rem at 88% -10%,
+      color-mix(in srgb, var(--groc) 30%, transparent),
+      transparent 70%
+    );
+  margin: 0 calc(var(--e-5) * -1);
+  padding-left: var(--e-5);
+  padding-right: var(--e-5);
 }
 
-.portada .titular {
-  max-width: 30ch;
+.heroi-titular {
+  font-size: var(--t-hero);
+  max-width: 18ch;
+  line-height: 0.98;
+  letter-spacing: -0.04em;
 }
 
 /* El text de presentació i el cercador comparteixen fila: qui arriba ja sap
    què és la web i l'acció principal és a mà. Per sota de 900 px s'apila. */
 .portada-cos {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 26rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 28rem);
   gap: var(--e-3) var(--e-6);
   align-items: end;
-  margin-top: var(--e-4);
+  margin-top: var(--e-5);
 }
 
 .portada-cos .entradeta {
@@ -601,19 +660,25 @@ onMounted(async () => {
 .cerca-portada {
   display: flex;
   align-items: stretch;
+  gap: var(--e-2);
+  background: var(--paper-alt);
+  border: 1px solid var(--ink);
+  border-radius: var(--r-l);
+  padding: 0.4rem;
+  box-shadow: var(--ombra-2);
 }
 
 .cerca-portada input {
   flex: 1 1 auto;
   min-width: 0;
-  min-height: 3.25rem;
+  min-height: 3rem;
   font: inherit;
   font-size: var(--t-m);
   color: var(--ink);
-  background: var(--paper-alt);
-  border: 1px solid var(--ink);
-  border-right: 0;
-  padding: 0 var(--e-4);
+  background: transparent;
+  border: 0;
+  border-radius: var(--r-m);
+  padding: 0 var(--e-3);
 }
 
 .cerca-portada input::placeholder {
@@ -626,9 +691,9 @@ onMounted(async () => {
 }
 
 .cerca-portada .boto-fort {
-  min-height: 3.25rem;
+  min-height: 3rem;
   padding: 0 var(--e-5);
-  font-weight: 600;
+  border-radius: var(--r-m);
   white-space: nowrap;
 }
 
@@ -640,6 +705,7 @@ onMounted(async () => {
 
 .suggeriments a {
   color: var(--ink);
+  font-weight: 500;
 }
 
 .xifres-portada {
@@ -661,31 +727,128 @@ onMounted(async () => {
   color: var(--ink-faint);
 }
 
+/* ---- Què hi pots fer --------------------------------------------------- */
+
+.casos {
+  margin: var(--e-7) 0 0;
+}
+
+.casos .subtitular {
+  margin-bottom: var(--e-4);
+}
+
+.casos-graella {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--e-4);
+}
+
+.cas {
+  padding: var(--e-5);
+  gap: var(--e-2);
+}
+
+.cas-etiqueta {
+  font-size: var(--t-2xs);
+  font-weight: 700;
+  color: var(--ink-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.cas-titol {
+  font-size: var(--t-l);
+  letter-spacing: -0.02em;
+}
+
+.cas-text {
+  font-size: var(--t-s);
+  line-height: 1.5;
+  color: var(--ink-soft);
+  flex: 1;
+}
+
+.cas-accio {
+  font-size: var(--t-s);
+  font-weight: 700;
+  color: var(--ink);
+  border-bottom: 3px solid var(--groc);
+  align-self: flex-start;
+  padding-bottom: 0.1rem;
+}
+
+.cas:hover .cas-accio {
+  color: var(--accent);
+}
+
+/* ---- Banda d'accés ----------------------------------------------------- */
+
+.acces-band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e-4) var(--e-6);
+  margin: var(--e-7) 0 0;
+  padding: var(--e-5) var(--e-6);
+  background: var(--ink);
+  color: var(--crema);
+  border-radius: var(--r-l);
+}
+
+.acces-band .eyebrow {
+  color: color-mix(in srgb, var(--crema) 70%, transparent);
+}
+
+.acces-band .subtitular {
+  color: var(--blanc);
+}
+
+.acces-band .nota-dades {
+  color: color-mix(in srgb, var(--crema) 78%, transparent);
+  margin-top: var(--e-2);
+  max-width: 52ch;
+}
+
+.acces-band .boto-groc {
+  border-color: var(--groc);
+  white-space: nowrap;
+}
+
 /* ---- Aquesta setmana ---- */
 
 .setmana {
-  margin: var(--e-6) 0 0;
+  margin: var(--e-7) 0 0;
 }
 
 .setmana-llista {
   list-style: none;
   margin: 0;
   padding: 0;
-  border-top: 2px solid var(--ink);
+  background: var(--paper-alt);
+  border: var(--vora);
+  border-radius: var(--r-m);
+  box-shadow: var(--ombra-1);
+  overflow: hidden;
 }
 
 .setmana-llista li {
   display: grid;
-  grid-template-columns: 10rem minmax(0, 1fr);
+  grid-template-columns: 10.5rem minmax(0, 1fr);
   gap: var(--e-3);
-  padding: var(--e-2) 0;
-  border-bottom: var(--vora);
+  padding: var(--e-3) var(--e-4);
+  border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
+}
+
+.setmana-llista li:last-child {
+  border-bottom: 0;
 }
 
 .setmana-data {
   font-size: var(--t-2xs);
   color: var(--ink-faint);
   white-space: nowrap;
+  padding-top: 0.2rem;
 }
 
 .setmana-cos {
@@ -696,8 +859,15 @@ onMounted(async () => {
 }
 
 .setmana-titol {
-  font-size: var(--t-m);
+  font-size: var(--t-s);
+  font-weight: 600;
   line-height: 1.35;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+a.setmana-titol:hover {
+  color: var(--accent);
 }
 
 .setmana-meta {
@@ -733,16 +903,19 @@ onMounted(async () => {
   align-items: baseline;
   gap: 0.4rem;
   min-height: 44px;
-  padding: 0.3rem 0.65rem;
+  padding: 0.3rem 0.75rem;
   font-size: var(--t-s);
   text-decoration: none;
+  background: var(--paper-alt);
   border: 1px solid var(--rule-strong);
+  border-radius: var(--r-p);
   color: var(--ink);
 }
 
 .recents-enllac:hover {
-  border-color: var(--accent);
-  color: var(--accent);
+  border-color: var(--ink);
+  color: var(--ink);
+  box-shadow: var(--ombra-1);
 }
 
 .recents-xifra {
@@ -787,7 +960,7 @@ onMounted(async () => {
 }
 
 .capçalera-registre {
-  padding: var(--e-2) var(--e-2);
+  padding: var(--e-2) var(--e-4);
   font-size: var(--t-xs);
   color: var(--ink-faint);
   border-bottom: var(--vora);
@@ -853,20 +1026,29 @@ onMounted(async () => {
   list-style: none;
   margin: 0;
   padding: 0;
+  background: var(--paper-alt);
+  border: var(--vora);
+  border-radius: var(--r-m);
+  box-shadow: var(--ombra-1);
+  overflow: hidden;
 }
 
 .fila {
   min-height: 44px;
-  padding: 0.55rem var(--e-2);
+  padding: 0.55rem var(--e-4);
   color: var(--ink);
   text-decoration: none;
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 65%, transparent);
   transition: background-color 120ms ease;
 }
 
+.llistat li:last-child .fila {
+  border-bottom: 0;
+}
+
 .fila:hover,
 .fila:focus-visible {
-  background: var(--paper-alt);
+  background: color-mix(in srgb, var(--groc) 14%, var(--paper-alt));
   color: var(--ink);
 }
 
@@ -900,6 +1082,10 @@ onMounted(async () => {
   .portada-cos {
     grid-template-columns: minmax(0, 1fr);
   }
+
+  .casos-graella {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 @media (max-width: 720px) {
@@ -915,10 +1101,14 @@ onMounted(async () => {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.1rem;
   }
+
+  .acces-band {
+    padding: var(--e-5);
+  }
 }
 
 @media (max-width: 640px) {
-  .portada {
+  .heroi {
     padding-top: var(--e-6);
   }
 
@@ -930,7 +1120,7 @@ onMounted(async () => {
     grid-template-columns: minmax(0, 1fr) 4.5rem;
     grid-template-rows: auto auto;
     gap: 0.1rem var(--e-3);
-    padding: 0.65rem var(--e-1);
+    padding: 0.65rem var(--e-3);
   }
 
   .nom {

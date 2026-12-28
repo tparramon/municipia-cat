@@ -203,6 +203,13 @@ export function metadadesRuta(ruta) {
           'Qui té publicada cada ordenança fiscal (IBI, IAE, IVTM, ICIO, taxes i preus públics) als portals de transparència.',
         noindex: false,
       }
+    case 'plans':
+      return {
+        title: `Plans i accés · ${MARCA}`,
+        description:
+          'El model d’accés de MunicipIA: avui tot és obert; properament, un compte gratuït per a l’últim any de documents i plans de pagament per a l’històric complet i les eines de treball.',
+        noindex: false,
+      }
     case 'contacte':
       return {
         title: `Contacte · ${MARCA}`,

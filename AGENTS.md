@@ -623,18 +623,20 @@ decisió 42 de `docs/decisions.md`): `indexa` i `publica` alhora, i després
 encadenar tot, el desplegament torna a trigar el triple. Els temps de cada pas
 surten al final del pas a l'Action.
 
-A GitHub els derivats van partits en dos workflows (decisió 56):
+A GitHub els derivats van partits per responsabilitat (decisió 85):
 
 - `desplega.yml`, a cada push: `npm run deriva:rapid` (`indexa`, i després
   `publica` i `estadistiques`; uns 2-3 min en local i ~5 min a la CI) i
-  reaprofita els índexs de cerca d'una cau d'`actions/cache` que deixa l'altre
-  workflow.
-- `metriques.yml`, cada 6 hores: `npm run deriva` sencer i desa els índexs.
+  reaprofita els índexs de cerca de la cau `cerca-complet-`.
+- `cerca-municipis.yml`, cada 6 hores al minut 15: `npm run cerca` incremental
+  (reaprofita els municipis sense canvis) i desa la cau `cerca-municipis-`.
+- `cerca-global.yml`, cada 6 hores al minut 45: fusiona tot el corpus amb
+  `npm run cerca:global`, desplega i desa la cau `cerca-complet-`.
 
 Conseqüència: durant unes hores la llista de documents d'un municipi pot anar
 per davant de la cerca. No és cap error i no dona resultats falsos (cada
 `cerca.json` porta la seva pròpia llista de documents), però si algú diu «no surt
-a la cerca», mira primer quan va passar l'última passada de `Mètriques`.
+a la cerca», mira primer quan va passar l'última passada de `Cerca global`.
 
 ## Com ho fa servir un agent
 
