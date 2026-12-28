@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/serinya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0,
+  "pagines": 19,
   "publicacions": 6,
-  "publicacions_text": 0,
-  "amb_text": 0
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
@@ -36,25 +36,45 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes (BOPG 209)",
    "data": "2024-10-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/209/202420909436.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/209/202420909436.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/209/202420909436.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/209/202420909436.pdf",
+   "fitxer": "documents/OF-2024-cf0147.md",
+   "pagines": 1,
+   "paraules": 300,
+   "sha256": "f11eb5ff9445384f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18332840",
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "4"
+     ],
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -70,25 +90,45 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes (BOPG 244)",
    "data": "2024-12-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/244/2024244011216.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/244/2024244011216.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/244/2024244011216.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/244/2024244011216.pdf",
+   "fitxer": "documents/OF-2024-77d7fb.md",
+   "pagines": 7,
+   "paraules": 1756,
+   "sha256": "17b27c213215be7d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 7,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18332840",
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "4"
+     ],
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -104,19 +144,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 5, impost sobre activitats econòmiques (BOPG 212)",
    "data": "2025-11-06",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/212/2025212010069.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/212/2025212010069.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/212/2025212010069.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/212/2025212010069.pdf",
+   "fitxer": "documents/OF-2025-23e927.md",
+   "pagines": 1,
+   "paraules": 233,
+   "sha256": "a93a30d19ba254f8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20584236",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IAE"
@@ -145,19 +186,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 16, preus públics per la prestació del servei de recàrrega de vehicles elèctrics en estacions de titularitat municipal (BOPG 244)",
    "data": "2025-12-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/244/2025244011720.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/244/2025244011720.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/244/2025244011720.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/244/2025244011720.pdf",
+   "fitxer": "documents/OF-2025-a3f0b1.md",
+   "pagines": 1,
+   "paraules": 214,
+   "sha256": "ad7cec5f7dd955b2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20584236",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-EQUIPAMENTS"
@@ -166,6 +208,11 @@
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "16"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "detall": "OF núm. 16, preus públics per la prestació del servei de recàrrega de vehicles elèctrics en estacions de titularitat municipal",
@@ -180,19 +227,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 5, impost sobre activitats econòmiques (BOPG 247)",
    "data": "2025-12-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/247/2025247011999.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/247/2025247011999.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/247/2025247011999.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/247/2025247011999.pdf",
+   "fitxer": "documents/OF-2025-5766b6.md",
+   "pagines": 1,
+   "paraules": 391,
+   "sha256": "e874d9b352335406",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20584236",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IAE"
@@ -221,19 +269,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 16, preus públics per la prestació del servei de recàrrega de vehicles elèctrics en estacions de titularitat municipal (BOPG 35)",
    "data": "2026-02-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/35/20263501175.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/35/20263501175.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/35/20263501175.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/35/20263501175.pdf",
+   "fitxer": "documents/OF-2026-3c354a.md",
+   "pagines": 8,
+   "paraules": 3115,
+   "sha256": "9091c6c8e58b5416",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 8,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20584236",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-EQUIPAMENTS"
@@ -241,7 +290,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "16"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "OF núm. 16, preus públics per la prestació del servei de recàrrega de vehicles elèctrics en estacions de titularitat municipal",

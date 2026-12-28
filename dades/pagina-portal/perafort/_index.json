@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 145,
@@ -2192,6 +2192,25 @@
    "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--3ba92c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "43103",
+   "titol": "Normes Subsidiàries",
+   "url": "https://seu-e.cat/documents/967005/4610106/Normes+Subsidi%C3%A0ries/4767ea18-5323-4e81-ad4a-b7154371213e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/967005/4610106/Normes+Subsidi%C3%A0ries/4767ea18-5323-4e81-ad4a-b7154371213e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 42673,
+   "pagines": 161,
+   "extraccio": "mixt",
+   "sha256": "2cf07081840866e4b54fa755da3177041c9aada023cd116fba2b5afbbff3d18c",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 150 pagines i 11 mes queden fora (topall de 150 pagines amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--3ba92c.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme--f6b1fd",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/informacio-geografica-d-urbanisme",
@@ -2230,25 +2249,6 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--informacio-geografica-d-urbanisme--f6b1fd)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--3ba92c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "43103",
-   "titol": "Normes Subsidiàries",
-   "url": "https://seu-e.cat/documents/967005/4610106/Normes+Subsidi%C3%A0ries/4767ea18-5323-4e81-ad4a-b7154371213e",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/967005/4610106/Normes+Subsidi%C3%A0ries/4767ea18-5323-4e81-ad4a-b7154371213e",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 42673,
-   "pagines": 161,
-   "extraccio": "mixt",
-   "sha256": "2cf07081840866e4b54fa755da3177041c9aada023cd116fba2b5afbbff3d18c",
-   "format": "pdf",
-   "avisos": "S'ha fet OCR de 150 pagines i 11 mes queden fora (topall de 150 pagines amb OCR per document).",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--3ba92c.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--484a94",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
@@ -2267,22 +2267,22 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--484a94.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--7c0d8b",
+   "id": "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--fe2baf",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
    "ine": "43103",
-   "titol": "Inventari de vehicles 2025",
-   "url": "https://seu-e.cat/documents/967005/6971034/Inventari+de+vehicles+2025/40956fb7-fa61-4417-ac5c-62aed5b68c80",
-   "data": "2025",
-   "pdf": "https://seu-e.cat/documents/967005/6971034/Inventari+de+vehicles+2025/40956fb7-fa61-4417-ac5c-62aed5b68c80",
+   "titol": "Inventari de vehicles 2024 (antic)",
+   "url": "https://seu-e.cat/documents/967005/6971034/Inventari+de+vehicles+2024/79ade2f9-ef64-4b5c-85a9-2b350a7f4f4b",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/967005/6971034/Inventari+de+vehicles+2024/79ade2f9-ef64-4b5c-85a9-2b350a7f4f4b",
    "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
-   "paraules": 100,
+   "paraules": 93,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "27ca0d16fcd46198a39c2ebb5cdd55dbe96b8971e34fa3243f4867c68eafe732",
+   "sha256": "b4101d3150a36726f7dea986c359cdf1d50f80e68e61db09529cfee2630214d9",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--7c0d8b.md"
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--fe2baf.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--480614",
@@ -2301,24 +2301,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--480614.md"
-  },
-  {
-   "id": "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--fe2baf",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
-   "ine": "43103",
-   "titol": "Inventari de vehicles 2024 (antic)",
-   "url": "https://seu-e.cat/documents/967005/6971034/Inventari+de+vehicles+2024/79ade2f9-ef64-4b5c-85a9-2b350a7f4f4b",
-   "data": "2024",
-   "pdf": "https://seu-e.cat/documents/967005/6971034/Inventari+de+vehicles+2024/79ade2f9-ef64-4b5c-85a9-2b350a7f4f4b",
-   "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
-   "paraules": 93,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "b4101d3150a36726f7dea986c359cdf1d50f80e68e61db09529cfee2630214d9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--fe2baf.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--6efbde",
@@ -2374,6 +2356,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--b5240e.md"
+  },
+  {
+   "id": "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--7c0d8b",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
+   "ine": "43103",
+   "titol": "Inventari de vehicles 2025",
+   "url": "https://seu-e.cat/documents/967005/6971034/Inventari+de+vehicles+2025/40956fb7-fa61-4417-ac5c-62aed5b68c80",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/967005/6971034/Inventari+de+vehicles+2025/40956fb7-fa61-4417-ac5c-62aed5b68c80",
+   "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
+   "paraules": 100,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "27ca0d16fcd46198a39c2ebb5cdd55dbe96b8971e34fa3243f4867c68eafe732",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--7c0d8b.md"
   }
  ],
  "pendents": 0

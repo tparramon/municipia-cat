@@ -1,0 +1,45 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2f0d18"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "17208"
+titol: "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva (BOPG 249)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011637.pdf"
+data: "2024-12-31"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011637.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/18518198"
+pagines: 2
+paraules: 259
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Edicte d’informació pública de l’aprovació definitiva del pressupost general, bases d’execució i de la plantilla de personal de l’Ajuntament de l’Ajuntament de la Vall de Bianya per a l’exercici 2025** 
+
+El Ple de l’Ajuntament de la Vall de Bianya en sessió del Ple celebrada el dia 26 de novembre de 2024, va acordar aprovar inicialment el projecte de pressupost per a l’exercici 2025 que inclou l’estat d’ingressos i despeses, les bases d’execució del pressupost i plantilla de personal així com la resta de documentació i annexos preceptius. 
+
+Vist que no es va presentar cap reclamació durant la informació pública al BOP de Girona núm . <mark>231</mark> de data 2 de desembre de 2024 i en el tauler d’edictes electrònic de la corporació, va quedar definitivament aprovat de conformitat amb l’acord adoptat al respecte i amb el que disposa l’article 169.3 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les hisendes locals (en endavant RDLEG 2/2004). 
+
+Els resum del pressupost per capítols és el següent: 
+
+# PRESSUPOST D’INGRESSOS 
+
+
+# PRESSUPOST DE DESPESES 
+
+
+Així mateix, la plantilla de personal, comprensiva de tots els llocs de treball reservats a funcionaris i personal laboral és:
+
+<!-- pàgina 2 -->
+
+La Vall de Bianya, a la data de la signatura electrònica. 
+
+L’Alcalde Santi Reixach Garriga 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per Santi Reixach Garriga - DNI  (TCAT) en data 27/12/2024
+
