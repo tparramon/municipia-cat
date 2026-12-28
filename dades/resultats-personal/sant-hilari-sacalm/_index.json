@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/santhilarisacalm/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 31,
-  "amb_text": 27,
+  "amb_text": 31,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 4,
-  "pagines": 60,
+  "errors": 0,
+  "pagines": 89,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,19 +33,20 @@
    "titol": "7 places de Vigilant municipal",
    "data": "2025-02-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/23/2025230667.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/23/2025230667.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/23/2025230667.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/23/2025230667.pdf",
+   "fitxer": "documents/RP-2025-26b68f.md",
+   "pagines": 1,
+   "paraules": 170,
+   "sha256": "8bafa5720f228c6c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/14047545",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-55786e",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047545"
+   "fitxa": "https://cido.diba.cat/oposicions/14047545",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-1ca976",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047545"
+   "fitxa": "https://cido.diba.cat/oposicions/14047545",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-3e3f70",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047545"
+   "fitxa": "https://cido.diba.cat/oposicions/14047545",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-caf212",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047545"
+   "fitxa": "https://cido.diba.cat/oposicions/14047545",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-49d54e",
@@ -140,26 +145,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047545"
+   "fitxa": "https://cido.diba.cat/oposicions/14047545",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-11c1b3",
    "titol": "7 places de Vigilant municipal — Modificació — Tipus de personal (BOPG 197)",
    "data": "2024-10-11",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/197/202419708692.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/197/202419708692.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/197/202419708692.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/197/202419708692.pdf",
+   "fitxer": "documents/RP-2024-11c1b3.md",
+   "pagines": 2,
+   "paraules": 774,
+   "sha256": "00c8da2a2ab3db86",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/14047545",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-6b6b29",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047471"
+   "fitxa": "https://cido.diba.cat/oposicions/14047471",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-0effc0",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047366"
+   "fitxa": "https://cido.diba.cat/oposicions/14047366",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-f1066b",
@@ -216,7 +225,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047467"
+   "fitxa": "https://cido.diba.cat/oposicions/14047467",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-27e9c2",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047471"
+   "fitxa": "https://cido.diba.cat/oposicions/14047471",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-2ba83e",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047366"
+   "fitxa": "https://cido.diba.cat/oposicions/14047366",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-788fb0",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047467"
+   "fitxa": "https://cido.diba.cat/oposicions/14047467",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-fb593b",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047471"
+   "fitxa": "https://cido.diba.cat/oposicions/14047471",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-5eb9d8",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047366"
+   "fitxa": "https://cido.diba.cat/oposicions/14047366",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-4fba49",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047467"
+   "fitxa": "https://cido.diba.cat/oposicions/14047467",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-6ff5e2",
@@ -349,7 +365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047366"
+   "fitxa": "https://cido.diba.cat/oposicions/14047366",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-1c4364",
@@ -368,7 +385,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047493"
+   "fitxa": "https://cido.diba.cat/oposicions/14047493",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-bc74ca",
@@ -387,7 +405,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047493"
+   "fitxa": "https://cido.diba.cat/oposicions/14047493",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-bca9a0",
@@ -406,7 +425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047493"
+   "fitxa": "https://cido.diba.cat/oposicions/14047493",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-7ed317",
@@ -425,7 +445,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047478"
+   "fitxa": "https://cido.diba.cat/oposicions/14047478",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-b277ea",
@@ -444,7 +465,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047512"
+   "fitxa": "https://cido.diba.cat/oposicions/14047512",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-a8a7e9",
@@ -463,7 +485,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047483"
+   "fitxa": "https://cido.diba.cat/oposicions/14047483",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-2be8a8",
@@ -482,7 +505,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13630534"
+   "fitxa": "https://cido.diba.cat/oposicions/13630534",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-45c7cd",
@@ -501,7 +525,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13630534"
+   "fitxa": "https://cido.diba.cat/oposicions/13630534",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-abfd89",
@@ -520,7 +545,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047483"
+   "fitxa": "https://cido.diba.cat/oposicions/14047483",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-ded120",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047478"
+   "fitxa": "https://cido.diba.cat/oposicions/14047478",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-8beda0",
@@ -558,7 +585,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047512"
+   "fitxa": "https://cido.diba.cat/oposicions/14047512",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-18f362",
@@ -577,45 +605,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14047478"
+   "fitxa": "https://cido.diba.cat/oposicions/14047478",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-28a5c0",
    "titol": "7 places de Vigilant municipal — Bases específiques. Convocatòria (BOPG 247)",
    "data": "2022-12-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011950.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011950.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011950.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011950.pdf",
+   "fitxer": "documents/RP-2022-28a5c0.md",
+   "pagines": 24,
+   "paraules": 12255,
+   "sha256": "7fe49a3932891289",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 24,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/14047545",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-1e02a8",
    "titol": "7 places de Vigilant municipal — Oferta pública (BOPG 104)",
    "data": "2022-05-31",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/104/202210404669.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/104/202210404669.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/104/202210404669.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/104/202210404669.pdf",
+   "fitxer": "documents/RP-2022-1e02a8.md",
+   "pagines": 2,
+   "paraules": 410,
+   "sha256": "95883a0aa908b001",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/14047545",
+   "revisat_obsolet": null
   }
  ]
 }
