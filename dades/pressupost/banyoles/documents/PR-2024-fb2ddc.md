@@ -1,0 +1,261 @@
+---
+id: "PR-2024-fb2ddc"
+tipus: "pressupost"
+municipi: "17015"
+titol: "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva — Relació de llocs de treball (DOGC 9076)"
+data: "2024-01-10"
+font:
+  url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=975751&type=01&language=ca_ES"
+  pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=975751&type=01&language=ca_ES"
+  format: "pdf"
+  finestra: null
+  pagines_text: 7
+  pagines: 7
+  sha256: "69105f8bf3651859"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/16460952"
+---
+
+<!-- pàgina 1 -->
+
+1/7 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 9076 - 10.1.2024 
+
+CVE-DOGC-A-24003012-2024 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+# **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE BANYOLES** 
+
+### **EDICTE sobre publicació de la relació de llocs de treball per a l'exercici 2024.** 
+
+El Ple de l'Ajuntament en sessió de 27 de novembre va aprovar la Relació de llocs de treball de L'Ajuntament de Banyoles per l'any 2024, modificada en sessió plenària de 27 de desembre 2023. En compliment del que disposa l'article 283.4 del Decret Legislatiu 2/2003 de 28 d'abril, pel qual s'aprova el text refós de la Llei Municipal i de Règim Local de Catalunya, es fa pública la Relació de llocs de treball de la Corporació per a l'exercici 2024. 
+
+#### RELACIÓ LLOCS DE TREBALL AJUNTAMENT DE BANYOLES 2024 
+
+- ELS IMPORTS DE COMPLEMENT ESPECÍFIC PORTEN INCORPORAT L'INCREMENT DEL 2% PREVIST D'INCREMENT RETRIIBUCIONS SECTOR PUBLIC PER L'EXERCICI 2024 
+
+||||||ÀREA DE SERVEI|S GENERA|LS||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Codi**|**Lloc de treball**|**Relació**<br>**jurídica**|**Escala**|**Subescala**|**Classe**|**Grup**|**N CD**|**Tipus**<br>**lloc**|**Núm.**<br>**llocs**|**Forma**<br>**provisió**|**Requeriments**<br>**específics**|**CE**|
+|100|Cap d'àrea-<br>Secretari/ària|F|HN|Secretaria|·|A1|30|S|1|C|DI/DE|4.442,18|
+|101|Cap de Serveis<br>Jurídics i<br>comunicació|F|AG/<br>AE|Tècnica|Superior|A1|25|S|1|COAP|DI/DE|2.730,47|
+|121|Cap de servei<br>contractació i<br>patrimoni|F|AG/<br>AE|Tècnica|Superior|A1|25|S|1|COAP|DI|1.919,15|
+|102|Cap de Servei de<br>RRHH|F|AG/<br>AE|Tècnica|Superior|A1|25|S|1|COAP|DE|1.824,43|
+|103|Cap de Servei de<br>TIC|F|AE|Tècnica/<br>Serv.<br>Especials|Superior/Com esp|A1|25|S|1|COAP|DI|1.752,36|
+|104|Tècnic/a de<br>Contractació|F|AE|Tècnica|Gestió|A2|22|NS|1|C||1.029,59|
+|122|Tècnic/a de<br>Contractació i<br>Avaluació|F|AE|Tècnica|Gestió|A2|22|NS|1|C||1.214,91|
+|105|Tècnic/a mig<br>Informàtica|F|·|·|·|A2|22|NS|2|C||967,81|
+|106|Gestor/a<br>administratiu/va|F|AG|Gestió/ adm||A2/<br>C1|20|NS|2|C||947,22|
+|107|Tècnic/a Auxiliar<br>Alcaldia|L|·|·|·|C1|19|NS|1|LLD|JF/JA40/DISP.|1.070,77|
+|108|Tècnic/a auxiliar<br>Informàtica|L|·|·|·|C1|19|NS|3|C||782,49|
+|109|Tècnic/a auxiliar<br>transparència i<br>participació|L|·|·|·|C1|19|NS|1|C|JF|720,71|
+|110|Director/a Ràdio<br>Municipal|L|·|·|·|C1/<br>C2|17|S|1|C|JF/JA40|947,22|
+|111|Administratiu/va<br>de gestió|F|AG|Adm|·|C1|19|NS|1|C||761,90|
+|112|Adjunt Alcaldia|E|.|.|.|.|.|S|1|LLD|||
+
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+
+<!-- pàgina 2 -->
+
+2/7 
+
+
+CVE-DOGC-A-24003012-2024 
+
+|113|Auxiliar<br>informàtica|L|.|.|.|C2|17|NS|1|C||535,39|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|114|Auxiliar de<br>Comunicació|L|·|·|·|C2|17|NS|2|C|JF/JA40|597,16|
+|115|Auxiliar tècnic<br>atenció al ciutadà|F|AG|Adm/<br>tècnica/<br>serveis<br>especials|Tècnica aux/ Com.esp|C2|17|NS|7|C|JP|720,71|
+|116|Auxiliar de gestió<br>administrativa|F|AG|Auxiliar||C2|17|NS|2|C||514,79|
+|116-<br>A|Auxiliar de gestió<br>administrativa|F|AG|Auxiliar||C2|17|NS|1|C|JA|597,16|
+|117|Auxiliar de<br>serveis|L|·|·|·|AP|12|NS|2|C|JP|535,39|
+|118|Auxiliar de<br>serveis|L|·|·|·|AP|12|NS|1|C|JP-JA40|535,39|
+|120|Tècnic/a Arxiver|L|·|·|·|A1|23|NS|1|C|JP|906,04|
+
+
+#### ÀREA DE SERVEIS ECONÒMICS 
+
+|**Codi**|**Lloc de treball**|**Relació**<br>**jurídica**|**Escala**|**Subescala**|**Classe**|**Grup**|**Nivell**<br>**CD**|**T**|**DOT**|**PRV**|**Requeriments**<br>**específics**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|200|Cap d'àrea<br>Interventor/a|F|HN|Intervenció|·|A1|30|S|1|C|DI/DE|4.442,18|
+|201|Tresorer/a|F|HN|Intervenció -<br>Tresoreria|·|A1|27|S|1|C|DI/DE|2.133,38|
+|209|Cap de servei<br>d'Intervenció i<br>comptabilitat|F|AG/<br>AE|Tècnica/<br>Serv.<br>Especials|Superior/Com esp|A1|25|S|1|COAP|DI|2.491,60|
+|202|Cap de servei de<br>Gestió Tributària|F|AG/<br>AE|Tècnica/<br>Serv.<br>Especials|Superior/Com esp|A1/A2|25|S|1|COAP|DI|1.799,72|
+|203|Tècnic/a Serveis<br>Econòmics|F|AG/<br>AE|Serv.esp/<br>Tècnica|Superior/Mitjà/<br>Com.esp|A1/<br>A2|23|NS|1|C|DI|1.682,35|
+|204|Tècnic mig Gestió<br>tributària|F|AG/<br>AE|Serv.esp/<br>Tècnica|Mitjà/ Com.esp|A2|22|NS|1|C||1.050,18|
+|210|Tècnic mig<br>serveis<br>econòmics|F|AG/<br>AE|Serv.esp/<br>Tècnica|Mitjà/ Com.esp|A2|22|NS|1|C||1.029,59|
+|205|Gestor/a<br>administratiu/va|F|AG|Gestió/ adm||A2/<br>C1|20|NS|2|C||947,22|
+|206|Administratiu/va<br>de gestió|F|AG|Adm|·|C1|19|NS|3|C||761,90|
+|207|Tècnic/a auxiliar<br>serveis<br>econòmics|L|·|·|·|C1|19|NS|1|C||658,94|
+|208|Auxiliar de gestió<br>|F|AG|Auxiliar||C2|17|NS|2|C||514,79|
+||administrativa||||ÀREA DE SERVEIS T|ERRITORI|ALS||||||
+|**Codi**|**Lloc de treball**|**Relació**<br>**jurídica**|**Escala**|**Subescala**|**Classe**|**Grup**|**Nivell**<br>**CD**|**T**|**DOT**|**PRV**|**Requeriments**<br>**específics**||
+
+<!-- pàgina 3 -->
+
+3/7 
+
+
+||||||||||C|VE-DOG|C-A-24003012|-2024|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|300|Cap d'àrea|F|AG/<br>AE|Tècnica/<br>Serv.<br>Especials|Superior/ Com esp|A1|26|S|1|LLD/<br>OAA|DI/DE|2.516,31|
+|301|Cap de servei<br>d'Urbanisme i<br>Habitatge|F|AG/<br>AE|Tècnica/Serv.<br>Especials|Superior/ Com esp|A1|25|S|1|COAP|DI|1.919,15|
+|302|Cap de servei de<br>Medi Ambient i<br>Via pública|L/F|·|·|·|A1/<br>A2|25|S|1|COAP|DI|1.919,15|
+|303|Arquitecte/a|F|AE|Tècnica|Superior|A1|25|NS|2|C||1.276,69|
+|318|Enginyer/a|F|AE|Tècnica|Superior|A1|25|NS|1|C||1.276,69|
+|304|Arquitecte/a<br>Tècnic/a|F|AE|Tècnica|Mitjà|A2|22|NS|2|C||1.194,32|
+|305|Enginyer/a<br>Tècnic/a|F|AE|Tècnica|Mitjà|A2|22|NS|1|C||1.029,59|
+|306|Tècnic/a<br>d'Habitatge|F|AE|Serv.esp/<br>Tècnica|Com.esp/Superior/Mitjà|A1/<br>A2|23|NS|1|C||864,85|
+|307|Tècnic/a auxiliar<br>urbanisme|F|AE|Tècnica|Tècnica Auxiliar|C1|19|NS|1|C||658,94|
+|308|Cap de<br>Manteniment de<br>Via pública|F|AE|Tècnica|Mitjà|A2|22|NS|1|C||1.235,61|
+|308-<br>A|Responsable Medi<br>ambient|L/F|AE|Serveis.<br>especials|Com.esp|A2|22|NS|1|C|DI|1.160,35|
+|309|Tècnic/a Medi<br>Ambient i Via<br>Pública|F|AE|Serv.esp/<br>Tècnica|Com.esp/Superior/Mitjà|A1/<br>A2|22|NS|1|C||844,26|
+|310|Tècnic/a Medi<br>Ambient|F|AE|Serveis.<br>especials|Com.esp|A2|20|NS|1|C||844,26|
+|311|Gestor/a<br>adminis-<br>tratiu/va|F|AG|Gestió/adm||A2/<br>C1|20|NS|1|C||947,22|
+|312|Administratiu/va<br>de gestió|F|AG|Adm|·|C1|19|NS|**1**|C||761,90|
+|313|Auxiliar de gestió<br>administrativa|F|AG|Auxiliar||C2|17|NS|**2**|C||514,79|
+|314|Encarregat/a<br>Brigada|L|·|·|·|C1|17|S|1|C|DI/DE|1.392,00|
+|315|Supervisor Via<br>Pública|F|AE|Serveis.<br>especials|Com.esp|C1/<br>C2|17|NS|1|C|JA40|782,49|
+|316|Oficial serveis<br>múltiples|L|·|·|·|C2|15|NS|6|C||782,49|
+|317|Operari serveis<br>|L|·|·|·|AP|12|NS|2|C||576,57|
+||múltiples||||ÀREA DE SERVEIS A LE|S PERS|ONES||||||
+|**Codi**|**Lloc de treball**|**Relació**<br>**jurídica**|**Escala**|**Subescala**|**Classe**|**Grup**|**Nivell**<br>**CD**|**Tipus**<br>**lloc**|**Núm.llocs**|**Forma**<br>**de**<br>**provisió**|**Requeriments**<br>**específics**||
+|400|Cap d'àrea|F|AG/<br>AE|Tècnica/Serv.<br>Especials|Superior/ Com esp|A1|26|S|1|LLD/<br>OAA|JA/ DI/DE|2.730,47|
+|401|Cap de servei de<br>Promoció|F|AG/<br>AE|Tècnica/Serv.<br>Especials|Superior/ Com esp|A1|25|S|1|COAP|DI|1.682,35|
+
+<!-- pàgina 4 -->
+
+4/7 
+
+
+## CVE-DOGC-A-24003012-2024 
+
+||econòmica i<br>desenvolupament||||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|424|Assessor /a<br>patrimoni cultural<br>i Director/a<br>museístic|EVEN|TUAL||||||1||||
+|425|Cap de Servei<br>d'Educació i<br>Joventut|F|AE|Serv.<br>Especials|Superior/ Com esp|A1|25|S|1|COAP|DI|1.682,35|
+|426|Cap de Servei de<br>Cultura,<br>patrimoni i<br>Festes|F|AE|Serv.<br>Especials|Superior/ Com esp|A1|25|S|1|COAP|DI|1.705,00|
+|403|Director/a<br>Biblioteca|F|AE|Tècnica|Mitjà/sup.|A1/<br>A2|24|S|1|C|JF|1.111,96|
+|405|Tècnic/a<br>d'Esports|F|AE|Tècnica/Serv.<br>Especials|Mitjà/sup.|A1/<br>A2|22|NS|2|C|JF/DI|1.208,74|
+|404|Tècnic/a<br>d'Educació|L/F|AE|Tècnica/Serv.<br>Especials|Mitjà/sup.|A1/<br>A2|22|NS|1|C|DI|1.041,94|
+|404-<br>A|Tècnic mig gestió|F|AG/<br>AE|Tècnica|Gestió|A2|22|NS|1|C||988,40|
+|406|Tècnic/a de<br>Cultura|L|AE|Tècnica/Serv.<br>Especials|Mitjà/sup.|A1/<br>A2|22|NS|1|C|JF|1.050,18|
+|427|Tècnic/a mig<br>programes<br>Educatius|F|AE|Tècnica/Serv.<br>Especials|Mitjà/sup.|A2|22|NS|1|C||844,26|
+|407|Conservador/a<br>Museu|F|AE|Tècnica|Superior|A1|23|NS|2|C||761,90|
+|408|Tècnic/a<br>Desenvolupament<br>Local- Fires i<br>Mercats|L|·|·|·|A2|22|NS|1|C|JF|988,40|
+|409|Tècnic/a<br>Desenvolupament<br>Local d'ocupació-<br>Coordinació<br>projectes|L|·|·|·|A2|22|NS|1|C||1.029,59|
+|409-<br>A|Tècnic/a<br>Desenvolupament<br>Local|L|·|·|·|A2|22|NS|1|C||864,85|
+|410|Cap de l'Oficina<br>de Turisme|F|AE|Tècnica|Mitjà/ Tècnic aux|A2/<br>C1|21|NS|1|C|JA40|906,04|
+|411|Tècnic mig<br>bibliotecari/ària|F|AE|Tècnica|Mitjà|A2|20|NS|1|C|JF|844,26|
+|412|Tècnic Auxiliar<br>Festes|L|·|·|·|A2/<br>C1|19|NS|1|C|JF/JP|906,04|
+|412-<br>A|Tècnic mig Festes|F|AE|Tècnica|mitjà|A2|22|NS|1|C|JF/JP|906,04|
+|413|Tècnic Auxiliar<br>Joventut|L|·|·|·|A2/<br>C1|19|NS|1|C|JF|720,71|
+|414|Tècnic Auxiliar<br>biblioteca|F|AE|Tècnica/<br>Serveis<br>especials|Auxiliar/ com.esp|C1|19|NS|2|C|JF|720,71|
+|415|Gestor/a<br>administratiu/va|F|AG|Gestió/ adm||A2/<br>C1|20|NS|2|C||947,22|
+|416|Administratiu/va<br>de gestió|F|AG|Adm|·|C1|19|NS|2|C||761,90|
+
+<!-- pàgina 5 -->
+
+5/7 
+
+
+## CVE-DOGC-A-24003012-2024 
+
+|416-<br>A|Adm Gestió<br>comunicació|F|AG|Adm|·|C1|19|NS|1|C||761,90|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|417|Tècnic/a oficina<br>turisme|L|·|·|·|C1|19|NS|1|C|JF|720,71|
+|418|Auxiliar tècnic/a<br>de turisme|L|·|·|·|C1/<br>C2|17|NS|1|C|JF|638,34|
+|419|Auxiliar de gestió<br>administrativa|F|AG|Auxiliar||C2|17|NS|6|C||514,79|
+|420|Auxiliars de<br>serveis<br>equipaments<br>esportius|L|·|·|·|AP|12|NS|3|C|JF/JA40|741,30|
+|422-<br>A|Coordinador/a<br>conserges<br>mantenidors|L|·|·|·|AP|14|NS|1|C|JF/JA38,5|658,94|
+|422|Conserges<br>mantenidors|L|·|·|·|AP|12|NS|4|C|JF/JA38,5|617,75|
+|423|OPERARI<br>SERVEIS<br>MÚLTIPLES ( PEÓ<br>CAMP REGATES)|L||||AP|12|NS|1|C||782,49|
+||||||ÀREA DE SEGURE|TAT PÚBLI|CA||||||
+|**Codi**|**Lloc de treball**|**Relació**<br>**jurídica**|**Escala**|**Subescala**|**Classe**|**Grup**|**Nivell**<br>**CD**|**Tipus**<br>**lloc**|**Núm.llocs**|**Forma**<br>**de**<br>**provisió**|**Requeriments**<br>**específics**||
+|500|Cap d'àrea-<br>Inspector de la<br>Policia local|F|AE|Serv.<br>Especials|Policia local|A2|26|S|1|LLD/OAA|JF/DI/DE/JA40|2.956,98|
+|501|Sergent|F|AE|Serv.<br>Especials|Policia local|C1|21|NS|2|C|N/CS/F/T/<br>JA40/DI|1.849,14|
+|502|Caporal de la<br>Policia local|F|AE|Serv.<br>Especials|Policia local|C1|18|NS|1|C|N/CS/F/T/<br>JA40/|1.437,30|
+|502|Caporal de la<br>Policia local|F|AE|Serv.<br>Especials|Policia local|C2|18|NS|4|C|N/CS/F/T/<br>JA40/|1.437,30|
+|503|Agent de Policia<br>local|F|AE|Serv.<br>Especials|Policia local|C1|16|NS|2|C|N/CS/F/T/<br>JA40/|1.025,47|
+|503|Agent de Policia<br>local|F|AE|Serv.<br>Especials|Policia local|C2|16|NS|20|C|N/CS/F/T/<br>JA40/|1.025,47|
+|504|Auxiliar de gestió<br>administrativa|F|AG|Auxiliar||C2|17|NS|2|C||514,79|
+
+
+|||À|REA DE|SERVEIS SOC|IALS, ACCIÓ COMUN|ITÀRIA, POL|ÍTIQUE|S D'IGUALTAT I SAL|UT|||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Codi**|**Lloc de treball**|**Relació**<br>**jurídica**<br>|**Escala**|**Subescala**|**Classe**|**Grup**|**Nivell**<br>**CD**|**Tipus**<br>**lloc**<br>**Núm.llocs**|**Forma**<br>**de**<br>**provisió**|**Requeriments**<br>**específics**||
+|600|Cap d'àrea|F/L|AE|Serv.<br>Especials|TÈCNICA|A1/A2|26|S<br>1|LLD/OAA|JF/DI/DE|2.462,77|
+|601|Cap de servei<br>atenció social<br>bàsica i promoció<br>autonomia<br>personal|F/L|AE|Serv.<br>Especials|TÈCNICA|A1/A2|25|S<br>1|COAP|JF/DI|1.729,71|
+|602|Cap de servei|F/L|AE|Serv.|TÈCNICA|A1/A2|25|S<br>1|COAP|JF/DI|1.729,71|
+
+<!-- pàgina 6 -->
+
+6/7 
+
+
+CVE-DOGC-A-24003012-2024 
+
+||acció comunitària<br>i atenció infància,<br>dones i famílies.|||Especials|||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|603|Coordinador/a<br>serveis socials<br>bàsics|F/L|AE|Serv.<br>Especials|TÈCNICA|A1/A2|22|S|1|C|JF|1.462,01|
+|604|Coordinador/a<br>Servei<br>d'informació i<br>atenció dona|F/L|AE|Serv.<br>Especials|TÈCNICA|A1/A2|22|S|1|C|JF|1.441,42|
+|605|Tècnic/a Jurista<br>Serveis socials|F|AE|Serv.<br>Especials|TÈCNICA|A1|23|NS|2|C||1.070,77|
+|606|Tècnic superior<br>SIAD|L|·|·|·|A1|23|NS|1|C|JF|1.256,10|
+|607|Tècnic/a sup.<br>Programes<br>socials|F/L|AE|Serv.<br>Especials|TÈCNICA|A1|23|NS|1|C|JF|947,22|
+|608|Tècnic/a mig<br>programes<br>socials|F/L|AE|Serv.<br>Especials|TÈCNICA|A2|22|NS|6|C|JF|947,22|
+|609|Tècnic/a Prog.<br>Social mediació<br>habitatge|F/L|AE|Serv.<br>Especials|TÈCNICA|A2|22|NS|1|C|JF|844,26|
+|610|Educador/a social|F/L|AE|Serv.<br>Especials|TÈCNICA|A2|22|NS|11|C|JF|926,63|
+|611|Treballador/a<br>social|F/L|AE|Serv.<br>Especials|TÈCNICA|A2|22|NS|10|C|JF|926,63|
+|612|Tèc. Auxiliar<br>programes<br>socials|L||||C1|19|NS|3|C||638,34|
+|613|Administratiu/va<br>de gestió|F|AG|Adm|·|C1|19|NS|4|C||761,90|
+|614|Auxiliar de gestió<br>administrativa|F|AG|Adm|·|C2|17|NS|2|C||514,79|
+|615|Auxiliar Servei<br>ajuda domicili<br>(SAD)|L||.|·|C2|17|NS|1|C||514,79|
+|616|Agent auxiliar<br>programes<br>socials|L||.|·|E-AP|12|NS|1|C||473,61|
+|617|conserge auxiliar<br>|L||.|·|E-AP|20|NS|1|C||535,39|
+||equipaments||||||||||||
+|**REQ**|**UERIMENTS LLOC**|**TREBAL**|**L**||**FORMA PROVISIÓ**|**LLOC TRE**|**BALL**||||||
+|JF= J|ornada flexible adap|tada nec|essitats|Àrea/servei|C=CONCURS||||||||
+|JP= J|ornada partida||||LLD= LLIURE DESIG|NACIÓ|||||||
+|JA38|,5=Jornada ampliada|38,5 ho|res set|manals|LLD/OAA= LLIURE D|ESIGNACIÓ|/OBERT|ALTRES|ADMINIS|TRACIONS|||
+|JA40|=Jornada ampliada 4|0 hores|setman|als|COAP= CONCURS O|BERT ALTRE|S ADM|INISTRA|CIONS||||
+|DI=|Disponibilitat||||||||||||
+|DE=<br>N= N|Dedicació<br>octurnitat||||||||||||
+
+
+CS=treball caps de setmana
+
+<!-- pàgina 7 -->
+
+7/7 
+
+
+CVE-DOGC-A-24003012-2024 
+
+F= Festivitat T= Turnicitat 
+
+Contra l'acord del Ple de l'ajuntament d'aprovació de la Relació de llocs de treball, que exhaureix la via administrativa, i conforme a les previsions de l'article 124 de la Llei 39/2015, d'1 d'octubre, del procediment administratiu comú de les Administracions Públiques, es podrà interposar recurs potestatiu de reposició davant del mateix òrgan que l'ha dictat en el termini d'un mes, a comptar a partir del dia següent al de la seva publicació. 
+
+Alternativament, es podrà interposar recurs contenciós administratiu davant del Jutjat Contenciós administratiu de Girona, dins del termini de dos mesos, comptats a partir del dia següent al d'aquesta publicació. 
+
+Tanmateix, es podrà interposar, si s'escau, qualsevol altre recurs que es consideri convenient i que legalment correspongui. 
+
+La interposició de qualsevol dels recursos, però, no paralitza, per si mateix, l'acció administrativa perquè l'acte administratiu sigui efectiu, llevat que així ho acordi l'òrgan jurisdiccional o administratiu competent. 
+
+La qual cosa es fa pública als efectes pertinents. 
+
+Banyoles, 2 de gener de 2024 
+
+L'alcalde 
+
+(24.003.012)
