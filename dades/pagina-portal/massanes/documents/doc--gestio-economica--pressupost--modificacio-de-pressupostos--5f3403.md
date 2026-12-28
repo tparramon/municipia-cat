@@ -1,0 +1,38 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5f3403"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "17101"
+titol: "Pressupost i plantilla per a l'any 2018 — Aprovació inicial (BOPG 14)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2019/14/2019140234.pdf"
+data: "2019-01-21"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2019/14/2019140234.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/8436645"
+pagines: 1
+paraules: 124
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Pàg. 58** 
+
+**Núm. 14 – 21 de gener de 2019** 
+
+# Núm. 234 
+
+## **AJUntAment de mAssAnes** 
+
+_Edicte d’aprovació inicial del pressupost municipal i la plantilla de personal per a l’exercici 2018_ 
+
+Aprovat inicialment pel Ple d’aquest Ajuntament, en sessió celebrada el dia 3 de setembre de 2018, el Pressupost Municipal per l’exercici 2018, juntament amb la plantilla de personal de l’ajuntament, s’exposa al públic a la Secretaria de l’ Ajuntament, per termini de 15 dies hàbils, durant els quals s’admetran reclamacions davant d’ aquesta Corporació. 
+
+En el supòsit que no es presentin reclamacions, l’acord inicial esdevindrà definitiu sense necessitat d’ un acord posterior. 
+
+Massanes, 11 de gener de 2019 
+
+Joan Pou Lucea Alcalde 
+
+**Administració Local** Ajuntaments
+
