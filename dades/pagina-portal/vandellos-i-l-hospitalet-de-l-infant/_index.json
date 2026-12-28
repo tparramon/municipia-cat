@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 740,
+  "total": 765,
   "pagines": 135,
   "pagines_text": 85,
-  "documents": 605,
-  "documents_text": 323,
+  "documents": 630,
+  "documents_text": 348,
   "sense_text": 89,
   "errors": 82,
-  "paraules": 3567517,
+  "paraules": 3633091,
   "actualitzat": "2026-12-26",
   "seccions_amb_data": 84,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-12-11",
   "seccions_propies_amb_data": 46,
   "actualitzat_extern": "2026-12-26",
-  "pagines_pdf": 4416
+  "pagines_pdf": 4629
  },
  "documents": [
   {
@@ -14868,8 +14868,798 @@
     },
     "detall": "Específica reguladora de l'impost sobre vehicles de tracció mecànica"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc0bbd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Ordenança general de gestió, liquidació, inspecció, comprovació i recaptació dels ingressos de dret públic.",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+1-+DE+GESTIO%2C+LIQUIDACI%C3%93%2C+INSPECCI%C3%93%2C+COMPROVACI%C3%93+I+RECAPTACI%C3%93+DELS+INGRESSOS+DE+DRET+P%C3%9ABLIC.pdf/228c50e6-4e02-4144-89ea-c7d356dd8bc2",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+1-+DE+GESTIO%2C+LIQUIDACI%C3%93%2C+INSPECCI%C3%93%2C+COMPROVACI%C3%93+I+RECAPTACI%C3%93+DELS+INGRESSOS+DE+DRET+P%C3%9ABLIC.pdf/228c50e6-4e02-4144-89ea-c7d356dd8bc2",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 16440,
+   "pagines": 49,
+   "extraccio": "text-natiu",
+   "sha256": "fb6f94a823d358e4e450e56ac9ce36f26face180ae2661487605f3aaf100c10b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc0bbd.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "1"
+     ]
+    },
+    "detall": "Ordenança general de gestió, liquidació, inspecció, comprovació i recaptació dels ingressos de dret públic."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--586782",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Específica reguladora de l’impost sobre construccions i obres",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+4-DE+L%27IMPOST+DE+CONSTRUCCIONS+I+OBRES.pdf/3b585f14-bf71-44a5-a048-77e45886ac9f",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+4-DE+L%27IMPOST+DE+CONSTRUCCIONS+I+OBRES.pdf/3b585f14-bf71-44a5-a048-77e45886ac9f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 5080,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "40615f0582c0423af1a2b498431a54fccaf33a2df208dfa76a4cd9ee64808289",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--586782.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "4"
+     ]
+    },
+    "detall": "Específica reguladora de l’impost sobre construccions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--004f94",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Reguladora de l’activitat publicitària",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+5-DE+L%27+ACTIVITAT+PUBLICIT%C3%80RIA.pdf/25469b26-b3a1-411f-8a43-a0aa81052b7c",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+5-DE+L%27+ACTIVITAT+PUBLICIT%C3%80RIA.pdf/25469b26-b3a1-411f-8a43-a0aa81052b7c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2073,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "c2b1f0f35cce5ee11851c94cb839f06afc8d32e74dd9be32b4e42ec8979148f0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--004f94.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "5"
+     ]
+    },
+    "detall": "Reguladora de l’activitat publicitària"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4243f5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Específica reguladora de les contribucions especials",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+6-+DE+LES+CONTRIBUCIONS+ESPECIALS.pdf/45816e64-4695-471a-ba77-a588f9504233",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+6-+DE+LES+CONTRIBUCIONS+ESPECIALS.pdf/45816e64-4695-471a-ba77-a588f9504233",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3339,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "5d81fc6df7ab34f4ec2ae825cb8fe75a55b8c6efcbf9b6c861bac2c9e23756e2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4243f5.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Específica reguladora de les contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--79b748",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Específica reguladora de l’impost d’activitats econòmiques",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+7-DE+L%27IMPOST+D%27ACTIVITATS+ECON%C3%92MIQUES.pdf/590a13dc-b45a-4f28-be2f-036aedc562ee",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+7-DE+L%27IMPOST+D%27ACTIVITATS+ECON%C3%92MIQUES.pdf/590a13dc-b45a-4f28-be2f-036aedc562ee",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 4688,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "624653b8cf8c7adb5177bcc608ef717fcb7c1380fa754dc3438c1f7455986588",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--79b748.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "detall": "Específica reguladora de l’impost d’activitats econòmiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a2f12a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Reguladora de la taxa pel cobrament de drets per utilització del servei de clavegueram, depuradores i, en el seu cas, emissari submarí. DEROGADA",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+9-+ACTUALMENT+DEROGADA-+DE+LA+TAXA+PEL+COBRAMENT+DE+DRETS+PER+UTILITZACI%C3%93+DEL+SERVEI+DE+CLAVEGUERAM%2C+DEPURADORES+I+EMISSARI+SUBMARI.pdf/236dd41c-799e-444c-9514-15b9c3290b93",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+9-+ACTUALMENT+DEROGADA-+DE+LA+TAXA+PEL+COBRAMENT+DE+DRETS+PER+UTILITZACI%C3%93+DEL+SERVEI+DE+CLAVEGUERAM%2C+DEPURADORES+I+EMISSARI+SUBMARI.pdf/236dd41c-799e-444c-9514-15b9c3290b93",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 112,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "973f9814fb3d1b6dd9045fed8a598139d0f63f9f515465c2f1dab762983efc0e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a2f12a.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Reguladora de la taxa pel cobrament de drets per utilització del servei de clavegueram, depuradores i, en el seu cas, emissari submarí. DEROGADA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--274cf8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Específica reguladora de la taxa de retirada de vehicles abandonats o irregularment estacionats que pertorben greument la circulació per la via pública",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+8-DE+LA+TAXA+DE+RETIRADA+DE+VEHICLES+ABANDONATS+O+IRREGULARMENT+ESTACIONATS+QUE+PERTORBEN+GREUMENT+LA+CIRCULACI%C3%93+PER+LA+VIA+P%C3%9ABLICA.pdf/baf19ef8-0619-4d91-af45-95eb2bb05e19",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+8-DE+LA+TAXA+DE+RETIRADA+DE+VEHICLES+ABANDONATS+O+IRREGULARMENT+ESTACIONATS+QUE+PERTORBEN+GREUMENT+LA+CIRCULACI%C3%93+PER+LA+VIA+P%C3%9ABLICA.pdf/baf19ef8-0619-4d91-af45-95eb2bb05e19",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1905,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "92e625da7bc25e1224977ea1a94faecc365b4ed12ebb5f77bd6849dd2a675e34",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--274cf8.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Específica reguladora de la taxa de retirada de vehicles abandonats o irregularment estacionats que pertorben greument la circulació per la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--035501",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Específica reguladora de la taxa per la prestació dels serveis de cementiri",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+10-DE+LA+TAXA+PER+LA+PRESTACI%C3%93+DELS+SERVEIS+DEL+CEMENTIRI.pdf/34c5df79-0a24-4eb3-99c7-38983b726dbc",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+10-DE+LA+TAXA+PER+LA+PRESTACI%C3%93+DELS+SERVEIS+DEL+CEMENTIRI.pdf/34c5df79-0a24-4eb3-99c7-38983b726dbc",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1871,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "dd1446ebeb08e164662931748252cd477c978a14b4ca7f621ba64f8b759eacdf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--035501.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "10"
+     ]
+    },
+    "detall": "Específica reguladora de la taxa per la prestació dels serveis de cementiri"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6b30c6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Específica reguladora de la taxa pels documents que expedeixi l’ administració",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+11-+DE+LA+TAXA+PELS+DOCUMENTS+QUE+EXPEDEIXI+L%27ADMINISTRACI%C3%93.pdf/ad278ba0-70b4-4e96-9db6-b7c450cf5d17",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+11-+DE+LA+TAXA+PELS+DOCUMENTS+QUE+EXPEDEIXI+L%27ADMINISTRACI%C3%93.pdf/ad278ba0-70b4-4e96-9db6-b7c450cf5d17",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1203,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "2d69405143e3536a9d057f37e6c0be8465911b59a71c58aad99a1234b50631e9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6b30c6.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "11"
+     ]
+    },
+    "detall": "Específica reguladora de la taxa pels documents que expedeixi l’ administració"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24cc2d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Específica reguladora de la taxa per utilitzacions privatives o aprofitaments especials constituïts en el vol, sòl i subsol de domini pública a favor d’empreses explotadores de serveis de subministrament",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+12-DE+LA+TAXA+PER+UTILITZACIONS+PRIVATIVES+O+APROFITAMENTS+ESPECIALS+CONSTITU%C3%8FTS+EN+EL+VOL%2C+S%C3%92L+I+SUBS%C3%92L+DE+DOMINI+P%C3%9ABLIC+A+FAVOR+D%C2%B4EMPRESES+EXPLOTADORES+DE+SERVEIS+DE+SUBMINISTRAMENT.pdf/040efe0a-8721-4bf5-b0d2-61c613fa1f6b",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+12-DE+LA+TAXA+PER+UTILITZACIONS+PRIVATIVES+O+APROFITAMENTS+ESPECIALS+CONSTITU%C3%8FTS+EN+EL+VOL%2C+S%C3%92L+I+SUBS%C3%92L+DE+DOMINI+P%C3%9ABLIC+A+FAVOR+D%C2%B4EMPRESES+EXPLOTADORES+DE+SERVEIS+DE+SUBMINISTRAMENT.pdf/040efe0a-8721-4bf5-b0d2-61c613fa1f6b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2991,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "29e9bd8cd0659cff0956f1acc176a00200249fc64538a74482bb317404ccd7b1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24cc2d.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "12"
+     ]
+    },
+    "detall": "Específica reguladora de la taxa per utilitzacions privatives o aprofitaments especials constituïts en el vol, sòl i subsol de domini pública a favor d’empreses explotadores de serveis de subministrament"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bedd84",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Específica reguladora de la taxa per utilització privativa o per l ´aprofitament especial del domini públic local de les instal·lacions de transport d’ energia elèctrica, gas, aigua i hidrocarburs.",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+12-BIS-+DE+LA+TAXA+PER+UTILITZACI%C3%93+PRIVATIVA+O+PER+L%27APROFITAMENT+ESPECIAL+DEL+DOMINI+P%C3%9ABLIC+LOCAL+DE+LES+INSTAL.LACIONS+DE+TRANSPORT+D%C2%B4ENERGIA+EL%C3%88CTRICA%2C+GAS%2C+AIGUA+I+HIDROCARBURS.pdf/46fc3c2d-56cb-467d-b7d0-b38c72bd72b3",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+12-BIS-+DE+LA+TAXA+PER+UTILITZACI%C3%93+PRIVATIVA+O+PER+L%27APROFITAMENT+ESPECIAL+DEL+DOMINI+P%C3%9ABLIC+LOCAL+DE+LES+INSTAL.LACIONS+DE+TRANSPORT+D%C2%B4ENERGIA+EL%C3%88CTRICA%2C+GAS%2C+AIGUA+I+HIDROCARBURS.pdf/46fc3c2d-56cb-467d-b7d0-b38c72bd72b3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2673,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "28996bc31483318342bba9ba5a87b4e666c5c4b7913b59215432320ed76b0904",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bedd84.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-ACTIVITATS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "12"
+     ]
+    },
+    "detall": "Específica reguladora de la taxa per utilització privativa o per l ´aprofitament especial del domini públic local de les instal·lacions de transport d’ energia elèctrica, gas, aigua i hidrocarburs."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8bf933",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Específica reguladora de la taxa per ocupació de terrenys d’ús públic de ports, barraques, guinguetes amb finalitats lucratives",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+14-+DE+LA+TAXA+PER+OCUPACI%C3%93+DE+TERRENYS+D%C2%B4%C3%9AS+P%C3%9ABLIC+DE+PORTS%2C+BARRAQUES%2C+GUINGUETES+AMB+FINALITATS+LUCRATIVES.pdf/3d54d474-11cb-4419-bece-6b8e7898a56e",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+14-+DE+LA+TAXA+PER+OCUPACI%C3%93+DE+TERRENYS+D%C2%B4%C3%9AS+P%C3%9ABLIC+DE+PORTS%2C+BARRAQUES%2C+GUINGUETES+AMB+FINALITATS+LUCRATIVES.pdf/3d54d474-11cb-4419-bece-6b8e7898a56e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1511,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "7104b6de4772b451f412c924b815c3dfcb60f27c51de5fad1daba014b1cd493d",
+   "format": "pdf",
+   "avisos": "1 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8bf933.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "14"
+     ]
+    },
+    "detall": "Específica reguladora de la taxa per ocupació de terrenys d’ús públic de ports, barraques, guinguetes amb finalitats lucratives"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef5f4c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Reguladora de la taxa per ocupació de terrenys d’ús públic amb mercaderies, materials de construcció, escombraries, valls, puntuals, cavallets, bastides i altres instal·lacions anàlogues",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20190828_Resoluci%C3%B3_ORDENAN%C3%87A+FISCAL+15-+DE+LA+TAXA+PER+OCUPACI%C3%93+DE+TERRENYS+D%27%C3%9AS+P%C3%9ABLIC+AMB+MERCADERIES%2C+MATERIALS+DE+CONSTRUCCI%C3%93%2C+ESCOMBRERIES%2C+VALLS+%2C+PUNTALS%2C+CAVALLETS%2C+BASTIDES+I+ALTRES+INSTAL.LACIONS+AN%C3%80LOGUES.pdf/75d03b10-3597-45fc-a9ed-e2db55caab60",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20190828_Resoluci%C3%B3_ORDENAN%C3%87A+FISCAL+15-+DE+LA+TAXA+PER+OCUPACI%C3%93+DE+TERRENYS+D%27%C3%9AS+P%C3%9ABLIC+AMB+MERCADERIES%2C+MATERIALS+DE+CONSTRUCCI%C3%93%2C+ESCOMBRERIES%2C+VALLS+%2C+PUNTALS%2C+CAVALLETS%2C+BASTIDES+I+ALTRES+INSTAL.LACIONS+AN%C3%80LOGUES.pdf/75d03b10-3597-45fc-a9ed-e2db55caab60",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 718,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c789f9159a5cbd0b80efad52440ec01dc24b7fb4361991a30ff356fa1daae1bb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef5f4c.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "15"
+     ]
+    },
+    "detall": "Reguladora de la taxa per ocupació de terrenys d’ús públic amb mercaderies, materials de construcció, escombraries, valls, puntuals, cavallets, bastides i altres instal·lacions anàlogues"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b31f5b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Específica reguladora de la taxa per entrades de vehicles a través de les voravies i les reserves de la via pública per aparcament exclusiu, càrrega i descàrrega de mercaderies",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+13-+DE+LA+TAXA+PER+ENTRADES+DE+VEHICLES+A+TRAV%C3%89S+DE+LES+VORAVIES+I+LES+RESERVES+DE+LA+VIA+P%C3%9ABLICA+PER+APARCAMENT+EXCLUSIU%2C+C%C3%80RREGA+I+DESC%C3%80RREGA+DE+MERCADERIES.-1.pdf/826d5a1b-0c7b-47ab-ac5e-c8609c660a94",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+13-+DE+LA+TAXA+PER+ENTRADES+DE+VEHICLES+A+TRAV%C3%89S+DE+LES+VORAVIES+I+LES+RESERVES+DE+LA+VIA+P%C3%9ABLICA+PER+APARCAMENT+EXCLUSIU%2C+C%C3%80RREGA+I+DESC%C3%80RREGA+DE+MERCADERIES.-1.pdf/826d5a1b-0c7b-47ab-ac5e-c8609c660a94",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1179,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "ccc75adcdf5b4e78c669d8ff3d137b85523adfabf88891eb4e842d6a8005888b",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b31f5b.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "13"
+     ]
+    },
+    "detall": "Específica reguladora de la taxa per entrades de vehicles a través de les voravies i les reserves de la via pública per aparcament exclusiu, càrrega i descàrrega de mercaderies"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--562937",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Reguladora de la taxa sobre l’extracció d’arenes i altres materials de construcció en terrenys públics municipals",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20190827_Acord_ORDENAN%C3%87A+FISCAL+17-DE+LA+TAXA+SOBRE+L%27EXTRACCI%C3%93+D%27ARENES+I+ALTRES+MATERIALS+DE+LA+CONSTRUCCI%C3%93+EN+TERRENYS+P%C3%9ABLICS+MUNICIPALS.pdf/a6a9469b-3f01-4d1e-93de-79af94c33b12",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20190827_Acord_ORDENAN%C3%87A+FISCAL+17-DE+LA+TAXA+SOBRE+L%27EXTRACCI%C3%93+D%27ARENES+I+ALTRES+MATERIALS+DE+LA+CONSTRUCCI%C3%93+EN+TERRENYS+P%C3%9ABLICS+MUNICIPALS.pdf/a6a9469b-3f01-4d1e-93de-79af94c33b12",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 566,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "f281957bab86f3f9977369dd74df43ca09e942b67dd0045f58ab4ddc792809f5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--562937.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Reguladora de la taxa sobre l’extracció d’arenes i altres materials de construcció en terrenys públics municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b1aae",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Reguladora de la taxa pel subministrament d’aigua potable. DEROGADA",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+18-+ACTUALMENT+DEROGADA+-DE+LA+TAXA+PEL+SUBMINISTRAMENT+AIGUA.pdf/36b989bf-491a-4ef3-b7b8-fea57d1dd1eb",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+18-+ACTUALMENT+DEROGADA+-DE+LA+TAXA+PEL+SUBMINISTRAMENT+AIGUA.pdf/36b989bf-491a-4ef3-b7b8-fea57d1dd1eb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 108,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "828776266d510206d230affd137f414e9a89d9b9910673f6eb13043b8d8b41c0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b1aae.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "18"
+     ]
+    },
+    "detall": "Reguladora de la taxa pel subministrament d’aigua potable. DEROGADA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--757143",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Reguladora dels preus públics.",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+16-DELS+PREUS+P%C3%9ABLICS.pdf/405a536d-d152-4201-90cc-cfc9f24f4f1e",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+16-DELS+PREUS+P%C3%9ABLICS.pdf/405a536d-d152-4201-90cc-cfc9f24f4f1e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3557,
+   "pagines": 15,
+   "extraccio": "mixt",
+   "sha256": "67ef021e97f07d094fcf02acb996edc4a0f1fbb15ab2c9d96df982dea93ef3b8",
+   "format": "pdf",
+   "avisos": "1 de 15 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--757143.md",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Reguladora dels preus públics."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b0e718",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Reguladora de la taxa de recollida de deixalles.",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+19-DE+LA+TAXA+DE+RECOLLIDA+DE+DEIXALLES.pdf/dfccc99c-c862-42a2-b2e9-addae17daa60",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+19-DE+LA+TAXA+DE+RECOLLIDA+DE+DEIXALLES.pdf/dfccc99c-c862-42a2-b2e9-addae17daa60",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1819,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "0b221d0456177c458d5c290c91c4ef6d1ee8f0b528227dc88c03c66d617edbc7",
+   "format": "pdf",
+   "avisos": "2 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b0e718.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "19"
+     ]
+    },
+    "detall": "Reguladora de la taxa de recollida de deixalles."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--485662",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Reguladora del preu públic de venda de les publicacions municipals",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+21-DEL+PREU+P%C3%9ABLIC+DE+VENDA+DE+LES+PUBLICACIONS+MUNICIPALS.pdf/d5fa6b5a-e51d-48dc-8c90-2e8efd63be5e",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+21-DEL+PREU+P%C3%9ABLIC+DE+VENDA+DE+LES+PUBLICACIONS+MUNICIPALS.pdf/d5fa6b5a-e51d-48dc-8c90-2e8efd63be5e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 617,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "5e198ca95e289f80219be6fe43d74f9cb2e5bf2f3f21e1414fa75632d400641a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--485662.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "Reguladora del preu públic de venda de les publicacions municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--67dd97",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Reguladora de la taxa per a lloguer d’elements de titularitat municipal",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+22-DE+LA+TAXA+PER+AL+LLOGUER+D%27ELEMENTS+DE+TITULARITAT+MUNICIPAL.pdf/cea664e8-9672-489d-aaf8-2be7c8902353",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+22-DE+LA+TAXA+PER+AL+LLOGUER+D%27ELEMENTS+DE+TITULARITAT+MUNICIPAL.pdf/cea664e8-9672-489d-aaf8-2be7c8902353",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 865,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ea0865f818a43c6a77417d4fdeb2a6a8c9e1ac0d1efbae85f71b4ceee15df97f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--67dd97.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Reguladora de la taxa per a lloguer d’elements de titularitat municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c8fc37",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Reguladora de la taxa de llicències d´obertura d´activitats i instal·lacions.",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+20-DE+LA+TAXA+DE+LLIC%C3%88NCIES+D%C2%B4OBERTURA+D%27ACTIVITATS+I+INSTAL.LACIONS.pdf/63bb2e94-1076-461c-9f0d-4ecd79b120e8",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_ORDENAN%C3%87A+FISCAL+20-DE+LA+TAXA+DE+LLIC%C3%88NCIES+D%C2%B4OBERTURA+D%27ACTIVITATS+I+INSTAL.LACIONS.pdf/63bb2e94-1076-461c-9f0d-4ecd79b120e8",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1702,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "5dcabd8050d17bd831521279374e43b6dec412d205b2957035864fad0b3b9605",
+   "format": "pdf",
+   "avisos": "1 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c8fc37.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Reguladora de la taxa de llicències d´obertura d´activitats i instal·lacions."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1729fa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Tarifes preus Secomsa",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20190129_Tarifes+Secomsa+residus.pdf/5540fcaf-5839-40c2-a17b-9ef804cbd98e",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20190129_Tarifes+Secomsa+residus.pdf/5540fcaf-5839-40c2-a17b-9ef804cbd98e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 299,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "bedbb8b4ef250a7f3dcf2212038223458b8c66ffa648a736731e01b23d43b0a8",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1729fa.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Tarifes preus Secomsa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6f646",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Tarifes preus foneria Funespaña (Abans Pedrola)",
+   "url": "https://www.seu-e.cat/documents/1090555/19953584/20181221_TARIFES+PREUS+FUNERARIA+FUNESPA%C3%91A+%28ABANS+PEDROLA%29.pdf/67113d76-3bb2-4a8d-9b8c-3e45b2539257",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19953584/20181221_TARIFES+PREUS+FUNERARIA+FUNESPA%C3%91A+%28ABANS+PEDROLA%29.pdf/67113d76-3bb2-4a8d-9b8c-3e45b2539257",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 622,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "e94724ee6617d2d8e47be269d18f9bfeae74183caa801f05c231730e537dcde3",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6f646.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Tarifes preus foneria Funespaña (Abans Pedrola)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--42b561",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Específica reguladora de l'impost sobre béns immobles de naturalesa urbana, rústica i de característiques especials",
+   "url": "https://www.seu-e.cat/documents/1090555/19954074/20180102_O.FISCAL+2_18.pdf/411a1f7e-ab79-48b3-aa0e-d01b5a57b870",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19954074/20180102_O.FISCAL+2_18.pdf/411a1f7e-ab79-48b3-aa0e-d01b5a57b870",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 6064,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "bb1060f03e6e25a9dfd805526fd65bd1102404b7765fd2992e4422ccd209fc41",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--42b561.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ]
+    },
+    "detall": "Específica reguladora de l'impost sobre béns immobles de naturalesa urbana, rústica i de característiques especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d106f9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43162",
+   "titol": "Específica reguladora de l'impost sobre vehicles de tracció mecànica",
+   "url": "https://www.seu-e.cat/documents/1090555/19954074/20180102_O.FISCAL+3_18.pdf/09a69b83-bcfb-4a60-a420-d03c606ad65c",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/1090555/19954074/20180102_O.FISCAL+3_18.pdf/09a69b83-bcfb-4a60-a420-d03c606ad65c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3572,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "90b0846ea297d66d7b57d6fc4a384a3601ccbfa3f165e56f1e3dc3b258476933",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d106f9.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "3"
+     ]
+    },
+    "detall": "Específica reguladora de l'impost sobre vehicles de tracció mecànica"
+   }
   }
  ],
- "pendents": 2416,
+ "pendents": 2391,
  "en_curs": true
 }
