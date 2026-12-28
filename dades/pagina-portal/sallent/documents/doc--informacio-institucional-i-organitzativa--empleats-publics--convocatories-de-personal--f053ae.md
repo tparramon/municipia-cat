@@ -1,0 +1,34 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f053ae"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08191"
+titol: "1 plaça de Tècnic per al Departament de Serveis Econòmics — Convocatòria (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024739.pdf&1"
+data: "2017-12-27"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017024739.pdf&1"
+fitxa: "https://cido.diba.cat/oposicions/7461560"
+pagines: 1
+paraules: 168
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+Per la Junta de Govern Local en sessió celebrada el dia 5 de desembre 2017, s’han aprovat les bases i la convocatòria que han de regir el procés selectiu per per tal de cobrir una plaça de tècnic/a per al departament de Serveis Econòmics 
+
+Les bases que regulen aquest procés selectiu s’han publicat integrament a la web municipal www.sallent.cat i en el tauler d’anuncis de l’Ajuntament. 
+
+Les instàncies hauran de ser presentades al Registre General de l’Ajuntament dins el termini improrrogable de 15 dies hàbils a partir de l’endemà de la publicació d’aquest anunci al BOP. 
+
+Els successius anuncis relatius a aquesta convocatòria es publicaran exclusivament a la web municipal <u>www.sallent.cat</u> i en el tauler d’anuncis de l’Ajuntament. 
+
+David Saldoni de Tena L’Alcalde 
+
+Sallent, 13 de desembre de 2017 
+
+**Plaça de la Vila, 1 - 08650 Sallent - Tel. 938370200 - Fax. 938206160 - E-mail: sallent@sallent.cat - www.sallent.cat**
+
