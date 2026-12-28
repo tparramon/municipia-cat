@@ -1394,5 +1394,12 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--694132.md"
   }
  ],
- "pendents": 0
+ "pendents": 0,
+ "avisos": [
+  "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals: RuntimeError: No s'ha pogut llegir https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals: santestevedepalautordera.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2019.html: RuntimeError: No s'ha pogut llegir https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2019.html: santestevedepalautordera.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2020.html: RuntimeError: No s'ha pogut llegir https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2020.html: santestevedepalautordera.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2021.html: RuntimeError: No s'ha pogut llegir https://www.santestevedepalautordera.cat/ajuntament/govern/pressupostos-plantilles-i-informacio-fiscal/pressupost-2021.html: santestevedepalautordera.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.santestevedepalautordera.cat/temes/servei-municipal-ocupacio/convocatoria-proces-selectiu-places-de-personal-de-neteja.html: RuntimeError: No s'ha pogut llegir https://www.santestevedepalautordera.cat/temes/servei-municipal-ocupacio/convocatoria-proces-selectiu-places-de-personal-de-neteja.html: santestevedepalautordera.cat: 12 fallades seguides; no es torna a provar en aquesta tasca"
+ ]
 }
