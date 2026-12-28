@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 334,
-  "publicacions": 22,
-  "publicacions_text": 12,
-  "amb_text": 12
+  "pagines": 422,
+  "publicacions": 23,
+  "publicacions_text": 13,
+  "amb_text": 13
  },
  "exercicis": [
   2025,
@@ -57,6 +57,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18333019",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -134,6 +135,7 @@
    "pagines_text": 84,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18333019",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -168,6 +170,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18333019",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -244,6 +247,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18333019",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESPORTS"
@@ -285,6 +289,7 @@
    "pagines_text": 26,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18333019",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESPORTS",
@@ -327,6 +332,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20515861",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -396,6 +402,7 @@
    "pagines_text": 88,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20515861",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -430,6 +437,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20515861",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-DOCUMENTS",
@@ -475,6 +483,7 @@
    "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20515861",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-DOCUMENTS",
@@ -524,6 +533,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20515861",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -560,6 +570,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20515861",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESCOLA-BRESSOL"
@@ -601,6 +612,7 @@
    "pagines_text": 22,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20515861",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-EQUIPAMENTS"
@@ -637,6 +649,7 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20515861",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESCOLA-BRESSOL"
@@ -678,6 +691,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22398648",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -691,6 +705,7 @@
      "TX-URBANISME",
      "TX-TAULES",
      "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
      "TX-GRUA",
      "TX-ESPORTS",
      "TX-ENSENYAMENT"
@@ -734,6 +749,9 @@
      "TX-PARADES": [
       "10"
      ],
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ],
      "TX-GRUA": [
       "21"
      ],
@@ -746,6 +764,114 @@
     },
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 10 sobre taxes, l'Ordenança de preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-38c413",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 10 sobre taxes, l'Ordenança de preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-21",
+   "url": "http://bop.diba.cat/anunci/4029074",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029074",
+   "fitxer": "documents/OF-2026-38c413.md",
+   "pagines": 232,
+   "paraules": 31898,
+   "sha256": "19f2d06b5b0ca13f",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (232 pàgines). S'ha transcrit el que fa referència a Santa Margarida i els Monjos (pàg. 2–3, 22–24, 27–28, 31–32, 37–38, 43–46, 58–60, 66–67, 70–71, 74–76, 78–80, 83–85, 88–90, 96–99, 101–107, 110–112, 115–120, 122–124, 126–128, 130–132, 136–137, 143–151, 158–167, 169–170, 231–232); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "2–3, 22–24, 27–28, 31–32, 37–38, 43–46, 58–60, 66–67, 70–71, 74–76, 78–80, 83–85, 88–90, 96–99, 101–107, 110–112, 115–120, 122–124, 126–128, 130–132, 136–137, 143–151, 158–167, 169–170, 231–232",
+   "pagines_text": 88,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22398648",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "28"
+     ],
+     "TX-RESIDUS": [
+      "19"
+     ],
+     "TX-CLAVEGUERAM": [
+      "11"
+     ],
+     "TX-CEMENTIRI": [
+      "18"
+     ],
+     "TX-DOCUMENTS": [
+      "12"
+     ],
+     "TX-URBANISME": [
+      "13"
+     ],
+     "TX-TAULES": [
+      "9"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ],
+     "TX-GRUA": [
+      "21"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "17",
+      "24"
+     ],
+     "TX-ENSENYAMENT": [
+      "20"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "5 ordenances fiscals sobre impostos, 10 sobre taxes, l'Ordenança de preus públics i l'Ordenança general de gestió, inspecció i recaptació",
     "butlleti": {
