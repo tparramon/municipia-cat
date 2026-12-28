@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 831,
   "pagines": 135,
   "pagines_text": 40,
   "documents": 696,
-  "documents_text": 446,
+  "documents_text": 462,
   "sense_text": 95,
-  "errors": 247,
-  "paraules": 1939104,
+  "errors": 231,
+  "paraules": 1967353,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 34,
   "seccions_antigues": 3,
   "actualitzat_propi": "2026-12-02",
   "seccions_propies_amb_data": 6,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 4318
+  "pagines_pdf": 4396
  },
  "documents": [
   {
@@ -4938,12 +4938,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la TAXESC / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 72)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/72/20267203088.pdf",
    "data": "2026-04-16",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/72/20267203088.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/21095634",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/72/20267203088.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/72/20267203088.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 563,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a0ba4a3b420d81f91e5349d8b8b9d3bb9bb8150563e352ffb00da9f94fa14119",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--eaaa12.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--146d78",
@@ -5294,12 +5298,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 49)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/49/20214901963.pdf",
    "data": "2021-03-12",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/49/20214901963.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/11276848",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/49/20214901963.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/49/20214901963.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1243,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0a830d4b2a377ff2d4b780ee228e831a0f407dde07bffa256e689ffed997db43",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c5b06e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9f72f2",
@@ -5347,12 +5355,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 21)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf",
    "data": "2020-01-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9722081",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 6311,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "2f36b4f83a3b8630f7bb60e28c911baf0c34141bc4544a174137a2dea70162cf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--80dfec.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a5922f",
@@ -5362,12 +5374,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 52)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/52/20205201934.pdf",
    "data": "2020-03-13",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/52/20205201934.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9722081",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/52/20205201934.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/52/20205201934.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1249,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6c6ca3a0d1017f6d35df0bccd9c386edd6858165e8b2f9ef7f900780e219fd3e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a5922f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1e3195",
@@ -5396,12 +5412,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 101)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/101/202010103100.pdf",
    "data": "2020-05-26",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/101/202010103100.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9722081",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/101/202010103100.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/101/202010103100.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1127,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "8a3dd4e98f4571c9bed4fe5bc8fbe7ee3cf65fb931458955edfa0cce771d1740",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ded88e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ea19f1",
@@ -5411,12 +5431,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — 4 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 116)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf",
    "data": "2020-06-17",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9722081",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 3145,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "81bb63e8491a38fd32d070d7ce438ea205036d2fdaa0b5e2762f83d80c15903b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ea19f1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--706c84",
@@ -5426,12 +5450,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — 4 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 168)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf",
    "data": "2020-08-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9722081",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2714,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f82ee1f9f1d3dd59e3f6fe455b7c81fe1f977b33625d42b1c97d5d5e1ea6623d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--706c84.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8f38fe",
@@ -5728,16 +5756,20 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 3, impost sobre béns immobles i OF núm. 9, taxa per la prestació del servei de gestió de residus municipals (BOPG 214)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409569.pdf",
    "data": "2026-11-06",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409569.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "seccions": [
     "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
     "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/22459144",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409569.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/214/202621409569.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 396,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "91986edf50682b2b25beb94aa3a6ef30130d2eb3e42dfed96eec6c9ef1d781bf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--223269.md",
    "classificacio": {
     "codis": [
      "IBI",
@@ -5773,22 +5805,45 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 1 sobre preus públics (BOPG 203)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/203/202520309362.pdf",
    "data": "2025-10-23",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/203/202520309362.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "seccions": [
     "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
     "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/20482384",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/203/202520309362.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/203/202520309362.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 423,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bd2b8a8a8ee6b9b372fd9eb443c88792841b32ba1ffc913fa8a3ac3127a710c3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c7dd9b.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IAE": [
+      "1"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "IIVTNU": [
+      "6"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -5807,12 +5862,16 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 9, taxa per la prestació del servei de gestió de residus municipals (BOPG 213)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010032.pdf",
    "data": "2025-11-07",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010032.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20482384",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010032.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010032.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 348,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e5cb0097e09d7f48161d355e3b146fea90ee7b215a9f560f32453fd6eb92679d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--643816.md",
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -5874,12 +5933,16 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 9, taxa per la prestació del servei de gestió de residus municipals (BOPG 248)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012027.pdf",
    "data": "2025-12-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012027.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20482384",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012027.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012027.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 4627,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "636a56cfbdf887df8f28ba9b928c783eacd1a0d3fb673519a70f08a572b372f9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--158e44.md",
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -5887,7 +5950,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-RESIDUS": [
       "9"
@@ -5911,12 +5974,16 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 23, preus públics, cursets infantils de natació (BOPG 91)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/91/20269103865.pdf",
    "data": "2026-05-14",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/91/20269103865.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20482384",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/91/20269103865.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/91/20269103865.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 234,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "52d0a9611c288bd0fd854dc8fa3f835b9ab641cf09483c80c825614d4716a65f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e9c7ba.md",
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -5943,20 +6010,29 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 23, preus públics, cursets infantils de natació (BOPG 128)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/128/202612805868.pdf",
    "data": "2026-07-07",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/128/202612805868.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20482384",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/128/202612805868.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/128/202612805868.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 2332,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "032e48f94619fcdc8dd97acaa8a4cc6e8d83a51487d756dfc174cf8cd34a3303",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3e58da.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "1"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -5975,12 +6051,16 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 23, preus públics, bugaderia autoservei i activitats culturals (BOPG 135)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/135/202613506150.pdf",
    "data": "2026-07-16",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/135/202613506150.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20482384",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/135/202613506150.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/135/202613506150.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 432,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9c578f67c9df02d593f05469b370585ca5bb0cf92b32339e64b73efafd6f531f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--86d8e4.md",
    "classificacio": {
     "codis": [
      "PP-ACTIVITATS"
@@ -6007,20 +6087,30 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 23, preus públics, bugaderia autoservei i activitats culturals (BOPG 178)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/178/202617807936.pdf",
    "data": "2026-09-16",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/178/202617807936.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20482384",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/178/202617807936.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/178/202617807936.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 2660,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "9247a4d2dee65ecccac065d1084ccce5e4b8fe65dd5b3f7c9e109013e5f3be38",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2228d5.md",
    "classificacio": {
     "codis": [
+     "TX-EQUIPAMENTS",
      "PP-ACTIVITATS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "1"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -6039,22 +6129,41 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 2 sobre taxes i 1 sobre preus públics (BOPG 215)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/215/202421509734.pdf",
    "data": "2024-11-08",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/215/202421509734.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "seccions": [
     "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
     "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/18382777",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/215/202421509734.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/215/202421509734.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 445,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c8d81f34f8411e4e5ce5f2d405af5bf66a54a8cc570338e22de0a6bbf20dbca0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7b2413.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "17"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -15900,5 +16009,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--32f1fa.md"
   }
  ],
- "pendents": 247
+ "pendents": 229,
+ "en_curs": true
 }

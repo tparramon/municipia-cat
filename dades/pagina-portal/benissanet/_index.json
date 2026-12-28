@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 813,
   "pagines": 135,
   "pagines_text": 39,
   "documents": 678,
-  "documents_text": 514,
+  "documents_text": 515,
   "sense_text": 144,
-  "errors": 97,
-  "paraules": 2203221,
+  "errors": 96,
+  "paraules": 2276730,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 37,
   "seccions_antigues": 4,
   "actualitzat_propi": "2024-10-14",
   "seccions_propies_amb_data": 4,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 4894
+  "pagines_pdf": 5104
  },
  "documents": [
   {
@@ -2192,25 +2192,6 @@
    "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a9bdfd",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43026",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4302650006/2026/b22dccdd-a038-498d-9f7b-2ef13fa379c2/PLE%205%202026%20ORDINARIA.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/4302650006/2026/b22dccdd-a038-498d-9f7b-2ef13fa379c2/PLE%205%202026%20ORDINARIA.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 14116,
-   "pagines": 39,
-   "extraccio": "text-natiu",
-   "sha256": "ff29c9b6948219409d9468115445c60854de05abb54fd977f2270b717e00e217",
-   "format": "pdf",
-   "avisos": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a9bdfd.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--35dfcf",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2246,6 +2227,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7edbb9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a9bdfd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43026",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4302650006/2026/b22dccdd-a038-498d-9f7b-2ef13fa379c2/PLE%205%202026%20ORDINARIA.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/4302650006/2026/b22dccdd-a038-498d-9f7b-2ef13fa379c2/PLE%205%202026%20ORDINARIA.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 14116,
+   "pagines": 39,
+   "extraccio": "text-natiu",
+   "sha256": "ff29c9b6948219409d9468115445c60854de05abb54fd977f2270b717e00e217",
+   "format": "pdf",
+   "avisos": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a9bdfd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--613eeb",
@@ -6438,6 +6438,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9fba65.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--21182d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43026",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4302650006/2026/7dfcae66-eedc-41ef-aab1-7b4a84c6212c/PLE%204%202026%20ORDINARIA.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/4302650006/2026/7dfcae66-eedc-41ef-aab1-7b4a84c6212c/PLE%204%202026%20ORDINARIA.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 16046,
+   "pagines": 56,
+   "extraccio": "text-natiu",
+   "sha256": "4e3436900b01e216fce35b24694e30ec13d6625fe4b0110a0bab4814e871f53e",
+   "format": "pdf",
+   "avisos": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--21182d.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--db2f3d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6686,25 +6705,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ad9b35.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--292b15",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "43026",
-   "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — 15 padrons fiscals / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 38)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170223&anyp=2017&num=01347&v=i",
-   "data": "2017-02-23",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170223&anyp=2017&num=01347&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/6916457",
-   "paraules": 30759,
-   "pagines": 45,
-   "extraccio": "text-natiu",
-   "sha256": "0861e646f23a11895ae596f95bd9215b169e9d4bcfd0a7c10db8cfa92ce3feb1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--292b15.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--defa54",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6722,6 +6722,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--defa54.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--292b15",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43026",
+   "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — 15 padrons fiscals / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 38)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170223&anyp=2017&num=01347&v=i",
+   "data": "2017-02-23",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170223&anyp=2017&num=01347&v=i",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/6916457",
+   "paraules": 30759,
+   "pagines": 45,
+   "extraccio": "text-natiu",
+   "sha256": "0861e646f23a11895ae596f95bd9215b169e9d4bcfd0a7c10db8cfa92ce3feb1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--292b15.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4493c2",
@@ -6743,25 +6762,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4493c2.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e50cf3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "43026",
-   "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — 1 padró fiscal / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 9)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150113&anyp=2015&num=00074&v=i",
-   "data": "2015-01-13",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150113&anyp=2015&num=00074&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/1700703",
-   "paraules": 1014,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "bdd27ee5acb99cc2d8db8e38bccdb698126ddb36033aa6b140a7501b5a79f496",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e50cf3.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a2bf2a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6779,6 +6779,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a2bf2a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e50cf3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43026",
+   "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — 1 padró fiscal / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 9)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150113&anyp=2015&num=00074&v=i",
+   "data": "2015-01-13",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150113&anyp=2015&num=00074&v=i",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/1700703",
+   "paraules": 1014,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "bdd27ee5acb99cc2d8db8e38bccdb698126ddb36033aa6b140a7501b5a79f496",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e50cf3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f49b21",
@@ -6845,21 +6864,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_033_054.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_033_054.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--246642",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "43026",
-   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 65)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf",
-   "data": "2006-03-18",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/202843",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--489f2e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6873,6 +6877,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/03/20050323/BOPT_20050323_022_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/03/20050323/BOPT_20050323_022_042.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--246642",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43026",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 65)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf",
+   "data": "2006-03-18",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/202843",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--dd99b7",
@@ -6890,21 +6909,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a6a22f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "43026",
-   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 67)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf",
-   "data": "2004-03-20",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/107667",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--452877",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6920,19 +6924,19 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040330/BOPT_20040330_012_014.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040330/BOPT_20040330_012_014.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--bd0047",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a6a22f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "43026",
-   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 69)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf",
-   "data": "2003-03-24",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 67)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf",
+   "data": "2004-03-20",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/72515",
+   "fitxa": "https://cido.diba.cat/normativa_local/107667",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f048db",
@@ -6950,6 +6954,21 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/06/20030628/BOPT_20030628_011_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/06/20030628/BOPT_20030628_011_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--bd0047",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43026",
+   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 69)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf",
+   "data": "2003-03-24",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/72515",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1946de",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6963,21 +6982,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020314/BOPT_20020314_002_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020314/BOPT_20020314_002_017.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--dae1a7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "43026",
-   "titol": "Calendari i padrons fiscals per a l'any 2002 — Correcció d'errades per omissió — Anunci emès per la Diputació de Tarragona (BOPT 251)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021031/BOPT_20021031_009_010.pdf",
-   "data": "2002-10-31",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/46676",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021031/BOPT_20021031_009_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021031/BOPT_20021031_009_010.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a81217",
@@ -7046,6 +7050,54 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--dae1a7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43026",
+   "titol": "Calendari i padrons fiscals per a l'any 2002 — Correcció d'errades per omissió — Anunci emès per la Diputació de Tarragona (BOPT 251)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021031/BOPT_20021031_009_010.pdf",
+   "data": "2002-10-31",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/46676",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021031/BOPT_20021031_009_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021031/BOPT_20021031_009_010.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7aca41",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43026",
+   "titol": "ORDENANÇA 4 CONTRIBUCIONS ESPECIALS",
+   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+4+CONTRIBUCIONS+ESPECIALS/299873d4-48bd-4ffa-af58-a62cc94165ed",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+4+CONTRIBUCIONS+ESPECIALS/299873d4-48bd-4ffa-af58-a62cc94165ed",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 4080,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "6bb1f97d54c33ed40cc75b055ba131f96cb9419fcf21ec63b8493b88859dbfe6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7aca41.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "4"
+     ]
+    },
+    "detall": "ORDENANÇA 4 CONTRIBUCIONS ESPECIALS"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f8d41d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -7079,36 +7131,31 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7aca41",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d85ee0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43026",
-   "titol": "ORDENANÇA 4 CONTRIBUCIONS ESPECIALS",
-   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+4+CONTRIBUCIONS+ESPECIALS/299873d4-48bd-4ffa-af58-a62cc94165ed",
+   "titol": "ORDENANÇA 6 TAXA PER LLICENCIA D'OBERTURA ESTABLIMENTS",
+   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+6+TAXA+PER+LLICENCIA+D%27OBERTURA+ESTABLIMENTS/34f0cdd6-7c26-4a53-ad56-97f2a0cb34e3",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+4+CONTRIBUCIONS+ESPECIALS/299873d4-48bd-4ffa-af58-a62cc94165ed",
+   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+6+TAXA+PER+LLICENCIA+D%27OBERTURA+ESTABLIMENTS/34f0cdd6-7c26-4a53-ad56-97f2a0cb34e3",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 4080,
-   "pagines": 9,
+   "paraules": 1210,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "6bb1f97d54c33ed40cc75b055ba131f96cb9419fcf21ec63b8493b88859dbfe6",
+   "sha256": "8911b4cad8fbb52365c5d679d806306eace90a9ce9a9525be55c9a6c4c13f4a1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7aca41.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d85ee0.md",
    "classificacio": {
     "codis": [
-     "CE"
+     "TX-ACTIVITATS"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 1.0,
+    "confianca": 0.85,
     "contingut": "base",
-    "numeros": {
-     "CE": [
-      "4"
-     ]
-    },
-    "detall": "ORDENANÇA 4 CONTRIBUCIONS ESPECIALS"
+    "detall": "ORDENANÇA 6 TAXA PER LLICENCIA D'OBERTURA ESTABLIMENTS"
    }
   },
   {
@@ -7145,34 +7192,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d85ee0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43026",
-   "titol": "ORDENANÇA 6 TAXA PER LLICENCIA D'OBERTURA ESTABLIMENTS",
-   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+6+TAXA+PER+LLICENCIA+D%27OBERTURA+ESTABLIMENTS/34f0cdd6-7c26-4a53-ad56-97f2a0cb34e3",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+6+TAXA+PER+LLICENCIA+D%27OBERTURA+ESTABLIMENTS/34f0cdd6-7c26-4a53-ad56-97f2a0cb34e3",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1210,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "8911b4cad8fbb52365c5d679d806306eace90a9ce9a9525be55c9a6c4c13f4a1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d85ee0.md",
-   "classificacio": {
-    "codis": [
-     "TX-ACTIVITATS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "detall": "ORDENANÇA 6 TAXA PER LLICENCIA D'OBERTURA ESTABLIMENTS"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--372e3a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -7203,39 +7222,6 @@
      ]
     },
     "detall": "ORDENANÇA 7 TAXA DEL CEMENTIRI MUNICIPAL"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--74b7bd",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43026",
-   "titol": "ORDENANÇA 8 TAXA DE CLAVEGUERAM",
-   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+8+TAXA+DE+CLAVEGUERAM/e8a2a084-1e70-442c-b4ea-e37186360171",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+8+TAXA+DE+CLAVEGUERAM/e8a2a084-1e70-442c-b4ea-e37186360171",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 956,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "a1834c6933849973d3342df9ad751b29636b36f922e97eb6500f9bfa9347b86f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--74b7bd.md",
-   "classificacio": {
-    "codis": [
-     "TX-CLAVEGUERAM"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-CLAVEGUERAM": [
-      "8"
-     ]
-    },
-    "detall": "ORDENANÇA 8 TAXA DE CLAVEGUERAM"
    }
   },
   {
@@ -7334,6 +7320,39 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--74b7bd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43026",
+   "titol": "ORDENANÇA 8 TAXA DE CLAVEGUERAM",
+   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+8+TAXA+DE+CLAVEGUERAM/e8a2a084-1e70-442c-b4ea-e37186360171",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+8+TAXA+DE+CLAVEGUERAM/e8a2a084-1e70-442c-b4ea-e37186360171",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 956,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a1834c6933849973d3342df9ad751b29636b36f922e97eb6500f9bfa9347b86f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--74b7bd.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "8"
+     ]
+    },
+    "detall": "ORDENANÇA 8 TAXA DE CLAVEGUERAM"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c4615",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -7397,39 +7416,6 @@
      ]
     },
     "detall": "ORDENANÇA 14 IMPOST SOBRE ACTIVITATS ECONOMIQUES"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--805dc4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43026",
-   "titol": "ORDENANÇA 15 TAXA PER US PRIVATIU ESPECIAL DE SÒL, SUBSOL I VOL DE LES VIES PÚBLIQUES DE TITULARITAT MUNICIPAL PER EMPRESES SUBMINISTRADORES DE SERVEIS PUBLICS",
-   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+15+TAXA+PER+US+PRIVATIU+ESPECIAL+DE+S%C3%92L%2C+SUBSOL+I+VOL+DE+LES+VIES+P%C3%9ABLIQUES+DE+TITULARITAT+MUNICIPAL+PER+EMPRESES+SUBMINISTRADORES+DE+SERVEIS+PUBLICS/4c249a49-699d-4428-a15b-54ce6ed88a50",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+15+TAXA+PER+US+PRIVATIU+ESPECIAL+DE+S%C3%92L%2C+SUBSOL+I+VOL+DE+LES+VIES+P%C3%9ABLIQUES+DE+TITULARITAT+MUNICIPAL+PER+EMPRESES+SUBMINISTRADORES+DE+SERVEIS+PUBLICS/4c249a49-699d-4428-a15b-54ce6ed88a50",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 2427,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "04e51fc5cf7cce1360be3b6d186008a820527720bb3642440bd525ab707556d3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--805dc4.md",
-   "classificacio": {
-    "codis": [
-     "TX-SUBMINISTRAMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-SUBMINISTRAMENTS": [
-      "15"
-     ]
-    },
-    "detall": "ORDENANÇA 15 TAXA PER US PRIVATIU ESPECIAL DE SÒL, SUBSOL I VOL DE LES VIES PÚBLIQUES DE TITULARITAT MUNICIPAL PER EMPRESES SUBMINISTRADORES DE SERVEIS PUBLICS"
    }
   },
   {
@@ -7499,6 +7485,39 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--805dc4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43026",
+   "titol": "ORDENANÇA 15 TAXA PER US PRIVATIU ESPECIAL DE SÒL, SUBSOL I VOL DE LES VIES PÚBLIQUES DE TITULARITAT MUNICIPAL PER EMPRESES SUBMINISTRADORES DE SERVEIS PUBLICS",
+   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+15+TAXA+PER+US+PRIVATIU+ESPECIAL+DE+S%C3%92L%2C+SUBSOL+I+VOL+DE+LES+VIES+P%C3%9ABLIQUES+DE+TITULARITAT+MUNICIPAL+PER+EMPRESES+SUBMINISTRADORES+DE+SERVEIS+PUBLICS/4c249a49-699d-4428-a15b-54ce6ed88a50",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+15+TAXA+PER+US+PRIVATIU+ESPECIAL+DE+S%C3%92L%2C+SUBSOL+I+VOL+DE+LES+VIES+P%C3%9ABLIQUES+DE+TITULARITAT+MUNICIPAL+PER+EMPRESES+SUBMINISTRADORES+DE+SERVEIS+PUBLICS/4c249a49-699d-4428-a15b-54ce6ed88a50",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2427,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "04e51fc5cf7cce1360be3b6d186008a820527720bb3642440bd525ab707556d3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--805dc4.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
+    "detall": "ORDENANÇA 15 TAXA PER US PRIVATIU ESPECIAL DE SÒL, SUBSOL I VOL DE LES VIES PÚBLIQUES DE TITULARITAT MUNICIPAL PER EMPRESES SUBMINISTRADORES DE SERVEIS PUBLICS"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b75a29",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -7529,6 +7548,34 @@
      ]
     },
     "detall": "ORDENANÇA 18 TAXA PEL SUBMINISTRAMENT D'AIGUA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5820fa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43026",
+   "titol": "ORDENANÇA 23 PREUS PUBLICS FOTOCOPIES",
+   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+23+PREUS+PUBLICS+FOTOCOPIES/6b9d65ed-458b-4846-928d-bbc58428c62e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+23+PREUS+PUBLICS+FOTOCOPIES/6b9d65ed-458b-4846-928d-bbc58428c62e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 478,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "558bb31e2fc6f1887464c0cef701ff0ffacc2421368a38baace21a4bd196ebe8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5820fa.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "ORDENANÇA 23 PREUS PUBLICS FOTOCOPIES"
    }
   },
   {
@@ -7565,34 +7612,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5820fa",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43026",
-   "titol": "ORDENANÇA 23 PREUS PUBLICS FOTOCOPIES",
-   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+23+PREUS+PUBLICS+FOTOCOPIES/6b9d65ed-458b-4846-928d-bbc58428c62e",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+23+PREUS+PUBLICS+FOTOCOPIES/6b9d65ed-458b-4846-928d-bbc58428c62e",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 478,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "558bb31e2fc6f1887464c0cef701ff0ffacc2421368a38baace21a4bd196ebe8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5820fa.md",
-   "classificacio": {
-    "codis": [
-     "TX-DOCUMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "detall": "ORDENANÇA 23 PREUS PUBLICS FOTOCOPIES"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce22f7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -7618,34 +7637,6 @@
     "confianca": 1.0,
     "contingut": "base",
     "detall": "ORDENAÇNA 26 PREU PUBLIC PER A LA PRESTACIÓ DE SERVEIS DE TRANSPORT ESCOLAR COL·LECTIU DE CARÀCTER NO GRATUIT, LINIA BENISSANET-MORA D'EBRE"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c4a7e2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43026",
-   "titol": "ORDENANÇA 27 REGULADORA SOBRE EL PREU PUBLIC PER A LA PRESTACIÓ DE SERVEIS DEL CENTRE TELEMATIC",
-   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+27+REGULADORA+SOBRE+EL+PREU+PUBLIC+PER+A+LA+PRESTACI%C3%93+DE+SERVEIS+DEL+CENTRE+TELEMATIC/c43e3949-6465-4511-918a-7ed4e6e7d6bf",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+27+REGULADORA+SOBRE+EL+PREU+PUBLIC+PER+A+LA+PRESTACI%C3%93+DE+SERVEIS+DEL+CENTRE+TELEMATIC/c43e3949-6465-4511-918a-7ed4e6e7d6bf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 505,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "9204b5b3a639d813e4575725a6ed23e1c274f2dbf7ba0991a8754f5fa7ff60fa",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c4a7e2.md",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "detall": "ORDENANÇA 27 REGULADORA SOBRE EL PREU PUBLIC PER A LA PRESTACIÓ DE SERVEIS DEL CENTRE TELEMATIC"
    }
   },
   {
@@ -7712,6 +7703,34 @@
      ]
     },
     "detall": "ORDENANÇA 29 TAXA PER L'ENTRADA DE VEHICLES A TRAVÉS DE LES VORERES I RESERVES DE LA VIA PUBLICA PER APARCAMENT EXCLUSIU, PARADA DE VEHICLES, CARREGA I DESCARREGA DE MERCADERIES DE QUALSEVOL MENA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c4a7e2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43026",
+   "titol": "ORDENANÇA 27 REGULADORA SOBRE EL PREU PUBLIC PER A LA PRESTACIÓ DE SERVEIS DEL CENTRE TELEMATIC",
+   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+27+REGULADORA+SOBRE+EL+PREU+PUBLIC+PER+A+LA+PRESTACI%C3%93+DE+SERVEIS+DEL+CENTRE+TELEMATIC/c43e3949-6465-4511-918a-7ed4e6e7d6bf",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+27+REGULADORA+SOBRE+EL+PREU+PUBLIC+PER+A+LA+PRESTACI%C3%93+DE+SERVEIS+DEL+CENTRE+TELEMATIC/c43e3949-6465-4511-918a-7ed4e6e7d6bf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 505,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "9204b5b3a639d813e4575725a6ed23e1c274f2dbf7ba0991a8754f5fa7ff60fa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c4a7e2.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "ORDENANÇA 27 REGULADORA SOBRE EL PREU PUBLIC PER A LA PRESTACIÓ DE SERVEIS DEL CENTRE TELEMATIC"
    }
   },
   {
@@ -7814,34 +7833,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78a023",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43026",
-   "titol": "ORDENANÇA 33 PREU PUBLIC PER AL MANTENIMENT DE LES BUSTIES DE LES VIVENDES DISSEMINADES DEL TERME MUNICIPAL DE BENISSANET",
-   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+33+PREU+PUBLIC+PER+AL+MANTENIMENT+DE+LES+BUSTIES+DE+LES+VIVENDES+DISSEMINADES+DEL+TERME+MUNICIPAL+DE+BENISSANET/2615c17a-cddb-41d4-8aec-01304bfbdc44",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+33+PREU+PUBLIC+PER+AL+MANTENIMENT+DE+LES+BUSTIES+DE+LES+VIVENDES+DISSEMINADES+DEL+TERME+MUNICIPAL+DE+BENISSANET/2615c17a-cddb-41d4-8aec-01304bfbdc44",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 585,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "7596574380cc4d519e4e7d0aa51f7bfc12d83cd14a47f7c64d545608c1cdb650",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78a023.md",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "detall": "ORDENANÇA 33 PREU PUBLIC PER AL MANTENIMENT DE LES BUSTIES DE LES VIVENDES DISSEMINADES DEL TERME MUNICIPAL DE BENISSANET"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7f2a1d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -7867,6 +7858,34 @@
     "confianca": 0.8,
     "contingut": "base",
     "detall": "ORDENANÇA 34 PREU PUBLIC PER A L'US DEL TRACTOR I REMOLC MUNICIPALS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78a023",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43026",
+   "titol": "ORDENANÇA 33 PREU PUBLIC PER AL MANTENIMENT DE LES BUSTIES DE LES VIVENDES DISSEMINADES DEL TERME MUNICIPAL DE BENISSANET",
+   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+33+PREU+PUBLIC+PER+AL+MANTENIMENT+DE+LES+BUSTIES+DE+LES+VIVENDES+DISSEMINADES+DEL+TERME+MUNICIPAL+DE+BENISSANET/2615c17a-cddb-41d4-8aec-01304bfbdc44",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+33+PREU+PUBLIC+PER+AL+MANTENIMENT+DE+LES+BUSTIES+DE+LES+VIVENDES+DISSEMINADES+DEL+TERME+MUNICIPAL+DE+BENISSANET/2615c17a-cddb-41d4-8aec-01304bfbdc44",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 585,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7596574380cc4d519e4e7d0aa51f7bfc12d83cd14a47f7c64d545608c1cdb650",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78a023.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "ORDENANÇA 33 PREU PUBLIC PER AL MANTENIMENT DE LES BUSTIES DE LES VIVENDES DISSEMINADES DEL TERME MUNICIPAL DE BENISSANET"
    }
   },
   {
@@ -7900,39 +7919,6 @@
      ]
     },
     "detall": "ORDENANÇA 35 TAXA D'ENTRADA AL REFUGI DE LA FONT GRAN"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61e0fc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43026",
-   "titol": "ORDENANÇA 36 TAXA DE LLICENCIA DE TAXI",
-   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+36+TAXA+DE+LLICENCIA+DE+TAXI/c4457947-d3d2-4f02-98b8-05fd9096b75e",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+36+TAXA+DE+LLICENCIA+DE+TAXI/c4457947-d3d2-4f02-98b8-05fd9096b75e",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 352,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "0069c299f9d1243cc346ac3286ec23c177505e28aa466e7eec315d37370d0318",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61e0fc.md",
-   "classificacio": {
-    "codis": [
-     "TX-AUTOTAXI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-AUTOTAXI": [
-      "36"
-     ]
-    },
-    "detall": "ORDENANÇA 36 TAXA DE LLICENCIA DE TAXI"
    }
   },
   {
@@ -7973,6 +7959,39 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61e0fc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43026",
+   "titol": "ORDENANÇA 36 TAXA DE LLICENCIA DE TAXI",
+   "url": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+36+TAXA+DE+LLICENCIA+DE+TAXI/c4457947-d3d2-4f02-98b8-05fd9096b75e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+36+TAXA+DE+LLICENCIA+DE+TAXI/c4457947-d3d2-4f02-98b8-05fd9096b75e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 352,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "0069c299f9d1243cc346ac3286ec23c177505e28aa466e7eec315d37370d0318",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61e0fc.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "36"
+     ]
+    },
+    "detall": "ORDENANÇA 36 TAXA DE LLICENCIA DE TAXI"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fc3568",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -8003,41 +8022,6 @@
      ]
     },
     "detall": "ORDENANÇA FISCAL NUMERO 39"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e572e4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43026",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat (DOGC 9772)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056727&type=01&language=ca_ES",
-   "data": "2026-10-14",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056727&type=01&language=ca_ES",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/22322362",
-   "paraules": 630,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "fe99a4121a45f122470545ef382705f9db22997950f74880262204e1ed26e303",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e572e4.md",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "exercici": 2027,
-    "fase": "inicial",
-    "detall": "OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat",
-    "butlleti": {
-     "nom": "DOGC",
-     "num": 9772
-    }
    }
   },
   {
@@ -8076,6 +8060,41 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e572e4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43026",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat (DOGC 9772)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056727&type=01&language=ca_ES",
+   "data": "2026-10-14",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056727&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/22322362",
+   "paraules": 630,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "fe99a4121a45f122470545ef382705f9db22997950f74880262204e1ed26e303",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e572e4.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9772
+    }
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4f7082",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -8107,42 +8126,6 @@
     "butlleti": {
      "nom": "BOPT",
      "num": 0
-    }
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--996781",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43026",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat (DOGC 9815)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061619&type=01&language=ca_ES",
-   "data": "2026-12-15",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061619&type=01&language=ca_ES",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/22322362",
-   "paraules": 293,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "7f73754d00db755a27fdb7ea0351910627d3eb1ad113aff8ab4d3aa907f594e3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--996781.md",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "exercici": 2027,
-    "fase": "definitiva",
-    "modificacio": true,
-    "detall": "OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat",
-    "butlleti": {
-     "nom": "DOGC",
-     "num": 9815
     }
    }
   },
@@ -8188,6 +8171,42 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--996781",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43026",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat (DOGC 9815)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061619&type=01&language=ca_ES",
+   "data": "2026-12-15",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061619&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/22322362",
+   "paraules": 293,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7f73754d00db755a27fdb7ea0351910627d3eb1ad113aff8ab4d3aa907f594e3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--996781.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 40, preu públic, servei de menjador escolar de l'escola Antoni Nat",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9815
+    }
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78c8b8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -8222,6 +8241,47 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 18, taxa de subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a199b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43026",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 3, impost de construccions, instal·lacions i obres (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=09945&v=i",
+   "data": "2024-11-06",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=09945&v=i",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18359993",
+   "paraules": 237,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "514dfa90a9c3101ff76f740a4998daf9f9924339b9c68bc8035321259c024a77",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a199b.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost de construccions, instal·lacions i obres",
     "butlleti": {
      "nom": "BOPT",
      "num": 0
@@ -8271,47 +8331,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a199b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43026",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 3, impost de construccions, instal·lacions i obres (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=09945&v=i",
-   "data": "2024-11-06",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=09945&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/18359993",
-   "paraules": 237,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "514dfa90a9c3101ff76f740a4998daf9f9924339b9c68bc8035321259c024a77",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a199b.md",
-   "classificacio": {
-    "codis": [
-     "ICIO"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "numeros": {
-     "ICIO": [
-      "3"
-     ]
-    },
-    "exercici": 2025,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "OF núm. 3, impost de construccions, instal·lacions i obres",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--16eb96",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -8346,6 +8365,47 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 3, impost de construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--049a22",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43026",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per a la prestació del servei d'assistència a la llar municipal L'Auberge (BOPT 0)",
+   "url": "https://www.dipta.cat/bopt/web/anunci/347320",
+   "data": "2025-06-27",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/347320",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18359993",
+   "paraules": 235,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "83893b20b75d33d0447fa2f37cb5591f480979d0a5eb8df16f504d08ce0300a6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--049a22.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "24"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa per a la prestació del servei d'assistència a la llar municipal L'Auberge",
     "butlleti": {
      "nom": "BOPT",
      "num": 0
@@ -8395,47 +8455,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--049a22",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43026",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per a la prestació del servei d'assistència a la llar municipal L'Auberge (BOPT 0)",
-   "url": "https://www.dipta.cat/bopt/web/anunci/347320",
-   "data": "2025-06-27",
-   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/347320",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/18359993",
-   "paraules": 235,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "83893b20b75d33d0447fa2f37cb5591f480979d0a5eb8df16f504d08ce0300a6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--049a22.md",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-GENERAL": [
-      "24"
-     ]
-    },
-    "exercici": 2025,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "Taxa per a la prestació del servei d'assistència a la llar municipal L'Auberge",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1930c2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -8468,6 +8487,47 @@
     },
     "exercici": 2025,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 39, preus públics per la prestació del servei de recàrrega",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--508ea6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43026",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 39, preus públics per la prestació del servei de recàrrega (BOPT 0)",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351030",
+   "data": "2025-10-10",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351030",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18359993",
+   "paraules": 1630,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "5ca2a8ccbcd6aa63ec26c9463711e8ddbae0c5c90aeec05437d5726d29ff39e3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--508ea6.md",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "39"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 39, preus públics per la prestació del servei de recàrrega",
     "butlleti": {
@@ -8518,47 +8578,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--508ea6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43026",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 39, preus públics per la prestació del servei de recàrrega (BOPT 0)",
-   "url": "https://www.dipta.cat/bopt/web/anunci/351030",
-   "data": "2025-10-10",
-   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351030",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/18359993",
-   "paraules": 1630,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "5ca2a8ccbcd6aa63ec26c9463711e8ddbae0c5c90aeec05437d5726d29ff39e3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--508ea6.md",
-   "classificacio": {
-    "codis": [
-     "PP-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "PP-EQUIPAMENTS": [
-      "39"
-     ]
-    },
-    "exercici": 2025,
-    "fase": "definitiva",
-    "modificacio": true,
-    "detall": "OF núm. 39, preus públics per la prestació del servei de recàrrega",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--021624",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -8576,25 +8595,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--021624.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--35ac4c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43026",
-   "titol": "Ordenança de civisme, convivència ciutadana, protecció del medi i ús de la via i espais públics — Aprovació definitiva (BOPT 134)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=7061&ebop_any=2013",
-   "data": "2013-06-10",
-   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/100035",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/428211",
-   "paraules": 3385,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "7b99788cc91d2d74e69a2111e27e94c03c792fa458f409fd72f21347aa8fa072",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--35ac4c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--696f6d",
@@ -8616,6 +8616,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--696f6d.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--35ac4c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43026",
+   "titol": "Ordenança de civisme, convivència ciutadana, protecció del medi i ús de la via i espais públics — Aprovació definitiva (BOPT 134)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=7061&ebop_any=2013",
+   "data": "2013-06-10",
+   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/100035",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/428211",
+   "paraules": 3385,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "7b99788cc91d2d74e69a2111e27e94c03c792fa458f409fd72f21347aa8fa072",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--35ac4c.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1997a6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -8633,25 +8652,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1997a6.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4c7d5f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43026",
-   "titol": "Ordenança de civisme, convivència ciutadana, protecció del medi i ús de la via i espais públics — Aprovació definitiva de modificació (BOPT 266)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=13952&ebop_any=2013",
-   "data": "2013-11-19",
-   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/125531",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/428211",
-   "paraules": 322,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "0e76895e073f270f0660b4e997237effd8b12eca0300cd716094c9dbf2570c92",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4c7d5f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5fb546",
@@ -8711,6 +8711,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0eb2ad.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4c7d5f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43026",
+   "titol": "Ordenança de civisme, convivència ciutadana, protecció del medi i ús de la via i espais públics — Aprovació definitiva de modificació (BOPT 266)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=13952&ebop_any=2013",
+   "data": "2013-11-19",
+   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/125531",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/428211",
+   "paraules": 322,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0e76895e073f270f0660b4e997237effd8b12eca0300cd716094c9dbf2570c92",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4c7d5f.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--37009b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -8768,25 +8787,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9427bb.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6ee7b6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43026",
-   "titol": "Ordenança de civisme, convivència ciutadana, protecció del medi i ús de la via i espais públics — Aprovació definitiva de derogació (DOGC 9676)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045684&type=01&language=ca_ES",
-   "data": "2026-06-01",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045684&type=01&language=ca_ES",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/428211",
-   "paraules": 176,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "7a7533ddc980781423330c378d93b03cb4a0ff69135decc65be0cfb970608be9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6ee7b6.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f5f5a2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -8806,23 +8806,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f5f5a2.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9c78dc",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6ee7b6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "43026",
-   "titol": "Ordenança de civisme, convivència ciutadana, protecció del medi i ús de la via i espais públics — Aprovació inicial (BOPT 0)",
-   "url": "https://www.dipta.cat/bopt/web/anunci/365094",
-   "data": "2026-10-15",
-   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365094",
+   "titol": "Ordenança de civisme, convivència ciutadana, protecció del medi i ús de la via i espais públics — Aprovació definitiva de derogació (DOGC 9676)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045684&type=01&language=ca_ES",
+   "data": "2026-06-01",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045684&type=01&language=ca_ES",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/428211",
-   "paraules": 584,
-   "pagines": 2,
+   "paraules": 176,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "e788d7ed64bb978a399237fe2e71d64beae754c0e57898481cc81aaa4eb3396e",
+   "sha256": "7a7533ddc980781423330c378d93b03cb4a0ff69135decc65be0cfb970608be9",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9c78dc.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6ee7b6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e09126",
@@ -8844,23 +8844,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e09126.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b2a8de",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9c78dc",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "43026",
-   "titol": "Ordenança de civisme, convivència ciutadana, protecció del medi i ús de la via i espais públics — Anunci de referència (DOGC 9815)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061615&type=01&language=ca_ES",
-   "data": "2026-12-15",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061615&type=01&language=ca_ES",
+   "titol": "Ordenança de civisme, convivència ciutadana, protecció del medi i ús de la via i espais públics — Aprovació inicial (BOPT 0)",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365094",
+   "data": "2026-10-15",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365094",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/428211",
-   "paraules": 271,
-   "pagines": 1,
+   "paraules": 584,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "f5c6d4ccc0167c548914e1c07a5339cfc5ce3a3fc3a5414aead067bf21e6f27f",
+   "sha256": "e788d7ed64bb978a399237fe2e71d64beae754c0e57898481cc81aaa4eb3396e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b2a8de.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9c78dc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e9bab4",
@@ -8882,6 +8882,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e9bab4.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b2a8de",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43026",
+   "titol": "Ordenança de civisme, convivència ciutadana, protecció del medi i ús de la via i espais públics — Anunci de referència (DOGC 9815)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061615&type=01&language=ca_ES",
+   "data": "2026-12-15",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061615&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/428211",
+   "paraules": 271,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f5c6d4ccc0167c548914e1c07a5339cfc5ce3a3fc3a5414aead067bf21e6f27f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b2a8de.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--03018e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -8899,25 +8918,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--03018e.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fd0367",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43026",
-   "titol": "Pla de protecció civil — Aprovació definitiva — Pla de prevenció d'incendis forestals (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241014&anyp=2024&num=08948&v=i",
-   "data": "2024-10-14",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241014&anyp=2024&num=08948&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/8846045",
-   "paraules": 97,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "ccafd334b15a366ebeb2146e73d8bb47a96b4e690313354e2989152cc52dc238",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fd0367.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5791a7",
@@ -8939,23 +8939,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5791a7.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--60ade4",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fd0367",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "43026",
-   "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil municipal (DUPROCIM) (DOGC 9723)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1051923&type=01&language=ca_ES",
-   "data": "2026-08-05",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1051923&type=01&language=ca_ES",
+   "titol": "Pla de protecció civil — Aprovació definitiva — Pla de prevenció d'incendis forestals (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241014&anyp=2024&num=08948&v=i",
+   "data": "2024-10-14",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241014&anyp=2024&num=08948&v=i",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/8846045",
-   "paraules": 434,
+   "paraules": 97,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "35b5913b352b07b579978fb7a19b85ddcbaee0c32dcd971f09fd1fc7b17ffb96",
+   "sha256": "ccafd334b15a366ebeb2146e73d8bb47a96b4e690313354e2989152cc52dc238",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--60ade4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fd0367.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9090fe",
@@ -8996,6 +8996,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c526e9.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--60ade4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43026",
+   "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil municipal (DUPROCIM) (DOGC 9723)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1051923&type=01&language=ca_ES",
+   "data": "2026-08-05",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1051923&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/8846045",
+   "paraules": 434,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "35b5913b352b07b579978fb7a19b85ddcbaee0c32dcd971f09fd1fc7b17ffb96",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--60ade4.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2a8c9d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -9015,25 +9034,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2a8c9d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7b9eff",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43026",
-   "titol": "Planejament urbanístic — Aprovació definitiva de modificació — Pla d'ordenació urbanística municipal, canvi de qualificacions a l'illa compresa entre els carrers Joan Miró, Antoni Gaudí, Sant Jordi i carrer en projecte / Anunci emès pel Departament de Territori i Sostenibilitat (DOGC 7328)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=780339&type=01&language=ca_ES",
-   "data": "2017-03-14",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=780339&type=01&language=ca_ES",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/6619966",
-   "paraules": 2941,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "d1595e770d4359c471c00d9ea3e2ee0987d348e7db5eee1bc719eca40923f892",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7b9eff.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--646286",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -9051,6 +9051,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--646286.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7b9eff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43026",
+   "titol": "Planejament urbanístic — Aprovació definitiva de modificació — Pla d'ordenació urbanística municipal, canvi de qualificacions a l'illa compresa entre els carrers Joan Miró, Antoni Gaudí, Sant Jordi i carrer en projecte / Anunci emès pel Departament de Territori i Sostenibilitat (DOGC 7328)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=780339&type=01&language=ca_ES",
+   "data": "2017-03-14",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=780339&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6619966",
+   "paraules": 2941,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "d1595e770d4359c471c00d9ea3e2ee0987d348e7db5eee1bc719eca40923f892",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7b9eff.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3fc9a1",
@@ -9091,25 +9110,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--57054c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--91cbd0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43026",
-   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística municipal, canvi de qualificació del solar del carrer Nou, 37 (BOPT 106)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180601&anyp=2018&num=04729&v=i",
-   "data": "2018-06-01",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180601&anyp=2018&num=04729&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/6619966",
-   "paraules": 159,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "a9d64cb60e735982877136424e03babc15f4e48c48e33f56e8874f066a89847d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--91cbd0.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a6cefc",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -9127,6 +9127,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a6cefc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--91cbd0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43026",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística municipal, canvi de qualificació del solar del carrer Nou, 37 (BOPT 106)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180601&anyp=2018&num=04729&v=i",
+   "data": "2018-06-01",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180601&anyp=2018&num=04729&v=i",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6619966",
+   "paraules": 159,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a9d64cb60e735982877136424e03babc15f4e48c48e33f56e8874f066a89847d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--91cbd0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1dc512",
@@ -9496,25 +9515,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--26cf2d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d054a1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43026",
-   "titol": "Plànol de delimitació de mesures de prevenció d'incendis forestals — Aprovació inicial (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190329&anyp=2019&num=02849&v=i",
-   "data": "2019-03-29",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190329&anyp=2019&num=02849&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/8851330",
-   "paraules": 174,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "dceafd92b841172a3274838e70da6cc412669c18020c9da675001ca467526621",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d054a1.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e211a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -9532,6 +9532,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e211a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d054a1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43026",
+   "titol": "Plànol de delimitació de mesures de prevenció d'incendis forestals — Aprovació inicial (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190329&anyp=2019&num=02849&v=i",
+   "data": "2019-03-29",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190329&anyp=2019&num=02849&v=i",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/8851330",
+   "paraules": 174,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "dceafd92b841172a3274838e70da6cc412669c18020c9da675001ca467526621",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d054a1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9dc73a",
@@ -9629,25 +9648,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--44392a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e7495",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43026",
-   "titol": "Reglament de règim intern del Centre de Serveis per la Gent Gran a l'àmbit rural (SAIAR) — Aprovació definitiva de modificació (BOPT 266)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=13937&ebop_any=2013",
-   "data": "2013-11-19",
-   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/125632",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/417079",
-   "paraules": 344,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "a64fa2bcf330568044072ae9d4db70bea2ef3a19d85b13f201a8dc84ef069788",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e7495.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--83c2f1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -9665,6 +9665,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--83c2f1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e7495",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43026",
+   "titol": "Reglament de règim intern del Centre de Serveis per la Gent Gran a l'àmbit rural (SAIAR) — Aprovació definitiva de modificació (BOPT 266)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=13937&ebop_any=2013",
+   "data": "2013-11-19",
+   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/125632",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/417079",
+   "paraules": 344,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a64fa2bcf330568044072ae9d4db70bea2ef3a19d85b13f201a8dc84ef069788",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e7495.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--daff08",
@@ -9868,21 +9887,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/02/20110222/BOPT_20110222_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/02/20110222/BOPT_20110222_006_006.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--420651",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43026",
-   "titol": "Reglament regulador del cementiri municipal — Aprovació definitiva (BOPT 164)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110718/BOPT_20110718_008_011.pdf",
-   "data": "2011-07-18",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/377924",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110718/BOPT_20110718_008_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110718/BOPT_20110718_008_011.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2a8cd1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -9896,6 +9900,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100603/BOPT_20100603_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100603/BOPT_20100603_020_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--420651",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43026",
+   "titol": "Reglament regulador del cementiri municipal — Aprovació definitiva (BOPT 164)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110718/BOPT_20110718_008_011.pdf",
+   "data": "2011-07-18",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/377924",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110718/BOPT_20110718_008_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110718/BOPT_20110718_008_011.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3b9a65",
@@ -9913,21 +9932,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/02/20110223/BOPT_20110223_017_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/02/20110223/BOPT_20110223_017_019.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--574240",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43026",
-   "titol": "Reglament de gestió del telecentre — Aprovació inicial (BOPT 87)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050416/BOPT_20050416_016_018.pdf",
-   "data": "2005-04-16",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/155679",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050416/BOPT_20050416_016_018.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050416/BOPT_20050416_016_018.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2dd3c6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -9941,6 +9945,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/10/20031018/BOPT_20031018_035_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/10/20031018/BOPT_20031018_035_035.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--574240",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43026",
+   "titol": "Reglament de gestió del telecentre — Aprovació inicial (BOPT 87)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050416/BOPT_20050416_016_018.pdf",
+   "data": "2005-04-16",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/155679",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050416/BOPT_20050416_016_018.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050416/BOPT_20050416_016_018.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--67faf0",
@@ -10003,21 +10022,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/04/20020415/BOPT_20020415_005_005.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/04/20020415/BOPT_20020415_005_005.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c237ab",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43026",
-   "titol": "Reglament de règim intern de la Llar d'Infants l'Auberge — Aprovació definitiva (BOPT 163)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/07/20020715/BOPT_20020715_014_017.pdf",
-   "data": "2002-07-15",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/31043",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/07/20020715/BOPT_20020715_014_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/07/20020715/BOPT_20020715_014_017.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--8dceb3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
@@ -10054,6 +10058,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--504a17.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c237ab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43026",
+   "titol": "Reglament de règim intern de la Llar d'Infants l'Auberge — Aprovació definitiva (BOPT 163)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/07/20020715/BOPT_20020715_014_017.pdf",
+   "data": "2002-07-15",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/31043",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/07/20020715/BOPT_20020715_014_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/07/20020715/BOPT_20020715_014_017.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--c1b309",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
@@ -10082,24 +10101,6 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/28931/0/PLA+D%27ACCI%C3%93+PER+L%27ENERGIA+SOSTENIBLE+PORTADA+INFORMES+REALTZAT/c3a7e854-92ec-463e-90c0-7876899c49fc"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--7511cb",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
-   "ine": "43026",
-   "titol": "PLA D'ACCIÓ PER L'ENERGIA SOSTENIBLE INFORME AJUNTAMENT",
-   "url": "https://seu-e.cat/documents/28931/0/PLA+D%27ACCI%C3%93+PER+L%27ENERGIA+SOSTENIBLE+INFORME+AJUNTAMENT/fb6a51a6-5e31-4b07-a8cc-bdf225fbc53c",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/28931/0/PLA+D%27ACCI%C3%93+PER+L%27ENERGIA+SOSTENIBLE+INFORME+AJUNTAMENT/fb6a51a6-5e31-4b07-a8cc-bdf225fbc53c",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
-   "paraules": 3513,
-   "pagines": 16,
-   "extraccio": "text-natiu",
-   "sha256": "8a9875b631fdb664abfcef87d16b5685a0b481df97a09ae5c3636f45e2953272",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--7511cb.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--8bb218",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
@@ -10118,6 +10119,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--8bb218.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--7511cb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "43026",
+   "titol": "PLA D'ACCIÓ PER L'ENERGIA SOSTENIBLE INFORME AJUNTAMENT",
+   "url": "https://seu-e.cat/documents/28931/0/PLA+D%27ACCI%C3%93+PER+L%27ENERGIA+SOSTENIBLE+INFORME+AJUNTAMENT/fb6a51a6-5e31-4b07-a8cc-bdf225fbc53c",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28931/0/PLA+D%27ACCI%C3%93+PER+L%27ENERGIA+SOSTENIBLE+INFORME+AJUNTAMENT/fb6a51a6-5e31-4b07-a8cc-bdf225fbc53c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
+   "paraules": 3513,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "8a9875b631fdb664abfcef87d16b5685a0b481df97a09ae5c3636f45e2953272",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--7511cb.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--c2a2b2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
@@ -10134,24 +10153,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--c2a2b2.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--74d2a7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
-   "ine": "43026",
-   "titol": "PLA D'ACCIÓ PER L'ENERGIA SOSTENIBLE INFORME ESCOLA ANTONI NAT",
-   "url": "https://seu-e.cat/documents/28931/0/PLA+D%27ACCI%C3%93+PER+L%27ENERGIA+SOSTENIBLE+INFORME+ESCOLA+ANTONI+NAT/4ab25dc3-3b20-435c-af1e-4d0c7374fd67",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/28931/0/PLA+D%27ACCI%C3%93+PER+L%27ENERGIA+SOSTENIBLE+INFORME+ESCOLA+ANTONI+NAT/4ab25dc3-3b20-435c-af1e-4d0c7374fd67",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
-   "paraules": 5428,
-   "pagines": 20,
-   "extraccio": "text-natiu",
-   "sha256": "574a72f6d3fffc638519229d7d90eeaf4bb739787358c1d21447275ebe3ed5e1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--74d2a7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--406957",
@@ -10173,6 +10174,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--406957.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--74d2a7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "43026",
+   "titol": "PLA D'ACCIÓ PER L'ENERGIA SOSTENIBLE INFORME ESCOLA ANTONI NAT",
+   "url": "https://seu-e.cat/documents/28931/0/PLA+D%27ACCI%C3%93+PER+L%27ENERGIA+SOSTENIBLE+INFORME+ESCOLA+ANTONI+NAT/4ab25dc3-3b20-435c-af1e-4d0c7374fd67",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28931/0/PLA+D%27ACCI%C3%93+PER+L%27ENERGIA+SOSTENIBLE+INFORME+ESCOLA+ANTONI+NAT/4ab25dc3-3b20-435c-af1e-4d0c7374fd67",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
+   "paraules": 5428,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "574a72f6d3fffc638519229d7d90eeaf4bb739787358c1d21447275ebe3ed5e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--74d2a7.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--7a8ee3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
@@ -10185,20 +10204,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/28931/0/PLA+PREVENCI%C3%93+INCENDIS+FORESTALS/532ecde5-e628-45ca-b11e-14877a1a1b06"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--20af94",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
-   "ine": "43026",
-   "titol": "PROTOCOL COLONIES FELINES",
-   "url": "https://seu-e.cat/documents/28931/0/PROTOCOL+COLONIES+FELINES/5948ea71-3380-495e-bd2c-b00e2370f993",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/28931/0/PROTOCOL+COLONIES+FELINES/5948ea71-3380-495e-bd2c-b00e2370f993"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3015ab",
@@ -10424,23 +10429,22 @@
    "motiu": "El document no te text llegible ni per OCR."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--21182d",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7e172d",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "43026",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4302650006/2026/7dfcae66-eedc-41ef-aab1-7b4a84c6212c/PLE%204%202026%20ORDINARIA.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/4302650006/2026/7dfcae66-eedc-41ef-aab1-7b4a84c6212c/PLE%204%202026%20ORDINARIA.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 16046,
-   "pagines": 56,
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2859/2019_11_2859_0.pdf",
+   "data": "2019",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2859/2019_11_2859_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 1992,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "4e3436900b01e216fce35b24694e30ec13d6625fe4b0110a0bab4814e871f53e",
+   "sha256": "9fbcb3761cb8d71d28710c7ff3ec0d35a1643df72f0b7510e9ab1a892314fae7",
    "format": "pdf",
-   "avisos": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--21182d.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7e172d.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2c354b",
@@ -10985,18 +10989,18 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--67cec1.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--873dae",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--20af94",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
    "ine": "43026",
-   "titol": "Projecte tècnic",
-   "url": "https://seu-e.cat/documents/28931/0/Projecte+t%C3%A8cnic/558d8e64-75f9-4165-a13d-6d34e57ce228",
+   "titol": "PROTOCOL COLONIES FELINES",
+   "url": "https://seu-e.cat/documents/28931/0/PROTOCOL+COLONIES+FELINES/5948ea71-3380-495e-bd2c-b00e2370f993",
    "data": null,
    "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/28931/0/Projecte+t%C3%A8cnic/558d8e64-75f9-4165-a13d-6d34e57ce228 (https://seu-e.cat/documents/28931/0/Projecte+t%C3%A8cnic/558d8e64-75f9-4165-a13d-6d34e57ce228: Command '['tesseract', '/var/folders/4k/423jnkg11lb6bkgmpdgnf_280000gq/T/tmpl80ze7ii/p.png', 'stdout', '-l', 'cat', '--p)"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/28931/0/PROTOCOL+COLONIES+FELINES/5948ea71-3380-495e-bd2c-b00e2370f993"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--1e79ff",
@@ -15964,22 +15968,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--54cb1e.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7e172d",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--ff1e34",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
    "ine": "43026",
-   "titol": "enllaç",
-   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2859/2019_11_2859_0.pdf",
-   "data": "2019",
-   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2859/2019_11_2859_0.pdf",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 1992,
-   "pagines": 5,
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230914&anyp=2023&num=07957&v=i",
+   "data": "2023-09-14",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230914&anyp=2023&num=07957&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/16027457",
+   "paraules": 877,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "9fbcb3761cb8d71d28710c7ff3ec0d35a1643df72f0b7510e9ab1a892314fae7",
+   "sha256": "0111990fe6e5369f63d02bb50caa0e8b3976351acc23fd32e9482b282b2aad70",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7e172d.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--ff1e34.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--872e06",
@@ -16005,27 +16014,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--872e06.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--ff1e34",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b0b8b4",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
    "ine": "43026",
-   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230914&anyp=2023&num=07957&v=i",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en la Junta de Govern Local (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230914&anyp=2023&num=07954&v=i",
    "data": "2023-09-14",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230914&anyp=2023&num=07957&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230914&anyp=2023&num=07954&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/16027457",
-   "paraules": 877,
-   "pagines": 2,
+   "paraules": 1237,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "0111990fe6e5369f63d02bb50caa0e8b3976351acc23fd32e9482b282b2aad70",
+   "sha256": "4f616afe3df2af59f48d3b59c51400a326ccd811f723e1890b6d9454ae5625cd",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--ff1e34.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b0b8b4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--2a0804",
@@ -16049,29 +16058,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--2a0804.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b0b8b4",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "43026",
-   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en la Junta de Govern Local (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230914&anyp=2023&num=07954&v=i",
-   "data": "2023-09-14",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230914&anyp=2023&num=07954&v=i",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/16027457",
-   "paraules": 1237,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "4f616afe3df2af59f48d3b59c51400a326ccd811f723e1890b6d9454ae5625cd",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b0b8b4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--713c40",
@@ -16166,6 +16152,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--052978.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--acd392",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "43026",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Alcaldia i regidories (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200728&anyp=2020&num=04883&v=i",
+   "data": "2020-07-28",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200728&anyp=2020&num=04883&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9874303",
+   "paraules": 177,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c89783d9b65334e0a5012c554e56eb1954e21d92d8ad453e4bd25026f294f48d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--acd392.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--ead145",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -16189,27 +16198,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--ead145.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--acd392",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--905822",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
    "ine": "43026",
-   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Alcaldia i regidories (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200728&anyp=2020&num=04883&v=i",
-   "data": "2020-07-28",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200728&anyp=2020&num=04883&v=i",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Junta de Govern Local i tinències d'Alcaldia (BOPT 155)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150706&anyp=2015&num=06672&v=i",
+   "data": "2015-07-06",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150706&anyp=2015&num=06672&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
     "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9874303",
-   "paraules": 177,
+   "fitxa": "https://cido.diba.cat/normativa_local/6117418",
+   "paraules": 182,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "c89783d9b65334e0a5012c554e56eb1954e21d92d8ad453e4bd25026f294f48d",
+   "sha256": "49dde469eb4437c518cc6b5c94d52d25616fa2ee4ab2b0f8375b2382e16dfde5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--acd392.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--905822.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--029016",
@@ -16253,28 +16262,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--192bfc.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--905822",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--873dae",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
    "ine": "43026",
-   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Junta de Govern Local i tinències d'Alcaldia (BOPT 155)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150706&anyp=2015&num=06672&v=i",
-   "data": "2015-07-06",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150706&anyp=2015&num=06672&v=i",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6117418",
-   "paraules": 182,
-   "pagines": 1,
+   "titol": "Projecte tècnic",
+   "url": "https://seu-e.cat/documents/28931/0/Projecte+t%C3%A8cnic/558d8e64-75f9-4165-a13d-6d34e57ce228",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28931/0/Projecte+t%C3%A8cnic/558d8e64-75f9-4165-a13d-6d34e57ce228",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant",
+   "paraules": 73509,
+   "pagines": 210,
    "extraccio": "text-natiu",
-   "sha256": "49dde469eb4437c518cc6b5c94d52d25616fa2ee4ab2b0f8375b2382e16dfde5",
+   "sha256": "d30a309a974fcba8a58acd723d3f51cae93fc90f409aa550ec9a963e515e02cb",
    "format": "pdf",
+   "avisos": "Document gran (210 pàgines, plànols o imatges): 26 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--905822.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--873dae.md"
   }
  ],
- "pendents": 97
+ "pendents": 96
 }

@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/bascara/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 13,
-  "amb_text": 5,
+  "amb_text": 10,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 1,
-  "errors": 6,
-  "pagines": 26,
+  "errors": 1,
+  "pagines": 85,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-cb600f",
@@ -64,26 +65,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22121003"
+   "fitxa": "https://cido.diba.cat/oposicions/22121003",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-f47c97",
    "titol": "Borsa de treball de places d'Operari polivalent — Bases específiques. Convocatòria (BOPG 169)",
    "data": "2026-09-02",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/169/202616907634.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/169/202616907634.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/169/202616907634.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/169/202616907634.pdf",
+   "fitxer": "documents/RP-2026-f47c97.md",
+   "pagines": 15,
+   "paraules": 5037,
+   "sha256": "1f94434f980b9252",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 15,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/22121003",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-bd2c2b",
@@ -102,26 +105,28 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22121003"
+   "fitxa": "https://cido.diba.cat/oposicions/22121003",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-3cec23",
    "titol": "1 plaça de Cap de brigada - coordinador de la brigada",
    "data": "2024-08-02",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/149/202414906639.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/149/202414906639.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/149/202414906639.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/149/202414906639.pdf",
+   "fitxer": "documents/RP-2024-3cec23.md",
+   "pagines": 1,
+   "paraules": 250,
+   "sha256": "9fb09a5b00568e2d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13473155",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-b70e0d",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-d79b6e",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-33af57",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13473155"
+   "fitxa": "https://cido.diba.cat/oposicions/13473155",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-18fdfe",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13473155"
+   "fitxa": "https://cido.diba.cat/oposicions/13473155",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-66b8e9",
@@ -216,64 +225,68 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13473155"
+   "fitxa": "https://cido.diba.cat/oposicions/13473155",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-d07ec9",
    "titol": "1 plaça de Cap de brigada - coordinador de la brigada — Bases específiques. Convocatòria — Inclou bases generals (BOPG 79)",
    "data": "2024-04-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/79/20247903249.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/79/20247903249.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/79/20247903249.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/79/20247903249.pdf",
+   "fitxer": "documents/RP-2024-d07ec9.md",
+   "pagines": 39,
+   "paraules": 15978,
+   "sha256": "c6a66eeb4daed361",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 39,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13473155",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-7f8d56",
    "titol": "1 plaça de Cap de brigada - coordinador de la brigada — Correcció d'errades — Anunci 25/05/2022 (BOPG 9)",
    "data": "2024-01-12",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/9/20249091.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/9/20249091.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/9/20249091.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/9/20249091.pdf",
+   "fitxer": "documents/RP-2024-7f8d56.md",
+   "pagines": 2,
+   "paraules": 407,
+   "sha256": "ece1ad3dcf937ee5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13473155",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-6b0825",
    "titol": "1 plaça de Cap de brigada - coordinador de la brigada — Oferta pública (BOPG 100)",
    "data": "2022-05-25",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/100/202210004366.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/100/202210004366.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/100/202210004366.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/100/202210004366.pdf",
+   "fitxer": "documents/RP-2022-6b0825.md",
+   "pagines": 2,
+   "paraules": 302,
+   "sha256": "956760ef2139ae09",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13473155",
+   "revisat_obsolet": null
   }
  ]
 }
