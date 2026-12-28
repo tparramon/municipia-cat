@@ -16,13 +16,13 @@
  },
  "revisat": "2026-12-28",
  "resum": {
-  "total": 13,
-  "amb_text": 13,
+  "total": 12,
+  "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 21,
+  "pagines": 19,
   "ocr": 0,
   "pendents": 0
  },
@@ -249,32 +249,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CT-2018-5083d5",
+   "id": "CT-2018-fbfbd1",
    "titol": "Cartipàs municipal per al mandat 2015-2019",
    "data": "2018-03-15",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/53/20185302207.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/53/20185302207.pdf",
-   "fitxer": "documents/CT-2018-5083d5.md",
-   "pagines": 2,
-   "paraules": 379,
-   "sha256": "afc628490de326f0",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6118539",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CT-2015-17e210",
-   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Tinències d'Alcaldia, regidories i Tresoreria (BOPG 127)",
-   "data": "2015-07-03",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/127/201512706864.pdf",
+   "url": "https://cido.diba.cat/normativa_local/6118539",
    "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/127/201512706864.pdf",
-   "fitxer": "documents/CT-2015-17e210.md",
+   "fitxer": "documents/CT-2018-fbfbd1.md",
    "pagines": 3,
    "paraules": 779,
    "sha256": "6ada9202f996223a",
@@ -285,7 +265,7 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6118539",
+   "fitxa": null,
    "revisat_obsolet": null
   }
  ]

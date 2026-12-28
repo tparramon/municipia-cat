@@ -1,0 +1,66 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--96f7ba"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08235"
+titol: "Ple maig"
+url: "https://seu-e.cat/documents/4769266/20552477/Ple+maig/2b4f010c-81fb-4e2f-ac0d-221ea2c49bb9"
+data: "2026-06-01"
+pdf: "https://seu-e.cat/documents/4769266/20552477/Ple+maig/2b4f010c-81fb-4e2f-ac0d-221ea2c49bb9"
+pagines: 1
+paraules: 388
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **AJUNTAMENT DE SANT POL DE MAR ALCALDIA** 
+
+Ordre del dia per a la sessió ordinària que celebrarà el Ple de l’Ajuntament el dia 1 de juny de 2026, a les  19:00 hores. 
+
+# **Assumptes a deliberar** 
+
+1.- APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR DE DATA 27 D’ABRIL DE 2026.- 
+
+2. DONAR COMPTE DEL DECRET RELATIU A L'APROVACIÓ DE LA LIQUIDACIÓ DEL PRESSUPOST DE L'EXERCICI 2025 EXP. 2026-966.- 
+
+3. DONAR COMPTE DEL INFORME D'ESTABILITAT DE LA LIQUIDACIÓ DE L'EXERCICI 2025 EXP. 2026-966.- 
+
+4. DONAR COMPTE INFORME FUNCIÓ INTERVENTORA EXERCICI 2025 EXP. 2026-966.- 
+
+5. APROVACIÓ MEMÒRIA PROJECTES IFS I EXPEDIENT CRÈDIT EXTRAORDINARI NÚM. 3/2026. EXP. 2026-1076.- 
+
+6. MODIFICACIÓ DE LA PLANTILLA I RELACIÓ DE LLOCS DE TREBALL DE L'AJUNTAMENT DE SANT POL DE MAR, ANY 2026 (EXP. 2026/404).- 
+
+7. SOL·LICITUD COMPATIBILITAT PER PART D’UNA TREBALLADORA (EXP. 2026/1096).- 
+
+8. ADEQUACIÓ DE LES RETRIBUCIONS AMB L’APLICACIÓ DE L’INCREMENT RETRIBUTIU DEL PERSONAL AL SERVEI DE L’AJUNTAMENT DE SANT POL DE MAR, PER A L’ANY 2026 (EXP. 2026/1054).- 
+
+9. DONAR COMPTE DEL COMPLIMENT DELS TERMINIS PREVISTOS LEGALEMENT PR AL PAGAMENT DE LES OBLIGACIONS EXP. 2026/886.- 
+
+10. APROVACIÓ INICIAL DE L'ORDENANÇA MUNICIPAL REGULADORA DEL SERVEI PÚBLIC DE RECÀRREGA DE VEHICLES ELÈCTRICS AL MUNICIPI DE SANT POL DE MAR - 2026/923.- 
+
+11. ORDENANÇA REGULADORA PREU PUBLIC SERVEI CARREGA VEHICLES ELÈCTRICS EXP. 2026-244.- 
+
+12. PROPOSTA ADHESIÓ ACORD MARC FOTOCOPIADORES EXP. 2026/303.- 
+
+13. MODIFICACIÓ REG CEM I DESIGNACIÓ MEMBRES DEF EXP 2026/1001.- 
+
+14. INCLUSIO DEL SOT DEL BAGUENY COM A ZONA D'ESTACIONAMENT REGULAT DE PAGAMENT AL REGLAMENT DEL SERVEI D'ESTACIONAMENT REGULAT DE VEHICLES, EN LES VIES PÚBLIQUES I ESPAIS HABILITATS DE SANT POL DE MAR EXP. 2019-485.- 
+
+15. PROPOSTA PLE ELECCIÓ JUTGE/ESSA DE PAU TITULAR EXP. 2026-630.- 
+
+16. APROVACIÓ TARIFES URBANES TAXI 2026 EXP. 2026-1051.- 
+
+- 17.- ASSUMPTES URGENTS.- 
+
+- 18.- PRECS I PREGUNTES.- 
+
+Albert Zanca Brossa Alcalde 
+
+Sant Pol de Mar, 27 de maig de 2026 
+
+
+**Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació 399e6e54477146e8b1690c75539592e3001 Url de validació** _https://simplifica.santpol.cat:50443/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp?nodeabisini=002_ **Metadades Classificador:Ordre del dia  -     Origen: Origen administració    Estat d'elaboració: Original**
+
