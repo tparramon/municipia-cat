@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 845,
   "pagines": 135,
   "pagines_text": 35,
   "documents": 710,
-  "documents_text": 547,
+  "documents_text": 548,
   "sense_text": 117,
-  "errors": 141,
-  "paraules": 1254986,
+  "errors": 140,
+  "paraules": 1255577,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 30,
   "seccions_antigues": 5,
   "actualitzat_propi": "2017-07-14",
   "seccions_propies_amb_data": 4,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 3036
+  "pagines_pdf": 3038
  },
  "documents": [
   {
@@ -2192,22 +2192,23 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--eeeb30",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c5f2ac",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25182",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2518260009/2023/23325ee9-a098-4d51-a849-a9905940f8c3/ACTA%20PLE%2006-11-23.pdf",
+   "url": "https://media.seu-e.cat/acteca/2518260009/2023/432f5e0d-02df-466c-aed3-ef3846c9c728/ACTA%20DEL%20PLE%202023-0001%20[ACTA%20PLE%2021-12-23].pdf",
    "data": "2023",
-   "pdf": "https://media.seu-e.cat/acteca/2518260009/2023/23325ee9-a098-4d51-a849-a9905940f8c3/ACTA%20PLE%2006-11-23.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2518260009/2023/432f5e0d-02df-466c-aed3-ef3846c9c728/ACTA%20DEL%20PLE%202023-0001%20[ACTA%20PLE%2021-12-23].pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 3668,
-   "pagines": 10,
+   "paraules": 6575,
+   "pagines": 20,
    "extraccio": "text-natiu",
-   "sha256": "0d969e5810b20f1baa27bbd335f4ef38f44318269c9ab812bfb25b25da803ecc",
+   "sha256": "3baa224124600f137f20e4cd0c5e1ba1d78d092dad08d166585582c9c6b7a63e",
    "format": "pdf",
+   "avisos": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--eeeb30.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c5f2ac.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c0ae7c",
@@ -2228,23 +2229,40 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c0ae7c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c5f2ac",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--eeeb30",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25182",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2518260009/2023/432f5e0d-02df-466c-aed3-ef3846c9c728/ACTA%20DEL%20PLE%202023-0001%20[ACTA%20PLE%2021-12-23].pdf",
+   "url": "https://media.seu-e.cat/acteca/2518260009/2023/23325ee9-a098-4d51-a849-a9905940f8c3/ACTA%20PLE%2006-11-23.pdf",
    "data": "2023",
-   "pdf": "https://media.seu-e.cat/acteca/2518260009/2023/432f5e0d-02df-466c-aed3-ef3846c9c728/ACTA%20DEL%20PLE%202023-0001%20[ACTA%20PLE%2021-12-23].pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2518260009/2023/23325ee9-a098-4d51-a849-a9905940f8c3/ACTA%20PLE%2006-11-23.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 6575,
+   "paraules": 3668,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "0d969e5810b20f1baa27bbd335f4ef38f44318269c9ab812bfb25b25da803ecc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--eeeb30.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--08c3c7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25182",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2518260009/2023/88ec0f66-98eb-40b2-83c1-5590ad34df0e/ACTA%20PLE%2028-09-23.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/2518260009/2023/88ec0f66-98eb-40b2-83c1-5590ad34df0e/ACTA%20PLE%2028-09-23.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 6733,
    "pagines": 20,
    "extraccio": "text-natiu",
-   "sha256": "3baa224124600f137f20e4cd0c5e1ba1d78d092dad08d166585582c9c6b7a63e",
+   "sha256": "0cfe1befced6a7b7b9377edf6da129d1608a9402f778d74ec6d18df88b91d795",
    "format": "pdf",
-   "avisos": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c5f2ac.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--08c3c7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d1ebfa",
@@ -2266,25 +2284,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d1ebfa.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ea8f22",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25182",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2518260009/2023/596da1dc-3159-490e-9897-c52a633ae806/Esborrany%20acta%202maig.pdf",
-   "data": "2023",
-   "pdf": "https://media.seu-e.cat/acteca/2518260009/2023/596da1dc-3159-490e-9897-c52a633ae806/Esborrany%20acta%202maig.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 575,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "81c34a1b41e88792798085529db278af56ac7c2076640732c88b2467c98b11c4",
-   "format": "pdf",
-   "avisos": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ea8f22.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4a51bb",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2304,22 +2303,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4a51bb.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--203997",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ea8f22",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25182",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2518260009/2023/3f39ed25-22dd-4fce-b911-53c48d4ff2d6/Acta%2030.03.2023%20Part%20acta%201%20de%202.pdf",
+   "url": "https://media.seu-e.cat/acteca/2518260009/2023/596da1dc-3159-490e-9897-c52a633ae806/Esborrany%20acta%202maig.pdf",
    "data": "2023",
-   "pdf": "https://media.seu-e.cat/acteca/2518260009/2023/3f39ed25-22dd-4fce-b911-53c48d4ff2d6/Acta%2030.03.2023%20Part%20acta%201%20de%202.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2518260009/2023/596da1dc-3159-490e-9897-c52a633ae806/Esborrany%20acta%202maig.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 16298,
-   "pagines": 40,
+   "paraules": 575,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "ce6077dd251431fa523aa2dae41f387366288b49be6a7aec169d1cb63b6edd06",
+   "sha256": "81c34a1b41e88792798085529db278af56ac7c2076640732c88b2467c98b11c4",
    "format": "pdf",
+   "avisos": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--203997.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ea8f22.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--02bf6b",
@@ -2339,6 +2339,24 @@
    "avisos": "Passada ràpida: 14 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--02bf6b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--203997",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25182",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2518260009/2023/3f39ed25-22dd-4fce-b911-53c48d4ff2d6/Acta%2030.03.2023%20Part%20acta%201%20de%202.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/2518260009/2023/3f39ed25-22dd-4fce-b911-53c48d4ff2d6/Acta%2030.03.2023%20Part%20acta%201%20de%202.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 16298,
+   "pagines": 40,
+   "extraccio": "text-natiu",
+   "sha256": "ce6077dd251431fa523aa2dae41f387366288b49be6a7aec169d1cb63b6edd06",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--203997.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e07d01",
@@ -2396,25 +2414,6 @@
    "avisos": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e9e218.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7bac19",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25182",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2518260009/2022/5e6c3834-3990-4e53-a040-2ef11da15da8/Acta%20de%20Ple%20Extraordinaria%20Octubre%2010-2022_EACAT%2027-04-2023.pdf",
-   "data": "2023-04-27",
-   "pdf": "https://media.seu-e.cat/acteca/2518260009/2022/5e6c3834-3990-4e53-a040-2ef11da15da8/Acta%20de%20Ple%20Extraordinaria%20Octubre%2010-2022_EACAT%2027-04-2023.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 40955,
-   "pagines": 88,
-   "extraccio": "text-natiu",
-   "sha256": "ff7e7d5edba33cf67991cc4b7f37364ab42aadef6f49915f285cc2205d98bae2",
-   "format": "pdf",
-   "avisos": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7bac19.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--163805",
@@ -2644,22 +2643,23 @@
    "motiu": "El document no te text llegible ni per OCR."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4418bc",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7bac19",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25182",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2518260009/2021/b61756aa-1d89-4444-b626-f6ab441048c4/acta%20de%2012%20de%20juliol-ester%20magda.pdf",
-   "data": "2021",
-   "pdf": "https://media.seu-e.cat/acteca/2518260009/2021/b61756aa-1d89-4444-b626-f6ab441048c4/acta%20de%2012%20de%20juliol-ester%20magda.pdf",
+   "url": "https://media.seu-e.cat/acteca/2518260009/2022/5e6c3834-3990-4e53-a040-2ef11da15da8/Acta%20de%20Ple%20Extraordinaria%20Octubre%2010-2022_EACAT%2027-04-2023.pdf",
+   "data": "2023-04-27",
+   "pdf": "https://media.seu-e.cat/acteca/2518260009/2022/5e6c3834-3990-4e53-a040-2ef11da15da8/Acta%20de%20Ple%20Extraordinaria%20Octubre%2010-2022_EACAT%2027-04-2023.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 9474,
-   "pagines": 20,
+   "paraules": 40955,
+   "pagines": 88,
    "extraccio": "text-natiu",
-   "sha256": "a79809568f55e63945f4df8b14b469a8288581f47019c50c5217dc018a9ba17e",
+   "sha256": "ff7e7d5edba33cf67991cc4b7f37364ab42aadef6f49915f285cc2205d98bae2",
    "format": "pdf",
+   "avisos": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4418bc.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7bac19.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--80da7e",
@@ -3828,22 +3828,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b9b73e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--08c3c7",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9dcc7e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25182",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2518260009/2023/88ec0f66-98eb-40b2-83c1-5590ad34df0e/ACTA%20PLE%2028-09-23.pdf",
-   "data": "2023",
-   "pdf": "https://media.seu-e.cat/acteca/2518260009/2023/88ec0f66-98eb-40b2-83c1-5590ad34df0e/ACTA%20PLE%2028-09-23.pdf",
+   "url": "https://media.seu-e.cat/acteca/2518260009/2013/bd8e0db0-10b9-487f-8177-8279a89fa284/2013%2030%20desembre.pdf",
+   "data": "2013",
+   "pdf": "https://media.seu-e.cat/acteca/2518260009/2013/bd8e0db0-10b9-487f-8177-8279a89fa284/2013%2030%20desembre.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 6733,
-   "pagines": 20,
+   "paraules": 4188,
+   "pagines": 11,
    "extraccio": "text-natiu",
-   "sha256": "0cfe1befced6a7b7b9377edf6da129d1608a9402f778d74ec6d18df88b91d795",
+   "sha256": "4007481df158e52de95998d6726716cc054fd0102850df56b05b61a948cede84",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--08c3c7.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9dcc7e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--169e62",
@@ -4027,22 +4027,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--94675a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9dcc7e",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8a3c4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25182",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2518260009/2013/bd8e0db0-10b9-487f-8177-8279a89fa284/2013%2030%20desembre.pdf",
-   "data": "2013",
-   "pdf": "https://media.seu-e.cat/acteca/2518260009/2013/bd8e0db0-10b9-487f-8177-8279a89fa284/2013%2030%20desembre.pdf",
+   "url": "https://media.seu-e.cat/acteca/2518260009/2012/e4929f2b-6d48-4035-b1e4-8c6296c2eeec/acta%205.pdf",
+   "data": "2012",
+   "pdf": "https://media.seu-e.cat/acteca/2518260009/2012/e4929f2b-6d48-4035-b1e4-8c6296c2eeec/acta%205.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 4188,
-   "pagines": 11,
+   "paraules": 2160,
+   "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "4007481df158e52de95998d6726716cc054fd0102850df56b05b61a948cede84",
+   "sha256": "eeab857e72237f28390693e99be2482f4b058196a3f204068ee9096875468c4b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9dcc7e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8a3c4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--01373e",
@@ -6926,12 +6926,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — 5 padrons fiscals (BOPG 144)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/144/201714406416.pdf",
    "data": "2017-07-28",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/144/201714406416.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6726127",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/144/201714406416.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/144/201714406416.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 591,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "cda4ac6fa541c43aee09e421c87aec5cb9497de236a8387332ca11d71e2a986c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--945135.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--59be87",
@@ -9974,23 +9978,22 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--900def.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--56026b",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4418bc",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25182",
-   "titol": "subvenció Associació de Sant Jordi 2017",
-   "url": "https://seu-e.cat/documents/2615240/0/subvenci%C3%B3+Associaci%C3%B3+de+Sant+Jordi+2017.pdf/072a12d7-8820-47f7-bb93-840974b10ccb",
-   "data": "2017",
-   "pdf": "https://seu-e.cat/documents/2615240/0/subvenci%C3%B3+Associaci%C3%B3+de+Sant+Jordi+2017.pdf/072a12d7-8820-47f7-bb93-840974b10ccb",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
-   "paraules": 162,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "7df3585e31ce0f533abe27ef80666cb9c34f99000af35a3248085659c8bcd39e",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2518260009/2021/b61756aa-1d89-4444-b626-f6ab441048c4/acta%20de%2012%20de%20juliol-ester%20magda.pdf",
+   "data": "2021",
+   "pdf": "https://media.seu-e.cat/acteca/2518260009/2021/b61756aa-1d89-4444-b626-f6ab441048c4/acta%20de%2012%20de%20juliol-ester%20magda.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 9474,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "a79809568f55e63945f4df8b14b469a8288581f47019c50c5217dc018a9ba17e",
    "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--56026b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4418bc.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b7a4c6",
@@ -10369,6 +10372,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5ac5f2.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--56026b",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "25182",
+   "titol": "subvenció Associació de Sant Jordi 2017",
+   "url": "https://seu-e.cat/documents/2615240/0/subvenci%C3%B3+Associaci%C3%B3+de+Sant+Jordi+2017.pdf/072a12d7-8820-47f7-bb93-840974b10ccb",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/2615240/0/subvenci%C3%B3+Associaci%C3%B3+de+Sant+Jordi+2017.pdf/072a12d7-8820-47f7-bb93-840974b10ccb",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "paraules": 162,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "7df3585e31ce0f533abe27ef80666cb9c34f99000af35a3248085659c8bcd39e",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--56026b.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--166c4b",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -10391,30 +10413,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--166c4b.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c569d4",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25182",
-   "titol": "Pressupost i plantilla per a l'any 2027 — Aprovació inicial (BOPL 230)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/230/2026230010130.pdf",
-   "data": "2026-12-01",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/230/2026230010130.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/22589022",
-   "paraules": 158,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "4d30f081663aa6b9f80eaad1d88e3eca44111e7cbdaf2c332bec82fe739d126a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c569d4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--493d6a",
@@ -12097,22 +12095,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--cf8380.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8a3c4",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9469db",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "25182",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2518260009/2012/e4929f2b-6d48-4035-b1e4-8c6296c2eeec/acta%205.pdf",
-   "data": "2012",
-   "pdf": "https://media.seu-e.cat/acteca/2518260009/2012/e4929f2b-6d48-4035-b1e4-8c6296c2eeec/acta%205.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2160,
-   "pagines": 7,
+   "titol": "Pressupost i plantilla per a l'any 2019 — Informació pública del compte general (BOPL 247)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_247_8617",
+   "data": "2020-12-23",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_247_8617",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/8547568",
+   "paraules": 123,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "eeab857e72237f28390693e99be2482f4b058196a3f204068ee9096875468c4b",
+   "sha256": "856e17c3257284e86366032e57df29302d9e6c550e3e6a80c1ff868e895a3cbb",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8a3c4.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9469db.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--01d95c",
@@ -14079,28 +14083,24 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/04/20030417/BOPL_20030417_033_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/04/20030417/BOPL_20030417_033_033.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9469db",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aebd4c",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "25182",
-   "titol": "Pressupost i plantilla per a l'any 2019 — Informació pública del compte general (BOPL 247)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_247_8617",
-   "data": "2020-12-23",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_247_8617",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació definitiva (BOPL 60)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030515/BOPL_20030515_037_038.pdf",
+   "data": "2003-05-15",
+   "pdf": null,
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/8547568",
-   "paraules": 123,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "856e17c3257284e86366032e57df29302d9e6c550e3e6a80c1ff868e895a3cbb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9469db.md"
+   "fitxa": "https://cido.diba.cat/normativa_local/70721",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030515/BOPL_20030515_037_038.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030515/BOPL_20030515_037_038.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c599e6",
@@ -14123,26 +14123,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/06/20050602/BOPL_20050602_054_054.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/06/20050602/BOPL_20050602_054_054.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aebd4c",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25182",
-   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació definitiva (BOPL 60)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030515/BOPL_20030515_037_038.pdf",
-   "data": "2003-05-15",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/70721",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030515/BOPL_20030515_037_038.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030515/BOPL_20030515_037_038.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--712dec",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14163,26 +14143,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/06/20050628/BOPL_20050628_029_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/06/20050628/BOPL_20050628_029_029.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fb5777",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25182",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial (BOPL 69)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020608/BOPL_20020608_019_019.pdf",
-   "data": "2002-06-08",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/30730",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020608/BOPL_20020608_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020608/BOPL_20020608_019_019.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7ad12b",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14201,6 +14161,26 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/10/20051013/BOPL_20051013_026_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/10/20051013/BOPL_20051013_026_026.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fb5777",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25182",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial (BOPL 69)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020608/BOPL_20020608_019_019.pdf",
+   "data": "2002-06-08",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/30730",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020608/BOPL_20020608_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020608/BOPL_20020608_019_019.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4eaf34",
@@ -14262,29 +14242,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--e862be.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6b701e",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25182",
-   "titol": "2 places de Personal de control d'accés a les piscines municipals — Bases específiques. Convocatòria (BOPL 91)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/91/20259104002.pdf",
-   "data": "2025-05-15",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/91/20259104002.pdf",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/19446984",
-   "paraules": 3088,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "b426334087cacff21d7b13c3ca9d2bc5e25dcff5767c777a38faad69db69e6ef",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6b701e.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--033b54",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -14307,6 +14264,29 @@
    "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--033b54.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6b701e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25182",
+   "titol": "2 places de Personal de control d'accés a les piscines municipals — Bases específiques. Convocatòria (BOPL 91)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/91/20259104002.pdf",
+   "data": "2025-05-15",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/91/20259104002.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/19446984",
+   "paraules": 3088,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "b426334087cacff21d7b13c3ca9d2bc5e25dcff5767c777a38faad69db69e6ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6b701e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--068470",
@@ -14493,6 +14473,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--abb9c4.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2aa006",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25182",
+   "titol": "1 plaça de Secretari-interventor — Resolució de la convocatòria (TA 0)",
+   "url": "http://tauler.seu-e.cat/detall?idEns=2518260009&idEdicte=569242",
+   "data": "2025-06-03",
+   "pdf": "https://tauler.seu-e.cat/api/documents/06761c1b-baa8-4eb5-8f86-7a83c9db04be/info?ens=2518260009",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/19327538",
+   "paraules": 1408,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "bf433b83a3f27ae81e005a842a3d7dd049fc75c6b4fb24c143043986a68c2961",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2aa006.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--67d68f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -14558,29 +14561,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eb7b85.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2aa006",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25182",
-   "titol": "1 plaça de Secretari-interventor — Resolució de la convocatòria (TA 0)",
-   "url": "http://tauler.seu-e.cat/detall?idEns=2518260009&idEdicte=569242",
-   "data": "2025-06-03",
-   "pdf": "https://tauler.seu-e.cat/api/documents/06761c1b-baa8-4eb5-8f86-7a83c9db04be/info?ens=2518260009",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/19327538",
-   "paraules": 1408,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "bf433b83a3f27ae81e005a842a3d7dd049fc75c6b4fb24c143043986a68c2961",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2aa006.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--531008",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -14604,29 +14584,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--531008.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--427a0f",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25182",
-   "titol": "1 plaça de Secretari interventor — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (BOPL 239)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/239/2023239010327.pdf",
-   "data": "2023-12-14",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/239/2023239010327.pdf",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/16163840",
-   "paraules": 1155,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "fa4325296c19bcb5b0db6d589fafc5d666785c6aff8ac93caa3857589ca97961",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--427a0f.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1167fd",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -14648,6 +14605,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1167fd.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--427a0f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25182",
+   "titol": "1 plaça de Secretari interventor — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (BOPL 239)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/239/2023239010327.pdf",
+   "data": "2023-12-14",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/239/2023239010327.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/16163840",
+   "paraules": 1155,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "fa4325296c19bcb5b0db6d589fafc5d666785c6aff8ac93caa3857589ca97961",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--427a0f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d79956",
@@ -14696,29 +14676,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--03fbf8.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aa1537",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25182",
-   "titol": "1 plaça de Secretari interventor — Resolució de la convocatòria (BOPL 27)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/27/20242701025.pdf",
-   "data": "2024-02-07",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/27/20242701025.pdf",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/16163840",
-   "paraules": 535,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "b959224451f9fa01ee0f36df850cf810c8010d88d18931e8acce99f2797b4664",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aa1537.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cf9ef3",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -14740,6 +14697,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cf9ef3.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aa1537",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25182",
+   "titol": "1 plaça de Secretari interventor — Resolució de la convocatòria (BOPL 27)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/27/20242701025.pdf",
+   "data": "2024-02-07",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/27/20242701025.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/16163840",
+   "paraules": 535,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b959224451f9fa01ee0f36df850cf810c8010d88d18931e8acce99f2797b4664",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aa1537.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f1f675",
@@ -14834,29 +14814,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--96c8d2.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--166a7e",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25182",
-   "titol": "2 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (BOPL 209)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/209/202320909031.pdf",
-   "data": "2023-10-30",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/209/202320909031.pdf",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13471738",
-   "paraules": 3012,
-   "pagines": 14,
-   "extraccio": "text-natiu",
-   "sha256": "0759fad6875d27facf2e74d02a6df0c803563458c55e8483ed6338e2fb9ae4bf",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--166a7e.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1c63e9",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -14878,6 +14835,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1c63e9.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--166a7e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25182",
+   "titol": "2 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (BOPL 209)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/209/202320909031.pdf",
+   "data": "2023-10-30",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/209/202320909031.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13471738",
+   "paraules": 3012,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "0759fad6875d27facf2e74d02a6df0c803563458c55e8483ed6338e2fb9ae4bf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--166a7e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0c2268",
@@ -15042,29 +15022,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3664da.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e8d745",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25182",
-   "titol": "1 plaça de Tècnic auxiliar de biblioteca — Modificació — Característiques de la plaça (DOGC 8961)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=965453&type=01&language=ca_ES",
-   "data": "2023-07-19",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=965453&type=01&language=ca_ES",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/14799300",
-   "paraules": 605,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "b8d223705de285ea633e50397eefd8cb4e915be949a7641bb86845fbff4d1659",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e8d745.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c1522a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15088,6 +15045,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c1522a.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e8d745",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25182",
+   "titol": "1 plaça de Tècnic auxiliar de biblioteca — Modificació — Característiques de la plaça (DOGC 8961)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=965453&type=01&language=ca_ES",
+   "data": "2023-07-19",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=965453&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/14799300",
+   "paraules": 605,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b8d223705de285ea633e50397eefd8cb4e915be949a7641bb86845fbff4d1659",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e8d745.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8b39c9",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15109,6 +15089,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8b39c9.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c569d4",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25182",
+   "titol": "Pressupost i plantilla per a l'any 2027 — Aprovació inicial (BOPL 230)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/230/2026230010130.pdf",
+   "data": "2026-12-01",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/230/2026230010130.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/22589022",
+   "paraules": 158,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4d30f081663aa6b9f80eaad1d88e3eca44111e7cbdaf2c332bec82fe739d126a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c569d4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--112d0b",
@@ -15157,29 +15161,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d2fb32.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e6e609",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25182",
-   "titol": "1 plaça de Secretari de classe tercera subescala secretaria intervenció — Llista d'admesos i exclosos (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=446450&idens=2518260009",
-   "data": "2023-08-04",
-   "pdf": "https://tauler.seu-e.cat/api/documents/6f962c8a-c34b-47c2-b88e-ce3f0b6889d3/info?ens=2518260009",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/15768298",
-   "paraules": 358,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "e89dc1468977c5163acbdcc33d1772805584f93c2a29a662308266632cc19404",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e6e609.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0bc88f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15224,6 +15205,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--023d6d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--30c461",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25182",
+   "titol": "1 plaça de Secretari de classe tercera subescala secretaria intervenció — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=449293&idens=2518260009",
+   "data": "2023-09-04",
+   "pdf": "https://tauler.seu-e.cat/api/documents/e407ce3d-dd39-4bc3-977d-867ef5d7f9fe/info?ens=2518260009",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/15768298",
+   "paraules": 130,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c4943075375ebf1787c8ba5c2ab03ba0de85d94736d74c69ef50bedac8a71296",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--30c461.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6a907a",
@@ -15272,29 +15276,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--944b88.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--30c461",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25182",
-   "titol": "1 plaça de Secretari de classe tercera subescala secretaria intervenció — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=449293&idens=2518260009",
-   "data": "2023-09-04",
-   "pdf": "https://tauler.seu-e.cat/api/documents/e407ce3d-dd39-4bc3-977d-867ef5d7f9fe/info?ens=2518260009",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/15768298",
-   "paraules": 130,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "c4943075375ebf1787c8ba5c2ab03ba0de85d94736d74c69ef50bedac8a71296",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--30c461.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fa1d09",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15318,27 +15299,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fa1d09.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d3d2bb",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e6e609",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25182",
-   "titol": "1 plaça de Tècnic d'educació infantil (TEI) — Bases específiques. Convocatòria. Temari (BOPL 141)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_141_6205",
-   "data": "2022-07-25",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_141_6205",
+   "titol": "1 plaça de Secretari de classe tercera subescala secretaria intervenció — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=446450&idens=2518260009",
+   "data": "2023-08-04",
+   "pdf": "https://tauler.seu-e.cat/api/documents/6f962c8a-c34b-47c2-b88e-ce3f0b6889d3/info?ens=2518260009",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/13738818",
-   "paraules": 5462,
-   "pagines": 12,
+   "fitxa": "https://cido.diba.cat/oposicions/15768298",
+   "paraules": 358,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "7fd345fca789426ffaccfc91e9617d03d066750a76bda10e39ddc3ed056d98a8",
+   "sha256": "e89dc1468977c5163acbdcc33d1772805584f93c2a29a662308266632cc19404",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d3d2bb.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e6e609.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f41b25",
@@ -15411,6 +15392,30 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fde73b.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--dc7128",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25182",
+   "titol": "1 plaça de Tècnic d'educació infantil (TEI) — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=402025&idens=2518260009",
+   "data": "2023-01-04",
+   "pdf": "https://tauler.seu-e.cat/api/documents/4e3e8899-99d6-4be2-a9b6-052f82ed3cfd/info?ens=2518260009",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13738818",
+   "paraules": 0,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2dcfd753406e5232926478d0082138190e65cb156b1c6a3988facaf0277e6b82",
+   "format": "pdf",
+   "avisos": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--46dfa6",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15434,28 +15439,28 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--46dfa6.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--dc7128",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f8bf84",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25182",
-   "titol": "1 plaça de Tècnic d'educació infantil (TEI) — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=402025&idens=2518260009",
-   "data": "2023-01-04",
-   "pdf": "https://tauler.seu-e.cat/api/documents/4e3e8899-99d6-4be2-a9b6-052f82ed3cfd/info?ens=2518260009",
+   "titol": "2 places de Taquiller i controlador d'accés — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=366238&idens=2518260009",
+   "data": "2022-06-15",
+   "pdf": "https://tauler.seu-e.cat/api/documents/abbbe7eb-a20f-4273-a4c0-389f65a3b870/info?ens=2518260009",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/13738818",
-   "paraules": 0,
-   "pagines": 2,
+   "fitxa": "https://cido.diba.cat/oposicions/11771030",
+   "paraules": 818,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "2dcfd753406e5232926478d0082138190e65cb156b1c6a3988facaf0277e6b82",
+   "sha256": "1cf6de31921670f86f87e4bc3a7520f68e4428a9ce057b152b65068150faf219",
    "format": "pdf",
-   "avisos": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
+   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f8bf84.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0ffeef",
@@ -15504,28 +15509,28 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9c9cbc.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f8bf84",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--01108c",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25182",
-   "titol": "2 places de Taquiller i controlador d'accés — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=366238&idens=2518260009",
-   "data": "2022-06-15",
-   "pdf": "https://tauler.seu-e.cat/api/documents/abbbe7eb-a20f-4273-a4c0-389f65a3b870/info?ens=2518260009",
+   "titol": "1 plaça de Peó — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=338152&idens=2518260009",
+   "data": "2022-01-03",
+   "pdf": "https://tauler.seu-e.cat/api/documents/4042ae71-440c-4c5e-8108-8a83b5a1ad0b/info?ens=2518260009",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/11771030",
-   "paraules": 818,
-   "pagines": 4,
+   "fitxa": "https://cido.diba.cat/oposicions/12006217",
+   "paraules": 0,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "1cf6de31921670f86f87e4bc3a7520f68e4428a9ce057b152b65068150faf219",
+   "sha256": "b5c3b5dbad381a1215bba2cd4841296ca359a1b56b2619f5b8067aa48ac95622",
    "format": "pdf",
    "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f8bf84.md"
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6e14c2",
@@ -15551,28 +15556,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6e14c2.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--01108c",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eac40d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25182",
-   "titol": "1 plaça de Peó — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=338152&idens=2518260009",
-   "data": "2022-01-03",
-   "pdf": "https://tauler.seu-e.cat/api/documents/4042ae71-440c-4c5e-8108-8a83b5a1ad0b/info?ens=2518260009",
+   "titol": "2 places de Personal per realitzar les tasques de control d'accés a les piscines municipals — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=360329&idens=2518260009",
+   "data": "2022-05-17",
+   "pdf": "https://tauler.seu-e.cat/api/documents/94d217b7-fa0d-4ca4-92ac-1ec76fff6182/info?ens=2518260009",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/12006217",
-   "paraules": 0,
-   "pagines": 1,
+   "fitxa": "https://cido.diba.cat/oposicions/13349932",
+   "paraules": 2551,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "b5c3b5dbad381a1215bba2cd4841296ca359a1b56b2619f5b8067aa48ac95622",
+   "sha256": "a17b476a29f0cafd396f1545b9d0d600341ee052dcb711c036198ab8366ed06c",
    "format": "pdf",
-   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eac40d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a287a1",
@@ -15596,29 +15600,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a287a1.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eac40d",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25182",
-   "titol": "2 places de Personal per realitzar les tasques de control d'accés a les piscines municipals — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=360329&idens=2518260009",
-   "data": "2022-05-17",
-   "pdf": "https://tauler.seu-e.cat/api/documents/94d217b7-fa0d-4ca4-92ac-1ec76fff6182/info?ens=2518260009",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13349932",
-   "paraules": 2551,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "a17b476a29f0cafd396f1545b9d0d600341ee052dcb711c036198ab8366ed06c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eac40d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--776477",
@@ -15667,29 +15648,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b384cb.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7c4bc5",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25182",
-   "titol": "2 places de Peó de manteniment de piscines — Bases específiques. Convocatòria (BOPL 128)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_128_5505",
-   "data": "2021-07-06",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_128_5505",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/11977875",
-   "paraules": 910,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "2e3330e766cb084cc92ca2fed4bc96b34ac63ec2c0a811498efd511da265a85b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7c4bc5.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c57703",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15713,6 +15671,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c57703.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7c4bc5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25182",
+   "titol": "2 places de Peó de manteniment de piscines — Bases específiques. Convocatòria (BOPL 128)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_128_5505",
+   "data": "2021-07-06",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_128_5505",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/11977875",
+   "paraules": 910,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "2e3330e766cb084cc92ca2fed4bc96b34ac63ec2c0a811498efd511da265a85b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7c4bc5.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e88335",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15734,6 +15715,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e88335.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d44151",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25182",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=254374&idens=2518260009",
+   "data": "2020-07-02",
+   "pdf": "https://tauler.seu-e.cat/api/documents/4b14fe70-9e28-4cdf-b829-71631e8fd217/info?ens=2518260009",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10363957",
+   "paraules": 608,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "99645815c91565a95dc2397c76278002e496340627a5c177f0fa7ad3303cafda",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d44151.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f92bd5",
@@ -15760,29 +15764,6 @@
    "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d022f5)."
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d44151",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25182",
-   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=254374&idens=2518260009",
-   "data": "2020-07-02",
-   "pdf": "https://tauler.seu-e.cat/api/documents/4b14fe70-9e28-4cdf-b829-71631e8fd217/info?ens=2518260009",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/10363957",
-   "paraules": 608,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "99645815c91565a95dc2397c76278002e496340627a5c177f0fa7ad3303cafda",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d44151.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--94f261",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -15804,6 +15785,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--94f261.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ee6819",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25182",
+   "titol": "2 places de Personal per a feines de control i d'accés a les piscines (vigilant) — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=247947&idens=2518260009",
+   "data": "2020-05-21",
+   "pdf": "https://tauler.seu-e.cat/api/documents/79bfab5a-bb15-4a96-88f7-06c2cfe419dc/info?ens=2518260009",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10155561",
+   "paraules": 651,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "9a187052a8eb0e1dce12368b71b1808482dbfa4983cebb5af556f0e1529ca667",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ee6819.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--08c298",
@@ -16307,28 +16311,28 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--bef18b.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ee6819",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d3d2bb",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25182",
-   "titol": "2 places de Personal per a feines de control i d'accés a les piscines (vigilant) — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=247947&idens=2518260009",
-   "data": "2020-05-21",
-   "pdf": "https://tauler.seu-e.cat/api/documents/79bfab5a-bb15-4a96-88f7-06c2cfe419dc/info?ens=2518260009",
+   "titol": "1 plaça de Tècnic d'educació infantil (TEI) — Bases específiques. Convocatòria. Temari (BOPL 141)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_141_6205",
+   "data": "2022-07-25",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_141_6205",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/10155561",
-   "paraules": 651,
-   "pagines": 2,
+   "fitxa": "https://cido.diba.cat/oposicions/13738818",
+   "paraules": 5462,
+   "pagines": 12,
    "extraccio": "text-natiu",
-   "sha256": "9a187052a8eb0e1dce12368b71b1808482dbfa4983cebb5af556f0e1529ca667",
+   "sha256": "7fd345fca789426ffaccfc91e9617d03d066750a76bda10e39ddc3ed056d98a8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ee6819.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d3d2bb.md"
   }
  ],
- "pendents": 141
+ "pendents": 140
 }

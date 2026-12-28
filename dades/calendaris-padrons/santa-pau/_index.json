@@ -14,15 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/santapau/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 110,
-  "amb_text": 0,
+  "amb_text": 40,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 110,
-  "pagines": 0,
+  "errors": 70,
+  "pagines": 113,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,741 +33,780 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026",
    "data": "2026-08-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507545.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507545.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507545.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/165/202616507545.pdf",
+   "fitxer": "documents/CF-2026-973229.md",
+   "pagines": 5,
+   "paraules": 2548,
+   "sha256": "d034d5943ee5cd73",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/20988516",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-0d138f",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa per l'entrada de vehicles i reserva de gual (BOPG 122)",
    "data": "2026-06-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/122/202612205552.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/122/202612205552.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/122/202612205552.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/122/202612205552.pdf",
+   "fitxer": "documents/CF-2026-0d138f.md",
+   "pagines": 1,
+   "paraules": 389,
+   "sha256": "18752f866876be8e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/20988516",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-2d44ed",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 2 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 102)",
    "data": "2026-05-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204664.pdf",
+   "fitxer": "documents/CF-2026-2d44ed.md",
+   "pagines": 4,
+   "paraules": 1870,
+   "sha256": "fc0db23e93e878ea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/20988516",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-3255ca",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa pel servei de clavegueram (BOPG 98)",
    "data": "2026-05-25",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/98/20269804208.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/98/20269804208.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/98/20269804208.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/98/20269804208.pdf",
+   "fitxer": "documents/CF-2026-3255ca.md",
+   "pagines": 1,
+   "paraules": 382,
+   "sha256": "0f47f46a7f01d36d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/20988516",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-ea70d0",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa pel servei de recollida i tractament d'escombraries i residus, 1r i 2n semestre (BOPG 95)",
    "data": "2026-05-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/95/20269504061.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/95/20269504061.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/95/20269504061.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/95/20269504061.pdf",
+   "fitxer": "documents/CF-2026-ea70d0.md",
+   "pagines": 1,
+   "paraules": 408,
+   "sha256": "9b67bf21a92ebfa9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/20988516",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-63351b",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padrons de les taxes de llicència de taxis, autotaxis, i d'ocupació de camins públics amb rutes 4X4 (BOPG 84)",
    "data": "2026-05-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/84/20268403446.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/84/20268403446.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/84/20268403446.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/84/20268403446.pdf",
+   "fitxer": "documents/CF-2026-63351b.md",
+   "pagines": 1,
+   "paraules": 409,
+   "sha256": "a5e05ae25f987722",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/20988516",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-ac2f06",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padrons de les taxes pel servei de cementiris i d'animals de companyia (BOPG 55)",
    "data": "2026-03-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/55/20265501997.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/55/20265501997.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/55/20265501997.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/55/20265501997.pdf",
+   "fitxer": "documents/CF-2026-ac2f06.md",
+   "pagines": 1,
+   "paraules": 400,
+   "sha256": "92073f58e7da63bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/20988516",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-b95660",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 49)",
    "data": "2026-03-12",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/49/20264901947.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/49/20264901947.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/49/20264901947.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/49/20264901947.pdf",
+   "fitxer": "documents/CF-2026-b95660.md",
+   "pagines": 4,
+   "paraules": 1672,
+   "sha256": "dae18c964b431089",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/20988516",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-f526b4",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 29)",
    "data": "2026-02-12",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/29/20262901040.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/29/20262901040.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/29/20262901040.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/29/20262901040.pdf",
+   "fitxer": "documents/CF-2026-f526b4.md",
+   "pagines": 22,
+   "paraules": 11135,
+   "sha256": "aa28ca0c6bf2f6de",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 22,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/20988516",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-3131f9",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal (BOPG 18)",
    "data": "2026-01-28",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/18/2026180379.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/18/2026180379.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/18/2026180379.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/18/2026180379.pdf",
+   "fitxer": "documents/CF-2026-3131f9.md",
+   "pagines": 2,
+   "paraules": 485,
+   "sha256": "34f2fbc9144e8e39",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/20988516",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-18027e",
    "titol": "Calendari i padrons fiscals per a l'any 2025",
    "data": "2025-08-28",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/164/202516407838.pdf",
+   "fitxer": "documents/CF-2025-18027e.md",
+   "pagines": 5,
+   "paraules": 2517,
+   "sha256": "2ec3282bafabd616",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18800629",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-c4a660",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa per l'entrada de vehicles i reserves de gual (BOPG 145)",
    "data": "2025-07-31",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/145/202514506998.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/145/202514506998.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/145/202514506998.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/145/202514506998.pdf",
+   "fitxer": "documents/CF-2025-c4a660.md",
+   "pagines": 1,
+   "paraules": 396,
+   "sha256": "c93e4e6a5ee0dd5f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18800629",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-8aec4e",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró IBIR i IBIU / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 101)",
    "data": "2025-05-28",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/101/202510104655.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/101/202510104655.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/101/202510104655.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/101/202510104655.pdf",
+   "fitxer": "documents/CF-2025-8aec4e.md",
+   "pagines": 2,
+   "paraules": 584,
+   "sha256": "c8345dedf8ac17cc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18800629",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-5d91a5",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa pel servei de recollida i tractament d'escombraries i residus, 1r i 2n semestre (BOPG 99)",
    "data": "2025-05-26",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/99/20259904472.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/99/20259904472.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/99/20259904472.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/99/20259904472.pdf",
+   "fitxer": "documents/CF-2025-5d91a5.md",
+   "pagines": 1,
+   "paraules": 409,
+   "sha256": "c69dd51a3f69d2ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18800629",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-8d81f7",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padrons de la Taxa de Llicència de Taxis, Autotaxis, i la Taxa Ocupació Camins Públics amb Rutes 4X4 (BOPG 82)",
    "data": "2025-04-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/82/20258203633.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/82/20258203633.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/82/20258203633.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/82/20258203633.pdf",
+   "fitxer": "documents/CF-2025-8d81f7.md",
+   "pagines": 1,
+   "paraules": 410,
+   "sha256": "6adbe41f5708d1cf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18800629",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-8603e8",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padrons de les taxes pel servei de cementiris i d'animals de companyia (BOPG 60)",
    "data": "2025-03-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002406.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002406.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002406.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002406.pdf",
+   "fitxer": "documents/CF-2025-8603e8.md",
+   "pagines": 1,
+   "paraules": 402,
+   "sha256": "1c1988da98126f7f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18800629",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-1b1b91",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 49)",
    "data": "2025-03-12",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/49/20254902022.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/49/20254902022.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/49/20254902022.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/49/20254902022.pdf",
+   "fitxer": "documents/CF-2025-1b1b91.md",
+   "pagines": 6,
+   "paraules": 2769,
+   "sha256": "409cb687ce5c160c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18800629",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-6e479f",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 25)",
    "data": "2025-02-06",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/25/2025250918.pdf",
+   "fitxer": "documents/CF-2025-6e479f.md",
+   "pagines": 29,
+   "paraules": 7104,
+   "sha256": "e081bf2cf0de396a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 29,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18800629",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-db8656",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal (BOPG 16)",
    "data": "2025-01-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/16/2025160381.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/16/2025160381.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/16/2025160381.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/16/2025160381.pdf",
+   "fitxer": "documents/CF-2025-db8656.md",
+   "pagines": 2,
+   "paraules": 582,
+   "sha256": "78c989b38a2bbfdc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18800629",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-0ed91a",
    "titol": "Calendari i padrons fiscals per a l'any 2024",
    "data": "2024-09-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/187/202418708206.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/187/202418708206.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/187/202418708206.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/187/202418708206.pdf",
+   "fitxer": "documents/CF-2024-0ed91a.md",
+   "pagines": 1,
+   "paraules": 364,
+   "sha256": "52eef5ba17c006a7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16828274",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-a170e1",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de la taxa per l'entrada de vehicles i reserva de gual (BOPG 84)",
    "data": "2024-04-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/84/20248403586.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/84/20248403586.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/84/20248403586.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/84/20248403586.pdf",
+   "fitxer": "documents/CF-2024-a170e1.md",
+   "pagines": 1,
+   "paraules": 397,
+   "sha256": "30233d44e82aa63a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16828274",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-c7195a",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — 5 padrons fiscals (BOPG 79)",
    "data": "2024-04-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/79/20247903235.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/79/20247903235.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/79/20247903235.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/79/20247903235.pdf",
+   "fitxer": "documents/CF-2024-c7195a.md",
+   "pagines": 1,
+   "paraules": 417,
+   "sha256": "b7263ac10c4021ab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16828274",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-ca898a",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padrons de l'impost de bens immobles de naturalesa urbana i rústega (BOPG 64)",
    "data": "2024-04-02",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/64/20246402451.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/64/20246402451.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/64/20246402451.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/64/20246402451.pdf",
+   "fitxer": "documents/CF-2024-ca898a.md",
+   "pagines": 1,
+   "paraules": 392,
+   "sha256": "a786035e218e422a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16828274",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-cd46c5",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padrons de la taxa d'ocupació de camins públics amb Rutes 4X4 i la taxa de llicència de taxis i autotaxis (BOPG 60)",
    "data": "2024-03-25",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/60/20246002245.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/60/20246002245.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/60/20246002245.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/60/20246002245.pdf",
+   "fitxer": "documents/CF-2024-cd46c5.md",
+   "pagines": 1,
+   "paraules": 411,
+   "sha256": "73f138f8ab823ab8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16828274",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-1994fb",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de la taxa d'animals de companyia (BOPG 56)",
    "data": "2024-03-19",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/56/20245602069.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/56/20245602069.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/56/20245602069.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/56/20245602069.pdf",
+   "fitxer": "documents/CF-2024-1994fb.md",
+   "pagines": 1,
+   "paraules": 388,
+   "sha256": "b7506f0888245580",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16828274",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-e091de",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de la taxa pel servei de cementiris (BOPG 55)",
    "data": "2024-03-18",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/55/20245502038.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/55/20245502038.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/55/20245502038.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/55/20245502038.pdf",
+   "fitxer": "documents/CF-2024-e091de.md",
+   "pagines": 1,
+   "paraules": 388,
+   "sha256": "a8d954c45ffb178c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16828274",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-6b9473",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de l'impost de vehicle de tracció mecànica (BOPG 36)",
    "data": "2024-02-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/36/20243601277.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/36/20243601277.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/36/20243601277.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/36/20243601277.pdf",
+   "fitxer": "documents/CF-2024-6b9473.md",
+   "pagines": 1,
+   "paraules": 389,
+   "sha256": "1bcb93374351c5d4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16828274",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-030296",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal (BOPG 25)",
    "data": "2024-02-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/25/2024250708.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/25/2024250708.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/25/2024250708.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/25/2024250708.pdf",
+   "fitxer": "documents/CF-2024-030296.md",
+   "pagines": 2,
+   "paraules": 556,
+   "sha256": "4f8a31b59c5c9114",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16828274",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-6caca5",
    "titol": "Calendari i padrons fiscals per a l'any 2023",
    "data": "2023-10-16",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/199/202319908494.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/199/202319908494.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/199/202319908494.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/199/202319908494.pdf",
+   "fitxer": "documents/CF-2023-6caca5.md",
+   "pagines": 1,
+   "paraules": 386,
+   "sha256": "49cf9f09f587ccfb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14769295",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-c15269",
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padrons de les taxes d'entrada de vehicles i guals i de clavegueram (BOPG 129)",
    "data": "2023-07-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/129/202312905420.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/129/202312905420.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/129/202312905420.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/129/202312905420.pdf",
+   "fitxer": "documents/CF-2023-c15269.md",
+   "pagines": 1,
+   "paraules": 421,
+   "sha256": "44c9454513bc3e04",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14769295",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-d8cc18",
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de la taxa pel servei de recollida i tractament d'escombraries i residus, 1r i 2n semestre (BOPG 82)",
    "data": "2023-04-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/82/20238203253.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/82/20238203253.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/82/20238203253.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/82/20238203253.pdf",
+   "fitxer": "documents/CF-2023-d8cc18.md",
+   "pagines": 1,
+   "paraules": 410,
+   "sha256": "6ef00ebd7119fbe6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14769295",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-fa3d73",
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padrons de l'impost de bens immobles de naturalesa Urbana i rústega (BOPG 78)",
    "data": "2023-04-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/78/20237803050.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/78/20237803050.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/78/20237803050.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/78/20237803050.pdf",
+   "fitxer": "documents/CF-2023-fa3d73.md",
+   "pagines": 1,
+   "paraules": 400,
+   "sha256": "b9d1636460d260aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14769295",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-bb06df",
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de llicències de taxis (BOPG 65)",
    "data": "2023-04-03",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/65/20236502425.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/65/20236502425.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/65/20236502425.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/65/20236502425.pdf",
+   "fitxer": "documents/CF-2023-bb06df.md",
+   "pagines": 1,
+   "paraules": 381,
+   "sha256": "a678c64112221647",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14769295",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-410a04",
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de la taxa d'utilització de camins públics amb rutes 4x4 (BOPG 65)",
    "data": "2023-04-03",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/65/20236502422.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/65/20236502422.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/65/20236502422.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/65/20236502422.pdf",
+   "fitxer": "documents/CF-2023-410a04.md",
+   "pagines": 1,
+   "paraules": 393,
+   "sha256": "f9ee43bd626440a1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14769295",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-b4d737",
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de la taxa pel servei de cementiris (BOPG 58)",
    "data": "2023-03-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/58/20235802103.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/58/20235802103.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/58/20235802103.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/58/20235802103.pdf",
+   "fitxer": "documents/CF-2023-b4d737.md",
+   "pagines": 1,
+   "paraules": 383,
+   "sha256": "1373026fcfb80a1a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14769295",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-e38132",
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de la taxa d'animals de companyia (BOPG 58)",
    "data": "2023-03-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/58/20235802097.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/58/20235802097.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/58/20235802097.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/58/20235802097.pdf",
+   "fitxer": "documents/CF-2023-e38132.md",
+   "pagines": 1,
+   "paraules": 383,
+   "sha256": "374f59382e35ca44",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14769295",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-fc2eea",
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de l'Impost de vehicles de tracció mecànica (IVTM) (BOPG 33)",
    "data": "2023-02-16",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/33/20233301071.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/33/20233301071.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/33/20233301071.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/33/20233301071.pdf",
+   "fitxer": "documents/CF-2023-fc2eea.md",
+   "pagines": 1,
+   "paraules": 389,
+   "sha256": "07e7a246f7a08623",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14769295",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-a6b10e",
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Calendari fiscal (BOPG 19)",
    "data": "2023-01-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/19/2023190460.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/19/2023190460.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/19/2023190460.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/19/2023190460.pdf",
+   "fitxer": "documents/CF-2023-a6b10e.md",
+   "pagines": 2,
+   "paraules": 557,
+   "sha256": "c505235aa2bfd130",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14769295",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-2ed77b",
    "titol": "Calendari i padrons fiscals per a l'any 2022",
    "data": "2022-09-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/181/202218108282.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/181/202218108282.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/181/202218108282.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/181/202218108282.pdf",
+   "fitxer": "documents/CF-2022-2ed77b.md",
+   "pagines": 1,
+   "paraules": 399,
+   "sha256": "bb1e64ca8c067e98",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12799825",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-14d579",
@@ -786,7 +825,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-00fd16",
@@ -805,7 +845,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-3da293",
@@ -824,7 +865,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-a8d377",
@@ -843,7 +885,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-e5ae88",
@@ -862,7 +905,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-7f75cc",
@@ -881,7 +925,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-225787",
@@ -900,7 +945,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-9af399",
@@ -919,7 +965,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-d320e7",
@@ -938,26 +985,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-935a99",
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Calendari fiscal (BOPG 14)",
    "data": "2022-01-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/14/2022140211.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/14/2022140211.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/14/2022140211.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/14/2022140211.pdf",
+   "fitxer": "documents/CF-2022-935a99.md",
+   "pagines": 1,
+   "paraules": 288,
+   "sha256": "f85a511d43be4fd9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12799825",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-19ab9e",
@@ -976,7 +1025,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-9bc766",
@@ -995,7 +1045,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-a73feb",
@@ -1014,7 +1065,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-1fa164",
@@ -1033,7 +1085,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-2f7ab8",
@@ -1052,7 +1105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-84f454",
@@ -1071,7 +1125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-1dc4db",
@@ -1090,7 +1145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-20c24b",
@@ -1109,7 +1165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-2d0c46",
@@ -1128,7 +1185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-6b341d",
@@ -1147,7 +1205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-73532d",
@@ -1166,7 +1225,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-e97572",
@@ -1185,7 +1245,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-8fb9ac",
@@ -1204,7 +1265,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-372232",
@@ -1223,7 +1285,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-89eb8a",
@@ -1242,7 +1305,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-6569f7",
@@ -1261,7 +1325,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-bda43c",
@@ -1280,7 +1345,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-4020a2",
@@ -1299,7 +1365,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-193bd4",
@@ -1318,7 +1385,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-58bfaf",
@@ -1337,7 +1405,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-c3c537",
@@ -1356,7 +1425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-5c5fc2",
@@ -1375,7 +1445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-ddcb86",
@@ -1394,7 +1465,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-ae1fa6",
@@ -1413,7 +1485,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-8c0463",
@@ -1432,7 +1505,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-70f471",
@@ -1451,7 +1525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-26b062",
@@ -1470,7 +1545,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-74e649",
@@ -1489,7 +1565,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-d47472",
@@ -1508,7 +1585,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-ef1de8",
@@ -1527,7 +1605,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-8f0aea",
@@ -1546,7 +1625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-948271",
@@ -1565,7 +1645,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-148539",
@@ -1584,7 +1665,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-840304",
@@ -1603,7 +1685,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-2fa006",
@@ -1622,7 +1705,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-476d75",
@@ -1641,7 +1725,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-ef9c58",
@@ -1660,7 +1745,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-47fbd0",
@@ -1679,7 +1765,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-9d9987",
@@ -1698,7 +1785,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-d96c8c",
@@ -1717,7 +1805,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-f94dc1",
@@ -1736,7 +1825,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-12d1b2",
@@ -1755,7 +1845,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-d8d15c",
@@ -1774,7 +1865,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-42d29e",
@@ -1793,7 +1885,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-522d8c",
@@ -1812,7 +1905,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-e92c6e",
@@ -1831,7 +1925,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-6d938d",
@@ -1850,7 +1945,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-26e08c",
@@ -1869,7 +1965,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-ca5103",
@@ -1888,7 +1985,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-995426",
@@ -1907,7 +2005,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-e849b5",
@@ -1926,7 +2025,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-828819",
@@ -1945,7 +2045,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-38d4e1",
@@ -1964,7 +2065,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-f69f98",
@@ -1983,7 +2085,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-774e72",
@@ -2002,7 +2105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-036109",
@@ -2021,7 +2125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-6edf63",
@@ -2040,7 +2145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-36c0ed",
@@ -2059,7 +2165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2009-1a5aef",
@@ -2078,7 +2185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2009-2ecce9",
@@ -2097,7 +2205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-44b343",
@@ -2116,7 +2225,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

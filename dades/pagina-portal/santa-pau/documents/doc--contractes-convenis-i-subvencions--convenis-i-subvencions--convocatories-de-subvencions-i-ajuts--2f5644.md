@@ -1,0 +1,153 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--2f5644"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "17184"
+titol: "Subvencions destinades a l'estalvi energètic, any 2026 — Aprovació definitiva (BOPG 147)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2026/147/202614706726.pdf"
+data: "2026-08-03"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2026/147/202614706726.pdf"
+fitxa: "https://cido.diba.cat/subvencions/22031855"
+pagines: 5
+paraules: 1743
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI AL BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE GIRONA I EN EL TAULER D’ANUNCIS DE L’AJUNTAMENT DE SANTA PAU** 
+
+En sessió de Ple ordinària de l’Ajuntament de Santa Pau, de data 16 de juliol de 2026, es van aprovar les bases reguladores específiques per a la concessió de subvencions destinades a l’estalvi energètic. 
+
+De conformitat amb l’article 9.2 i .3 de la Llei 38/2003, de 17 de novembre, General de Subvencions i l’article 124.2 del Decret 179/1995, de 13 de juny, per el qual s’aprova el Reglament d’obres, activitats i serveis de les entitats locals, es publiquen les bases reguladores, que es transcriuen literalment: 
+
+_‘’Expedient: X2026000744_ 
+
+# **_BASES REGULADORES ESPECIFIQUES PER A LA CONCESSIÓ DE SUBVENCIONS DESTINADES A L’ESTALVI ENERGÈTIC_** 
+
+# **_1. Objecte i finalitat_** 
+
+_Aquestes bases tenen per objecte la regulació de les subvencions que en matèria de Medi Ambient concedirà l’Ajuntament de Santa Pau destinades a la realització d’actuacions de millores en els habitatges del municipi encaminades a la reducció del consum en energia._ 
+
+_La voluntat municipal és incentivar que els particulars facin actuacions de millora en els habitatges del municipi encaminades a la reducció del consum d’energia, obtenint un estalvi energètic,  i que s’utilitzi una energia sostenible i, d’aquesta manera, disminuir l’emissió de CO2 a l’atmosfera._ 
+
+_Són subvencionables les actuacions relacionades amb les temàtiques següents:_ 
+
+_Aïllament de façanes, parets mitgeres i sostres; instal·lació de vidres aïllants; instal·lació de plaques solars i/o fotovoltaiques; instal·lacions de geotèrmia i canvi de calderes de gasoil, gas o carbó a biomassa._ 
+
+# **_2. Requisits de les persones beneficiaries_** 
+
+_Podran sol·licitar i ser beneficiaris de les subvencions les persones físiques empadronades al municipi de Santa Pau i les persones jurídiques amb domicili social a Santa Pau que compleixin les següents condicions:_ 
+
+_1.- Ser propietari/ària o llogater/a d’un habitatge, de primera residència, al municipi i haver realitzat durant en el període comprès entre el 02/07/2025 i el 01/07/2026, actuacions que siguin subvencionables, d’acord amb la base sisena._
+
+<!-- pàgina 2 -->
+
+_2.- Haver sol·licitat i obtingut llicència municipal d’obres, en aquelles actuacions on es requereixi per la normativa urbanística aplicable._ 
+
+_3. Estar al corrent de les seves obligacions tributàries amb l’Ajuntament de Santa Pau i amb la resta de les administracions publiques._ 
+
+_4. Presentar la sol·licitud de subvenció dins del termini màxim fixat en la convocatòria._ 
+
+# **_3. Regim jurídic_** 
+
+_Aquestes bases estan subjectes a la Llei 38/2003, de 17 de novembre, general de subvencions i al reglament de desenvolupament, aprovat pel Reial Decret 887/2006, de 21 de juliol._ 
+
+_També estaran subjectes al que disposa la Llei 19/2014, de 29 de desembre, de transparència i accés a la informació pública i bon govern de Catalunya._ 
+
+_En tot allò no previst en aquestes bases, serà d’aplicació les normes abans esmentades i la resta de disposicions legals aplicables en matèria de règim local pel que fa al procediment per a la concessió de subvencions públiques._ 
+
+_Els dubtes que es puguin plantejar en l’aplicació d’aquestes bases podran ser aclarits per l’Alcaldia, òrgan que en tot cas les interpretarà i serà competent per a la concessió o no dels ajuts_ 
+
+# **_4. Forma i termini en que s’han de presentar les sol·licituds_** 
+
+_El termini de presentació de les sol·licituds serà el que s’estableixi en la convocatòria._ 
+
+_Per a la presentació de sol·licituds caldrà utilitzar els impresos elaborats específicament per a aquesta convocatòria._ 
+
+_Els impresos de sol·licitud de subvenció estaran a disposició de les persones interessades al web municipal http://www.santapau.cat/ i a l’oficina d’atenció al públic de l’Ajuntament. Si la documentació presentada és incorrecta o incompleta, es requerirà la persona sol·licitant perquè l’esmeni en el termini de deu dies hàbils, amb l’advertiment que en cas de no fer-ho se la tindrà per desistida de la seva sol·licitud._ 
+
+_La sol·licitud s’han de presentar al registre general d’entrada de l’Ajuntament i s’hi haurà d’adjuntar la documentació següent:_ 
+
+_1. Model de sol·licitud normalitzada signat per l’interessat/da o representant legal de la persona jurídica on s’especifiquin les actuacions d’estalvi energia que s’han dut a terme. (Annex I)._
+
+<!-- pàgina 3 -->
+
+_2. Fotocopia del DNI de l’interessat/a o NIF en persones jurídiques i documentació que n’acrediti la personalitat jurídica i el poder de representació._ 
+
+_3. Original i fotocòpia de la factura acreditativa de l’adquisició o obra per a la qual es demana subvenció. L’original serà retornat després d’autenticar la fotocòpia. En la factura ha de quedar ben clar el material instal·lat i l’immoble on s’ha instal·lat. L’ajuntament podrà reclamar documentació addicional si amb la factura no queda suficientment acreditat que l’actuació suposa una millora energètica._ 
+
+_4. Full de tercers de l’Ajuntament signat per la persona sol·licitant i conformat per l’entitat bancària (Annex II)._ 
+
+_Inicialment només es podrà presentar una sol·licitud per habitatge i any; en el supòsit de no arribar a cobrir la subvenció màxima prevista, es podrà atorgar una segona sol·licitud. En tot cas les sol·licituds que estiguin presentades correctament i no es puguin atendre dins d’aquesta convocatòria, tindran prioritat per a una futura convocatòria._ 
+
+# **_5. Procediment de concessió_** 
+
+_El procediment de concessió de les subvencions a que es refereixen aquestes bases serà el de concurrència competitiva. Es realitzarà convocatòria pública a la qual podran presentar-se les persones que compleixin els requisits que s’exigeixin, en la forma i en el lloc que es determinaran. La convocatòria es publicarà a la seu electrònica de l’Ajuntament i al e-Tauler de l’Ajuntament de Santa Pau._ 
+
+_L’Alcadia serà l’encarregada de validar la documentació presentada i de concedir les subvencions fins el màxim de crèdit disponible a l’aplicació pressupostària 170 480017 de l’exercici corrent._ 
+
+# **_6. Import de la subvenció_** 
+
+_L’import total màxim que es podrà concedir és el màxim de crèdit disponible a l’aplicació pressupostària 170 480017 de l’exercici corrent. L’import atorgat per cada concepte subvencionable tindrà un topall de 1.200,00 €. Aquest import (l’import de l’aplicació pressupostària) es pot veure modificat en funció del nombre de sol·licituds que es registrin per la convocatòria._ 
+
+_Podran ser objecte de subvenció, les següents actuacions destinades a l’estalvi energètic:_ 
+
+- _a) L’aïllament de sostres: 5 € per m2 si es fa amb poliuretà i un màxim de 12 € per m2 si es fa amb altres materials aïllants com fibres naturals, llana de roca, ... amb un màxim de 1.000 €._
+
+<!-- pàgina 4 -->
+
+- _b) L’aïllament de finestres: Instal·lació de vidres amb una transmitància tèrmica de 1,9 o inferior: 50 € per m2 de vidre canviat amb un màxim de 500 €._ 
+
+- _c) Canvi de finestres, amb vidres amb una transmitància tèrmica de 1,9 o inferior: 140 € per m2 de vidre posat amb un màxim de 1.000 €._ 
+
+_Prenem per objecte de subvenció, les següents actuacions destinades a energies renovables:_ 
+
+- _a) Plaques solars per escalfar aigua: 800 € per instal·lació o l’import justificat, IVA exclòs, si aquest és inferior._ 
+
+- _b) Fotovoltaiques: 400 € per kw instal·lat, amb un màxim de 1.200 €. c) Geotèrmica per calefacció: màxim 1.000 €._ 
+
+- _d) Canvi de calderes de gasoil, gas o carbó a biomassa (pellet, llenya i estella) per al funcionament de la calefacció: 800€ per caldera, estufa i/o llar de foc o l’import justificat, IVA exclòs, si aquest és inferior._ 
+
+_En el cas dels aïllaments, en cap cas es pagarà més del que hagin costat, IVA exclòs._ 
+
+_Només  són objecte de subvencions les actuacions en edificis existents. No es concediran subvencions per a obres de nova construcció._ 
+
+_Tots els ajuts es refereixen a cada habitatge que disposi de cèdula d’habitabilitat, o que realitzi les actuacions de remodelació per obtenir-ne._ 
+
+_El procediment de concessió de la present convocatòria de subvencions és el de concurrència competitiva._ 
+
+# **_7. Forma de pagament de la subvenció_** 
+
+_L’import de la subvenció s’abonarà mitjançant transferència bancària al compte corrent que s’hagi determinat a la sol·licitud._ 
+
+# **_8. Obligacions dels beneficiaris_** 
+
+_Les persones beneficiaries hauran de complir les obligacions establertes en la Llei 38/2003. En tot cas, hauran de complir les obligacions següents:_ 
+
+_- Acceptar la subvenció a l’efecte del compliment de les condicions fixades per a la seva aplicació. En aquest sentit, s’entendrà acceptada tàcitament la subvenció concedida pel transcurs d’un mes a partir de la recepció de l’acord de concessió de la subvenció sense que la persona o entitat beneficiaria hagi manifestat expressament la seva disconformitat._ 
+
+- _Justificar el compliment dels requisits i condicions que determinen la concessió de la subvenció._
+
+<!-- pàgina 5 -->
+
+_- Sotmetre’s a les actuacions de comprovació que puguin efectuar els òrgans competents d’aquest Ajuntament, aportant tota la informació que els sigui requerida._ 
+
+_- Estar al corrent en el compliment de les seves obligacions tributaries i amb la Seguretat social. D’acord amb allò establert a l’article 23.3 de la Llei general de subvencions, la presentació de la sol·licitud de subvenció per part de la persona sol·licitant comportarà l’autorització a l’Ajuntament per recavar els certificats de l’Agencia Estatal de l’Administració Tributaria i la Tresoreria General de la Seguretat Social._ 
+
+# **_9. Compatibilitat amb altres subvencions_** 
+
+_Les subvencions a que es refereixen aquestes bases seran compatibles amb qualsevol altra concedida per altres administracions, ens públics o privats. Tanmateix, l’import d’aquestes subvencions conjuntament amb el dels ingressos que s’obtinguin i el dels recursos propis que es destinaran a l’activitat, no podrà superar el cost total del projecte que es desenvolupi. Si se supera aquest cost, s’exigirà la devolució de l’excés en la part proporcional._ ’’ 
+
+L’Alcaldessa de Santa Pau, 
+
+Cristina Capó Piris 
+
+Santa Pau, a data de la signatura electrònica. 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per Cristina Maria Capó Piris - DNI  (TCAT) en data 22/07/2026
+
