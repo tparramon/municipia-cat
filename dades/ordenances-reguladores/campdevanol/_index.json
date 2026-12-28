@@ -14,15 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/campdevanol/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 127,
-  "amb_text": 75,
+  "amb_text": 126,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 51,
-  "pagines": 199,
+  "errors": 0,
+  "pagines": 597,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8561866"
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-ce8546",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8561866"
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-f83391",
@@ -83,45 +85,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8561866"
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-60520a",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística del municipi, relativa a la normativa urbanística dels usos permesos a les plantes baixes de diverses zones urbanístiques (BOPG 197)",
    "data": "2025-10-15",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/197/202519709219.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/197/202519709219.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/197/202519709219.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/197/202519709219.pdf",
+   "fitxer": "documents/OR-2025-60520a.md",
+   "pagines": 1,
+   "paraules": 224,
+   "sha256": "451ba62216c59231",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-96953b",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística del municipi amb referència a l'ajust dels paràmetres urbanístics del Pla Especial i la inclusió al catàleg d'algunes edificacions en desús (BOPG 41)",
    "data": "2025-02-28",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101557.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101557.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101557.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/41/20254101557.pdf",
+   "fitxer": "documents/OR-2025-96953b.md",
+   "pagines": 1,
+   "paraules": 200,
+   "sha256": "c9dd0c99e7923a5f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-a1047a",
@@ -140,64 +145,68 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8561866"
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-df270b",
    "titol": "Ordenança municipal de tinença d'animals",
    "data": "2025-02-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/37/20253701521.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/37/20253701521.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/37/20253701521.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/37/20253701521.pdf",
+   "fitxer": "documents/OR-2025-df270b.md",
+   "pagines": 28,
+   "paraules": 14523,
+   "sha256": "330ec11520fb30dc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 28,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/61937",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-58539e",
    "titol": "Ordenança de bon govern",
    "data": "2025-02-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/37/20253701520.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/37/20253701520.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/37/20253701520.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/37/20253701520.pdf",
+   "fitxer": "documents/OR-2025-58539e.md",
+   "pagines": 7,
+   "paraules": 3085,
+   "sha256": "2e52a5ef39526860",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/30040",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-c914c5",
    "titol": "Ordenança de bon govern — Aprovació inicial de modificació (BOPG 1)",
    "data": "2025-01-02",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/1/20251011488.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/1/20251011488.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/1/20251011488.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/1/20251011488.pdf",
+   "fitxer": "documents/OR-2025-c914c5.md",
+   "pagines": 4,
+   "paraules": 1212,
+   "sha256": "6b413769be4b2db1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/30040",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-3f0d96",
@@ -216,64 +225,68 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/409575"
+   "fitxa": "https://cido.diba.cat/normativa_local/409575",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-09bd9d",
    "titol": "Reglament de l'entorn de protecció del torrent de la Cabana i font del Querol — Aprovació inicial de modificació — Articles 5.F, 14, 18, 24.3, 24.4 i 24.5 (BOPG 54)",
    "data": "2024-03-15",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/54/20245402117.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/54/20245402117.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/54/20245402117.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/54/20245402117.pdf",
+   "fitxer": "documents/OR-2024-09bd9d.md",
+   "pagines": 5,
+   "paraules": 2390,
+   "sha256": "942c1de9eb11f0cd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/409575",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-fc2de4",
    "titol": "Pla de protecció civil",
    "data": "2023-12-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/245/2023245010986.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/245/2023245010986.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/245/2023245010986.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/245/2023245010986.pdf",
+   "fitxer": "documents/OR-2023-fc2de4.md",
+   "pagines": 1,
+   "paraules": 331,
+   "sha256": "231dca8d1dc10091",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16617506",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-6c5943",
    "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic d'una activitat extractiva (BOPG 46)",
    "data": "2023-03-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/46/20234601615.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/46/20234601615.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/46/20234601615.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/46/20234601615.pdf",
+   "fitxer": "documents/OR-2023-6c5943.md",
+   "pagines": 1,
+   "paraules": 354,
+   "sha256": "1b6d4cc93becaedd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-0bda1c",
@@ -292,26 +305,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6185057"
+   "fitxa": "https://cido.diba.cat/normativa_local/6185057",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-eb4097",
    "titol": "Reglament regulador de les bases de concessió de subvencions — Aprovació definitiva de modificació — Parcial / Text íntegre (BOPG 38)",
    "data": "2023-02-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/38/20233801400.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/38/20233801400.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/38/20233801400.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/38/20233801400.pdf",
+   "fitxer": "documents/OR-2023-eb4097.md",
+   "pagines": 11,
+   "paraules": 5387,
+   "sha256": "3a3ba0adaa30c465",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6185057",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-48ab53",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8561866"
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-ebfb18",
@@ -349,83 +365,88 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6185057"
+   "fitxa": "https://cido.diba.cat/normativa_local/6185057",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-a2bd42",
    "titol": "Reglament regulador de les bases de concessió de subvencions — Aprovació inicial de modificació — Parcial / Article 5. Procediments (BOPG 248)",
    "data": "2022-12-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/248/2022248012069.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/248/2022248012069.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/248/2022248012069.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/248/2022248012069.pdf",
+   "fitxer": "documents/OR-2022-a2bd42.md",
+   "pagines": 2,
+   "paraules": 972,
+   "sha256": "48a2d0928bb99345",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6185057",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-1a7581",
    "titol": "Ordenança municipal de tinença d'animals — Aprovació inicial de derogació — Veure disposició deerogatòria (BOPG 243)",
    "data": "2022-12-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/243/2022243011144.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/243/2022243011144.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/243/2022243011144.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/243/2022243011144.pdf",
+   "fitxer": "documents/OR-2022-1a7581.md",
+   "pagines": 30,
+   "paraules": 15161,
+   "sha256": "b665f5f5e9ae06fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 30,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/61937",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-214c86",
    "titol": "Pla de mesures antifrau",
    "data": "2022-12-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/234/2022234010571.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/234/2022234010571.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/234/2022234010571.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/234/2022234010571.pdf",
+   "fitxer": "documents/OR-2022-214c86.md",
+   "pagines": 2,
+   "paraules": 605,
+   "sha256": "f155bf5519a10bde",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/14401040",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-3fc1a2",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística municipal relativa a l'àmbit de sòl de reserva per al creixement de l'Hospital Comarcal del Ripollès (BOPG 112)",
    "data": "2022-06-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/112/202211205201.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/112/202211205201.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/112/202211205201.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/112/202211205201.pdf",
+   "fitxer": "documents/OR-2022-3fc1a2.md",
+   "pagines": 1,
+   "paraules": 218,
+   "sha256": "bfc8f982c2f19c43",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-064ada",
@@ -444,7 +465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8561866"
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-3d4b72",
@@ -463,7 +485,8 @@
    "finestra": null,
    "pagines_text": 40,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11912563"
+   "fitxa": "https://cido.diba.cat/normativa_local/11912563",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-19b9c9",
@@ -482,45 +505,48 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12135427"
+   "fitxa": "https://cido.diba.cat/normativa_local/12135427",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-fdccff",
    "titol": "Codi ètic — Aprovació definitiva (BOPG 226)",
    "data": "2021-11-25",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/226/202122609872.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/226/202122609872.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/226/202122609872.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/226/202122609872.pdf",
+   "fitxer": "documents/OR-2021-fdccff.md",
+   "pagines": 11,
+   "paraules": 6198,
+   "sha256": "b4b0daca5f1cbb99",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12135427",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-823838",
    "titol": "Reglament orgànic municipal — Aprovació definitiva (BOPG 225)",
    "data": "2021-11-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/225/202122509848.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/225/202122509848.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/225/202122509848.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/225/202122509848.pdf",
+   "fitxer": "documents/OR-2021-823838.md",
+   "pagines": 40,
+   "paraules": 23036,
+   "sha256": "a7c782225e0249b4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 40,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11912563",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-ee4472",
@@ -539,26 +565,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12488256"
+   "fitxa": "https://cido.diba.cat/normativa_local/12488256",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-dc96d3",
    "titol": "Reglament d'organització interna del cos de la Guàrdia Municipal — Aprovació inicial (BOPG 216)",
    "data": "2021-11-11",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/216/202121609449.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/216/202121609449.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/216/202121609449.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/216/202121609449.pdf",
+   "fitxer": "documents/OR-2021-dc96d3.md",
+   "pagines": 8,
+   "paraules": 3769,
+   "sha256": "0e5de3c27fd30608",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12488256",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-07aca9",
@@ -577,26 +605,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12135427"
+   "fitxa": "https://cido.diba.cat/normativa_local/12135427",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-e242ff",
    "titol": "Codi ètic — Aprovació inicial (BOPG 148)",
    "data": "2021-08-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/148/202114806900.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/148/202114806900.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/148/202114806900.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/148/202114806900.pdf",
+   "fitxer": "documents/OR-2021-e242ff.md",
+   "pagines": 17,
+   "paraules": 6252,
+   "sha256": "ce42f71e3f2d83ea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 17,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12135427",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-3cfad7",
@@ -615,26 +645,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11912563"
+   "fitxa": "https://cido.diba.cat/normativa_local/11912563",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-b2d130",
    "titol": "Reglament orgànic municipal — Aprovació inicial (BOPG 118)",
    "data": "2021-06-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/118/202111805353.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/118/202111805353.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/118/202111805353.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/118/202111805353.pdf",
+   "fitxer": "documents/OR-2021-b2d130.md",
+   "pagines": 40,
+   "paraules": 23119,
+   "sha256": "475c7027edf985aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 40,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11912563",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-533b9f",
@@ -653,45 +685,48 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1560766"
+   "fitxa": "https://cido.diba.cat/normativa_local/1560766",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-15af0d",
    "titol": "Reglament del mercat municipal de venda no sedentària — Aprovació definitiva de modificació (BOPG 85)",
    "data": "2021-05-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/85/20218503643.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/85/20218503643.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/85/20218503643.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/85/20218503643.pdf",
+   "fitxer": "documents/OR-2021-15af0d.md",
+   "pagines": 15,
+   "paraules": 6582,
+   "sha256": "82405110d855c554",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 15,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/1560766",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-8ac347",
    "titol": "Reglament del mercat municipal de venda no sedentària — Aprovació inicial de modificació (BOPG 44)",
    "data": "2021-03-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/44/20214401745.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/44/20214401745.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/44/20214401745.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/44/20214401745.pdf",
+   "fitxer": "documents/OR-2021-8ac347.md",
+   "pagines": 16,
+   "paraules": 6722,
+   "sha256": "c8cba4f6322d2368",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 16,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/1560766",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-e0b70f",
@@ -710,7 +745,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8561866"
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-fff695",
@@ -729,83 +765,88 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/313163"
+   "fitxa": "https://cido.diba.cat/normativa_local/313163",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-85c105",
    "titol": "Pla de seguretat viària — Aprovació inicial de modificació — Àmbit de l'entorn escola pública municipal (BOPG 120)",
    "data": "2020-06-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/120/202012003939.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/120/202012003939.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/120/202012003939.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/120/202012003939.pdf",
+   "fitxer": "documents/OR-2020-85c105.md",
+   "pagines": 1,
+   "paraules": 401,
+   "sha256": "773f132765414100",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/313163",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-df5b73",
    "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19",
    "data": "2020-04-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/80/20208002509.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/80/20208002509.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/80/20208002509.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/80/20208002509.pdf",
+   "fitxer": "documents/OR-2020-df5b73.md",
+   "pagines": 4,
+   "paraules": 799,
+   "sha256": "b2ae34f6642208bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/10001860",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-a05142",
    "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 — Exposició al públic — Avocació de les competències delegades en la Junta de Govern Local (BOPG 77)",
    "data": "2020-04-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/77/20207702426.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/77/20207702426.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/77/20207702426.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/77/20207702426.pdf",
+   "fitxer": "documents/OR-2020-a05142.md",
+   "pagines": 1,
+   "paraules": 232,
+   "sha256": "c4de02dc3ca6f2d3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/10001860",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-cac0a5",
    "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 — Exposició al públic — Ampliació del termini de cobrament de 5 padrons fiscals (BOPG 70)",
    "data": "2020-04-08",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/70/20207002293.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/70/20207002293.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/70/20207002293.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/70/20207002293.pdf",
+   "fitxer": "documents/OR-2020-cac0a5.md",
+   "pagines": 1,
+   "paraules": 485,
+   "sha256": "1e018b173decee52",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/10001860",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-0820e6",
@@ -824,26 +865,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-334932",
    "titol": "Reglament regulador del Consell Municipal Juvenil",
    "data": "2020-03-16",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/53/20205301976.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/53/20205301976.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/53/20205301976.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/53/20205301976.pdf",
+   "fitxer": "documents/OR-2020-334932.md",
+   "pagines": 1,
+   "paraules": 372,
+   "sha256": "3c892880af3c9829",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/7759657",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-f719a1",
@@ -862,26 +905,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8561866"
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-7abe3c",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística municipal a l'àmbit del PAU 2 Colònia Pernau i SUND 1 Horts de Pernau (BOPG 36)",
    "data": "2020-02-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/36/20203601323.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/36/20203601323.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/36/20203601323.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/36/20203601323.pdf",
+   "fitxer": "documents/OR-2020-7abe3c.md",
+   "pagines": 1,
+   "paraules": 201,
+   "sha256": "7568429d5449e089",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-6fc4e7",
@@ -900,7 +945,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8561866"
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-c579bd",
@@ -919,26 +965,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8561866"
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-b8fc36",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla especial del catàleg de masies i cases rurals en sòl no urbanitzable (BOPG 70)",
    "data": "2019-04-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/70/20197002580.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/70/20197002580.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/70/20197002580.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/70/20197002580.pdf",
+   "fitxer": "documents/OR-2019-b8fc36.md",
+   "pagines": 1,
+   "paraules": 135,
+   "sha256": "d368b499939f9892",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-8816fe",
@@ -957,26 +1005,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8561866"
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-ad8e47",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística municipal, relativa a les alçades reguladores i les alçades de les diferents plantes (BOPG 38)",
    "data": "2019-02-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/38/20193801219.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/38/20193801219.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/38/20193801219.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/38/20193801219.pdf",
+   "fitxer": "documents/OR-2019-ad8e47.md",
+   "pagines": 1,
+   "paraules": 198,
+   "sha256": "d43ebadd3724af22",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8561866",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-866a3c",
@@ -995,45 +1045,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7759657"
+   "fitxa": "https://cido.diba.cat/normativa_local/7759657",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-fb7dba",
    "titol": "Reglament regulador del Consell Municipal Juvenil — Aprovació definitiva (BOPG 125)",
    "data": "2018-06-28",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/125/201812505649.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/125/201812505649.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/125/201812505649.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/125/201812505649.pdf",
+   "fitxer": "documents/OR-2018-fb7dba.md",
+   "pagines": 5,
+   "paraules": 1605,
+   "sha256": "ec99c6005b206aa7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/7759657",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-ace4d4",
    "titol": "Reglament de l'ús social del Centre Escolar Pirineu",
    "data": "2018-05-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/100/201810004427.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/100/201810004427.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/100/201810004427.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/100/201810004427.pdf",
+   "fitxer": "documents/OR-2018-ace4d4.md",
+   "pagines": 1,
+   "paraules": 350,
+   "sha256": "36e7bfca1de71e2d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/7830914",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-a5a797",
@@ -1052,64 +1105,68 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7759657"
+   "fitxa": "https://cido.diba.cat/normativa_local/7759657",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-dde449",
    "titol": "Reglament regulador del Consell Municipal Juvenil — Aprovació inicial (BOPG 78)",
    "data": "2018-04-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/78/20187803340.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/78/20187803340.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/78/20187803340.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/78/20187803340.pdf",
+   "fitxer": "documents/OR-2018-dde449.md",
+   "pagines": 1,
+   "paraules": 279,
+   "sha256": "8e798eac6faa6c25",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/7759657",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-eabef8",
    "titol": "Pla d'acció d'energia sostenible (PAES)",
    "data": "2018-04-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/77/20187703271.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/77/20187703271.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/77/20187703271.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/77/20187703271.pdf",
+   "fitxer": "documents/OR-2018-eabef8.md",
+   "pagines": 1,
+   "paraules": 139,
+   "sha256": "860731a1338f3f61",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/1622297",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-e31589",
    "titol": "Ordenança municipal de tinença d'animals — Derogació (BOPG 24)",
    "data": "2018-02-02",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/24/2018240845.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/24/2018240845.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/24/2018240845.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/24/2018240845.pdf",
+   "fitxer": "documents/OR-2018-e31589.md",
+   "pagines": 25,
+   "paraules": 14593,
+   "sha256": "d7bc9bac1a14a032",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 25,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/61937",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-76a636",
@@ -1128,45 +1185,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6185057"
+   "fitxa": "https://cido.diba.cat/normativa_local/6185057",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-047589",
    "titol": "Reglament regulador de les bases de concessió de subvencions — Aprovació definitiva de modificació (BOPG 229)",
    "data": "2015-11-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/229/2015229010962.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/229/2015229010962.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/229/2015229010962.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/229/2015229010962.pdf",
+   "fitxer": "documents/OR-2015-047589.md",
+   "pagines": 5,
+   "paraules": 2629,
+   "sha256": "3c1c202b3a9e70ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6185057",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-c5a9fa",
    "titol": "Reglament regulador de les bases de concessió de subvencions — Aprovació inicial de modificació (BOPG 194)",
    "data": "2015-10-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/194/201519409366.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/194/201519409366.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/194/201519409366.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/194/201519409366.pdf",
+   "fitxer": "documents/OR-2015-c5a9fa.md",
+   "pagines": 1,
+   "paraules": 196,
+   "sha256": "76c014e301c7941d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6185057",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-15ea93",
@@ -1185,45 +1245,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/409575"
+   "fitxa": "https://cido.diba.cat/normativa_local/409575",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-b773b7",
    "titol": "Reglament de l'entorn de protecció del torrent de la Cabana i font del Querol — Aprovació definitiva de modificació (BOPG 106)",
    "data": "2015-06-03",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/106/201510606127.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/106/201510606127.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/106/201510606127.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/106/201510606127.pdf",
+   "fitxer": "documents/OR-2015-b773b7.md",
+   "pagines": 11,
+   "paraules": 8083,
+   "sha256": "3e435a31eb2a8024",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/409575",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-83e848",
    "titol": "Reglament de l'entorn de protecció del torrent de la Cabana i font del Querol — Aprovació inicial de modificació (BOPG 71)",
    "data": "2015-04-14",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/71/20157103879.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/71/20157103879.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/71/20157103879.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/71/20157103879.pdf",
+   "fitxer": "documents/OR-2015-83e848.md",
+   "pagines": 1,
+   "paraules": 212,
+   "sha256": "13586f25c374fff9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/409575",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-fba3b0",
@@ -1242,26 +1305,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1617878"
+   "fitxa": "https://cido.diba.cat/normativa_local/1617878",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-9a2869",
    "titol": "Ordenança d'intervenció municipal ambiental, de seguretat i de salut pública — Aprovació definitiva (BOPG 237)",
    "data": "2014-12-12",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/237/2014237013479.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/237/2014237013479.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/237/2014237013479.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/237/2014237013479.pdf",
+   "fitxer": "documents/OR-2014-9a2869.md",
+   "pagines": 1,
+   "paraules": 270,
+   "sha256": "e6608192f7c6e92a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/1617878",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-6ac948",
@@ -1280,64 +1345,68 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1560766"
+   "fitxa": "https://cido.diba.cat/normativa_local/1560766",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-382a5b",
    "titol": "Pla d'acció d'energia sostenible (PAES) — Aprovació inicial (BOPG 198)",
    "data": "2014-10-16",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/198/2014198010881.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/198/2014198010881.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/198/2014198010881.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/198/2014198010881.pdf",
+   "fitxer": "documents/OR-2014-382a5b.md",
+   "pagines": 1,
+   "paraules": 162,
+   "sha256": "d113225ba9e8f8b6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/1622297",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-08ee1e",
    "titol": "Reglament del mercat municipal de venda no sedentària — Aprovació definitiva (BOPG 195)",
    "data": "2014-10-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/195/2014195010716.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/195/2014195010716.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/195/2014195010716.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/195/2014195010716.pdf",
+   "fitxer": "documents/OR-2014-08ee1e.md",
+   "pagines": 8,
+   "paraules": 5541,
+   "sha256": "4e4a797f9e58b7d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/1560766",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-43d9c9",
    "titol": "Ordenança d'intervenció municipal ambiental, de seguretat i de salut pública — Aprovació inicial (BOPG 195)",
    "data": "2014-10-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/195/2014195010713.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/195/2014195010713.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/195/2014195010713.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/195/2014195010713.pdf",
+   "fitxer": "documents/OR-2014-43d9c9.md",
+   "pagines": 1,
+   "paraules": 260,
+   "sha256": "69365ced5a09ceba",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/1617878",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-fd56c7",
@@ -1356,7 +1425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1617878"
+   "fitxa": "https://cido.diba.cat/normativa_local/1617878",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-bd8c49",
@@ -1375,26 +1445,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1560766"
+   "fitxa": "https://cido.diba.cat/normativa_local/1560766",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-7892ea",
    "titol": "Reglament del mercat municipal de venda no sedentària — Aprovació inicial (BOPG 134)",
    "data": "2014-07-15",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/134/201413407601.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/134/201413407601.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/134/201413407601.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/134/201413407601.pdf",
+   "fitxer": "documents/OR-2014-7892ea.md",
+   "pagines": 1,
+   "paraules": 171,
+   "sha256": "f240cd1d81155409",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/1560766",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-b7d441",
@@ -1413,7 +1485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/250896"
+   "fitxa": "https://cido.diba.cat/normativa_local/250896",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-511e23",
@@ -1432,64 +1505,68 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1490227"
+   "fitxa": "https://cido.diba.cat/normativa_local/1490227",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-7b6da4",
    "titol": "Ordenança reguladora de l'Administració electrònica — Aprovació definitiva (BOPG 103)",
    "data": "2014-05-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/103/201410305659.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/103/201410305659.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/103/201410305659.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/103/201410305659.pdf",
+   "fitxer": "documents/OR-2014-7b6da4.md",
+   "pagines": 20,
+   "paraules": 12329,
+   "sha256": "0369ea11a5b98a3e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 20,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/1490227",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-bdee24",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva de modificació — Fitxer gestió tributària (BOPG 103)",
    "data": "2014-05-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/103/201410305658.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/103/201410305658.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/103/201410305658.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/103/201410305658.pdf",
+   "fitxer": "documents/OR-2014-bdee24.md",
+   "pagines": 2,
+   "paraules": 462,
+   "sha256": "50cf55bbfc29b1c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/250896",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-259676",
    "titol": "Ordenança reguladora de l'Administració electrònica — Aprovació inicial (BOPG 71)",
    "data": "2014-04-11",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/71/20147103788.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/71/20147103788.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/71/20147103788.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/71/20147103788.pdf",
+   "fitxer": "documents/OR-2014-259676.md",
+   "pagines": 1,
+   "paraules": 250,
+   "sha256": "7d1df0c3f77efca7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/1490227",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-8ad258",
@@ -1508,45 +1585,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1490227"
+   "fitxa": "https://cido.diba.cat/normativa_local/1490227",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-41eee6",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació inicial de modificació (BOPG 243)",
    "data": "2013-12-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/243/2013243014111.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/243/2013243014111.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/243/2013243014111.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/243/2013243014111.pdf",
+   "fitxer": "documents/OR-2013-41eee6.md",
+   "pagines": 1,
+   "paraules": 193,
+   "sha256": "e0f8f10b5ed3c4ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/250896",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-146de1",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació inicial de modificació (BOPG 239)",
    "data": "2013-12-16",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/239/2013239013758.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/239/2013239013758.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/239/2013239013758.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/239/2013239013758.pdf",
+   "fitxer": "documents/OR-2013-146de1.md",
+   "pagines": 1,
+   "paraules": 190,
+   "sha256": "49e0c001845c8ac0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/250896",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-a74d0b",
@@ -1565,7 +1645,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/250896"
+   "fitxa": "https://cido.diba.cat/normativa_local/250896",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-2ca0c4",
@@ -1584,26 +1665,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/409575"
+   "fitxa": "https://cido.diba.cat/normativa_local/409575",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-33e1a8",
    "titol": "Reglament de l'entorn de protecció del torrent de la Cabana i font del Querol — Correcció d'errades — Anunci 09/08/2012 (BOPG 131)",
    "data": "2013-07-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/131/201313107913.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/131/201313107913.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/131/201313107913.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/131/201313107913.pdf",
+   "fitxer": "documents/OR-2013-33e1a8.md",
+   "pagines": 12,
+   "paraules": 8242,
+   "sha256": "d290ea2982c054de",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/409575",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-4582e9",
@@ -1622,26 +1705,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/431094"
+   "fitxa": "https://cido.diba.cat/normativa_local/431094",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-4006f6",
    "titol": "Ordenança municipal de circulació — Aprovació definitiva de modificació (BOPG 116)",
    "data": "2013-06-17",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/116/201311606928.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/116/201311606928.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/116/201311606928.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/116/201311606928.pdf",
+   "fitxer": "documents/OR-2013-4006f6.md",
+   "pagines": 23,
+   "paraules": 23757,
+   "sha256": "3b6964c651903687",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 23,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/431094",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-336309",
@@ -1660,26 +1745,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/431094"
+   "fitxa": "https://cido.diba.cat/normativa_local/431094",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-5c4556",
    "titol": "Ordenança municipal de circulació — Aprovació inicial de modificació (BOPG 78)",
    "data": "2013-04-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/78/20137804513.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/78/20137804513.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/78/20137804513.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/78/20137804513.pdf",
+   "fitxer": "documents/OR-2013-5c4556.md",
+   "pagines": 1,
+   "paraules": 246,
+   "sha256": "35df0b8ccfc83f97",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/431094",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-9fe5ec",
@@ -1698,26 +1785,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/409575"
+   "fitxa": "https://cido.diba.cat/normativa_local/409575",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-15c284",
    "titol": "Reglament de l'entorn de protecció del torrent de la Cabana i font del Querol — Aprovació definitiva (BOPG 154)",
    "data": "2012-08-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2012/154/201215409283.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/154/201215409283.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/154/201215409283.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2012/154/201215409283.pdf",
+   "fitxer": "documents/OR-2012-15c284.md",
+   "pagines": 22,
+   "paraules": 8051,
+   "sha256": "f9b06d2bd1830163",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 22,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/409575",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-d7f6a7",
@@ -1736,7 +1825,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/404910"
+   "fitxa": "https://cido.diba.cat/normativa_local/404910",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-ccd5d0",
@@ -1755,7 +1845,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/404862"
+   "fitxa": "https://cido.diba.cat/normativa_local/404862",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-d30e4f",
@@ -1774,7 +1865,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/409575"
+   "fitxa": "https://cido.diba.cat/normativa_local/409575",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-71e5a0",
@@ -1793,7 +1885,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/404910"
+   "fitxa": "https://cido.diba.cat/normativa_local/404910",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-cfeb9e",
@@ -1812,7 +1905,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/404862"
+   "fitxa": "https://cido.diba.cat/normativa_local/404862",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-aa453b",
@@ -1831,7 +1925,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/404910"
+   "fitxa": "https://cido.diba.cat/normativa_local/404910",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-98fbb8",
@@ -1850,7 +1945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/404862"
+   "fitxa": "https://cido.diba.cat/normativa_local/404862",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-75840e",
@@ -1869,7 +1965,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/404862"
+   "fitxa": "https://cido.diba.cat/normativa_local/404862",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-06f7cd",
@@ -1888,7 +1985,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/391569"
+   "fitxa": "https://cido.diba.cat/normativa_local/391569",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-9269ff",
@@ -1907,7 +2005,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/353438"
+   "fitxa": "https://cido.diba.cat/normativa_local/353438",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-f3004a",
@@ -1926,7 +2025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/353438"
+   "fitxa": "https://cido.diba.cat/normativa_local/353438",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-9dceb0",
@@ -1945,7 +2045,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/353438"
+   "fitxa": "https://cido.diba.cat/normativa_local/353438",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-2ba6ed",
@@ -1964,7 +2065,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/330704"
+   "fitxa": "https://cido.diba.cat/normativa_local/330704",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-9c5e42",
@@ -1983,7 +2085,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/330394"
+   "fitxa": "https://cido.diba.cat/normativa_local/330394",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-f97356",
@@ -2002,7 +2105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/330704"
+   "fitxa": "https://cido.diba.cat/normativa_local/330704",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-98eb79",
@@ -2021,7 +2125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/330704"
+   "fitxa": "https://cido.diba.cat/normativa_local/330704",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-55e825",
@@ -2040,7 +2145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/330704"
+   "fitxa": "https://cido.diba.cat/normativa_local/330704",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-aa74c4",
@@ -2059,7 +2165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/309581"
+   "fitxa": "https://cido.diba.cat/normativa_local/309581",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-34a8eb",
@@ -2078,7 +2185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/309581"
+   "fitxa": "https://cido.diba.cat/normativa_local/309581",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-c31a3d",
@@ -2097,7 +2205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/313163"
+   "fitxa": "https://cido.diba.cat/normativa_local/313163",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-a78e31",
@@ -2116,7 +2225,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/309581"
+   "fitxa": "https://cido.diba.cat/normativa_local/309581",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-06a3a0",
@@ -2135,7 +2245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/302356"
+   "fitxa": "https://cido.diba.cat/normativa_local/302356",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2007-2a1d19",
@@ -2154,7 +2265,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/250896"
+   "fitxa": "https://cido.diba.cat/normativa_local/250896",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2007-f34ada",
@@ -2173,7 +2285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/250896"
+   "fitxa": "https://cido.diba.cat/normativa_local/250896",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2006-b1f23e",
@@ -2192,7 +2305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/210964"
+   "fitxa": "https://cido.diba.cat/normativa_local/210964",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2006-8110e4",
@@ -2211,7 +2325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/210964"
+   "fitxa": "https://cido.diba.cat/normativa_local/210964",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2005-a8c106",
@@ -2230,7 +2345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/30040"
+   "fitxa": "https://cido.diba.cat/normativa_local/30040",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2005-cfa6cb",
@@ -2249,7 +2365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/30040"
+   "fitxa": "https://cido.diba.cat/normativa_local/30040",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2004-842ecd",
@@ -2268,7 +2385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/117904"
+   "fitxa": "https://cido.diba.cat/normativa_local/117904",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2004-fcc406",
@@ -2287,7 +2405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/117904"
+   "fitxa": "https://cido.diba.cat/normativa_local/117904",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2003-5ed5e8",
@@ -2306,7 +2425,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/61937"
+   "fitxa": "https://cido.diba.cat/normativa_local/61937",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2002-a9311d",
@@ -2325,7 +2445,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/32295"
+   "fitxa": "https://cido.diba.cat/normativa_local/32295",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2002-4ab300",
@@ -2344,7 +2465,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/61937"
+   "fitxa": "https://cido.diba.cat/normativa_local/61937",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2002-e0f5ea",
@@ -2363,7 +2485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/61937"
+   "fitxa": "https://cido.diba.cat/normativa_local/61937",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2002-bc8c00",
@@ -2382,7 +2505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/32295"
+   "fitxa": "https://cido.diba.cat/normativa_local/32295",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2002-326e28",
@@ -2401,7 +2525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/32295"
+   "fitxa": "https://cido.diba.cat/normativa_local/32295",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2002-da624d",
@@ -2420,7 +2545,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/30040"
+   "fitxa": "https://cido.diba.cat/normativa_local/30040",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2001-ca1dc2",
@@ -2439,7 +2565,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/30040"
+   "fitxa": "https://cido.diba.cat/normativa_local/30040",
+   "revisat_obsolet": null
   }
  ]
 }
