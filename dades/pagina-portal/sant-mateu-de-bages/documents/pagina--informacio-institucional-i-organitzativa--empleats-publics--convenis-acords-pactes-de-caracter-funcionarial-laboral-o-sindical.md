@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convenis-acor
 municipi: "08229"
 titol: "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical"
 url: "https://seu-e.cat/ca/web/santmateudebages/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
-data: "2026-12-04"
+data: "2026-12-22"
 font_ens: "https://treball.gencat.cat"
 pagines: 1
-paraules: 44
+paraules: 78
 extraccio: "html"
 motor: "6"
 ---
@@ -18,3 +18,7 @@ motor: "6"
 | Resum | Data publicació | Enllaç |
 | --- | --- | --- |
 | ACORD COMÚ DE CONDICIONS PER ALS EMPLEATS PÚBLICS DELS ENS LOCALS DE CATALUNYA DE MENYS DE 20.000 HABITANTS | 03-11-2020 | [http://santmateudebages.webmunicipal.diba.cat/media/repository/documents_oficials/Acord_Comu_de_condicions_SIG.pdf](http://santmateudebages.webmunicipal.diba.cat/media/repository/documents_oficials/Acord_Comu_de_condicions_SIG.pdf) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ajuntament de Sant Mateu de Bages, personal funcionari | 2021-03-01T00:00:00 | [enllaç](https://cido.diba.cat/convenis_collectius/11362445) | True |

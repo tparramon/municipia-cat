@@ -19,7 +19,7 @@ Pl. 1 d'Octubre, 1 - 08263 Sant Mateu de Bages - Barcelona
 
 Telèfon: 93.836.00.10
 
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5c2f313e723d362932283d313932281c2f3d3228313d28392938393e3d3b392f723f3d28)
+Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#295a444b0748435c475d48444c475d695a48475d44485d4c5c4d4c4b484e4c5a074a485d)
 
 Horari: De dimarts a divendres de 9 a 14 hores. Es recomana trucar prèviament.
 

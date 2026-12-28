@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 152,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--09c574",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43118",
-   "titol": "ENLLAÇOS DELS PLENS PUBLICATS",
-   "url": "https://seu-e.cat/documents/1489129/0/ENLLA%C3%87OS+DELS+PLENS+PUBLICATS.docx/b2082cb7-6a0d-4d00-8750-c03d4e444508",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/1489129/0/ENLLA%C3%87OS+DELS+PLENS+PUBLICATS.docx/b2082cb7-6a0d-4d00-8750-c03d4e444508",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 42,
-   "pagines": null,
-   "extraccio": "docx",
-   "sha256": "8c93efcba93277edd42b33a9ce7699caaf582bcb8baa84b61d6360b34b832944",
-   "format": "docx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--09c574.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5aa373",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -2226,24 +2208,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5aa373.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--245577",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
-   "ine": "43118",
-   "titol": "ACORD PAESC",
-   "url": "https://seu-e.cat/documents/1489129/0/ACORD+PAESC/d93f31ec-5979-4a6d-a331-535a4a8a44e8",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/1489129/0/ACORD+PAESC/d93f31ec-5979-4a6d-a331-535a4a8a44e8",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
-   "paraules": 766,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "01b3166ae759d4d7f68f4c594e9a9a5805f540dc5af82379995c23601b7c7661",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--245577.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--3871a2",
@@ -2264,6 +2228,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--3871a2.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--09c574",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43118",
+   "titol": "ENLLAÇOS DELS PLENS PUBLICATS",
+   "url": "https://seu-e.cat/documents/1489129/0/ENLLA%C3%87OS+DELS+PLENS+PUBLICATS.docx/b2082cb7-6a0d-4d00-8750-c03d4e444508",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1489129/0/ENLLA%C3%87OS+DELS+PLENS+PUBLICATS.docx/b2082cb7-6a0d-4d00-8750-c03d4e444508",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 42,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "8c93efcba93277edd42b33a9ce7699caaf582bcb8baa84b61d6360b34b832944",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--09c574.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--5828d2",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
@@ -2280,6 +2262,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--5828d2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--245577",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "43118",
+   "titol": "ACORD PAESC",
+   "url": "https://seu-e.cat/documents/1489129/0/ACORD+PAESC/d93f31ec-5979-4a6d-a331-535a4a8a44e8",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1489129/0/ACORD+PAESC/d93f31ec-5979-4a6d-a331-535a4a8a44e8",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
+   "paraules": 766,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "01b3166ae759d4d7f68f4c594e9a9a5805f540dc5af82379995c23601b7c7661",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--245577.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--63d67b",
@@ -2316,6 +2316,24 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--d37f51)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--d37f51",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
+   "ine": "43118",
+   "titol": "2017_03_proveïdors",
+   "url": "https://seu-e.cat/documents/1489129/8662663/2017_03_prove%C3%AFdors/ebf3d8b2-483c-4419-99ba-0cc315e99353",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1489129/8662663/2017_03_prove%C3%AFdors/ebf3d8b2-483c-4419-99ba-0cc315e99353",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
+   "paraules": 13654,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "bb603d7d6575d56d037deb93ea55d72c5fc868f372643ea464155b39c8989288",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--d37f51.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--f10ebb",
@@ -2406,24 +2424,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--429de6.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--d37f51",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "ine": "43118",
-   "titol": "2017_03_proveïdors",
-   "url": "https://seu-e.cat/documents/1489129/8662663/2017_03_prove%C3%AFdors/ebf3d8b2-483c-4419-99ba-0cc315e99353",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/1489129/8662663/2017_03_prove%C3%AFdors/ebf3d8b2-483c-4419-99ba-0cc315e99353",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "paraules": 13654,
-   "pagines": 28,
-   "extraccio": "text-natiu",
-   "sha256": "bb603d7d6575d56d037deb93ea55d72c5fc868f372643ea464155b39c8989288",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--d37f51.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--862179",
