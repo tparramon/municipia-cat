@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/santjoandemollet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 39,
-  "amb_text": 28,
+  "amb_text": 39,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 11,
-  "pagines": 78,
+  "errors": 0,
+  "pagines": 214,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21674640"
+   "fitxa": "https://cido.diba.cat/oposicions/21674640",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-355378",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21674640"
+   "fitxa": "https://cido.diba.cat/oposicions/21674640",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-660063",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21674640"
+   "fitxa": "https://cido.diba.cat/oposicions/21674640",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-596725",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21674640"
+   "fitxa": "https://cido.diba.cat/oposicions/21674640",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-bf64fa",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21674640"
+   "fitxa": "https://cido.diba.cat/oposicions/21674640",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-61da78",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21746013"
+   "fitxa": "https://cido.diba.cat/oposicions/21746013",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-44b27c",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21746013"
+   "fitxa": "https://cido.diba.cat/oposicions/21746013",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-1c38c6",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21746013"
+   "fitxa": "https://cido.diba.cat/oposicions/21746013",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-a1c7af",
@@ -197,83 +205,88 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21674640"
+   "fitxa": "https://cido.diba.cat/oposicions/21674640",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-11c84b",
    "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPG 112)",
    "data": "2026-06-12",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/112/202611205185.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/112/202611205185.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/112/202611205185.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/112/202611205185.pdf",
+   "fitxer": "documents/CP-2026-11c84b.md",
+   "pagines": 16,
+   "paraules": 5395,
+   "sha256": "4c8a74f36a323eab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 16,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/21746013",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-3a9226",
    "titol": "Borsa de treball de places de Peó de manteniment — Bases específiques. Convocatòria. Temari (BOPG 103)",
    "data": "2026-06-01",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/103/202610304601.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/103/202610304601.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/103/202610304601.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/103/202610304601.pdf",
+   "fitxer": "documents/CP-2026-3a9226.md",
+   "pagines": 21,
+   "paraules": 8732,
+   "sha256": "1c2b420eb0559a6d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 21,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/21674640",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2024-3824f0",
    "titol": "1 plaça d'Administratiu",
    "data": "2024-09-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/187/202418708193.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/187/202418708193.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/187/202418708193.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/187/202418708193.pdf",
+   "fitxer": "documents/CP-2024-3824f0.md",
+   "pagines": 1,
+   "paraules": 306,
+   "sha256": "2dac7e1bb412cefe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/17109825",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2024-00cfb9",
    "titol": "1 plaça d'Administratiu — Resolució de la convocatòria — Nomenament (BOPG 137)",
    "data": "2024-07-16",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/137/202413706125.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/137/202413706125.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/137/202413706125.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/137/202413706125.pdf",
+   "fitxer": "documents/CP-2024-00cfb9.md",
+   "pagines": 1,
+   "paraules": 341,
+   "sha256": "6735b118216502d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/17109825",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2024-c78b10",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17109825"
+   "fitxa": "https://cido.diba.cat/oposicions/17109825",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2024-98b77b",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17109825"
+   "fitxa": "https://cido.diba.cat/oposicions/17109825",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2024-a30ae9",
@@ -330,26 +345,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17109825"
+   "fitxa": "https://cido.diba.cat/oposicions/17109825",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2024-3b6c7c",
    "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (BOPG 65)",
    "data": "2024-04-03",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/65/20246502523.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/65/20246502523.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/65/20246502523.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/65/20246502523.pdf",
+   "fitxer": "documents/CP-2024-3b6c7c.md",
+   "pagines": 19,
+   "paraules": 6932,
+   "sha256": "cc50b97ecad39ebc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 19,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/17109825",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2024-06902c",
@@ -368,26 +385,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17109825"
+   "fitxa": "https://cido.diba.cat/oposicions/17109825",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2024-b84959",
    "titol": "1 plaça d'Administratiu — Oferta pública (BOPG 58)",
    "data": "2024-03-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/58/20245802145.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/58/20245802145.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/58/20245802145.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/58/20245802145.pdf",
+   "fitxer": "documents/CP-2024-b84959.md",
+   "pagines": 1,
+   "paraules": 375,
+   "sha256": "9741d16b7f63371e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/17109825",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-b4afb7",
@@ -406,7 +425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13444541"
+   "fitxa": "https://cido.diba.cat/oposicions/13444541",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-95c8b0",
@@ -425,7 +445,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13444541"
+   "fitxa": "https://cido.diba.cat/oposicions/13444541",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-539c11",
@@ -444,7 +465,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13444541"
+   "fitxa": "https://cido.diba.cat/oposicions/13444541",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-4cb262",
@@ -463,26 +485,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13444541"
+   "fitxa": "https://cido.diba.cat/oposicions/13444541",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-d4dcbe",
    "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPG 247)",
    "data": "2022-12-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011855.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011855.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011855.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011855.pdf",
+   "fitxer": "documents/CP-2022-d4dcbe.md",
+   "pagines": 18,
+   "paraules": 7181,
+   "sha256": "f9938c42e3c40532",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 18,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13444541",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-ab39e9",
@@ -501,7 +525,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13614589"
+   "fitxa": "https://cido.diba.cat/oposicions/13614589",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-dd00e1",
@@ -520,7 +545,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13614589"
+   "fitxa": "https://cido.diba.cat/oposicions/13614589",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-e33074",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13614589"
+   "fitxa": "https://cido.diba.cat/oposicions/13614589",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-e6b708",
@@ -558,7 +585,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13614589"
+   "fitxa": "https://cido.diba.cat/oposicions/13614589",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-759b95",
@@ -577,7 +605,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13614589"
+   "fitxa": "https://cido.diba.cat/oposicions/13614589",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-70c462",
@@ -596,7 +625,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13614589"
+   "fitxa": "https://cido.diba.cat/oposicions/13614589",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-af815f",
@@ -615,26 +645,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13614589"
+   "fitxa": "https://cido.diba.cat/oposicions/13614589",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-072348",
    "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (BOPG 151)",
    "data": "2022-08-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/151/202215107235.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/151/202215107235.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/151/202215107235.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/151/202215107235.pdf",
+   "fitxer": "documents/CP-2022-072348.md",
+   "pagines": 23,
+   "paraules": 7087,
+   "sha256": "b674b61ceda870ed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 23,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13614589",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-ba8ebb",
@@ -653,7 +685,8 @@
    "finestra": null,
    "pagines_text": 23,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13614589"
+   "fitxa": "https://cido.diba.cat/oposicions/13614589",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-118b53",
@@ -672,26 +705,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13614589"
+   "fitxa": "https://cido.diba.cat/oposicions/13614589",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-b433e9",
    "titol": "1 plaça de Tècnic de gestió administrativa",
    "data": "2022-07-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/126/202212605891.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/126/202212605891.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/126/202212605891.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/126/202212605891.pdf",
+   "fitxer": "documents/CP-2022-b433e9.md",
+   "pagines": 2,
+   "paraules": 845,
+   "sha256": "55a7dd71917cb24f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13614589",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-47cc4e",
@@ -710,26 +745,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13444541"
+   "fitxa": "https://cido.diba.cat/oposicions/13444541",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-9d08cb",
    "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPG 99)",
    "data": "2022-05-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904461.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904461.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904461.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904461.pdf",
+   "fitxer": "documents/CP-2022-9d08cb.md",
+   "pagines": 3,
+   "paraules": 1038,
+   "sha256": "c1160702b29e0001",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13444541",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2020-eb72c9",
@@ -748,26 +785,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10431665"
+   "fitxa": "https://cido.diba.cat/oposicions/10431665",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2020-0b5622",
    "titol": "1 plaça de Tècnic de gestió — Bases generals i específiques. Temari (BOPG 137)",
    "data": "2020-07-17",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/137/202013705022.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/137/202013705022.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/137/202013705022.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/137/202013705022.pdf",
+   "fitxer": "documents/CP-2020-0b5622.md",
+   "pagines": 31,
+   "paraules": 10831,
+   "sha256": "02b798ea66006493",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 31,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/10431665",
+   "revisat_obsolet": null
   }
  ]
 }

@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 533,
   "pagines": 135,
   "pagines_text": 39,
   "documents": 398,
-  "documents_text": 165,
+  "documents_text": 183,
   "sense_text": 96,
-  "errors": 228,
-  "paraules": 939395,
+  "errors": 210,
+  "paraules": 1002818,
   "actualitzat": "2026-12-24",
   "seccions_amb_data": 35,
   "seccions_antigues": 3,
   "actualitzat_propi": "2019-12-12",
   "seccions_propies_amb_data": 9,
   "actualitzat_extern": "2026-12-24",
-  "pagines_pdf": 2187
+  "pagines_pdf": 2348
  },
  "documents": [
   {
@@ -4011,12 +4011,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 37)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701223.pdf",
    "data": "2026-02-24",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701223.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/21139684",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701223.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701223.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2954,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "6dbbcad5a3b7e4c9269e5f32f17299eb5af0441653f69495644d4b5cf00f3a58",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8b61e1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8b4a46",
@@ -4026,12 +4030,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 31)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/31/20253101054.pdf",
    "data": "2025-02-14",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/31/20253101054.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18927177",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/31/20253101054.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/31/20253101054.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2931,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "b4243bf74c86f8991ec7f8ad3ec0eb5b9af061679503a9220a5bdbe52117f8d2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8b4a46.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b466aa",
@@ -4041,12 +4049,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 24)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/24/2024240687.pdf",
    "data": "2024-02-02",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/24/2024240687.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/17619960",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/24/2024240687.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/24/2024240687.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2501,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "8e0b21167925c172cd620e72d3e0d35a927b33ee3ce9e2f8c92f47f32b9c0be4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b466aa.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--efe0a4",
@@ -4056,12 +4068,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 16)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160293.pdf",
    "data": "2023-01-24",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160293.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/14806010",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160293.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160293.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2514,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "56bbc3260acc1e04556028f584f24054bba7c1b8db0c84aab90178bb27cad960",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--efe0a4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1df72a",
@@ -4071,12 +4087,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 24)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/24/2022240592.pdf",
    "data": "2022-02-04",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/24/2022240592.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/12868822",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/24/2022240592.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/24/2022240592.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2377,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "bfd1c80acf35239cd48eb5ff7ea754066f29877d5c6b4ceed86d8c579d23dafb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1df72a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0343ac",
@@ -4086,12 +4106,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal de Baix Empordà (BOPG 28)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/28/2021280851.pdf",
    "data": "2021-02-11",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/28/2021280851.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/11283016",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/28/2021280851.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/28/2021280851.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2327,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "cd969079b8dd9302fc29bee117381d56f4e84730b21d73627a579d8403019d00",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0343ac.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--216bba",
@@ -4101,12 +4125,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 20)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/20/2020200469.pdf",
    "data": "2020-01-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/20/2020200469.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9710251",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/20/2020200469.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/20/2020200469.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2175,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f0adc77867f9e8412edcdd1f7138f59c030029d413cbcb182ebe03adbd180be4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--216bba.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--422cbd",
@@ -4116,12 +4144,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 104)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/104/202010403069.pdf",
    "data": "2020-05-29",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/104/202010403069.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9710251",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/104/202010403069.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/104/202010403069.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2367,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f2611e46d69d453bbbdd796b4f6e767b3e0e30322c2aeb82929d8d3c46cb7ec6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--422cbd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--734437",
@@ -4131,16 +4163,20 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendri fiscal (BOPG 119)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/119/202011903858.pdf",
    "data": "2020-06-22",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/119/202011903858.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "seccions": [
     "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
     "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9710251",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/119/202011903858.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/119/202011903858.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 194,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fafbadb39911bb5c8c42b695b0dd9dfb719b81de061698c4c95ca4e2713c25b7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--734437.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8d0987",
@@ -4150,12 +4186,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 17)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/17/2019170333.pdf",
    "data": "2019-01-24",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/17/2019170333.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/8458192",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/17/2019170333.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/17/2019170333.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2041,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "ba300f2e7e39315c3b9b38bc1fb825bec1e457b27c55c4052bf8873b4bdc4286",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8d0987.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c5d993",
@@ -4165,12 +4205,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 23)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/23/2018230627.pdf",
    "data": "2018-02-01",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/23/2018230627.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7551914",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/23/2018230627.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/23/2018230627.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1903,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c197bba9bec22d15c5fac1a4f666255ac16c9d6c10160ec9e4cad970544f59bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c5d993.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b1db1a",
@@ -4180,12 +4224,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — 5 padrons fiscals / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 23)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/23/2017230644.pdf",
    "data": "2017-02-02",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/23/2017230644.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6820772",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/23/2017230644.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/23/2017230644.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1883,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6a5c138750ea03812429d9e511ca3e7d5f5b3f04e9c0acfe9c9075f2f9c136ad",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b1db1a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0154f4",
@@ -4195,12 +4243,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — 6 padrons fiscals / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 23)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/23/2016230748.pdf",
    "data": "2016-02-04",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/23/2016230748.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6324174",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/23/2016230748.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/23/2016230748.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1844,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "1d146859fa55c635a68c2717b5ffd1a93d489d29a574e0db5e925d5136098cfd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0154f4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9a4bff",
@@ -4304,12 +4356,16 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 1, impost sobre béns immobles i OF núm. 6, taxa per expedició de documents administratius i utilització d'espais d'equipaments i edificis municipals (BOPG 217)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709826.pdf",
    "data": "2026-11-11",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709826.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/22475797",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709826.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/217/202621709826.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 3375,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "356526495268abf900da6a0efc554018112508a17142c988ccb34fa1ac454517",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f978dd.md",
    "classificacio": {
     "codis": [
      "IBI",
@@ -4319,7 +4375,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "IBI": [
       "1"
@@ -4349,18 +4405,38 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPG 211)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109989.pdf",
    "data": "2025-11-05",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109989.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20575594",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109989.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109989.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 3038,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "e35cc83d067c9860e2a7e613caf175ef00a4b56f5a271d1de753cc236ad33831",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b9010.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7",
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "15"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -4379,18 +4455,91 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes / Inclou text refós de totes les ordenances (BOPG 245)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011908.pdf",
    "data": "2025-12-24",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011908.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20575594",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011908.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011908.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 26386,
+   "pagines": 74,
+   "extraccio": "text-natiu",
+   "sha256": "4e64531921ea8b80ff46ccdac7d0180f822726d230bdffdae784ef99a6b124e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3bed19.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PUBLICITAT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "13"
+     ],
+     "TX-RESIDUS": [
+      "7",
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-TAULES": [
+      "8"
+     ],
+     "TX-OVP-MATERIALS": [
+      "8"
+     ],
+     "TX-PUBLICITAT": [
+      "8"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "11"
+     ],
+     "TX-EQUIPAMENTS": [
+      "6"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -4409,12 +4558,16 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — OF núm. 6, taxa per expedició de documents administratius i utilització d'espais d'equipaments i edificis municipals (BOPG 10)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/10/202610099.pdf",
    "data": "2026-01-16",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/10/202610099.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20575594",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/10/202610099.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/10/202610099.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 192,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8100bd3809b439afb52fd4110f270c4fb1365a84e324171329bfb36ec8747a50",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad12bc.md",
    "classificacio": {
     "codis": [
      "TX-DOCUMENTS",
@@ -4449,12 +4602,16 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 4, impost sobre construccions, instal·lacions i obres, i OF núm. 7, taxa per la recollida d'escombraries (BOPG 199)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908883.pdf",
    "data": "2024-10-15",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908883.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18232164",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908883.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908883.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 2421,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "03df2d302c02e6811c163b2465d07adf1159072ea69eae6ce3e18d930b4d0221",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6be5c9.md",
    "classificacio": {
     "codis": [
      "ICIO",
@@ -9663,5 +9820,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c55cd4.md"
   }
  ],
- "pendents": 228
+ "pendents": 203,
+ "en_curs": true
 }

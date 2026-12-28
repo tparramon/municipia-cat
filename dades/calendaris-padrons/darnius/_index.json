@@ -14,15 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/darnius/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 108,
-  "amb_text": 48,
+  "amb_text": 88,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 60,
-  "pagines": 234,
+  "errors": 20,
+  "pagines": 430,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,26 +45,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21095164"
+   "fitxa": "https://cido.diba.cat/normativa_local/21095164",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-c29cb6",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa d'habitatge, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 208)",
    "data": "2026-10-28",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/208/202620809197.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/208/202620809197.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/208/202620809197.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/208/202620809197.pdf",
+   "fitxer": "documents/CF-2026-c29cb6.md",
+   "pagines": 2,
+   "paraules": 632,
+   "sha256": "9657064c18864cd0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21095164",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-a8aab2",
@@ -83,26 +85,28 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21095164"
+   "fitxa": "https://cido.diba.cat/normativa_local/21095164",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-42978d",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa d'habitatge, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 146)",
    "data": "2026-07-31",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/146/202614606766.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/146/202614606766.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/146/202614606766.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/146/202614606766.pdf",
+   "fitxer": "documents/CF-2026-42978d.md",
+   "pagines": 2,
+   "paraules": 634,
+   "sha256": "1e850de942161ce1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21095164",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-9cee2f",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21095164"
+   "fitxa": "https://cido.diba.cat/normativa_local/21095164",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-309ffa",
@@ -140,26 +145,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21095164"
+   "fitxa": "https://cido.diba.cat/normativa_local/21095164",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-83ec53",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa d'habitatge, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 81)",
    "data": "2026-04-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/81/20268103424.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/81/20268103424.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/81/20268103424.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/81/20268103424.pdf",
+   "fitxer": "documents/CF-2026-83ec53.md",
+   "pagines": 2,
+   "paraules": 618,
+   "sha256": "13e940fe9fdcea42",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21095164",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-2c60c4",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21095164"
+   "fitxa": "https://cido.diba.cat/normativa_local/21095164",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-b95660",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21095164"
+   "fitxa": "https://cido.diba.cat/normativa_local/21095164",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-f526b4",
@@ -216,26 +225,28 @@
    "finestra": null,
    "pagines_text": 22,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21095164"
+   "fitxa": "https://cido.diba.cat/normativa_local/21095164",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-f29679",
    "titol": "Calendari i padrons fiscals per a l'any 2025",
    "data": "2026-01-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200560.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200560.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200560.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200560.pdf",
+   "fitxer": "documents/CF-2026-f29679.md",
+   "pagines": 2,
+   "paraules": 688,
+   "sha256": "d5cd9a6adb8a8862",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18926311",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-7f92f7",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18926311"
+   "fitxa": "https://cido.diba.cat/normativa_local/18926311",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-297fa8",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18926311"
+   "fitxa": "https://cido.diba.cat/normativa_local/18926311",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-5c0406",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18926311"
+   "fitxa": "https://cido.diba.cat/normativa_local/18926311",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-46fb87",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18926311"
+   "fitxa": "https://cido.diba.cat/normativa_local/18926311",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-2e675e",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18926311"
+   "fitxa": "https://cido.diba.cat/normativa_local/18926311",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-1b1b91",
@@ -349,7 +365,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18926311"
+   "fitxa": "https://cido.diba.cat/normativa_local/18926311",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-6e479f",
@@ -368,7 +385,8 @@
    "finestra": null,
    "pagines_text": 29,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18926311"
+   "fitxa": "https://cido.diba.cat/normativa_local/18926311",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-48fc39",
@@ -387,7 +405,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16804824"
+   "fitxa": "https://cido.diba.cat/normativa_local/16804824",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-f81d8f",
@@ -406,7 +425,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16804824"
+   "fitxa": "https://cido.diba.cat/normativa_local/16804824",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-1d8958",
@@ -425,7 +445,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16804824"
+   "fitxa": "https://cido.diba.cat/normativa_local/16804824",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-eaaade",
@@ -444,7 +465,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16804824"
+   "fitxa": "https://cido.diba.cat/normativa_local/16804824",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-d31f78",
@@ -463,7 +485,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16804824"
+   "fitxa": "https://cido.diba.cat/normativa_local/16804824",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-4cfa3a",
@@ -482,7 +505,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16804824"
+   "fitxa": "https://cido.diba.cat/normativa_local/16804824",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-39e960",
@@ -501,7 +525,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16804824"
+   "fitxa": "https://cido.diba.cat/normativa_local/16804824",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-a0d047",
@@ -520,7 +545,8 @@
    "finestra": null,
    "pagines_text": 21,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16804824"
+   "fitxa": "https://cido.diba.cat/normativa_local/16804824",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-162e0e",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14951355"
+   "fitxa": "https://cido.diba.cat/normativa_local/14951355",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-c7a5b3",
@@ -558,7 +585,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14951355"
+   "fitxa": "https://cido.diba.cat/normativa_local/14951355",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-701e0c",
@@ -577,7 +605,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14951355"
+   "fitxa": "https://cido.diba.cat/normativa_local/14951355",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-2dd5e1",
@@ -596,7 +625,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14951355"
+   "fitxa": "https://cido.diba.cat/normativa_local/14951355",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-7bb525",
@@ -615,7 +645,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14951355"
+   "fitxa": "https://cido.diba.cat/normativa_local/14951355",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-2e51fe",
@@ -634,7 +665,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14951355"
+   "fitxa": "https://cido.diba.cat/normativa_local/14951355",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-6969cb",
@@ -653,7 +685,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14951355"
+   "fitxa": "https://cido.diba.cat/normativa_local/14951355",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-3d0229",
@@ -672,140 +705,148 @@
    "finestra": null,
    "pagines_text": 22,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14951355"
+   "fitxa": "https://cido.diba.cat/normativa_local/14951355",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-d526f2",
    "titol": "Calendari i padrons fiscals per a l'any 2022",
    "data": "2023-01-31",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210663.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210663.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210663.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/21/2023210663.pdf",
+   "fitxer": "documents/CF-2023-d526f2.md",
+   "pagines": 2,
+   "paraules": 699,
+   "sha256": "e9e47616d878c833",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12856723",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-696e29",
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de subministrament d'aigua, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 208)",
    "data": "2022-10-31",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/208/202220809486.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/208/202220809486.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/208/202220809486.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/208/202220809486.pdf",
+   "fitxer": "documents/CF-2022-696e29.md",
+   "pagines": 2,
+   "paraules": 702,
+   "sha256": "752a8ede2a461de8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12856723",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-e6f9a3",
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — 4 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 162)",
    "data": "2022-08-25",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/162/202216207668.pdf",
+   "fitxer": "documents/CF-2022-e6f9a3.md",
+   "pagines": 5,
+   "paraules": 2463,
+   "sha256": "bd4df3b02ae02268",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12856723",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-acbbb9",
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de subministrament d'aigua, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 146)",
    "data": "2022-08-02",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/146/202214606940.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/146/202214606940.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/146/202214606940.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/146/202214606940.pdf",
+   "fitxer": "documents/CF-2022-acbbb9.md",
+   "pagines": 2,
+   "paraules": 701,
+   "sha256": "ded046ad0fe7e29d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12856723",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-0c78d5",
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 101)",
    "data": "2022-05-26",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104561.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104561.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104561.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/101/202210104561.pdf",
+   "fitxer": "documents/CF-2022-0c78d5.md",
+   "pagines": 4,
+   "paraules": 1796,
+   "sha256": "143c428e57dbd716",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12856723",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-5d372a",
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de l'aigua, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 82)",
    "data": "2022-04-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/82/20228203494.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/82/20228203494.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/82/20228203494.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/82/20228203494.pdf",
+   "fitxer": "documents/CF-2022-5d372a.md",
+   "pagines": 2,
+   "paraules": 702,
+   "sha256": "6d0969c0877e1956",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12856723",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-7cca02",
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 48)",
    "data": "2022-03-10",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/48/20224801808.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/48/20224801808.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/48/20224801808.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/48/20224801808.pdf",
+   "fitxer": "documents/CF-2022-7cca02.md",
+   "pagines": 4,
+   "paraules": 1634,
+   "sha256": "e395448dfd1148c2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12856723",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-0fc29a",
@@ -824,520 +865,548 @@
    "finestra": null,
    "pagines_text": 23,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12856723"
+   "fitxa": "https://cido.diba.cat/normativa_local/12856723",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-4140c4",
    "titol": "Calendari i padrons fiscals per a l'any 2021",
    "data": "2022-02-03",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230681.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230681.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230681.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/23/2022230681.pdf",
+   "fitxer": "documents/CF-2022-4140c4.md",
+   "pagines": 2,
+   "paraules": 690,
+   "sha256": "9a4410399ce1438a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11264520",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-927729",
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de l'aigua, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 211)",
    "data": "2021-11-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/211/202121109138.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/211/202121109138.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/211/202121109138.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/211/202121109138.pdf",
+   "fitxer": "documents/CF-2021-927729.md",
+   "pagines": 2,
+   "paraules": 701,
+   "sha256": "0235f32cd50d407d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11264520",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-92f205",
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — 4 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 164)",
    "data": "2021-08-26",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/164/202116407431.pdf",
+   "fitxer": "documents/CF-2021-92f205.md",
+   "pagines": 5,
+   "paraules": 2384,
+   "sha256": "13e5fb7c3790ad4e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11264520",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-5303e6",
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró d'aigua, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 147)",
    "data": "2021-08-03",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/147/202114706789.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/147/202114706789.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/147/202114706789.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/147/202114706789.pdf",
+   "fitxer": "documents/CF-2021-5303e6.md",
+   "pagines": 2,
+   "paraules": 683,
+   "sha256": "75e7f0b9e98b4f6e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11264520",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-79874e",
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 102)",
    "data": "2021-05-28",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf",
+   "fitxer": "documents/CF-2021-79874e.md",
+   "pagines": 4,
+   "paraules": 1764,
+   "sha256": "0b783295c2f8a205",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11264520",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-f15b37",
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de l'aigua, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 81)",
    "data": "2021-04-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/81/20218103470.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/81/20218103470.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/81/20218103470.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/81/20218103470.pdf",
+   "fitxer": "documents/CF-2021-f15b37.md",
+   "pagines": 2,
+   "paraules": 701,
+   "sha256": "56d773fed2110d6c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11264520",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-98e258",
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 39)",
    "data": "2021-02-26",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/39/20213901530.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/39/20213901530.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/39/20213901530.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/39/20213901530.pdf",
+   "fitxer": "documents/CF-2021-98e258.md",
+   "pagines": 3,
+   "paraules": 849,
+   "sha256": "f6c0474056716d41",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11264520",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-ea0c90",
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 25)",
    "data": "2021-02-08",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf",
+   "fitxer": "documents/CF-2021-ea0c90.md",
+   "pagines": 23,
+   "paraules": 6632,
+   "sha256": "195205e8f3e0d106",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 23,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/11264520",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-9260a1",
    "titol": "Calendari i padrons fiscals per a l'any 2020",
    "data": "2021-02-02",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/21/2021210612.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/21/2021210612.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/21/2021210612.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/21/2021210612.pdf",
+   "fitxer": "documents/CF-2021-9260a1.md",
+   "pagines": 2,
+   "paraules": 660,
+   "sha256": "be034fbe2bce8e08",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9721688",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-197ee3",
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró de la taxa d'aigua, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 209)",
    "data": "2020-10-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/209/202020907767.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/209/202020907767.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/209/202020907767.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/209/202020907767.pdf",
+   "fitxer": "documents/CF-2020-197ee3.md",
+   "pagines": 2,
+   "paraules": 675,
+   "sha256": "8afbf1c9c2c14e3e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9721688",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-7e9513",
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — 4 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 168)",
    "data": "2020-08-31",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf",
+   "fitxer": "documents/CF-2020-7e9513.md",
+   "pagines": 6,
+   "paraules": 2714,
+   "sha256": "f82ee1f9f1d3dd59",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9721688",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-7ddb43",
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró pel subministrament d'aigua, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 146)",
    "data": "2020-07-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/146/202014605323.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/146/202014605323.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/146/202014605323.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/146/202014605323.pdf",
+   "fitxer": "documents/CF-2020-7ddb43.md",
+   "pagines": 2,
+   "paraules": 679,
+   "sha256": "a805dad9ec3d1ce5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9721688",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-754bfd",
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 116)",
    "data": "2020-06-17",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf",
+   "fitxer": "documents/CF-2020-754bfd.md",
+   "pagines": 7,
+   "paraules": 3145,
+   "sha256": "81bb63e8491a38fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9721688",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-154584",
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 101)",
    "data": "2020-05-26",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/101/202010103100.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/101/202010103100.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/101/202010103100.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/101/202010103100.pdf",
+   "fitxer": "documents/CF-2020-154584.md",
+   "pagines": 5,
+   "paraules": 1127,
+   "sha256": "8a3dd4e98f4571c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9721688",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-f13cc3",
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró de l'AIGTRIM, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 85)",
    "data": "2020-05-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/85/20208502621.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/85/20208502621.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/85/20208502621.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/85/20208502621.pdf",
+   "fitxer": "documents/CF-2020-f13cc3.md",
+   "pagines": 2,
+   "paraules": 671,
+   "sha256": "de0d8a647d6a5ec9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9721688",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-c72c5b",
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 78)",
    "data": "2020-04-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/78/20207802505.pdf",
+   "fitxer": "documents/CF-2020-c72c5b.md",
+   "pagines": 18,
+   "paraules": 5886,
+   "sha256": "ceecd21702401097",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 18,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9721688",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-52ca09",
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 41)",
    "data": "2020-02-28",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/41/20204101492.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/41/20204101492.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/41/20204101492.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/41/20204101492.pdf",
+   "fitxer": "documents/CF-2020-52ca09.md",
+   "pagines": 2,
+   "paraules": 786,
+   "sha256": "9aeab8765c809461",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9721688",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-1211d5",
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 21)",
    "data": "2020-01-31",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf",
+   "fitxer": "documents/CF-2020-1211d5.md",
+   "pagines": 22,
+   "paraules": 6311,
+   "sha256": "2f36b4f83a3b8630",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 22,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9721688",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-92a762",
    "titol": "Calendari i padrons fiscals per a l'any 2019",
    "data": "2020-01-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/19/2020190532.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/19/2020190532.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/19/2020190532.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/19/2020190532.pdf",
+   "fitxer": "documents/CF-2020-92a762.md",
+   "pagines": 2,
+   "paraules": 692,
+   "sha256": "55fb16757e27a4f3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8459051",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-857703",
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de l'AIGTRIM, 3r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 209)",
    "data": "2019-10-31",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/209/201920908484.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/209/201920908484.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/209/201920908484.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/209/201920908484.pdf",
+   "fitxer": "documents/CF-2019-857703.md",
+   "pagines": 2,
+   "paraules": 669,
+   "sha256": "32e6bc084422f6dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8459051",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-1bae8c",
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — 4 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 167)",
    "data": "2019-08-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf",
+   "fitxer": "documents/CF-2019-1bae8c.md",
+   "pagines": 4,
+   "paraules": 2604,
+   "sha256": "d39ed8bf75d99a59",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8459051",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-9b6d9a",
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de l'AIGTRIM, 2n trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 145)",
    "data": "2019-07-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/145/201914506017.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/145/201914506017.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/145/201914506017.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/145/201914506017.pdf",
+   "fitxer": "documents/CF-2019-9b6d9a.md",
+   "pagines": 2,
+   "paraules": 682,
+   "sha256": "0d6f0b1fc3c9cd08",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8459051",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-357221",
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 105)",
    "data": "2019-05-31",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf",
+   "fitxer": "documents/CF-2019-357221.md",
+   "pagines": 4,
+   "paraules": 1843,
+   "sha256": "d780a627b5ef72de",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8459051",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-d1b2b9",
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de l'AIGTRIM, 1r trimestre / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 82)",
    "data": "2019-04-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/82/20198203218.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/82/20198203218.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/82/20198203218.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/82/20198203218.pdf",
+   "fitxer": "documents/CF-2019-d1b2b9.md",
+   "pagines": 2,
+   "paraules": 659,
+   "sha256": "8a256d9dc4292695",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8459051",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-5963e4",
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 43)",
    "data": "2019-03-01",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/43/20194301497.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/43/20194301497.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/43/20194301497.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/43/20194301497.pdf",
+   "fitxer": "documents/CF-2019-5963e4.md",
+   "pagines": 3,
+   "paraules": 780,
+   "sha256": "717c1e2cc652af92",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8459051",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-168f8f",
    "titol": "Calendari i padrons fiscals per a l'any 2018",
    "data": "2019-01-31",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/22/2019220660.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/22/2019220660.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/22/2019220660.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/22/2019220660.pdf",
+   "fitxer": "documents/CF-2019-168f8f.md",
+   "pagines": 2,
+   "paraules": 659,
+   "sha256": "7e43b299b21af62a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/7544896",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-6c2c31",
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 18)",
    "data": "2019-01-25",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/18/2019180471.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/18/2019180471.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/18/2019180471.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/18/2019180471.pdf",
+   "fitxer": "documents/CF-2019-6c2c31.md",
+   "pagines": 12,
+   "paraules": 6361,
+   "sha256": "11fe681040db463f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8459051",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-cebd5a",
@@ -1356,7 +1425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-1e63f2",
@@ -1375,7 +1445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-3e0b69",
@@ -1394,7 +1465,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-07a0f1",
@@ -1413,7 +1485,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-e39ad6",
@@ -1432,7 +1505,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-22e4db",
@@ -1451,7 +1525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-55196b",
@@ -1470,45 +1545,48 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-577b58",
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Modificació — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 31)",
    "data": "2018-02-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf",
+   "fitxer": "documents/CF-2018-577b58.md",
+   "pagines": 12,
+   "paraules": 5819,
+   "sha256": "b1bbd68c700d775a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/7544896",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-371670",
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 18)",
    "data": "2018-01-25",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf",
+   "fitxer": "documents/CF-2018-371670.md",
+   "pagines": 11,
+   "paraules": 6305,
+   "sha256": "be0e5a4fa8435e24",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/7544896",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-53fe8d",
@@ -1527,7 +1605,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-23a9db",
@@ -1546,7 +1625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-e733aa",
@@ -1565,7 +1645,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-70f8cb",
@@ -1584,7 +1665,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-26951f",
@@ -1603,7 +1685,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-627cbc",
@@ -1622,7 +1705,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-dfddbc",
@@ -1641,7 +1725,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-e2f291",
@@ -1660,7 +1745,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-323254",
@@ -1679,7 +1765,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-251524",
@@ -1698,7 +1785,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-5d40ce",
@@ -1717,7 +1805,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-9139b0",
@@ -1736,7 +1825,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-c5d8fb",
@@ -1755,7 +1845,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2007-750749",
@@ -1774,7 +1865,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/249229"
+   "fitxa": "https://cido.diba.cat/normativa_local/249229",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2007-ab7566",
@@ -1793,7 +1885,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/249229"
+   "fitxa": "https://cido.diba.cat/normativa_local/249229",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2007-54fea5",
@@ -1812,7 +1905,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/249229"
+   "fitxa": "https://cido.diba.cat/normativa_local/249229",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2007-35ca23",
@@ -1831,7 +1925,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/249229"
+   "fitxa": "https://cido.diba.cat/normativa_local/249229",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-200780",
@@ -1850,7 +1945,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/202467"
+   "fitxa": "https://cido.diba.cat/normativa_local/202467",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-dd655d",
@@ -1869,7 +1965,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/202467"
+   "fitxa": "https://cido.diba.cat/normativa_local/202467",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-086fff",
@@ -1888,7 +1985,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/202467"
+   "fitxa": "https://cido.diba.cat/normativa_local/202467",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-16e6eb",
@@ -1907,7 +2005,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/202467"
+   "fitxa": "https://cido.diba.cat/normativa_local/202467",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-1132f9",
@@ -1926,7 +2025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/158184"
+   "fitxa": "https://cido.diba.cat/normativa_local/158184",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-d050fc",
@@ -1945,7 +2045,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/158184"
+   "fitxa": "https://cido.diba.cat/normativa_local/158184",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-b4079f",
@@ -1964,7 +2065,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/158184"
+   "fitxa": "https://cido.diba.cat/normativa_local/158184",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2004-b711da",
@@ -1983,7 +2085,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/112569"
+   "fitxa": "https://cido.diba.cat/normativa_local/112569",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2004-a8ac4b",
@@ -2002,7 +2105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/112569"
+   "fitxa": "https://cido.diba.cat/normativa_local/112569",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2004-aa6c3c",
@@ -2021,7 +2125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/112569"
+   "fitxa": "https://cido.diba.cat/normativa_local/112569",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2004-cde4bf",
@@ -2040,7 +2145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/112569"
+   "fitxa": "https://cido.diba.cat/normativa_local/112569",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2004-df55f0",
@@ -2059,7 +2165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/112569"
+   "fitxa": "https://cido.diba.cat/normativa_local/112569",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2003-6ba19f",
@@ -2078,7 +2185,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/69387"
+   "fitxa": "https://cido.diba.cat/normativa_local/69387",
+   "revisat_obsolet": null
   }
  ]
 }

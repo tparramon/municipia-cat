@@ -18,17 +18,17 @@
   "pagines": 135,
   "pagines_text": 35,
   "documents": 520,
-  "documents_text": 265,
+  "documents_text": 291,
   "sense_text": 148,
-  "errors": 205,
-  "paraules": 733997,
+  "errors": 179,
+  "paraules": 744334,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 28,
   "seccions_antigues": 1,
   "actualitzat_propi": "2025-10-08",
   "seccions_propies_amb_data": 2,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 1615
+  "pagines_pdf": 1653
  },
  "documents": [
   {
@@ -4956,6 +4956,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--af28cb.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--098a8b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17168",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1716800000/2024/2885b689-3b69-4708-a7ff-27bc6096d122/ACTA%202024%2005%2029.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/1716800000/2024/2885b689-3b69-4708-a7ff-27bc6096d122/ACTA%202024%2005%2029.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1996,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "a20a1e43aec23d9de83f3cc0b6d86207b76f8cf15ecb1127b67466cebbabfedb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--098a8b.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c1ee74",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -4975,25 +4993,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c1ee74.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--198bbc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17168",
-   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 25)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf",
-   "data": "2021-02-08",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/11271000",
-   "paraules": 6632,
-   "pagines": 23,
-   "extraccio": "text-natiu",
-   "sha256": "195205e8f3e0d1062ca341410138fd0b6fa7ebad149d1c03adf53101128d8d46",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--198bbc.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c5b06e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -5011,6 +5010,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c5b06e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--198bbc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17168",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 25)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf",
+   "data": "2021-02-08",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/25/2021250827.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/11271000",
+   "paraules": 6632,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "195205e8f3e0d1062ca341410138fd0b6fa7ebad149d1c03adf53101128d8d46",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--198bbc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3f71d1",
@@ -5302,25 +5320,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3cba06.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--47eb94",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17168",
-   "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 71)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/71/20187103128.pdf",
-   "data": "2018-04-12",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/71/20187103128.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/7465591",
-   "paraules": 1803,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "9f36b85f6e12a118ffe93e5da51e4ef0350d9bc7d825e802bb448d02992728f2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--47eb94.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ea58bb",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -5473,23 +5472,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9d899c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f830c8",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--47eb94",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "17168",
-   "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Padró de l'IAE / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 166)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/166/201616607424.pdf",
-   "data": "2016-08-31",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/166/201616607424.pdf",
+   "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 71)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/71/20187103128.pdf",
+   "data": "2018-04-12",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/71/20187103128.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/6331040",
-   "paraules": 2357,
+   "fitxa": "https://cido.diba.cat/normativa_local/7465591",
+   "paraules": 1803,
    "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "528fdd9afa4c3210a7e14d1bf7d24e984062cfa7808c1be4873cc21d007354f4",
+   "sha256": "9f36b85f6e12a118ffe93e5da51e4ef0350d9bc7d825e802bb448d02992728f2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f830c8.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--47eb94.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cfdde1",
@@ -5509,6 +5508,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cfdde1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f830c8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17168",
+   "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Padró de l'IAE / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 166)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/166/201616607424.pdf",
+   "data": "2016-08-31",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/166/201616607424.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/6331040",
+   "paraules": 2357,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "528fdd9afa4c3210a7e14d1bf7d24e984062cfa7808c1be4873cc21d007354f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f830c8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f8afb7",
@@ -5566,25 +5584,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9dfc18.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--959a58",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17168",
-   "titol": "Calendari i padrons fiscals per a l'any 2014 — Exposició al públic — Padró de l'IBIR / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (Xaloc) (BOPG 79)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/79/20147904441.pdf",
-   "data": "2014-04-25",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/79/20147904441.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/1495029",
-   "paraules": 611,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "72293122fccc078b3124debea81033f4aca351c012248fa9e6d5b46b6f252c33",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--959a58.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4cc1ad",
@@ -5902,6 +5901,25 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/06/20030603/BOPG_20030603_060_063.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/06/20030603/BOPG_20030603_060_063.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--959a58",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17168",
+   "titol": "Calendari i padrons fiscals per a l'any 2014 — Exposició al públic — Padró de l'IBIR / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (Xaloc) (BOPG 79)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/79/20147904441.pdf",
+   "data": "2014-04-25",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/79/20147904441.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/1495029",
+   "paraules": 611,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "72293122fccc078b3124debea81033f4aca351c012248fa9e6d5b46b6f252c33",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--959a58.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1e5e8c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -6100,6 +6118,21 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1f6613",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17168",
+   "titol": "Pla de protecció civil — Aprovació inicial (BOPG 118)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/06/20080618/BOPG_20080618_052_053.pdf",
+   "data": "2008-06-18",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/306657",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/06/20080618/BOPG_20080618_052_053.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/06/20080618/BOPG_20080618_052_053.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19face",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -6135,21 +6168,6 @@
      "num": 67
     }
    }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1f6613",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17168",
-   "titol": "Pla de protecció civil — Aprovació inicial (BOPG 118)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/06/20080618/BOPG_20080618_052_053.pdf",
-   "data": "2008-06-18",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/306657",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/06/20080618/BOPG_20080618_052_053.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/06/20080618/BOPG_20080618_052_053.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a6a1fe",
@@ -6533,6 +6551,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8eb39c.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--36dc50",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17168",
+   "titol": "Pla de mesures antifrau — Aprovació definitiva (TA 0)",
+   "url": "https://santjoandemollet.cat/media/sites/170/PlaAntifrausignat.pdf",
+   "data": "2023-03-28",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/21256568",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://santjoandemollet.cat/media/sites/170/PlaAntifrausignat.pdf (https://santjoandemollet.cat/media/sites/170/PlaAntifrausignat.pdf: <urlopen error [Errno 61] Connection refused>)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--290015",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -6550,21 +6583,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--290015.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--36dc50",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17168",
-   "titol": "Pla de mesures antifrau — Aprovació definitiva (TA 0)",
-   "url": "https://santjoandemollet.cat/media/sites/170/PlaAntifrausignat.pdf",
-   "data": "2023-03-28",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/21256568",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://santjoandemollet.cat/media/sites/170/PlaAntifrausignat.pdf (https://santjoandemollet.cat/media/sites/170/PlaAntifrausignat.pdf: <urlopen error [Errno 61] Connection refused>)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--49c2f0",
@@ -6769,25 +6787,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--39ce73.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6a967f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17168",
-   "titol": "Mapa de capacitat acústica — Aprovació definitiva (BOPG 111)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/111/201811105111.pdf",
-   "data": "2018-06-08",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/111/201811105111.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/7640000",
-   "paraules": 909,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "d161d2e7ae5eef0ae15ba0cccd66c56ee1be973020f44621b5095a099fa2faef",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6a967f.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ef56fc",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -6805,6 +6804,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ef56fc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6a967f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17168",
+   "titol": "Mapa de capacitat acústica — Aprovació definitiva (BOPG 111)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/111/201811105111.pdf",
+   "data": "2018-06-08",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/111/201811105111.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/7640000",
+   "paraules": 909,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "d161d2e7ae5eef0ae15ba0cccd66c56ee1be973020f44621b5095a099fa2faef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6a967f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8b7a34",
@@ -6845,6 +6863,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e98a30.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5491b8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17168",
+   "titol": "Ordenança municipal de gestió de residus de la construcció — Aprovació inicial (BOPG 70)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/04/20120411/BOPG_20120411_105_105.pdf",
+   "data": "2012-04-11",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/404680",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/04/20120411/BOPG_20120411_105_105.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/04/20120411/BOPG_20120411_105_105.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2e0684",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -6864,19 +6897,19 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2e0684.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5491b8",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--87e88e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17168",
-   "titol": "Ordenança municipal de gestió de residus de la construcció — Aprovació inicial (BOPG 70)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/04/20120411/BOPG_20120411_105_105.pdf",
-   "data": "2012-04-11",
+   "titol": "Ordenança municipal de gestió de residus de la construcció — Aprovació definitiva (BOPG 117)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/06/20120618/BOPG_20120618_064_070.pdf",
+   "data": "2012-06-18",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/404680",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/04/20120411/BOPG_20120411_105_105.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/04/20120411/BOPG_20120411_105_105.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/06/20120618/BOPG_20120618_064_070.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/06/20120618/BOPG_20120618_064_070.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c24f4a",
@@ -6896,40 +6929,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c24f4a.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--87e88e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17168",
-   "titol": "Ordenança municipal de gestió de residus de la construcció — Aprovació definitiva (BOPG 117)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/06/20120618/BOPG_20120618_064_070.pdf",
-   "data": "2012-06-18",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/404680",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/06/20120618/BOPG_20120618_064_070.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/06/20120618/BOPG_20120618_064_070.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--426d15",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17168",
-   "titol": "Ordenança municipal de gestió de residus de la construcció — Anunci de referència (DOGC 6167)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=612479&type=01&language=ca_ES",
-   "data": "2012-07-10",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=612479&type=01&language=ca_ES",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/404680",
-   "paraules": 217,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "afa391e27b996755b997955fbe117685174703d41400fc01be35dfa62f2ca693",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--426d15.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c22554",
@@ -6977,23 +6976,23 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120209/BOPG_20120209_110_110.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120209/BOPG_20120209_110_110.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--296813",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--426d15",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17168",
-   "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació inicial (DOGC 6067)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=599402&type=01&language=ca_ES",
-   "data": "2012-02-15",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=599402&type=01&language=ca_ES",
+   "titol": "Ordenança municipal de gestió de residus de la construcció — Anunci de referència (DOGC 6167)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=612479&type=01&language=ca_ES",
+   "data": "2012-07-10",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=612479&type=01&language=ca_ES",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/400387",
-   "paraules": 324,
+   "fitxa": "https://cido.diba.cat/normativa_local/404680",
+   "paraules": 217,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "27247139afe557ef629b5dfaca3b17c731c9c853e403d8c31b1e42674311cab6",
+   "sha256": "afa391e27b996755b997955fbe117685174703d41400fc01be35dfa62f2ca693",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--296813.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--426d15.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b5f7a6",
@@ -7133,6 +7132,25 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d2a485)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--296813",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17168",
+   "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació inicial (DOGC 6067)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=599402&type=01&language=ca_ES",
+   "data": "2012-02-15",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=599402&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/400387",
+   "paraules": 324,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "27247139afe557ef629b5dfaca3b17c731c9c853e403d8c31b1e42674311cab6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--296813.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--cc555f",
@@ -7287,6 +7305,21 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--486304.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--235a43",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "17168",
+   "titol": "Subvencions per les quotes d'escolarització satisfetes per les famílies amb fills que assisteixen a llars d'infants i/o escoles bressol, curs 2021-2022 — Bases (TA 0)",
+   "url": "http://www.santjoandemollet.cat/media/sites/170/SUBVENCIO-1.pdf",
+   "data": "2021-11-30",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/12579349",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir http://www.santjoandemollet.cat/media/sites/170/SUBVENCIO-1.pdf (http://www.santjoandemollet.cat/media/sites/170/SUBVENCIO-1.pdf: <urlopen error [Errno 61] Connection refused>)"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4f3d28",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
@@ -7304,21 +7337,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4f3d28.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--235a43",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "17168",
-   "titol": "Subvencions per les quotes d'escolarització satisfetes per les famílies amb fills que assisteixen a llars d'infants i/o escoles bressol, curs 2021-2022 — Bases (TA 0)",
-   "url": "http://www.santjoandemollet.cat/media/sites/170/SUBVENCIO-1.pdf",
-   "data": "2021-11-30",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/12579349",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.santjoandemollet.cat/media/sites/170/SUBVENCIO-1.pdf (http://www.santjoandemollet.cat/media/sites/170/SUBVENCIO-1.pdf: <urlopen error [Errno 61] Connection refused>)"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--fc87c0",
@@ -7397,6 +7415,21 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--db2ba5.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--42a18b",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "17168",
+   "titol": "Ajuts per a despeses escolars, curs 2020-2021 — Convocatòria (TA 0)",
+   "url": "http://www.santjoandemollet.cat/promocio-variable/ajuts-per-a-despeses-escolars-2020-2021/",
+   "data": "2021-07-21",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/12058608",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a http://www.santjoandemollet.cat/promocio-variable/ajuts-per-a-despeses-escolars-2020-2021/"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--cf17af",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
@@ -7414,40 +7447,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--cf17af.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--42a18b",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "17168",
-   "titol": "Ajuts per a despeses escolars, curs 2020-2021 — Convocatòria (TA 0)",
-   "url": "http://www.santjoandemollet.cat/promocio-variable/ajuts-per-a-despeses-escolars-2020-2021/",
-   "data": "2021-07-21",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/12058608",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.santjoandemollet.cat/promocio-variable/ajuts-per-a-despeses-escolars-2020-2021/"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--23fa99",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "17168",
-   "titol": "Ajuts per a despeses escolars, curs 2020-2021 — Convocatòria — BDNS: 578431 (BOPG 150)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/150/202115006992.pdf",
-   "data": "2021-08-06",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/150/202115006992.pdf",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/12058608",
-   "paraules": 343,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "c4bfde3faa1d33ad46e32d3b94e2d904263a32f2c6c516e0c0cda683292f6530",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--23fa99.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c32034",
@@ -7478,6 +7477,25 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "HostBloquejat: santjoandemollet.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--23fa99",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "17168",
+   "titol": "Ajuts per a despeses escolars, curs 2020-2021 — Convocatòria — BDNS: 578431 (BOPG 150)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/150/202115006992.pdf",
+   "data": "2021-08-06",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/150/202115006992.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/12058608",
+   "paraules": 343,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c4bfde3faa1d33ad46e32d3b94e2d904263a32f2c6c516e0c0cda683292f6530",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--23fa99.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--f5c7c8",
@@ -8136,30 +8154,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7fdb95.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d77f3d",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "17168",
-   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 1CE 1/2023 (BOPG 92)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/92/20239203790.pdf",
-   "data": "2023-05-12",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/92/20239203790.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/14407437",
-   "paraules": 422,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "2ae9b6d8d447ef414ebb1cd0c181b4e38f516e6106a2d4c80d8d024587d4f578",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d77f3d.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--601742",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8280,6 +8274,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f88788.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d77f3d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17168",
+   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 1CE 1/2023 (BOPG 92)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/92/20239203790.pdf",
+   "data": "2023-05-12",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/92/20239203790.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/14407437",
+   "paraules": 422,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2ae9b6d8d447ef414ebb1cd0c181b4e38f516e6106a2d4c80d8d024587d4f578",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d77f3d.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--afb32c",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8302,30 +8320,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--afb32c.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec2b3a",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "17168",
-   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 3CE 6/2023 i 3SC 7/2023 (BOPG 165)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/165/202316507281.pdf",
-   "data": "2023-08-25",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/165/202316507281.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/14407437",
-   "paraules": 474,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "6ef49099cb18723c2972de9a08c62ef1e17c101f7f81c9e3d465ab442b9ce999",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec2b3a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--061707",
@@ -8400,6 +8394,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--526143.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec2b3a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17168",
+   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 3CE 6/2023 i 3SC 7/2023 (BOPG 165)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/165/202316507281.pdf",
+   "data": "2023-08-25",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/165/202316507281.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/14407437",
+   "paraules": 474,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6ef49099cb18723c2972de9a08c62ef1e17c101f7f81c9e3d465ab442b9ce999",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec2b3a.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2386a4",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8431,7 +8449,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 3SC 15/2023 i 3CE 16/2023 (BOPG 241)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/241/2023241010616.pdf",
    "data": "2023-12-19",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/241/2023241010616.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8439,9 +8457,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14407437",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/241/2023241010616.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/241/2023241010616.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 475,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "724c2aa50960a267bbd90b2eb172261c5be0778e8a39a4289fde5ac7427f301d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e7ed6a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8dc342",
@@ -8451,7 +8473,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Informació pública del compte general (BOPG 120)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/120/202412005269.pdf",
    "data": "2024-06-20",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/120/202412005269.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8459,9 +8481,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14407437",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/120/202412005269.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/120/202412005269.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 288,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3810e5d444ba2ea6b64a030acbde2597f081e8bf43d01c4aaebec86a87fdfea5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8dc342.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--187a45",
@@ -8471,7 +8497,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial (BOPG 233)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/233/2021233010049.pdf",
    "data": "2021-12-07",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/233/2021233010049.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8479,9 +8505,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12600020",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/233/2021233010049.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/233/2021233010049.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 242,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a4a07271567f300c1ee78039f35fd9c163551d6fc3dea06a4410574418451e31",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--187a45.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1c8ca9",
@@ -8491,7 +8521,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva (BOPG 249)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/249/2021249011262.pdf",
    "data": "2021-12-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/249/2021249011262.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8499,29 +8529,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12600020",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/249/2021249011262.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/249/2021249011262.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aa69e8",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "17168",
-   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació — Plantilla (BOPG 109)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/109/202210905191.pdf",
-   "data": "2022-06-08",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/12600020",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/109/202210905191.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/109/202210905191.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 476,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "9217fffb280b0ddfbdc7579af5c049a150e4f72f2d1d818df9f927ae95c6c0cf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1c8ca9.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--709b8f",
@@ -8531,7 +8545,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 3/22 (BOPG 109)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/109/202210905197.pdf",
    "data": "2022-06-08",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/109/202210905197.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8539,9 +8553,37 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12600020",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/109/202210905197.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/109/202210905197.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 362,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4f11b2138264ca65b6e8592d5b4328fa709796ea641ca93279a8c245d5dc86d4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--709b8f.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aa69e8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17168",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació — Plantilla (BOPG 109)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/109/202210905191.pdf",
+   "data": "2022-06-08",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/109/202210905191.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/12600020",
+   "paraules": 392,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9494014eb29bc79c1fdf01214f0ea04e1732d230579199c068f027bf0c018914",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--aa69e8.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8d42b2",
@@ -8551,7 +8593,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació — Plantilla (BOPG 126)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/126/202212605891.pdf",
    "data": "2022-07-04",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/126/202212605891.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8561,9 +8603,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12600020",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/126/202212605891.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/126/202212605891.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 845,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "55a7dd71917cb24f438ce29b9c3ff76ee391636a117e2fc4c0604369e4df0e45",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8d42b2.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ccdf3a",
@@ -8573,7 +8619,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 3/22 (BOPG 127)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/127/202212706049.pdf",
    "data": "2022-07-05",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/127/202212706049.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8581,9 +8627,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12600020",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/127/202212706049.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/127/202212706049.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 618,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "eda45f9542850864ab92008e1456c5652de90fb58e37e4d0d2de2025a46e4db2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ccdf3a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c54e59",
@@ -8593,7 +8643,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació — Plantilla (BOPG 128)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/128/202212806081.pdf",
    "data": "2022-07-06",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/128/202212806081.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8601,9 +8651,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12600020",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/128/202212806081.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/128/202212806081.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 539,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "0ea3b4add4b2299d1ac26e874c087fa5c7f4e9aaeb83189403d98ec311ff91b0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c54e59.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4a23ba",
@@ -8637,7 +8691,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 4/22 (BOPG 147)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/147/202214707045.pdf",
    "data": "2022-08-03",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/147/202214707045.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8645,29 +8699,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12600020",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/147/202214707045.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/147/202214707045.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--91deaa",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "17168",
-   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 4/22 (BOPG 169)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/169/202216907865.pdf",
-   "data": "2022-09-05",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/12600020",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/169/202216907865.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/169/202216907865.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 373,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "de0019ce841d81c4b5b410191b03fa5be2d562d13b7ccdb4679d878122a76696",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0844dd.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a06acc",
@@ -8677,7 +8715,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Informació pública del compte general (BOPG 131)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/131/202313105525.pdf",
    "data": "2023-07-06",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/131/202313105525.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8685,9 +8723,37 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12600020",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/131/202313105525.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/131/202313105525.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 196,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "53c95871c39b3510f5a968985a92ba544826abac37f03bd2d3d36e424a2b5e67",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a06acc.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--91deaa",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17168",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 4/22 (BOPG 169)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/169/202216907865.pdf",
+   "data": "2022-09-05",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/169/202216907865.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/12600020",
+   "paraules": 549,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6ade46b790ab374425ce69d3161376c2df21f7fbfbafaa756a6f84088bea04a2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--91deaa.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--44e3b5",
@@ -8697,7 +8763,7 @@
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial (BOPG 239)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/239/202023909258.pdf",
    "data": "2020-12-14",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/239/202023909258.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8705,9 +8771,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/11026702",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/239/202023909258.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/239/202023909258.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 258,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "eba008a4398f6d1feb6f63ef6aef4de4af722cecfee9f737b4621086abf43342",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--44e3b5.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--700b17",
@@ -8717,7 +8787,7 @@
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva (BOPG 12)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/12/2021120156.pdf",
    "data": "2021-01-20",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/12/2021120156.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8725,9 +8795,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/11026702",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/12/2021120156.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/12/2021120156.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 606,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "393e74caac1debbbb7fb7e48ff5fb5af1f5a0f100992bc64129f227b84dc6b85",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--700b17.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ce7f62",
@@ -8737,7 +8811,7 @@
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial de modificació pressupostària — 2/21 (BOPG 69)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/69/20216902751.pdf",
    "data": "2021-04-13",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/69/20216902751.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8745,9 +8819,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/11026702",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/69/20216902751.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/69/20216902751.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 275,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8eb58aa1eb154ff4df5622f5e846dbdfc84d9d646832098cc103f937e6a2947e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ce7f62.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8bf17c",
@@ -8757,7 +8835,7 @@
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva de modificació pressupostària — 2/21 (BOPG 91)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/91/20219103822.pdf",
    "data": "2021-05-13",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/91/20219103822.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8765,9 +8843,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/11026702",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/91/20219103822.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/91/20219103822.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 416,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8cdcbbace0323b66bf31ff5abf77a32b36880fb9e0d23a04346679085ec364ec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8bf17c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d4b328",
@@ -8777,7 +8859,7 @@
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial de modificació pressupostària — 3/21 (BOPG 104)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/104/202110404736.pdf",
    "data": "2021-06-01",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/104/202110404736.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8785,9 +8867,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/11026702",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/104/202110404736.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/104/202110404736.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 262,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e9967ba2639b3885259f755f80d142f9b8af480139686e143d41327d5c6ec271",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d4b328.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--75d879",
@@ -8797,7 +8883,7 @@
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva de modificació pressupostària — 3/21 (BOPG 126)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/126/202112605756.pdf",
    "data": "2021-07-02",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/126/202112605756.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8805,9 +8891,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/11026702",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/126/202112605756.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/126/202112605756.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 472,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "18f9ad7dde279166d10740fd9b656ab8c4d231664874a640f99ae11586ca5eef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--75d879.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--233c37",
@@ -8817,7 +8907,7 @@
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial de modificació pressupostària — 5/21 (BOPG 203)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/203/202120308688.pdf",
    "data": "2021-10-21",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/203/202120308688.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8825,9 +8915,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/11026702",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/203/202120308688.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/203/202120308688.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 264,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "dbf20d6eb3c61f030354a2eb11b9205b7c31479a6549cac7c9c4b0056dfcb95c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--233c37.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--88c9c4",
@@ -8837,7 +8931,7 @@
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial de modificació pressupostària — 6/21 (BOPG 230)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/230/2021230010041.pdf",
    "data": "2021-12-01",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/230/2021230010041.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8845,9 +8939,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/11026702",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/230/2021230010041.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/230/2021230010041.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 322,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b0969e40618accde59fea8d3603795c2e2a0f4bed937555589f592e4daca5f9a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--88c9c4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--023bbf",
@@ -8857,7 +8955,7 @@
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva de modificació pressupostària — 5/21 (BOPG 233)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/233/2021233010158.pdf",
    "data": "2021-12-07",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/233/2021233010158.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8865,9 +8963,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/11026702",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/233/2021233010158.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/233/2021233010158.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 267,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b57fed6409ff943e80de7e0f609c75686fc1c887ab73125e9c7d841209a33e05",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--023bbf.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--28644a",
@@ -8877,7 +8979,7 @@
    "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva de modificació pressupostària — 6/21 (BOPG 13)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/13/2022130161.pdf",
    "data": "2022-01-20",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/13/2022130161.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8885,9 +8987,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/11026702",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/13/2022130161.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/13/2022130161.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 506,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6aa417002b4ffbf1e1884d7ab045a2ace4015ea69cf03a982b3fefafe70bc7eb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--28644a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--570ca6",
@@ -8897,7 +9003,7 @@
    "titol": "Pressupost i plantilla per a l'any 2021 — Informació pública del compte general (BOPG 112)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/112/202211205175.pdf",
    "data": "2022-06-13",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/112/202211205175.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8905,9 +9011,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/11026702",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/112/202211205175.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/112/202211205175.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 280,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "06037bdc47d7cee3767f4f694a8b6bb934094c5ba13afb859d28735d9e626d63",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--570ca6.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--708225",
@@ -8917,7 +9027,7 @@
    "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial (BOPG 8)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/8/20208041.pdf",
    "data": "2020-01-14",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/8/20208041.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8925,9 +9035,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9639903",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/8/20208041.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/8/20208041.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 157,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6c49d419c0cd2a2eb70c86858b7e241540d8de379aa4aa828dac2d3532f68fb4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--708225.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--800251",
@@ -8937,7 +9051,7 @@
    "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva (BOPG 34)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/34/20203401087.pdf",
    "data": "2020-02-19",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/34/20203401087.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8945,29 +9059,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9639903",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/34/20203401087.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/34/20203401087.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e78d29",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "17168",
-   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 2/20 i 3/20 (BOPG 226)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/226/202022608560.pdf",
-   "data": "2020-11-24",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9639903",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/226/202022608560.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/226/202022608560.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 605,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "53b8c997d023d069aebd16d1f101a0f8509d9b5bdd4f3d6bc7d024eece52476e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--800251.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--75a479",
@@ -11269,6 +11367,30 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/103/202610304601.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/103/202610304601.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e78d29",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17168",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 2/20 i 3/20 (BOPG 226)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/226/202022608560.pdf",
+   "data": "2020-11-24",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/226/202022608560.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9639903",
+   "paraules": 292,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "23189c1a0cedda80599f563edc8b9790aa831ad2dbf7cedb98284a46ef788086",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e78d29.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--84ddd9",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -11384,6 +11506,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--faa78a.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6296a4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17168",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPG 112)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/112/202611205185.pdf",
+   "data": "2026-06-12",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/21746013",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/112/202611205185.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/112/202611205185.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--da2b25",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -11405,48 +11546,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--da2b25.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6296a4",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17168",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPG 112)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/112/202611205185.pdf",
-   "data": "2026-06-12",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/21746013",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/112/202611205185.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/112/202611205185.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bd3734",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17168",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal — Provisional (TA 0)",
-   "url": "https://tauler.seu-e.cat/detall?idEns=1716800000&idEdicte=1716800000_707708",
-   "data": "2026-07-01",
-   "pdf": "https://tauler.seu-e.cat/api/documents/fd7a1794-b828-46fd-b27b-977e7c1609cd/info?ens=1716800000",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/21746013",
-   "paraules": 1268,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "83e8dbfa2e8f6856f212a88439835b91b2712df19cdde74f22a8f99be365e041",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bd3734.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f3b243",
@@ -11472,6 +11571,48 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f3b243.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bd3734",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17168",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal — Provisional (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=1716800000&idEdicte=1716800000_707708",
+   "data": "2026-07-01",
+   "pdf": "https://tauler.seu-e.cat/api/documents/fd7a1794-b828-46fd-b27b-977e7c1609cd/info?ens=1716800000",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/21746013",
+   "paraules": 1268,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "83e8dbfa2e8f6856f212a88439835b91b2712df19cdde74f22a8f99be365e041",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bd3734.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6559c4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17168",
+   "titol": "1 plaça d'Administratiu — Oferta pública (BOPG 58)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/58/20245802145.pdf",
+   "data": "2024-03-21",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/17109825",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/58/20245802145.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/58/20245802145.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2abdfe",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -11495,13 +11636,13 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2abdfe.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6559c4",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a8d355",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "17168",
-   "titol": "1 plaça d'Administratiu — Oferta pública (BOPG 58)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/58/20245802145.pdf",
-   "data": "2024-03-21",
+   "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (BOPG 65)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/65/20246502523.pdf",
+   "data": "2024-04-03",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
@@ -11511,7 +11652,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/17109825",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/58/20245802145.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/58/20245802145.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/65/20246502523.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/65/20246502523.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--16510e",
@@ -11535,25 +11676,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--16510e.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a8d355",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17168",
-   "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (BOPG 65)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/65/20246502523.pdf",
-   "data": "2024-04-03",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/17109825",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/65/20246502523.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/65/20246502523.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--57abee",
@@ -11600,29 +11722,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d7a1f3.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7b4af8",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17168",
-   "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1716800000_471507&idens=1716800000",
-   "data": "2024-06-03",
-   "pdf": "https://tauler.seu-e.cat/api/documents/f1a71a86-11da-4176-9e01-c730a273fa81/info?ens=1716800000",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/17109825",
-   "paraules": 642,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "cc83c07c309998152c2df3445bdb3cf72d7bc7f4ddc4e5a487efae268465c215",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7b4af8.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9c41c6",
@@ -11682,6 +11781,48 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904461.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904461.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7b4af8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17168",
+   "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1716800000_471507&idens=1716800000",
+   "data": "2024-06-03",
+   "pdf": "https://tauler.seu-e.cat/api/documents/f1a71a86-11da-4176-9e01-c730a273fa81/info?ens=1716800000",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/17109825",
+   "paraules": 642,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "cc83c07c309998152c2df3445bdb3cf72d7bc7f4ddc4e5a487efae268465c215",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7b4af8.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9c42e1",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17168",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPG 247)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011855.pdf",
+   "data": "2022-12-29",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13444541",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011855.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011855.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2cb248",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -11703,25 +11844,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2cb248.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9c42e1",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17168",
-   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPG 247)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011855.pdf",
-   "data": "2022-12-29",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13444541",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011855.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011855.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8eb7a0",
@@ -11839,6 +11961,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--72bb93.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--def32c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17168",
+   "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (BOPG 151)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/151/202215107235.pdf",
+   "data": "2022-08-09",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13614589",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/151/202215107235.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/151/202215107235.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e54197",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -11860,25 +12001,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e54197.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--def32c",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17168",
-   "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (BOPG 151)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/151/202215107235.pdf",
-   "data": "2022-08-09",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13614589",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/151/202215107235.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/151/202215107235.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--248204",
@@ -12042,29 +12164,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9564ff.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--05b790",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17168",
-   "titol": "1 plaça de Tècnic de gestió administrativa — Oferta pública (DOGC 8466)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=907133&type=01&language=ca_ES",
-   "data": "2021-07-27",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=907133&type=01&language=ca_ES",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/12079363",
-   "paraules": 525,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "161707c88565d9720d993b3f97c7e77fd110ba697bd540a99162d792dfeb13f2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--05b790.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--91b50a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -12122,27 +12221,27 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/137/202013705022.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/137/202013705022.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b2ec44",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--05b790",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "17168",
-   "titol": "1 plaça de Tècnic de gestió — Convocatòria (DOGC 8185)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=878735&type=01&language=ca_ES",
-   "data": "2020-07-24",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=878735&type=01&language=ca_ES",
+   "titol": "1 plaça de Tècnic de gestió administrativa — Oferta pública (DOGC 8466)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=907133&type=01&language=ca_ES",
+   "data": "2021-07-27",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=907133&type=01&language=ca_ES",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/10431665",
-   "paraules": 162,
-   "pagines": 1,
+   "fitxa": "https://cido.diba.cat/oposicions/12079363",
+   "paraules": 525,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "0b4b7385bf27acdd6f33d2ea3ff03983a40d03afaddc1b0148b5b035e0eccc31",
+   "sha256": "161707c88565d9720d993b3f97c7e77fd110ba697bd540a99162d792dfeb13f2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b2ec44.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--05b790.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--e3d782",
@@ -12392,24 +12491,28 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/43/20184301687.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/43/20184301687.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--098a8b",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b2ec44",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "17168",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1716800000/2024/2885b689-3b69-4708-a7ff-27bc6096d122/ACTA%202024%2005%2029.pdf",
-   "data": "2024",
-   "pdf": "https://media.seu-e.cat/acteca/1716800000/2024/2885b689-3b69-4708-a7ff-27bc6096d122/ACTA%202024%2005%2029.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1996,
-   "pagines": 6,
+   "titol": "1 plaça de Tècnic de gestió — Convocatòria (DOGC 8185)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=878735&type=01&language=ca_ES",
+   "data": "2020-07-24",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=878735&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10431665",
+   "paraules": 162,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "a20a1e43aec23d9de83f3cc0b6d86207b76f8cf15ecb1127b67466cebbabfedb",
+   "sha256": "0b4b7385bf27acdd6f33d2ea3ff03983a40d03afaddc1b0148b5b035e0eccc31",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--098a8b.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b2ec44.md"
   }
  ],
- "pendents": 165,
- "en_curs": true
+ "pendents": 179
 }
