@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-28",
  "resum": {
-  "total": 234,
-  "amb_text": 167,
+  "total": 235,
+  "amb_text": 168,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 66,
-  "pagines": 633,
-  "ocr": 2,
-  "pendents": 1
+  "pagines": 758,
+  "ocr": 3,
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-0ee2dd",
@@ -846,6 +846,26 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18639196",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-d54419",
+   "titol": "Pla d'accessibilitat als museus",
+   "data": "2025-02-10",
+   "url": "https://www.olotcultura.cat/wp-content/uploads/2025/03/Pla-daccessibilitat_Museus-dOlot_2024-2034.pdf",
+   "pdf": "https://www.olotcultura.cat/wp-content/uploads/2025/03/Pla-daccessibilitat_Museus-dOlot_2024-2034.pdf",
+   "fitxer": "documents/OR-2025-d54419.md",
+   "pagines": 125,
+   "paraules": 24985,
+   "sha256": "957756e50a24cbab",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "14 de 125 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 125,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22485068",
    "revisat_obsolet": null
   },
   {
