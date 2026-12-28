@@ -1,0 +1,71 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--df6036"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08192"
+titol: "CONVOCATÒRIA PLE ORDINARI 09.12.2025"
+url: "https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+09.12.2025.pdf/97901209-46a7-4725-b745-27fef645337a"
+data: "2025"
+pdf: "https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+09.12.2025.pdf/97901209-46a7-4725-b745-27fef645337a"
+pagines: 2
+paraules: 520
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Núm. de Decret i Data: 2025DECR000608 03/12/2025** 
+
+# **Expedient núm. X2025004979** 
+
+**Assumpte:** Ordre del dia Ple ordinari desembre 2025 
+
+# **DECRET D’ALCALDIA** 
+
+De conformitat amb les atribucions que confereixen l’article 21 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, l’article 53 del decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, l’article 41 del reglament d’organització, funcionament i règim jurídic de les entitats locals aprovat pel reial decret 2568/86, de 28 de novembre, RESOLC: 
+
+Primer.- CONVOCAR sessió Ordinària de Ple de l’Ajuntament, el 9 de desembre de 2025 a les 19:00 hores a la Capella de Sant Andreu per tractar els assumptes que s'indiquen a continuació, i si per causa justificada us fos impossible d'assistir, comuniqueu-ho a aquesta alcaldia amb l'antelació necessària. 
+
+# **ORDRE DEL DIA:** 
+
+- 1.- APROVACIÓ ACTA ANTERIOR 
+
+- 2.- DICTÀMENS: 
+
+   - 2.1.- DICTAMEN MODIFICACIÓ REPRESENTANTS CORPORACIÓ EN ÒRGANS COL·LEGIATS LEGISLATURA 2023-2027 (X2023002324) 
+
+2.2.- DICTAMEN SOBRE MODIFICACIÓ DEL RÈGIM DE DEDICACIÓ I RETRIBUCIONS DELS CÀRRECS ELECTES (X2023002324) 
+
+2.3.- DICTAMEN APROVAR LA DELEGACIÓ A FAVOR DE LA DIPUTACIÓ DE BARCELONA DE LA COMPETÈNCIA DE SELECCIÓ PER CONSTITUIR UNA BORSA SUPRAMUNICIPAL DE TREBALL PER COBRIR NECESSITATS TEMPORALS DE PERSONAL, EN LA CATEGORIA DE TREBALLADOR/A SOCIAL, PEL SISTEMA D’OPOSICIÓ, DESTINADA ALS AJUNTAMENTS DE MUNICIPIS DE FINS A 20.000 HABITANTS DE LA DEMARCACIÓ DE BARCELONA AMB PERSONAL D’AQUESTA CATEGORIA EN LES SEVES PLANTILLES (X2025004968) 
+
+2.4.- DICTAMEN APROVACIO REGLAMENT FONS ACCIÓ SOCIAL PEL PERSONAL DE L’AJUNTAMENT DE SANTPEDOR (X2025004976) 
+
+2.5.DICTAMEN PER APROVAR INICIALMENT EL “PROJECTE D’ARRANJAMENT DE LA RENOVACIÓ DE LA COBERTA I REPARACIÓ DE PERÍMETRE DE LA SALA CAL LLOVET” (X2025004832) 
+
+2.6.- DICTAMEN PER A L'APROVACIÓ DE LA PRÒRROGA FORÇOSA DEL CONTRACTE DEL SERVEI DE NETEJA DELS EDIFICIS DE TITULARITAT MUNICIPAL DE L'AJUNTAMENT DE SANTPEDOR (X2021001178) 
+
+2.7.- DICTAMEN APROVACIÓ DE LA MODIFICACIÓ DEL PREU PUBLIC NÚMERO 7, REGULADOR DEL SERVEI DE RESIDÈNCIA ASSISTIDA I CENTRE DE DIA PER A LA GENT GRAN “CAN JORBA” (X2025004593)
+
+<!-- pàgina 2 -->
+
+2.8.- DICTAMEN APROVACIÓ RECONEIXEMENTS EXTRAJUDICIALS DE CRÈDIT (X2025004947) 
+
+2.9.- DICTAMEN APROVACIO DEFINITIVA MODIFICACIO ORDENANCES FISCALS PER A L’EXERCICI DE 2026 (X2025003935) 
+
+2.10.- DICTAMEN APROVACIÓ INICIAL MODIFICACIÓ DEL CONTRACTE DEL SERVEI DE RECOLLIDA PORTA A PORTA I TRANSPORT DE RESIDUS MUNICIPALS (X2024000819) 
+
+3.- DONACIÓ A COMPTE: 
+
+3.1.- DONAR COMPTE AL PLE DECRET MODIFICACIÓ COMPOSICIÓ DELS MEMBRES DE LA JUNTA DE GOVERN LOCAL, DESIGNACIÓ TINENTS/ES D’ALCALDIA, DELEGACIONS I AVOCACIONS D’ATRIBUCIONS CARTIPÀS 2023-2027 (X2023002324) 
+
+3.2.- PRESA DE CONEIXEMENT DE LA RENÚNCIA DEL REGIDOR JORDI ROJAS GRANÉ DEL GRUP MUNICIPAL SUMEM X SANTPEDOR JUNTS - COMPROMÍS MUNICIPAL (CM) (X2023002324) 
+
+4.- CONTROL I FISCALITZACIÓ DELS ACORDS ADOPTATS PER LA JUNTA DE GOVERN LOCAL I RESOLUCIONS D'ALCALDIA 
+
+5.- PRECS I PREGUNTES 
+
+Segon.- NOTIFICAR la present resolució als membres regidors del Ple de la corporació i publicar aquesta resolució en el tauler d’edictes de l'Ajuntament. 
+
+Signat electrònicament.
+
