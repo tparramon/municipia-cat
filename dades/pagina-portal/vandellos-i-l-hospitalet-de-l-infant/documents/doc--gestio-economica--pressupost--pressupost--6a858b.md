@@ -1,0 +1,52 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--6a858b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43162"
+titol: "Pressupost consolidat 2019"
+url: "https://seu-e.cat/documents/1090555/19963662/20190122_Pressupost+consolidat+2019.pdf/dbb3417d-2356-4beb-b080-157c17582b96"
+data: "2019"
+pdf: "https://seu-e.cat/documents/1090555/19963662/20190122_Pressupost+consolidat+2019.pdf/dbb3417d-2356-4beb-b080-157c17582b96"
+pagines: 2
+paraules: 343
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE VANDELLÒS I L'HOSPITALET DE L'INFANT Departament de Serveis Econòmics 
+
+# **PRESSUPOST CONSOLIDAT INICIAL DE L' ANY 2019** 
+
+(Integrat pels pressupostos de l'Ajuntament, dels Òrganismes Autònoms i de les Empreses Municipals) 
+
+|**INGRESSOS:**|**AJUNTAMENT**|**OO.AA.**|**IDETSA I LLASTRES**|**TRANSFERÈNCIES**<br>**INTERNES**|**PRESSUPOST**<br>**CONSOLIDAT**|
+|---|---|---|---|---|---|
+|1 IMPOSTOS DIRECTES|12.790.735,40||||12.790.735,40|
+|2 IMPOSTOS INDIRECTES|150.000,00||||150.000,00|
+|3 TAXES I ALTRES INGRESSOS|1.422.367,00|291.096,00|1.321.002,85||3.034.465,85|
+|4 TRANSFERÈNCIES CORRENTS|2.980.200,00|1.531.129,90|1.459.138,02|-2.515.950,00|3.454.517,92|
+|5 INGRESSOS PATRIMONIALS|312.296,27|10,00|60.008,55||372.314,82|
+|6 ALINEACIÓ D' INVERSIONS REALS<br>|0,00||||0,00|
+|7 TRANSFERÈNCIES DE CAPITAL|315.000,00|||-5.000,00|310.000,00|
+|8 ACTIUS FINANCERS|25.000,00||||25.000,00|
+|9 PASSIUS FINANCERS|0,00||311.577,00||311.577,00|
+|**TOTAL INGRESSOS**|**17.995.598,67**|**1.822.235,90**|**3.151.726,42**|**-2.520.950,00**|**20.448.610,99**|
+|**DESPESES:**<br>1 DESPESES DE PERSONAL|5.329.777,13|1.511.353,51|1.218.768,29||8.059.898,93|
+|2 BENS I SERVEIS CORRENTS|4.778.970,49|293.393,72|1.559.951,35||6.632.315,56|
+|3 DESPESA FINANCERA|1.000,00|1.434,56|5.874,22||8.308,78|
+|4 TRANSFERÈNCIES CORRENTS|3.813.431,94|||-2.515.950,00|1.297.481,94|
+|6 INVERSIONS REALS|4.039.219,11|16.054,11|311.577,00||4.366.850,22|
+|7 TRANSFERÈNCIES DE CAPITAL|8.200,00|||-5.000,00|3.200,00|
+|8 ACTIUS FINANCERS|25.000,00||||25.000,00|
+|9 PASSIUS FINANCERS|0,00||55.555,56||55.555,56|
+|**TOTAL DESPESES**|**17.995.598,67**|**1.822.235,90**|**3.151.726,42**|**-2.520.950,00**|**20.448.610,99**|
+
+
+**1 de 2**
+
+<!-- pàgina 2 -->
+
+**2 de 2**
+
