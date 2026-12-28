@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43020"
 titol: "DECRET 2022-0052 [Decret d&#039;Alcaldia ajut urgència social LCGB]"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/9d2663cb-0032-4976-aff0-7c8d8a1a5b86"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtLPy6VZVxSgZDBUOy_mSLpquGejHk7MQiCzAL8befp3VL7g2SgHG46_10jfTRgD-mxBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJughj5-CstBs37qWF7PZbcAaPXDdsG50_iyRUOrJWLbt-rs1StlSKGDceUFcNzRYXWxBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 3
 paraules: 1288
 extraccio: "text-natiu"

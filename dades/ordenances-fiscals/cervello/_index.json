@@ -20,17 +20,17 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-26",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 307,
+  "pagines": 318,
   "publicacions": 18,
-  "publicacions_text": 17,
-  "amb_text": 17
+  "publicacions_text": 18,
+  "amb_text": 18
  },
  "exercicis": [
   2025,
@@ -55,6 +55,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360446",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -109,6 +110,7 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360446",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -150,6 +152,7 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360446",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -191,6 +194,7 @@
    "pagines_text": 86,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360446",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -245,6 +249,7 @@
    "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20408587",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -295,6 +300,7 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20408587",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-DOCUMENTS",
@@ -340,6 +346,7 @@
    "pagines_text": 92,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20408587",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -377,19 +384,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 6, taxa per l'expedició de documents administratius i OF núm. 24, taxa pel servei de teleassistència domiciliària (BOPB 0)",
    "data": "2025-12-24",
    "url": "http://bop.diba.cat/anunci/3880037",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir http://bop.diba.cat/anunci/3880037 (https://bop.diba.cat/anunci/descarrega-pdf/3880037: name 'forca_ocr' is not defined)",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880037",
+   "fitxer": "documents/OF-2025-ae45c6.md",
+   "pagines": 11,
+   "paraules": 3664,
+   "sha256": "91157d1cb0361a20",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 11 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 11,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20408587",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-DOCUMENTS",
@@ -398,7 +406,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-DOCUMENTS": [
       "6"
@@ -435,6 +443,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20408587",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"

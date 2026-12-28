@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/ulldecona/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
   "amb_text": 0,
@@ -40,12 +40,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/09/20050926/BOPT_20050926_021_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/09/20050926/BOPT_20050926_021_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/09/20050926/BOPT_20050926_021_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/09/20050926/BOPT_20050926_021_021.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2005-f0a18b",
@@ -59,12 +60,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/07/20050720/DOGC_20050720_437_437.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/07/20050720/DOGC_20050720_437_437.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/07/20050720/DOGC_20050720_437_437.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/07/20050720/DOGC_20050720_437_437.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2005-fbb1e8",
@@ -78,12 +80,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/06/20050621/BOPT_20050621_017_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/06/20050621/BOPT_20050621_017_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/06/20050621/BOPT_20050621_017_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/06/20050621/BOPT_20050621_017_020.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "43020"
 titol: "Anunci consulta pública"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/2780ed5a-e352-47cc-9365-4a0fe2b8c61a"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuW3jFpzIPdC1056QBiof3xaADjpw25SazTnVYMeyNSnj8En_ozBGWNnnIcudN8DaGxBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs6eI3zepKXf0CnfhtyPBB_kNVRLYGfS_ZjG95j2zGMz5ZLH9t1mFqK67lymP6VPCmxBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 505
 extraccio: "text-natiu"

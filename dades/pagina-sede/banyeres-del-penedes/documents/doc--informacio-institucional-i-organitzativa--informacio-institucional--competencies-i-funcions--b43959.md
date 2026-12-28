@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43020"
 titol: "Anunci BOPT 11.2.2022 Aprovació Massa Salarial any 2022"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/bef27625-59f9-4977-8125-26633eaad699"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv1ZMgu5m74MTDQGnqSFImH99PRcEgldredRe7bKfy4GRItnz4MPbjnQYD6-HQZoHmxBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpWw3pfTARzDjY5ysi0rIC8SCw8HNGi0apSn-r3qtz02cKS3jWaipg73z-nT__n8_WxBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 151
 extraccio: "text-natiu"

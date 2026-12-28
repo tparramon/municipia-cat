@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/argentera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 5,
   "amb_text": 2,
@@ -29,10 +29,10 @@
  "pendents": 0,
  "documents": [
   {
-   "id": "CS-2024-864551",
+   "id": "CS-2024-9887ba",
    "titol": "XV Concurs de pintura ràpida",
    "data": "2024-04-29",
-   "url": "https://cido.diba.cat/subvencions/17340979",
+   "url": "http://www.argentera.cat/noticies/xv-concurs-de-pintura-rapida-largentera",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -45,15 +45,16 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2021-b71078",
+   "id": "CS-2021-03fcad",
    "titol": "XIV Concurs de pintura ràpida",
    "data": "2021-09-17",
-   "url": "https://cido.diba.cat/subvencions/12262130",
+   "url": "http://www.argentera.cat/sites/argentera/files/recursos/bases_xiv_concurs_de_pintura_rapida.pdf",
    "pdf": "http://www.argentera.cat/sites/argentera/files/recursos/bases_xiv_concurs_de_pintura_rapida.pdf",
-   "fitxer": "documents/CS-2021-b71078.md",
+   "fitxer": "documents/CS-2021-03fcad.md",
    "pagines": 1,
    "paraules": 393,
    "sha256": "c8021be0349dd8ff",
@@ -64,13 +65,14 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/12262130",
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2019-7dfc30",
+   "id": "CS-2019-4ef1c2",
    "titol": "XIII Concurs de pintura ràpida 2019",
    "data": "2019-04-12",
-   "url": "https://cido.diba.cat/subvencions/8745793",
+   "url": "http://www.argentera.cat/noticies/xiii-concurs-de-pintura-rapida",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -83,13 +85,14 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2018-d9e770",
+   "id": "CS-2018-4d7464",
    "titol": "XII Concurs de pintura ràpida 2018",
    "data": "2018-04-13",
-   "url": "https://cido.diba.cat/subvencions/7739203",
+   "url": "http://www.argentera.cat/noticies/concurs-pintura-rapida-2018",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -102,15 +105,16 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2017-4e9e62",
+   "id": "CS-2017-3a12f5",
    "titol": "XI Concurs de Pintura Ràpida",
    "data": "2017-04-25",
-   "url": "https://cido.diba.cat/subvencions/6988299",
+   "url": "http://www.argentera.cat/sites/argentera/files/recursos/bases_2017.pdf",
    "pdf": "http://www.argentera.cat/sites/argentera/files/recursos/bases_2017.pdf",
-   "fitxer": "documents/CS-2017-4e9e62.md",
+   "fitxer": "documents/CS-2017-3a12f5.md",
    "pagines": 1,
    "paraules": 413,
    "sha256": "fb9deaf229b6bc4e",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/6988299",
+   "revisat_obsolet": null
   }
  ]
 }

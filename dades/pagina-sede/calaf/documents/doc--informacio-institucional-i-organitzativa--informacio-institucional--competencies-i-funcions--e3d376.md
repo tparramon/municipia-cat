@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Acta comitè antifrau 08_04_24"
 url: "https://calaf.eadministracio.cat/preview-document/e4c99a43-e91f-45aa-a1cf-ebcf4106ad20"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjFCTccROhzdOmh_GNZkSZJ9ORIdKaHIlh64qNZmShTT3QP78SjHYkP_SSaaaRjiNGxBcahb6P1Bdm4H3A-xDMy3Zi-WxlxK0awWlA2uFwGwH0PxU3Y2oTNAxyXGysshGC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJprG9lD5s0GA9CwQw_Mi9qxwLbc0tWdJ0vKHwWbg996QEuSrxg5VHqkZ_oimDHIdTGxBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 807
 extraccio: "text-natiu"

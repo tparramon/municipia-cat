@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "CERTIFICAT PUNT 23 DE LA JGL20250304 - Atorgament de Bestreta - Associació de Comerç i Turisme"
 url: "https://begur.eadministracio.cat/preview-document/e6e6dfc1-b54e-406d-84f6-9c92188b09bb"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhDtr86_jas6KJKuYpYxzYA-xwzlq-X4u5WaZoeoh26ckZt7gTxhCIFoIXThuz_xi2xBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtZkg4wZw13w73t6NTkKixXbG2uGB15xZN77axAFUvvqSBi-2AGp-LzkqS_dhhAqV2xBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 666
 extraccio: "text-natiu"

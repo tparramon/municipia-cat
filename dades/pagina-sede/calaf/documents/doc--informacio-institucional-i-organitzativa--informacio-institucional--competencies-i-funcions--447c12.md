@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Certificat acord de ple designació representants municipals en organismes o institucions"
 url: "https://calaf.eadministracio.cat/preview-document/da9c6d25-0700-4412-88cd-0ac555aea5ed"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuAdM-fvsCq9mZZFsLcvKt_L149XIPMKZ2jV-K84Sku22fgVkl_bMX2pm4b8RwUz8mxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqQxLTRUlq5ZHXhFgZtXAFMbkaK5ghrPewiB4B_aq2aAjn923yheFM2zyWabqlgrmmxBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 679
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17013"
 titol: "CERTIFICAT PUNT 23 DE LA JGL 04-04-2023 -- Concessió de subvenció a l&#039;ENTITAT URBANÍSTICA DE CONSERVACIÓ CASA DE CAMPO (Exp. 9/2023)."
 url: "https://begur.eadministracio.cat/preview-document/427d9530-e839-41e8-a7a9-fbd562ec2333"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrw1tac1qrwdX88ObermAbD_DE95_n9tsag7IdJfIgTQc_Ds-JCHtXF42Op-_cs0b2xBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJotB9i8hWU6umUqL-pwMciD0-re6FiX3lJ8RORKHbmR7NlCRIfCSSCPp89YpVNpHNmxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 372
 extraccio: "text-natiu"

@@ -1,0 +1,50 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4e665e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "08206"
+titol: "Ordenança municipal dels residus de la construcció — Aprovació inicial (DOGC 6430)"
+url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=642183&type=01&language=ca_ES"
+data: "2013-08-01"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=642183&type=01&language=ca_ES"
+fitxa: "https://cido.diba.cat/normativa_local/437690"
+pagines: 1
+paraules: 183
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 6430 - 1.8.2013 
+
+CVE-DOGC-A-13205010-2013 
+
+# **<mark>ANUNCIS DE L'ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE SANT CUGAT SESGARRIGUES** 
+
+### **ANUNCI sobre aprovació inicial de l’Ordenança municipal dels residus de la construcció de l’Ajuntament de Sant Cugat Sesgarrigues.** 
+
+Mitjançant el present Anunci s’informa que en la Sessió Ordinària del Ple de l’Ajuntament de Sant Cugat Sesgarrigues celebrada el dia 10 de juliol de 2013, s’ha aprovat inicialment l’Ordenança Municipal dels Residus de la Construcció de l’Ajuntament de Sant Cugat Sesgarrigues el text del qual es sotmet a informació pública mitjançant la inserció d’aquest anunci al Butlletí Oficial de la província, al Diari Oficial de la Generalitat de Catalunya i al tauler d’edictes de l’Ajuntament a fi que s’hi puguin presentar al·legacions i reclamacions en el termini de 30 dies. 
+
+Sant Cugat Sesgarrigues, 11 de juliol de 2013 
+
+Montserrat Albet i Noya 
+
+Alcaldessa 
+
+(13.205.010) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+http://www.gencat.cat/dogc
+

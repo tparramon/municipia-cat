@@ -1,0 +1,31 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fcbfff"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "17046"
+titol: "Pla local de joventut — Aprovació inicial — 2025-2030 (BOPG 21)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2026/21/2026210579.pdf"
+data: "2026-02-02"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2026/21/2026210579.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/11137998"
+pagines: 1
+paraules: 246
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>EDICTE D’APROVACIÓ INICIAL DEL PLA LOCAL DE JOVENTUT 2025-2030</u>** 
+
+El dia 21 de gener de 2026 el Ple municipal, en sessió ordinària, va aprovar inicialment el Pla Local de Joventut 2025-2030, el qual es sotmet a informació pública per un termini de trenta dies hàbils mitjançant la inserció d’anuncis en el Butlletí Oficial de la Província de Girona, al tauler d’anuncis electrònic i al portal de transparència de l’Ajuntament de Castellfollit de la Roca, perquè les persones interessades puguin examinar l’expedient i presentar les reclamacions i les al·legacions que creguin convenients, amb el ben entès que si aquestes no es produeixen, aquesta resolució esdevindrà automàticament definitiva sense necessitat de nou acord plenari. 
+
+Contra aquesta resolució, per tractar-se d’un acte administratiu de tràmit que no decideix directament o indirectament el fons de l’assumpte, no determina la impossibilitat de continuar el procediment, ni produeix indefensió o perjudici irreparable als drets i interessos legítims de la persona administrada, no procedeix la interposició de cap tipus de recurs, de conformitat amb l’article 112.1 de la Llei 39/2015, d'1 d'octubre, del procediment administratiu comú de les administracions públiques. No obstant això, es podrà interposar qualsevol altra reclamació que consideri oportú en defensa dels seus interessos. 
+
+Castellfollit de la Roca, data de la signatura electrònica 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per Miquel Reverter Tres (TCAT) en data 23/01/2026
+

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Roger Rotés i Biosca - Declaració de béns i activitats regidors/es Calaf"
 url: "https://calaf.eadministracio.cat/preview-document/0ffb6eab-dd1a-48fb-931f-a43f0a5c58a1"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm62JZJyvZWsiGz5QCDHTvGBw7kP04_ZJbFhQw7t-uX1VjpRjIA6WvH8C-RnpTjTzmxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJukd1i9wXnCuu7HkFuwxzKcFvy2y3eR3Xefn5jRIHIM7MCxec0HXTr5RsaKoeaErFGxBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 836
 extraccio: "ocr"

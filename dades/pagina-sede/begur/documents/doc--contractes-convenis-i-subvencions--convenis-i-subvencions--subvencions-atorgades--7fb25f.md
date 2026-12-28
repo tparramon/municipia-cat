@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "ANUNCI Concessió directa de subvenció a l’ASSOCIACIÓ AMB LES TEVES MANS (Exp. 9/2023)."
 url: "https://begur.eadministracio.cat/preview-document/9e2b9559-8d95-4fe4-8e5a-995a564b4bb7"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlltd48wCsFIN2lvvh_nkujqjc7EbztKK3JN4VVqjjJ65guDglZsB_1yiV07xlSUKmxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsm9ZaqdHocbr-myA7wl0jxngHbzX_tNtH-mqVAhFEcgV2nJB2L87Np3SeDqEdKIo2xBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 426
 extraccio: "text-natiu"

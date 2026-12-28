@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI entre Diputació de Girona i l&#039;Ajuntament de Begur per procedir a l&#039;execució d&#039;accions per millorar l&#039;eficiència energètica i reduir les emissions de gasos amb efecte d&#039;hivernacle en plans d&#039;acció d&#039;energia sostenible (EXP. 2560/2017)"
 url: "https://begur.eadministracio.cat/preview-document/c2b5407a-1a75-4cef-9ff5-29a0ce45cce2"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsJWy4sqXNujdZtGBxaobNPZel1ROg6snSJXq1LxnTyjN_Csf2Hiy5lqqN0KqYQHzGxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvprrVNUAujapodVJzFpbRdTQBqJolhfWgmObYdsBVjjYstAd0SSvhTfv2cKhUdaTmxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1582
 extraccio: "mixt"

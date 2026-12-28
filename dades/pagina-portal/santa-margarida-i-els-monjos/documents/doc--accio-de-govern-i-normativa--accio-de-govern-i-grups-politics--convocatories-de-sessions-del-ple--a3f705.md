@@ -1,0 +1,83 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a3f705"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08251"
+titol: "DECRET CONVOCATÒRIA PLE 28 DE SETEMBRE.pdf"
+url: "https://seu-e.cat/documents/1181309/20597584/DECRET+CONVOCAT%C3%92RIA+PLE+28+DE+SETEMBRE.pdf/76ea29b3-bd7f-4c18-a0ab-70ce2e5ebbe7"
+data: "2026-09-28"
+pdf: "https://seu-e.cat/documents/1181309/20597584/DECRET+CONVOCAT%C3%92RIA+PLE+28+DE+SETEMBRE.pdf/76ea29b3-bd7f-4c18-a0ab-70ce2e5ebbe7"
+pagines: 2
+paraules: 400
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# DECRET 
+
+**Expedient núm. Òrgan col·legiat** PL/2026/6 El ple 
+
+## **ESTHER MARMANEU DOMINGO, EN QUALITAT DE PRESIDENTA D’AQUEST ÒRGAN, DISPOSO:** 
+
+**PRIMER.** Que es convoqui la propera sessió d’aquest òrgan col·legiat: 
+
+## **DADES DE LA CONVOCATÒRIA** 
+
+**Tipus de convocatòria:** Ordinària 
+
+## **Data i hora:** 
+
+28 de setembre de 2026 a les 19:00 hores 
+
+## **Lloc:** 
+
+Sala de Plens 
+
+## **Participació a distància:** 
+
+**SEGON.** Que es duguin a terme els tràmits legals oportuns per a efectuar la convocatòria i la notificació als membres d’aquest òrgan col·legiat. 
+
+**TERCER.** Fixar l’ordre del dia següent: 
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1.  APROVACIÓ DE L'ACTA DE LA SESSIÓ ANTERIOR 
+
+## **B) ACTIVITAT DE CONTROL** 
+
+2.  Expedient 2475/2026. APROVACIÓ DE LA XIFRA DE PADRÓ A DATA 01/01/2026 
+
+3.  Expedient 4288/2026. APROVACIÓ DE LES BASES GENERALS I ESPECÍFIQUES REGULADORES DE L’ATORGAMENT DE SUBVENCIONS PER A LA PARTICIPACIÓ A LA RUA DE CARNAVAL DE SANTA MARGARIDA I ELS MONJOS 2027
+
+<!-- pàgina 2 -->
+
+4.  Expedient 4315/2026. APROVACIÓ DEL CONVENI DE COL·LABORACIÓ ENTRE L’ AGÈNCIA DE L’HABITATGE DE CATALUNYA I L’AJUNTAMENT DE SANTA MARGARIDA I ELS MONJOS RELATIU A LA PROMOCIÓ D’HABITATGES AMB PROTECCIÓ OFICIAL EN UN SOLAR MUNICIPAL INCRIT A LA RESERVA PÚBLICA DE SOLARS 
+
+5.  Expedient 4508/2026. APROVACIÓ INICIAL DE L’EXPEDIENT DE MODIFICACIÓ DE CRÈDIT NÚM. 15-2026 DEL PRESSUPOST GENERAL PER A L’EXERCICI 2026 
+
+6.  EXPEDIENT 161/2026. APROVACIÓ CANVI DE FINANÇAMENT AL CAPÍTOL D'INVERSIONS DEL PRESSUPOST EXERCICI 2026 
+
+7.  Expedient 3238/2026. DONACIÓ COMPTE DECRET LIQUIDACIÓ DE PRESSUPOST EXERCICI 2025 
+
+8.  Expedient 4553/2026. RECTIFICACIÓ INVENTARI EXERCICI 2025 
+
+9.  Expedient 2654/2026. DONAR COMPTE AL PLE DE L'ESTAT D'EXECUCIÓ DEL PRESSUPOST SEGON TRIMESTRE 2026 
+
+10.  Expedient 2652/2026.DONACIÓ DE COMPTE DEL PERÍODE MIG DE PAGAMENT SEGONS RD 635/2014 SEGON TRIMESTRE 2026. 
+
+11.  Expedient 2263/2026. DONAR COMPTE INFORME TRIMESTRAL DE MOROSITAT, PREVIST A LA LLEI 15/2010, DE 5 DE JULIOL DEL SEGON TRIMESTRE 2026 
+
+12.  DACIÓ DE COMPTES DECRETS D'ALCALDIA 
+
+13.  Expedient 4803/2026. MOCIÓ PRESENTADA PELS GRUPS MUNICIPALS POBLE ACTIU SMM, JUNTS PER SANTA MARGARIDA I ELS MONJOS I ESQUERRA REPUBLICANA DE SANTA MARGARIDA I ELS MONJOS PER L'IMPULS DE LES COMUNITATS ENERGÈTIQUES I EL DESPLEGAMENT DE LES ENERGIES RENOVABLES A SANTA MARGARIDA I ELS MONJOS. 
+
+## **C) PRECS I PREGUNTES** 
+
+No hi ha assumptes 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

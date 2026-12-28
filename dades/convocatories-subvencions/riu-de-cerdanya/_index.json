@@ -14,14 +14,14 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/riudecerdanya/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 2,
+  "total": 3,
   "amb_text": 0,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 2,
+  "errors": 3,
   "pagines": 0,
   "ocr": 0,
   "pendents": 0
@@ -29,10 +29,10 @@
  "pendents": 0,
  "documents": [
   {
-   "id": "CS-2021-d8f10f",
+   "id": "CS-2021-e7753a",
    "titol": "Concurs de Mems per Sant Jordi i Santa Jordina 2021",
    "data": "2021-04-19",
-   "url": "https://cido.diba.cat/subvencions/11592328",
+   "url": "https://www.cerdanya.cat/images/noticies/2021/Bases-Concurs.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -40,18 +40,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/11592328 (https://www.cerdanya.cat/images/noticies/2021/Bases-Concurs.pdf: HTTP Error 404: Not Found)",
+   "error": "No s'ha pogut llegir https://www.cerdanya.cat/images/noticies/2021/Bases-Concurs.pdf (https://www.cerdanya.cat/images/noticies/2021/Bases-Concurs.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2021-8884c0",
-   "titol": "Ajuts de menjador i transport escolar per al curs escolar 2021-2022",
+   "id": "CS-2021-790802",
+   "titol": "Ajuts de menjador i transport escolar per al curs escolar 2021-2022 — Bases. Convocatòria — Transport escolar (TA 0)",
    "data": "2021-04-19",
-   "url": "https://cido.diba.cat/subvencions/11592029",
+   "url": "https://www.cerdanya.cat/images/Ensenyament/curs21-22/BASES-AJUTS-DESPL.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -59,12 +60,33 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/11592029 (https://www.cerdanya.cat/images/Ensenyament/curs21-22/BASES-AJUTS-MENJADOR.pdf: HTTP Error 404: Not Found)",
+   "error": "No s'ha pogut llegir https://www.cerdanya.cat/images/Ensenyament/curs21-22/BASES-AJUTS-DESPL.pdf (https://www.cerdanya.cat/images/Ensenyament/curs21-22/BASES-AJUTS-DESPL.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CS-2021-4360ce",
+   "titol": "Ajuts de menjador i transport escolar per al curs escolar 2021-2022",
+   "data": "2021-04-19",
+   "url": "https://www.cerdanya.cat/images/Ensenyament/curs21-22/BASES-AJUTS-MENJADOR.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://www.cerdanya.cat/images/Ensenyament/curs21-22/BASES-AJUTS-MENJADOR.pdf (https://www.cerdanya.cat/images/Ensenyament/curs21-22/BASES-AJUTS-MENJADOR.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

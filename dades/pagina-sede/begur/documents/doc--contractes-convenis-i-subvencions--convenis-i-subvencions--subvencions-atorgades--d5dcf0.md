@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "CERTIFICAT PUNT 32 DE LA JGL 21-03-2023 -- Concessió de subvenció directa a l&#039;ASSOCIACIÓ FESTIVAL INTERNACIONAL DE CINEMA DE BEGUR COSTA BRAVA. Abonament de bestreta (Exp. 9/2023)."
 url: "https://begur.eadministracio.cat/preview-document/3ca1b9f6-e209-4ec5-ac03-699d695c13d3"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiTChMH0gtz0BYK0OwZaeGi5iul-QyRcSDK_OqKntJg3x2kzFbDmQe9umMd7P3MwL2xBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtBJ-xgPZTNmIX5SsV0e0rC6yaPQd7wqv8GFSaK25bZlauxQGWPl420eJGytDRhecWxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 567
 extraccio: "text-natiu"

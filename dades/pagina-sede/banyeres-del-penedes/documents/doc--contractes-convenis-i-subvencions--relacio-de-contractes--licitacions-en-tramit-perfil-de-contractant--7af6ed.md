@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-
 municipi: "43020"
 titol: "Sol·licitud venda ambulant"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/3642aba5-8293-441b-92f6-190bcc51f7ba"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkGzHN6xiMxEkkpxe0-jWnTdMvhkjQTnJGzFJZQYkuWVp4I8n-ckQw4SGW6Cfc1waGxBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqD49SmCRZDcSHxjFGboXxvHFUspPAVrQL13al1-0v9ma86Gyd88NKrzmG2234mkyWxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 630
 extraccio: "text-natiu"

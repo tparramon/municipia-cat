@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43137"
 titol: "12 ACTA SESSIÓ FINAL LEGISLATURA COMISSIÓ AIGUA 11 MAIG 2023"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/eeaba48c-1f47-42eb-a257-52d55a279deb"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtF-_H9MwbfNVZ3BBdWp6Aln2jXyPOgYdupxQIG3YmyERUdEvvWn9RUGzcWQEvabUmxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqbvtKDWCTAFPLislbzhYoVBwgYSiSVLTxS36rjvw8RkHmyQq1_8tvsEoB-m53lqAGxBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 655
 extraccio: "text-natiu"

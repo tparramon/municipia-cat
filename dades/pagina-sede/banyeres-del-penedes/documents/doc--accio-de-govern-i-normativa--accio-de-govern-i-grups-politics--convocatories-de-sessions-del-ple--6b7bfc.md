@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43020"
 titol: "Certificat ajut d&#039;urgència social SA"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/085651bb-6f3c-4407-9060-de62ec90086b"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoktsdv865WLYhDMJQN71IxBN0MKzRsaNJ1QyWIIo1Q8uIwgkCxW9yBgvia1w5Yf0WxBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJntJvsCSZ70nI2QGgLQYqlbJhaqRf_WL8-abi-7qXFT0GcOg42KtIg1teOb7VeP2WWxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1831
 extraccio: "text-natiu"

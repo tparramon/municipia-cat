@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "JGL 20-01-2026 - Certificat d&#039;acord PUNT 16 - Ajudes a treballadors de la Corporació (Exp. 150/2025)."
 url: "https://begur.eadministracio.cat/preview-document/f0557e3f-3532-4c7e-be65-194cee8a4a5e"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmARnBv6nGjPniQIpIw9K1_jMC2iwCUxyUan7ovj8LMy-GCtqZ5ABKz9Qs7DQhXUVmxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtJfSxKVbbk012a5pYVZIEZp1lQrHlf27V7yBZAtZlZ03zjxcx-O-dkkHswhp79WVGxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 434
 extraccio: "text-natiu"

@@ -23,4 +23,4 @@ Av. Verdaguer, 35
 
 Tel.: 973680038
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2948435c475d48444c475d69454859464b45484d4c5a4c4e5c5b074a485d)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#55343f203b213438303b21153934253a373934313026303220277b363421)

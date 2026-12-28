@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43020"
 titol: "Anunci BOPT 17.12.2025 convocatòria"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/8ca54c62-b73e-42a7-ad26-5150e7b0821c"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqMjgNyNxbK3gjbwLTIH-DZOeEEpnET6CmiSw966EwyGaQEyg-hFx7HTRbMKJKEmSmxBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjeEwIS3wmoGA9qDjmpCMlTggcuIjMi2wzrmkEZW7eCJULO28FIS3ueVNKPuXwNps2xBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 9
 paraules: 4617
 extraccio: "text-natiu"

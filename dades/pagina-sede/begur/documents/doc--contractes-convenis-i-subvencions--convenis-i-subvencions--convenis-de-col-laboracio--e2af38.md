@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI de col•laboració entre l’Ajuntament de Begur, Càritas Diocesana de Girona i Càritas Parroquial de Palafrugell per al manteniment del Centre de distribució d’aliments (CDA) de Palafrugell (EXP. 1188/2019)"
 url: "https://begur.eadministracio.cat/preview-document/17fbdec4-66f4-46f0-9ff8-d6a0ef8095d9"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm6oGavb6Eh62FW0KDUKr9CV_dNdiTrw3GJ183o-3LzRInbEdTCnX2z8bRhEbzjBAmxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrcGQ0eeQ36RK4RQrU462466gN3Ta1QdCN4auStkRyprd-QDZTiGNsbiqmWonln6BGxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1481
 extraccio: "text-natiu"

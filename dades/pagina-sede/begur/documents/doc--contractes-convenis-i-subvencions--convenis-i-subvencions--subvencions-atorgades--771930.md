@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "CERTIFICAT PUNT 25 DE LA JGL 14-02-2023 -- Aprovació de bestreta de subvenció ACIT (Exp. 9/2023)"
 url: "https://begur.eadministracio.cat/preview-document/ae4c56c8-5aa8-4220-a3dd-75b4d8498f9f"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjzlzp2Yx2CVClpXB1u84hhewjDKWbtYGV9GwJGiA6IuUqWfTER_5jWS5ZMzxDzDS2xBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk0YPgewaoRTvigvp0uNhw1UpJw6Sk4CHbspMFNYE8FzA9v6ilTxvaKtI6K2_-NgQmxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 414
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI de col·laboració entre l&#039;Ajuntament de Begur i Càrtias per a la gestió del servei d&#039;intervenció educativa a la població de Begur durant el curs 2018 - 2019 (EXP. 1960/2018)"
 url: "https://begur.eadministracio.cat/preview-document/9ad5be62-8ff9-46c5-b642-735adc98011c"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtzcya85Ymjp3wYzLBJ_glx4Z4b08GZvS5umBJ5dF34FLOwzdlxIRh52P-qj_uNN6WxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo9cKGP_l5K-o8GBq8EaY-wD0t-Pm74MvKqRjjvQou3RL6G2c0auRuDNpXhxsQqSvWxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1378
 extraccio: "text-natiu"

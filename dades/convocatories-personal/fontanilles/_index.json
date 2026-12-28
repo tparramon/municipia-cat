@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/fontanilles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 4,
-  "amb_text": 2,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 2,
-  "pagines": 2,
+  "errors": 0,
+  "pagines": 18,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,19 +33,20 @@
    "titol": "1 plaça d'Assessor jurídic-tècnic de secretaria",
    "data": "2023-02-02",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/23/2023230817.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/23/2023230817.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/23/2023230817.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/23/2023230817.pdf",
+   "fitxer": "documents/CP-2023-eef531.md",
+   "pagines": 3,
+   "paraules": 1054,
+   "sha256": "2f12dc34bde6879a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/14364303",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-5c0e7a",
@@ -64,26 +65,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14364303"
+   "fitxa": "https://cido.diba.cat/oposicions/14364303",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-2ad713",
    "titol": "1 plaça d'Assessor jurídic-tècnic de secretaria — Bases específiques. Convocatòria (BOPG 243)",
    "data": "2022-12-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/243/2022243011580.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/243/2022243011580.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/243/2022243011580.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/243/2022243011580.pdf",
+   "fitxer": "documents/CP-2022-2ad713.md",
+   "pagines": 13,
+   "paraules": 6323,
+   "sha256": "e0b19486dc15ca7f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/14364303",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-08c9b2",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14364303"
+   "fitxa": "https://cido.diba.cat/oposicions/14364303",
+   "revisat_obsolet": null
   }
  ]
 }

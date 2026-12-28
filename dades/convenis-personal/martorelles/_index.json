@@ -1,0 +1,92 @@
+{
+ "municipi": {
+  "ine": "08115",
+  "nom": "Martorelles",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.martorelles.cat",
+  "slug_portal": "martorelles"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/martorelles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-28",
+ "resum": {
+  "total": 3,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 2,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2019-1fb12b",
+   "titol": "Ajuntament de Martorelles, personal laboral",
+   "data": "2019-02-04",
+   "url": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=840396&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=840396&type=01&language=ca_ES",
+   "fitxer": "documents/CV-2019-1fb12b.md",
+   "pagines": 2,
+   "paraules": 535,
+   "sha256": "8c923283298762fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/8555",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2002-295056",
+   "titol": "Ajuntament de Martorelles, personal laboral — Acord o pacte — 01/01/2002 - 31/12/2004 (DOGC 3740)",
+   "data": "2002-10-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/10/20021015/DOGC_20021015_019_028.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/10/20021015/DOGC_20021015_019_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/10/20021015/DOGC_20021015_019_028.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-1999-774fb0",
+   "titol": "Ajuntament de Martorelles, personal laboral — Acord o pacte — 1998 - 1999 (DOGC 2808)",
+   "data": "1999-01-19",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/1999/01/19990119/DOGC_19990119_020_029.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/1999/01/19990119/DOGC_19990119_020_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/1999/01/19990119/DOGC_19990119_020_029.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  }
+ ]
+}

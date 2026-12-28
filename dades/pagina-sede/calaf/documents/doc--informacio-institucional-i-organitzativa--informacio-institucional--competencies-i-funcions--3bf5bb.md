@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Montse Mases i Sala - Declaració de béns i activitats regidors/es Calaf"
 url: "https://calaf.eadministracio.cat/preview-document/819a6da0-4dee-4e03-aa55-7ebc90c7764e"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtmWGtwsVerRvzzs2oblz6s29xDnmi6Y7OgAuyIPl9Pnxs3OVcI32BBPa8dFfvs-zmxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj_A9uAz_sSZPwguRG3XLQ854s1AVLbGbq4pzBiou0MXYwghjcGmZSMkrlW1M8JEFGxBcahb6P1Bdm4H3A-xDMzi0XppI6jRIzLwZ9-5IFufhFXDhmd163HS0aFLRspNwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 943
 extraccio: "ocr"

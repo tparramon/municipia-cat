@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Omar Salcedo de la Torre - Declaració de béns i activitats regidors/es Calaf"
 url: "https://calaf.eadministracio.cat/preview-document/1d37584d-3cd3-4bee-b763-caa5e47c30c9"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJttYC2POGyre0G6rY4DIs1Chs0kacJwtCJCmuyw360Ero0_rL1aBWIKwAqaZBXTNimxBcahb6P1Bdm4H3A-xDMy3Zi-WxlxK0awWlA2uFwGwH0PxU3Y2oTNAxyXGysshGC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr9qnAbhGWgLl8rLBb1R7y7R-4rEi7aRgDSMuDCy_KSN135_893-b8ehyDvIn4E8B2xBcahb6P1Bdm4H3A-xDMzi0XppI6jRIzLwZ9-5IFufhFXDhmd163HS0aFLRspNwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 886
 extraccio: "ocr"

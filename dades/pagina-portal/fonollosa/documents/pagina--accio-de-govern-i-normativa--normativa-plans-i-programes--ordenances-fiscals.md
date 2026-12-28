@@ -6,14 +6,14 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08084"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/fonollosa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 203
+paraules: 310
 extraccio: "html"
 motor: "6"
 ---
-- [OOFF 1-IBI](https://seu-e.cat/documents/2891741/20458613/OOFF+1+IBI.pdf/56fd1dd4-69d2-4257-b6a0-c38dcb2b5f31)
+- [OOFF 1-IBI](https://seu-e.cat/documents/2891741/22295786/OOFF+1+IBI.pdf/08b979ea-e8ac-47da-8a00-ebedcb5156d1) *
 
 - [OOFF 2-IAE](https://www.seu-e.cat/documents/2891741/7836356/OOFF+2-IAE.pdf/c0b9e447-2b62-49cb-879a-49791fb71028)
 
@@ -61,8 +61,18 @@ motor: "6"
 
 - [OOFF 24-TAXA PER A LA PRESTACIO DE SERVEIS I REALITZACIÓ D' ACTIVITATS EDUCATIVES,ESPORT.I CULTURALS](https://seu-e.cat/documents/2891741/20458613/Fonollosa_ordenanca_fiscal_24_anonimitzada.pdf/babca11e-4fcc-41e0-b22c-98c67e8c4d74)
 
-- [OOFF 25_TAXA PER A LA PRESTACIÓ DE SERVEIS, UTILITZACIÓ I REALITZACIÓ D'ACTIVITATS ALS LOCALS DE TITULARITAT MUNICIPAL](https://seu-e.cat/documents/2891741/20458613/ooff+25_2026.pdf/d5acddc8-37fb-4300-af8c-66f33cb0383d)
+- [OOFF 25-TAXA PER A LA PRESTACIÓ DE SERVEIS, UTILITZACIÓ I REALITZACIÓ D'ACTIVITATS ALS LOCALS DE TITULARITAT MUNICIPAL](https://seu-e.cat/documents/2891741/20458613/ooff+25_2026.pdf/d5acddc8-37fb-4300-af8c-66f33cb0383d)
 
-- [OOFF 27_TAXA PER LA CESSIÓ TEMPORAL DE QUOTES DE PARTICIPACIÓ DE LES INSTAL·LACIONS SOLARS FOTOVOLTAIQUES MUNICIPALS](https://seu-e.cat/documents/2891741/20458613/OF_27.COMUNITATENERGETICA.pdf/3f6cd662-5fbf-4a33-9175-a30796a629de)
+- [OOFF 26-TAXA REGULADORA PER A LA PRESTACIÓ DEL SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS](https://seu-e.cat/documents/2891741/22295786/OOFF+26+GESTI%C3%93+RESIDUS.pdf/67b20e45-ab4d-434e-bc57-4c03a4e0ef35) *
 
-- [OOFF ORDENANÇA GENERAL DE GESTIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPALS ](https://seu-e.cat/documents/2891741/20458613/ORDENAN%C3%87A_GENERAL_GESTIO_ORGT_2026.pdf/3ed2e723-f112-42ad-a768-28d53d160838)
+- [OOFF 27-TAXA PER LA CESSIÓ TEMPORAL DE QUOTES DE PARTICIPACIÓ DE LES INSTAL·LACIONS SOLARS FOTOVOLTAIQUES MUNICIPALS](https://seu-e.cat/documents/2891741/20458613/OF_27.COMUNITATENERGETICA.pdf/3f6cd662-5fbf-4a33-9175-a30796a629de)
+
+- [OOFF ORDENANÇA GENERAL DE GESTIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPALS ](https://seu-e.cat/documents/2891741/22295786/ORDENAN%C3%87A_GENERAL_GESTIO_ORGT_2027.pdf/936c92ec-7ed2-4e24-a9a5-620ecb0934ad)*
+
+* Ordenances fiscals modificades per aquest 2027, les quals van ser aprovades pel Ple del 28 d’octubre de 2026 i entraran en vigor a partir del dia 1 de gener.
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22413551) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-11-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20525593) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-09-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18358302) | True |

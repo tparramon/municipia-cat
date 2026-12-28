@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "ANUNCI Concessió de subvenció directa al Club Nàutic Aiguablava. (EXP. 1349/2022)"
 url: "https://begur.eadministracio.cat/preview-document/2c12b40f-3f18-4e2e-86ae-d71675bd0417"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsVtCFIj1IEsWFj7lSe4_9i5UxHVOu_mI9OwTw4CEfmoffF6Yc1dil0Fb-lb8CGpwWxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgMdlll86WsNUZnDp8-lkUSCKa2QIBQGCtRttjqYMtkWwXvGKkyHzN4FjqFIdeNaLWxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 444
 extraccio: "text-natiu"

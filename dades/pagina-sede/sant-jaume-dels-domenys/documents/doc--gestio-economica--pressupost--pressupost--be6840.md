@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "Certificat acord Ple 21-09-2023 PMP 2n. trimestre 2023"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/50b2fc8e-89fa-41e2-b0b4-39c4f64bf0d3"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu5hkNrXiefCljEJuq4zrIyRjPlyGALPW1KPoxuMgduXIudzYrEsKHiTDhyGjvWZCmxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkb8PQPJpngbanFkYe93a7qqpqapLmk7AyrZh_VExj7ZT1Xvps5xreQN92ikm981LmxBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 1803
 extraccio: "text-natiu"

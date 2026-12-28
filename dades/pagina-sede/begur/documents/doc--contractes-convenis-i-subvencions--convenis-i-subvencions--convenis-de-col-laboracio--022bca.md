@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI entre l&#039;Ajuntament de Begur i Caritas Diocesana de Girona per el manteniment del centre de distribució d&#039;aliments (EXP. 1780/2018)"
 url: "https://begur.eadministracio.cat/preview-document/c3636458-69fb-43c6-816f-f13c133bd88e"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmuQ2bxEV-tHFfbjemJ6dQCyk1Bc_fInr-18l_PUJwf_8fBHmb9rDozFR9siq1LbS2xBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnpBDm8xSCHlh7LRv5wNYyHVTpnvD-1huktFiidbl-mfHu3xi7nh7xtp9WqFS9heZWxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1409
 extraccio: "ocr"

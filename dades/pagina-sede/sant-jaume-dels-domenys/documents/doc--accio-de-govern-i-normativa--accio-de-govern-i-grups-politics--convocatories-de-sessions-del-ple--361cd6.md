@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43137"
 titol: "Decret de la convocatòria"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/6dd0e964-945d-4fb6-b9b2-20fc960cd384"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuyvyjnQMYoBjtzw6wIto7GcUYeaPpcNeE_-gxq--uDsrFMZNm-jZew396OP14BECGxBcahb6P1Bdm4H3A-xDMyzJhgGf3EXuMO_7SpbKM1pV0lpj3hNWTQ0WxzQfCBaUm02mi32WSqO-c8WPmX8en0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpnZapoMMz5OSpd1VW1RSObxeX3NvPplB1k45hJfC7iQZ9LyvyrbRFqW4ZRkO0tYmWxBcahb6P1Bdm4H3A-xDMzmK3dHBBD1NnntJkurgDD2ck82c40zDOA3JjpPL2KlEkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 171
 extraccio: "text-natiu"

@@ -1,0 +1,39 @@
+---
+id: "PR-2021-fceda2"
+tipus: "pressupost"
+municipi: "17209"
+titol: "Pressupost i plantilla per a l'any 2021 — Aprovació inicial de modificació pressupostària — 3/21 (BOPG 119)"
+data: "2021-06-22"
+font:
+  url: "https://ssl4.ddgi.cat/bopV1/pdf/2021/119/202111905399.pdf"
+  pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2021/119/202111905399.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "cba7c1f538458323"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/11155747"
+---
+
+<!-- pàgina 1 -->
+
+# <u>Ajuntament de Vall-llobrega</u> 
+
+
+## **<u>ANUNCI</u>** 
+
+El Ple de l’Ajuntament de Vall-llobrega en sessió de data 10 de juny de 2021 ha aprovat inicialment la modificació de crèdits Núm. 3 del pressupost de l’exercici 2021, per la qual cosa d’acord amb el que preveu l’article 169.1 del Real Decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora de les bases de règim local, s’exposa al públic pel termini de quinze dies des de la publicació d’aquest anunci al BOP, durant el qual els interessats podran examinar-lo i formular les al·legacions que considerin oportunes 
+
+Si transcorregut aquest termini no s’ha presentat cap reclamació l’aprovació inicial esdevindrà definitiva sense necessitat de nou acord. 
+
+L’Alcalde, 
+
+Rufino Guirado Iruela 
+
+Vall-llobrega, signat i datat segons signatura electrònica 
+
+
+Ajuntament de Vall-llobrega. Plaça de la Vila, 3 17253 Vall-llobrega (Girona) Telf. 972315464   www. Vall-llobrega.cat   ajuntament@vall-llobrega.cat    Sig Document signat per CPISR-1 C Rufino Guirado Iruela en data 11/06/2021 
+
+<u>Signat per:</u> Diputació de Girona

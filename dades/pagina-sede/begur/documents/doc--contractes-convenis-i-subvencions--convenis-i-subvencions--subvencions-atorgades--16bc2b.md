@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "JGL 22-04-2025 - Certificat d&#039;acord PUNT 9.- Aprovació de la justificació de la subvenció atorgada a l&#039;Associació Gent Gran de Begur (Exp. 4064/2024)."
 url: "https://begur.eadministracio.cat/preview-document/5cd96970-f052-41e3-83eb-f1baf523c559"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrzh_Bf8nxqfLEPec4vr7PZx9HnyqkMOveabFzX5tSGSkrMGP-4fCy_2ysJ6NZBzjWxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJol-Anj167a5gynALP8pEfs4K3oWaSCb5md-JVGWcPrRrWUEKGtSUTP7-yhlUfyDsWxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 701
 extraccio: "text-natiu"

@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/espolla/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 7,
-  "amb_text": 4,
+  "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
-  "pagines": 4,
+  "errors": 0,
+  "pagines": 27,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12729873"
+   "fitxa": "https://cido.diba.cat/oposicions/12729873",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-c2da6f",
@@ -64,26 +65,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12729873"
+   "fitxa": "https://cido.diba.cat/oposicions/12729873",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-9b786b",
    "titol": "1 plaça d'Auxiliar administratiu (Àrea Intervenció Comptabilitat) — Bases específiques. Convocatòria (BOPG 244)",
    "data": "2022-12-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011531.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011531.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011531.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011531.pdf",
+   "fitxer": "documents/RP-2022-9b786b.md",
+   "pagines": 21,
+   "paraules": 8837,
+   "sha256": "1fcdc4716497598b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 21,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/12729873",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-c7376e",
@@ -102,26 +105,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12729873"
+   "fitxa": "https://cido.diba.cat/oposicions/12729873",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-4632c8",
    "titol": "1 plaça d'Auxiliar administratiu (Àrea Intervenció Comptabilitat) — Modificació — Habilitació i sistema de selecció (BOPG 102)",
    "data": "2022-05-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204770.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204770.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204770.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204770.pdf",
+   "fitxer": "documents/RP-2022-4632c8.md",
+   "pagines": 1,
+   "paraules": 441,
+   "sha256": "c13af2fc89fa41a5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/12729873",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-2ec432",
@@ -140,26 +145,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12729873"
+   "fitxa": "https://cido.diba.cat/oposicions/12729873",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-03c017",
    "titol": "1 plaça d'Auxiliar administratiu (Àrea Intervenció Comptabilitat) — Oferta pública (BOPG 250)",
    "data": "2021-12-31",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/250/2021250011180.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/250/2021250011180.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/250/2021250011180.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/250/2021250011180.pdf",
+   "fitxer": "documents/RP-2021-03c017.md",
+   "pagines": 1,
+   "paraules": 395,
+   "sha256": "3cf4ccdfe48031e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/12729873",
+   "revisat_obsolet": null
   }
  ]
 }

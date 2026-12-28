@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "Certificat acod Ple 23/09/2021 PMP 2º trimestre 2021"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/a018377d-8ff8-482e-9ec2-4a342b8acf6b"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvv6NK6mIaSBTdPLMnCVOZGbdK8WCTqSBRTaLGT_F8mRw0uxURVJ-1jaH6AlQ3OLMGxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpN5UBuT2YraGnJvbTMYQBoitFIBDa2vX59gs1AsbqLJEk-UMH9gsbFE-FU7vjpHzGxBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1851
 extraccio: "text-natiu"

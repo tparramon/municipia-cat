@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "43020"
 titol: "DECRET 2026-0224 [Decret d&#039;alcaldia de declaració de refugis climàtics]"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/56c0626f-71f6-4ad0-9080-845a9c5c8c88"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoJLyumcaditEKI_UkbyH6u72ph7Cw1LkK9faCHYmBLFT0pVZ4SsA4FRJLgpgEcDtWxBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJod0QudyQuStSZd25m3NxAIaReyva7YwaEOEJKnLZl2o9suu-ifLANUkumMkgJYEDmxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 899
 extraccio: "mixt"

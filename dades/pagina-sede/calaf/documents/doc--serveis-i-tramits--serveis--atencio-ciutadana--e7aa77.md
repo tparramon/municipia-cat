@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08031"
 titol: "AVANÇ DE POUM AvCALAF_Memoria_Annex-1_PPC-D"
 url: "https://calaf.eadministracio.cat/preview-document/1a68e9c4-743d-4fa3-bf2d-0847fe70ad46"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmtxKX0VP19X6G_RHVY0nLcYIwqjRDAM_-dEyo3iYjUWodDo67IRj63Jy1N05L3iSWxBcahb6P1Bdm4H3A-xDMy3Zi-WxlxK0awWlA2uFwGwH0PxU3Y2oTNAxyXGysshGC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvr6LaxWxqBWQp7G0X4XBTQBGuhTEY7LBtAofUv0qAGkm84fxYXY5oH4e-03r_moWmxBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 10
 paraules: 1644
 extraccio: "text-natiu"

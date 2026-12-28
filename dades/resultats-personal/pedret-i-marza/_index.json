@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/pedretimarza/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 11,
-  "amb_text": 7,
+  "amb_text": 11,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 4,
-  "pagines": 17,
+  "errors": 0,
+  "pagines": 50,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19311850"
+   "fitxa": "https://cido.diba.cat/oposicions/19311850",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-72d2ef",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19311850"
+   "fitxa": "https://cido.diba.cat/oposicions/19311850",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-7d027e",
@@ -83,45 +85,48 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19311850"
+   "fitxa": "https://cido.diba.cat/oposicions/19311850",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-8e1b8f",
    "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPG 76)",
    "data": "2025-04-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/76/20257603586.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/76/20257603586.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/76/20257603586.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/76/20257603586.pdf",
+   "fitxer": "documents/RP-2025-8e1b8f.md",
+   "pagines": 17,
+   "paraules": 5177,
+   "sha256": "674977171b28bf91",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 17,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/19311850",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-f31349",
    "titol": "1 plaça d'Agutzil-peó",
    "data": "2023-03-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/63/20236302318.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/63/20236302318.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/63/20236302318.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/63/20236302318.pdf",
+   "fitxer": "documents/RP-2023-f31349.md",
+   "pagines": 1,
+   "paraules": 336,
+   "sha256": "f693c6bff9bb5653",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13543540",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-ff5b0f",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13543540"
+   "fitxa": "https://cido.diba.cat/oposicions/13543540",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-999247",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13543540"
+   "fitxa": "https://cido.diba.cat/oposicions/13543540",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-b9b9d8",
@@ -178,26 +185,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13543540"
+   "fitxa": "https://cido.diba.cat/oposicions/13543540",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-4b247b",
    "titol": "1 plaça d'Agutzil-peó — Bases específiques. Convocatòria (BOPG 248)",
    "data": "2022-12-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/248/2022248012068.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/248/2022248012068.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/248/2022248012068.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/248/2022248012068.pdf",
+   "fitxer": "documents/RP-2022-4b247b.md",
+   "pagines": 14,
+   "paraules": 5482,
+   "sha256": "99852c9aa63db506",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 14,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13543540",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-e443f1",
@@ -216,26 +225,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13543540"
+   "fitxa": "https://cido.diba.cat/oposicions/13543540",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-cf667d",
    "titol": "1 plaça d'Agutzil-peó — Oferta pública (BOPG 102)",
    "data": "2022-05-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204759.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204759.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204759.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204759.pdf",
+   "fitxer": "documents/RP-2022-cf667d.md",
+   "pagines": 1,
+   "paraules": 259,
+   "sha256": "b1c732e06b3e1746",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13543540",
+   "revisat_obsolet": null
   }
  ]
 }

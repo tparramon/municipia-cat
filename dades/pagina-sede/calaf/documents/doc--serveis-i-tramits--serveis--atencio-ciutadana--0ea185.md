@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08031"
 titol: "AVANÇ DE POUM Plànos"
 url: "https://calaf.eadministracio.cat/preview-document/f4228788-69ab-4d98-a477-77199eb49a89"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj12YuN1tKWJiPDYWj3-Br5FKyGu3q0A_Q5Zv_8Sn0T2SHcuk_TCZMpOjBJl2AW8T2xBcahb6P1Bdm4H3A-xDMy3Zi-WxlxK0awWlA2uFwGwH0PxU3Y2oTNAxyXGysshGC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjTprCAfgublFoSo3RUHHmPJiwJyDEef_1Yum4bZ-6e8-1OQNSOQjrNGDhsHk1Y6w2xBcahb6P1Bdm4H3A-xDMzi0XppI6jRIzLwZ9-5IFufhFXDhmd163HS0aFLRspNwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 28
 paraules: 58181
 extraccio: "text-natiu"

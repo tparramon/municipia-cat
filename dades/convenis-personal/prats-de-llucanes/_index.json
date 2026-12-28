@@ -1,0 +1,72 @@
+{
+ "municipi": {
+  "ine": "08171",
+  "nom": "Prats de Lluçanès",
+  "comarca": "Lluçanès",
+  "provincia": "Barcelona",
+  "web": "https://pratsdellucanes.cat",
+  "slug_portal": "pratsdellucanes"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/pratsdellucanes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-28",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2026-d10140",
+   "titol": "Ajuntament de Prats de Lluçanès, personal funcionari i laboral",
+   "data": "2026-06-23",
+   "url": "http://bop.diba.cat/anunci/3960561",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3960561",
+   "fitxer": "documents/CV-2026-d10140.md",
+   "pagines": 2,
+   "paraules": 816,
+   "sha256": "a92f3575f34d3c26",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/7153461",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2017-238198",
+   "titol": "Ajuntament de Prats de Lluçanès, personal funcionari i laboral — Adhesió — 27/10/2016 - 31/12/2017 (BOPB 0)",
+   "data": "2017-07-11",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&07/062017000235.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&07/062017000235.pdf&1",
+   "fitxer": "documents/CV-2017-238198.md",
+   "pagines": 2,
+   "paraules": 821,
+   "sha256": "8d5cb31ab6117854",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/7153461",
+   "revisat_obsolet": null
+  }
+ ]
+}

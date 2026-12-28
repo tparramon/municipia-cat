@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/elbruc/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 4,
   "amb_text": 3,
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/9126543"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/9126543",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2019-f5f77f",
@@ -64,7 +65,8 @@
    "finestra": "1–5, 16–17, 19–20, 27–28, 35–36",
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/9126543"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/9126543",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2012-f19f7b",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 28,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/15321"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/15321",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2010-22f7a3",
@@ -97,12 +100,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/01/20100122/BOPB_20100122_042_054.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/01/20100122/BOPB_20100122_042_054.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/01/20100122/BOPB_20100122_042_054.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/01/20100122/BOPB_20100122_042_054.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

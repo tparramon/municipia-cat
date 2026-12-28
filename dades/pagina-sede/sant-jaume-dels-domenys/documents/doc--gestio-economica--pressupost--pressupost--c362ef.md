@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "Certificat Ple PMP 1R TRIMESTRE 2024"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/1bbd1fbd-fd84-4470-9e2f-db7a3bb8271d"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs9vcTy5fhZ8cg9oe2Y8AvrhEsO76qm3PYxj3HqRocffmTNPhx5DR-J2TAa3gI2gxWxBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnW1DOs1YOVCFRjS-yr_auyODnfJyheTgJs7RYd25mtyONuQSjbqMMwJV3NlhUcs0WxBcahb6P1Bdm4H3A-xDMzmK3dHBBD1NnntJkurgDD2ck82c40zDOA3JjpPL2KlEkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 1795
 extraccio: "text-natiu"

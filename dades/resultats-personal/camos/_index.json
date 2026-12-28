@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/camos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 6,
-  "amb_text": 3,
+  "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
-  "pagines": 3,
+  "errors": 0,
+  "pagines": 13,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,19 +33,20 @@
    "titol": "1 plaça d'Auxiliar administratiu",
    "data": "2024-02-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/41/20244101491.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/41/20244101491.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/41/20244101491.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/41/20244101491.pdf",
+   "fitxer": "documents/RP-2024-2d2e09.md",
+   "pagines": 1,
+   "paraules": 203,
+   "sha256": "c69b277feea1109b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13543383",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-ef08f8",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13543383"
+   "fitxa": "https://cido.diba.cat/oposicions/13543383",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-3fa9de",
@@ -83,26 +85,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13543383"
+   "fitxa": "https://cido.diba.cat/oposicions/13543383",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-7146eb",
    "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPG 235)",
    "data": "2022-12-12",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/235/2022235010708.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/235/2022235010708.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/235/2022235010708.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/235/2022235010708.pdf",
+   "fitxer": "documents/RP-2022-7146eb.md",
+   "pagines": 8,
+   "paraules": 3651,
+   "sha256": "64561e747d3101e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13543383",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-1fd0d0",
@@ -121,26 +125,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13543383"
+   "fitxa": "https://cido.diba.cat/oposicions/13543383",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-784a0a",
    "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPG 102)",
    "data": "2022-05-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204738.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204738.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204738.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/102/202210204738.pdf",
+   "fitxer": "documents/RP-2022-784a0a.md",
+   "pagines": 1,
+   "paraules": 394,
+   "sha256": "5a0734862f00a350",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13543383",
+   "revisat_obsolet": null
   }
  ]
 }

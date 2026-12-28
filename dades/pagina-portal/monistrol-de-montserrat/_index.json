@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 386,
@@ -2318,20 +2318,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/720124/21215611/2025.zip/1af2efcc-7b90-43c5-a575-4f917e8f876d (https://seu-e.cat/documents/720124/21215611/2025.zip/1af2efcc-7b90-43c5-a575-4f917e8f876d: ZIP que no sabem llegir a https://seu-e.cat/documents/720124/21215611/2025.zip/1af2efcc-7b90-43c5-a575-4f917e8f876d)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b6e9db",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08127",
-   "titol": "Exercici 2020",
-   "url": "https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7",
-   "data": "2020",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7 (https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7: ZIP que no sabem llegir a https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3130b2",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2377,21 +2363,6 @@
    "pdf": "https://seu-e.cat/documents/720124/21215884/JDG+15112026+21_26.pdf/df08de6c-8bd6-4673-97bb-630ef9eba134"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--989e16",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08127",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/720124/21215884/JDG+14092026+19_26.pdf/e8f72a58-b5f8-4ed2-b3d6-3d76a9d48c0c",
-   "pagines": 9,
-   "paraules": 5231,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--989e16.md",
-   "pdf": "https://seu-e.cat/documents/720124/21215884/JDG+14092026+19_26.pdf/e8f72a58-b5f8-4ed2-b3d6-3d76a9d48c0c"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--53b183",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2407,6 +2378,21 @@
    "pdf": "https://seu-e.cat/documents/720124/21215884/JDG+01102026+20_26.pdf/4903dff0-c5a6-44c5-b89c-f1f7ec208a04"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--989e16",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08127",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/720124/21215884/JDG+14092026+19_26.pdf/e8f72a58-b5f8-4ed2-b3d6-3d76a9d48c0c",
+   "pagines": 9,
+   "paraules": 5231,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--989e16.md",
+   "pdf": "https://seu-e.cat/documents/720124/21215884/JDG+14092026+19_26.pdf/e8f72a58-b5f8-4ed2-b3d6-3d76a9d48c0c"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--27a328",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2420,6 +2406,21 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--27a328.md",
    "pdf": "https://seu-e.cat/documents/720124/21215884/JDG+31082026+18_26.pdf/7f8a17dc-2966-446c-ad7d-96202a309461"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d3cffb",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08127",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/720124/21215884/17+17082026.pdf",
+   "pagines": 19,
+   "paraules": 9765,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d3cffb.md",
+   "pdf": "https://seu-e.cat/documents/720124/21215884/17+17082026.pdf"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--48dc19",
@@ -2452,21 +2453,6 @@
    "pdf": "https://seu-e.cat/documents/720124/21215884/15+17072026.pdf/19bf0ac7-9b91-47d8-9813-a4ee8dff53e8"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d3cffb",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08127",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/720124/21215884/17+17082026.pdf",
-   "pagines": 19,
-   "paraules": 9765,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d3cffb.md",
-   "pdf": "https://seu-e.cat/documents/720124/21215884/17+17082026.pdf"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--175b77",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2482,21 +2468,6 @@
    "pdf": "https://seu-e.cat/documents/720124/21215884/14+02072026.pdf/95d118ce-3792-4500-9ffe-8e93bdf6fee2"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--202372",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08127",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/720124/21215884/12+18062026.pdf/d9c08782-f469-43a3-9fac-f781468917a3",
-   "pagines": 28,
-   "paraules": 16819,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--202372.md",
-   "pdf": "https://seu-e.cat/documents/720124/21215884/12+18062026.pdf/d9c08782-f469-43a3-9fac-f781468917a3"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--668bdc",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2510,6 +2481,21 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--668bdc.md",
    "pdf": "https://seu-e.cat/documents/720124/21215884/13+25062026.pdf/0f663d25-a1bb-4379-9638-c9a147f79fb6"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--202372",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08127",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/720124/21215884/12+18062026.pdf/d9c08782-f469-43a3-9fac-f781468917a3",
+   "pagines": 28,
+   "paraules": 16819,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--202372.md",
+   "pdf": "https://seu-e.cat/documents/720124/21215884/12+18062026.pdf/d9c08782-f469-43a3-9fac-f781468917a3"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--907a99",
@@ -2528,21 +2514,6 @@
    "pdf": "https://seu-e.cat/documents/720124/21215884/2026+11+04062026.pdf/66d35d61-38f7-46f6-af7a-fefde3a9c436"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--17eea6",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08127",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/720124/21215611/9+07052026.pdf/694bab72-9e15-4dbd-b3d6-96feda7d4b0b",
-   "pagines": 27,
-   "paraules": 14999,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--17eea6.md",
-   "pdf": "https://seu-e.cat/documents/720124/21215611/9+07052026.pdf/694bab72-9e15-4dbd-b3d6-96feda7d4b0b"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7e7737",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2558,6 +2529,21 @@
    "pdf": "https://seu-e.cat/documents/720124/21215884/10+22052026.pdf/8b42d72e-7713-48fe-acc0-3736e495c154"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--17eea6",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08127",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/720124/21215611/9+07052026.pdf/694bab72-9e15-4dbd-b3d6-96feda7d4b0b",
+   "pagines": 27,
+   "paraules": 14999,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--17eea6.md",
+   "pdf": "https://seu-e.cat/documents/720124/21215611/9+07052026.pdf/694bab72-9e15-4dbd-b3d6-96feda7d4b0b"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--94930c",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2571,22 +2557,6 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--94930c.md",
    "pdf": "https://seu-e.cat/documents/720124/21215884/8+23042026.pdf/8009b384-4989-4971-9e9a-7ef00a63b9ca"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2267e6",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08127",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/720124/21215884/6+26+3+2026.pdf/fd20c747-8d6d-45cc-806b-159cc87af61c",
-   "pagines": 30,
-   "paraules": 16959,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2267e6.md",
-   "data": "2026",
-   "pdf": "https://seu-e.cat/documents/720124/21215884/6+26+3+2026.pdf/fd20c747-8d6d-45cc-806b-159cc87af61c"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--aa3fd4",
@@ -2605,6 +2575,22 @@
    "pdf": "https://seu-e.cat/documents/720124/21215884/7+9+4+2026.pdf/29a60396-3888-4ade-93eb-feb43b91596e"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2267e6",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08127",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/720124/21215884/6+26+3+2026.pdf/fd20c747-8d6d-45cc-806b-159cc87af61c",
+   "pagines": 30,
+   "paraules": 16959,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2267e6.md",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/720124/21215884/6+26+3+2026.pdf/fd20c747-8d6d-45cc-806b-159cc87af61c"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--093328",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2619,6 +2605,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--093328.md",
    "data": "2026",
    "pdf": "https://seu-e.cat/documents/720124/21215884/5+11+3+2026.pdf/4b36d40f-32d6-46cf-b4c7-db7f6428734f"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1c6dc5",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08127",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/720124/21215884/4+25+2+2026.pdf/fe333ff1-53d5-4763-a302-984655609728",
+   "pagines": 15,
+   "paraules": 8464,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1c6dc5.md",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/720124/21215884/4+25+2+2026.pdf/fe333ff1-53d5-4763-a302-984655609728"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0d82e9",
@@ -2637,20 +2639,20 @@
    "pdf": "https://seu-e.cat/documents/720124/21215884/2+27+1+2026.pdf/33c3cb25-ccb8-4abf-85a9-dbb53676b63e"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1c6dc5",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--295787",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08127",
    "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/720124/21215884/4+25+2+2026.pdf/fe333ff1-53d5-4763-a302-984655609728",
-   "pagines": 15,
-   "paraules": 8464,
+   "url": "https://seu-e.cat/documents/720124/21215884/1+13+1+2026.pdf/c02b4c3a-51bb-4bfb-8b1c-584251a484ee",
+   "pagines": 8,
+   "paraules": 3287,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1c6dc5.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--295787.md",
    "data": "2026",
-   "pdf": "https://seu-e.cat/documents/720124/21215884/4+25+2+2026.pdf/fe333ff1-53d5-4763-a302-984655609728"
+   "pdf": "https://seu-e.cat/documents/720124/21215884/1+13+1+2026.pdf/c02b4c3a-51bb-4bfb-8b1c-584251a484ee"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--909290",
@@ -2863,20 +2865,22 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/720124/21635564/DESEMBRE+25.csv/2d6f3fa4-e854-41e6-9012-29d895637c9f"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--295787",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d1c97c",
    "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "08127",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/720124/21215884/1+13+1+2026.pdf/c02b4c3a-51bb-4bfb-8b1c-584251a484ee",
-   "pagines": 8,
-   "paraules": 3287,
-   "extraccio": "text-natiu",
+   "titol": "Gener",
+   "url": "https://seu-e.cat/documents/720124/16664156/export_table_126664568++-+Gener+2024.xlsx/e0986a32-0e51-4efa-965d-2b2ad02a3764",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/720124/16664156/export_table_126664568++-+Gener+2024.xlsx/e0986a32-0e51-4efa-965d-2b2ad02a3764",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1336,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "a2abcc13555b99b5394cd8134df89da44c84e5b8d5f794254bf36c84f299f89a",
+   "format": "xlsx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--295787.md",
-   "data": "2026",
-   "pdf": "https://seu-e.cat/documents/720124/21215884/1+13+1+2026.pdf/c02b4c3a-51bb-4bfb-8b1c-584251a484ee"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d1c97c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--1d8110",
@@ -2897,24 +2901,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--1d8110.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d1c97c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Gener",
-   "url": "https://seu-e.cat/documents/720124/16664156/export_table_126664568++-+Gener+2024.xlsx/e0986a32-0e51-4efa-965d-2b2ad02a3764",
-   "data": "2024",
-   "pdf": "https://seu-e.cat/documents/720124/16664156/export_table_126664568++-+Gener+2024.xlsx/e0986a32-0e51-4efa-965d-2b2ad02a3764",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1336,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "a2abcc13555b99b5394cd8134df89da44c84e5b8d5f794254bf36c84f299f89a",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d1c97c.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3a81f8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -2931,6 +2917,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3a81f8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8ebe58",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Maig",
+   "url": "https://seu-e.cat/documents/720124/16664156/Maig+2024/3de9774b-f71c-418c-b519-03e6acdd3ea7",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/720124/16664156/Maig+2024/3de9774b-f71c-418c-b519-03e6acdd3ea7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1705,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "92d6314237c5f5e7afcdb3787c47244349462d7de39269b76e7408c404dc4e66",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8ebe58.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--fdc265",
@@ -2969,24 +2973,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--4ed840.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8ebe58",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Maig",
-   "url": "https://seu-e.cat/documents/720124/16664156/Maig+2024/3de9774b-f71c-418c-b519-03e6acdd3ea7",
-   "data": "2024",
-   "pdf": "https://seu-e.cat/documents/720124/16664156/Maig+2024/3de9774b-f71c-418c-b519-03e6acdd3ea7",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1705,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "92d6314237c5f5e7afcdb3787c47244349462d7de39269b76e7408c404dc4e66",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8ebe58.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--745182",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3003,6 +2989,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--745182.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e132e2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Setembre",
+   "url": "https://seu-e.cat/documents/720124/16664156/Setembre+2024/0fa102df-bbec-4173-98d8-15ba76aef35d",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/720124/16664156/Setembre+2024/0fa102df-bbec-4173-98d8-15ba76aef35d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1080,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "9d10c1be0a87ac37cb9c568e2a137111e0bbeaaa43215be15860be61dfa130f3",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e132e2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--25aca8",
@@ -3065,24 +3069,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e6cae1.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e132e2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Setembre",
-   "url": "https://seu-e.cat/documents/720124/16664156/Setembre+2024/0fa102df-bbec-4173-98d8-15ba76aef35d",
-   "data": "2024",
-   "pdf": "https://seu-e.cat/documents/720124/16664156/Setembre+2024/0fa102df-bbec-4173-98d8-15ba76aef35d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1080,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "9d10c1be0a87ac37cb9c568e2a137111e0bbeaaa43215be15860be61dfa130f3",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e132e2.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ea9c06",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3099,24 +3085,6 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ea9c06.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6278cb",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Abril",
-   "url": "https://www.seu-e.cat/documents/720124/16261769/ABRIL/3e5aa99c-64b6-4bbf-8608-00d44523f3fa",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/720124/16261769/ABRIL/3e5aa99c-64b6-4bbf-8608-00d44523f3fa",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1874,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "2d5d4d58cdab0c2f9c239de52032f87dd3e4dffe2157a821f87d0b81f76ef89f",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6278cb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6f4e73",
@@ -3137,6 +3105,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6f4e73.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6278cb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Abril",
+   "url": "https://www.seu-e.cat/documents/720124/16261769/ABRIL/3e5aa99c-64b6-4bbf-8608-00d44523f3fa",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/720124/16261769/ABRIL/3e5aa99c-64b6-4bbf-8608-00d44523f3fa",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1874,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "2d5d4d58cdab0c2f9c239de52032f87dd3e4dffe2157a821f87d0b81f76ef89f",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6278cb.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--2ba219",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3153,6 +3139,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--2ba219.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9f3cf0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Juny",
+   "url": "https://www.seu-e.cat/documents/720124/16261769/JUNY.xlsx/b976a330-c108-46b9-9508-78d24810510a",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/720124/16261769/JUNY.xlsx/b976a330-c108-46b9-9508-78d24810510a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1728,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "a4a119932727268c7bf04056d10dbe283953ee959e1ffbdfb954b8b8bdda8763",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9f3cf0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9c8d5d",
@@ -3185,24 +3189,6 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--1e7157.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9f3cf0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Juny",
-   "url": "https://www.seu-e.cat/documents/720124/16261769/JUNY.xlsx/b976a330-c108-46b9-9508-78d24810510a",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/720124/16261769/JUNY.xlsx/b976a330-c108-46b9-9508-78d24810510a",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1728,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "a4a119932727268c7bf04056d10dbe283953ee959e1ffbdfb954b8b8bdda8763",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9f3cf0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e0a0a1",
@@ -3295,24 +3281,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b59d45.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--801949",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Març",
-   "url": "https://www.seu-e.cat/documents/720124/16266389/MAR%C3%87.xlsx/b9eb0562-e416-4bb5-82ee-257262fadc78",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/720124/16266389/MAR%C3%87.xlsx/b9eb0562-e416-4bb5-82ee-257262fadc78",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1601,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "ce778bb59b5f171fa7493403535fa55e57c3f0b2d22b5f04e07da0be91760ca3",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--801949.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--926015",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3329,6 +3297,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--926015.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--801949",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Març",
+   "url": "https://www.seu-e.cat/documents/720124/16266389/MAR%C3%87.xlsx/b9eb0562-e416-4bb5-82ee-257262fadc78",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/720124/16266389/MAR%C3%87.xlsx/b9eb0562-e416-4bb5-82ee-257262fadc78",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1601,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "ce778bb59b5f171fa7493403535fa55e57c3f0b2d22b5f04e07da0be91760ca3",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--801949.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--270fb1",
@@ -3349,24 +3335,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--270fb1.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b284c6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Juny",
-   "url": "https://seu-e.cat/documents/720124/16266389/export_table_332122803+-juny+2022.xlsx/a7a02685-eb13-4052-9bab-1219ba275578",
-   "data": "2022",
-   "pdf": "https://seu-e.cat/documents/720124/16266389/export_table_332122803+-juny+2022.xlsx/a7a02685-eb13-4052-9bab-1219ba275578",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1025,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "80eae063144ff6f917df2e5ef8f7a703b8efcc33c76ad1b59038f8ec33ebdf67",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b284c6.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3327b9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3383,6 +3351,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3327b9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b284c6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Juny",
+   "url": "https://seu-e.cat/documents/720124/16266389/export_table_332122803+-juny+2022.xlsx/a7a02685-eb13-4052-9bab-1219ba275578",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/720124/16266389/export_table_332122803+-juny+2022.xlsx/a7a02685-eb13-4052-9bab-1219ba275578",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1025,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "80eae063144ff6f917df2e5ef8f7a703b8efcc33c76ad1b59038f8ec33ebdf67",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b284c6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--327b60",
@@ -3403,24 +3389,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--327b60.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--542599",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Setembre",
-   "url": "https://seu-e.cat/documents/720124/16266389/export_table_103962691+-+septembre+2022.xlsx/87bdc3d0-50d8-47b9-ac85-1bae83ce3220",
-   "data": "2022",
-   "pdf": "https://seu-e.cat/documents/720124/16266389/export_table_103962691+-+septembre+2022.xlsx/87bdc3d0-50d8-47b9-ac85-1bae83ce3220",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1517,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "a94690f8b7d21e73cd879c75546f1329add29b74146c0a55a9e71231c387252c",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--542599.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--288cb8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3437,6 +3405,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--288cb8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--542599",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Setembre",
+   "url": "https://seu-e.cat/documents/720124/16266389/export_table_103962691+-+septembre+2022.xlsx/87bdc3d0-50d8-47b9-ac85-1bae83ce3220",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/720124/16266389/export_table_103962691+-+septembre+2022.xlsx/87bdc3d0-50d8-47b9-ac85-1bae83ce3220",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1517,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "a94690f8b7d21e73cd879c75546f1329add29b74146c0a55a9e71231c387252c",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--542599.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--331c75",
@@ -3457,24 +3443,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--331c75.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c33466",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Desembre",
-   "url": "https://seu-e.cat/documents/720124/16266389/export_table_79271345+-+decembre+2022.xlsx/ef390a46-0c62-4e6c-a34e-13e51b8ff27d",
-   "data": "2022",
-   "pdf": "https://seu-e.cat/documents/720124/16266389/export_table_79271345+-+decembre+2022.xlsx/ef390a46-0c62-4e6c-a34e-13e51b8ff27d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1367,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "3bba32302393decf13bf5f6492f09c26eecede19e7104b6a97c7eefd8e44d67b",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c33466.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9009ef",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3491,6 +3459,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9009ef.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c33466",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Desembre",
+   "url": "https://seu-e.cat/documents/720124/16266389/export_table_79271345+-+decembre+2022.xlsx/ef390a46-0c62-4e6c-a34e-13e51b8ff27d",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/720124/16266389/export_table_79271345+-+decembre+2022.xlsx/ef390a46-0c62-4e6c-a34e-13e51b8ff27d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1367,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "3bba32302393decf13bf5f6492f09c26eecede19e7104b6a97c7eefd8e44d67b",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c33466.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3b9334",
@@ -3511,24 +3497,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3b9334.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6ae74d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Març",
-   "url": "https://seu-e.cat/documents/720124/16664151/export_table_1197177477+-+mar%C3%A7+2021.xlsx/696b8e37-fb78-40fa-8415-4bec732e18d5",
-   "data": "2021",
-   "pdf": "https://seu-e.cat/documents/720124/16664151/export_table_1197177477+-+mar%C3%A7+2021.xlsx/696b8e37-fb78-40fa-8415-4bec732e18d5",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1314,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "5afb2a09ca08c9c3a5a5b43264c477fc940c449d78357026047299ecff3e53e2",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6ae74d.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--71fbd0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3545,6 +3513,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--71fbd0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6ae74d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Març",
+   "url": "https://seu-e.cat/documents/720124/16664151/export_table_1197177477+-+mar%C3%A7+2021.xlsx/696b8e37-fb78-40fa-8415-4bec732e18d5",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/720124/16664151/export_table_1197177477+-+mar%C3%A7+2021.xlsx/696b8e37-fb78-40fa-8415-4bec732e18d5",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1314,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "5afb2a09ca08c9c3a5a5b43264c477fc940c449d78357026047299ecff3e53e2",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6ae74d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--cdfe16",
@@ -3565,6 +3551,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--cdfe16.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b6e9db",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08127",
+   "titol": "Exercici 2020",
+   "url": "https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7",
+   "data": "2020",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7 (https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7: ZIP que no sabem llegir a https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--88d91f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3581,24 +3581,6 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--88d91f.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--82af02",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Maig",
-   "url": "https://seu-e.cat/documents/720124/16664151/export_table_2020080755+-+maig+2021.xlsx/e06b5623-ff69-4101-be50-76ecb046ef42",
-   "data": "2021",
-   "pdf": "https://seu-e.cat/documents/720124/16664151/export_table_2020080755+-+maig+2021.xlsx/e06b5623-ff69-4101-be50-76ecb046ef42",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1301,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "17b82e6a7a920326ede72ae2788301fe539d6cd511fa7b224fcbb128aae55610",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--82af02.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--00ea1d",
@@ -3619,24 +3601,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--00ea1d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a1fa24",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Setembre",
-   "url": "https://seu-e.cat/documents/720124/16664151/export_table_1695862464+-+septembre+2021.xlsx/63928acf-0a93-44df-a322-f433d6beb2ad",
-   "data": "2021",
-   "pdf": "https://seu-e.cat/documents/720124/16664151/export_table_1695862464+-+septembre+2021.xlsx/63928acf-0a93-44df-a322-f433d6beb2ad",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1242,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "8d5ff91538e4d4805b9eafb8e572a92e7c8a2c62c77f1389e7747a74a59db297",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a1fa24.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e0e959",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3655,22 +3619,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e0e959.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--18938e",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a1fa24",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "08127",
-   "titol": "Novembre",
-   "url": "https://seu-e.cat/documents/720124/16664151/export_table_1935035444+-+novembre+2021.xlsx/394bdcc8-840d-4dad-9fad-093c17f39d30",
+   "titol": "Setembre",
+   "url": "https://seu-e.cat/documents/720124/16664151/export_table_1695862464+-+septembre+2021.xlsx/63928acf-0a93-44df-a322-f433d6beb2ad",
    "data": "2021",
-   "pdf": "https://seu-e.cat/documents/720124/16664151/export_table_1935035444+-+novembre+2021.xlsx/394bdcc8-840d-4dad-9fad-093c17f39d30",
+   "pdf": "https://seu-e.cat/documents/720124/16664151/export_table_1695862464+-+septembre+2021.xlsx/63928acf-0a93-44df-a322-f433d6beb2ad",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1328,
+   "paraules": 1242,
    "pagines": null,
    "extraccio": "xlsx",
-   "sha256": "2b1df333cf0726737d0880971aaf6c7e07df18481206601356de9c58828d77dc",
+   "sha256": "8d5ff91538e4d4805b9eafb8e572a92e7c8a2c62c77f1389e7747a74a59db297",
    "format": "xlsx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--18938e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a1fa24.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--dc0c6a",
@@ -3691,6 +3655,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--dc0c6a.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--18938e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Novembre",
+   "url": "https://seu-e.cat/documents/720124/16664151/export_table_1935035444+-+novembre+2021.xlsx/394bdcc8-840d-4dad-9fad-093c17f39d30",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/720124/16664151/export_table_1935035444+-+novembre+2021.xlsx/394bdcc8-840d-4dad-9fad-093c17f39d30",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1328,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "2b1df333cf0726737d0880971aaf6c7e07df18481206601356de9c58828d77dc",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--18938e.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a46eb0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3707,24 +3689,6 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a46eb0.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5921c0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Febrer",
-   "url": "https://seu-e.cat/documents/720124/16664123/export_table_578285356+-febre+2020.xlsx/d830e662-1388-4961-ad76-68c5ce0aadbc",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/720124/16664123/export_table_578285356+-febre+2020.xlsx/d830e662-1388-4961-ad76-68c5ce0aadbc",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1067,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "ea44abbfdeec25de0d0c6ee1cf25a36a132c2a56129318e7a8b5ae3130cee946",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5921c0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9507c4",
@@ -3745,6 +3709,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9507c4.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5921c0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Febrer",
+   "url": "https://seu-e.cat/documents/720124/16664123/export_table_578285356+-febre+2020.xlsx/d830e662-1388-4961-ad76-68c5ce0aadbc",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/720124/16664123/export_table_578285356+-febre+2020.xlsx/d830e662-1388-4961-ad76-68c5ce0aadbc",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1067,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "ea44abbfdeec25de0d0c6ee1cf25a36a132c2a56129318e7a8b5ae3130cee946",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5921c0.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8a359a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3761,24 +3743,6 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8a359a.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5ae9cf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Maig",
-   "url": "https://seu-e.cat/documents/720124/16664123/export_table_1892178875+-+maig+2020.xlsx/2f15e543-ed04-4f34-aa7a-f2d6514c29ee",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/720124/16664123/export_table_1892178875+-+maig+2020.xlsx/2f15e543-ed04-4f34-aa7a-f2d6514c29ee",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 932,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "88ce6a314c7b653bf0f474f5620e7f6327a88d615e368f3d0b06866e50043aff",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5ae9cf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--31b9ac",
@@ -3799,6 +3763,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--31b9ac.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5ae9cf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Maig",
+   "url": "https://seu-e.cat/documents/720124/16664123/export_table_1892178875+-+maig+2020.xlsx/2f15e543-ed04-4f34-aa7a-f2d6514c29ee",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/720124/16664123/export_table_1892178875+-+maig+2020.xlsx/2f15e543-ed04-4f34-aa7a-f2d6514c29ee",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 932,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "88ce6a314c7b653bf0f474f5620e7f6327a88d615e368f3d0b06866e50043aff",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5ae9cf.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0ab733",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3815,24 +3797,6 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0ab733.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--244361",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Agost",
-   "url": "https://seu-e.cat/documents/720124/16664123/export_table_1547729211+-+agost+2020.xlsx/4ad2d22c-b175-4e04-a2c5-e1d8b8630e25",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/720124/16664123/export_table_1547729211+-+agost+2020.xlsx/4ad2d22c-b175-4e04-a2c5-e1d8b8630e25",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 652,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "af1c018ff82395e3411f99dbe479d02baa111f79ac8b5f563df1840380c71ef4",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--244361.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0ad22f",
@@ -3853,22 +3817,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0ad22f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c6aa89",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--244361",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "08127",
-   "titol": "Octubre",
-   "url": "https://seu-e.cat/documents/720124/16664123/export_table_999090382+-octube+2020.xlsx/582d7c4c-7b82-420a-92aa-9d3ee0934338",
+   "titol": "Agost",
+   "url": "https://seu-e.cat/documents/720124/16664123/export_table_1547729211+-+agost+2020.xlsx/4ad2d22c-b175-4e04-a2c5-e1d8b8630e25",
    "data": "2020",
-   "pdf": "https://seu-e.cat/documents/720124/16664123/export_table_999090382+-octube+2020.xlsx/582d7c4c-7b82-420a-92aa-9d3ee0934338",
+   "pdf": "https://seu-e.cat/documents/720124/16664123/export_table_1547729211+-+agost+2020.xlsx/4ad2d22c-b175-4e04-a2c5-e1d8b8630e25",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1865,
+   "paraules": 652,
    "pagines": null,
    "extraccio": "xlsx",
-   "sha256": "406d764202db13c005d85ee0866f6e372ef92629f27d62ff5e40e4fea6b07310",
+   "sha256": "af1c018ff82395e3411f99dbe479d02baa111f79ac8b5f563df1840380c71ef4",
    "format": "xlsx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c6aa89.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--244361.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--77e61a",
@@ -3887,6 +3851,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--77e61a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c6aa89",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Octubre",
+   "url": "https://seu-e.cat/documents/720124/16664123/export_table_999090382+-octube+2020.xlsx/582d7c4c-7b82-420a-92aa-9d3ee0934338",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/720124/16664123/export_table_999090382+-octube+2020.xlsx/582d7c4c-7b82-420a-92aa-9d3ee0934338",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1865,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "406d764202db13c005d85ee0866f6e372ef92629f27d62ff5e40e4fea6b07310",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c6aa89.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--580b84",
@@ -3979,24 +3961,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d4c3f0.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--79cb39",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Maig",
-   "url": "https://seu-e.cat/documents/720124/16664107/export_table_1829978032+-+maig+2019.xlsx/903384a9-e10e-4579-b53e-a9ab0b233a67",
-   "data": "2019",
-   "pdf": "https://seu-e.cat/documents/720124/16664107/export_table_1829978032+-+maig+2019.xlsx/903384a9-e10e-4579-b53e-a9ab0b233a67",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1045,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "88ca97174c4f85cc715d05a82325fefd4766711461b73dd832d20df1b43fc57e",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--79cb39.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--7c40b9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -4013,6 +3977,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--7c40b9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--79cb39",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Maig",
+   "url": "https://seu-e.cat/documents/720124/16664107/export_table_1829978032+-+maig+2019.xlsx/903384a9-e10e-4579-b53e-a9ab0b233a67",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/720124/16664107/export_table_1829978032+-+maig+2019.xlsx/903384a9-e10e-4579-b53e-a9ab0b233a67",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1045,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "88ca97174c4f85cc715d05a82325fefd4766711461b73dd832d20df1b43fc57e",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--79cb39.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--267087",
@@ -4105,24 +4087,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--cf9229.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--4429e9",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Desembre",
-   "url": "https://seu-e.cat/documents/720124/16664107/export_table_1567196688+-decembre+2019.xlsx/0e58f5c4-667c-4ba9-b498-f8961b5873fb",
-   "data": "2019",
-   "pdf": "https://seu-e.cat/documents/720124/16664107/export_table_1567196688+-decembre+2019.xlsx/0e58f5c4-667c-4ba9-b498-f8961b5873fb",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1017,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "2009da9991dbe154bbd7fe40346034aba6e770e3f6316a9e5469e51e46cc961e",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--4429e9.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f14e4a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -4139,6 +4103,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f14e4a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--4429e9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Desembre",
+   "url": "https://seu-e.cat/documents/720124/16664107/export_table_1567196688+-decembre+2019.xlsx/0e58f5c4-667c-4ba9-b498-f8961b5873fb",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/720124/16664107/export_table_1567196688+-decembre+2019.xlsx/0e58f5c4-667c-4ba9-b498-f8961b5873fb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1017,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "2009da9991dbe154bbd7fe40346034aba6e770e3f6316a9e5469e51e46cc961e",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--4429e9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--55d300",
@@ -4159,24 +4141,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--55d300.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ac7a10",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Abril",
-   "url": "https://seu-e.cat/documents/720124/16664102/export_table_191998382+-+abril+2018.xlsx/cd16dc3a-ec49-4cb8-a5a2-1cfeb28b8df0",
-   "data": "2018",
-   "pdf": "https://seu-e.cat/documents/720124/16664102/export_table_191998382+-+abril+2018.xlsx/cd16dc3a-ec49-4cb8-a5a2-1cfeb28b8df0",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 767,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "413f6f9b66b66358d2e1b907cb26b7b8256ecd8769f4bc616f4f21c52bb04c38",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ac7a10.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ade8d2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -4193,6 +4157,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ade8d2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ac7a10",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Abril",
+   "url": "https://seu-e.cat/documents/720124/16664102/export_table_191998382+-+abril+2018.xlsx/cd16dc3a-ec49-4cb8-a5a2-1cfeb28b8df0",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/720124/16664102/export_table_191998382+-+abril+2018.xlsx/cd16dc3a-ec49-4cb8-a5a2-1cfeb28b8df0",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 767,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "413f6f9b66b66358d2e1b907cb26b7b8256ecd8769f4bc616f4f21c52bb04c38",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ac7a10.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--37a827",
@@ -4231,24 +4213,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6b31e8.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--48819d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Agost",
-   "url": "https://seu-e.cat/documents/720124/16664102/export_table_1131767574+-agost+2018.xlsx/3847e122-a792-4926-bf0a-7d5f17a133bc",
-   "data": "2018",
-   "pdf": "https://seu-e.cat/documents/720124/16664102/export_table_1131767574+-agost+2018.xlsx/3847e122-a792-4926-bf0a-7d5f17a133bc",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 947,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "e96d0b2cfb1192d708e8acbc6d5513d6f9801dcac1d27d19fda7ef714249f039",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--48819d.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--701f7b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -4265,6 +4229,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--701f7b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--48819d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Agost",
+   "url": "https://seu-e.cat/documents/720124/16664102/export_table_1131767574+-agost+2018.xlsx/3847e122-a792-4926-bf0a-7d5f17a133bc",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/720124/16664102/export_table_1131767574+-agost+2018.xlsx/3847e122-a792-4926-bf0a-7d5f17a133bc",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 947,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "e96d0b2cfb1192d708e8acbc6d5513d6f9801dcac1d27d19fda7ef714249f039",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--48819d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b226a1",
@@ -4303,24 +4285,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0b0c93.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--16d0b1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Desembre",
-   "url": "https://seu-e.cat/documents/720124/16664102/export_table_1712960727+-decembre+2018.xlsx/dab5a7a9-705c-4754-bdc3-e8f0ad0ffb7a",
-   "data": "2018",
-   "pdf": "https://seu-e.cat/documents/720124/16664102/export_table_1712960727+-decembre+2018.xlsx/dab5a7a9-705c-4754-bdc3-e8f0ad0ffb7a",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1067,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "2aab0ab3abba32bcab01a775ef769f98e4984c68ad0b366a5b9bc688c200fd0c",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--16d0b1.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--20fb8c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -4339,22 +4303,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--20fb8c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f85573",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--16d0b1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "08127",
-   "titol": "Maig",
-   "url": "https://seu-e.cat/documents/720124/16255516/export_table_2115184174+-maig+2017.xlsx/33f76de6-8534-4ec3-87dd-8d2762d2c6a7",
-   "data": "2017",
-   "pdf": "https://seu-e.cat/documents/720124/16255516/export_table_2115184174+-maig+2017.xlsx/33f76de6-8534-4ec3-87dd-8d2762d2c6a7",
+   "titol": "Desembre",
+   "url": "https://seu-e.cat/documents/720124/16664102/export_table_1712960727+-decembre+2018.xlsx/dab5a7a9-705c-4754-bdc3-e8f0ad0ffb7a",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/720124/16664102/export_table_1712960727+-decembre+2018.xlsx/dab5a7a9-705c-4754-bdc3-e8f0ad0ffb7a",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 682,
+   "paraules": 1067,
    "pagines": null,
    "extraccio": "xlsx",
-   "sha256": "9db809ddce49d201284e3dea1b8e831854bb2e0687de388e4a59432af907cfa1",
+   "sha256": "2aab0ab3abba32bcab01a775ef769f98e4984c68ad0b366a5b9bc688c200fd0c",
    "format": "xlsx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f85573.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--16d0b1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c1e4c7",
@@ -4375,6 +4339,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c1e4c7.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f85573",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Maig",
+   "url": "https://seu-e.cat/documents/720124/16255516/export_table_2115184174+-maig+2017.xlsx/33f76de6-8534-4ec3-87dd-8d2762d2c6a7",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/720124/16255516/export_table_2115184174+-maig+2017.xlsx/33f76de6-8534-4ec3-87dd-8d2762d2c6a7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 682,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "9db809ddce49d201284e3dea1b8e831854bb2e0687de388e4a59432af907cfa1",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f85573.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--593a64",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -4391,24 +4373,6 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--593a64.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--cd8473",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Agost",
-   "url": "https://seu-e.cat/documents/720124/16255516/export_table_170927280+-agost+2017.xlsx/6ebc8125-3bbc-49b9-9347-238a870ef5ce",
-   "data": "2017",
-   "pdf": "https://seu-e.cat/documents/720124/16255516/export_table_170927280+-agost+2017.xlsx/6ebc8125-3bbc-49b9-9347-238a870ef5ce",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 322,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "2aafe2d2ee4ec1668ce4a387a5bd2674824c1833ca415db143f7d1982e7f5590",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--cd8473.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--7b5dd5",
@@ -4429,6 +4393,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--7b5dd5.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--cd8473",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Agost",
+   "url": "https://seu-e.cat/documents/720124/16255516/export_table_170927280+-agost+2017.xlsx/6ebc8125-3bbc-49b9-9347-238a870ef5ce",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/720124/16255516/export_table_170927280+-agost+2017.xlsx/6ebc8125-3bbc-49b9-9347-238a870ef5ce",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 322,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "2aafe2d2ee4ec1668ce4a387a5bd2674824c1833ca415db143f7d1982e7f5590",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--cd8473.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--64d774",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -4445,24 +4427,6 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--64d774.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--db9fc0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08127",
-   "titol": "Novembre",
-   "url": "https://seu-e.cat/documents/720124/16255516/export_table_702682011+-+novembre+2017.xlsx/5bcd864d-171f-42ce-8f8f-adc75afaec38",
-   "data": "2017",
-   "pdf": "https://seu-e.cat/documents/720124/16255516/export_table_702682011+-+novembre+2017.xlsx/5bcd864d-171f-42ce-8f8f-adc75afaec38",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 851,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "0989d9a3fbe98d77196622c045bc4c2949d83aa5b52fa2769bd701a402d6be21",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--db9fc0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c78d38",
@@ -4483,6 +4447,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c78d38.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--db9fc0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08127",
+   "titol": "Novembre",
+   "url": "https://seu-e.cat/documents/720124/16255516/export_table_702682011+-+novembre+2017.xlsx/5bcd864d-171f-42ce-8f8f-adc75afaec38",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/720124/16255516/export_table_702682011+-+novembre+2017.xlsx/5bcd864d-171f-42ce-8f8f-adc75afaec38",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 851,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "0989d9a3fbe98d77196622c045bc4c2949d83aa5b52fa2769bd701a402d6be21",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--db9fc0.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8de5a7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -4499,6 +4481,21 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8de5a7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--5b4a60",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
+   "ine": "08127",
+   "titol": "QDC Monistrol Històric",
+   "url": "https://seu-e.cat/documents/720124/16213391/QDC+Monistrol+Hist%C3%B2ric/689e0652-6072-40b5-9078-9290847c20e1",
+   "pagines": 10,
+   "paraules": 2821,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--5b4a60.md",
+   "pdf": "https://seu-e.cat/documents/720124/16213391/QDC+Monistrol+Hist%C3%B2ric/689e0652-6072-40b5-9078-9290847c20e1"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--1e8e4a",
@@ -4534,21 +4531,6 @@
    "pdf": "https://seu-e.cat/documents/720124/12223898/Aprovaci%C3%B3+criteris+interpretatius+de+les+NNSS/de3e5e78-3fc9-48fc-a7b7-58689c0ac97b"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--5b4a60",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
-   "ine": "08127",
-   "titol": "QDC Monistrol Històric",
-   "url": "https://seu-e.cat/documents/720124/16213391/QDC+Monistrol+Hist%C3%B2ric/689e0652-6072-40b5-9078-9290847c20e1",
-   "pagines": 10,
-   "paraules": 2821,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--5b4a60.md",
-   "pdf": "https://seu-e.cat/documents/720124/16213391/QDC+Monistrol+Hist%C3%B2ric/689e0652-6072-40b5-9078-9290847c20e1"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--84cfe3",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -4563,36 +4545,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--84cfe3.md",
    "data": "2018",
    "pdf": "https://seu-e.cat/documents/720124/3902497/Decret+aprovaci%C3%B3+pla+normatiu+2018/b260ea0c-20dd-4f98-b253-018c3d36d1b5"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7126ae",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08127",
-   "titol": "Ordenança Fiscal 2 Impost sobre Activitats Econòmiques",
-   "url": "https://www.seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+02+Impost+sobre+activitats+econ%C3%B2miques/d9a98f5a-4df3-4f1f-a8dd-c375079f6ea7",
-   "pagines": 6,
-   "paraules": 4301,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7126ae.md",
-   "pdf": "https://www.seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+02+Impost+sobre+activitats+econ%C3%B2miques/d9a98f5a-4df3-4f1f-a8dd-c375079f6ea7",
-   "classificacio": {
-    "codis": [
-     "IAE"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IAE": [
-      "2"
-     ]
-    },
-    "detall": "Ordenança Fiscal 2 Impost sobre Activitats Econòmiques"
-   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--745dc8",
@@ -4622,6 +4574,36 @@
      ]
     },
     "detall": "Ordenança Fiscal 1 Impost sobre Béns i Immobles"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7126ae",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08127",
+   "titol": "Ordenança Fiscal 2 Impost sobre Activitats Econòmiques",
+   "url": "https://www.seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+02+Impost+sobre+activitats+econ%C3%B2miques/d9a98f5a-4df3-4f1f-a8dd-c375079f6ea7",
+   "pagines": 6,
+   "paraules": 4301,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7126ae.md",
+   "pdf": "https://www.seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+02+Impost+sobre+activitats+econ%C3%B2miques/d9a98f5a-4df3-4f1f-a8dd-c375079f6ea7",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "Ordenança Fiscal 2 Impost sobre Activitats Econòmiques"
    }
   },
   {
@@ -4655,36 +4637,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bd369",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08127",
-   "titol": "Ordenança Fiscal 5 Impost sobre construccions, instal·lacions i obres",
-   "url": "https://seu-e.cat/documents/720124/20609247/OF5+V2.pdf/c0be3832-fce1-4d9a-8769-1a1df8ca6527",
-   "pagines": 8,
-   "paraules": 4617,
-   "extraccio": "mixt",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bd369.md",
-   "pdf": "https://seu-e.cat/documents/720124/20609247/OF5+V2.pdf/c0be3832-fce1-4d9a-8769-1a1df8ca6527",
-   "classificacio": {
-    "codis": [
-     "ICIO"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "ICIO": [
-      "5"
-     ]
-    },
-    "detall": "Ordenança Fiscal 5 Impost sobre construccions, instal·lacions i obres"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b346e6",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -4712,6 +4664,36 @@
      ]
     },
     "detall": "Ordenança Fiscal 4 Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bd369",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08127",
+   "titol": "Ordenança Fiscal 5 Impost sobre construccions, instal·lacions i obres",
+   "url": "https://seu-e.cat/documents/720124/20609247/OF5+V2.pdf/c0be3832-fce1-4d9a-8769-1a1df8ca6527",
+   "pagines": 8,
+   "paraules": 4617,
+   "extraccio": "mixt",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bd369.md",
+   "pdf": "https://seu-e.cat/documents/720124/20609247/OF5+V2.pdf/c0be3832-fce1-4d9a-8769-1a1df8ca6527",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "Ordenança Fiscal 5 Impost sobre construccions, instal·lacions i obres"
    }
   },
   {
@@ -4749,36 +4731,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e842a3",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08127",
-   "titol": "Ordenança Fiscal 8 Taxa per la llicència de clavegueram",
-   "url": "https://seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+08+Taxa+per+la+llic%C3%A8ncia+de+clavegueram/4d2735f8-b5dc-4814-bb05-fb67474ae29d",
-   "pagines": 4,
-   "paraules": 1051,
-   "extraccio": "mixt",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e842a3.md",
-   "pdf": "https://seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+08+Taxa+per+la+llic%C3%A8ncia+de+clavegueram/4d2735f8-b5dc-4814-bb05-fb67474ae29d",
-   "classificacio": {
-    "codis": [
-     "TX-CLAVEGUERAM"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-CLAVEGUERAM": [
-      "8"
-     ]
-    },
-    "detall": "Ordenança Fiscal 8 Taxa per la llicència de clavegueram"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e3b6b",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -4807,6 +4759,36 @@
      ]
     },
     "detall": "Ordenança Fiscal 7 Taxa per la presentació de documents administratius en l'activitat dels ciutadans i les empreses"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e842a3",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08127",
+   "titol": "Ordenança Fiscal 8 Taxa per la llicència de clavegueram",
+   "url": "https://seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+08+Taxa+per+la+llic%C3%A8ncia+de+clavegueram/4d2735f8-b5dc-4814-bb05-fb67474ae29d",
+   "pagines": 4,
+   "paraules": 1051,
+   "extraccio": "mixt",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e842a3.md",
+   "pdf": "https://seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+08+Taxa+per+la+llic%C3%A8ncia+de+clavegueram/4d2735f8-b5dc-4814-bb05-fb67474ae29d",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "8"
+     ]
+    },
+    "detall": "Ordenança Fiscal 8 Taxa per la llicència de clavegueram"
    }
   },
   {
@@ -4840,36 +4822,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4f223",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08127",
-   "titol": "Ordenança Fiscal 11 Taxa per presentació de serveis en cementiris locals, conducció de cadàvers i altres serveis",
-   "url": "https://seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+11+Taxa+per+presentaci%C3%B3+de+serveis+en+cementiris+locals%2C+conducci%C3%B3+de+cad%C3%A0vers+i+altres+serveis/5061734b-6d04-427f-a508-aaa35bfd9b8e",
-   "pagines": 4,
-   "paraules": 1714,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4f223.md",
-   "pdf": "https://seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+11+Taxa+per+presentaci%C3%B3+de+serveis+en+cementiris+locals%2C+conducci%C3%B3+de+cad%C3%A0vers+i+altres+serveis/5061734b-6d04-427f-a508-aaa35bfd9b8e",
-   "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-CEMENTIRI": [
-      "11"
-     ]
-    },
-    "detall": "Ordenança Fiscal 11 Taxa per presentació de serveis en cementiris locals, conducció de cadàvers i altres serveis"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c042cf",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -4897,6 +4849,36 @@
      ]
     },
     "detall": "Ordenança Fiscal 10 Taxa per la llicència d'autotaxi"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4f223",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08127",
+   "titol": "Ordenança Fiscal 11 Taxa per presentació de serveis en cementiris locals, conducció de cadàvers i altres serveis",
+   "url": "https://seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+11+Taxa+per+presentaci%C3%B3+de+serveis+en+cementiris+locals%2C+conducci%C3%B3+de+cad%C3%A0vers+i+altres+serveis/5061734b-6d04-427f-a508-aaa35bfd9b8e",
+   "pagines": 4,
+   "paraules": 1714,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4f223.md",
+   "pdf": "https://seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+11+Taxa+per+presentaci%C3%B3+de+serveis+en+cementiris+locals%2C+conducci%C3%B3+de+cad%C3%A0vers+i+altres+serveis/5061734b-6d04-427f-a508-aaa35bfd9b8e",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "11"
+     ]
+    },
+    "detall": "Ordenança Fiscal 11 Taxa per presentació de serveis en cementiris locals, conducció de cadàvers i altres serveis"
    }
   },
   {
@@ -4930,36 +4912,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df7577",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08127",
-   "titol": "Ordenança Fiscal 14 Taxa per la prestació del servei d'escola bressol",
-   "url": "https://seu-e.cat/documents/720124/20609247/OF14.pdf/8e95d10f-1474-4b0c-ac8c-b93c9eef1cd9",
-   "pagines": 3,
-   "paraules": 1716,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df7577.md",
-   "pdf": "https://seu-e.cat/documents/720124/20609247/OF14.pdf/8e95d10f-1474-4b0c-ac8c-b93c9eef1cd9",
-   "classificacio": {
-    "codis": [
-     "TX-ESCOLA-BRESSOL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-ESCOLA-BRESSOL": [
-      "14"
-     ]
-    },
-    "detall": "Ordenança Fiscal 14 Taxa per la prestació del servei d'escola bressol"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f7e828",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -4987,6 +4939,36 @@
      ]
     },
     "detall": "Ordenança Fiscal 13 Taxa per la utilizació privativa o aprofitament especial d'equipament esportiu, culturals i municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df7577",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08127",
+   "titol": "Ordenança Fiscal 14 Taxa per la prestació del servei d'escola bressol",
+   "url": "https://seu-e.cat/documents/720124/20609247/OF14.pdf/8e95d10f-1474-4b0c-ac8c-b93c9eef1cd9",
+   "pagines": 3,
+   "paraules": 1716,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df7577.md",
+   "pdf": "https://seu-e.cat/documents/720124/20609247/OF14.pdf/8e95d10f-1474-4b0c-ac8c-b93c9eef1cd9",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "14"
+     ]
+    },
+    "detall": "Ordenança Fiscal 14 Taxa per la prestació del servei d'escola bressol"
    }
   },
   {
@@ -5020,36 +5002,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5c966",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08127",
-   "titol": "Ordenança Fiscal 18 Taxa per la prestació de serveis en la piscina municipal",
-   "url": "https://seu-e.cat/documents/720124/20609247/OF18.pdf/0a8de2b5-4c51-441e-92c0-c6d9b638fc72",
-   "pagines": 3,
-   "paraules": 1081,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5c966.md",
-   "pdf": "https://seu-e.cat/documents/720124/20609247/OF18.pdf/0a8de2b5-4c51-441e-92c0-c6d9b638fc72",
-   "classificacio": {
-    "codis": [
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-ESPORTS": [
-      "18"
-     ]
-    },
-    "detall": "Ordenança Fiscal 18 Taxa per la prestació de serveis en la piscina municipal"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef02d3",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -5077,6 +5029,36 @@
      ]
     },
     "detall": "Ordenança Fiscal 17 Taxa d'otorgament de llicències urbanístiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5c966",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08127",
+   "titol": "Ordenança Fiscal 18 Taxa per la prestació de serveis en la piscina municipal",
+   "url": "https://seu-e.cat/documents/720124/20609247/OF18.pdf/0a8de2b5-4c51-441e-92c0-c6d9b638fc72",
+   "pagines": 3,
+   "paraules": 1081,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5c966.md",
+   "pdf": "https://seu-e.cat/documents/720124/20609247/OF18.pdf/0a8de2b5-4c51-441e-92c0-c6d9b638fc72",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "18"
+     ]
+    },
+    "detall": "Ordenança Fiscal 18 Taxa per la prestació de serveis en la piscina municipal"
    }
   },
   {
@@ -5110,36 +5092,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e66fd",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08127",
-   "titol": "Ordenança Fiscal 21 Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terreny ús públic i indústries del carrer i ambulants i rodatge cinematrogràfic",
-   "url": "https://seu-e.cat/documents/720124/20609247/OF21.pdf/0b1d4e43-e818-451f-8b09-32d9674f3333",
-   "pagines": 4,
-   "paraules": 1945,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e66fd.md",
-   "pdf": "https://seu-e.cat/documents/720124/20609247/OF21.pdf/0b1d4e43-e818-451f-8b09-32d9674f3333",
-   "classificacio": {
-    "codis": [
-     "TX-PARADES"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-PARADES": [
-      "21"
-     ]
-    },
-    "detall": "Ordenança Fiscal 21 Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terreny ús públic i indústries del carrer i ambulants i rodatge cinematrogràfic"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--643444",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -5167,6 +5119,36 @@
      ]
     },
     "detall": "Ordenança Fiscal 20 Taxa per l'ocupació de terreny ús public amb taules i cadires amb finalitat lucrativa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e66fd",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08127",
+   "titol": "Ordenança Fiscal 21 Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terreny ús públic i indústries del carrer i ambulants i rodatge cinematrogràfic",
+   "url": "https://seu-e.cat/documents/720124/20609247/OF21.pdf/0b1d4e43-e818-451f-8b09-32d9674f3333",
+   "pagines": 4,
+   "paraules": 1945,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e66fd.md",
+   "pdf": "https://seu-e.cat/documents/720124/20609247/OF21.pdf/0b1d4e43-e818-451f-8b09-32d9674f3333",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "21"
+     ]
+    },
+    "detall": "Ordenança Fiscal 21 Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terreny ús públic i indústries del carrer i ambulants i rodatge cinematrogràfic"
    }
   },
   {
@@ -5201,31 +5183,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4353d",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08127",
-   "titol": "Ordenança Fiscal 24 Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipal",
-   "url": "https://seu-e.cat/documents/720124/20609247/OF24.pdf/b79840a8-6710-41dc-8968-a054be7acfb8",
-   "pagines": 28,
-   "paraules": 17979,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4353d.md",
-   "pdf": "https://seu-e.cat/documents/720124/20609247/OF24.pdf/b79840a8-6710-41dc-8968-a054be7acfb8",
-   "classificacio": {
-    "codis": [
-     "OGGIR"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "detall": "Ordenança Fiscal 24 Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipal"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2ccf8",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -5253,6 +5210,31 @@
      ]
     },
     "detall": "Ordenança Fiscal 23 Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlegs"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4353d",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08127",
+   "titol": "Ordenança Fiscal 24 Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipal",
+   "url": "https://seu-e.cat/documents/720124/20609247/OF24.pdf/b79840a8-6710-41dc-8968-a054be7acfb8",
+   "pagines": 28,
+   "paraules": 17979,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4353d.md",
+   "pdf": "https://seu-e.cat/documents/720124/20609247/OF24.pdf/b79840a8-6710-41dc-8968-a054be7acfb8",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Ordenança Fiscal 24 Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipal"
    }
   },
   {
@@ -5286,36 +5268,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe5707",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08127",
-   "titol": "Ordenança Fiscal 27 Taxa per la prestació de serveis assistencials",
-   "url": "https://seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+27+Taxa+per+la+prestaci%C3%B3+de+serveis+assistencials/19a27a7b-7fee-464d-8dfd-0adb783bd9b2",
-   "pagines": 3,
-   "paraules": 1238,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe5707.md",
-   "pdf": "https://seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+27+Taxa+per+la+prestaci%C3%B3+de+serveis+assistencials/19a27a7b-7fee-464d-8dfd-0adb783bd9b2",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-GENERAL": [
-      "27"
-     ]
-    },
-    "detall": "Ordenança Fiscal 27 Taxa per la prestació de serveis assistencials"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8a6071",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -5346,6 +5298,36 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe5707",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08127",
+   "titol": "Ordenança Fiscal 27 Taxa per la prestació de serveis assistencials",
+   "url": "https://seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+27+Taxa+per+la+prestaci%C3%B3+de+serveis+assistencials/19a27a7b-7fee-464d-8dfd-0adb783bd9b2",
+   "pagines": 3,
+   "paraules": 1238,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe5707.md",
+   "pdf": "https://seu-e.cat/documents/720124/17073927/Ordenan%C3%A7a+Fiscal+27+Taxa+per+la+prestaci%C3%B3+de+serveis+assistencials/19a27a7b-7fee-464d-8dfd-0adb783bd9b2",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "27"
+     ]
+    },
+    "detall": "Ordenança Fiscal 27 Taxa per la prestació de serveis assistencials"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5ef98",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -5371,21 +5353,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4b9f02",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08127",
-   "titol": "Ordenança reguladora Activitats i Instal·lacions.",
-   "url": "https://seu-e.cat/documents/720124/17151294/ORDENAN%C3%87A+ACTIVITATS+I+INSTAL.LACIONS.pdf/b6393b53-f0b3-442e-86c7-304a8344da38",
-   "pagines": 32,
-   "paraules": 11860,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4b9f02.md",
-   "pdf": "https://seu-e.cat/documents/720124/17151294/ORDENAN%C3%87A+ACTIVITATS+I+INSTAL.LACIONS.pdf/b6393b53-f0b3-442e-86c7-304a8344da38"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a5751b",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -5399,6 +5366,21 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a5751b.md",
    "pdf": "https://seu-e.cat/documents/720124/17151294/ORDENAN%C3%87A+MONISTROL+MONTSERRATok.pdf/af0248f3-2de0-4f5c-88b0-269fd70a7d9d"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4b9f02",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08127",
+   "titol": "Ordenança reguladora Activitats i Instal·lacions.",
+   "url": "https://seu-e.cat/documents/720124/17151294/ORDENAN%C3%87A+ACTIVITATS+I+INSTAL.LACIONS.pdf/b6393b53-f0b3-442e-86c7-304a8344da38",
+   "pagines": 32,
+   "paraules": 11860,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4b9f02.md",
+   "pdf": "https://seu-e.cat/documents/720124/17151294/ORDENAN%C3%87A+ACTIVITATS+I+INSTAL.LACIONS.pdf/b6393b53-f0b3-442e-86c7-304a8344da38"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e8a3a1",
@@ -5417,21 +5399,6 @@
    "pdf": "https://seu-e.cat/documents/720124/17151294/ORDENAN%C3%87A+GENERAL+DE+SUBVENCIONS+2018.pdf/674cbda6-557f-4515-8b7d-a1d00dca09d6"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d114af",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08127",
-   "titol": "Ordenança reguladora del servei públic del Cementiri municipal.",
-   "url": "https://seu-e.cat/documents/720124/17151294/CEMENTIRI.pdf/732f6416-9595-4521-a7ce-fa7fb8ff1ae4",
-   "pagines": 18,
-   "paraules": 5832,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d114af.md",
-   "pdf": "https://seu-e.cat/documents/720124/17151294/CEMENTIRI.pdf/732f6416-9595-4521-a7ce-fa7fb8ff1ae4"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ae0ed9",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -5448,6 +5415,21 @@
    "pdf": "https://seu-e.cat/documents/720124/17151294/ordenan%C3%A7a+gossos+gener+2016.pdf/4c39845f-7651-4493-83cd-a73264787bd9"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d114af",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08127",
+   "titol": "Ordenança reguladora del servei públic del Cementiri municipal.",
+   "url": "https://seu-e.cat/documents/720124/17151294/CEMENTIRI.pdf/732f6416-9595-4521-a7ce-fa7fb8ff1ae4",
+   "pagines": 18,
+   "paraules": 5832,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d114af.md",
+   "pdf": "https://seu-e.cat/documents/720124/17151294/CEMENTIRI.pdf/732f6416-9595-4521-a7ce-fa7fb8ff1ae4"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4a343d",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -5461,21 +5443,6 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4a343d.md",
    "pdf": "https://seu-e.cat/documents/720124/17151294/66b1275c-0904-4a9d-9a6a-a271da52f8a2.pdf/90bffeb7-890b-41b5-9fc7-c13e36a92083"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d6e01b",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08127",
-   "titol": "Ordenança reguladora de la taxa per la prestació del servei de transport adaptat",
-   "url": "https://seu-e.cat/documents/720124/17151294/BASES+REGULADORES+AJUT+TRANSPORT+ESTUDIANTS.pdf/f6e472c1-b2b7-4047-a645-68686b5d9409",
-   "pagines": 7,
-   "paraules": 3329,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d6e01b.md",
-   "pdf": "https://seu-e.cat/documents/720124/17151294/BASES+REGULADORES+AJUT+TRANSPORT+ESTUDIANTS.pdf/f6e472c1-b2b7-4047-a645-68686b5d9409"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b36df0",
@@ -5494,6 +5461,21 @@
    "pdf": "https://www.seu-e.cat/documents/720124/16943749/REGLAMENT+SERVEI+AIGUA+2001.pdf/cae881d3-3790-4d16-b58b-c06386ee2f27"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d6e01b",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08127",
+   "titol": "Ordenança reguladora de la taxa per la prestació del servei de transport adaptat",
+   "url": "https://seu-e.cat/documents/720124/17151294/BASES+REGULADORES+AJUT+TRANSPORT+ESTUDIANTS.pdf/f6e472c1-b2b7-4047-a645-68686b5d9409",
+   "pagines": 7,
+   "paraules": 3329,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d6e01b.md",
+   "pdf": "https://seu-e.cat/documents/720124/17151294/BASES+REGULADORES+AJUT+TRANSPORT+ESTUDIANTS.pdf/f6e472c1-b2b7-4047-a645-68686b5d9409"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ad255d",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -5508,6 +5490,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ad255d.md",
    "data": "2008",
    "pdf": "https://www.seu-e.cat/documents/720124/16943749/reglament+mercat+dissabtes+2008.pdf/95f01b47-8555-426f-9808-ec357509952d"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b254a9",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08127",
+   "titol": "Reglament d'ús de les instal·lacions esportives municipals.",
+   "url": "https://seu-e.cat/documents/720124/17151294/3064804.pdf/2f0f866f-a716-4785-ab0d-ffeb299af1d1",
+   "pagines": 11,
+   "paraules": 6184,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b254a9.md",
+   "pdf": "https://seu-e.cat/documents/720124/17151294/3064804.pdf/2f0f866f-a716-4785-ab0d-ffeb299af1d1"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--90702a",
@@ -5526,21 +5523,6 @@
    "pdf": "https://www.seu-e.cat/documents/720124/16943749/Reglament+prestacions+Monistrol+de+Montserrat+2017.pdf/8b7299db-af5a-4615-ba14-03771499d9cc"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b254a9",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08127",
-   "titol": "Reglament d'ús de les instal·lacions esportives municipals.",
-   "url": "https://seu-e.cat/documents/720124/17151294/3064804.pdf/2f0f866f-a716-4785-ab0d-ffeb299af1d1",
-   "pagines": 11,
-   "paraules": 6184,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b254a9.md",
-   "pdf": "https://seu-e.cat/documents/720124/17151294/3064804.pdf/2f0f866f-a716-4785-ab0d-ffeb299af1d1"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--e0babd",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -5555,24 +5537,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--e0babd.md",
    "data": "2019",
    "pdf": "https://seu-e.cat/documents/720124/17070082/An%C3%A0lisi+de+potencialitats+tur%C3%ADstiques+i+definici%C3%B3+de+l%E2%80%99estrat%C3%A8gia+de+desenvolupament+tur%C3%ADstic+al+municipi+de+Monistrol+de+Mo.pdf/09583916-2ee1-41b3-bdfd-d93f10ed9c1b"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--85b3ed",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
-   "ine": "08127",
-   "titol": "Informe de necessitats del servei Bibliotecari a Monistrol de Montserrat",
-   "url": "https://seu-e.cat/documents/720124/17070082/Monistrol_2023_Informe_Necessitats.pdf/2eccb9a9-5925-4981-b91b-13e6f7d01769",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/720124/17070082/Monistrol_2023_Informe_Necessitats.pdf/2eccb9a9-5925-4981-b91b-13e6f7d01769",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
-   "paraules": 1234,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "693710695ad284b0058c0511102810ee5f968d8cdec49d8a5c31c80a50c375e2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--85b3ed.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--687adb",
@@ -5594,6 +5558,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--687adb.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--85b3ed",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "08127",
+   "titol": "Informe de necessitats del servei Bibliotecari a Monistrol de Montserrat",
+   "url": "https://seu-e.cat/documents/720124/17070082/Monistrol_2023_Informe_Necessitats.pdf/2eccb9a9-5925-4981-b91b-13e6f7d01769",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/720124/17070082/Monistrol_2023_Informe_Necessitats.pdf/2eccb9a9-5925-4981-b91b-13e6f7d01769",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
+   "paraules": 1234,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "693710695ad284b0058c0511102810ee5f968d8cdec49d8a5c31c80a50c375e2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--85b3ed.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--d544da",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
@@ -5611,6 +5593,24 @@
    "avisos": "1 de 14 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--d544da.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--901c84",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
+   "ine": "08127",
+   "titol": "ACTUACIONS REALITZADES PER GARANTIR EL SUBMINISTRE D’AIGUA POTABLE",
+   "url": "https://seu-e.cat/documents/720124/17986235/ACTUACIONS+REALITZADES+PER+GARANTIR+EL+SUBMINISTRE+D%E2%80%99AIGUA+POTABLE/6f002039-6264-41b3-8027-468c0fbc024f",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/720124/17986235/ACTUACIONS+REALITZADES+PER+GARANTIR+EL+SUBMINISTRE+D%E2%80%99AIGUA+POTABLE/6f002039-6264-41b3-8027-468c0fbc024f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
+   "paraules": 2944,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "24e3695b8d2150bc4db8542142679828f2d9660b89263649de4c38fe168fb945",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--901c84.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--df240c",
@@ -5632,24 +5632,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--df240c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--901c84",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
-   "ine": "08127",
-   "titol": "ACTUACIONS REALITZADES PER GARANTIR EL SUBMINISTRE D’AIGUA POTABLE",
-   "url": "https://seu-e.cat/documents/720124/17986235/ACTUACIONS+REALITZADES+PER+GARANTIR+EL+SUBMINISTRE+D%E2%80%99AIGUA+POTABLE/6f002039-6264-41b3-8027-468c0fbc024f",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/720124/17986235/ACTUACIONS+REALITZADES+PER+GARANTIR+EL+SUBMINISTRE+D%E2%80%99AIGUA+POTABLE/6f002039-6264-41b3-8027-468c0fbc024f",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
-   "paraules": 2944,
-   "pagines": 19,
-   "extraccio": "text-natiu",
-   "sha256": "24e3695b8d2150bc4db8542142679828f2d9660b89263649de4c38fe168fb945",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--901c84.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--99a39d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
@@ -5666,24 +5648,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--99a39d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--4c680f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
-   "ine": "08127",
-   "titol": "MEMORIA I RESUM SOBRE L'EPISODI DE CONTAMINACIÓ",
-   "url": "https://seu-e.cat/documents/720124/17986235/MEMORIA+I+RESUM+SOBRE+L%27EPISODI+DE+CONTAMINACI%C3%93/6040a2da-60dd-4d8d-b570-9e244a692590",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/720124/17986235/MEMORIA+I+RESUM+SOBRE+L%27EPISODI+DE+CONTAMINACI%C3%93/6040a2da-60dd-4d8d-b570-9e244a692590",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
-   "paraules": 2165,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "4f74934f5d9d8e49f6b98f7324bb4cf8c687ab63a820fe1cb17d69183f5e96e3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--4c680f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--558eab",
@@ -5705,6 +5669,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--558eab.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--4c680f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
+   "ine": "08127",
+   "titol": "MEMORIA I RESUM SOBRE L'EPISODI DE CONTAMINACIÓ",
+   "url": "https://seu-e.cat/documents/720124/17986235/MEMORIA+I+RESUM+SOBRE+L%27EPISODI+DE+CONTAMINACI%C3%93/6040a2da-60dd-4d8d-b570-9e244a692590",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/720124/17986235/MEMORIA+I+RESUM+SOBRE+L%27EPISODI+DE+CONTAMINACI%C3%93/6040a2da-60dd-4d8d-b570-9e244a692590",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
+   "paraules": 2165,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4f74934f5d9d8e49f6b98f7324bb4cf8c687ab63a820fe1cb17d69183f5e96e3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--4c680f.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--820059",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
@@ -5722,6 +5704,24 @@
    "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--820059.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--2d8490",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
+   "ine": "08127",
+   "titol": "Avaluació ambiental estratègica del projecte d’infraestructures estratègiques del massís de Montserrat",
+   "url": "https://seu-e.cat/documents/720124/3902497/Avaluaci%C3%B3+ambiental+estrat%C3%A8gica+del+projecte+d%E2%80%99infraestructures+estrat%C3%A8giques+del+mass%C3%ADs+de+Montserrat/7e3027c0-c28f-44d9-b1d5-c134bb6d931b",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/720124/3902497/Avaluaci%C3%B3+ambiental+estrat%C3%A8gica+del+projecte+d%E2%80%99infraestructures+estrat%C3%A8giques+del+mass%C3%ADs+de+Montserrat/7e3027c0-c28f-44d9-b1d5-c134bb6d931b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
+   "paraules": 12797,
+   "pagines": 30,
+   "extraccio": "text-natiu",
+   "sha256": "5e2a943f6d59a619ecb1193d2718aac4e6fcc1c6f84ab7e2e06c32f533d35b5e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--2d8490.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1b1477",
@@ -5756,24 +5756,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4b1db6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--2d8490",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
-   "ine": "08127",
-   "titol": "Avaluació ambiental estratègica del projecte d’infraestructures estratègiques del massís de Montserrat",
-   "url": "https://seu-e.cat/documents/720124/3902497/Avaluaci%C3%B3+ambiental+estrat%C3%A8gica+del+projecte+d%E2%80%99infraestructures+estrat%C3%A8giques+del+mass%C3%ADs+de+Montserrat/7e3027c0-c28f-44d9-b1d5-c134bb6d931b",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/720124/3902497/Avaluaci%C3%B3+ambiental+estrat%C3%A8gica+del+projecte+d%E2%80%99infraestructures+estrat%C3%A8giques+del+mass%C3%ADs+de+Montserrat/7e3027c0-c28f-44d9-b1d5-c134bb6d931b",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
-   "paraules": 12797,
-   "pagines": 30,
-   "extraccio": "text-natiu",
-   "sha256": "5e2a943f6d59a619ecb1193d2718aac4e6fcc1c6f84ab7e2e06c32f533d35b5e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--2d8490.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d5e3ad",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
@@ -5790,24 +5772,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d5e3ad.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7834f0",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "08127",
-   "titol": "Pla estràtegic de subvencions exercici 2021",
-   "url": "https://seu-e.cat/documents/720124/16941631/SUBV2021.pdf/b113e5bb-b7e3-4b73-8050-a28e5b33bf1d",
-   "data": "2021",
-   "pdf": "https://seu-e.cat/documents/720124/16941631/SUBV2021.pdf/b113e5bb-b7e3-4b73-8050-a28e5b33bf1d",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "paraules": 2155,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "bd573f7da07685666bbb82229fbc5f23f263da9a9a48a607ef026642554b2b95",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7834f0.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e2d318",
@@ -5828,6 +5792,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e2d318.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7834f0",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08127",
+   "titol": "Pla estràtegic de subvencions exercici 2021",
+   "url": "https://seu-e.cat/documents/720124/16941631/SUBV2021.pdf/b113e5bb-b7e3-4b73-8050-a28e5b33bf1d",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/720124/16941631/SUBV2021.pdf/b113e5bb-b7e3-4b73-8050-a28e5b33bf1d",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "paraules": 2155,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "bd573f7da07685666bbb82229fbc5f23f263da9a9a48a607ef026642554b2b95",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7834f0.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e1a4a8",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
@@ -5844,6 +5826,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e1a4a8.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--cfc4d8",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08127",
+   "titol": "Pla estràtegic de subvencions exercici 2023",
+   "url": "https://seu-e.cat/documents/720124/16941631/SUBV2023.pdf/9a95d684-fb7d-45d8-9dcb-796ca04b9bde",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/720124/16941631/SUBV2023.pdf/9a95d684-fb7d-45d8-9dcb-796ca04b9bde",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "paraules": 1882,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "fdb56298839c95b08bfc65d068f56f147aa35faf84fa7bc3749491a2228c1129",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--cfc4d8.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--5b224d",
@@ -5865,24 +5865,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--5b224d.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--cfc4d8",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "08127",
-   "titol": "Pla estràtegic de subvencions exercici 2023",
-   "url": "https://seu-e.cat/documents/720124/16941631/SUBV2023.pdf/9a95d684-fb7d-45d8-9dcb-796ca04b9bde",
-   "data": "2023",
-   "pdf": "https://seu-e.cat/documents/720124/16941631/SUBV2023.pdf/9a95d684-fb7d-45d8-9dcb-796ca04b9bde",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "paraules": 1882,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "fdb56298839c95b08bfc65d068f56f147aa35faf84fa7bc3749491a2228c1129",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--cfc4d8.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ec48d0",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
@@ -5900,24 +5882,6 @@
    "avisos": "1 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ec48d0.md"
-  },
-  {
-   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--394108",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
-   "ine": "08127",
-   "titol": "Informació relativa a la gestió del patrimoni",
-   "url": "https://seu-e.cat/documents/720124/0/Informaci%C3%B3+relativa+a+la+gesti%C3%B3+del+patrimoni/2f94ad23-bfe9-4fec-94c4-5c94424ca631",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/720124/0/Informaci%C3%B3+relativa+a+la+gesti%C3%B3+del+patrimoni/2f94ad23-bfe9-4fec-94c4-5c94424ca631",
-   "dins_de": "pagina--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni",
-   "paraules": 912,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "fc5cd08cf23783f178e09cc6ac42885a14a04f70bc5fa3dddeec972b36abeb38",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--394108.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7d3a63",
@@ -5939,6 +5903,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7d3a63.md"
   },
   {
+   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--394108",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
+   "ine": "08127",
+   "titol": "Informació relativa a la gestió del patrimoni",
+   "url": "https://seu-e.cat/documents/720124/0/Informaci%C3%B3+relativa+a+la+gesti%C3%B3+del+patrimoni/2f94ad23-bfe9-4fec-94c4-5c94424ca631",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/720124/0/Informaci%C3%B3+relativa+a+la+gesti%C3%B3+del+patrimoni/2f94ad23-bfe9-4fec-94c4-5c94424ca631",
+   "dins_de": "pagina--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni",
+   "paraules": 912,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "fc5cd08cf23783f178e09cc6ac42885a14a04f70bc5fa3dddeec972b36abeb38",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--394108.md"
+  },
+  {
    "id": "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--4bc27b",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
@@ -5955,24 +5937,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--4bc27b.md"
-  },
-  {
-   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--766514",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
-   "ine": "08127",
-   "titol": "Inventari general de béns 2021",
-   "url": "https://seu-e.cat/documents/720124/6415757/Inventari+general+de+b%C3%A9ns+2021/fa83ffa9-a9e8-496b-840c-a331fe4ac152",
-   "data": "2021",
-   "pdf": "https://seu-e.cat/documents/720124/6415757/Inventari+general+de+b%C3%A9ns+2021/fa83ffa9-a9e8-496b-840c-a331fe4ac152",
-   "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
-   "paraules": 18991,
-   "pagines": 52,
-   "extraccio": "text-natiu",
-   "sha256": "3ccef4882469a76f61477a8c8efd66d3c2bb82b2dd259d1b244764199ce9bd79",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--766514.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--73d880",
@@ -5993,6 +5957,24 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--73d880.md"
   },
   {
+   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--766514",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+   "ine": "08127",
+   "titol": "Inventari general de béns 2021",
+   "url": "https://seu-e.cat/documents/720124/6415757/Inventari+general+de+b%C3%A9ns+2021/fa83ffa9-a9e8-496b-840c-a331fe4ac152",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/720124/6415757/Inventari+general+de+b%C3%A9ns+2021/fa83ffa9-a9e8-496b-840c-a331fe4ac152",
+   "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
+   "paraules": 18991,
+   "pagines": 52,
+   "extraccio": "text-natiu",
+   "sha256": "3ccef4882469a76f61477a8c8efd66d3c2bb82b2dd259d1b244764199ce9bd79",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--766514.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--fa9da8",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
@@ -6009,24 +5991,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--fa9da8.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--50237c",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-   "ine": "08127",
-   "titol": "Plantilla d'empleats públics. Any 2025",
-   "url": "https://seu-e.cat/documents/720124/3886142/RLT%2BPLANTILLA+2025.xlsx/0c551db5-8255-4384-ba3e-6b8b810c37d3",
-   "data": "2025",
-   "pdf": "https://seu-e.cat/documents/720124/3886142/RLT%2BPLANTILLA+2025.xlsx/0c551db5-8255-4384-ba3e-6b8b810c37d3",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics",
-   "paraules": 639,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "924839494ea97d9befb7c748fc450fcf5650ed67f203962a14fb4efe8fac634d",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--50237c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--30f6ac",
@@ -6047,6 +6011,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--30f6ac.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--50237c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+   "ine": "08127",
+   "titol": "Plantilla d'empleats públics. Any 2025",
+   "url": "https://seu-e.cat/documents/720124/3886142/RLT%2BPLANTILLA+2025.xlsx/0c551db5-8255-4384-ba3e-6b8b810c37d3",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/720124/3886142/RLT%2BPLANTILLA+2025.xlsx/0c551db5-8255-4384-ba3e-6b8b810c37d3",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics",
+   "paraules": 639,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "924839494ea97d9befb7c748fc450fcf5650ed67f203962a14fb4efe8fac634d",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--50237c.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--498368",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
@@ -6063,24 +6045,6 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--498368.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--5164c0",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-   "ine": "08127",
-   "titol": "Plantilla d'empleats públics. Any 2020",
-   "url": "https://seu-e.cat/documents/720124/3886142/PLANTILLA+DE+PERSONAL+2020/c151b668-a2c1-4084-a60e-5613c155f2bb",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/720124/3886142/PLANTILLA+DE+PERSONAL+2020/c151b668-a2c1-4084-a60e-5613c155f2bb",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics",
-   "paraules": 218,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "9273ff733a080efca370b712460cb8883179b6079e3e9db4ab77b9015207327a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--5164c0.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--331807",
@@ -6101,6 +6065,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--331807.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--5164c0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+   "ine": "08127",
+   "titol": "Plantilla d'empleats públics. Any 2020",
+   "url": "https://seu-e.cat/documents/720124/3886142/PLANTILLA+DE+PERSONAL+2020/c151b668-a2c1-4084-a60e-5613c155f2bb",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/720124/3886142/PLANTILLA+DE+PERSONAL+2020/c151b668-a2c1-4084-a60e-5613c155f2bb",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics",
+   "paraules": 218,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9273ff733a080efca370b712460cb8883179b6079e3e9db4ab77b9015207327a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--5164c0.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--e7d344",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
@@ -6117,24 +6099,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--e7d344.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--8d8d2f",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
-   "ine": "08127",
-   "titol": "relació de contractes temporals i d'interinatge de l'exercici 2024",
-   "url": "https://www.seu-e.cat/documents/720124/0/Relaci%C3%B3+de+contractes+temporals+i+d%27interinatge+2024.pdf/b0216418-16f7-4bb9-b2e2-6971519b89b8",
-   "data": "2024",
-   "pdf": "https://www.seu-e.cat/documents/720124/0/Relaci%C3%B3+de+contractes+temporals+i+d%27interinatge+2024.pdf/b0216418-16f7-4bb9-b2e2-6971519b89b8",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge",
-   "paraules": 139,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "9a430390a63105db918799fa5d6245b3ca82de9f539973a1d660dc9c671bfef7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--8d8d2f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--6a03e2",
@@ -6155,6 +6119,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--6a03e2.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--8d8d2f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
+   "ine": "08127",
+   "titol": "relació de contractes temporals i d'interinatge de l'exercici 2024",
+   "url": "https://www.seu-e.cat/documents/720124/0/Relaci%C3%B3+de+contractes+temporals+i+d%27interinatge+2024.pdf/b0216418-16f7-4bb9-b2e2-6971519b89b8",
+   "data": "2024",
+   "pdf": "https://www.seu-e.cat/documents/720124/0/Relaci%C3%B3+de+contractes+temporals+i+d%27interinatge+2024.pdf/b0216418-16f7-4bb9-b2e2-6971519b89b8",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge",
+   "paraules": 139,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9a430390a63105db918799fa5d6245b3ca82de9f539973a1d660dc9c671bfef7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--8d8d2f.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--060005",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
@@ -6171,24 +6153,6 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--060005.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--575497",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
-   "ine": "08127",
-   "titol": "Relació de Llocs de Treball (RLT) Any 2024",
-   "url": "https://seu-e.cat/documents/720124/3886142/RLT%2B+PLANTILLA+2024.xlsx/26626ef6-5b2f-4fb8-95e2-9e9314a66aa9",
-   "data": "2024",
-   "pdf": "https://seu-e.cat/documents/720124/3886142/RLT%2B+PLANTILLA+2024.xlsx/26626ef6-5b2f-4fb8-95e2-9e9314a66aa9",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
-   "paraules": 702,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "a1a2c6e6fc7e728cdc8a486ce887ed1bfc07527680394e0ffee7f7cc161a0ed5",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--575497.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--3d4862",
@@ -6209,6 +6173,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--3d4862.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--575497",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+   "ine": "08127",
+   "titol": "Relació de Llocs de Treball (RLT) Any 2024",
+   "url": "https://seu-e.cat/documents/720124/3886142/RLT%2B+PLANTILLA+2024.xlsx/26626ef6-5b2f-4fb8-95e2-9e9314a66aa9",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/720124/3886142/RLT%2B+PLANTILLA+2024.xlsx/26626ef6-5b2f-4fb8-95e2-9e9314a66aa9",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
+   "paraules": 702,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "a1a2c6e6fc7e728cdc8a486ce887ed1bfc07527680394e0ffee7f7cc161a0ed5",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--575497.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--74f17d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
@@ -6225,6 +6207,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--74f17d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--5592d7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+   "ine": "08127",
+   "titol": "Relació de Llocs de Treball (RLT) Any 2022",
+   "url": "https://seu-e.cat/documents/720124/3886142/Relaci%C3%B3+de+Llocs+de+Treball+2022/203be7fb-9713-4666-b143-c3e006351967",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/720124/3886142/Relaci%C3%B3+de+Llocs+de+Treball+2022/203be7fb-9713-4666-b143-c3e006351967",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
+   "paraules": 1110,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7d8ca6efccca42f603fbba16a43df2f38993ba74ca38292835569e4fd2d5d106",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--5592d7.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--4a45ab",
@@ -6259,24 +6259,6 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/720124/3886142/RELACI%C3%93+DE+LLOCS+DE+TREBALL+2020/135654ee-f1c9-4cd3-9816-b16a9184affc"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--5592d7",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
-   "ine": "08127",
-   "titol": "Relació de Llocs de Treball (RLT) Any 2022",
-   "url": "https://seu-e.cat/documents/720124/3886142/Relaci%C3%B3+de+Llocs+de+Treball+2022/203be7fb-9713-4666-b143-c3e006351967",
-   "data": "2022",
-   "pdf": "https://seu-e.cat/documents/720124/3886142/Relaci%C3%B3+de+Llocs+de+Treball+2022/203be7fb-9713-4666-b143-c3e006351967",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
-   "paraules": 1110,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "7d8ca6efccca42f603fbba16a43df2f38993ba74ca38292835569e4fd2d5d106",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--5592d7.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--d88771",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
@@ -6293,24 +6275,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--d88771.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--5be082",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
-   "ine": "08127",
-   "titol": "Relació de Llocs de Treball (RLT) Any 2017",
-   "url": "https://seu-e.cat/documents/720124/3886142/RLLT+2017/1b45b2d7-1fba-4071-b88e-65e60533375b",
-   "data": "2017",
-   "pdf": "https://seu-e.cat/documents/720124/3886142/RLLT+2017/1b45b2d7-1fba-4071-b88e-65e60533375b",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
-   "paraules": 3848,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "5c82b693e4e9adec8595d51b1c07891cf0dcea597a01b2d3742f613fdc04b85f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--5be082.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--526751",
@@ -6331,6 +6295,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--526751.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--5be082",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+   "ine": "08127",
+   "titol": "Relació de Llocs de Treball (RLT) Any 2017",
+   "url": "https://seu-e.cat/documents/720124/3886142/RLLT+2017/1b45b2d7-1fba-4071-b88e-65e60533375b",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/720124/3886142/RLLT+2017/1b45b2d7-1fba-4071-b88e-65e60533375b",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
+   "paraules": 3848,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "5c82b693e4e9adec8595d51b1c07891cf0dcea597a01b2d3742f613fdc04b85f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--5be082.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--4815b9",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
@@ -6347,24 +6329,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--4815b9.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--e3a27c",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
-   "ine": "08127",
-   "titol": "Taula de retribucions dels empleats públics. Any 2019",
-   "url": "https://seu-e.cat/documents/720124/3886142/Retribucions+personal+2019/e1c1ac94-7fbf-49bd-9631-f30a21079785",
-   "data": "2019",
-   "pdf": "https://seu-e.cat/documents/720124/3886142/Retribucions+personal+2019/e1c1ac94-7fbf-49bd-9631-f30a21079785",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
-   "paraules": 257,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "2c1e726bff15203629ad7a456014b249a3df24b4db641f3170248364e58aec10",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--e3a27c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--e154c6",
@@ -6385,6 +6349,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--e154c6.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--e3a27c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "ine": "08127",
+   "titol": "Taula de retribucions dels empleats públics. Any 2019",
+   "url": "https://seu-e.cat/documents/720124/3886142/Retribucions+personal+2019/e1c1ac94-7fbf-49bd-9631-f30a21079785",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/720124/3886142/Retribucions+personal+2019/e1c1ac94-7fbf-49bd-9631-f30a21079785",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "paraules": 257,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2c1e726bff15203629ad7a456014b249a3df24b4db641f3170248364e58aec10",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--e3a27c.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--af9d96",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
@@ -6401,6 +6383,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--af9d96.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--fbfff9",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08127",
+   "titol": "Cartipás 2023",
+   "url": "https://seu-e.cat/documents/720124/1865466/Cartip%C3%A1s+2023/e8a454da-f6d1-4b95-9e2d-a99c8f12768b",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/720124/1865466/Cartip%C3%A1s+2023/e8a454da-f6d1-4b95-9e2d-a99c8f12768b",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "paraules": 197,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "308d720fe360c54fc4246298d88c9c717f2daca58527f5c78d4819d096b7fc10",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--fbfff9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--c86fef",
@@ -6422,24 +6422,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--c86fef.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--fbfff9",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "08127",
-   "titol": "Cartipás 2023",
-   "url": "https://seu-e.cat/documents/720124/1865466/Cartip%C3%A1s+2023/e8a454da-f6d1-4b95-9e2d-a99c8f12768b",
-   "data": "2023",
-   "pdf": "https://seu-e.cat/documents/720124/1865466/Cartip%C3%A1s+2023/e8a454da-f6d1-4b95-9e2d-a99c8f12768b",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "paraules": 197,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "308d720fe360c54fc4246298d88c9c717f2daca58527f5c78d4819d096b7fc10",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--fbfff9.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--65d2ec",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
@@ -6457,25 +6439,6 @@
    "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--65d2ec.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--fc3089",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "ine": "08127",
-   "titol": "Enric Centellas Sánchez (PP)",
-   "url": "https://www.seu-e.cat/documents/720124/16367312/Enric+Centellas+S%C3%A1nchez+%28PP%29/b9ab8411-5f31-44bf-8524-9880ef8e6a4e?version=1.0&download=true",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/720124/16367312/Enric+Centellas+S%C3%A1nchez+%28PP%29/b9ab8411-5f31-44bf-8524-9880ef8e6a4e?version=1.0&download=true",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 876,
-   "pagines": 6,
-   "extraccio": "ocr",
-   "sha256": "20d4c7de7101a8cc85e2b9e7d5abbc729c4df41a67b5ac92376915509e374536",
-   "format": "pdf",
-   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--fc3089.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--4c6154",
@@ -6497,6 +6460,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--4c6154.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--fc3089",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "ine": "08127",
+   "titol": "Enric Centellas Sánchez (PP)",
+   "url": "https://www.seu-e.cat/documents/720124/16367312/Enric+Centellas+S%C3%A1nchez+%28PP%29/b9ab8411-5f31-44bf-8524-9880ef8e6a4e?version=1.0&download=true",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/720124/16367312/Enric+Centellas+S%C3%A1nchez+%28PP%29/b9ab8411-5f31-44bf-8524-9880ef8e6a4e?version=1.0&download=true",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "paraules": 876,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "20d4c7de7101a8cc85e2b9e7d5abbc729c4df41a67b5ac92376915509e374536",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--fc3089.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--b14d4a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
@@ -6514,24 +6496,6 @@
    "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--b14d4a.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--686590",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "ine": "08127",
-   "titol": "Adrián Gabaldón Rico (ERC-AM)",
-   "url": "https://seu-e.cat/documents/720124/16367074/Bens+i+drets+Adri%C3%A1n+Gabald%C3%B3n+Rico.pdf/52b14254-3fdd-4eaf-82aa-3f8ae16209e3",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/720124/16367074/Bens+i+drets+Adri%C3%A1n+Gabald%C3%B3n+Rico.pdf/52b14254-3fdd-4eaf-82aa-3f8ae16209e3",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 864,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "b2cf8a407b4d2746dc6ecf5d90fb1b0e1ad4ffc5926d7cf4f6310365d2c0b72a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--686590.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--f3bbfc",
@@ -6553,6 +6517,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--f3bbfc.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--686590",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "ine": "08127",
+   "titol": "Adrián Gabaldón Rico (ERC-AM)",
+   "url": "https://seu-e.cat/documents/720124/16367074/Bens+i+drets+Adri%C3%A1n+Gabald%C3%B3n+Rico.pdf/52b14254-3fdd-4eaf-82aa-3f8ae16209e3",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/720124/16367074/Bens+i+drets+Adri%C3%A1n+Gabald%C3%B3n+Rico.pdf/52b14254-3fdd-4eaf-82aa-3f8ae16209e3",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "paraules": 864,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "b2cf8a407b4d2746dc6ecf5d90fb1b0e1ad4ffc5926d7cf4f6310365d2c0b72a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--686590.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--c1fc29",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
@@ -6570,6 +6552,24 @@
    "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--c1fc29.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--10445d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "ine": "08127",
+   "titol": "Montserrat Noguera Acín(PSC)",
+   "url": "https://seu-e.cat/documents/720124/16367312/Montserrat+Noguera+Ac%C3%ADn%28PSC%29_compressed.pdf/f14eb09b-6926-4a8d-a67f-7729355c42c5",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/720124/16367312/Montserrat+Noguera+Ac%C3%ADn%28PSC%29_compressed.pdf/f14eb09b-6926-4a8d-a67f-7729355c42c5",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "paraules": 900,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6ef6474f0b2a1b04953d12efb304d70304197a3fbce7e7d7ff540d29bc58ad8e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--10445d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--ee923a",
@@ -6591,24 +6591,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--ee923a.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--10445d",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "ine": "08127",
-   "titol": "Montserrat Noguera Acín(PSC)",
-   "url": "https://seu-e.cat/documents/720124/16367312/Montserrat+Noguera+Ac%C3%ADn%28PSC%29_compressed.pdf/f14eb09b-6926-4a8d-a67f-7729355c42c5",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/720124/16367312/Montserrat+Noguera+Ac%C3%ADn%28PSC%29_compressed.pdf/f14eb09b-6926-4a8d-a67f-7729355c42c5",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 900,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "6ef6474f0b2a1b04953d12efb304d70304197a3fbce7e7d7ff540d29bc58ad8e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--10445d.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--584802",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
@@ -6625,25 +6607,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--584802.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--b9aa33",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "ine": "08127",
-   "titol": "Ferran Ramos Ros (Ind. PP)",
-   "url": "https://www.seu-e.cat/documents/720124/16367074/Ferran+Ramos+Ros+%28Ind.+PP%29/d348bb91-924a-4e57-9080-0b43f5336546?version=1.0&download=true",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/720124/16367074/Ferran+Ramos+Ros+%28Ind.+PP%29/d348bb91-924a-4e57-9080-0b43f5336546?version=1.0&download=true",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 1078,
-   "pagines": 6,
-   "extraccio": "ocr",
-   "sha256": "9469ed4966b5933211e30b8b11eff7c4aedf2a48351bdbb19409b0221376ddc8",
-   "format": "pdf",
-   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--b9aa33.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--2532af",
@@ -6665,6 +6628,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--2532af.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--b9aa33",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "ine": "08127",
+   "titol": "Ferran Ramos Ros (Ind. PP)",
+   "url": "https://www.seu-e.cat/documents/720124/16367074/Ferran+Ramos+Ros+%28Ind.+PP%29/d348bb91-924a-4e57-9080-0b43f5336546?version=1.0&download=true",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/720124/16367074/Ferran+Ramos+Ros+%28Ind.+PP%29/d348bb91-924a-4e57-9080-0b43f5336546?version=1.0&download=true",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "paraules": 1078,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "9469ed4966b5933211e30b8b11eff7c4aedf2a48351bdbb19409b0221376ddc8",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--b9aa33.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--e2c796",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
@@ -6682,24 +6664,6 @@
    "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--e2c796.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--a3d584",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "ine": "08127",
-   "titol": "Olga Urraca i Castro (ERC-AM)",
-   "url": "https://www.seu-e.cat/documents/720124/16367074/DEC+INCOMPATIBILITATS+OLGA+URRACA.pdf/c709c05c-15ed-4159-8ac8-e311460bfdb7",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/720124/16367074/DEC+INCOMPATIBILITATS+OLGA+URRACA.pdf/c709c05c-15ed-4159-8ac8-e311460bfdb7",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 992,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "8451053563de7518c761ff8979d6feba0584ae61d1c2acc7182c245ed794cea8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--a3d584.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--6d82fb",
@@ -6721,6 +6685,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--6d82fb.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--a3d584",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "ine": "08127",
+   "titol": "Olga Urraca i Castro (ERC-AM)",
+   "url": "https://www.seu-e.cat/documents/720124/16367074/DEC+INCOMPATIBILITATS+OLGA+URRACA.pdf/c709c05c-15ed-4159-8ac8-e311460bfdb7",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/720124/16367074/DEC+INCOMPATIBILITATS+OLGA+URRACA.pdf/c709c05c-15ed-4159-8ac8-e311460bfdb7",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "paraules": 992,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "8451053563de7518c761ff8979d6feba0584ae61d1c2acc7182c245ed794cea8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--a3d584.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--9774d2",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
@@ -6738,6 +6720,24 @@
    "avisos": "2 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--9774d2.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--9ffa5b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "ine": "08127",
+   "titol": "Esther Catalan i Espinosa (ERC-AM)",
+   "url": "https://www.seu-e.cat/documents/720124/16367074/Esther+Catalan+i+Espinosa+%28ERC-AM%29/cb5b0c9e-4c53-4c73-8576-40f8c1593fab?version=1.0&download=true",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/720124/16367074/Esther+Catalan+i+Espinosa+%28ERC-AM%29/cb5b0c9e-4c53-4c73-8576-40f8c1593fab?version=1.0&download=true",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "paraules": 1031,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "80fde36cc983490c09a281a2532dad99d949b457b7c53859e91b848936c5c9b3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--9ffa5b.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--b416b5",
@@ -6759,24 +6759,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--b416b5.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--9ffa5b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "ine": "08127",
-   "titol": "Esther Catalan i Espinosa (ERC-AM)",
-   "url": "https://www.seu-e.cat/documents/720124/16367074/Esther+Catalan+i+Espinosa+%28ERC-AM%29/cb5b0c9e-4c53-4c73-8576-40f8c1593fab?version=1.0&download=true",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/720124/16367074/Esther+Catalan+i+Espinosa+%28ERC-AM%29/cb5b0c9e-4c53-4c73-8576-40f8c1593fab?version=1.0&download=true",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 1031,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "80fde36cc983490c09a281a2532dad99d949b457b7c53859e91b848936c5c9b3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--9ffa5b.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--e8557a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
@@ -6793,6 +6775,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--e8557a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--203d86",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "ine": "08127",
+   "titol": "Montserrat Noguera Acín(PSC)",
+   "url": "https://seu-e.cat/documents/720124/16367074/Montserrat+Noguera+Ac%C3%ADn%28PSC%29.pdf/1d48b48b-8dc0-43aa-91ec-be74b954214c",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/720124/16367074/Montserrat+Noguera+Ac%C3%ADn%28PSC%29.pdf/1d48b48b-8dc0-43aa-91ec-be74b954214c",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "paraules": 1096,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "92b1fe731a80e28a6430427879abed3fde6f81f9f704accfa2a9964e25167b18",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--203d86.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--2ea0e2",
@@ -6814,22 +6814,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--2ea0e2.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--203d86",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--82af02",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "08127",
-   "titol": "Montserrat Noguera Acín(PSC)",
-   "url": "https://seu-e.cat/documents/720124/16367074/Montserrat+Noguera+Ac%C3%ADn%28PSC%29.pdf/1d48b48b-8dc0-43aa-91ec-be74b954214c",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/720124/16367074/Montserrat+Noguera+Ac%C3%ADn%28PSC%29.pdf/1d48b48b-8dc0-43aa-91ec-be74b954214c",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 1096,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "92b1fe731a80e28a6430427879abed3fde6f81f9f704accfa2a9964e25167b18",
-   "format": "pdf",
+   "titol": "Maig",
+   "url": "https://seu-e.cat/documents/720124/16664151/export_table_2020080755+-+maig+2021.xlsx/e06b5623-ff69-4101-be50-76ecb046ef42",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/720124/16664151/export_table_2020080755+-+maig+2021.xlsx/e06b5623-ff69-4101-be50-76ecb046ef42",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1301,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "17b82e6a7a920326ede72ae2788301fe539d6cd511fa7b224fcbb128aae55610",
+   "format": "xlsx",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--203d86.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--82af02.md"
   }
  ],
  "pendents": 31

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43137"
 titol: "03 ACTA SESSIÓ ORD COMISSIÓ AIGUA 21 DE DESEMBRE DE 2020"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/e3931394-d3af-4fdf-b60d-4761cf8bb467"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgQK1U_Zjkd2W-xNk3jv2UzTgLLBdk8H8hOr6Pzekr-vNBRJnnetoD6fWPVYtlH-AmxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhM_lHfIB63oxKf4My9D6VewKVF5zZjb1ujOwWlmAU0egWYG3xrXnDtVROrCqQWPGWxBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 1265
 extraccio: "text-natiu"

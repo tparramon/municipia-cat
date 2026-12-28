@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "43020"
 titol: "Certificat acord JGL subvencions entitats locals"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/599c3ed8-31bd-4631-a05d-6df93da21328"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJor_KQtF2t_Ho5XCwI9RfjoGGL-UanfiQ2dG5BWTIp4R5Qm_OlYCNsB3m5VDQMNfQWxBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsz6ve44pd787QU6vEhPeloN0GChqYf9mIwuDEBVJx4u9AlGGZbYgHoMNnpAdXREI2xBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 11
 paraules: 2972
 extraccio: "mixt"

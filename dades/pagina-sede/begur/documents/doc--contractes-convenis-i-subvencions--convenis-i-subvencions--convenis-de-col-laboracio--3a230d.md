@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI entre els Ajuntaments de Begur i Palafrugell, pel manteniment dels serveis públics municipals del vial de circumval·lació del nucli de Palafrugell (EXP. 770/2018)"
 url: "https://begur.eadministracio.cat/preview-document/4aea1a8a-867b-4434-a36f-2a8864bdc658"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtsFuBaFj83aWrFvJwf6sEFe7uTJioZqYkVn3WbF1-Sy7qFRKGm3s0xCQE3euPp7KWxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtLvu3TAYcfAqQBLf57QiA5j9p8W35sbe2j8hMJ5vOEjHIz_ac5y2rXcZyoYCcmncWxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 1356
 extraccio: "text-natiu"

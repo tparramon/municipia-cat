@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Catàleg retributiu 2025"
 url: "https://calaf.eadministracio.cat/preview-document/50f8134f-2ee1-41af-a09e-4d7c5b416e81"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqeJzaYpgMiPwyfaNNTbIsvUigpSnawIx6miEWtkRvnQ9jihytNpgrUJX4wCGc5a5mxBcahb6P1Bdm4H3A-xDMy3Zi-WxlxK0awWlA2uFwGwH0PxU3Y2oTNAxyXGysshGC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoNGnHwTkNm-AGOzNpxoOCYM4vqM_hU5iQabbfLB7dNxsynBdiv4gy2jRJMrQQqQKGxBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1361
 extraccio: "mixt"

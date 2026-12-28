@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "43020"
 titol: "Plecs de condicions"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/d764ba33-698e-48ff-8ba1-32e93b804b52"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJupFK7E1qi4OCo81dhBfppgceqJimKIfrA7EQ1JM-dErUKOoIJWOpGPBVaYcMifO2mxBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo214fbBYD6j8-59EJRUwCxZYtq80oMBo-wSHetbAv9c2_BwqJwOVtFJ8OEQAtq4CmxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 16
 paraules: 4321
 extraccio: "mixt"

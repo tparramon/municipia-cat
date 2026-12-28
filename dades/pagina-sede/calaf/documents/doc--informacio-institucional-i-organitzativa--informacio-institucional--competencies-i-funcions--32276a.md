@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Joan Caballol i Pérez - Declaració de béns i activitats regidors/es Calaf"
 url: "https://calaf.eadministracio.cat/preview-document/9e4cef49-2e23-4734-a46e-56c67be13c19"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqBR5C-9ZJGk4uszuZAsTM6jRvj1JgdrJCUSB987bpRKX8gs68zg_cn-u_ANCs_3v2xBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnnoRWQaaaEUKGmB_2f-f2pjBGjwgI7TeRNs3srH8MiBq6LOrKI-UH4xwzyJva0DDmxBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 940
 extraccio: "ocr"

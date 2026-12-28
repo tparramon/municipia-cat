@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08031"
 titol: "DECRET 2023-1238 [Decret d&#039;aprovació DIMCAL]"
 url: "https://calaf.eadministracio.cat/preview-document/18f832f8-466b-492c-ba74-5f3a1dbf76f6"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJshgFWRrWcbDTImEYKkflvN77rwvuo4mOh4Foy5OmK6GaHAaPLOQW1SAzBwMXD3Z_GxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhAwcHLNsm8R7UEnMaxwsPa-p9p_VbB4z07jgTat_hYLZhyfpJ21JRYUrGgtALkkUGxBcahb6P1Bdm4H3A-xDMzi0XppI6jRIzLwZ9-5IFufhFXDhmd163HS0aFLRspNwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 72
 paraules: 22179
 extraccio: "mixt"

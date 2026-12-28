@@ -1,0 +1,66 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a307c9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "17129"
+titol: "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 3/22 (BOPG 142)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2022/142/202214206699.pdf"
+data: "2022-07-27"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2022/142/202214206699.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/12677288"
+pagines: 2
+paraules: 500
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **E D I C T E** 
+
+# **d’aprovació definitiva de l’expedient núm. 3/2022  de Modificació de Crèdits** 
+
+No havent-se formulat reclamacions contra l'acord plenari de data 20 de juny de 2022, d'aprovació inicial de l'expedient de Modificació de Crèdits núm. 3/2022 del  Pressupost Municipal de l'exercici econòmic de 2022,  l’acord d’aprovació inicial ha quedat elevat a definitiu, de conformitat amb el que preveu l'article 177.2 en relació amb l’art. 169.1 del R.D.L. 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora de les hisendes locals. 
+
+A continuació es publiquen les modificacions acordades, resumides a nivell de capítols: 
+
+|**INGRESSOS**||**PRESSUPOST**<br>**INICIAL 2022**|**Modificacions**<br>**anteriors**|**MC**<br>**03/2022**|**PRESSUPOST**<br>**DEFINITIU**<br>**2022**|
+|---|---|---|---|---|---|
+|CAPÍTOL I<br>|IMPOSTOS DIRECTES|97.375,00|||97.375,00|
+|CAPÍTOL II|IMPOSTOS INDIRECTES<br>|26.400,00||0,00|26.400,00|
+|CAPÍTOL III|TAXES,PREUS PÚBLICS I ALTRES<br>INGRESSOS|20.785,00|||20.785,00|
+|CAPÍTOL IV<br>|TRANSFERÈNCIES CORRENTS|290.037,42||0,00|290.037,42|
+|CAPÍTOL V|INGRESSOS PATRIMONIALS|100,00|||100,00|
+||**ORDINARI**<br>|**434.697,42**|**0,00**|**0,00**|**434.697,42**|
+|CAPÍTOL VII|TRANSFERÈNCIES DE CAPITAL|19.610,00|||19.610,00|
+||**ESTABILITAT**<br>|**454.307,42**|**0,00**|**0,00**|**454.307,42**|
+|CAPÍTOL VIII <br>|ACTIUS FINANCERS|0,00|246.938,82|52.215,00|299.153,82|
+|CAPÍTOL IX|PASSIUS FINANCERS|0,00||0,00|0,00|
+|||**454.307,42**|**246.938,82**|**52.215,00**|**753.461,24**|
+|**DESPESES**||**PRESSUPOST**<br>**INICIAL 2022**|**Modificacions**<br>**anteriors**|**MC**<br>**03/2022**|**PRESSUPOST**<br>**DEFINITIU**<br>**2022**|
+|CAPÍTOL I|DESPESES DE PERSONAL|112.269,65|||112.269,65|
+|CAPÍTOL II|DESPESES CORRENTS EN BENS I<br>SERVEIS|278.960,00|35.574,98|43.500,00|358.034,98|
+|CAPÍTOL III|DESPESES FINANCERES|750,00||1.500,00|2.250,00|
+|CAPÍTOL IV|TRANSFERÈNCIES CORRENTS|15.483,30|900,00|1.215,00|17.598,30|
+|CAPÍTOL V|FONS DE CONTINGÈNCIA|1.750,00|||1.750,00|
+||**ORDINARI**|**409.212,95**|**36.474,98**|**46.215,00**|**491.902,93**|
+|CAPÍTOL VI|INVERSIONS REALS|45.094,47|210.463,84|6.000,00|261.558,31|
+||**ESTABILITAT**|**454.307,42**|**246.938,82**|**52.215,00**|**753.461,24**|
+|CAPÍTOL IX|PASSIUS FINANCERS|0,00|||0,00|
+|||**454.307,42**|**246.938,82**|**52.215,00**|**753.461,24**|
+
+<!-- pàgina 2 -->
+
+Contra l’aprovació definitiva  d’aquest expedient, podrà interposar-se recurs contenciósadministratiu en el termini de dos mesos comptats a partir de l’endemà de la publicació d’aquest edicte en el Butlletí Oficial de la Província de Girona,  davant el Tribunal Superior de Justícia de Catalunya. 
+
+L’ALCALDE, 
+
+Daniel Valencia Garcia 
+
+Pedret i Marzà, amb data de signatura electrònica 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per DANIEL VALENCIA GARCIA en data 20/07/2022
+

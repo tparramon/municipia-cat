@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/vidra/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 21,
-  "amb_text": 17,
+  "amb_text": 21,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 4,
-  "pagines": 64,
+  "errors": 0,
+  "pagines": 83,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21815425"
+   "fitxa": "https://cido.diba.cat/oposicions/21815425",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2025-7b7fca",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18808842"
+   "fitxa": "https://cido.diba.cat/oposicions/18808842",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2025-475d19",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18808842"
+   "fitxa": "https://cido.diba.cat/oposicions/18808842",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2024-475a04",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17809358"
+   "fitxa": "https://cido.diba.cat/oposicions/17809358",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-83ba8c",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15991470"
+   "fitxa": "https://cido.diba.cat/oposicions/15991470",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-189971",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15991470"
+   "fitxa": "https://cido.diba.cat/oposicions/15991470",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-29520e",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15823177"
+   "fitxa": "https://cido.diba.cat/oposicions/15823177",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-49ccbd",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15823177"
+   "fitxa": "https://cido.diba.cat/oposicions/15823177",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-8d39eb",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15823177"
+   "fitxa": "https://cido.diba.cat/oposicions/15823177",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-48c1e6",
@@ -216,7 +225,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12600710"
+   "fitxa": "https://cido.diba.cat/oposicions/12600710",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-00ccf0",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12600713"
+   "fitxa": "https://cido.diba.cat/oposicions/12600713",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-cf5565",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12600710"
+   "fitxa": "https://cido.diba.cat/oposicions/12600710",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-b9f21b",
@@ -273,45 +285,48 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12600713"
+   "fitxa": "https://cido.diba.cat/oposicions/12600713",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-e2abec",
    "titol": "1 plaça d'Operari de neteja d'edificis i dependències municipals — Bases específiques. Convocatòria (BOPG 193)",
    "data": "2022-10-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/193/202219308662.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/193/202219308662.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/193/202219308662.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/193/202219308662.pdf",
+   "fitxer": "documents/CP-2022-e2abec.md",
+   "pagines": 7,
+   "paraules": 3098,
+   "sha256": "754a304ab8d090f8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/12600710",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-c17caf",
    "titol": "1 plaça d'Operari auxiliar de conservació i manteniment del Servei d'Aigua i equipaments municipals — Bases específiques. Convocatòria. Temari (BOPG 193)",
    "data": "2022-10-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/193/202219308663.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/193/202219308663.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/193/202219308663.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/193/202219308663.pdf",
+   "fitxer": "documents/CP-2022-c17caf.md",
+   "pagines": 9,
+   "paraules": 3697,
+   "sha256": "c8ab450c4a8f036c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/12600713",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-10314d",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12600710"
+   "fitxa": "https://cido.diba.cat/oposicions/12600710",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-0092e6",
@@ -349,26 +365,28 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12600713"
+   "fitxa": "https://cido.diba.cat/oposicions/12600713",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-19a874",
    "titol": "1 plaça d'Operari de neteja d'edificis i dependències municipals — Modificació (BOPG 44)",
    "data": "2022-03-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/44/20224401488.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/44/20224401488.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/44/20224401488.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/44/20224401488.pdf",
+   "fitxer": "documents/CP-2022-19a874.md",
+   "pagines": 2,
+   "paraules": 512,
+   "sha256": "52a40fa530d6032f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/12600710",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-e055c7",
@@ -387,26 +405,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12600710"
+   "fitxa": "https://cido.diba.cat/oposicions/12600710",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2021-39b864",
    "titol": "1 plaça d'Operari de neteja d'edificis i dependències municipals — Oferta pública (BOPG 234)",
    "data": "2021-12-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/234/2021234010122.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/234/2021234010122.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/234/2021234010122.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/234/2021234010122.pdf",
+   "fitxer": "documents/CP-2021-39b864.md",
+   "pagines": 1,
+   "paraules": 431,
+   "sha256": "fb7217d847eb744d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/12600710",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2021-10b11e",
@@ -425,7 +445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12600710"
+   "fitxa": "https://cido.diba.cat/oposicions/12600710",
+   "revisat_obsolet": null
   }
  ]
 }

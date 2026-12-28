@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI de col•laboració entre l’Institut d’Estudis Catalans (IEC) Institució Catalana d’estudis Agraris (ICEA) i l’Ajuntament de Begur (EXP.- 1520/2019) -Promoure el coneixement i la difusió dels jardins dels indians de l&#039;Empordà i de Catalunya-"
 url: "https://begur.eadministracio.cat/preview-document/e194b183-b540-4d89-a694-1616d9b51896"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqWihMDlI_SyZhiAMM2XSaefPfIgkTujrJmayqpzuAWaW6yFmNplDdJgUE4QobD60GxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhbk-KjFMllwVJ9hHpabcQNqz6ScU8UsJQyJkxun0ww1Jl46N7yzjo8KImb1uzyhKmxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1322
 extraccio: "ocr"

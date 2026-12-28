@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43137"
 titol: "02 ACTA SESSIÓ ORD COMISSIÓ AIGUA 24 DE SETEMBRE DE 2020"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/8a70cc10-92ca-4950-b46a-231ebafbbb63"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkevNF8gmBN_t78kRKikw3T_6MXHNyUF3jcd-NxrRKqw9kIgo-O7YkUZvPpADt51C2xBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi0Svb3lgp4A_W-VsfAHD_JONwazEv4F22PoRCHSTV5pEM9Xn6OaUSFvcrWNh5NBUWxBcahb6P1Bdm4H3A-xDMzmK3dHBBD1NnntJkurgDD2ck82c40zDOA3JjpPL2KlEkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 1540
 extraccio: "text-natiu"

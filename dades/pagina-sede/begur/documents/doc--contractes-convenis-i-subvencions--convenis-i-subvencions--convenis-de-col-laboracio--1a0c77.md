@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI de col·laboració entre l&#039;Ajuntament de Begur, l&#039;Ajuntament de Figueres, l&#039;Ajuntament de Palafrugell i la Fundació Josep Pallach (EXP. 766/2018)"
 url: "https://begur.eadministracio.cat/preview-document/86b83b43-3b6a-4b64-97d5-3c09bd9c134c"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm8S5d3QH2lAIKvQ2f6uj2eQ6VEu-ZmHehBZRxveKaDnsorvebCWZB8ivpLOQDuzlmxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnS3ATIxT9hbEGjIeCoLvSOWfvFDklGCkSdqKelHVHmqV7kOU0gqxdfbAThNlbnu82xBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 8
 paraules: 2227
 extraccio: "mixt"

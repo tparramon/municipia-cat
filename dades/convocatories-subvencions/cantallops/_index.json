@@ -14,27 +14,27 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/cantallops/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 4,
-  "amb_text": 4,
+  "total": 5,
+  "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 8,
+  "pagines": 16,
   "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
   {
-   "id": "CS-2026-fa8b46",
+   "id": "CS-2026-7de340",
    "titol": "Subvencions per a material escolar, curs 2026-2027",
    "data": "2026-10-21",
-   "url": "https://cido.diba.cat/subvencions/22358240",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/203/202620309006.pdf",
    "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/203/202620309006.pdf",
-   "fitxer": "documents/CS-2026-fa8b46.md",
+   "fitxer": "documents/CS-2026-7de340.md",
    "pagines": 3,
    "paraules": 1515,
    "sha256": "1d850f2d6915b01c",
@@ -45,15 +45,16 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/22358240",
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2026-047808",
+   "id": "CS-2026-acbc17",
    "titol": "Subvencions per a material escolar, curs 2025-2026",
    "data": "2026-04-20",
-   "url": "https://cido.diba.cat/subvencions/21442245",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/74/20267403079.pdf",
    "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/74/20267403079.pdf",
-   "fitxer": "documents/CS-2026-047808.md",
+   "fitxer": "documents/CS-2026-acbc17.md",
    "pagines": 2,
    "paraules": 1296,
    "sha256": "0831a206517c7913",
@@ -64,15 +65,16 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/21442245",
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2026-4d41f1",
+   "id": "CS-2026-3a34a2",
    "titol": "Ajuts econòmics al transport adaptat, 2026",
    "data": "2026-04-15",
-   "url": "https://cido.diba.cat/subvencions/21411557",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/71/20267102916.pdf",
    "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/71/20267102916.pdf",
-   "fitxer": "documents/CS-2026-4d41f1.md",
+   "fitxer": "documents/CS-2026-3a34a2.md",
    "pagines": 2,
    "paraules": 834,
    "sha256": "1f96349f19d4688d",
@@ -83,15 +85,36 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/21411557",
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2025-4b058f",
+   "id": "CS-2025-4544d6",
    "titol": "Ordenança municipal general de subvencions",
    "data": "2025-10-14",
-   "url": "https://cido.diba.cat/subvencions/19857713",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/196/202519609112.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/196/202519609112.pdf",
+   "fitxer": "documents/CS-2025-4544d6.md",
+   "pagines": 8,
+   "paraules": 3306,
+   "sha256": "74ec01135f2dbe0a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19857713",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CS-2025-0aaf41",
+   "titol": "Ordenança municipal general de subvencions — Aprovació inicial (BOPG 140)",
+   "data": "2025-07-23",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/140/202514006628.pdf",
    "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/140/202514006628.pdf",
-   "fitxer": "documents/CS-2025-4b058f.md",
+   "fitxer": "documents/CS-2025-0aaf41.md",
    "pagines": 1,
    "paraules": 221,
    "sha256": "ff1177b4d3ee349c",
@@ -102,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/19857713",
+   "revisat_obsolet": null
   }
  ]
 }

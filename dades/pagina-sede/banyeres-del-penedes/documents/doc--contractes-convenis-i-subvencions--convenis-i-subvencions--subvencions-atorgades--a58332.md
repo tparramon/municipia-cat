@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "43020"
 titol: "DECRET 2022-0098 [Decret d&#039;alcaldia concessió subvencions a entitats locals 2022]"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/e499a85d-acfe-49aa-afce-464b3a5d97d5"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt3FC1EtWVTCIAi-FDs_Y2b8AcGQ6-BulhN6aPXz2-YOSeACaumMrei1jvdR2NARtGxBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkNzqzC5rhJ8M9KRpmCGHMxsk9-ESx8msmNqkO-vz1KSQfAUsOZQjBJY5_XunvKT82xBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 57
 paraules: 22554
 extraccio: "text-natiu"

@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/hostaletsdepierola/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 179,
-  "amb_text": 122,
+  "total": 180,
+  "amb_text": 123,
   "sense_document": 40,
   "sense_text": 0,
   "pendent_ocr": 6,
   "errors": 11,
-  "pagines": 977,
+  "pagines": 997,
   "ocr": 1,
   "pendents": 0
  },
@@ -389,12 +389,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2025-6d9ccd",
+   "id": "CP-2025-4b4a28",
    "titol": "1 plaça de Taquiller-auxiliar coordinador de la piscina municipal",
    "data": "2025-05-08",
-   "url": "https://cido.diba.cat/oposicions/19389824",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1013332&type=01&language=ca_ES",
    "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1013332&type=01&language=ca_ES",
-   "fitxer": "documents/CP-2025-6d9ccd.md",
+   "fitxer": "documents/CP-2025-4b4a28.md",
    "pagines": 1,
    "paraules": 285,
    "sha256": "6e8191fa3ff3d8bb",
@@ -405,7 +405,7 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/oposicions/19389824",
    "revisat_obsolet": null
   },
   {
@@ -426,6 +426,26 @@
    "pagines_text": 21,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19389964",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2025-4313eb",
+   "titol": "1 plaça de Taquiller-auxiliar coordinador de la piscina municipal — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2025-05-07",
+   "url": "http://bop.diba.cat/anunci/3765271",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3765271",
+   "fitxer": "documents/CP-2025-4313eb.md",
+   "pagines": 20,
+   "paraules": 8283,
+   "sha256": "ce960eb554a52885",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19389824",
    "revisat_obsolet": null
   },
   {

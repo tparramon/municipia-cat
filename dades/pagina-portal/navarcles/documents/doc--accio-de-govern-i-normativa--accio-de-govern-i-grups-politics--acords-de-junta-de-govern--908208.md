@@ -1,0 +1,90 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--908208"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08140"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/849881/4039348/2023-09-12_Extracte+acords+JGL/838b45b3-d994-43bf-bbe8-d459e0343fb7"
+data: "2023-09-12"
+pdf: "https://www.seu-e.cat/documents/849881/4039348/2023-09-12_Extracte+acords+JGL/838b45b3-d994-43bf-bbe8-d459e0343fb7"
+pagines: 2
+paraules: 499
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# Ajuntament de Navarcles 
+
+## **EXPOSICIÓ PÚBLICA** 
+
+### **EN COMPLIMENT DEL QUE ES DETERMINA A L’ARTICLE 75 d) DEL ROM MITJANÇANT AQUEST DOCUMENT S’EXPOSA AL PÚBLIC EXTRACTE DELS ACORDS ADOPTATS PER LA JUNTA DE GOVERN EN SESSIÓ DEL DIA 12/09/2023** 
+
+### **1.0.- APROVACIÓ DE L'ACTA DE LA SESSIÓ ANTERIOR 05/09/2023** 
+
+### **2.0.- ÀREA DE SERVEIS AL TERRITORI** 
+
+2.1.- ATORGAMENT LLICÈNCIA URBANÍSTICA PS/ ÀNGEL VIVÓ, 14 I BONIFICACIÓ ICIO PER INSTAL.LACIÓ DE PLAQUES FOTOVOLTAIQUES 
+
+2.2.- ASSABENTAT ACTUACIÓ COMUNICADA OBRES C/ CANIGÓ, 1-35 (PROJECTE AS BUILT , QUE INCORPORA MODIFICACIONS NO SUBSTANCIALS) 
+
+2.3.- ATORGAMENT LLICÈNCIA DE PRIMERA UTILITZACIÓ I OCUPACIÓ PARCIAL DELS HABITATGES SITUATS AL CARRER CANIGÓ, 25, 27, 29, 31, 33 I 35 
+
+2.4.- APROVACIÓ INFORME TECNIC I PRESENTACIÓ AL•LEGACIONS C/ GIRONA, 37 
+
+2.5.- DEVOLUCIÓ GARANTIA DEFINITIVA CONTRACTE DE SERVEIS DE PREVENCIÓ ALIÈ DE RISCOS LABORALS I VIGILÀNCIA PER IMPORT DE 1.708,50€ 
+
+### **3.0.- ÀREA DE SERVEIS GENERALS** 
+
+3.1.APROVACIO EXPEDIENT CONTRACTACIO OBRES APROVACIO EXPEDIENT CONTRACTACIO OBRES "ADEQUACIÓ DE L’ESPAI ANTIC CAP AL CARRER FORTIÀ I SOLÀ 11 DE NAVARCLES" 
+
+3.2.- ADJUDICACIÓ DEL CONTRACTE DE SERVEIS DE NETEJA EDIFICIS MUNICIPALS A Técnicas y Sistemas de Conservación SA PER IMPORT DE és 359.807,08 euros IVA exclòs 3.3.- APROVACIÓ CONVENI DE COL•LABORACIÓ ENTRE L'AJUNTAMENT DE NAVARCLES I LA GENERALITAT DE CATALUNYA PER AL DESENVOLUPAMENT DEL PROJECTE SINGULAR RODA PER ALS CURSOS DEL 2023-2024 AL 2026-2027 
+
+3.4.- APROVACIÓ DE LA LIQUIDACIÓ SEGONS EL PERCENTATGE DE PARTICIPACIÓ DE L'AJUNTAMENT PROGRAMA ANEM AL TEATRE CURS 2022-2023 PER IMPORT DE 2.729,50€ 3.5.- ACCEPTACIÓ DEL RECURS CONTRA LA LIQUIDACIÓ TRIBUTÀRIA 212.2023 LLICÈNCIA URBANÍSTICA D'OBRES PS/ CERVANTES, 2 LOCAL 1 
+
+3.6.- APROVACIO CONVENI ESTUDIANT PRÀCTIQUES A.R.A I M.C.C. 
+
+### **4.0.- ÀREA DE SERVEIS A LES PERSONES** 
+
+4.1.- ATORGAMENT SAD/O SAT 
+
+Alta 
+
+|**Núm.**<br>**Expedient**|**DNI**|**Servei**|**Import taxa**|
+|---|---|---|---|
+|2021/773|***0500**|Teleassistència|7’53 €|
+|2017/629|***7702**|Teleassistència|7’53 €|
+|2016/242|***9807**|Teleassistència|7’53 €|
+|2023/1123|***1610**|Teleassistència|7’53 €|
+|2023/358|***0228**|SAD|Gratuït|
+
+
+### <u>Baixa</u> 
+
+|**Núm.**|**DNI**|**Servei**|**Data baixa**|**Motiu**|
+|---|---|---|---|---|
+|**Expedient**|||||
+|2005/40|***5024**|Teleassistència|19/07/2023|Defunció|
+|2023/238|***7049**|Teleassistència|18/07/2023|Ingrés residència|
+|2002/8|***9850**|Teleassistència|04/09/2023|Ingrés residència|
+
+
+Plaça de la Vila, 1  08270  Navarcles  Telf: 93 831 00 11  Fax: 93 827 01 14 e-mail: navarcles@diba.cat   www.navarcles.cat
+
+<!-- pàgina 2 -->
+
+# Ajuntament de Navarcles 
+
+### **5.0.- DIVERSOS** 
+
+- 5.1.- CONCESSIÓ DE SEPULTURES I NÍNXOLS. CANVI TITULARITAT NÍNXOL 364 
+
+- 5.2.- CONCESSIÓ DE SEPULTURES I NÍNXOLS. CANVI DE TITULARITAT NÍNXOL 489 
+
+- 5.3.- CONCESSIÓ DE SEPULTURES I NÍNXOLS. CANVI DE TITULARITAT INTERVIUS NÍNXOL 366 
+
+- 5.4.- AUTORITZACIÓ CELEBRACIÓ 35ENA MARXA ESPORTIVA SELÈNIKA 24/09/2023 
+
+Plaça de la Vila, 1  08270  Navarcles  Telf: 93 831 00 11  Fax: 93 827 01 14 e-mail: navarcles@diba.cat   www.navarcles.cat
+

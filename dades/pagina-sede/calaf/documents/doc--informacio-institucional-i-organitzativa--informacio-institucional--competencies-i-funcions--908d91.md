@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Acta constitució comitè antifrau"
 url: "https://calaf.eadministracio.cat/preview-document/e2ff2f7a-fc6f-4a72-a52a-ebea87e01460"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpWm_-LLbgN9VNcJUD22C5ZZECQX6Ztvg-IWcsA1ad0b3odAdX6slDIU_5dLtioNWGxBcahb6P1Bdm4H3A-xDMy3Zi-WxlxK0awWlA2uFwGwH0PxU3Y2oTNAxyXGysshGC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvdDeLzVvk8f6uOhMFWDk_pi520ch8_vtGlKN5OHI4DbuQJHzSexomNcf3us-BYiD2xBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 354
 extraccio: "mixt"

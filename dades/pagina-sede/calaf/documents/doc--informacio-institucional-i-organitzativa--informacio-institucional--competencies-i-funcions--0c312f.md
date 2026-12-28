@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Neus Aparicio Cervantes - Declaració de béns i activitats regidors/es Calaf"
 url: "https://calaf.eadministracio.cat/preview-document/410be094-fb1d-45b1-acad-2f2a5bdf1995"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp25HoWLP7IBGLRzh0k6lt9Q7V9UZMFMpgQIsSbU7YXcCsLMURIv6EpYYL3H_fPgwGxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk36o0_Vxg5H_3qS3rSvYBXgyvzPxT4CQuChWlmg1dduXPd42cni1rGxt2hoG0UB1mxBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 827
 extraccio: "text-natiu"

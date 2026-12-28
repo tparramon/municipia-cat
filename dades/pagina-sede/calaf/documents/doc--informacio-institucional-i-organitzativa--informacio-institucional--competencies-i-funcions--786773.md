@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "DECRET 2023-0744 [Decret d&#039;estructura i àrees de govern]"
 url: "https://calaf.eadministracio.cat/preview-document/067d3956-f575-47f5-8011-9ca82ff86a69"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnIGB2sQQMgVE5NpxpNDkMfD9fhFoE1CJ4Ls4tIHkgTwe0JTsgXtkHtEwzZ2ENMuwmxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu3COqEMBwsoLb_ueHE2NVU7pNXpdaiPyJn7rAwkHOnxSL02JvjNz1i7JQyzdviywmxBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 438
 extraccio: "text-natiu"

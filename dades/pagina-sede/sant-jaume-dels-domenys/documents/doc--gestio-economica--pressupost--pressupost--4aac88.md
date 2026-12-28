@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "Certificat acord Ple 22-12-2022 PMP 3er. trimestre 2022."
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/6e811519-39e2-428e-8dde-36618fa8cb58"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjZhTOUlHupWBvyDKQAOxMME-CKrHw073ox2MN7KXUJojVpzezsGH4a6Tjh-rcci6GxBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhWPv0t67u-R8hhmrKmTgrBCNDTHocwADT-5-wsDSbPv2l31Y0FFmE0k1gMPo5pWnWxBcahb6P1Bdm4H3A-xDMzmK3dHBBD1NnntJkurgDD2ck82c40zDOA3JjpPL2KlEkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 1753
 extraccio: "text-natiu"

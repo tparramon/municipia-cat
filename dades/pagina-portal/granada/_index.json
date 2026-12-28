@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 701,
   "pagines": 135,
   "pagines_text": 54,
   "documents": 566,
-  "documents_text": 394,
+  "documents_text": 414,
   "sense_text": 94,
-  "errors": 150,
-  "paraules": 3098618,
+  "errors": 130,
+  "paraules": 3114408,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 50,
   "seccions_antigues": 3,
   "actualitzat_propi": "2026-07-29",
   "seccions_propies_amb_data": 16,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 6403
+  "pagines_pdf": 6419
  },
  "documents": [
   {
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8f1b23",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08094",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2026/d5e094b0-07c9-4b97-bbf4-e65f9af9e760/ACTA%20PLE%20NUM%204%20DEL%2022-10-2026.pdf",
-   "data": "2026-10-22",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2026/d5e094b0-07c9-4b97-bbf4-e65f9af9e760/ACTA%20PLE%20NUM%204%20DEL%2022-10-2026.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f874d0",
-   "paraules": 6249,
-   "pagines": 15,
-   "extraccio": "text-natiu",
-   "sha256": "f07ff6ea20a49d92558945ce790b31281a923f318a65373e894301243d2445b4",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f874d0)."
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--62d3c6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2226,6 +2208,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--62d3c6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8f1b23",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08094",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/809450006/2026/d5e094b0-07c9-4b97-bbf4-e65f9af9e760/ACTA%20PLE%20NUM%204%20DEL%2022-10-2026.pdf",
+   "data": "2026-10-22",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2026/d5e094b0-07c9-4b97-bbf4-e65f9af9e760/ACTA%20PLE%20NUM%204%20DEL%2022-10-2026.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f874d0",
+   "paraules": 6249,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "f07ff6ea20a49d92558945ce790b31281a923f318a65373e894301243d2445b4",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f874d0)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c2ce4e",
@@ -2300,24 +2300,6 @@
    "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e8a2b1)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c34ec5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08094",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2026/486b6429-c315-40ce-aacf-ef1ed8eade55/ACTA%20PLE%20ORDINARI%20NUM%202%20DEL%2026-5-2026.pdf",
-   "data": "2026-05-26",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2026/486b6429-c315-40ce-aacf-ef1ed8eade55/ACTA%20PLE%20ORDINARI%20NUM%202%20DEL%2026-5-2026.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 7006,
-   "pagines": 16,
-   "extraccio": "text-natiu",
-   "sha256": "6b4b0f8630ff486816f560cc716e6267074604b65ea4dbb8a763e727202e445d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c34ec5.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ef4de",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2334,6 +2316,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ef4de.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c34ec5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08094",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/809450006/2026/486b6429-c315-40ce-aacf-ef1ed8eade55/ACTA%20PLE%20ORDINARI%20NUM%202%20DEL%2026-5-2026.pdf",
+   "data": "2026-05-26",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2026/486b6429-c315-40ce-aacf-ef1ed8eade55/ACTA%20PLE%20ORDINARI%20NUM%202%20DEL%2026-5-2026.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 7006,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "6b4b0f8630ff486816f560cc716e6267074604b65ea4dbb8a763e727202e445d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c34ec5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--586f6a",
@@ -2408,24 +2408,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--660719.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e97d3b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08094",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2024/a1a76714-9439-4cc3-a8c9-e6f4b9dc8834/ACTA%20PLE%20ORDINARI%20NUM%208%2023-12-2024.pdf",
-   "data": "2024-12-23",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2024/a1a76714-9439-4cc3-a8c9-e6f4b9dc8834/ACTA%20PLE%20ORDINARI%20NUM%208%2023-12-2024.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 8287,
-   "pagines": 22,
-   "extraccio": "text-natiu",
-   "sha256": "d3f8c44375947518fe00a53c44635c5e1dc1040d25b9ef229269499ae75244fe",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e97d3b.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ce065e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2442,6 +2424,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ce065e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e97d3b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08094",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/809450006/2024/a1a76714-9439-4cc3-a8c9-e6f4b9dc8834/ACTA%20PLE%20ORDINARI%20NUM%208%2023-12-2024.pdf",
+   "data": "2024-12-23",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2024/a1a76714-9439-4cc3-a8c9-e6f4b9dc8834/ACTA%20PLE%20ORDINARI%20NUM%208%2023-12-2024.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 8287,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "d3f8c44375947518fe00a53c44635c5e1dc1040d25b9ef229269499ae75244fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e97d3b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a1881e",
@@ -2462,24 +2462,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a1881e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--085549",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08094",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2024/e986c3de-11b6-4ad7-9307-1e5b31279ba3/ACTA%20PLE%20NUM%205%2030-7-2024.pdf",
-   "data": "2024-07-30",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2024/e986c3de-11b6-4ad7-9307-1e5b31279ba3/ACTA%20PLE%20NUM%205%2030-7-2024.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 5790,
-   "pagines": 14,
-   "extraccio": "text-natiu",
-   "sha256": "27829eb691bf53be01dd31d591acdf393d8f89e1d8a620238b6fe254594879ec",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--085549.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d9843f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2496,6 +2478,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d9843f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--085549",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08094",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/809450006/2024/e986c3de-11b6-4ad7-9307-1e5b31279ba3/ACTA%20PLE%20NUM%205%2030-7-2024.pdf",
+   "data": "2024-07-30",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2024/e986c3de-11b6-4ad7-9307-1e5b31279ba3/ACTA%20PLE%20NUM%205%2030-7-2024.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 5790,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "27829eb691bf53be01dd31d591acdf393d8f89e1d8a620238b6fe254594879ec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--085549.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--388d8f",
@@ -2516,22 +2516,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--388d8f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27ed7b",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--012fca",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08094",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2024/011b4bf2-a503-4a46-8928-cf06a6b6739d/ACTA%20PLE%20EXTRAORDINARI%20NUM%202%20DEL%2015-4-2024.pdf",
-   "data": "2024-04-15",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2024/011b4bf2-a503-4a46-8928-cf06a6b6739d/ACTA%20PLE%20EXTRAORDINARI%20NUM%202%20DEL%2015-4-2024.pdf",
+   "url": "https://media.seu-e.cat/acteca/809450006/2024/01beed8d-0fa7-45cd-a82b-1a8b8b2d446b/acta%20ple%206-3-2024.pdf",
+   "data": "2024-03-06",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2024/01beed8d-0fa7-45cd-a82b-1a8b8b2d446b/acta%20ple%206-3-2024.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 845,
-   "pagines": 3,
+   "paraules": 1096,
+   "pagines": 17,
    "extraccio": "text-natiu",
-   "sha256": "bfd6da040cc7be02821c03978e888218dd750980d33dd9ca66cbe2cae9f1e755",
+   "sha256": "e027a02df9aa66901f19b37c972f565af0ef69d70c0743e7dc50f467c0b1f102",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27ed7b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--012fca.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4fe390",
@@ -2552,22 +2552,40 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4fe390.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--012fca",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27ed7b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08094",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2024/01beed8d-0fa7-45cd-a82b-1a8b8b2d446b/acta%20ple%206-3-2024.pdf",
-   "data": "2024-03-06",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2024/01beed8d-0fa7-45cd-a82b-1a8b8b2d446b/acta%20ple%206-3-2024.pdf",
+   "url": "https://media.seu-e.cat/acteca/809450006/2024/011b4bf2-a503-4a46-8928-cf06a6b6739d/ACTA%20PLE%20EXTRAORDINARI%20NUM%202%20DEL%2015-4-2024.pdf",
+   "data": "2024-04-15",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2024/011b4bf2-a503-4a46-8928-cf06a6b6739d/ACTA%20PLE%20EXTRAORDINARI%20NUM%202%20DEL%2015-4-2024.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1096,
-   "pagines": 17,
+   "paraules": 845,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "e027a02df9aa66901f19b37c972f565af0ef69d70c0743e7dc50f467c0b1f102",
+   "sha256": "bfd6da040cc7be02821c03978e888218dd750980d33dd9ca66cbe2cae9f1e755",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--012fca.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27ed7b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87b147",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08094",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/809450006/2023/126d1a87-527a-4c8c-bd6c-0339afff9300/ACTA%20PLE%20NUM%2011%20DEL%2027-12-2023.pdf",
+   "data": "2023-12-27",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2023/126d1a87-527a-4c8c-bd6c-0339afff9300/ACTA%20PLE%20NUM%2011%20DEL%2027-12-2023.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 8145,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "7a35310dd1835e210e809391dd872bb2a3da966522225ca0e061e91c3301e5bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87b147.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--502f7f",
@@ -2586,24 +2604,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--502f7f.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--39b58d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08094",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2023/db8fc8cf-cdbd-4273-944a-d96224301cd7/ACTA%20PLE%20EXTRAORDINARI%20NUM%2010%20DEL%2026-10-2023.pdf",
-   "data": "2023-10-26",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2023/db8fc8cf-cdbd-4273-944a-d96224301cd7/ACTA%20PLE%20EXTRAORDINARI%20NUM%2010%20DEL%2026-10-2023.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 5315,
-   "pagines": 12,
-   "extraccio": "text-natiu",
-   "sha256": "79ca2f0ba7bdef0b0bd20dbf7ef2fc7d017824208f43769140ef8f2a7afc7c7a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--39b58d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4f49f9",
@@ -2660,22 +2660,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6376ba.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--593a57",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--39b58d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08094",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2023/08b0e26c-db4d-4953-bf00-7b3a01b2607d/PLE%2026-6-2023%20SORTEIG%20MEMBRES%20MESES.pdf",
-   "data": "2023-06-26",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2023/08b0e26c-db4d-4953-bf00-7b3a01b2607d/PLE%2026-6-2023%20SORTEIG%20MEMBRES%20MESES.pdf",
+   "url": "https://media.seu-e.cat/acteca/809450006/2023/db8fc8cf-cdbd-4273-944a-d96224301cd7/ACTA%20PLE%20EXTRAORDINARI%20NUM%2010%20DEL%2026-10-2023.pdf",
+   "data": "2023-10-26",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2023/db8fc8cf-cdbd-4273-944a-d96224301cd7/ACTA%20PLE%20EXTRAORDINARI%20NUM%2010%20DEL%2026-10-2023.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 822,
-   "pagines": 3,
+   "paraules": 5315,
+   "pagines": 12,
    "extraccio": "text-natiu",
-   "sha256": "4a70d04472fff411a6706e5bd982fde6a9e3db7d02a92507c4ff318801109edd",
+   "sha256": "79ca2f0ba7bdef0b0bd20dbf7ef2fc7d017824208f43769140ef8f2a7afc7c7a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--593a57.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--39b58d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d3eccf",
@@ -2768,22 +2768,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d296cf.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--37bc6e",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--593a57",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08094",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2022/cc3778fd-f17f-4a60-bb81-aaf71cf1d0e5/ACTA%20PLE%20EXTRAORDINARI%20NUM%205%20DEL%204-11-2022.pdf",
-   "data": "2022-11-04",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2022/cc3778fd-f17f-4a60-bb81-aaf71cf1d0e5/ACTA%20PLE%20EXTRAORDINARI%20NUM%205%20DEL%204-11-2022.pdf",
+   "url": "https://media.seu-e.cat/acteca/809450006/2023/08b0e26c-db4d-4953-bf00-7b3a01b2607d/PLE%2026-6-2023%20SORTEIG%20MEMBRES%20MESES.pdf",
+   "data": "2023-06-26",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2023/08b0e26c-db4d-4953-bf00-7b3a01b2607d/PLE%2026-6-2023%20SORTEIG%20MEMBRES%20MESES.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 4222,
-   "pagines": 11,
+   "paraules": 822,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "804327d2c1bb74a10fd89edc0845fa00124bfbb5919b1e4060d7df040c91ddbb",
+   "sha256": "4a70d04472fff411a6706e5bd982fde6a9e3db7d02a92507c4ff318801109edd",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--37bc6e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--593a57.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--264bdb",
@@ -2970,22 +2970,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--25f87e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c97c7e",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--37bc6e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08094",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2021/69a01a87-32a7-490a-ab5e-e730d00ea3a5/PLE%20EXTRAOR.%20URGENT%2020-12-2021.pdf",
-   "data": "2021-12-20",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2021/69a01a87-32a7-490a-ab5e-e730d00ea3a5/PLE%20EXTRAOR.%20URGENT%2020-12-2021.pdf",
+   "url": "https://media.seu-e.cat/acteca/809450006/2022/cc3778fd-f17f-4a60-bb81-aaf71cf1d0e5/ACTA%20PLE%20EXTRAORDINARI%20NUM%205%20DEL%204-11-2022.pdf",
+   "data": "2022-11-04",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2022/cc3778fd-f17f-4a60-bb81-aaf71cf1d0e5/ACTA%20PLE%20EXTRAORDINARI%20NUM%205%20DEL%204-11-2022.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 710,
-   "pagines": 2,
+   "paraules": 4222,
+   "pagines": 11,
    "extraccio": "text-natiu",
-   "sha256": "8089db70bacb57700c673b1a668eb05cc1e09fccea8dfc6d8b3d202d24359e1f",
+   "sha256": "804327d2c1bb74a10fd89edc0845fa00124bfbb5919b1e4060d7df040c91ddbb",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c97c7e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--37bc6e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1a5dc7",
@@ -3645,6 +3645,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c43a35.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c97c7e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08094",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/809450006/2021/69a01a87-32a7-490a-ab5e-e730d00ea3a5/PLE%20EXTRAOR.%20URGENT%2020-12-2021.pdf",
+   "data": "2021-12-20",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2021/69a01a87-32a7-490a-ab5e-e730d00ea3a5/PLE%20EXTRAOR.%20URGENT%2020-12-2021.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 710,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8089db70bacb57700c673b1a668eb05cc1e09fccea8dfc6d8b3d202d24359e1f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c97c7e.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--badb72",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3679,24 +3697,6 @@
    "format": "docx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--74a894.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a86362",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08094",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2017/f2e1f39f-c6fb-4bd5-8e28-85c5d1b61c05/ACTA%20PLE%20EXTRAORDINARI%20%202%20MAIG%202017.pdf",
-   "data": "2017",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2017/f2e1f39f-c6fb-4bd5-8e28-85c5d1b61c05/ACTA%20PLE%20EXTRAORDINARI%20%202%20MAIG%202017.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 649,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "ce92d2d5e8325ac195f79a00ddb261669c33bc0fd98da073e06807fc8fd68eff",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a86362.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a48356",
@@ -3862,23 +3862,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9cec3e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c6e648",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a86362",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08094",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2016/63e3cb36-84e3-4463-a1c1-4a5863aa68eb/ACTA%20DEL%20PLE.pdf",
-   "data": "2016",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2016/63e3cb36-84e3-4463-a1c1-4a5863aa68eb/ACTA%20DEL%20PLE.pdf",
+   "url": "https://media.seu-e.cat/acteca/809450006/2017/f2e1f39f-c6fb-4bd5-8e28-85c5d1b61c05/ACTA%20PLE%20EXTRAORDINARI%20%202%20MAIG%202017.pdf",
+   "data": "2017",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2017/f2e1f39f-c6fb-4bd5-8e28-85c5d1b61c05/ACTA%20PLE%20EXTRAORDINARI%20%202%20MAIG%202017.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 5568,
-   "pagines": 13,
+   "paraules": 649,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "55f984014f60ae9db34c2ae66fdf5032dd676030c641bb49c4980e7a06b35f1d",
+   "sha256": "ce92d2d5e8325ac195f79a00ddb261669c33bc0fd98da073e06807fc8fd68eff",
    "format": "pdf",
-   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c6e648.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a86362.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d6312c",
@@ -6477,22 +6476,69 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87b147",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--654333",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08094",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/809450006/2023/126d1a87-527a-4c8c-bd6c-0339afff9300/ACTA%20PLE%20NUM%2011%20DEL%2027-12-2023.pdf",
-   "data": "2023-12-27",
-   "pdf": "https://media.seu-e.cat/acteca/809450006/2023/126d1a87-527a-4c8c-bd6c-0339afff9300/ACTA%20PLE%20NUM%2011%20DEL%2027-12-2023.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 8145,
-   "pagines": 17,
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 5 sobre taxes (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3842148",
+   "data": "2025-10-27",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3842148",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "seccions": [
+    "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/20499390",
+   "paraules": 357,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "7a35310dd1835e210e809391dd872bb2a3da966522225ca0e061e91c3301e5bd",
+   "sha256": "5ba29ceab273b2e9b842de922f01d78f705417290edbdd7ac24f479fc27a161c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87b147.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--654333.md",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "15"
+     ],
+     "TX-OVP-MATERIALS": [
+      "16"
+     ],
+     "TX-EQUIPAMENTS": [
+      "23"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos i 5 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7ba9e",
@@ -8044,69 +8090,22 @@
    "motiu": "El document no te text llegible ni per OCR."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--654333",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b9e92e",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08094",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 5 sobre taxes (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3842148",
-   "data": "2025-10-27",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3842148",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "seccions": [
-    "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-    "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/20499390",
-   "paraules": 357,
-   "pagines": 1,
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1604/2019_11_1604_0.pdf",
+   "data": "2019",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1604/2019_11_1604_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 1733,
+   "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "5ba29ceab273b2e9b842de922f01d78f705417290edbdd7ac24f479fc27a161c",
+   "sha256": "7f88a84e9bcc08b90b316eb4a0ee7e6041bd5c1ef4c279fb80acc4e82f98de3e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--654333.md",
-   "classificacio": {
-    "codis": [
-     "ICIO",
-     "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-ACTIVITATS",
-     "TX-OVP-MATERIALS",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "8"
-     ],
-     "TX-DOCUMENTS": [
-      "6"
-     ],
-     "TX-ACTIVITATS": [
-      "15"
-     ],
-     "TX-OVP-MATERIALS": [
-      "16"
-     ],
-     "TX-EQUIPAMENTS": [
-      "23"
-     ]
-    },
-    "exercici": 2026,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "1 ordenança fiscal sobre impostos i 5 sobre taxes",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
-   }
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b9e92e.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--dc4411",
@@ -9355,11 +9354,15 @@
    "titol": "RELACIO PROVEÏDORS 2018",
    "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2018/4b5b3032-17f9-49ed-9edb-ac26ec18325a",
    "data": "2018",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2018/4b5b3032-17f9-49ed-9edb-ac26ec18325a",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2018/4b5b3032-17f9-49ed-9edb-ac26ec18325a (https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2018/4b5b3032-17f9-49ed-9edb-ac26ec18325a: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2018/4b5b3032-17f9-49ed-9e)"
+   "paraules": 587,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "da04d8833e0f78d2f0ab4a61f5e8e810263f3f8fc691cf84ac8757cd0a4e2032",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--c01904.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--4ff070",
@@ -9369,11 +9372,15 @@
    "titol": "RELACIO PROVEÏDORS 2019",
    "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2019/611c451a-0457-4aed-9d2b-a57710ad8c5f",
    "data": "2019",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2019/611c451a-0457-4aed-9d2b-a57710ad8c5f",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2019/611c451a-0457-4aed-9d2b-a57710ad8c5f (https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2019/611c451a-0457-4aed-9d2b-a57710ad8c5f: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2019/611c451a-0457-4aed-9d)"
+   "paraules": 594,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "b47369bbb0fdb8348ce1a9e5c97bb28e3d5d789ddf533bba9db3784266365f71",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--4ff070.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--0e42ef",
@@ -9383,11 +9390,15 @@
    "titol": "RELACIO PROVEÏDORS 2020",
    "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2020/d7732130-cc86-406e-b23f-f38f6835c1b6",
    "data": "2020",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2020/d7732130-cc86-406e-b23f-f38f6835c1b6",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2020/d7732130-cc86-406e-b23f-f38f6835c1b6 (https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2020/d7732130-cc86-406e-b23f-f38f6835c1b6: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2020/d7732130-cc86-406e-b2)"
+   "paraules": 518,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "ad8f447d67a5b827b840dde52de6571382a605a1feeceda26e2fc012b7e79482",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--0e42ef.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--67ca4b",
@@ -9397,11 +9408,15 @@
    "titol": "RELACIO PROVEÏDORS 2021",
    "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2021/1298d694-4c4c-4a71-9324-a9cd97d0e13e",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2021/1298d694-4c4c-4a71-9324-a9cd97d0e13e",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2021/1298d694-4c4c-4a71-9324-a9cd97d0e13e (https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2021/1298d694-4c4c-4a71-9324-a9cd97d0e13e: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2021/1298d694-4c4c-4a71-93)"
+   "paraules": 554,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "8114b3b83326e99c822853edec0798f3a28dc66ad3e32586f77b000b2448fd07",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--67ca4b.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--27f345",
@@ -9411,11 +9426,15 @@
    "titol": "RELACIO PROVEÏDORS 2022",
    "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2022/d2931d53-e598-4e46-83f0-2ee076fc7dcb",
    "data": "2022",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2022/d2931d53-e598-4e46-83f0-2ee076fc7dcb",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2022/d2931d53-e598-4e46-83f0-2ee076fc7dcb (https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2022/d2931d53-e598-4e46-83f0-2ee076fc7dcb: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2022/d2931d53-e598-4e46-83)"
+   "paraules": 647,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "0c1f9edd7df64b9c7c8cb301b5414390e6db8c273e18fab612bc5991059baca2",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--27f345.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--e5bc23",
@@ -9425,11 +9444,15 @@
    "titol": "RELACIO PROVEÏDORS 2023",
    "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2023/5d367343-e7b0-47b1-a15b-1c34e8ef664b",
    "data": "2023",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2023/5d367343-e7b0-47b1-a15b-1c34e8ef664b",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2023/5d367343-e7b0-47b1-a15b-1c34e8ef664b (https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2023/5d367343-e7b0-47b1-a15b-1c34e8ef664b: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS+2023/5d367343-e7b0-47b1-a1)"
+   "paraules": 707,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "92e5446758cdfa4815dffcfa1760145435312cf4fee71e1ca97488253cbaefa7",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--e5bc23.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--e4f4e5",
@@ -9439,11 +9462,15 @@
    "titol": "RELACIO PROVEÏDORS_2024",
    "url": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS_2024/e2afc84b-5fb4-45d7-afab-47b1960a955e",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS_2024/e2afc84b-5fb4-45d7-afab-47b1960a955e",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS_2024/e2afc84b-5fb4-45d7-afab-47b1960a955e (https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS_2024/e2afc84b-5fb4-45d7-afab-47b1960a955e: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19939595/RELACIO+PROVE%C3%8FDORS_2024/e2afc84b-5fb4-45d7-af)"
+   "paraules": 737,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "55d522cc0bafaf5f43c7a481dee1eced20b75e98b734ab7288f789cca96aad1f",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--e4f4e5.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--79bd53",
@@ -9453,11 +9480,15 @@
    "titol": "INVENTARI DE VEHICLES OFICIALS 2024",
    "url": "https://seu-e.cat/documents/811778/19938859/INVENTARI+DE+VEHICLES+OFICIALS+2024/47fef5c8-8e77-412c-8b74-85947e84dbc7",
    "data": "2024",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19938859/INVENTARI+DE+VEHICLES+OFICIALS+2024/47fef5c8-8e77-412c-8b74-85947e84dbc7",
    "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19938859/INVENTARI+DE+VEHICLES+OFICIALS+2024/47fef5c8-8e77-412c-8b74-85947e84dbc7 (https://seu-e.cat/documents/811778/19938859/INVENTARI+DE+VEHICLES+OFICIALS+2024/47fef5c8-8e77-412c-8b74-85947e84dbc7: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19938859/INVENTARI+DE+VEHICLES+OFICIALS+2024/47fef5c8-8e77-)"
+   "paraules": 81,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "8f0867cf68b0d23cdbbd503458f654df198a2168110fbe60cce0adfc9002623b",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--79bd53.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--191c70",
@@ -9467,11 +9498,15 @@
    "titol": "INVENTARI VEHICLES OFICIALS 2025",
    "url": "https://seu-e.cat/documents/811778/19938859/INVENTARI+VEHICLES+OFICIALS+2025/07de91c6-0620-427c-bb28-3d6937eb4cc1",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19938859/INVENTARI+VEHICLES+OFICIALS+2025/07de91c6-0620-427c-bb28-3d6937eb4cc1",
    "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19938859/INVENTARI+VEHICLES+OFICIALS+2025/07de91c6-0620-427c-bb28-3d6937eb4cc1 (https://seu-e.cat/documents/811778/19938859/INVENTARI+VEHICLES+OFICIALS+2025/07de91c6-0620-427c-bb28-3d6937eb4cc1: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19938859/INVENTARI+VEHICLES+OFICIALS+2025/07de91c6-0620-427)"
+   "paraules": 90,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "30ee77d3917a361056e6b46112153221898d79614cba15e181b119034d9db809",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--191c70.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--43d30f",
@@ -9481,11 +9516,15 @@
    "titol": "INVENTARI GENERAL DEL PATRIMONI 2025",
    "url": "https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2025/c7462e1d-edd1-4cb9-9e96-e7c3ffb77797",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2025/c7462e1d-edd1-4cb9-9e96-e7c3ffb77797",
    "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2025/c7462e1d-edd1-4cb9-9e96-e7c3ffb77797 (https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2025/c7462e1d-edd1-4cb9-9e96-e7c3ffb77797: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2025/c7462e1d-edd1)"
+   "paraules": 4627,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "138aeca79462b6ddaebd434343846fa874bfbbf4a8a649d9c0c3e400bd66fa99",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--43d30f.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--5afe19",
@@ -9495,11 +9534,15 @@
    "titol": "INVENTARI GENERAL DEL PATRIMONI 2024",
    "url": "https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2024/27889de0-7d70-4a4c-9ed5-3177d57b3bf0",
    "data": "2024",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2024/27889de0-7d70-4a4c-9ed5-3177d57b3bf0",
    "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2024/27889de0-7d70-4a4c-9ed5-3177d57b3bf0 (https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2024/27889de0-7d70-4a4c-9ed5-3177d57b3bf0: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19938849/INVENTARI+GENERAL+DEL+PATRIMONI+2024/27889de0-7d70)"
+   "paraules": 501,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "8e4a3169a27512efa903f8cd977f8b62dd0f45f1d1adf55fc2896bbc89462691",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--5afe19.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--520567",
@@ -9725,11 +9768,15 @@
    "titol": "Material divulgatiu",
    "url": "https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+material+divulgatiu+%281%29.xlsx/9cdf59d4-b3c7-4378-8562-c29fd95c6704",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+material+divulgatiu+%281%29.xlsx/9cdf59d4-b3c7-4378-8562-c29fd95c6704",
    "dins_de": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+material+divulgatiu+%281%29.xlsx/9cdf59d4-b3c7-4378-8562-c29fd95c6704 (https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+material+divulgatiu+%281%29.xlsx/9cdf59d4-b3c7-4378-8562-c29fd95c6704: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+material+divulgatiu+%281%29.xls)"
+   "paraules": 26,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "470f959c080255109bfae670b809fd64ebe37a83f92ac0b49c9c38ef01b631de",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--7c36d1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--1cb6f4",
@@ -9739,11 +9786,15 @@
    "titol": "Anuncis en mitjans de comunicació",
    "url": "https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+publicitat+%281%29.xlsx/b08dc4af-932e-4d12-acb9-33cab85d588e",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+publicitat+%281%29.xlsx/b08dc4af-932e-4d12-acb9-33cab85d588e",
    "dins_de": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+publicitat+%281%29.xlsx/b08dc4af-932e-4d12-acb9-33cab85d588e (https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+publicitat+%281%29.xlsx/b08dc4af-932e-4d12-acb9-33cab85d588e: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19938792/Copia+de+plantilla+publicitat+%281%29.xlsx/b08dc4a)"
+   "paraules": 129,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "1a9feb42812d7a43eb32268b3d513a50a9e86bbbd576a60edf671a698bbb7cd0",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--1cb6f4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--96fce6",
@@ -10801,7 +10852,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 1/14 i 2/14 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025274.pdf&1",
    "data": "2014-10-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025274.pdf&1",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -10809,9 +10860,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/451341",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025274.pdf&1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025274.pdf&1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 139,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "11ec3f5aebe42e8b6806bd2e54dbd7b087fdc49b3ffccc171862fdc599ee43d9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8bce24.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d0df03",
@@ -10845,7 +10900,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació — 3/14 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022014035177.pdf&1",
    "data": "2015-01-07",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022014035177.pdf&1",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -10853,9 +10908,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/451341",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022014035177.pdf&1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022014035177.pdf&1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 137,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3a8a05d8f0052aa7e57db9afa7f5083137c443252e56bea75eadc3f2d6b4b0be",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ded0f5.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7d9e6f",
@@ -10937,7 +10996,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Informació pública del compte general (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&05/022014011258.pdf&1",
    "data": "2014-05-08",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&05/022014011258.pdf&1",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -10945,9 +11004,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/439255",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&05/022014011258.pdf&1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&05/022014011258.pdf&1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 140,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "83b17dc625a93a1495b10b7a5a8e055f96a2f73ac05b55e020496ac85cc61864",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7945fe.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--be1f63",
@@ -11914,27 +11977,23 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/07/20030717/BOPB_20030717_036_036.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/07/20030717/BOPB_20030717_036_036.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--961f50",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c6e648",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08094",
-   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://tauler.seu-e.cat/detall?idEns=809450006&idEdicte=648302",
-   "data": "2026-09-22",
-   "pdf": "https://tauler.seu-e.cat/api/documents/ddc7e210-720f-4244-8ba4-9696325853ff/info?ens=809450006",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/22220210",
-   "paraules": 237,
-   "pagines": 1,
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/809450006/2016/63e3cb36-84e3-4463-a1c1-4a5863aa68eb/ACTA%20DEL%20PLE.pdf",
+   "data": "2016",
+   "pdf": "https://media.seu-e.cat/acteca/809450006/2016/63e3cb36-84e3-4463-a1c1-4a5863aa68eb/ACTA%20DEL%20PLE.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 5568,
+   "pagines": 13,
    "extraccio": "text-natiu",
-   "sha256": "6f5cf11cd0477324bc51fc0dd5b400ee9b141abb101bd05ae254c1a066da6e6a",
+   "sha256": "55f984014f60ae9db34c2ae66fdf5032dd676030c641bb49c4980e7a06b35f1d",
    "format": "pdf",
+   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--961f50.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c6e648.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--49de18",
@@ -11958,6 +12017,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--49de18.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--961f50",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08094",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=809450006&idEdicte=648302",
+   "data": "2026-09-22",
+   "pdf": "https://tauler.seu-e.cat/api/documents/ddc7e210-720f-4244-8ba4-9696325853ff/info?ens=809450006",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/22220210",
+   "paraules": 237,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6f5cf11cd0477324bc51fc0dd5b400ee9b141abb101bd05ae254c1a066da6e6a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--961f50.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--44148d",
@@ -12028,30 +12110,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d749c2.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--976965",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08094",
-   "titol": "1 plaça de Peó de brigada — Suspensió (TA 0)",
-   "url": "https://tauler.seu-e.cat/detall?idEns=809450006&idEdicte=593477",
-   "data": "2025-10-24",
-   "pdf": "https://tauler.seu-e.cat/api/documents/4ca6339d-6ac6-4b8b-b9ad-51e98008b654/info?ens=809450006",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/20326034",
-   "paraules": 348,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "50787f17ce2839580cb61c0ea9bb719152cb34362bc44c00bc9046a9e615e4ed",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--976965.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--352fa6",
@@ -12316,16 +12374,21 @@
    "titol": "1 plaça d'Auxiliar administratiu — Resolució de la convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3707985",
    "data": "2024-12-17",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3707985",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13739357",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 111,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ebaffe80d5351036d7a330794230594b67568885656bc4ae5b82eeacacdc8bd4",
+   "format": "pdf",
+   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c1484e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--58dbeb",
@@ -12632,6 +12695,30 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.lagranada.com/web/wp-content/uploads/2022/04/20220429-Bases-proces-de-seleccio-personal-pla-docupacio-2022.pdf (http://www.lagranada.com/web/wp-content/uploads/2022/04/20220429-Bases-proces-de-seleccio-personal-pla-docupacio-2022.pdf: HTTP Error 404: Not Found)"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--976965",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08094",
+   "titol": "1 plaça de Peó de brigada — Suspensió (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=809450006&idEdicte=593477",
+   "data": "2025-10-24",
+   "pdf": "https://tauler.seu-e.cat/api/documents/4ca6339d-6ac6-4b8b-b9ad-51e98008b654/info?ens=809450006",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/20326034",
+   "paraules": 348,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "50787f17ce2839580cb61c0ea9bb719152cb34362bc44c00bc9046a9e615e4ed",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--976965.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--83ff5c",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -12701,25 +12788,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d732ae.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--06e7d8",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08094",
-   "titol": "1 plaça de Peó de manteniment — Bases específiques. Convocatòria (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023165.pdf&1",
-   "data": "2020-01-02",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/9605721",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023165.pdf&1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023165.pdf&1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1ecf4f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -12736,7 +12804,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/9605721",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Convocat%C3%B2ria-i-basesPe%C3%B3-na-manteniment-brigada.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Convocat%C3%B2ria-i-basesPe%C3%B3-na-manteniment-brigada.pdf: <urlopen error timed out>)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Convocat%C3%B2ria-i-basesPe%C3%B3-na-manteniment-brigada.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Convocat%C3%B2ria-i-basesPe%C3%B3-na-manteniment-brigada.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3b734e",
@@ -12755,7 +12823,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/9605721",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Decret-4_2020_Admesos_es-i-exclosos_es-29012020.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Decret-4_2020_Admesos_es-i-exclosos_es-29012020.pdf: <urlopen error timed out>)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Decret-4_2020_Admesos_es-i-exclosos_es-29012020.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Decret-4_2020_Admesos_es-i-exclosos_es-29012020.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2548a6",
@@ -12774,26 +12842,30 @@
    "fitxa": "https://cido.diba.cat/oposicions/9605721",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Qualificaci%C3%B3-proc%C3%A9s-definitiva.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Qualificaci%C3%B3-proc%C3%A9s-definitiva.pdf: <urlopen error timed out>)"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Qualificaci%C3%B3-proc%C3%A9s-definitiva.pdf (http://www.ajtransparencia.com/lagranada/wp-content/uploads/Info_inst/Contractaci%C3%B3_perso/2020/Peo_na_manteniment_brigada/Qualificaci%C3%B3-proc%C3%A9s-definitiva.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--efb9a6",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--06e7d8",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "08094",
-   "titol": "2 places de Peó de Brigada (PFO) — Bases específiques. Convocatòria (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019004924.pdf&1",
-   "data": "2019-04-01",
-   "pdf": null,
+   "titol": "1 plaça de Peó de manteniment — Bases específiques. Convocatòria (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023165.pdf&1",
+   "data": "2020-01-02",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022019023165.pdf&1",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/8691626",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019004924.pdf&1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019004924.pdf&1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
+   "fitxa": "https://cido.diba.cat/oposicions/9605721",
+   "paraules": 2696,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f19155ba34e27357d0ccee515391ac48311ed958d054770062aad88ede135fe3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--06e7d8.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0290fd",
@@ -12948,11 +13020,15 @@
    "titol": "2026_Retribucio empleats publics",
    "url": "https://seu-e.cat/documents/811778/19938468/2026_Retribucio+empleats+publics.xlsx/4500d971-7526-4819-b395-3dd5f3e0af43",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/811778/19938468/2026_Retribucio+empleats+publics.xlsx/4500d971-7526-4819-b395-3dd5f3e0af43",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/811778/19938468/2026_Retribucio+empleats+publics.xlsx/4500d971-7526-4819-b395-3dd5f3e0af43 (https://seu-e.cat/documents/811778/19938468/2026_Retribucio+empleats+publics.xlsx/4500d971-7526-4819-b395-3dd5f3e0af43: ZIP que no sabem llegir a https://seu-e.cat/documents/811778/19938468/2026_Retribucio+empleats+publics.xlsx/4500d971-752)"
+   "paraules": 35,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "82bf0fd71a3980532c4a01666f857b61a7d159dfcd6f057a82fa76508950e39f",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--84158d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--847592",
@@ -12990,6 +13066,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--7bc13b.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--efb9a6",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08094",
+   "titol": "2 places de Peó de Brigada (PFO) — Bases específiques. Convocatòria (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019004924.pdf&1",
+   "data": "2019-04-01",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019004924.pdf&1",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/8691626",
+   "paraules": 2734,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "8197bba2dabbd255394b549e4e583d790229a21bdc2a89e38a2f3ee2aee4924c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--efb9a6.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--1aca2c",
@@ -13036,29 +13135,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--64bb0f.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--620695",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "08094",
-   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Tinències d'Alcaldia (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019011655.pdf&1",
-   "data": "2019-07-01",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019011655.pdf&1",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/8998677",
-   "paraules": 104,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "2822258990231f7e375af8613993ad334505cfe33cd863eca3953c728484f501",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--620695.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--84ba7a",
@@ -13199,23 +13275,28 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--536da5.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b9e92e",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--620695",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
    "ine": "08094",
-   "titol": "enllaç",
-   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1604/2019_11_1604_0.pdf",
-   "data": "2019",
-   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1604/2019_11_1604_0.pdf",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 1733,
-   "pagines": 8,
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Tinències d'Alcaldia (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019011655.pdf&1",
+   "data": "2019-07-01",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019011655.pdf&1",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/8998677",
+   "paraules": 104,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "7f88a84e9bcc08b90b316eb4a0ee7e6041bd5c1ef4c279fb80acc4e82f98de3e",
+   "sha256": "2822258990231f7e375af8613993ad334505cfe33cd863eca3953c728484f501",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b9e92e.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--620695.md"
   }
  ],
- "pendents": 150
+ "pendents": 130
 }

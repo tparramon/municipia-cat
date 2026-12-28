@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43137"
 titol: "10 ACTA SESSIÓ ORDINÀRIA COMISSIÓ AIGUA 19 GENER 2023"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/a0bff989-ec39-4377-81f3-31d944f1cc6c"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlr9Zc0_aFkYMui5OcKNXdGYnDDU1RI79vWNJMameMazBXhPvPfP2au-9y0psgheX2xBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoTJ-APyXukkMY57Ctl3JOgcU5Cjf1ffTWtTkPm0UprvIYJG_LqzWW1WwmaQIHxMmWxBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 2411
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43137"
 titol: "04 ORDENANÇA REGULADORA DE LES BASES PER A LA CONCESSIÓ DE SUBVENCIONS PER A PROMORURE DIFERENTS ACTIVITATS"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/cef468e2-dbe9-44c0-917b-0cd5d47eea0f"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt_jcnDTCQRl8E_O7M3IEU3Yi5Y7-CnffOqnJYjOZvrSCNMxUVQzHyi7Qi0x5bNRIGxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJszbzCLJyeMg7JFYKQ3a2FajfSiQIN5S08sDRVPUK7YdlSdAYTyVZDu_NSMV5JByOmxBcahb6P1Bdm4H3A-xDMzmK3dHBBD1NnntJkurgDD2ck82c40zDOA3JjpPL2KlEkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1194
 extraccio: "text-natiu"

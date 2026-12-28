@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 138,
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--4d09c4",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+   "ine": "25037",
+   "titol": "Consultori mèdic Les Avellanes",
+   "url": "https://seu-e.cat/documents/1363939/6935336/Consultori+m%C3%A8dic+Les+Avellanes.pdf/8ae0462d-ad7d-40fc-b055-884ce482ab4f",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1363939/6935336/Consultori+m%C3%A8dic+Les+Avellanes.pdf/8ae0462d-ad7d-40fc-b055-884ce482ab4f",
+   "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
+   "paraules": 320,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "02818ba7d95f0830b2dd498d97059039ba4550615664168b8bd62de7e5cb04df",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--4d09c4.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--c41cfd",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
@@ -2228,24 +2246,6 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--220949.md"
-  },
-  {
-   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--4d09c4",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
-   "ine": "25037",
-   "titol": "Consultori mèdic Les Avellanes",
-   "url": "https://seu-e.cat/documents/1363939/6935336/Consultori+m%C3%A8dic+Les+Avellanes.pdf/8ae0462d-ad7d-40fc-b055-884ce482ab4f",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/1363939/6935336/Consultori+m%C3%A8dic+Les+Avellanes.pdf/8ae0462d-ad7d-40fc-b055-884ce482ab4f",
-   "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
-   "paraules": 320,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "02818ba7d95f0830b2dd498d97059039ba4550615664168b8bd62de7e5cb04df",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--4d09c4.md"
   }
  ],
  "pendents": 0

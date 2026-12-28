@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Catàleg retributiu 2026"
 url: "https://calaf.eadministracio.cat/preview-document/ff32475f-f07b-44bf-8634-57666fc41caf"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsi_XmDwei_QPREmyZxM5qrQdzyuKJx2anx07mmud2J3nH1ftb1KlH7y2SZBI99VHmxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsP3IpqYUwoZY8QtZofuy8mktbPWAAOvtr3lXsXaoYVY1wXPszhaoEJQuT2saFb5_2xBcahb6P1Bdm4H3A-xDMzi0XppI6jRIzLwZ9-5IFufhFXDhmd163HS0aFLRspNwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 1368
 extraccio: "text-natiu"

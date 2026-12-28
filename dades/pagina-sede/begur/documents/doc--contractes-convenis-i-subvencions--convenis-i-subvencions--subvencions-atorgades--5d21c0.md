@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "CERTIFICAT PUNT 20 DE LA JGL 20240416 20.- Concessió directa de subvenció a l’entitat AFATRAM (EXP. 583/2024)"
 url: "https://begur.eadministracio.cat/preview-document/8b0dd52c-f94f-4d30-bbdf-e092c44f8592"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj-E7VYl2YnbrKgsm5g7xTKeGeuFdi1VF-Gi4yVgfcER1M1DuXQnx3EOtxqmslJLfWxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtBlYTwCmz4k_fp-XiU0zI482dzEZVvX9y3mHXzs8pF9izAqma7jlQM851Z5CLiam2xBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 651
 extraccio: "text-natiu"

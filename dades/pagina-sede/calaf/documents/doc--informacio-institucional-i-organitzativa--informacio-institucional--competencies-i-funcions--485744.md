@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "2019-2023_Declaració d&#039;activitat regidors"
 url: "https://calaf.eadministracio.cat/preview-document/998480d1-d0a8-477a-bd13-19741acc584e"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqpCKCYfKROnmrOPF2uRl-S-tgVT3johUeG24CDe7RLba6kFUnxVl0Em5i_gVElVX2xBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrMzNl6ya2wNGxnX0nqVyA1IbSHejlC6xRqPXvpCGq8ry7L9IXtHpVZO5XdxHlxT8GxBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 286
 extraccio: "text-natiu"

@@ -13,6 +13,6 @@ paraules: 35
 extraccio: "html"
 motor: "6"
 ---
-[Agenda d’activitats de l’ens](https://www.tous.cat/actualitat/agenda), totes les entitats i associacions que vulguin incloure els seus actes poden sol·licitar-ho al correu electrònic del ajuntament: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0c7f7822616d7e78657863797f4c7863797f226f6d78)
+[Agenda d’activitats de l’ens](https://www.tous.cat/actualitat/agenda), totes les entitats i associacions que vulguin incloure els seus actes poden sol·licitar-ho al correu electrònic del ajuntament: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f78483d99a9685839e83988284b783988284d9949683)
 
 Dins l’agenda d’activitats es podrà consultar tots els esdeveniments del poble.

@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 503,
@@ -2192,25 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f64404",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "25204",
-   "titol": "MD_POUM_SU",
-   "url": "https://seu-e.cat/documents/27922/14604674/MD_POUM_SU/9f37edde-65c1-4d0b-8580-694849fa1f74",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/27922/14604674/MD_POUM_SU/9f37edde-65c1-4d0b-8580-694849fa1f74",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 16092,
-   "pagines": 66,
-   "extraccio": "mixt",
-   "sha256": "9ec1b72641f2e625a766bb27158bb5ab9f9dfe81aef314040c56748691efc6c1",
-   "format": "pdf",
-   "avisos": "1 de 66 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f64404.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--ba2a80",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -2246,6 +2227,44 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--5ef3b2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f64404",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "25204",
+   "titol": "MD_POUM_SU",
+   "url": "https://seu-e.cat/documents/27922/14604674/MD_POUM_SU/9f37edde-65c1-4d0b-8580-694849fa1f74",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/27922/14604674/MD_POUM_SU/9f37edde-65c1-4d0b-8580-694849fa1f74",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 16092,
+   "pagines": 66,
+   "extraccio": "mixt",
+   "sha256": "9ec1b72641f2e625a766bb27158bb5ab9f9dfe81aef314040c56748691efc6c1",
+   "format": "pdf",
+   "avisos": "1 de 66 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f64404.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--78e55e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "25204",
+   "titol": "Projecte Reparcel·lació SUD-I02",
+   "url": "https://seu-e.cat/documents/27922/12847887/Projecte+Reparcel%C2%B7laci%C3%B3+SUD-I02/b3274276-557e-4c25-ae6a-1fea2c2d6702",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/27922/12847887/Projecte+Reparcel%C2%B7laci%C3%B3+SUD-I02/b3274276-557e-4c25-ae6a-1fea2c2d6702",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 28536,
+   "pagines": 87,
+   "extraccio": "mixt",
+   "sha256": "ffa45dc4666a35e09319c70ea26b51e36a13e9e30274cce3729cfa906787f0fb",
+   "format": "pdf",
+   "avisos": "21 de 87 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--78e55e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--0b7401",
@@ -2434,24 +2453,6 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--1eda25.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--compte-general--7660d7",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/compte-general",
-   "ine": "25204",
-   "titol": "https://www.sindicatura.cat/documents/36414/85841/2024_19_ca",
-   "url": "https://www.sindicatura.cat/documents/36414/85841/2024_19_ca.pdf",
-   "data": null,
-   "pdf": "https://www.sindicatura.cat/documents/36414/85841/2024_19_ca.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--compte-general",
-   "paraules": 43235,
-   "pagines": 148,
-   "extraccio": "text-natiu",
-   "sha256": "1f3e0377c0ad747cd63c02b0a2d244df3c234797b0bcb3245ad67938a33e6f48",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--compte-general--7660d7.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--compte-general--3bb777",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/compte-general",
@@ -2482,6 +2483,24 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://www.sindicatura.cat/documents/36414/85841/2025_9_ca.pdf (https://www.sindicatura.cat/documents/36414/85841/2025_9_ca.pdf: HTTP Error 404: )"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--compte-general--7660d7",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/compte-general",
+   "ine": "25204",
+   "titol": "https://www.sindicatura.cat/documents/36414/85841/2024_19_ca",
+   "url": "https://www.sindicatura.cat/documents/36414/85841/2024_19_ca.pdf",
+   "data": null,
+   "pdf": "https://www.sindicatura.cat/documents/36414/85841/2024_19_ca.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--compte-general",
+   "paraules": 43235,
+   "pagines": 148,
+   "extraccio": "text-natiu",
+   "sha256": "1f3e0377c0ad747cd63c02b0a2d244df3c234797b0bcb3245ad67938a33e6f48",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--compte-general--7660d7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--compte-general--6e44fc",
@@ -2894,25 +2913,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--ac3b33.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--4018a3",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
-   "ine": "25204",
-   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària (BOPL 79)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/79/20257903455.pdf",
-   "data": "2025-04-25",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/79/20257903455.pdf",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
-   "fitxa": "https://cido.diba.cat/normativa_local/19029909",
-   "paraules": 227,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "9019b7fba99e41527dbd2f2f96f95e098025d3cb3bfb2348907ba8beed99aecb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--4018a3.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--48694f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
@@ -2932,23 +2932,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--48694f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--d29ba4",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--4018a3",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
    "ine": "25204",
-   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 6/25 (BOPL 154)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/154/202515406885.pdf",
-   "data": "2025-08-13",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/154/202515406885.pdf",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària (BOPL 79)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/79/20257903455.pdf",
+   "data": "2025-04-25",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/79/20257903455.pdf",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
    "fitxa": "https://cido.diba.cat/normativa_local/19029909",
-   "paraules": 235,
+   "paraules": 227,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "d55a32b130788448fed18862ccff2d4b2fd0d51df15d4c8a0a8e2c14b348b23e",
+   "sha256": "9019b7fba99e41527dbd2f2f96f95e098025d3cb3bfb2348907ba8beed99aecb",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--d29ba4.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--4018a3.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--45b3a3",
@@ -2970,6 +2970,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--45b3a3.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--d29ba4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+   "ine": "25204",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 6/25 (BOPL 154)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/154/202515406885.pdf",
+   "data": "2025-08-13",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/154/202515406885.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
+   "fitxa": "https://cido.diba.cat/normativa_local/19029909",
+   "paraules": 235,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d55a32b130788448fed18862ccff2d4b2fd0d51df15d4c8a0a8e2c14b348b23e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--d29ba4.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--89611f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
@@ -2989,25 +3008,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--89611f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--29e612",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
-   "ine": "25204",
-   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació — Relació de llocs de treball (BOPL 183)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/183/202518307646.pdf",
-   "data": "2025-09-25",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/183/202518307646.pdf",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
-   "fitxa": "https://cido.diba.cat/normativa_local/19029909",
-   "paraules": 458,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "c2e53d2bfac6df4d7f5a23f6159e08d24a7ffc1add5cb5c66e966bc15c0d25e6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--29e612.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--722097",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
@@ -3025,6 +3025,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--722097.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--29e612",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+   "ine": "25204",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació — Relació de llocs de treball (BOPL 183)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/183/202518307646.pdf",
+   "data": "2025-09-25",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/183/202518307646.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
+   "fitxa": "https://cido.diba.cat/normativa_local/19029909",
+   "paraules": 458,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c2e53d2bfac6df4d7f5a23f6159e08d24a7ffc1add5cb5c66e966bc15c0d25e6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--29e612.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--b3f398",
@@ -3616,25 +3635,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--71fe68.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--23d2bb",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
-   "ine": "25204",
-   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 11/22 (BOPL 184)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_184_7599",
-   "data": "2022-09-23",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_184_7599",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
-   "fitxa": "https://cido.diba.cat/normativa_local/12948217",
-   "paraules": 396,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "9a7b9a145b159efc8a3be3eed9b79d13de07bd8cfe232e7814245715592bf8c8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--23d2bb.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--309b81",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
@@ -3671,6 +3671,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--e2c149.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--23d2bb",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+   "ine": "25204",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 11/22 (BOPL 184)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_184_7599",
+   "data": "2022-09-23",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_184_7599",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
+   "fitxa": "https://cido.diba.cat/normativa_local/12948217",
+   "paraules": 396,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9a7b9a145b159efc8a3be3eed9b79d13de07bd8cfe232e7814245715592bf8c8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--23d2bb.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--e5a17c",
@@ -4110,25 +4129,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--15ccb8.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--375791",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
-   "ine": "25204",
-   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació definitiva de modificació pressupostària — 6/19 (BOPL 22)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_223_7985",
-   "data": "2019-11-19",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_223_7985",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
-   "fitxa": "https://cido.diba.cat/normativa_local/8656152",
-   "paraules": 214,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "bd59287558cb877cfac390c4da1a6dbe94f1523deb1181ad511a353885dbd048",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--375791.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--e3022a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
@@ -4146,6 +4146,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--e3022a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--375791",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+   "ine": "25204",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació definitiva de modificació pressupostària — 6/19 (BOPL 22)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_223_7985",
+   "data": "2019-11-19",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_223_7985",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
+   "fitxa": "https://cido.diba.cat/normativa_local/8656152",
+   "paraules": 214,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bd59287558cb877cfac390c4da1a6dbe94f1523deb1181ad511a353885dbd048",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--375791.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--8a9fb6",
@@ -5477,6 +5496,21 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--f119d5.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--a53dc0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "25204",
+   "titol": "1 plaça d'Arquitecte — Llista d'admesos i exclosos. Tribunal — Provisional (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=2520430008&idEdicte=658681",
+   "data": "2026-11-13",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/18669242",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu-e.cat/detall?idEns=2520430008&idEdicte=658681"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--023ff8",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -5494,21 +5528,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--023ff8.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--a53dc0",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "25204",
-   "titol": "1 plaça d'Arquitecte — Llista d'admesos i exclosos. Tribunal — Provisional (TA 0)",
-   "url": "https://tauler.seu-e.cat/detall?idEns=2520430008&idEdicte=658681",
-   "data": "2026-11-13",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/18669242",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu-e.cat/detall?idEns=2520430008&idEdicte=658681"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--64e4c9",
@@ -6119,25 +6138,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--499694.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--2182cf",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "25204",
-   "titol": "1 plaça de Tècnic de gestió econòmica — Llista d'admesos i exclosos. Data de la prova (TA 0)",
-   "url": "http://tauler.seu-e.cat/detall?idEns=2520430008&idEdicte=557625",
-   "data": "2025-04-02",
-   "pdf": "https://tauler.seu-e.cat/api/documents/aabc00f9-1d4f-4645-a54d-9df753ada8c7/info?ens=2520430008",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/19012890",
-   "paraules": 399,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "449c6dc99b02e94b1e02c355c4503b70cc3125453e2cd31b9a0b2cae3e5e2579",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--2182cf.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--779ff2",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -6155,6 +6155,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--779ff2.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--2182cf",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "25204",
+   "titol": "1 plaça de Tècnic de gestió econòmica — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "url": "http://tauler.seu-e.cat/detall?idEns=2520430008&idEdicte=557625",
+   "data": "2025-04-02",
+   "pdf": "https://tauler.seu-e.cat/api/documents/aabc00f9-1d4f-4645-a54d-9df753ada8c7/info?ens=2520430008",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/19012890",
+   "paraules": 399,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "449c6dc99b02e94b1e02c355c4503b70cc3125453e2cd31b9a0b2cae3e5e2579",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--2182cf.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--401e55",
@@ -6500,25 +6519,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--fcab3e.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--3ceb53",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "25204",
-   "titol": "1 plaça de Tècnic d'Educació Infantil de la llar d'infants — Resolució de la convocatòria — Contractació (BOPL 180)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/180/202418007418.pdf",
-   "data": "2024-09-17",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/180/202418007418.pdf",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13526498",
-   "paraules": 433,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d99a0907ecf4d98384e51f0034f8bde19d5ad5cccc98953dc073175eb124506f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--3ceb53.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--c8d293",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -6574,6 +6574,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--ed84a3.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--3ceb53",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "25204",
+   "titol": "1 plaça de Tècnic d'Educació Infantil de la llar d'infants — Resolució de la convocatòria — Contractació (BOPL 180)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/180/202418007418.pdf",
+   "data": "2024-09-17",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/180/202418007418.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/13526498",
+   "paraules": 433,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d99a0907ecf4d98384e51f0034f8bde19d5ad5cccc98953dc073175eb124506f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--3ceb53.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--9b56eb",
@@ -6804,25 +6823,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--f80a16.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--d17973",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "25204",
-   "titol": "1 plaça d'Agutzil - notificador — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=495896&idens=2520430008",
-   "data": "2024-05-06",
-   "pdf": "https://tauler.seu-e.cat/api/documents/bc6df704-9939-4c54-8506-7eb1f5d810a8/info?ens=2520430008",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13526454",
-   "paraules": 653,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "592a1915ec06545710257e2af64145b57e167757377b440ee3471068d98ccf1c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--d17973.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--fd792d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -6840,6 +6840,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--fd792d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--d17973",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "25204",
+   "titol": "1 plaça d'Agutzil - notificador — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=495896&idens=2520430008",
+   "data": "2024-05-06",
+   "pdf": "https://tauler.seu-e.cat/api/documents/bc6df704-9939-4c54-8506-7eb1f5d810a8/info?ens=2520430008",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/13526454",
+   "paraules": 653,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "592a1915ec06545710257e2af64145b57e167757377b440ee3471068d98ccf1c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--d17973.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--8c83f6",
@@ -7203,6 +7222,21 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--c4497d.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--377bb4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "25204",
+   "titol": "1 plaça de Tècnic de gestió econòmica — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=469916&idens=2520430008",
+   "data": "2023-12-18",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/13526402",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=469916&idens=2520430008"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--753b8d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -7222,19 +7256,19 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--753b8d.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--377bb4",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--2386d2",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
    "ine": "25204",
-   "titol": "1 plaça de Tècnic de gestió econòmica — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=469916&idens=2520430008",
+   "titol": "1 plaça d'Administratiu adscrit a l'Àrea d'Urbanisme — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=469914&idens=2520430008",
    "data": "2023-12-18",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13526402",
+   "fitxa": "https://cido.diba.cat/oposicions/13526411",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=469916&idens=2520430008"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=469914&idens=2520430008"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--97ffea",
@@ -7254,21 +7288,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--97ffea.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--2386d2",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "25204",
-   "titol": "1 plaça d'Administratiu adscrit a l'Àrea d'Urbanisme — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=469914&idens=2520430008",
-   "data": "2023-12-18",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13526411",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=469914&idens=2520430008"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--f6db91",
@@ -7500,6 +7519,21 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--7a0ad1.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--3a72a7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "25204",
+   "titol": "Borsa de treball de places de Personal de neteja — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=429809&idens=2520430008",
+   "data": "2023-05-18",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/15246569",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--691cbd",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -7517,21 +7551,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--691cbd.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--3a72a7",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "25204",
-   "titol": "Borsa de treball de places de Personal de neteja — Llista d'admesos i exclosos (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=429809&idens=2520430008",
-   "data": "2023-05-18",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/15246569",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--5f8339",
@@ -7876,6 +7895,21 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--365e70.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--0adf3b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "25204",
+   "titol": "1 plaça de Secretari interventor — Resolució de la convocatòria (TA 0)",
+   "url": "http://www.seros.cat/fotos/seros//noticies/acta_tribunal.pdf",
+   "data": "2021-06-02",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/11597441",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir http://www.seros.cat/fotos/seros//noticies/acta_tribunal.pdf (http://www.seros.cat/fotos/seros//noticies/acta_tribunal.pdf: HTTP Error 404: Not Found)"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--d930ad",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -7893,21 +7927,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--d930ad.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--0adf3b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "25204",
-   "titol": "1 plaça de Secretari interventor — Resolució de la convocatòria (TA 0)",
-   "url": "http://www.seros.cat/fotos/seros//noticies/acta_tribunal.pdf",
-   "data": "2021-06-02",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/11597441",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.seros.cat/fotos/seros//noticies/acta_tribunal.pdf (http://www.seros.cat/fotos/seros//noticies/acta_tribunal.pdf: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--84944b",
@@ -7967,25 +7986,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--2bd356.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--cda186",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "25204",
-   "titol": "Borsa de treball de places d'Educador per a la llar d'infants — Bases específiques. Convocatòria (BOPL 170)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_170_6268",
-   "data": "2018-08-31",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_170_6268",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/8067023",
-   "paraules": 3480,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "adfee41b4e7ec303c11823868f8ac0ab6653e9f75ba810cff8e05fdff80a0955",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--cda186.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--375126",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -8024,6 +8024,40 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--96600b.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--cda186",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "25204",
+   "titol": "Borsa de treball de places d'Educador per a la llar d'infants — Bases específiques. Convocatòria (BOPL 170)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_170_6268",
+   "data": "2018-08-31",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_170_6268",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/8067023",
+   "paraules": 3480,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "adfee41b4e7ec303c11823868f8ac0ab6653e9f75ba810cff8e05fdff80a0955",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--cda186.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--5ab2e9",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "25204",
+   "titol": "1 plaça de Jardiner, Programa Garantia Juvenil — Bases específiques. Convocatòria (TA 0)",
+   "url": "http://www.seros.cat/fotos/seros//noticies/ofertajardiner.pdf",
+   "data": "2018-10-11",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/8162824",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir http://www.seros.cat/fotos/seros//noticies/ofertajardiner.pdf (http://www.seros.cat/fotos/seros//noticies/ofertajardiner.pdf: HTTP Error 404: Not Found)"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--eb73ad",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -8041,21 +8075,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--eb73ad.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--5ab2e9",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "25204",
-   "titol": "1 plaça de Jardiner, Programa Garantia Juvenil — Bases específiques. Convocatòria (TA 0)",
-   "url": "http://www.seros.cat/fotos/seros//noticies/ofertajardiner.pdf",
-   "data": "2018-10-11",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/8162824",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.seros.cat/fotos/seros//noticies/ofertajardiner.pdf (http://www.seros.cat/fotos/seros//noticies/ofertajardiner.pdf: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--13eb55",
@@ -8115,6 +8134,21 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--5d2c30.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--45629e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "25204",
+   "titol": "1 plaça de Peó amb formació de jardineria o electricitat, Programa de Garantia Juvenil — Bases específiques. Convocatòria (TA 0)",
+   "url": "http://www.seros.cat/novetats.php?id=25582&id_seccio=30%22",
+   "data": "2017-11-27",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/7408572",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a http://www.seros.cat/novetats.php?id=25582&id_seccio=30%22"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--bf7100",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -8132,21 +8166,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--bf7100.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--45629e",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "25204",
-   "titol": "1 plaça de Peó amb formació de jardineria o electricitat, Programa de Garantia Juvenil — Bases específiques. Convocatòria (TA 0)",
-   "url": "http://www.seros.cat/novetats.php?id=25582&id_seccio=30%22",
-   "data": "2017-11-27",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/7408572",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.seros.cat/novetats.php?id=25582&id_seccio=30%22"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--aaebe0",
@@ -8732,6 +8751,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--bb19ed.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--9671f1",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "25204",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de dedicació i retribucions (BOPL 34)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/34/20253401297.pdf",
+   "data": "2025-02-19",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/34/20253401297.pdf",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--9d5e83",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15733750",
+   "paraules": 233,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5ebf1154a2308d1047b0d8e77286c15c71a0e5cb49e383aea760040441edabee",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--9d5e83)."
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--f0ffe5",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -8754,29 +8796,6 @@
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--f0ffe5.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--9671f1",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "25204",
-   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de dedicació i retribucions (BOPL 34)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/34/20253401297.pdf",
-   "data": "2025-02-19",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/34/20253401297.pdf",
-   "dins_de": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--9d5e83",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/15733750",
-   "paraules": 233,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5ebf1154a2308d1047b0d8e77286c15c71a0e5cb49e383aea760040441edabee",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--9d5e83)."
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--cb1cdd",
@@ -8802,29 +8821,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--cb1cdd.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--89cc3f",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "25204",
-   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Tinències d'Alcaldia (BOPL 13)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_136_5002",
-   "data": "2019-07-16",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_136_5002",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9046860",
-   "paraules": 609,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "f75d412e59e0303a329efe713a34da7de714a71fa6f5aadf95380714b1dd15e2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--89cc3f.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b6c80c",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -8846,6 +8842,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b6c80c.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--89cc3f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "25204",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Tinències d'Alcaldia (BOPL 13)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_136_5002",
+   "data": "2019-07-16",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_136_5002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9046860",
+   "paraules": 609,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f75d412e59e0303a329efe713a34da7de714a71fa6f5aadf95380714b1dd15e2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--89cc3f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5f1f97",
@@ -8940,29 +8959,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--23b081.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--e997a2",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "25204",
-   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Tinències d'Alcaldia (BOPL 137)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_137_6556",
-   "data": "2015-07-20",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_137_6556",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6137418",
-   "paraules": 158,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "a1533a34e8a5a2e044f623f1af3deebd6fe0a9471234f0acfe11d8d07a73bf37",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--e997a2.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--81fce6",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -8984,6 +8980,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--81fce6.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--e997a2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "25204",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Tinències d'Alcaldia (BOPL 137)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_137_6556",
+   "data": "2015-07-20",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_137_6556",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6137418",
+   "paraules": 158,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a1533a34e8a5a2e044f623f1af3deebd6fe0a9471234f0acfe11d8d07a73bf37",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--e997a2.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--55aa67",
@@ -9209,25 +9228,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--c8d118.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--78e55e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "25204",
-   "titol": "Projecte Reparcel·lació SUD-I02",
-   "url": "https://seu-e.cat/documents/27922/12847887/Projecte+Reparcel%C2%B7laci%C3%B3+SUD-I02/b3274276-557e-4c25-ae6a-1fea2c2d6702",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/27922/12847887/Projecte+Reparcel%C2%B7laci%C3%B3+SUD-I02/b3274276-557e-4c25-ae6a-1fea2c2d6702",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 28536,
-   "pagines": 87,
-   "extraccio": "mixt",
-   "sha256": "ffa45dc4666a35e09319c70ea26b51e36a13e9e30274cce3729cfa906787f0fb",
-   "format": "pdf",
-   "avisos": "21 de 87 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--78e55e.md"
   }
  ],
  "pendents": 8

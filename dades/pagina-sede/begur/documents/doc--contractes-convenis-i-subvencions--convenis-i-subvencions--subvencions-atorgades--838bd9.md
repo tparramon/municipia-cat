@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "CERTIFICAT PUNT 8 DE LA JGL 16-10-2023 -- Concessió directa de subvenció al CLUB D&#039;ARQUERS D&#039;ESCLANYÀ (Exp. 9/2023)"
 url: "https://begur.eadministracio.cat/preview-document/ae519d90-5fc8-41cb-9b9e-9be9773d3e32"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu_vl5C5G5JPljK85hNKAXgcFpeed35dxyO2S5NPouT5I0IwfT_P4ESYb3Eg8kkcpGxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJldrEsjkvNZxzqKUI1OX1FnoSbuPBDgRNERRdNXXc67HPNa8dyKMUHgSObgYqeqHG2xBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 648
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "43020"
 titol: "Certificat acord JGL subvenció ACIBP"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/b83e3c56-fcf6-43a7-8de0-b44d7c3acd73"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtKwHyC435GRI06mU13Vu8dTxVIq5L8yG7DRV10M8hB66M-9P1j1kyT_GUxKCnrZpmxBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvkoDHW4BynfBlF8w5oXB8azi7yn32aYPEwxlIvZ4dHHQ53_rTM21oAb5ToxzX-iPmxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 7
 paraules: 2505
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI entre l&#039;Ajuntament de Begur i Associació de Comerç i Turisme de Begur (ACIT), per la formalització de la concessió d&#039;una subvenció directa (EXP. 729/2019)"
 url: "https://begur.eadministracio.cat/preview-document/964ea405-da20-4833-b616-1dfee5ad5b33"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt0vrvCyP5KqXVuwgit0mQi5Pl6MiXj2cwnw0ZiPelS2XCHi-s_ypxYYgyN1DnkDdGxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg2PUhNmyLXaf-bgyZ2keXcAY0S2SD795OQtMe9UZaH4x8oy8xDjIz9LWd4ALpQQMWxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1148
 extraccio: "ocr"

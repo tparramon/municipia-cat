@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI regulador de l’adhesió al repositori cooperatiu de la Diputació de Girona per la preservació de la revista &quot;Es Pedrís Llarg&quot;(EXP. 809/2019)"
 url: "https://begur.eadministracio.cat/preview-document/f803bb65-d166-43fd-8eb6-915e5ef578a5"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgBXSvmXN1vG8qNYPSMbqs4y8QrhWxxeFQFyyz4Dh46xIAko_Ml3qVycSqksyl2iEWxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuz23fsyBnyn4WuQC9BPZ1wldihcwEgNSk17Ay5s4hVXM4cyDvO4mTxJ5f7N6oxULGxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1496
 extraccio: "text-natiu"

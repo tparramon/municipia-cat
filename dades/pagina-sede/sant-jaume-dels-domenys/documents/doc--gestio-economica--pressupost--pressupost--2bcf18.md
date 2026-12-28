@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "certificat ple 17/09/2020 PMP 2N TRIMESTRE 2020"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/44cd3fb6-5351-4183-bc27-9e59c656fb79"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnihNEBZ_xjIPsnccZL1n38NYK7Fhp0ie9jvGQE6dGZzPTGkgkKYNC-z_-exg2JvOmxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu5wP-HhfuocfN0DQ0Z1OwUR-exKa1Mbm-Qd8DkLH-3qvDiWPhiyNVg83A0wHdljU2xBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 1858
 extraccio: "text-natiu"

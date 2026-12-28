@@ -1,0 +1,90 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--2043a0"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08214"
+titol: "Annex IB9 Devolucio ingressos"
+url: "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/Execucions_trimestrals_2022/2n_trimestre/Annex_IB9_Devolucio_ingressos.pdf"
+pdf: "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/Execucions_trimestrals_2022/2n_trimestre/Annex_IB9_Devolucio_ingressos.pdf"
+pagines: 1
+paraules: 511
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 2 - Ejercicio 2022
+
+Entidad Local:
+
+09-08-214-AA-000/ (Vilassar de Dalt
+
+10.34.251.74
+
+f14046) v20s-
+
+Anexo IB9: Movimientos de la cuenta "Acreedores por devolución de Ingresos".
+
+Unidades: euros
+
+APLICACIÓN Pa PENDIENTES DE MODIFICACIONES AL SALDO ( RECONOCIDAS A FIN DE TOTAL PAGADAS A (3N DG) PENDIENTES DE PAGO A
+PRESUPUESTARIA DESCRIPCIÓN PAGO A 1 DE ENERO INICIAL Y ANULACIONES TRIMESTRE VENCIDO DEVOL TRIMESTRE FIN DE TRIMESTRE
+RECONOCIDAS VENCIDO VENCIDO
+
+TAXA EXPEDICIO DOCUMENTS
+
+22-01-325000 (Era 10,00 0,00 160,00 170,00 0,00 10,00 160,00
+
+22-03-113010 eres" SOBRE BENS IMMOBLES 1.112,12 0,00 572,41 1.684,53 0,00 1.684,53 0,00
+IMPOST SOBRE VHEICLES DE
+
+22-03-415000 (RA EA TCA 0,00 0,00 704,28 704,28 0,00 704,28 0,00
+ALTES VEHICLES TRACCIÓ
+
+22-03-115001 Ir 0,00 0,00 29,66 29,66 0,00 29,66 0,00
+IMPOST SOBRE INCREMENT
+
+22-03-116000 (rar 257,61 0,00 173.443,82 173.701,43 0,00 2.198,46 171.502,97
+
+03. IMPOST ACT. ECONÒMIQUES
+
+22-03-130000 (QOTES MUNICIPALS 0,00 0,00 195,69 195,69 0,00 195,69 0,00
+IMPOST SOBRE
+
+22-03-290000 (CONSTRUCCIONS, 220,20 0,00 0,00 220,20 0,00 220,20 0,00
+
+INSTAL-LACIONS Í OBRES
+
+TAXA ESCOMBRARIES
+
+22-03-302001 poMreraUES 0,00 0,00 324,60 324,60 0,00 324,60 0,00
+TAXA ESCOMBRARIES
+
+22-03-302002 RE ats 1.159,10 0,00 502,70 1.661,80 0,00 1.661,80 0,00
+TAXA SERVEIS ESPECIALS DE
+
+22-06-329002 la Area 0,00 0,00 4,40 4,40 0,00 0,00 4,40
+TAXA LLICENCIES
+
+22-03-321000 pg Nio Que 23,42 0,00 0,00 23,42 0,00 23,42 0,00
+
+22-06-343000 Í PREU PÚBLIC SEM 62,97 0,001 0,00) 62,97 0,001 62,97 0,00
+TAXA ENTRADA VEHICLES A
+
+22-07-331000 Lip a Venc LES € 36,58 0,00 8,17 44,75 0,00 44,75 0,00
+
+22:03-392100 Í. RECÀRREC EXECUTIU 0,00 0,001 8,12 8,12 0,00) 8,12 0,00
+
+22-03-393000 Í INTERESSOS DE DEMORA 0,001 0,001 130,46 130,46 0,00) 130,46 0,00
+
+22-05-344001 (a Riu, PUBLIC CASAL CAN 0,00 0,00 10,50 10,50 0,00 10,50 0,00
+TAXA SERVEIS CEMENTIRI
+
+22-07-309000 (Rere 0,00 0,00 1,40 1,40 0,00 1,40 0,00
+TAXA OVP AMB TAULES,
+
+22-07-335000 Le ARA OVE AMB TAULES 0,00 0,00 1.058,60 1.058,60 0,00 1.058,60 0,00
+
+TOTAL 2.882,00 0,00) 177.154,81 180.036,81 0,00) 8.369,44 171.667,37
+

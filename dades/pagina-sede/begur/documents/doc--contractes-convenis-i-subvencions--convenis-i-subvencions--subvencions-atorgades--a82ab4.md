@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "JGL 08-10-2024 - Certificat d&#039;acord. PUNT 16 - Concessió de subvenció directa a l’Associació Festival Internacional de Cinema de Begur Costa Brava. Abonament de bestreta (Exp. 3213/2023)."
 url: "https://begur.eadministracio.cat/preview-document/cff9464a-764e-4e32-96ec-705b66a748ef"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh_20EQMXSnE1XzlDy8f_6nyyO3iIFhU2AbUz0PSynRkO-X8eNowimjZ0dPZnckPU2xBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJni8n7UJwrVkK1Irlt9HIczY3Sz2o7i__7OI141akHmy_6w0KNff1F6CdvoakWQ0V2xBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 1812
 extraccio: "text-natiu"

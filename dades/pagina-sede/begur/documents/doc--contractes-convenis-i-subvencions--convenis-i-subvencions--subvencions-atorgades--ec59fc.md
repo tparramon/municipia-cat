@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "ANUNCI Concessió directa de subvenció a l’Associació Scooter Club Begur (EXP. 2753/2022)"
 url: "https://begur.eadministracio.cat/preview-document/d17002f4-b36f-4cfd-a3c8-11f35ccc5d6b"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrxbkWIkSuQ-X09HHP6qqGlgYdn1UdQ-4pDHpGf5atP0bipRtuu1lE7vLAXD27Ky82xBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu9aVpQk_iEqVmDunUYD5aXYnWLeHlTkxwRtdzHcJV-gOcY681k1yTrIejVkQznDgWxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 362
 extraccio: "text-natiu"

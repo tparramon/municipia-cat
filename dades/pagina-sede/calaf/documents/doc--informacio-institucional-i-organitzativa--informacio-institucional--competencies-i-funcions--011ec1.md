@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "2015-2018_Declaració d&#039;activitat regidors"
 url: "https://calaf.eadministracio.cat/preview-document/e896dd31-d883-4656-9b9d-618a308f4bae"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpeSEaKjGmiQfhJNPFiV9zCjX9ztgbYwRmDAtINB2sMAvoVQxHPt1gAUmDo-gvADTWxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmXwf6BX1a_4LlQXWK4HcTJl2BYaKR7FLLi5-0GwlTJDl6EV_E4SQRRiDX3AJF8A5GxBcahb6P1Bdm4H3A-xDMzi0XppI6jRIzLwZ9-5IFufhFXDhmd163HS0aFLRspNwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 190
 extraccio: "text-natiu"

@@ -1,0 +1,33 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--eea968"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "17074"
+titol: "Pressupost i plantilla per a l'any 2020 — Informació pública del compte general (BOPG 134)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2021/134/202113406121.pdf"
+data: "2021-07-14"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2021/134/202113406121.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/9606790"
+pagines: 1
+paraules: 144
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# Anunci 
+
+Informat per la Comissió Especial de Comptes, en sessió celebrada el 5 de juliol de 2021, el compte general de l’Ajuntament de Fortià corresponent a l’exercici 2020, de conformitat amb el que disposa l’article 212 de Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les hisendes locals, s’exposa al públic a les dependències municipals durant un termini de quinze dies hàbils a comptar del següent a la publicació d’aquest anunci al Butlletí Oficial de la província de Girona, durant els quals i vuit més, els interessats podran presentar les reclamacions, reparaments o observacions que considerin. 
+
+Fortià, a la data de la signatura electrònica 
+
+Francesc Brugués Massot 
+
+Alcalde 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per Francesc Brugues Massot en data 06/07/2021
+

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43020"
 titol: "Certificat acord JGL ajut urgència social MCBG"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/8a9bd7b8-18ed-4c66-b48f-880149c70895"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtxPHvgCT2rUxRwSnbfC869DOOWit2GSJ2RoZJyvgpThJ1g2Nmel4JamFbYGveKq5mxBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqEtPrI1NPOxSqgzr2rOpt82jmohEnP9oneN5tpCcLtXakRTvN9PlEYOH8964xNQtGxBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 3
 paraules: 1405
 extraccio: "text-natiu"

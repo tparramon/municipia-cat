@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/agullana/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
-  "amb_text": 0,
+  "amb_text": 1,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 2,
-  "pagines": 0,
+  "errors": 1,
+  "pagines": 11,
   "ocr": 0,
   "pendents": 0
  },
@@ -40,12 +40,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://comu.salines-bassegoda.org/ajuntaments/upload/noticia/decret-alcaldia-296-valoracio-aspirants.pdf (http://comu.salines-bassegoda.org/ajuntaments/upload/noticia/decret-alcaldia-296-valoracio-aspirants.pdf: comu.salines-bassegoda.org: 10 fallades seguides; no es torna a pro",
+   "error": "No s'ha pogut llegir http://comu.salines-bassegoda.org/ajuntaments/upload/noticia/decret-alcaldia-296-valoracio-aspirants.pdf (http://comu.salines-bassegoda.org/ajuntaments/upload/noticia/decret-alcaldia-296-valoracio-aspirants.pdf: comu.salines-bassegoda.org: 15 fallades seguides; no es torna a pro",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-270709",
@@ -64,26 +65,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-a36685",
    "titol": "Borsa de treball de places de Mestre de la llar d'infants — Bases específiques. Convocatòria (BOPG 138)",
    "data": "2022-07-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/138/202213806416.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/138/202213806416.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/138/202213806416.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/138/202213806416.pdf",
+   "fitxer": "documents/RP-2022-a36685.md",
+   "pagines": 11,
+   "paraules": 4714,
+   "sha256": "ea96241106dcb513",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13713866",
+   "revisat_obsolet": null
   }
  ]
 }

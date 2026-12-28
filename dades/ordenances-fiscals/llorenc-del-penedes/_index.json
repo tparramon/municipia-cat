@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/llorencdelpenedes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -51,6 +51,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18376782",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -120,6 +121,7 @@
    "pagines_text": 206,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18376782",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -201,6 +203,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18376782",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "ICIO",
@@ -245,6 +248,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18376782",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "CE"
@@ -286,6 +290,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18376782",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "CE"
@@ -327,6 +332,7 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18376782",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "CE"
@@ -367,11 +373,11 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20586276",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS",
      "TX-CLAVEGUERAM",
-     "TX-ACTIVITATS",
      "PP-ACTIVITATS"
     ],
     "metode": "regla-numero",
@@ -384,9 +390,6 @@
      ],
      "TX-CLAVEGUERAM": [
       "9"
-     ],
-     "TX-ACTIVITATS": [
-      "19"
      ],
      "PP-ACTIVITATS": [
       "20"
@@ -420,11 +423,11 @@
    "pagines_text": 31,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20586276",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS",
      "TX-CLAVEGUERAM",
-     "TX-ACTIVITATS",
      "PP-ACTIVITATS"
     ],
     "metode": "regla-cos",
@@ -437,9 +440,6 @@
      ],
      "TX-CLAVEGUERAM": [
       "9"
-     ],
-     "TX-ACTIVITATS": [
-      "19"
      ],
      "PP-ACTIVITATS": [
       "20"
@@ -473,6 +473,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20586276",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-ACTIVITATS"
@@ -508,6 +509,7 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20586276",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-ACTIVITATS"
@@ -543,6 +545,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22445092",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -552,9 +555,9 @@
      "TX-ENSENYAMENT",
      "PP-ACTIVITATS"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "IBI": [
@@ -604,6 +607,7 @@
    "pagines_text": 178,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22445092",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",

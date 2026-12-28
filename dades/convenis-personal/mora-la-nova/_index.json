@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/moralanova/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 7,
   "amb_text": 5,
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/9226634"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/9226634",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2021-9c6099",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/9226634"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/9226634",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2021-4f3f1e",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/799"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/799",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2019-86841f",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 17,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/9226634"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/9226634",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2017-ce0c84",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 20,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/799"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/799",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2007-59caf7",
@@ -135,12 +140,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070116/DOGC_20070116_024_031.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070116/DOGC_20070116_024_031.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070116/DOGC_20070116_024_031.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070116/DOGC_20070116_024_031.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2000-3e4213",
@@ -154,12 +160,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2000/12/20001204/DOGC_20001204_009_014.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2000/12/20001204/DOGC_20001204_009_014.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2000/12/20001204/DOGC_20001204_009_014.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2000/12/20001204/DOGC_20001204_009_014.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

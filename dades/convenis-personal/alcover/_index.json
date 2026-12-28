@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/alcover/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 8,
   "amb_text": 6,
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/18273"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18273",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2015-4c49d3",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 26,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/18273"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18273",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2015-f68d54",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/17023"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/17023",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2013-8ef2ff",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 23,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/18273"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18273",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2013-63ace7",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/18273"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18273",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2013-146119",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 26,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/18273"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18273",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2012-6620aa",
@@ -154,12 +160,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/01/20120123/BOPT_20120123_001_001.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/01/20120123/BOPT_20120123_001_001.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/01/20120123/BOPT_20120123_001_001.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/01/20120123/BOPT_20120123_001_001.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2011-6b3f07",
@@ -173,12 +180,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111116/BOPT_20111116_006_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111116/BOPT_20111116_006_016.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111116/BOPT_20111116_006_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111116/BOPT_20111116_006_016.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

@@ -1,0 +1,74 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c9f690"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "17209"
+titol: "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 7/23 (BOPG 244)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2023/244/2023244011073.pdf"
+data: "2023-12-22"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2023/244/2023244011073.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/14570100"
+pagines: 1
+paraules: 325
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<u>Ajuntament de Vall-llobrega</u> 
+
+
+# **<u>ANUNCI</u>** 
+
+El Ple de l’Ajuntament de Vall-llobrega en sessió de data 21 de novembre de 2023 va aprovar inicialment la modificació de crèdits número 7 del pressupost de l’ajuntament de Vall-llobrega per l’exercici 2023. 
+
+Que d’acord amb el que preveu l’article 169 del TRLRHL aquest acord va ser exposat al públic mitjançant edicte en el Butlletí Oficial de la Província de Girona núm. 227, de 27 de novembre de 2023, i en el tauler d’anuncis de la corporació, sense que s’hagin formulat al·legacions. 
+
+El resum per capítols del pressupost de despeses un cop incorporades les modificacions és el següent: 
+
+# **RESUM PER CAPÍTOLS** 
+
+# **PRESSUPOST D'INGRESSOS** 
+
+|**CAPITOL**|<br>**DESCRIPCIÓ**|**IMPORT**|
+|---|---|---|
+|1|IMPOSTOS DIRECTES|608.000,00 €|
+|2|IMPOSTOS INDIRECTES|50.000,00 €|
+|3|TAXES,PREUS PÚBLICS I ALTRES INGRESSOS|350.600,00 €|
+|4|TRANSFERÈNCIES CORRENTS|290.910,00 €|
+|5|INGRESSOS PATRIMONIALS|25.500,00 €|
+|6|ALIENACIONS D'INVERSIONS REALS|0,00 €|
+|7|TRANSFERÈNCIES DE CAPITAL|201.000,00 €|
+|8|ACTIUS FINANCERS|698.813,13 €|
+|9|PASSIUS FINANCERS|0,00 €|
+||**TOTAL PRESSUPOST INGRESSOS**|**2.224.823,13 €**|
+
+
+# **PRESSUPOST DE DESPESES** 
+
+|**CAPITOL**|<br>**DESCRIPCIÓ**|**IMPORT**|
+|---|---|---|
+|1|DESPESES DE PERSONAL|461.010,00 €|
+|2|DESPESES EN BÉNS CORRENTS I SERVEIS|615.569,52 €|
+|3|DESPESES FINANCERES|4.350,00 €|
+|4|TRANSFERÈNCIES CORRENTS|206.360,00 €|
+|5|FONS DE CONTINGENCIA|0,00 €|
+|6|INVERSIONS REALS|880.994,91 €|
+|7|TRANSFERÈNCIES DE CAPITAL|49.538,70 €|
+|8|ACTIUS FINANCERS|0,00 €|
+|9|PASSIUS FINANCERS|7.000,00 €|
+||**TOTAL PRESSUPOST DESPESES**|**2.224.823,13 €**|
+
+
+L’Alcalde, 
+
+# Rufino Guirado Iruela 
+
+Vall-llobrega, signat i datat segons signatura electrònica 
+
+
+Ajuntament de Vall-llobrega. Plaça de la Vila, 3 17253 Vall-llobrega (Girona) Telf. 972315464   www. Vall-llobrega.cat <u>ajuntament@vall-llobrega.cat    Sig</u> Document signat per Rufino Guirado Iruela en data 20/12/2023 
+
+<u>Signat per:</u> Diputació de Girona
+

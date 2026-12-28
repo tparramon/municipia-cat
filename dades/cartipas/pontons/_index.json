@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/pontons/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 12,
   "amb_text": 11,
@@ -40,12 +40,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/2/20242011112.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/2/20242011112.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/2/20242011112.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/2/20242011112.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2023-f7deaa",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15678548"
+   "fitxa": "https://cido.diba.cat/normativa_local/15678548",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2023-f96b58",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15678548"
+   "fitxa": "https://cido.diba.cat/normativa_local/15678548",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2023-a0e307",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15678548"
+   "fitxa": "https://cido.diba.cat/normativa_local/15678548",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2023-12d4cf",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15678548"
+   "fitxa": "https://cido.diba.cat/normativa_local/15678548",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2022-e7d935",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8986080"
+   "fitxa": "https://cido.diba.cat/normativa_local/8986080",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2019-dd5c50",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8986080"
+   "fitxa": "https://cido.diba.cat/normativa_local/8986080",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2019-01ee1d",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6131958"
+   "fitxa": "https://cido.diba.cat/normativa_local/6131958",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2018-c6991c",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6131958"
+   "fitxa": "https://cido.diba.cat/normativa_local/6131958",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2018-7ad8e2",
@@ -216,7 +225,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6131958"
+   "fitxa": "https://cido.diba.cat/normativa_local/6131958",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2015-4275fa",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6131958"
+   "fitxa": "https://cido.diba.cat/normativa_local/6131958",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2015-1a3df1",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6131958"
+   "fitxa": "https://cido.diba.cat/normativa_local/6131958",
+   "revisat_obsolet": null
   }
  ]
 }

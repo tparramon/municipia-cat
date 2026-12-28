@@ -1,0 +1,87 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1007dd"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08140"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/849881/4039348/extracte+acords+JGL+9-2-2016.pdf/d67f60aa-60b7-400a-bc94-c35c12dce8d3"
+data: "2016-02-09"
+pdf: "https://www.seu-e.cat/documents/849881/4039348/extracte+acords+JGL+9-2-2016.pdf/d67f60aa-60b7-400a-bc94-c35c12dce8d3"
+pagines: 1
+paraules: 397
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **EXPOSICIÓ PÚBLICA** 
+
+## **EN COMPLIMENT DEL QUE ES DETERMINA A L’ARTICLE 75 d) DEL ROM MITJANÇANT AQUEST DOCUMENT S’EXPOSA  AL PÚBLIC  EXTRACTE DELS ACORDS ADOPTATS PER LA JUNTA DE GOVERN EN SESSIÓ DEL DIA 9 DE FEBRER DE 2016** 
+
+### **1.- APROVACIÓ ACTA SESSIÓ ANTERIOR núm. 2 de data 26/01/2016** 
+
+### **2. ÀREA SERVEIS AL TERRITORI: LLICÈNCIES URBANÍSTIQUES D’ACTIVITATS I ALTRES ASSUMPTES D’URBANISME I OBRES** 
+
+2.1- ATORGAMENT LLICÈNCIES URBANÍSTIQUES 
+
+      - 2.1.1.-LLICÈNCIA URBANÍSTICA OMn 03/16 – Obrir vorera pera connexió d’un ramal en la finca situada al carrer Sant Bartomeu, 38 
+
+      - 2.1.2.-LLICÈNCIA URBANÍSTICA OMj 01/16 – obra civil per la instal.lació ascensor a la ctra. Manresa, 10 
+
+- 2.2.- ASSABENTAT CESSAMENT ACTIVITATS 
+
+   - Perruqueria al passeig Cervantes, 28 
+
+   - Botiga de venda de roba al carrer Nou, 3 
+
+- 2.3.- DEVOLUCIONS DE FIANCES 
+
+      - 2.3.1.- Devolució fiança 02RF/16 – 120 euros per les obres del c/Aragó, 1 
+
+2.3.2.- Devolució fiança 03RF/16 – 120 euros per les obres del c/Castellet, 24 
+
+2.4.- VIST-I-PLAU PROPOSTA RELATIVA A LA COL.LOCACIÓ TEULA OMJ 08/15 
+
+2.5.- ASSABENTAT ACTUACIONS COMUNICADES 
+
+   - 01AC/16 Reforma del terra i adequació baixos Pl. Sant Valentí,1 
+
+- 2.6.- DENEGACIÓ SOL.LICITUD LLICÈNCIA URBANÍSTICA OMJ 01/15 – C/Rocafort, 1 
+
+### **3.- ÀREA SERVEIS GENERALS: ASSUMPTES ECONÒMICS,SECRETARIA GENERAL, RECURSOS HUMANS** 
+
+- 3.1.- ADJUDICACIÓ CONTRACTE DE SUBMINISTRAMENT I INSTAL.LACIÓ DE 
+
+CALDERA DE GAS ESCOLA VERMELLA 
+
+- 3.2.- APROVAR CONVENI ESTUDIANT PRÀCTIQUES AMB INSTITUT SANTA EULÀLIA PEL TEATRE AUDITORI 
+
+- 3.3.- APROVAR RELACIÓ DE FACTURES F/2016/2 D’IMPORT48.438,24 € 
+
+- 3.4.- APROVAR CAIXA CORPORACIÓ D’IMPORT 222,90 € 
+
+- 3.5.- APROVAR CONVENI AMB HUMANA PER AL FOMENT DEL RECICLATGE I EL COMPORTAMENT SOSTENIBLE 
+
+- 3.6.- ASSABENTAT DE LES SOL.LICITUDS DE RECURSOS MATERIALS I ECONÒMICS PRESENTATS A LA DIPUTACIÓ DE BARCELONA 
+
+### **4.- ÀREA DE SERVEIS A LES PERSONES:** 
+
+- 4.1.- ATORGAMENT AJUDES INDIVIDUALITZADES D’IMPORT 579,47 € 
+
+- 4.2.- ATORGAMENT SAD I TELEASSISTÈNCIA 
+
+- 4.3.- ATORGAMENT CONCESSIÓ ADMINISTRATIVA ÚS NÍNXOL 117 
+
+- 4.4.- ATORGAMENT TARGETA D’APARCAMENT 
+
+- 4.5.- ATORGAMENT LLICÈNCIA PER TINENÇA I CONDUCCIÓ DE GOS POTENCIALMENT PERILLÓS 
+
+### **5.- DIVERSOS** 
+
+- 5.1.- AUTORITZACIÓ CELEBRACIÓ ESDEVENIMENTS 
+
+   - 5.1.1. XXXIV TROBADA DE GEGANTS DE NAVARCLES 14/02/2016 
+
+5.1.2.- AUTORITZACIÓ CELEBRACIÓ 48è APLEC DE SANT JORDI – 23 I 24 D’ABRIL DE 2016
+

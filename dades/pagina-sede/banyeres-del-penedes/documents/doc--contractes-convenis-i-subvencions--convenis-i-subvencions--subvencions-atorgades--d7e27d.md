@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "43020"
 titol: "Certificat acord JGL concessió directa subvenció Drac"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/2cf09121-690d-4e41-8520-9ad37c6e02db"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkukWTTE2npWYSGZBAwbeiSQaz_v6fRRfhrbUtnIXLXNVi2VKbQjgbbaGsWQWPa9imxBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm8anwxisdwiu1Qek1CZ9vWpeIZlKHiTjBl-ZFM3_TitPZWVj3MoNNGxYtj0Y4wSdGxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 783
 extraccio: "text-natiu"

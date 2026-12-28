@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43137"
 titol: "TRASPARÈNCIA Acta sessió 3 CUAJ 26102026"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/93ae1f72-cefc-4b42-8da7-8b50f003c2a7"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrWDIVX7R5xcJefyZ8Xx55ZEjCxHPpz9XINX-Gi--zfxT76dw-gH7cwBUmCqA4i7L2xBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnYF7_gag2U89MEwCcESn0HPhqKhB-FK_iSjRPvJBHDR1AQeDpxtKAJs4KFTflcIB2xBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 7
 paraules: 2921
 extraccio: "text-natiu"

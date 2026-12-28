@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "43137"
 titol: "02 ORDENANZA REGULADORA BASES PARA EL OTORGAMIENTO DE SUBVENCIONES PARA LA ADQUISICIÓN DE LIBROS DE TEXTO"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/07ceefb0-e2e1-4990-a610-6579683b9f15"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt5sJJYVSjUarLuiCqq_zOeZ2zx2N3FVZCGRCkgDpGeX89CTfzQi0dl1jmVGp4JtC2xBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh5JknWjSAtjaLSdO6qeP7LXOAML2vEhRcfpPl8lUiwlXRkX1Wwu9-AVVAsao2qPUWxBcahb6P1Bdm4H3A-xDMzmK3dHBBD1NnntJkurgDD2ck82c40zDOA3JjpPL2KlEkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 1076
 extraccio: "text-natiu"

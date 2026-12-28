@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43137"
 titol: "ORDENANÇA REGULADORA 8 DE LES BASES PER L’ATORGAMENT DE SUBVENCIONS PER A PERSONES EMPADRONADES MAJORS DE 65 ANYS I/O PENSIONISTES"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/c4442607-5c00-4498-80c1-cd31d638cf70"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrqs8wmMGMfJg3WhZGcDRFgPBuuW0hqgUO7p3d7u41GZbAUf_yTRo9ln-xfWWG7fmmxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl57Ep8LwN2cTujlqspM8J3Li2vgcvuABqDTzhLzwn2hDZSdlRLcyfFA2uAyUk5S7WxBcahb6P1Bdm4H3A-xDMzmK3dHBBD1NnntJkurgDD2ck82c40zDOA3JjpPL2KlEkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1447
 extraccio: "mixt"

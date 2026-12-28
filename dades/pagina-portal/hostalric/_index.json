@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 1834,
   "pagines": 135,
   "pagines_text": 78,
   "documents": 1699,
-  "documents_text": 1628,
+  "documents_text": 1639,
   "sense_text": 60,
-  "errors": 31,
-  "paraules": 9924302,
+  "errors": 20,
+  "paraules": 9952181,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 77,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-12-15",
   "seccions_propies_amb_data": 41,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 24406
+  "pagines_pdf": 24480
  },
  "documents": [
   {
@@ -2208,22 +2208,6 @@
    "pdf": "https://seu-e.cat/documents/7738142/11255653/27.+ACTA+JGL+19072021/93c19e44-6aa3-499b-b876-5c92e9987ffd"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c3ea37",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17083",
-   "titol": "JGL 12072021",
-   "url": "https://seu-e.cat/documents/7738142/11255653/26.+ACTA+JGL+12072021/a7050398-b513-4c8d-a12d-03feee0ac4b3",
-   "pagines": 38,
-   "paraules": 15816,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c3ea37.md",
-   "data": "2021-07-12",
-   "pdf": "https://seu-e.cat/documents/7738142/11255653/26.+ACTA+JGL+12072021/a7050398-b513-4c8d-a12d-03feee0ac4b3"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--42fabe",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2240,20 +2224,36 @@
    "pdf": "https://seu-e.cat/documents/7738142/11255653/25.+ACTA+JGL+30062021/b74a295f-27b3-4fa4-8c25-cc4290f4d810"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--09e7b0",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c3ea37",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17083",
-   "titol": "JGL 14062021",
-   "url": "https://seu-e.cat/documents/7738142/11255653/23.+ACTA+JGL+14062021/8b8164ec-813e-434d-90bb-be18ce767576",
-   "pagines": 27,
-   "paraules": 11047,
+   "titol": "JGL 12072021",
+   "url": "https://seu-e.cat/documents/7738142/11255653/26.+ACTA+JGL+12072021/a7050398-b513-4c8d-a12d-03feee0ac4b3",
+   "pagines": 38,
+   "paraules": 15816,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--09e7b0.md",
-   "data": "2021-06-14",
-   "pdf": "https://seu-e.cat/documents/7738142/11255653/23.+ACTA+JGL+14062021/8b8164ec-813e-434d-90bb-be18ce767576"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c3ea37.md",
+   "data": "2021-07-12",
+   "pdf": "https://seu-e.cat/documents/7738142/11255653/26.+ACTA+JGL+12072021/a7050398-b513-4c8d-a12d-03feee0ac4b3"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--799455",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17083",
+   "titol": "JGL 21062021",
+   "url": "https://seu-e.cat/documents/7738142/11255653/24.+ACTA+JGL+21062021/d93940a1-fec3-4121-93d6-e28c449bb2e0",
+   "pagines": 41,
+   "paraules": 15831,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--799455.md",
+   "data": "2021-06-21",
+   "pdf": "https://seu-e.cat/documents/7738142/11255653/24.+ACTA+JGL+21062021/d93940a1-fec3-4121-93d6-e28c449bb2e0"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3ad3e4",
@@ -2911,20 +2911,20 @@
    "pdf": "https://seu-e.cat/documents/7738142/10217312/JGL20200727.pdf/952132a5-5f39-4c34-98f2-4d1f3df6a310"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c3f168",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--09e7b0",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17083",
-   "titol": "JGL 20/07/2020",
-   "url": "https://seu-e.cat/documents/7738142/10217312/JGL20200720.pdf/0e734e5d-9215-4245-a981-22ded6f66e95",
-   "pagines": 38,
-   "paraules": 2175,
+   "titol": "JGL 14062021",
+   "url": "https://seu-e.cat/documents/7738142/11255653/23.+ACTA+JGL+14062021/8b8164ec-813e-434d-90bb-be18ce767576",
+   "pagines": 27,
+   "paraules": 11047,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c3f168.md",
-   "data": "2020-07-20",
-   "pdf": "https://seu-e.cat/documents/7738142/10217312/JGL20200720.pdf/0e734e5d-9215-4245-a981-22ded6f66e95"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--09e7b0.md",
+   "data": "2021-06-14",
+   "pdf": "https://seu-e.cat/documents/7738142/11255653/23.+ACTA+JGL+14062021/8b8164ec-813e-434d-90bb-be18ce767576"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--40e25d",
@@ -3102,20 +3102,20 @@
    "pdf": "https://seu-e.cat/documents/7738142/10217312/JGL20200504.pdf/20146e04-fd34-4a76-998e-4cb17abbe1bd"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f6722b",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c3f168",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17083",
-   "titol": "JGL 27/04/2020",
-   "url": "https://seu-e.cat/documents/7738142/10217312/JGL20200427.pdf/ca32b532-e4f6-42f3-a100-4b5135393050",
-   "pagines": 27,
-   "paraules": 1887,
+   "titol": "JGL 20/07/2020",
+   "url": "https://seu-e.cat/documents/7738142/10217312/JGL20200720.pdf/0e734e5d-9215-4245-a981-22ded6f66e95",
+   "pagines": 38,
+   "paraules": 2175,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f6722b.md",
-   "data": "2020-04-27",
-   "pdf": "https://seu-e.cat/documents/7738142/10217312/JGL20200427.pdf/ca32b532-e4f6-42f3-a100-4b5135393050"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c3f168.md",
+   "data": "2020-07-20",
+   "pdf": "https://seu-e.cat/documents/7738142/10217312/JGL20200720.pdf/0e734e5d-9215-4245-a981-22ded6f66e95"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e5ddea",
@@ -3710,20 +3710,20 @@
    "pdf": "https://seu-e.cat/documents/7738142/9130408/0625+Acta+Junta+de+Govern+data+25+de+juny+de+2019/3de40cce-ccdf-49be-b66a-feb5e6248686"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--eb4afe",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f6722b",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17083",
-   "titol": "JGL Extraordinària 12/06/2019",
-   "url": "https://seu-e.cat/documents/7738142/9130408/0612+Junta+de+Govern+extraordin%C3%A0ria+data+12+de+juny+de+2019/20ef2ba3-1b8f-43fc-b082-aa6dd9a040fc",
-   "pagines": 1,
-   "paraules": 214,
+   "titol": "JGL 27/04/2020",
+   "url": "https://seu-e.cat/documents/7738142/10217312/JGL20200427.pdf/ca32b532-e4f6-42f3-a100-4b5135393050",
+   "pagines": 27,
+   "paraules": 1887,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--eb4afe.md",
-   "data": "2019-06-12",
-   "pdf": "https://seu-e.cat/documents/7738142/9130408/0612+Junta+de+Govern+extraordin%C3%A0ria+data+12+de+juny+de+2019/20ef2ba3-1b8f-43fc-b082-aa6dd9a040fc"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f6722b.md",
+   "data": "2020-04-27",
+   "pdf": "https://seu-e.cat/documents/7738142/10217312/JGL20200427.pdf/ca32b532-e4f6-42f3-a100-4b5135393050"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--baacbe",
@@ -3774,20 +3774,20 @@
    "pdf": "https://seu-e.cat/documents/7738142/7989939/0124+Acta+Junta+24+de+gener+2018/ed2aeba4-ba5a-4425-99aa-86ed89c85e70"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ff2912",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--eb4afe",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17083",
-   "titol": "0131 Acta Junta 31 de gener 2018",
-   "url": "https://seu-e.cat/documents/7738142/7989939/0131+Acta+Junta+31+de+gener+2018/80786f1b-522e-4e8c-9e5b-d09e2ab4f3a4",
-   "pagines": 20,
-   "paraules": 8338,
-   "extraccio": "ocr",
+   "titol": "JGL Extraordinària 12/06/2019",
+   "url": "https://seu-e.cat/documents/7738142/9130408/0612+Junta+de+Govern+extraordin%C3%A0ria+data+12+de+juny+de+2019/20ef2ba3-1b8f-43fc-b082-aa6dd9a040fc",
+   "pagines": 1,
+   "paraules": 214,
+   "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ff2912.md",
-   "data": "2018",
-   "pdf": "https://seu-e.cat/documents/7738142/7989939/0131+Acta+Junta+31+de+gener+2018/80786f1b-522e-4e8c-9e5b-d09e2ab4f3a4"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--eb4afe.md",
+   "data": "2019-06-12",
+   "pdf": "https://seu-e.cat/documents/7738142/9130408/0612+Junta+de+Govern+extraordin%C3%A0ria+data+12+de+juny+de+2019/20ef2ba3-1b8f-43fc-b082-aa6dd9a040fc"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7ae3bb",
@@ -3822,20 +3822,20 @@
    "pdf": "https://seu-e.cat/documents/7738142/7989939/0214+Acta+Junta+14+de+febrer+2018/e0327b11-cce3-45d0-88e1-cb9ef4f65b03"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7f1c73",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ff2912",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17083",
-   "titol": "0221 Acta Junta 21 de febrer 2018",
-   "url": "https://seu-e.cat/documents/7738142/7989939/0221+Acta+Junta+21+de+febrer+2018/9013f7a9-e0ae-4122-892d-a1d3dbec25ff",
+   "titol": "0131 Acta Junta 31 de gener 2018",
+   "url": "https://seu-e.cat/documents/7738142/7989939/0131+Acta+Junta+31+de+gener+2018/80786f1b-522e-4e8c-9e5b-d09e2ab4f3a4",
    "pagines": 20,
-   "paraules": 6929,
-   "extraccio": "mixt",
+   "paraules": 8338,
+   "extraccio": "ocr",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7f1c73.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ff2912.md",
    "data": "2018",
-   "pdf": "https://seu-e.cat/documents/7738142/7989939/0221+Acta+Junta+21+de+febrer+2018/9013f7a9-e0ae-4122-892d-a1d3dbec25ff"
+   "pdf": "https://seu-e.cat/documents/7738142/7989939/0131+Acta+Junta+31+de+gener+2018/80786f1b-522e-4e8c-9e5b-d09e2ab4f3a4"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4a8caa",
@@ -4350,20 +4350,20 @@
    "pdf": "https://seu-e.cat/documents/7738142/7989939/1114+Acta+Junta+de+Govern+14+de+novembre+2018/294a13c4-7fdb-4df0-884b-829671568f94"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--799455",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--304b95",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17083",
-   "titol": "JGL 21062021",
-   "url": "https://seu-e.cat/documents/7738142/11255653/24.+ACTA+JGL+21062021/d93940a1-fec3-4121-93d6-e28c449bb2e0",
-   "pagines": 41,
-   "paraules": 15831,
+   "titol": "1121 Acta Junta de Govern data 21 de novembre de 2018",
+   "url": "https://seu-e.cat/documents/7738142/7989939/1121+Acta+Junta+de+Govern+data+21+de+novembre+de+2018/20e5942d-fcec-44cb-9a9c-0618238791b3",
+   "pagines": 16,
+   "paraules": 6508,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--799455.md",
-   "data": "2021-06-21",
-   "pdf": "https://seu-e.cat/documents/7738142/11255653/24.+ACTA+JGL+21062021/d93940a1-fec3-4121-93d6-e28c449bb2e0"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--304b95.md",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/7738142/7989939/1121+Acta+Junta+de+Govern+data+21+de+novembre+de+2018/20e5942d-fcec-44cb-9a9c-0618238791b3"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--dcdfa7",
@@ -4398,20 +4398,20 @@
    "pdf": "https://seu-e.cat/documents/7738142/7989939/1205+Acta+Junta+de+Govern+data+5+de+desembre+de+2018/ecb4ff0f-300a-4fa2-a8c7-f10b9f1efae4"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--304b95",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ea3f7d",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17083",
-   "titol": "1121 Acta Junta de Govern data 21 de novembre de 2018",
-   "url": "https://seu-e.cat/documents/7738142/7989939/1121+Acta+Junta+de+Govern+data+21+de+novembre+de+2018/20e5942d-fcec-44cb-9a9c-0618238791b3",
-   "pagines": 16,
-   "paraules": 6508,
+   "titol": "1212 Acta Junta de Govern data 12 de desembre de 2018",
+   "url": "https://seu-e.cat/documents/7738142/7989939/1212+Acta+Junta+de+Govern+data+12+de+desembre+de+2018/9b144ab1-8b16-4519-8fa0-f90bf4359877",
+   "pagines": 18,
+   "paraules": 7619,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--304b95.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ea3f7d.md",
    "data": "2018",
-   "pdf": "https://seu-e.cat/documents/7738142/7989939/1121+Acta+Junta+de+Govern+data+21+de+novembre+de+2018/20e5942d-fcec-44cb-9a9c-0618238791b3"
+   "pdf": "https://seu-e.cat/documents/7738142/7989939/1212+Acta+Junta+de+Govern+data+12+de+desembre+de+2018/9b144ab1-8b16-4519-8fa0-f90bf4359877"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4dc24a",
@@ -5512,22 +5512,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0744f6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--04539f",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7f1c73",
    "classe": "document",
+   "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17083",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/7738142/21559365/ACTA+JGL+26012026/bd1efd63-4dc2-4d06-89b6-afa350a9f954",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/7738142/21559365/ACTA+JGL+26012026/bd1efd63-4dc2-4d06-89b6-afa350a9f954",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 7417,
-   "pagines": 17,
-   "extraccio": "text-natiu",
-   "sha256": "cc7de3233eb4264c711930b6aca0fd0cb326782a0fe7ec74df01e8d1dc942051",
-   "format": "pdf",
+   "titol": "0221 Acta Junta 21 de febrer 2018",
+   "url": "https://seu-e.cat/documents/7738142/7989939/0221+Acta+Junta+21+de+febrer+2018/9013f7a9-e0ae-4122-892d-a1d3dbec25ff",
+   "pagines": 20,
+   "paraules": 6929,
+   "extraccio": "mixt",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--04539f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7f1c73.md",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/7738142/7989939/0221+Acta+Junta+21+de+febrer+2018/9013f7a9-e0ae-4122-892d-a1d3dbec25ff"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--31f452",
@@ -5620,6 +5618,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--93d9a7.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--04539f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17083",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/7738142/21559365/ACTA+JGL+26012026/bd1efd63-4dc2-4d06-89b6-afa350a9f954",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/7738142/21559365/ACTA+JGL+26012026/bd1efd63-4dc2-4d06-89b6-afa350a9f954",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 7417,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "cc7de3233eb4264c711930b6aca0fd0cb326782a0fe7ec74df01e8d1dc942051",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--04539f.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0765e7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -5636,24 +5652,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0765e7.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c77be9",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17083",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/7738142/18558645/45.+ACTA+JGL+01122025/24d1ea46-ace6-4578-a5b7-65688842f671",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/7738142/18558645/45.+ACTA+JGL+01122025/24d1ea46-ace6-4578-a5b7-65688842f671",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 21465,
-   "pagines": 56,
-   "extraccio": "text-natiu",
-   "sha256": "7866dc9380a2c53c7354bc71e9d13a1bd78a508cb4fbb68dda82afa7e7f35fd6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c77be9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fd7a1e",
@@ -10344,20 +10342,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc9042.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ea3f7d",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--737a48",
    "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17083",
-   "titol": "1212 Acta Junta de Govern data 12 de desembre de 2018",
-   "url": "https://seu-e.cat/documents/7738142/7989939/1212+Acta+Junta+de+Govern+data+12+de+desembre+de+2018/9b144ab1-8b16-4519-8fa0-f90bf4359877",
-   "pagines": 18,
-   "paraules": 7619,
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1708340003/2019/fc6a2d3c-2f19-4e0f-a497-fdd70f23711a/PLEE20191021.pdf",
+   "data": "2019",
+   "pdf": "https://media.seu-e.cat/acteca/1708340003/2019/fc6a2d3c-2f19-4e0f-a497-fdd70f23711a/PLEE20191021.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1884,
+   "pagines": 6,
    "extraccio": "text-natiu",
+   "sha256": "c32ed6e9d0e34c8724a983f7f7be99a4b5b2af8ce6b5a6844514381dd372f324",
+   "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ea3f7d.md",
-   "data": "2018",
-   "pdf": "https://seu-e.cat/documents/7738142/7989939/1212+Acta+Junta+de+Govern+data+12+de+desembre+de+2018/9b144ab1-8b16-4519-8fa0-f90bf4359877"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--737a48.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ccc5fd",
@@ -13197,22 +13197,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ff15c0.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--737a48",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d3a96d",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "17083",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1708340003/2019/fc6a2d3c-2f19-4e0f-a497-fdd70f23711a/PLEE20191021.pdf",
-   "data": "2019",
-   "pdf": "https://media.seu-e.cat/acteca/1708340003/2019/fc6a2d3c-2f19-4e0f-a497-fdd70f23711a/PLEE20191021.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1884,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "c32ed6e9d0e34c8724a983f7f7be99a4b5b2af8ce6b5a6844514381dd372f324",
+   "titol": "Resolucions de l'alcaldia del mes de maig",
+   "url": "https://www.seu-e.cat/documents/7738142/18934133/DECRETS+MAIG.pdf/ababc6f8-1f10-4566-aa24-64e5ae692007",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/7738142/18934133/DECRETS+MAIG.pdf/ababc6f8-1f10-4566-aa24-64e5ae692007",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 8816,
+   "pagines": 34,
+   "extraccio": "mixt",
+   "sha256": "1d9652e6ea011fa1360f748e47b011bde0e34f8454a9b074a0031348295bded2",
    "format": "pdf",
+   "avisos": "1 de 34 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--737a48.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d3a96d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--cb0f93",
@@ -13650,22 +13651,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9dde27.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--41a41e",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c77be9",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17083",
-   "titol": "(descarregar pdf)",
-   "url": "https://seu-e.cat/documents/7738142/10437934/D12+JGL+14.04.pdf/f4120da1-5972-41f9-a281-f872c86717ef",
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/7738142/18558645/45.+ACTA+JGL+01122025/24d1ea46-ace6-4578-a5b7-65688842f671",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/7738142/10437934/D12+JGL+14.04.pdf/f4120da1-5972-41f9-a281-f872c86717ef",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 404,
-   "pagines": 1,
+   "pdf": "https://seu-e.cat/documents/7738142/18558645/45.+ACTA+JGL+01122025/24d1ea46-ace6-4578-a5b7-65688842f671",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 21465,
+   "pagines": 56,
    "extraccio": "text-natiu",
-   "sha256": "4062ae7d5ff6eded5bdd7fa381313fe692ff5927893d0e12018a51efb8a7348d",
+   "sha256": "7866dc9380a2c53c7354bc71e9d13a1bd78a508cb4fbb68dda82afa7e7f35fd6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--41a41e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c77be9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e7c592",
@@ -13740,6 +13741,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ec0a9e.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--41a41e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "17083",
+   "titol": "(descarregar pdf)",
+   "url": "https://seu-e.cat/documents/7738142/10437934/D12+JGL+14.04.pdf/f4120da1-5972-41f9-a281-f872c86717ef",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/7738142/10437934/D12+JGL+14.04.pdf/f4120da1-5972-41f9-a281-f872c86717ef",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 404,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4062ae7d5ff6eded5bdd7fa381313fe692ff5927893d0e12018a51efb8a7348d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--41a41e.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--4506e0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -13756,24 +13775,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--4506e0.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--cf8e5d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "17083",
-   "titol": "(descarregar pdf)",
-   "url": "https://seu-e.cat/documents/7738142/10437934/2020_5.pdf/2975b29d-66b9-4a60-987b-a502cfb4e65d",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/7738142/10437934/2020_5.pdf/2975b29d-66b9-4a60-987b-a502cfb4e65d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1272,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "9f55bee7989e5af306b98ddfb9e8b5cc56a1ad310fbff55a419b230c7de408bf",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--cf8e5d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--815d9f",
@@ -15042,6 +15043,24 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--cf8e5d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "17083",
+   "titol": "(descarregar pdf)",
+   "url": "https://seu-e.cat/documents/7738142/10437934/2020_5.pdf/2975b29d-66b9-4a60-987b-a502cfb4e65d",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/7738142/10437934/2020_5.pdf/2975b29d-66b9-4a60-987b-a502cfb4e65d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1272,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "9f55bee7989e5af306b98ddfb9e8b5cc56a1ad310fbff55a419b230c7de408bf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--cf8e5d.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--092041",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -15139,39 +15158,6 @@
      ]
     },
     "detall": "OF25. TAXA PER A LA UTILITZACIÓ DE LES INSTAL·LACIONS ESPORTIVES DE PROPIETAT MUNICIPAL"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--82194f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17083",
-   "titol": "OF26. TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PUBLIC LOCAL A FAVOR D’EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS",
-   "url": "https://seu-e.cat/documents/7738142/11225456/OF26.+TAXA+PER+APROFITAMENT+ESPECIAL+DEL+DOMINI+PUBLIC+LOCAL+A+FAVOR+D%E2%80%99EMPRESES+EXPLOTADORES+DE+SERVEIS+DE+SUBMINISTRAMENTS/07b3f912-b7a7-4b3b-b01e-f575f630ec9d",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/7738142/11225456/OF26.+TAXA+PER+APROFITAMENT+ESPECIAL+DEL+DOMINI+PUBLIC+LOCAL+A+FAVOR+D%E2%80%99EMPRESES+EXPLOTADORES+DE+SERVEIS+DE+SUBMINISTRAMENTS/07b3f912-b7a7-4b3b-b01e-f575f630ec9d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 2701,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "e237f21a5a1d3fc62eeb600b4d30e29c6448ae9d5552bb3b0732be4989c10de4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--82194f.md",
-   "classificacio": {
-    "codis": [
-     "TX-SUBMINISTRAMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-SUBMINISTRAMENTS": [
-      "26"
-     ]
-    },
-    "detall": "OF26. TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PUBLIC LOCAL A FAVOR D’EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS"
    }
   },
   {
@@ -16004,11 +15990,15 @@
    "titol": "Ajuts atorgats (en format csv)",
    "url": "https://www.seu-e.cat/documents/7738142/11731414/AJUTS+ATORGATS+2021+CSV/dc28d05d-f8e6-42dc-b651-d7d744dcc1a8",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/103/202110304515.pdf",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.seu-e.cat/documents/7738142/11731414/AJUTS+ATORGATS+2021+CSV/dc28d05d-f8e6-42dc-b651-d7d744dcc1a8 (https://ssl4.ddgi.cat/bopV1/pdf/2021/103/202110304515.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 3559,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "e39b0c64738e1495b2a195b75f85f6da4c718a5a8d3c109043f80ed647e4e967",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--989f30.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7b095b",
@@ -16173,22 +16163,37 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--303de5.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--72e01a",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--82194f",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "17083",
-   "titol": "Tercer trimestre exercici 2020",
-   "url": "https://seu-e.cat/documents/7738142/10271913/Tercer+trimestre+exercici+2020/a4a44b8e-33d7-4ac5-a254-133c804a987c",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/7738142/10271913/Tercer+trimestre+exercici+2020/a4a44b8e-33d7-4ac5-a254-133c804a987c",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 280,
-   "pagines": 1,
+   "titol": "OF26. TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PUBLIC LOCAL A FAVOR D’EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS",
+   "url": "https://seu-e.cat/documents/7738142/11225456/OF26.+TAXA+PER+APROFITAMENT+ESPECIAL+DEL+DOMINI+PUBLIC+LOCAL+A+FAVOR+D%E2%80%99EMPRESES+EXPLOTADORES+DE+SERVEIS+DE+SUBMINISTRAMENTS/07b3f912-b7a7-4b3b-b01e-f575f630ec9d",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/7738142/11225456/OF26.+TAXA+PER+APROFITAMENT+ESPECIAL+DEL+DOMINI+PUBLIC+LOCAL+A+FAVOR+D%E2%80%99EMPRESES+EXPLOTADORES+DE+SERVEIS+DE+SUBMINISTRAMENTS/07b3f912-b7a7-4b3b-b01e-f575f630ec9d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2701,
+   "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "cec707654879db627ec9f13fbf625d34ec5a1216c2c3f3599f066f6812202156",
+   "sha256": "e237f21a5a1d3fc62eeb600b4d30e29c6448ae9d5552bb3b0732be4989c10de4",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--72e01a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--82194f.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "26"
+     ]
+    },
+    "detall": "OF26. TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PUBLIC LOCAL A FAVOR D’EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS"
+   }
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7a257d",
@@ -18753,11 +18758,15 @@
    "titol": "Bases reguladores",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/205/202120508895.pdf",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/205/202120508895.pdf",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/205/202120508895.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/205/202120508895.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 3031,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "74db718803cb05082b889b2946f9b642137934e7907066fe6530253867ebc9ad",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--a4b997.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--1535f5",
@@ -18803,11 +18812,15 @@
    "titol": "Bases reguladores",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/205/202120508891.pdf",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/205/202120508891.pdf",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/205/202120508891.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/205/202120508891.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1798,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "f2830e36bbcacc97ff98ab80943a025651adda9cf594e299aa09d79eb5164685",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c6a03a.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--33938c",
@@ -18817,11 +18830,15 @@
    "titol": "Bases reguladores",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/153/202115307151.pdf",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/153/202115307151.pdf",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/153/202115307151.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/153/202115307151.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 3094,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "af39154a5f821bb215ba563145371fe331051e72d3ce92478437b78bd722c088",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--33938c.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--6d8b34",
@@ -18867,11 +18884,15 @@
    "titol": "Bases reguladores",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/109/202110905013.pdf",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/109/202110905013.pdf",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/109/202110905013.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/109/202110905013.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2748,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "ac34145f910985ae6b0afb6448f62d3a7b7accae22ec4e69da1980b272375467",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--cc4127.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--505545",
@@ -18971,11 +18992,15 @@
    "titol": "Bases reguladores",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002810.pdf",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002810.pdf",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002810.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002810.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 3665,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "7557fb63a5f464d989131f46a020b2e80f4b3461f55c2af272d76c459836a8c8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--8a267f.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--70fb96",
@@ -19003,11 +19028,15 @@
    "titol": "Bases reguladores",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002809.pdf",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002809.pdf",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002809.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002809.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 4519,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "b95345b4204138a615e4c996415dccb62b31068e4e8964b37d4711936000929a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e82acd.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--64ca19",
@@ -19035,11 +19064,15 @@
    "titol": "Bases reguladores",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002808.pdf",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002808.pdf",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002808.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002808.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 4494,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "80d266de599ef777e7fae4c37aa47b1fb7d6942b20d6e480742b27b7799441e0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e807cd.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ff0bef",
@@ -19229,11 +19262,15 @@
    "titol": "Subvencions atorgades (en format csv)",
    "url": "https://www.seu-e.cat/documents/7738142/11731414/SUBVENCIONS+ATORGADES+2021+CSV/5baf2ee4-c743-4845-b7de-9509855637df",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/104/202110404723.pdf",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.seu-e.cat/documents/7738142/11731414/SUBVENCIONS+ATORGADES+2021+CSV/5baf2ee4-c743-4845-b7de-9509855637df (https://ssl4.ddgi.cat/bopV1/pdf/2021/104/202110404723.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 444,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "60397e274a668c38fcb1d116458a44275dabe67e6a5e9880abed94fc396476d4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--613e68.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--60d5ac",
@@ -19995,22 +20032,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--369cf1.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--553f42",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--72e01a",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "17083",
-   "titol": "Execució pressupostària 2n trimestre",
-   "url": "https://seu-e.cat/documents/7738142/22217848/trimestral_2T_2026.pdf/778e38cc-176c-4635-813f-8c14eb581473",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/7738142/22217848/trimestral_2T_2026.pdf/778e38cc-176c-4635-813f-8c14eb581473",
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 625,
+   "titol": "Tercer trimestre exercici 2020",
+   "url": "https://seu-e.cat/documents/7738142/10271913/Tercer+trimestre+exercici+2020/a4a44b8e-33d7-4ac5-a254-133c804a987c",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/7738142/10271913/Tercer+trimestre+exercici+2020/a4a44b8e-33d7-4ac5-a254-133c804a987c",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 280,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "299918d77d47cc2c32e1dad840ef8c9d3e2bb0b0cdc97d94b77db0002f61c02d",
+   "sha256": "cec707654879db627ec9f13fbf625d34ec5a1216c2c3f3599f066f6812202156",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--553f42.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--72e01a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d2c401",
@@ -21288,22 +21325,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--346500.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--072604",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--553f42",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "17083",
-   "titol": "Memòria de presidència",
-   "url": "https://www.seu-e.cat/documents/7738142/18518446/Mem%C3%B2ria+2025.pdf/f8971517-7f1b-4063-a9c1-0527c0509cf5",
-   "data": "2025",
-   "pdf": "https://www.seu-e.cat/documents/7738142/18518446/Mem%C3%B2ria+2025.pdf/f8971517-7f1b-4063-a9c1-0527c0509cf5",
-   "dins_de": "pagina--gestio-economica--pressupost--pressupost",
-   "paraules": 696,
-   "pagines": 4,
+   "titol": "Execució pressupostària 2n trimestre",
+   "url": "https://seu-e.cat/documents/7738142/22217848/trimestral_2T_2026.pdf/778e38cc-176c-4635-813f-8c14eb581473",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/7738142/22217848/trimestral_2T_2026.pdf/778e38cc-176c-4635-813f-8c14eb581473",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 625,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "c1d534271cbc7fed468164274cfc4fd35edc10c900126076802c3057a4d66c47",
+   "sha256": "299918d77d47cc2c32e1dad840ef8c9d3e2bb0b0cdc97d94b77db0002f61c02d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--072604.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--553f42.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--0fb970",
@@ -22813,25 +22850,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7249a8.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d3a96d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "17083",
-   "titol": "Resolucions de l'alcaldia del mes de maig",
-   "url": "https://www.seu-e.cat/documents/7738142/18934133/DECRETS+MAIG.pdf/ababc6f8-1f10-4566-aa24-64e5ae692007",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/7738142/18934133/DECRETS+MAIG.pdf/ababc6f8-1f10-4566-aa24-64e5ae692007",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 8816,
-   "pagines": 34,
-   "extraccio": "mixt",
-   "sha256": "1d9652e6ea011fa1360f748e47b011bde0e34f8454a9b074a0031348295bded2",
-   "format": "pdf",
-   "avisos": "1 de 34 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d3a96d.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--49e56e",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -22848,6 +22866,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--49e56e.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aa20d5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17083",
+   "titol": "(descarregar pdf)",
+   "url": "https://seu-e.cat/documents/7738142/20754255/BOP.pdf/3c4dc3c8-a2ce-4af2-80e2-64656269ae9e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/7738142/20754255/BOP.pdf/3c4dc3c8-a2ce-4af2-80e2-64656269ae9e",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "paraules": 6278,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "a6f18f354c774261e940d59e9f28428161f37da3cf457ac884c9c8a274f13383",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aa20d5.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--58390e",
@@ -24996,22 +25032,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cc407c.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b63faa",
+   "id": "doc--gestio-economica--pressupost--pressupost--072604",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "17083",
-   "titol": "(descarregar pdf)",
-   "url": "https://www.seu-e.cat/documents/7738142/16749406/CERT+ADM+I+EXCL+PROV+ARQUITECTE.pdf/da748277-c7d8-4f34-9265-d83d6caca6b9",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/7738142/16749406/CERT+ADM+I+EXCL+PROV+ARQUITECTE.pdf/da748277-c7d8-4f34-9265-d83d6caca6b9",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 753,
-   "pagines": 3,
+   "titol": "Memòria de presidència",
+   "url": "https://www.seu-e.cat/documents/7738142/18518446/Mem%C3%B2ria+2025.pdf/f8971517-7f1b-4063-a9c1-0527c0509cf5",
+   "data": "2025",
+   "pdf": "https://www.seu-e.cat/documents/7738142/18518446/Mem%C3%B2ria+2025.pdf/f8971517-7f1b-4063-a9c1-0527c0509cf5",
+   "dins_de": "pagina--gestio-economica--pressupost--pressupost",
+   "paraules": 696,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "a7e96e1c5135e1ae5f13ee28126206e9c97136b93512c7accdd8d9dd0096d7a3",
+   "sha256": "c1d534271cbc7fed468164274cfc4fd35edc10c900126076802c3057a4d66c47",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b63faa.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--072604.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6fb478",
@@ -25104,22 +25140,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ffa044.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aa20d5",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b41e67",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "17083",
    "titol": "(descarregar pdf)",
-   "url": "https://seu-e.cat/documents/7738142/20754255/BOP.pdf/3c4dc3c8-a2ce-4af2-80e2-64656269ae9e",
+   "url": "https://www.seu-e.cat/documents/7738142/16749401/CERT+APROVACIO+BORSA.pdf/ae3a63d1-a10f-45cd-8478-58a6399ae643",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/7738142/20754255/BOP.pdf/3c4dc3c8-a2ce-4af2-80e2-64656269ae9e",
+   "pdf": "https://www.seu-e.cat/documents/7738142/16749401/CERT+APROVACIO+BORSA.pdf/ae3a63d1-a10f-45cd-8478-58a6399ae643",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 6278,
-   "pagines": 17,
+   "paraules": 556,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "a6f18f354c774261e940d59e9f28428161f37da3cf457ac884c9c8a274f13383",
+   "sha256": "4f62a38efed694c5d90ee155f1198a679acddd3f5f7de09dfa15e521425e8265",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aa20d5.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b41e67.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--34d6b6",
@@ -25627,24 +25663,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--29c150.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b41e67",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17083",
-   "titol": "(descarregar pdf)",
-   "url": "https://www.seu-e.cat/documents/7738142/16749401/CERT+APROVACIO+BORSA.pdf/ae3a63d1-a10f-45cd-8478-58a6399ae643",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/7738142/16749401/CERT+APROVACIO+BORSA.pdf/ae3a63d1-a10f-45cd-8478-58a6399ae643",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 556,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "4f62a38efed694c5d90ee155f1198a679acddd3f5f7de09dfa15e521425e8265",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b41e67.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--78ca81",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -25715,6 +25733,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d97547.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e47db9",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17083",
+   "titol": "(descarregar pdf)",
+   "url": "https://www.seu-e.cat/documents/7738142/16022371/CERT+ADM+I+EXCL+DEF+OAC/4539dfba-ba99-4652-88b3-cec6b7983884",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/7738142/16022371/CERT+ADM+I+EXCL+DEF+OAC/4539dfba-ba99-4652-88b3-cec6b7983884",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "paraules": 1234,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "a1bc7ffa4c4de82230a0fe33831e2e3ad29810c8cbdfa6bdaee21b9388cbe1df",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e47db9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8b4794",
@@ -26705,22 +26741,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bb6546.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e47db9",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d6130a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "17083",
    "titol": "(descarregar pdf)",
-   "url": "https://www.seu-e.cat/documents/7738142/16022371/CERT+ADM+I+EXCL+DEF+OAC/4539dfba-ba99-4652-88b3-cec6b7983884",
+   "url": "https://www.seu-e.cat/documents/7738142/15494070/ADM+I+EXC+PROVISIONAL/9c14cc5b-d27f-4aa6-a2ea-3a1a9aea5f1f",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/7738142/16022371/CERT+ADM+I+EXCL+DEF+OAC/4539dfba-ba99-4652-88b3-cec6b7983884",
+   "pdf": "https://www.seu-e.cat/documents/7738142/15494070/ADM+I+EXC+PROVISIONAL/9c14cc5b-d27f-4aa6-a2ea-3a1a9aea5f1f",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 1234,
-   "pagines": 4,
+   "paraules": 1367,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "a1bc7ffa4c4de82230a0fe33831e2e3ad29810c8cbdfa6bdaee21b9388cbe1df",
+   "sha256": "a51812e724109f56d73b24c3d5c8cfef931d2d0fd5a09f19a9d01d8a7d1af07d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e47db9.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d6130a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--42a61f",
@@ -26741,22 +26777,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--42a61f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d6130a",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--70b3a4",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "17083",
-   "titol": "(descarregar pdf)",
-   "url": "https://www.seu-e.cat/documents/7738142/15494070/ADM+I+EXC+PROVISIONAL/9c14cc5b-d27f-4aa6-a2ea-3a1a9aea5f1f",
+   "titol": "(descarregar excel)",
+   "url": "https://www.seu-e.cat/documents/7738142/15494070/Annex+4.+Relaci%C3%B3+de+m%C3%A8rits.xlsx/cf0c8042-af0a-4483-9caf-ef07025701a5",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/7738142/15494070/ADM+I+EXC+PROVISIONAL/9c14cc5b-d27f-4aa6-a2ea-3a1a9aea5f1f",
+   "pdf": "https://www.seu-e.cat/documents/7738142/15494070/Annex+4.+Relaci%C3%B3+de+m%C3%A8rits.xlsx/cf0c8042-af0a-4483-9caf-ef07025701a5",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 1367,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "a51812e724109f56d73b24c3d5c8cfef931d2d0fd5a09f19a9d01d8a7d1af07d",
-   "format": "pdf",
+   "paraules": 75,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "2e9ee1292dd710782ac9879b03962ff64f4a6db276687f1901dd1913f2a7b9d0",
+   "format": "xlsx",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d6130a.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--70b3a4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eff57c",
@@ -30222,11 +30258,15 @@
    "titol": "Oferta pública d'estabilització d'acord amb la llei 20/2021, de 28 de desembre, de mesures urgents per a la reducció de la temporalitat en l'ocupació pública (aprovada per la Junta de Govern Local, de data 23 de maig de 2022)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/104/202210404837.pdf",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/104/202210404837.pdf",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/104/202210404837.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/104/202210404837.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 373,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6fd1d6aa2d2d3036e8e3ebd71de2cdea15539843625c88f3269b4af52800871b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--21e996.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--ae0629",
@@ -30824,7 +30864,7 @@
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://ssl4.ddgi.cat/bopV1/pdf/2019/128/201912805173.pdf (http://ssl4.ddgi.cat/bopV1/pdf/2019/128/201912805173.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir http://ssl4.ddgi.cat/bopV1/pdf/2019/128/201912805173.pdf (http://ssl4.ddgi.cat/bopV1/pdf/2019/128/201912805173.pdf: HTTP Error 403: Forbidden)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--0e7460",
@@ -30931,22 +30971,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--a5e32b.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--cb6175",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b63faa",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "17083",
-   "titol": "la declaració d'Activitats dels càrrecs electes",
-   "url": "https://seu-e.cat/documents/7738142/7990179/Declaraci%C3%B3+d%27Activ_def.pdf/e7889332-6752-4611-a972-92a4b24997e8",
+   "titol": "(descarregar pdf)",
+   "url": "https://www.seu-e.cat/documents/7738142/16749406/CERT+ADM+I+EXCL+PROV+ARQUITECTE.pdf/da748277-c7d8-4f34-9265-d83d6caca6b9",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/7738142/7990179/Declaraci%C3%B3+d%27Activ_def.pdf/e7889332-6752-4611-a972-92a4b24997e8",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 189,
-   "pagines": 1,
+   "pdf": "https://www.seu-e.cat/documents/7738142/16749406/CERT+ADM+I+EXCL+PROV+ARQUITECTE.pdf/da748277-c7d8-4f34-9265-d83d6caca6b9",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "paraules": 753,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "587b43ab9e57694bcb5fa7a18978503394f43a8f82f8667eca32db3afe26247f",
+   "sha256": "a7e96e1c5135e1ae5f13ee28126206e9c97136b93512c7accdd8d9dd0096d7a3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--cb6175.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b63faa.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--1f0a71",
@@ -31659,11 +31699,15 @@
    "titol": "Junta de Govern Local va aprovar el dia 18 de desembre de 2023",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247010963.pdf",
    "data": "2023",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247010963.pdf",
    "dins_de": "pagina--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247010963.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247010963.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 154,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "aa3c8f378952688742f1b341b24b597c807c2210d32353e034ee48fd836af123",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--8da15b.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--3b0e93",
@@ -33132,23 +33176,23 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--b8d5a8.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--70b3a4",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--cb6175",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
    "ine": "17083",
-   "titol": "(descarregar excel)",
-   "url": "https://www.seu-e.cat/documents/7738142/15494070/Annex+4.+Relaci%C3%B3+de+m%C3%A8rits.xlsx/cf0c8042-af0a-4483-9caf-ef07025701a5",
+   "titol": "la declaració d'Activitats dels càrrecs electes",
+   "url": "https://seu-e.cat/documents/7738142/7990179/Declaraci%C3%B3+d%27Activ_def.pdf/e7889332-6752-4611-a972-92a4b24997e8",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/7738142/15494070/Annex+4.+Relaci%C3%B3+de+m%C3%A8rits.xlsx/cf0c8042-af0a-4483-9caf-ef07025701a5",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 75,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "2e9ee1292dd710782ac9879b03962ff64f4a6db276687f1901dd1913f2a7b9d0",
-   "format": "xlsx",
+   "pdf": "https://seu-e.cat/documents/7738142/7990179/Declaraci%C3%B3+d%27Activ_def.pdf/e7889332-6752-4611-a972-92a4b24997e8",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "paraules": 189,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "587b43ab9e57694bcb5fa7a18978503394f43a8f82f8667eca32db3afe26247f",
+   "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--70b3a4.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--cb6175.md"
   }
  ],
- "pendents": 31
+ "pendents": 20
 }

@@ -14,38 +14,39 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/vallbonadelesmonges/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 1,
-  "amb_text": 0,
-  "sense_document": 1,
+  "amb_text": 1,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 0,
+  "pagines": 2,
   "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
   {
-   "id": "CV-2022-244c03",
+   "id": "CV-2022-f446e8",
    "titol": "Ajuntament de Vallbona de les Monges, empleats públics",
    "data": "2022-05-06",
-   "url": "https://cido.diba.cat/convenis_collectius/13284851",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_87_3434",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_87_3434",
+   "fitxer": "documents/CV-2022-f446e8.md",
+   "pagines": 2,
+   "paraules": 873,
+   "sha256": "9fa1bb4a91ae7667",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/convenis_collectius/13284851",
+   "revisat_obsolet": null
   }
  ]
 }

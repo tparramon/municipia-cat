@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 152,
+  "pagines": 66,
   "publicacions": 16,
-  "publicacions_text": 12,
-  "amb_text": 12
+  "publicacions_text": 4,
+  "amb_text": 4
  },
  "exercicis": [
   2025,
@@ -44,33 +44,26 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 40 (BOPB 0)",
    "data": "2024-10-22",
    "url": "http://bop.diba.cat/anunci/3686390",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3686390",
-   "fitxer": "documents/OF-2024-b1cb44.md",
-   "pagines": 44,
-   "paraules": 2784,
-   "sha256": "b9146b6e1f04f38c",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (44 pàgines). S'ha transcrit el que fa referència a Olèrdola (pàg. 1, 6–8, 43–44); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1, 6–8, 43–44",
-   "pagines_text": 6,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18286006",
+   "fitxa": null,
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "OGGIR",
-     "TX-URBANISME"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "TX-URBANISME": [
-      "31"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "derogacio",
     "modificacio": true,
@@ -86,45 +79,26 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 40 (BOPB 0)",
    "data": "2024-12-23",
    "url": "http://bop.diba.cat/anunci/3710432",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3710432",
-   "fitxer": "documents/OF-2024-982a5f.md",
-   "pagines": 68,
-   "paraules": 6471,
-   "sha256": "ab1992b770bded64",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (68 pàgines). S'ha transcrit el que fa referència a Olèrdola (pàg. 1–4, 18–19, 37–39, 57–58); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–4, 18–19, 37–39, 57–58",
-   "pagines_text": 11,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18286006",
+   "fitxa": null,
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-URBANISME",
-     "TX-OVP-MATERIALS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "TX-RESIDUS": [
-      "26"
-     ],
-     "TX-URBANISME": [
-      "31"
-     ],
-     "TX-OVP-MATERIALS": [
-      "9"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "derogacio",
     "modificacio": true,
@@ -140,61 +114,26 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-10-21",
    "url": "http://bop.diba.cat/anunci/3835069",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3835069",
-   "fitxer": "documents/OF-2025-b4ce6f.md",
-   "pagines": 17,
-   "paraules": 8567,
-   "sha256": "2428ca21e1e5903a",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 17,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20466900",
+   "fitxa": null,
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-OVP-MATERIALS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "26"
-     ],
-     "TX-DOCUMENTS": [
-      "19"
-     ],
-     "TX-URBANISME": [
-      "31"
-     ],
-     "TX-OVP-MATERIALS": [
-      "9"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -210,60 +149,26 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-12-29",
    "url": "http://bop.diba.cat/anunci/3878715",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3878715",
-   "fitxer": "documents/OF-2025-f54256.md",
-   "pagines": 60,
-   "paraules": 4356,
-   "sha256": "1f91a03530277129",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (60 pàgines). S'ha transcrit el que fa referència a Olèrdola (pàg. 1–2, 26–27, 44–48); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–2, 26–27, 44–48",
-   "pagines_text": 9,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20466900",
+   "fitxa": null,
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-OVP-MATERIALS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "26"
-     ],
-     "TX-DOCUMENTS": [
-      "19"
-     ],
-     "TX-URBANISME": [
-      "31"
-     ],
-     "TX-OVP-MATERIALS": [
-      "9"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -279,61 +184,26 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-12-30",
    "url": "http://bop.diba.cat/anunci/3882170",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3882170",
-   "fitxer": "documents/OF-2025-97b0c3.md",
-   "pagines": 36,
-   "paraules": 3109,
-   "sha256": "83d1827df9d26ea6",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (36 pàgines). S'ha transcrit el que fa referència a Olèrdola (pàg. 1–4, 19–20); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–4, 19–20",
-   "pagines_text": 6,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20466900",
+   "fitxa": null,
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-OVP-MATERIALS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "26"
-     ],
-     "TX-DOCUMENTS": [
-      "19"
-     ],
-     "TX-URBANISME": [
-      "31"
-     ],
-     "TX-OVP-MATERIALS": [
-      "9"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -349,19 +219,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 30/12/2025 - OF núm. 3 (BOPB 0)",
    "data": "2026-06-12",
    "url": "http://bop.diba.cat/anunci/3955896",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3955896",
-   "fitxer": "documents/OF-2026-ed4bd6.md",
-   "pagines": 3,
-   "paraules": 853,
-   "sha256": "9f1c0de874834023",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 3,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20466900",
+   "fitxa": null,
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM"
@@ -389,60 +260,26 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2026-10-19",
    "url": "http://bop.diba.cat/anunci/4002324",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4002324",
-   "fitxer": "documents/OF-2026-1cc108.md",
-   "pagines": 17,
-   "paraules": 8114,
-   "sha256": "fccb54531e7cde78",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 17,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22345802",
+   "fitxa": null,
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IVTM",
-     "ICIO",
-     "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-OVP-MATERIALS",
-     "TX-ESCOLA-BRESSOL"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "26"
-     ],
-     "TX-DOCUMENTS": [
-      "19"
-     ],
-     "TX-URBANISME": [
-      "31"
-     ],
-     "TX-ACTIVITATS": [
-      "20"
-     ],
-     "TX-OVP-MATERIALS": [
-      "9"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "27"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -458,60 +295,26 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2026-12-23",
    "url": "http://bop.diba.cat/anunci/4030908",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4030908",
-   "fitxer": "documents/OF-2026-0de5c3.md",
-   "pagines": 45,
-   "paraules": 8780,
-   "sha256": "498b1ce7b45be792",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (45 pàgines). S'ha transcrit el que fa referència a Olèrdola (pàg. 1–2, 11–12, 19–20, 22–24, 36–37, 39–40, 42–45); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–2, 11–12, 19–20, 22–24, 36–37, 39–40, 42–45",
-   "pagines_text": 17,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22345802",
+   "fitxa": null,
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IVTM",
-     "ICIO",
-     "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-OVP-MATERIALS",
-     "TX-ESCOLA-BRESSOL"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "26"
-     ],
-     "TX-DOCUMENTS": [
-      "19"
-     ],
-     "TX-URBANISME": [
-      "31"
-     ],
-     "TX-ACTIVITATS": [
-      "20"
-     ],
-     "TX-OVP-MATERIALS": [
-      "9"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "27"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,

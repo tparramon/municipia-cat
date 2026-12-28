@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "43020"
 titol: "Anunci BOPT 10.7.2026 Adjudicació de les concessions d&#039;ús"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/6495122e-e8e0-4f72-8ba0-724ef6853c21"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqxmSyXXPQ2FcNlfR5CWxksrqoPSpvzGQzxGvOwDS0xVbQgoZcc8LV2KZuWlswCp42xBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg7vjXKREzms5d48R-qkM0H-vlzFHNTW5QSz2e4lksSocreAwD7J0f_6a3cpv9m4TWxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 634
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43137"
 titol: "ORDENANÇA REGULADORA 12 DE LA CONCESSIÓ DE PRESTACIONS ECONÒMIQUES DEL MUNICIPI DE SANT JAUME DELS DOMENYS (BASES GENERALS)"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/bdaca418-6c4b-4693-8ffe-418ce7f36982"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmlqCq49DgjaYwdxW4gLQAIDB4MP2RHDnu90uadGm_elPTY4Pqbp_V-GRYBdnyk9xmxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh3fy4G_zbaol8lgoXrl4XcxllT2qG7BuTGr19dujtwI3-3rsEAMXIkmDvlKKsGR92xBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 16
 paraules: 9270
 extraccio: "text-natiu"

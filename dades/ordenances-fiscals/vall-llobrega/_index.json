@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/vall-llobrega/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0,
+  "pagines": 37,
   "publicacions": 6,
-  "publicacions_text": 0,
-  "amb_text": 0
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
@@ -36,25 +36,45 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 1 sobre taxes (BOPG 203)",
    "data": "2024-10-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/203/202420309031.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/203/202420309031.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/203/202420309031.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/203/202420309031.pdf",
+   "fitxer": "documents/OF-2024-9dc7e8.md",
+   "pagines": 1,
+   "paraules": 334,
+   "sha256": "71dce34aae023f19",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18266586",
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -70,25 +90,45 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 1 sobre taxes (BOPG 239)",
    "data": "2024-12-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/239/2024239010771.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/239/2024239010771.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/239/2024239010771.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/239/2024239010771.pdf",
+   "fitxer": "documents/OF-2024-87dac4.md",
+   "pagines": 23,
+   "paraules": 13902,
+   "sha256": "6213e6804f95daeb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 23,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18266586",
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -104,19 +144,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 17, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals (BOPG 79)",
    "data": "2026-04-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/79/20267903190.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/79/20267903190.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/79/20267903190.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/79/20267903190.pdf",
+   "fitxer": "documents/OF-2026-68cb57.md",
+   "pagines": 1,
+   "paraules": 246,
+   "sha256": "c23babc74b564bad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/21480653",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-EQUIPAMENTS"
@@ -144,19 +185,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 17, taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals (BOPG 119)",
    "data": "2026-06-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/119/202611905401.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/119/202611905401.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/119/202611905401.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/119/202611905401.pdf",
+   "fitxer": "documents/OF-2026-998847.md",
+   "pagines": 4,
+   "paraules": 1473,
+   "sha256": "b4f3bed28b58606b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/21480653",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-EQUIPAMENTS"
@@ -164,7 +206,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-EQUIPAMENTS": [
       "17"
@@ -184,19 +226,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 18, taxa per l'aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general (BOPG 143)",
    "data": "2026-07-28",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/143/202614306489.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/143/202614306489.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/143/202614306489.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/143/202614306489.pdf",
+   "fitxer": "documents/OF-2026-358d54.md",
+   "pagines": 1,
+   "paraules": 241,
+   "sha256": "2cd72843bbf7bb04",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/21480653",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SUBMINISTRAMENTS"
@@ -224,19 +267,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 18, taxa per l'aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general (BOPG 174)",
    "data": "2026-09-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/174/202617407790.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/174/202617407790.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/174/202617407790.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/174/202617407790.pdf",
+   "fitxer": "documents/OF-2026-8f265d.md",
+   "pagines": 7,
+   "paraules": 3130,
+   "sha256": "cb1f264d55dfbae2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 7,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/21480653",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SUBMINISTRAMENTS"
@@ -244,7 +288,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-SUBMINISTRAMENTS": [
       "18"

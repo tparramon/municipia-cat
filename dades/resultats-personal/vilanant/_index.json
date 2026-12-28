@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/vilanant/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 6,
-  "amb_text": 3,
+  "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
-  "pagines": 5,
+  "errors": 0,
+  "pagines": 26,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,19 +33,20 @@
    "titol": "1 plaça d'Arquitecte",
    "data": "2024-09-10",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/175/202417507809.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/175/202417507809.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/175/202417507809.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/175/202417507809.pdf",
+   "fitxer": "documents/RP-2024-d0d33b.md",
+   "pagines": 1,
+   "paraules": 181,
+   "sha256": "ebeb4dad2749a2bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/17454674",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-4b400b",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17454674"
+   "fitxa": "https://cido.diba.cat/oposicions/17454674",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-409e4f",
@@ -83,45 +85,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17454674"
+   "fitxa": "https://cido.diba.cat/oposicions/17454674",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-7e3504",
    "titol": "1 plaça d'Arquitecte — Bases específiques. Convocatòria. Temari (BOPG 116)",
    "data": "2024-06-14",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/116/202411605085.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/116/202411605085.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/116/202411605085.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/116/202411605085.pdf",
+   "fitxer": "documents/RP-2024-7e3504.md",
+   "pagines": 19,
+   "paraules": 8486,
+   "sha256": "782654e210cd03c1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 19,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/17454674",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-888197",
    "titol": "1 plaça d'Arquitecte — Oferta pública (BOPG 99)",
    "data": "2024-05-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/99/20249904232.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/99/20249904232.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/99/20249904232.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/99/20249904232.pdf",
+   "fitxer": "documents/RP-2024-888197.md",
+   "pagines": 1,
+   "paraules": 310,
+   "sha256": "c75df85d3b163fbf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/17454674",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-fa9777",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17454674"
+   "fitxa": "https://cido.diba.cat/oposicions/17454674",
+   "revisat_obsolet": null
   }
  ]
 }

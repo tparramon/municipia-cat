@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI d&#039;encàrrec de gestió de l&#039;Ajuntament de Begur al CCBE per l&#039;execució de les obres per a l&#039;obertura de la franja perimetral de prevenció d&#039;incendis forestals (EXP. 352/2020)"
 url: "https://begur.eadministracio.cat/preview-document/33b2ce21-8125-4968-a08c-1f8bbb04b518"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh77OH0vaX24U4iyiuB0O6qufc87_gG2pVWctbO_RvctlqH9vqu3LkCsCqNVk7hdlGxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqCHpl1mmKlO-5lkXVXjmljYxuwLMy7LAaAqbLmY1aBJ8HClUNTUB4JDUAWyMoOKhGxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 9
 paraules: 2629
 extraccio: "text-natiu"

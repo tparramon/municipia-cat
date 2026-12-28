@@ -1,0 +1,112 @@
+{
+ "municipi": {
+  "ine": "08226",
+  "nom": "Sant Martí de Tous",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.tous.cat",
+  "slug_portal": "santmartidetous"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santmartidetous/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-28",
+ "resum": {
+  "total": 4,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 2,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2022-675b18",
+   "titol": "Ajuntament de Sant Martí de Tous, empleats públics",
+   "data": "2022-10-21",
+   "url": "http://bop.diba.cat/anunci/3321661",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2019-9bc981",
+   "titol": "Ajuntament de Sant Martí de Tous, empleats públics — Modificació — Jornada laboral i permisos retribuïts (DOGC 7846)",
+   "data": "2019-04-03",
+   "url": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=845907&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=845907&type=01&language=ca_ES",
+   "fitxer": "documents/CV-2019-9bc981.md",
+   "pagines": 2,
+   "paraules": 721,
+   "sha256": "2628adc244fd49e2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/14904",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2019-eb3fe8",
+   "titol": "Ajuntament de Sant Martí de Tous, empleats públics — Modificació — Jornada laboral i permisos retribuïts (BOPB 0)",
+   "data": "2019-04-01",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019005457.pdf&1",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019005457.pdf&1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019005457.pdf&1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2009-0466da",
+   "titol": "Ajuntament de Sant Martí de Tous, empleats públics — Acord o pacte — 30/11/2008 - 31/12/2011 (DOGC 5388)",
+   "data": "2009-05-27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090527/09111136.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090527/09111136.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090527/09111136.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  }
+ ]
+}

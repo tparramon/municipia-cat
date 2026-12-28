@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43137"
 titol: "08 ACTA SESSIÓ ORD COMISSIÓ AIGUA 31 MAIG 2022"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/a270921c-d465-45fc-9917-701212e62e60"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjJGBynfv3_l_CwdCFe2M8-rkZuzFo-ENG5vTyNgyTqAStDJ4L8lIVwAl24MGadwTmxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgb_QHWC3L3gCv9ixlqIJIZiJ_9iPL7ojI4j3dlMJ7jfBw_bO66gG06gRx1BToyXvGxBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1473
 extraccio: "text-natiu"

@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/llobera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -51,6 +51,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350761",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -87,6 +88,7 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350761",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -128,6 +130,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350761",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -169,6 +172,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350761",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -204,6 +208,7 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350761",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -245,6 +250,7 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350761",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -259,47 +265,6 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 93
-    }
-   }
-  },
-  {
-   "id": "OF-2025-ba2b21",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 8, taxa per la recollida d'escombraries (BOPL 205)",
-   "data": "2025-10-28",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/205/202520508729.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/205/202520508729.pdf",
-   "fitxer": "documents/OF-2025-ba2b21.md",
-   "pagines": 1,
-   "paraules": 279,
-   "sha256": "54d45dfba92afa3a",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20508073",
-   "classificacio": {
-    "codis": [
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-RESIDUS": [
-      "8"
-     ]
-    },
-    "exercici": 2026,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "OF núm. 8, taxa per la recollida d'escombraries",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 205
     }
    }
   },
@@ -321,6 +286,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20508073",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-EQUIPAMENTS"
@@ -339,23 +305,24 @@
    }
   },
   {
-   "id": "OF-2025-c9ee4a",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 8, taxa per la recollida d'escombraries (BOPL 242)",
-   "data": "2025-12-19",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/242/2025242010515.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/242/2025242010515.pdf",
-   "fitxer": "documents/OF-2025-c9ee4a.md",
-   "pagines": 9,
-   "paraules": 3161,
-   "sha256": "336331e05fd308c8",
+   "id": "OF-2025-ba2b21",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 8, taxa per la recollida d'escombraries (BOPL 205)",
+   "data": "2025-10-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/205/202520508729.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/205/202520508729.pdf",
+   "fitxer": "documents/OF-2025-ba2b21.md",
+   "pagines": 1,
+   "paraules": 279,
+   "sha256": "54d45dfba92afa3a",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 9,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20508073",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -363,19 +330,19 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "TX-RESIDUS": [
       "8"
      ]
     },
     "exercici": 2026,
-    "fase": "definitiva",
+    "fase": "inicial",
     "modificacio": true,
     "detall": "OF núm. 8, taxa per la recollida d'escombraries",
     "butlleti": {
      "nom": "BOPL",
-     "num": 242
+     "num": 205
     }
    }
   },
@@ -397,6 +364,7 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20508073",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-EQUIPAMENTS"
@@ -408,6 +376,48 @@
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preu públic per a la utilització del local social",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 242
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c9ee4a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 8, taxa per la recollida d'escombraries (BOPL 242)",
+   "data": "2025-12-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/242/2025242010515.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/242/2025242010515.pdf",
+   "fitxer": "documents/OF-2025-c9ee4a.md",
+   "pagines": 9,
+   "paraules": 3161,
+   "sha256": "336331e05fd308c8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20508073",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa per la recollida d'escombraries",
     "butlleti": {
      "nom": "BOPL",
      "num": 242
@@ -432,6 +442,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22462348",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-EQUIPAMENTS"
@@ -468,6 +479,7 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22462348",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-EQUIPAMENTS"

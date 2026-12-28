@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08226"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/santmartidetous/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 436
+paraules: 496
 extraccio: "html"
 motor: "6"
 ---
@@ -104,3 +104,9 @@ ORDENANÇA FISCAL NÚM. 23
 ORDENANÇA FISCAL NÚM. 24
 
 [ORDENANÇA FISCAL NÚM. 24 TAXA PER L’OCUPACIÓ DE TERRENYS D’ÚS PÚBLIC AMB TAULES I CADIRES AMB FINALITAT LUCRATIVA](https://www.seu-e.cat/documents/28197/18520617/ORDENAN%C3%87A+FISCAL+N%C3%9AM.+24+TAXA+PER+L%E2%80%99OCUPACI%C3%93+DE+TERRENYS+D%E2%80%99%C3%9AS+P%C3%9ABLIC+AMB+TAULES+I+CADIRES+AMB+FINALITAT+LUCRATIVA/96989cc6-4821-4fee-b95c-312835f3f044)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22297140) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-11-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20358835) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18224884) | True |

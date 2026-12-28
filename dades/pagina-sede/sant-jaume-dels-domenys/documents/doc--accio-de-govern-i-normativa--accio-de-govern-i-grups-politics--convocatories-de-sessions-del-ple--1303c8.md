@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43137"
 titol: "6. Ordenança reguladora de les bases per a la convocatòria de subvencions per a promoure la millora i l&#039;embelliment dels habitatges."
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/677f4e89-d489-4fbd-a501-ca2bbb9fdcd2"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtUA8Kd718RsBt5bJgmLxYpke6a02YuI28tVBH4xDm6a5jjk_U5KueqxZvZgFvD9g2xBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrjFBO2Xh1RxZ_s9ZMnEa7SiWOH4exwRGwrvKr63c7dZ_s5s8VRJmU4ZzRa1OycwZGxBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1215
 extraccio: "text-natiu"

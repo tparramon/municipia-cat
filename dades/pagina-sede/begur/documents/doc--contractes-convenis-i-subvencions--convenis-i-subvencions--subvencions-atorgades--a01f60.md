@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "JGL 25-02-2025 - Certificat d&#039;acord PUNT 13 - Concessió de subvenció directa a l&#039;Escola Olivar Vell d&#039;Esclanyà (Exp. 4064/2024)"
 url: "https://begur.eadministracio.cat/preview-document/ac10f5b8-5b4f-4865-b282-9e1e60efc479"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqcRtkrw6ZBQAocw91Sk5Y2KuwQx7-3HW110M9Bp-yty0GlCpTzCSBboXqCDs_CfPGxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm8usQL3EUCMHH0cDxt13FlgU5AGxcs1CgDPqHxZ77IxJrJueVTl9KSCQBcvli82ymxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 573
 extraccio: "text-natiu"

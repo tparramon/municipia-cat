@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/argelaguer/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 8,
-  "amb_text": 5,
+  "amb_text": 8,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
-  "pagines": 11,
+  "errors": 0,
+  "pagines": 40,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21463032"
+   "fitxa": "https://cido.diba.cat/oposicions/21463032",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-570638",
@@ -64,26 +65,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21463032"
+   "fitxa": "https://cido.diba.cat/oposicions/21463032",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-df72f6",
    "titol": "1 plaça de Tècnic auxiliar de la sala de lectura — Bases específiques. Convocatòria. Temari (BOPG 77)",
    "data": "2026-04-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/77/20267703228.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/77/20267703228.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/77/20267703228.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/77/20267703228.pdf",
+   "fitxer": "documents/CP-2026-df72f6.md",
+   "pagines": 20,
+   "paraules": 6922,
+   "sha256": "133bbeb47bb14772",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 20,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/21463032",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-830a6c",
@@ -102,26 +105,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13451673"
+   "fitxa": "https://cido.diba.cat/oposicions/13451673",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-938e11",
    "titol": "1 plaça d'Administratiu — Oferta pública (BOPG 105)",
    "data": "2022-06-01",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/105/202210505027.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/105/202210505027.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/105/202210505027.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/105/202210505027.pdf",
+   "fitxer": "documents/CP-2022-938e11.md",
+   "pagines": 1,
+   "paraules": 348,
+   "sha256": "26356031969a422c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13451673",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2019-aba9ff",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9260193"
+   "fitxa": "https://cido.diba.cat/oposicions/9260193",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2019-71a794",
@@ -159,26 +165,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9260193"
+   "fitxa": "https://cido.diba.cat/oposicions/9260193",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2019-4acd87",
    "titol": "1 plaça de Tècnic auxiliar de la sala de lectura compartint feines d'auxiliar administratiu — Bases específiques. Convocatòria (BOPG 189)",
    "data": "2019-10-02",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/189/201918907630.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/189/201918907630.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/189/201918907630.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/189/201918907630.pdf",
+   "fitxer": "documents/CP-2019-4acd87.md",
+   "pagines": 8,
+   "paraules": 4837,
+   "sha256": "82017b266efdf77b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/9260193",
+   "revisat_obsolet": null
   }
  ]
 }

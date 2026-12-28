@@ -1,0 +1,112 @@
+{
+ "municipi": {
+  "ine": "08108",
+  "nom": "Lliçà de Vall",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.llissadevall.cat",
+  "slug_portal": "llicadevall"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/llicadevall/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-28",
+ "resum": {
+  "total": 4,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 65,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2022-db7d58",
+   "titol": "Ajuntament de Lliçà de Vall, empleats públics",
+   "data": "2022-07-08",
+   "url": "http://bop.diba.cat/anunci/3269846",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3269846",
+   "fitxer": "documents/CV-2022-db7d58.md",
+   "pagines": 19,
+   "paraules": 7436,
+   "sha256": "a290cc4c8120dcfe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/11758248",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2021-d02908",
+   "titol": "Ajuntament de Lliçà de Vall, empleats públics — Acord o pacte — 21/05/2025 (BOPB 0)",
+   "data": "2021-05-21",
+   "url": "http://bop.diba.cat/anunci/3067362",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3067362",
+   "fitxer": "documents/CV-2021-d02908.md",
+   "pagines": 74,
+   "paraules": 19239,
+   "sha256": "efd25be82d9e1265",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (74 pàgines). S'ha transcrit el que fa referència a Lliçà de Vall (pàg. 1–7, 19–21, 28–29, 34–48, 54–56, 58–63, 65–74); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–7, 19–21, 28–29, 34–48, 54–56, 58–63, 65–74",
+   "pagines_text": 46,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/11758248",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2006-dd1d29",
+   "titol": "Ajuntament de Lliçà de Vall, personal funcionari",
+   "data": "2006-03-03",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/03/20060303/DOGC_20060303_083_095.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/03/20060303/DOGC_20060303_083_095.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/03/20060303/DOGC_20060303_083_095.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2006-b43e4d",
+   "titol": "Ajuntament de Lliçà de Vall, personal laboral",
+   "data": "2006-03-02",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/03/20060302/DOGC_20060302_054_065.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/03/20060302/DOGC_20060302_054_065.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/03/20060302/DOGC_20060302_054_065.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  }
+ ]
+}

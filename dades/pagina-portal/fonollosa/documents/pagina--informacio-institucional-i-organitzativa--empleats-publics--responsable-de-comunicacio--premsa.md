@@ -21,6 +21,6 @@ Anna Comellas i Ramírez.
 
 Junts per Canet, Fals, Camps i Fonollosa - ERC​
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2f4c40424a43434e5c5d4e6f494041404343405c4e014c4e5b)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#61020e0c040d0d0012130021070e0f0e0d0d0e12004f020015)
 
 Telèfon: 93.836.60.05

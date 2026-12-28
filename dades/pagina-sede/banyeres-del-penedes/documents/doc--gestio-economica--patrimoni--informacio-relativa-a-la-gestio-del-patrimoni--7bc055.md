@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "43020"
 titol: "Anunci BOPT 13.1.2026 Informació Pública concessió administrativa Poet"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/8c07afb0-6016-4893-9306-3b3db921dedd"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvcydgXoLQ4yjad1wP5SBdbb_gXZZ-AOTfxeNrtoEmUU0aaWIVtadCaunOnvqRo1vmxBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtuecVhFbQHk04z6m5-Id4Rxj2SEUivd3LNyxKKVp9hOYb9j4HOyrI_W0xHQz1bSnmxBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 324
 extraccio: "ocr"

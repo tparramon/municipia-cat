@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "43020"
 titol: "DECRET 2024-0322 [Decret d&#039;aprovació del calendari fiscal 2025]"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/bd454d78-45c8-4fb7-9bae-6756ca0c9240"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmp2RryUR0q7CUSiw5m5aQLzhsNmrmMKVQ4JQgvlQOHtVBPCcoZ19ya7yChnR6zbnGxBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhuF4wlrUij_A9-D50qHe9NWQQ6_VdmTa90HDCS_p1E9NNi6Lb--U2rdQKUbQnr6SWxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 364
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "Certificat d&#039;acord Pla econòmic financer 2025-2026"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/35a8c463-a829-4bbc-94aa-43b42ffdaaee"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpLrNXFA5pQzAWII10mfjGpzaaXOrlwWA4Dy7gp2zKQaZ6XwQYQahmSiDmVsv5C_hWxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrKqMijjdJ4SM9QJh_uJVHXxDNGGVTk9yij_JdaS-K5t0kfE3RdFmjWRzKgq7iHQ4WxBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 17
 paraules: 7858
 extraccio: "mixt"

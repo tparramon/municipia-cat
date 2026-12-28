@@ -1,0 +1,45 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f79af0"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "25234"
+titol: "20 gener"
+url: "https://seu-e.cat/documents/29317/11268787/Ordredeldia+20210120+%2801%29.pdf/84fe2565-8a98-498e-9bb2-03f4061dd420"
+pdf: "https://seu-e.cat/documents/29317/11268787/Ordredeldia+20210120+%2801%29.pdf/84fe2565-8a98-498e-9bb2-03f4061dd420"
+pagines: 1
+paraules: 300
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÒRGAN 
+
+REFERÈNCIA 1032-000001-2021 
+
+DOCUMENT DEC 
+
+Codi Segur de Verificació: 9295e33f-784f-4e18-a2ef-06deca7827a3 Origen: Administració Identificador document original: ES_L01010014_2021_8151549 Data d'impressió: 25/01/2021 08:56:47 Pàgina 1 de 1 
+
+SERVEIS DE SUPORT A SECRETARIA 1032-000001-2021 SIGNATURES 1.- Maria Pilar Cases Lopetegui - DNI 40895782B (AUT) (Alcaldessa), 15/01/2021 08:37 2.- Ajuntament de Tremp. 2021DECR000017 15/01/2021 
+
+
+**Núm. de Decret i Data: 2021DECR000017 15/01/2021** 
+
+# **DECRET D’ALCALDIA SRA. CASES I LOPETEGUI** 
+
+De conformitat amb les atribucions que confereixen l’article 21 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, l’article 53 del decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, l’article 41 del reglament d’organització, funcionament i règim jurídic de les entitats locals aprovat pel reial decret 2568/86, de 28 de novembre, i per tal de donar compliment a les previsions de l’article 26 de la Llei orgànica 5/1985, de 19 de juny, del règim electoral general (LOREG) amb motiu de la convocatòria d’eleccions al Parlament de Catalunya 2021. 
+
+# **RESOLC:** 
+
+**PRIMER:** Convocar sessió extraordinària de Ple de l’Ajuntament pel 20 de gener de 2021 a les 13:15 hores a la Sala de Plens per tractar els assumptes que s'indiquen a continuació. Si per causa justificada us fos impossible d'assistir, comuniqueu-ho a aquesta Alcaldia amb l'antelació necessària. 
+
+**ORDRE DEL DIA:** 
+
+1.- EXP. X2020002066. ELECCIONS  AL PARLAMENT DE CATALUNYA 2021. SORTEIG MEMBRES MESES ELECTORALS 
+
+**SEGON:** Notificar aquesta resolució als membres regidors del Ple de la corporació i publicar aquesta resolució en el tauler d’edictes de l'Ajuntament. 
+
+_Signat electrònicament._
+

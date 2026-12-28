@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "43020"
 titol: "DECRET 2021-0137 [Decret d&#039;alcaldia adhesió manifest]"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/58ad6202-cae8-4396-9abb-423889228ba5"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt9CcpkLjucZCqvQt1s0M5cZYZP7UuvQRUs75_cptQYH031Mb5TWkVq4sZKBELZpbWxBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJirETjgSf75huCj80_5ruESN3SOHAcpzQqDC3UKmKQaAElgftUuVCu5Exxh9OhlrLWxBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 794
 extraccio: "text-natiu"

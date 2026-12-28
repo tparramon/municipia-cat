@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08031"
 titol: "AVANÇ DE POUM AvCALAF_DIE_s-D"
 url: "https://calaf.eadministracio.cat/preview-document/33f5fbc6-dd43-4e97-ba95-7c52bb20855a"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJktDbbK02yLDriMeRWcczBR-uUqIEaVZKxLvgKUxugErd8D3Ezu-WThGuuXUWW18-2xBcahb6P1Bdm4H3A-xDMy3Zi-WxlxK0awWlA2uFwGwH0PxU3Y2oTNAxyXGysshGC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvvQ6LEwhq2Y9MHaazR9kKwyPlq16kt1mXKZopzw-D0EVfGcVOF4_ityzexjqH9Z3WxBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 125
 paraules: 40272
 extraccio: "text-natiu"

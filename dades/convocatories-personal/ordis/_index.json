@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/ordis/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 11,
-  "amb_text": 7,
+  "amb_text": 11,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 4,
-  "pagines": 16,
+  "errors": 0,
+  "pagines": 45,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15063012"
+   "fitxa": "https://cido.diba.cat/oposicions/15063012",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-42f5ed",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15063012"
+   "fitxa": "https://cido.diba.cat/oposicions/15063012",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-29f4e4",
@@ -83,26 +85,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15063012"
+   "fitxa": "https://cido.diba.cat/oposicions/15063012",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-3848f2",
    "titol": "1 plaça de Personal de neteja — Bases específiques. Convocatòria. Temari (BOPG 138)",
    "data": "2023-07-17",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805915.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805915.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805915.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/138/202313805915.pdf",
+   "fitxer": "documents/CP-2023-3848f2.md",
+   "pagines": 12,
+   "paraules": 5574,
+   "sha256": "9ef0a2e41ad25fb4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/15063012",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-f71c76",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14929882"
+   "fitxa": "https://cido.diba.cat/oposicions/14929882",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-a8376f",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14929882"
+   "fitxa": "https://cido.diba.cat/oposicions/14929882",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-dd9431",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14929882"
+   "fitxa": "https://cido.diba.cat/oposicions/14929882",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-744d3f",
@@ -178,64 +185,68 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14929882"
+   "fitxa": "https://cido.diba.cat/oposicions/14929882",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-7311c5",
    "titol": "1 plaça de Peó per a la brigada municipal — Bases específiques. Convocatòria (BOPG 49)",
    "data": "2023-03-10",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/49/20234901745.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/49/20234901745.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/49/20234901745.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/49/20234901745.pdf",
+   "fitxer": "documents/CP-2023-7311c5.md",
+   "pagines": 11,
+   "paraules": 3562,
+   "sha256": "c5cb249fe8f80906",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/14929882",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2023-b3e960",
    "titol": "1 plaça de Personal de neteja — Oferta pública (BOPG 34)",
    "data": "2023-02-17",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/34/20233401162.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/34/20233401162.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/34/20233401162.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/34/20233401162.pdf",
+   "fitxer": "documents/CP-2023-b3e960.md",
+   "pagines": 1,
+   "paraules": 373,
+   "sha256": "afca502d2e698e12",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/15063012",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2018-90586c",
    "titol": "1 plaça de Peó de neteja",
    "data": "2018-01-12",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/9/20189096.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/9/20189096.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/9/20189096.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/9/20189096.pdf",
+   "fitxer": "documents/CP-2018-90586c.md",
+   "pagines": 5,
+   "paraules": 3076,
+   "sha256": "afdbba900c96da2c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/7497516",
+   "revisat_obsolet": null
   }
  ]
 }

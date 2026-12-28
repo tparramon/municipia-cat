@@ -14,38 +14,39 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/santafedelpenedes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 1,
-  "amb_text": 1,
+  "amb_text": 0,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 9,
-  "ocr": 1,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
   {
-   "id": "CV-2009-a2ae39",
+   "id": "CV-2009-86bec6",
    "titol": "Ajuntament de Santa Fe del Penedès, personal laboral",
    "data": "2009-12-17",
-   "url": "https://cido.diba.cat/convenis_collectius/15254",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_12_20091217_BOPB_20091217_020_028.pdf",
-   "fitxer": "documents/CV-2009-a2ae39.md",
-   "pagines": 9,
-   "paraules": 12129,
-   "sha256": "ad5f0a0b6f478faf",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091217/BOPB_20091217_020_028.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091217/BOPB_20091217_020_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091217/BOPB_20091217_020_028.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 9,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

@@ -1,0 +1,73 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ebb10f"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08192"
+titol: "CONVOCATÒRIA PLE ORDINARI 12.05.2026"
+url: "https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+12.05.2026.pdf/2d2f17e8-24e9-46b3-a06b-f8c96a63031c"
+data: "2026"
+pdf: "https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+12.05.2026.pdf/2d2f17e8-24e9-46b3-a06b-f8c96a63031c"
+pagines: 2
+paraules: 534
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Núm. de Decret i Data: 2026DECR000184 07/05/2026** 
+
+# **Expedient núm.: X2026001967** 
+
+**Assumpte:** Ordre del dia Ple Ordinari maig de 2026 
+
+# **DECRET D’ALCALDIA** 
+
+De conformitat amb les atribucions que confereixen l’article 21 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, l’article 53 del decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, l’article 41 del reglament d’organització, funcionament i règim jurídic de les entitats locals aprovat pel reial decret 2568/86, de 28 de novembre, RESOLC: 
+
+Primer.- CONVOCAR sessió Ordinària de Ple de l’Ajuntament, el 12 de maig de 2026 a les 19:00 hores a la Capella Sant Andreu per tractar els assumptes que s'indiquen a continuació, i si per causa justificada us fos impossible d'assistir, comuniqueu-ho a aquesta alcaldia amb l'antelació necessària. 
+
+# **ORDRE DEL DIA:** 
+
+1.- APROVACIÓ ACTA ANTERIOR 
+
+- 2.- DICTÀMENS: 
+
+2.1.- DICTAMEN DESESTIMAR SOL.LICITUD CONCESSIONÀRIA RESIDÈNCIA I CENTRE DE DIA PER A LA GENT GRAN CAN JORBA, PEL PAGAMENT D’ENDARRERIMENTS DELS USUARIS DE PLACES PÚBLIQUES (X2026001938) 
+
+2.2.- DICTAMEN APROVACIÓ ADDENDA DE PRÒRROGA DEL CONVENI DE COL·LABORACIÓ ENTRE L’AJUNTAMENT DE SANTPEDOR I LA DIPUTACIÓ DE BARCELONA PER A LA GESTIÓ INTEGRADA A LA XARXA DE BIBLIOTEQUES MUNICIPALS (XBM) DE LA BIBLIOTECA “PARE IGNASI CASANOVAS” (X2022001765) 
+
+2.3.- DICTAMEN DECLARAR LA IMPOSSIBILITAT MATERIAL D’ELABORAR I APROVAR EL PADRÓ DE LA PART VARIABLE DE LA TAXA PER LA PRESTACIÓ DEL SERVEI DE GESTIÓ DE RESIDUS CORRESPONENT A L’EXERCICI 2026 (X2025003935) 
+
+2.4.- DICTAMEN APROVACIÓ LICITACIÓ CONTRACTE DEL SERVEI DE RECOLLIDA PORTA A PORTA I TRANSPORT DE RESIDUS MUNICIPALS I EL BUIDAT DE PAPERERES DEL MUNICIPI DE SANTPEDOR (X2026000547) 
+
+2.5.- DICTAMEN APROVACIÓ EXPEDIENT MODIFICACIÓ DE CRÈDITS 12/2026 DE SUPLEMENT DE CRÈDIT FINANÇAT AMB CÀRREC AL ROMANENT DE TRESORERIA PER A DESPESES GENERALS (X2026002027) 
+
+2.6.- DICTAMEN APROVACIÓ RECONEIXEMENTS EXTRAJUDICIALS DE CRÈDIT (X2026001497) 
+
+2.7.- DICTAMEN APROVACIÓ EXPEDIENT MODIFICACIÓ DE CRÈDITS 11/2026
+
+<!-- pàgina 2 -->
+
+DE CRÈDIT EXTRAORDINARI FINANÇAT AMB CÀRREC A NOUS O MAJORS INGRESSOS I AL ROMANENT DE TRESORERIA PER A DESPESES GENERALS (X2026001247) 
+
+- 3.- MOCIÓ: 
+
+3.1.- MOCIÓ A INSTÀNCIA DE LA PLATAFORMA SANTPEDOR ANTIFEIXISTA A FAVOR DE LA LEGITIMITAT DEMOCRÀTICA I DE REBUIG AL TRANSFUGUISME POLÍTIC I A LA PRESÈNCIA DE L'EXTREMA DRETA A LES INSTITUCIONS PRESENTADA PELS GRUPS MUNICIPALS D'ERC I CUPAMUNT (X2026002036) 
+
+4.- DONACIÓ A COMPTE: 
+
+4.1.- DONAR COMPTE AL PLE DE L’INFORME RESUM ANUAL DEL CONTROL INTERN 2025 (X2026001367) 
+
+4.2.- DONAR COMPTE AL PLE DE L’INFORME D’INTERVENCIO DELS ACORDS ADOPTATS CONTRARIS A LES OBJECCIONS FORMULADES DURANT L’ANY 2025 (X2026001543) 
+
+4.3.DONAR COMPTE AL PLE DE L’INFORME D’AVALUACIÓ DEL COMPLIMENT DELS OBJECTIUS DE LA LLEI ORGÀNICA 2/2012 EN EL 1ER TRIMESTRE DE 2026 (X2026001862) 
+
+5.- CONTROL I FISCALITZACIÓ DELS ACORDS ADOPTATS PER LA JUNTA DE GOVERN LOCAL I RESOLUCIONS D'ALCALDIA 
+
+6.- PRECS I PREGUNTES 
+
+Segon.- NOTIFICAR la present resolució als membres regidors del Ple de la corporació i publicar aquesta resolució en el tauler d’edictes de l'Ajuntament. 
+
+Signat electrònicament.
+

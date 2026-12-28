@@ -1,0 +1,72 @@
+{
+ "municipi": {
+  "ine": "08206",
+  "nom": "Sant Cugat Sesgarrigues",
+  "comarca": "Alt Penedès",
+  "provincia": "Barcelona",
+  "web": "https://www.santcugatsesgarrigues.cat",
+  "slug_portal": "santcugatsesgarrigues"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santcugatsesgarrigues/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-28",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2020-e30b05",
+   "titol": "Ajuntament de Sant Cugat Sesgarrigues, empleats públics",
+   "data": "2020-02-20",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&02/062020000037.pdf&1",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&02/062020000037.pdf&1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&02/062020000037.pdf&1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2005-30c277",
+   "titol": "Ajuntament de Sant Cugat Sesgarrigues, personal laboral",
+   "data": "2005-08-03",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/08/20050803/DOGC_20050803_009_014.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/08/20050803/DOGC_20050803_009_014.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/08/20050803/DOGC_20050803_009_014.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  }
+ ]
+}

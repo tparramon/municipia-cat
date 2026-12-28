@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "DECRET 2023-0743 [Decret nomenament tinents d&#039;alcalde]"
 url: "https://calaf.eadministracio.cat/preview-document/cc401103-d81a-4275-9148-214f3fd4ed90"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn_pX2YgryQYDE_a0YSEZTpFUlai6XqtWj1Uod5i0G3YSfda3rbH43-nPlzKuOLL2WxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsAFNb7aIvgxEt8E9q8_aJB2K0q2DmUrTyGhiJN4ya05DfiSaB3LDmRwXA0gwLJ1VGxBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 472
 extraccio: "text-natiu"

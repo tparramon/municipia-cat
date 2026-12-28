@@ -14,16 +14,16 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/siurana/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 4,
-  "amb_text": 2,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 2,
-  "pagines": 2,
-  "ocr": 0,
+  "errors": 0,
+  "pagines": 28,
+  "ocr": 1,
   "pendents": 0
  },
  "pendents": 0,
@@ -45,26 +45,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13435598"
+   "fitxa": "https://cido.diba.cat/oposicions/13435598",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-204b0e",
    "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria (BOPG 245)",
    "data": "2022-12-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/245/2022245011537.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/245/2022245011537.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/245/2022245011537.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/245/2022245011537.pdf",
+   "fitxer": "documents/CP-2022-204b0e.md",
+   "pagines": 24,
+   "paraules": 9646,
+   "sha256": "7e31c565917d0522",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 24 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 24,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13435598",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-33319a",
@@ -83,26 +85,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13435598"
+   "fitxa": "https://cido.diba.cat/oposicions/13435598",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-3efcf2",
    "titol": "1 plaça d'Administratiu — Oferta pública (BOPG 99)",
    "data": "2022-05-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904474.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904474.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904474.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/99/20229904474.pdf",
+   "fitxer": "documents/CP-2022-3efcf2.md",
+   "pagines": 2,
+   "paraules": 466,
+   "sha256": "46b9519587815035",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13435598",
+   "revisat_obsolet": null
   }
  ]
 }

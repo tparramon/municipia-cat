@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43020"
 titol: "Certificat acord JGL ajut urgència social ETN 2a petició"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/0f96dfb2-3ed9-47be-9fd6-04fe31d6edd8"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJox1dzfBZtxd0Kbb2xNLhbp2F6fgQJvGJkunb7_IIPwjjzkaQ9TaOJxt-vR5nj5igGxBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhP1JdeSLGPxxA9jHb7RC-R39shilWGd4S6GKnTDXaG-8k0FxcltA-ONkLlDshCxxWxBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 4
 paraules: 1881
 extraccio: "text-natiu"

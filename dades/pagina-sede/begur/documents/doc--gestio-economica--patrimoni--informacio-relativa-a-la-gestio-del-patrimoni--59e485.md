@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "17013"
 titol: "RELACIÓ BÉNS IMMOBLES -ús públic- ús públic camins municipals- servei públic- patrimonials- drets reals- personals"
 url: "https://begur.eadministracio.cat/preview-document/20a72cd5-8d1a-4690-84f6-142e688a2aeb"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgdPifRL5HKyCiJFJ5ydgAIy2i9UUuETJBwCaIaEdb5t1jEybUDC4qDbT4yb_1kTcGxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr7Ba-EagXvXhDhvuSz01Qcs4kfK3cjxjlCRyE9h3pQxg9bJYJ3xeQf7kwPIvD9lVmxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 19
 paraules: 8394
 extraccio: "text-natiu"

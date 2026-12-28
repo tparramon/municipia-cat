@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43020"
 titol: "CONVENIS 2020-0005 [conveni reciclatge calçat i roba Fundació Humana]"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/6e25add4-49eb-400f-af23-5c4d909f85b6"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsAXuCVky_IVpH0LBLJv7XvbOYHX71qmGmnF54NDldW1mwT0cvbaKYhaCKlFzUVN52xBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvjsvVMQAoSheWjBSSR8M9rFRAym07KEG7gjF_EjJx4oukLImYu7YLNKYko0Vczr6WxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 10
 paraules: 3900
 extraccio: "ocr"

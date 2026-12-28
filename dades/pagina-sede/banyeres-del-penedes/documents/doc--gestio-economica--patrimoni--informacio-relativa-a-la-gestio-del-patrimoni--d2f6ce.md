@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "43020"
 titol: "07. Certificat acord JGL-271125 Inici procediment concessió"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/b6dcbcc8-7292-4c0a-9b4d-8939a80f8a33"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnDoFqj_CVfTPm2XPY-YrTzOIYBAALTSt_L6TiFdeUmgdJrY1UclQIA0o8q0uLf5SGxBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr1CTzjSELvZywe2QUoFT8FTKxLfE7EJQsu6x4btr7DGOSkuF6QLhDidTGn0bl0ac2xBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 4
 paraules: 1784
 extraccio: "text-natiu"

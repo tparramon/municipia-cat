@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI de Col•laboració entre el Consell Comarcal del Baix Empordà i l’Ajuntament de Begur per a la gestió i manteniment del Centre Ocupacional i Especial de Treball Tramuntana (EXP. 3001/2019)"
 url: "https://begur.eadministracio.cat/preview-document/4441dffe-5fa5-436e-ba44-501505bac91f"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr6LEfQDSFgCNUYgV8uO4tmTAWSEQzXIvw1G5j21M_tlPEsAR0yVHfkA5n5kMXei0WxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjvwVaU6OOF1b0ToTjS2oMR_WEUQCOiLnC8B2weCqpe7YYZt0mw1PFgqnKQ-zYpi52xBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 2047
 extraccio: "text-natiu"

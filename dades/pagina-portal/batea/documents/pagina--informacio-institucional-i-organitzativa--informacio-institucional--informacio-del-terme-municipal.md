@@ -1,0 +1,18 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+municipi: "43022"
+titol: "Informació del terme municipal"
+url: "https://seu-e.cat/ca/web/batea/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+data: "2026-12-23"
+font_ens: "https://municat.gencat.cat"
+pagines: 1
+paraules: 274
+extraccio: "html"
+motor: "6"
+---
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pl. Catalunya, 1 | Batea | 977430003 | 977430350 | P4302200C | Terra Alta | 8103790004 | Tarragona | 8004330008 | N | 2025 | 1875 | 2 | 12.762 |  | Municipis | 43786 | De dilluns a divendres de 8.00 a 15.00 hores- dilluns i dimecres de 17.00 a 19.00 hores | N | TT | 376 | H | Batea | aj.batea@altanet.org | aj.batea@altanet.org | [enllaç](http://www.batea.altanet.org) | Gandesa | Tortosa | bateans | Batea | Terres de l'Ebre | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=4302280001) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=274144.422&lat=4552777.7931) | [enllaç](https://goo.gl/maps/AAwaXQa7X89NT3Sj6) |  | Benvolgut Alcalde President | 2018-01-24 | Ajuntament de Batea | Ajuntament de Batea | L01430228 |

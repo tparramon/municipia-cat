@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43020"
 titol: "PLA MUNICIPAL DE GESTIO ETICA I CONTROL DE COLONIES FELINES"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/52e31871-ee20-4048-b90f-cba9ef8bd346"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpio-vVJXh2Oa8rnbcZJwqChVzvhf_KVyNPN2v7s0gZM36KA1blgCizvczPe9vcBXGxBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrnPqgIQXIL2fAVsqiSZZEnPMe7FZg-1q3lM_r4wysgECNdroEVAYNcXUIhk-NEjGGxBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 6
 paraules: 2904
 extraccio: "mixt"

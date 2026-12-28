@@ -1,0 +1,52 @@
+{
+ "municipi": {
+  "ine": "08084",
+  "nom": "Fonollosa",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "https://www.fonollosa.cat",
+  "slug_portal": "fonollosa"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/fonollosa/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-28",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 22,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2011-269bdf",
+   "titol": "Ajuntament de Fonollosa, personal laboral",
+   "data": "2011-09-16",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/062011002783.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&09/062011002783.pdf",
+   "fitxer": "documents/CV-2011-269bdf.md",
+   "pagines": 22,
+   "paraules": 12139,
+   "sha256": "4ab6aad358921fe5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/16918",
+   "revisat_obsolet": null
+  }
+ ]
+}

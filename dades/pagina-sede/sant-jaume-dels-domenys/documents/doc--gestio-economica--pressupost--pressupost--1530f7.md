@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "Certificat acord Ple 18/03/2021 PMP 4t 2020"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/67ce1b30-c29a-41ae-8a39-03c3a59626cd"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl0sH2uyaLzFYZmm12myJBbhaWw6HVK_XC6kmWM0N5kF4cfDi9i3yhA77HaHmhB8xmxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtTCw4vSRYOQsCBQokEefsYPglGrKwiA2W-6sQqlrH00N_7wIs7zKGRvvhEwfz_TeWxBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1837
 extraccio: "text-natiu"

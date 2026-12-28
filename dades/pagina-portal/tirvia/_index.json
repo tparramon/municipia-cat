@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 147,
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8ea413",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "25221",
+   "titol": "Convocatòria Ple 29 de juliol",
+   "url": "https://seu-e.cat/documents/2032792/0/Convocat%C3%B2ria+Ple+29+de+juliol/c9a80a62-0e2d-4104-be14-b7bff6b5f13c",
+   "data": "2026-07-29",
+   "pdf": "https://seu-e.cat/documents/2032792/0/Convocat%C3%B2ria+Ple+29+de+juliol/c9a80a62-0e2d-4104-be14-b7bff6b5f13c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "paraules": 128,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "15f9ec0aff3482e596a65271ffe9e822e3a9986b1c58cd43fd27a9c0ddef867a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8ea413.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c3ac0c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -2245,25 +2263,6 @@
    "avisos": "1 de 84 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c7eb77.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c97001",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "25221",
-   "titol": "Doc II_DOCUMENT NORMATIVA web",
-   "url": "https://seu-e.cat/documents/2032792/21489413/Doc+II_DOCUMENT+NORMATIVA+web/4d486894-b87b-44c4-b9c4-2967aae99950",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2032792/21489413/Doc+II_DOCUMENT+NORMATIVA+web/4d486894-b87b-44c4-b9c4-2967aae99950",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 7585,
-   "pagines": 30,
-   "extraccio": "mixt",
-   "sha256": "406104e953de7f8439bcfc70b6a37eaa140b1004886b61e754a59f28925d9d93",
-   "format": "pdf",
-   "avisos": "1 de 30 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c97001.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--aa303b",
@@ -2397,22 +2396,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--e5ef47.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8ea413",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c97001",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
    "ine": "25221",
-   "titol": "Convocatòria Ple 29 de juliol",
-   "url": "https://seu-e.cat/documents/2032792/0/Convocat%C3%B2ria+Ple+29+de+juliol/c9a80a62-0e2d-4104-be14-b7bff6b5f13c",
-   "data": "2026-07-29",
-   "pdf": "https://seu-e.cat/documents/2032792/0/Convocat%C3%B2ria+Ple+29+de+juliol/c9a80a62-0e2d-4104-be14-b7bff6b5f13c",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "paraules": 128,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "15f9ec0aff3482e596a65271ffe9e822e3a9986b1c58cd43fd27a9c0ddef867a",
+   "titol": "Doc II_DOCUMENT NORMATIVA web",
+   "url": "https://seu-e.cat/documents/2032792/21489413/Doc+II_DOCUMENT+NORMATIVA+web/4d486894-b87b-44c4-b9c4-2967aae99950",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2032792/21489413/Doc+II_DOCUMENT+NORMATIVA+web/4d486894-b87b-44c4-b9c4-2967aae99950",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 7585,
+   "pagines": 30,
+   "extraccio": "mixt",
+   "sha256": "406104e953de7f8439bcfc70b6a37eaa140b1004886b61e754a59f28925d9d93",
    "format": "pdf",
+   "avisos": "1 de 30 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8ea413.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c97001.md"
   }
  ],
  "pendents": 0

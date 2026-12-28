@@ -1,0 +1,59 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--34b395"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+municipi: "17128"
+titol: "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Calendari fiscal (BOPG 239)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2017/239/2017239010431.pdf"
+data: "2017-12-18"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2017/239/2017239010431.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/7452242"
+pagines: 1
+paraules: 309
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Pàg. 139** 
+
+**Núm. 239 – 18 de desembre de 2017** 
+
+# Núm. 10431 
+
+## **AJUntAment de PAU** 
+
+_Edicte d’aprovació del calendari fiscal per a l’exercici 2018_ 
+
+L’alcaldia-Presidència, en data 5 de desembre de 2017, ha dictat la següent resolució: 
+
+Aprovar el calendari fiscal dels tributs de venciment periòdic i notificació col·lectiva per l’exercici 2018 del municipi de Pau, amb els següents terminis de cobrament en voluntària: 
+
+|TRIBuT|TeRmINI De COBRameNT|
+|---|---|
+|Impost s/ Vehicles tracció<br>mecànica|Del 15 de febrer al 16 d´abril|
+|Taxa recollida d’escombraries|Del 15 de febrer al 16 d´abril|
+|Taxa conservació cementiri|Del 15 de febrer al 16 d´abril|
+|ResidusJardineria|Del 15 de febrer al 16 d´abril|
+|IBI urbana|De l´1 dejunya l´1 d´agost|
+|IBI Rústica|De l´1 dejunya l´1 d´agost|
+|Impost sobre activitats econò-<br>miques|Del 5 d´octubre al 5 de desembre|
+
+
+## LLOC De PaGameNT: 
+
+- Oficina de Recaptació Municipal (C/ Rei, 2 – Pau) de dilluns a divendres de 9h a 15h i dimarts de 16h a 19h. 
+
+- A les oficines de “ La Caixa” C/ Figueres, nº 2 de Vilajuïga. 
+
+Finalitzat el termini assenyalat, els rebuts que no hagin estat liquidats seran exigits pel procediment executiu de constrenyiment i meritaran els corresponents recàrrecs del període executiu, els interessos de demora i les costes que es produeixin. 
+
+en compliment de l’article 102.3 de la Llei 58/2003, General Tributària, i l’article 24 del Reglament General de Recaptació aprovat pel RD 939/2005, de 29 de juliol, el present acord es publicarà per advertir que les liquidacions pels tributs esmentats es notifiquen collectivament, entenent-se realitzades les notificacions el dia en que finalitzi l’exposició al públic del padró corresponent a cada tribut. 
+
+Pau, 5 de desembre de 2017 
+
+Josep Blanch Dalmau alcalde 
+
+**Administració Local** Ajuntaments
+

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "JGL 17-12-2024 - Certificat d&#039;acord PUNT 16.- Concessió de subvenció directa a l’Escola Dr. Arruga de Begur (Exp. 3213/2023)."
 url: "https://begur.eadministracio.cat/preview-document/eb95c7f1-389d-4c49-ae3c-619ba731a35d"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi2t0ab9iFnwLYD27q4WuqdkCDIU3L5imYtXZQtkhWG6ywb5wZTCCDouwpEp87AEwWxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlaefjl_w4gn7cCW9BDLDgiqshCNmIsLjToJg8yrnKAZdVBirAMa_uZ8j0KLX2dgV2xBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 637
 extraccio: "text-natiu"

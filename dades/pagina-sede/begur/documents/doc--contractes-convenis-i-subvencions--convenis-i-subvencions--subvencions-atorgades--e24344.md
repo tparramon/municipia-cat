@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "PLE 28-01-2025 - Certificat d&#039;acord PUNT 7 - Concessió de subvencions a entitats, associacions i grups polítics per a l&#039;any 2025 (Exp. 4064/2024)."
 url: "https://begur.eadministracio.cat/preview-document/1de6ddd3-eea2-4880-8b86-ae622b2a9aad"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoalGvKdH6SK2kvXe7IVO7nTxHo_aNtZFat4BwjTRZA8oQTWLtr2n3FChohzZ1vp6mxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoxDawpONgsQGu7JA7ipx2YTi47ucZcbSm-FFVq_ben1uBd5Xd7D_EqKCuaIoDbEA2xBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 667
 extraccio: "text-natiu"

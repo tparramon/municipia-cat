@@ -1,0 +1,56 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--48d1ff"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "08289"
+titol: "Ajuts per al foment de l'ocupació destinada a nous autònoms del municipi constituïts l'any 2022 — Convocatòria (DOGC 8879)"
+url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=955346&type=01&language=ca_ES"
+data: "2023-03-21"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=955346&type=01&language=ca_ES"
+fitxa: "https://cido.diba.cat/subvencions/14002120"
+pagines: 1
+paraules: 224
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 8879 - 21.3.2023 
+
+CVE-DOGC-A-23075079-2023 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE TORRELLES DE LLOBREGAT** 
+
+### **ANUNCI sobre la convocatòria de la subvenció en matèria de foment de l'ocupació per concurrència competitiva, destinada als nous i noves autònoms i autònomes constituïts/ïdes l'any 2022.** 
+
+Per Acord de Junta de Govern Local de data 10 de març de 2023 es va aprovar la convocatòria de la subvenció extraordinària per al foment de l'ocupació destinada a nous i noves autònoms i autònomes del municipi de Torrelles de Llobregat per l'any 2022. 
+
+Les bases reguladores d'aquesta convocatòria es van aprovar al Ple de la Corporació celebrat el 21 de juliol de 2022, i es van publicar íntegrament en el Butlletí Oficial de la Província de Barcelona de data 3 d'octubre de 2022. 
+
+La present convocatòria de subvenció ha estat publicada en el Butlletí Oficial de la Província de Barcelona de data 17 de març de 2023. 
+
+El termini per presentar sol·licituds finalitza als 20 dies hàbils comptats a partir de l'endemà de la publicació d'aquest anunci. 
+
+Torrelles de Llobregat, 16 de març de 2023 
+
+Eduard Garcia Riera 
+
+Alcalde 
+
+(23.075.079) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+

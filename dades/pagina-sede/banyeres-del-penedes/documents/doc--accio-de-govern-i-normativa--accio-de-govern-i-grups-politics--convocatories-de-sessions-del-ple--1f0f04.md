@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43020"
 titol: "DECRET 2022-0083 [Decret d&#039;Alcaldia ajut urgència social GBP]"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/b429a27b-4230-4e63-a5ae-d4bfb97b19d3"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlPKWZkgyWwcVixuylQjZZeZup16BafVUMXWL65TxJRxwS9TKI22UiSOWXbkmdCFzWxBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvMweYRNB8QR-nmbGSsPTvPimRnROmM0Jc_MPWM8_m-DTHhTuLwJV6VXtyA4Ev4uyWxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1409
 extraccio: "text-natiu"

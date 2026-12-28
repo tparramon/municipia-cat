@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "Concessió de subvenció directa a l&#039;Associació Tirita Clown (Exp. 1197/2022)./"
 url: "https://begur.eadministracio.cat/preview-document/e807afac-bac6-4958-ba84-68c0f86e4279"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiyvu9JBElnQ6ZJFdxFVgi_L2jjDKvP16GJM4HnEJ2dzp-Kgd-j2yO-eDPGQIETFhGxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiReLz5C1scHEpDFo6nlt_qH6-GNksxGQWZOF6BHQ95jfz7gVzUfyj1JmHGlHI1K5mxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 376
 extraccio: "text-natiu"

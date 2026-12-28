@@ -21,7 +21,7 @@
    }
   ]
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 7,
@@ -42,25 +42,6 @@
  },
  "documents": [
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7d5769",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "25226",
-   "titol": "Anunci de la convocatòria",
-   "url": "https://torrebesses.eadministracio.cat/preview-document/d035e1cb-732f-4b41-9472-c1dc69396d75",
-   "data": null,
-   "dins_de": "https://torrebesses.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 113,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "4a9804e220838be4a6c6cb8758f2b78b142136a8b6b48724e5ac3946cbc7469b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7d5769.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a33070",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -80,23 +61,42 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a33070.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6cd784",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7d5769",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "25226",
+   "titol": "Anunci de la convocatòria",
+   "url": "https://torrebesses.eadministracio.cat/preview-document/d035e1cb-732f-4b41-9472-c1dc69396d75",
+   "data": null,
+   "dins_de": "https://torrebesses.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 113,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4a9804e220838be4a6c6cb8758f2b78b142136a8b6b48724e5ac3946cbc7469b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7d5769.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--aba789",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "25226",
-   "titol": "DECRET 2021-0001 [Resolució d&#039;Alcaldia]",
-   "url": "https://torrebesses.eadministracio.cat/preview-document/012a3f20-4f5f-48b2-9088-f5d5278be64e",
+   "titol": "DECRET 2021-0002 [Resolució d&#039;Alcaldia]",
+   "url": "https://torrebesses.eadministracio.cat/preview-document/77854f91-2495-4455-847f-ddf4a9a58f71",
    "data": null,
    "dins_de": "https://torrebesses.eadministracio.cat/transparency/b9f61dce-5b1e-4283-bed9-8f824fceaff7/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 283,
+   "paraules": 289,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "df5161bb6cf6334a66e1956020dc0acb8dc91249039b881c51fe4bb01ed983f3",
+   "sha256": "232393a23494292836ab7a976c1b3a3943f6f7a13cd65c1d86c99bf0fcbbb93b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6cd784.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--aba789.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ef761a",
@@ -116,6 +116,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ef761a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6cd784",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25226",
+   "titol": "DECRET 2021-0001 [Resolució d&#039;Alcaldia]",
+   "url": "https://torrebesses.eadministracio.cat/preview-document/012a3f20-4f5f-48b2-9088-f5d5278be64e",
+   "data": null,
+   "dins_de": "https://torrebesses.eadministracio.cat/transparency/b9f61dce-5b1e-4283-bed9-8f824fceaff7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 283,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "df5161bb6cf6334a66e1956020dc0acb8dc91249039b881c51fe4bb01ed983f3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6cd784.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--dd7025",
@@ -154,25 +173,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0aeca8.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--aba789",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25226",
-   "titol": "DECRET 2021-0002 [Resolució d&#039;Alcaldia]",
-   "url": "https://torrebesses.eadministracio.cat/preview-document/77854f91-2495-4455-847f-ddf4a9a58f71",
-   "data": null,
-   "dins_de": "https://torrebesses.eadministracio.cat/transparency/b9f61dce-5b1e-4283-bed9-8f824fceaff7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 289,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "232393a23494292836ab7a976c1b3a3943f6f7a13cd65c1d86c99bf0fcbbb93b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--aba789.md"
   }
  ],
  "pendents": 0

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI col•laboració entre l’Ajuntament i Càritas Diocesana de Palafrugell en relació a la recollida dels béns voluminosos que es dipositin a la deixalleria municipal per destinar-los a finalitats d’aquesta entitat (EXP. 3127/2019)"
 url: "https://begur.eadministracio.cat/preview-document/d9c0e847-b1b1-40a0-9516-ac1f0db35968"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnxR5cN00LpROMlZtJZvYbE_ndYIA_EDd7apfEb0Mj58KNND-B73ZdFH1a1aw5lwQmxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiCR3UthdPA4BnFtrfI2upYZW3jYMrWzHrmPLdZiBtscX46ZrN3huA_23pvhvX_9KWxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 554
 extraccio: "ocr"

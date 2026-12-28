@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43020"
 titol: "Certificat JGL-230426 Substanciar consulta pública a la ciutadania"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/3bc67755-7ff4-4b72-8df8-21da71c0d156"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgapnIBVQznxbY-lUzlaaZlpBG53k0B7HMi0I06UV5eVp44_UFrvxSZPrq-OnabQRWxBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtkVGpNigVTKydpTKvqt5XvG0mux7AZqhU8jSomtSSISRceF_2l5XBq1tiZf9iA-M2xBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1812
 extraccio: "text-natiu"

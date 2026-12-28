@@ -14,27 +14,47 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/baixpallars/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 3,
-  "amb_text": 3,
+  "total": 4,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 5,
+  "pagines": 6,
   "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
   {
-   "id": "CS-2026-64bd3c",
+   "id": "CS-2026-aafa97",
    "titol": "Adjudicació d'habitatge de titularitat municipal, en règim de lloguer, en l'edifici de l'escola de Montcortès",
    "data": "2026-06-30",
-   "url": "https://cido.diba.cat/subvencions/20573893",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/122/202612205433.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/122/202612205433.pdf",
+   "fitxer": "documents/CS-2026-aafa97.md",
+   "pagines": 1,
+   "paraules": 272,
+   "sha256": "5aa6adb0558d54e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/20573893",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CS-2025-b81b00",
+   "titol": "Adjudicació d'habitatge de titularitat municipal, en règim de lloguer, en l'edifici de l'escola de Montcortès — Aprovació inicial (BOPL 213)",
+   "data": "2025-11-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/213/202521309154.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/213/202521309154.pdf",
-   "fitxer": "documents/CS-2026-64bd3c.md",
+   "fitxer": "documents/CS-2025-b81b00.md",
    "pagines": 1,
    "paraules": 292,
    "sha256": "54c335daada74974",
@@ -45,15 +65,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/20573893",
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2021-cf0f1b",
+   "id": "CS-2021-4b4b2f",
    "titol": "Concurs de logotip per a la FestaSal 2021",
    "data": "2021-06-17",
-   "url": "https://cido.diba.cat/subvencions/11905405",
+   "url": "http://baixpallars.ddl.net/actualitat/noticies/concurs-de-logotip-per-la-festa-sal-1/bases-concurs-de-logotip-festasal-17062021.pdf",
    "pdf": "http://baixpallars.ddl.net/actualitat/noticies/concurs-de-logotip-per-la-festa-sal-1/bases-concurs-de-logotip-festasal-17062021.pdf",
-   "fitxer": "documents/CS-2021-cf0f1b.md",
+   "fitxer": "documents/CS-2021-4b4b2f.md",
    "pagines": 2,
    "paraules": 760,
    "sha256": "999f89d1a40f36a8",
@@ -64,15 +85,16 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/11905405",
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2021-5e58e9",
+   "id": "CS-2021-bdfcd6",
    "titol": "Concurs de cartells per a la FestaSal 2021",
    "data": "2021-06-17",
-   "url": "https://cido.diba.cat/subvencions/11905397",
+   "url": "http://baixpallars.ddl.net/actualitat/noticies/concurs-de-cartells-per-la-festasal/bases-concurs-de-cartells-festasal-17062021.pdf",
    "pdf": "http://baixpallars.ddl.net/actualitat/noticies/concurs-de-cartells-per-la-festasal/bases-concurs-de-cartells-festasal-17062021.pdf",
-   "fitxer": "documents/CS-2021-5e58e9.md",
+   "fitxer": "documents/CS-2021-bdfcd6.md",
    "pagines": 2,
    "paraules": 704,
    "sha256": "71810f0c1753da1f",
@@ -83,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/11905397",
+   "revisat_obsolet": null
   }
  ]
 }

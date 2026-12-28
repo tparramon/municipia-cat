@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43020"
 titol: "CONVENIS 2019-0021 [conveni cessió subministrament aigua amb Llorenç del Penedès]"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/e5d1794f-f082-4273-9304-7f2ac44da539"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjh7vS2iXhHkxdyCWcsNvT4PB_cCSMzi1hXJmE1K7eg8eTHZeGbtYjFYJRnaWdzl42xBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoriEpnK-8vO9RS8h-czlzSeefrH8Wgg0Evq8Azm79XeGWynk4PtEeFpCHikwA6KRmxBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 4
 paraules: 837
 extraccio: "ocr"

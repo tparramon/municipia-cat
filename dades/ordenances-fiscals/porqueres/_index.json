@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/porqueres/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 0,
+  "pagines": 153,
   "publicacions": 18,
-  "publicacions_text": 0,
-  "amb_text": 0
+  "publicacions_text": 18,
+  "amb_text": 18
  },
  "exercicis": [
   2025,
@@ -38,25 +38,49 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 4 sobre taxes i 1 sobre preus públics (5, 7, 8, 11, 12, 14 i 16) (BOPG 207)",
    "data": "2024-10-25",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/207/202420709229.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/207/202420709229.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/207/202420709229.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/207/202420709229.pdf",
+   "fitxer": "documents/OF-2024-ae1d1b.md",
+   "pagines": 1,
+   "paraules": 257,
+   "sha256": "1f82ab4d8d78565b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18311120",
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-ESCOLA-BRESSOL",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "11"
+     ],
+     "TX-EQUIPAMENTS": [
+      "12"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -72,25 +96,49 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 4 sobre taxes i 1 sobre preus públics (5, 7, 8, 11, 12, 14 i 16) (BOPG 248)",
    "data": "2024-12-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011591.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011591.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011591.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011591.pdf",
+   "fitxer": "documents/OF-2024-d9a821.md",
+   "pagines": 50,
+   "paraules": 15678,
+   "sha256": "0db678a39b42b60b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 50,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18311120",
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-ESCOLA-BRESSOL",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "11"
+     ],
+     "TX-EQUIPAMENTS": [
+      "12"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -106,19 +154,20 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics del taller d'escriptura creativa a la Biblioteca Carles Fontserè (BOPG 32)",
    "data": "2025-02-17",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/32/20253201117.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/32/20253201117.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/32/20253201117.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/32/20253201117.pdf",
+   "fitxer": "documents/OF-2025-e22f4d.md",
+   "pagines": 1,
+   "paraules": 188,
+   "sha256": "a8fda6a2ef312eb7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18311120",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -141,19 +190,20 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per l'entrada de la visita al baixador de Mata amb excepció de les escoles del municipi que ho tindran gratuït (BOPG 42)",
    "data": "2025-03-03",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/42/20254201612.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/42/20254201612.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/42/20254201612.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/42/20254201612.pdf",
+   "fitxer": "documents/OF-2025-7ff685.md",
+   "pagines": 1,
+   "paraules": 174,
+   "sha256": "cd9cfc4d9b09f449",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18311120",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -176,19 +226,20 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 18, prestació del servei de centre de dia de la gent gran (BOPG 90)",
    "data": "2025-05-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/90/20259004051.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/90/20259004051.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/90/20259004051.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/90/20259004051.pdf",
+   "fitxer": "documents/OF-2025-98edc0.md",
+   "pagines": 1,
+   "paraules": 173,
+   "sha256": "dbe3fe548f0f5bde",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18311120",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -217,19 +268,20 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de l'entrada al Festival Recondit (BOPG 107)",
    "data": "2025-06-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/107/202510704869.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/107/202510704869.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/107/202510704869.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/107/202510704869.pdf",
+   "fitxer": "documents/OF-2025-231be7.md",
+   "pagines": 1,
+   "paraules": 199,
+   "sha256": "778b8761f98eefad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18311120",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-ACTIVITATS"
@@ -252,19 +304,20 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 18, taxa pel servei de centre de dia de la gent gran (BOPG 133)",
    "data": "2025-07-14",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/133/202513306265.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/133/202513306265.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/133/202513306265.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/133/202513306265.pdf",
+   "fitxer": "documents/OF-2025-a84af1.md",
+   "pagines": 3,
+   "paraules": 1085,
+   "sha256": "d9ac63a69302e5ac",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 3 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18311120",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -272,7 +325,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-SERVEIS-SOCIALS": [
       "18"
@@ -293,19 +346,20 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 18, taxa pel servei de centre de dia de la gent gran (BOPG 145)",
    "data": "2025-07-31",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/145/202514506838.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/145/202514506838.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/145/202514506838.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/145/202514506838.pdf",
+   "fitxer": "documents/OF-2025-9825b1.md",
+   "pagines": 4,
+   "paraules": 1270,
+   "sha256": "c6ff5598ec39a8c1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18311120",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -313,7 +367,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-SERVEIS-SOCIALS": [
       "18"
@@ -334,19 +388,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics, àrea d'esports (BOPG 190)",
    "data": "2025-10-06",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008758.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008758.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008758.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008758.pdf",
+   "fitxer": "documents/OF-2025-18ae2e.md",
+   "pagines": 1,
+   "paraules": 278,
+   "sha256": "d42b24c564f6adea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20375708",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -369,25 +424,57 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 5 sobre taxes i 1 sobre preus públics (BOPG 210)",
    "data": "2025-11-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/210/202521009805.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/210/202521009805.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/210/202521009805.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/210/202521009805.pdf",
+   "fitxer": "documents/OF-2025-9ddb74.md",
+   "pagines": 1,
+   "paraules": 295,
+   "sha256": "ff7eeae34a698c93",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20375708",
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "11"
+     ],
+     "TX-ESPORTS": [
+      "21"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "18"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -403,25 +490,57 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 5 sobre taxes i 1 sobre preus públics (BOPG 246)",
    "data": "2025-12-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011873.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011873.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011873.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/246/2025246011873.pdf",
+   "fitxer": "documents/OF-2025-8c742b.md",
+   "pagines": 59,
+   "paraules": 20603,
+   "sha256": "848bdfea340295cd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 59,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20375708",
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "11"
+     ],
+     "TX-ESPORTS": [
+      "21"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "18"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -437,19 +556,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Ordenança general de gestió, inspecció i recaptació (BOPG 70)",
    "data": "2026-04-14",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002779.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002779.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002779.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/70/20267002779.pdf",
+   "fitxer": "documents/OF-2026-446c4a.md",
+   "pagines": 3,
+   "paraules": 1017,
+   "sha256": "1693e2eb849481f2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20375708",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "OGGIR"
@@ -458,6 +578,11 @@
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -473,19 +598,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 21, taxa per la prestació de serveis en la piscina municipal (BOPG 86)",
    "data": "2026-05-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/86/20268603814.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/86/20268603814.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/86/20268603814.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/86/20268603814.pdf",
+   "fitxer": "documents/OF-2026-e12f11.md",
+   "pagines": 2,
+   "paraules": 253,
+   "sha256": "4399888ad7ad91d8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20375708",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESPORTS"
@@ -514,19 +640,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 21, taxa per la prestació de serveis en la piscina municipal (BOPG 122)",
    "data": "2026-06-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/122/202612205777.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/122/202612205777.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/122/202612205777.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/122/202612205777.pdf",
+   "fitxer": "documents/OF-2026-a03e3f.md",
+   "pagines": 4,
+   "paraules": 1595,
+   "sha256": "fa037c47a2a0ffec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20375708",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESPORTS"
@@ -534,7 +661,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-ESPORTS": [
       "21"
@@ -555,19 +682,20 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Ordenança general de gestió, inspecció i recaptació (BOPG 127)",
    "data": "2026-07-06",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/127/202612705814.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/127/202612705814.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/127/202612705814.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/127/202612705814.pdf",
+   "fitxer": "documents/OF-2026-cf63cf.md",
+   "pagines": 15,
+   "paraules": 5662,
+   "sha256": "da23ece31ef69204",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 15,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20375708",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "OGGIR"
@@ -575,7 +703,12 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
+    "numeros": {
+     "OGGIR": [
+      "1"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -591,19 +724,20 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Preu públic per l'assistència al taller d'escriptura creativa a la Biblioteca Carles Fontserè (BOPG 191)",
    "data": "2026-10-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/191/202619108428.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/191/202619108428.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/191/202619108428.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/191/202619108428.pdf",
+   "fitxer": "documents/OF-2026-fd3572.md",
+   "pagines": 1,
+   "paraules": 164,
+   "sha256": "6f42de9808ff2b08",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/22277598",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -627,21 +761,25 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 5 ordenances fiscals sobre taxes (8, 11, 13, 18 i 19) (BOPG 210)",
    "data": "2026-11-02",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009448.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009448.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009448.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/210/202621009448.pdf",
+   "fitxer": "documents/OF-2026-92259a.md",
+   "pagines": 4,
+   "paraules": 1138,
+   "sha256": "7c6d17482aaedcb8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/22277598",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
+     "TX-RESIDUS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-EQUIPAMENTS",
      "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-numero",
@@ -649,6 +787,15 @@
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "11"
+     ],
+     "TX-EQUIPAMENTS": [
+      "13"
+     ],
      "TX-SERVEIS-SOCIALS": [
       "18"
      ]
@@ -668,19 +815,20 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Preus públics per la inscripció a les activitats esportives i la substitució del cubell del sistema porta a porta (BOPG 229)",
    "data": "2026-11-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010165.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010165.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010165.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/229/2026229010165.pdf",
+   "fitxer": "documents/OF-2026-6a9060.md",
+   "pagines": 1,
+   "paraules": 274,
+   "sha256": "825240ea36c1f0d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/22277598",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-ESPORTS"

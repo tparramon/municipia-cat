@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "CERTIFICAT PUNT 21 DE LA JGL 03-10-2023 -- Concessió directa de subvenció a l&#039;ASSOCIACIÓ SCOOTER CLUB BEGUR (Exp. 9/2023)."
 url: "https://begur.eadministracio.cat/preview-document/d9e60e51-0643-463b-997f-b849d12c08f5"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmCT3LyrLTV7J6s8A03kg1Y20Vky2ZBHC8SaY3fKS-2rSSp2ehSgYlSsHNZj6KLn0WxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt0lmbmvflWYyqAojctukE-BFIE8jjT6bKHjpQsesMWhvC-6UnJi0yG7jBZe8ocGUWxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 481
 extraccio: "text-natiu"

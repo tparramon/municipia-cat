@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "43020"
 titol: "Certificat acord JGL-110626 Adjudicació concessió"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/97d63416-c75f-40e7-b06d-6ffbcc9c2830"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkVLlnueuWc6Wqnd3pxma--a_E6AC-qVXwd2SP_Q9nM_Wof-zfoekC1dIxS_mWMiT2xBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoebRm9aosswRq0KMgKWeJPUBzbWg1yiEu87doD4euiUTiUBOhtA3hkQ9-SI08wAK2xBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 5
 paraules: 2013
 extraccio: "text-natiu"

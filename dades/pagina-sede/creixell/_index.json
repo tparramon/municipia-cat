@@ -93,7 +93,7 @@
    }
   ]
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 112,
@@ -191,23 +191,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--db5eb6.md"
   },
   {
-   "id": "doc--participacio--processos-participatius-en-tramit--d2ae5e",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d6070c",
    "classe": "document",
-   "seccio": "participacio/processos-participatius-en-tramit",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "43050",
-   "titol": "consulta pública",
-   "url": "https://creixell.eadministracio.cat/preview-document/5feaabcf-f08a-4e36-ac7b-ec40195f8981",
+   "titol": "Anunci bases convocatòria per estabilització, inspector policia.",
+   "url": "https://creixell.eadministracio.cat/preview-document/d555197b-c32e-4bf7-bcbd-880f365e04ff",
    "data": null,
    "dins_de": "https://creixell.eadministracio.cat/transparency/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 798,
-   "pagines": 2,
+   "paraules": 7038,
+   "pagines": 15,
    "extraccio": "text-natiu",
-   "sha256": "29693281877a7e455a6766c8a3c1e9ab21922bef09da92cf8f036d5032edbedd",
+   "sha256": "c84191c6ced0c197dc8d4bb4c2e9a06e956f5b6688b154531bb478c73567c105",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--participacio--processos-participatius-en-tramit--d2ae5e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d6070c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e82927",
@@ -227,25 +227,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e82927.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d6070c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43050",
-   "titol": "Anunci bases convocatòria per estabilització, inspector policia.",
-   "url": "https://creixell.eadministracio.cat/preview-document/d555197b-c32e-4bf7-bcbd-880f365e04ff",
-   "data": null,
-   "dins_de": "https://creixell.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 7038,
-   "pagines": 15,
-   "extraccio": "text-natiu",
-   "sha256": "c84191c6ced0c197dc8d4bb4c2e9a06e956f5b6688b154531bb478c73567c105",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d6070c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f0bc50",
@@ -304,6 +285,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--83b974.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--13cc4b",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43050",
+   "titol": "Anunci expedient modificació credit",
+   "url": "https://creixell.eadministracio.cat/preview-document/47b7fa41-b9c7-4c30-9478-b59ed35ac2a9",
+   "data": null,
+   "dins_de": "https://creixell.eadministracio.cat/transparency/bbc5b616-d4a8-483f-9aad-e7438aeab96e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 107,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f92573df21306d24e48556b3870ea7b7809fe0296a72a872a1a195ff0d8e2bbc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--13cc4b.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9c0b47",
@@ -1000,25 +1000,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5bf84c.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--13cc4b",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "43050",
-   "titol": "Anunci expedient modificació credit",
-   "url": "https://creixell.eadministracio.cat/preview-document/47b7fa41-b9c7-4c30-9478-b59ed35ac2a9",
-   "data": null,
-   "dins_de": "https://creixell.eadministracio.cat/transparency/bbc5b616-d4a8-483f-9aad-e7438aeab96e/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 107,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "f92573df21306d24e48556b3870ea7b7809fe0296a72a872a1a195ff0d8e2bbc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--13cc4b.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9f1be6",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1038,25 +1019,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9f1be6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--73fa01",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43050",
-   "titol": "DECRET 2024-1052 [DECRET D&#039;ALCALDIA]",
-   "url": "https://creixell.eadministracio.cat/preview-document/152d82c9-9ecc-4e97-8003-677717ca37df",
-   "data": null,
-   "dins_de": "https://creixell.eadministracio.cat/transparency/cbb48132-bfc5-45d6-b8a1-7f2f1462c67f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3254,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "3e453b0a939d8ded25f19d94ec1d7fb4fd3528b4c9f2a68cd791f86d399ead96",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--73fa01.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3b4e5a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1074,6 +1036,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3b4e5a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--73fa01",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43050",
+   "titol": "DECRET 2024-1052 [DECRET D&#039;ALCALDIA]",
+   "url": "https://creixell.eadministracio.cat/preview-document/152d82c9-9ecc-4e97-8003-677717ca37df",
+   "data": null,
+   "dins_de": "https://creixell.eadministracio.cat/transparency/cbb48132-bfc5-45d6-b8a1-7f2f1462c67f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3254,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "3e453b0a939d8ded25f19d94ec1d7fb4fd3528b4c9f2a68cd791f86d399ead96",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--73fa01.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--753610",
@@ -1114,6 +1095,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--03f9b7.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--73072b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43050",
+   "titol": "Anunci modificació de les delegacions de competències.",
+   "url": "https://creixell.eadministracio.cat/preview-document/c7db52a6-66bf-483f-8b8e-965254ae6cfd",
+   "data": null,
+   "dins_de": "https://creixell.eadministracio.cat/transparency/cbb48132-bfc5-45d6-b8a1-7f2f1462c67f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2105,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "85744f54e45b1b2644014a14da42c7cce5ef9c299f6dad538402b2d80c9a925f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--73072b.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--beb30e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1150,25 +1150,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b9f624.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--73072b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43050",
-   "titol": "Anunci modificació de les delegacions de competències.",
-   "url": "https://creixell.eadministracio.cat/preview-document/c7db52a6-66bf-483f-8b8e-965254ae6cfd",
-   "data": null,
-   "dins_de": "https://creixell.eadministracio.cat/transparency/cbb48132-bfc5-45d6-b8a1-7f2f1462c67f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2105,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "85744f54e45b1b2644014a14da42c7cce5ef9c299f6dad538402b2d80c9a925f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--73072b.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d716d1",
@@ -1283,6 +1264,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--793423.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a9f879",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43050",
+   "titol": "Anunci",
+   "url": "https://creixell.eadministracio.cat/preview-document/94d7b7e8-cf89-4a8b-9282-0f24c194283c",
+   "data": null,
+   "dins_de": "https://creixell.eadministracio.cat/transparency/21571adb-309c-4659-9fa1-811a83d1e535/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 341,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "102d6f04f2e3890f03a323eced29b6deeb06de47df05aec3ef2ead557246190e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a9f879.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--528bbd",
@@ -2259,23 +2259,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--377287.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a9f879",
+   "id": "doc--participacio--processos-participatius-en-tramit--d2ae5e",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "participacio/processos-participatius-en-tramit",
    "ine": "43050",
-   "titol": "Anunci",
-   "url": "https://creixell.eadministracio.cat/preview-document/94d7b7e8-cf89-4a8b-9282-0f24c194283c",
+   "titol": "consulta pública",
+   "url": "https://creixell.eadministracio.cat/preview-document/5feaabcf-f08a-4e36-ac7b-ec40195f8981",
    "data": null,
-   "dins_de": "https://creixell.eadministracio.cat/transparency/21571adb-309c-4659-9fa1-811a83d1e535/",
+   "dins_de": "https://creixell.eadministracio.cat/transparency/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 341,
-   "pagines": 1,
+   "paraules": 798,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "102d6f04f2e3890f03a323eced29b6deeb06de47df05aec3ef2ead557246190e",
+   "sha256": "29693281877a7e455a6766c8a3c1e9ab21922bef09da92cf8f036d5032edbedd",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a9f879.md"
+   "fitxer": "documents/doc--participacio--processos-participatius-en-tramit--d2ae5e.md"
   }
  ],
  "pendents": 0

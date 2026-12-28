@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43137"
 titol: "DECRET 2023-0258 [Decret convocatòria comissió especial de comptes]"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/b14098ce-57fa-4e59-a591-7fca285d1cf2"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt8zQCkjFjUVQV-c_E47MwJXQs82PgV1YszrysCXdTvj2GQSv-3CqIkIiv7_lMi4M2xBcahb6P1Bdm4H3A-xDMyARwfUC0rXzTWkz0V0nsuCdcXBFaF6LzzCZlvChobkDy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhd-QDLyMd6CN7kPTmrgcwtZl_d8-MTESnXbCUuJIMjC2Zrlqmw8547g-E3jUfwQTGxBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 215
 extraccio: "text-natiu"

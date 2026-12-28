@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43137"
 titol: "3. Ordenança reguladora de les bases per a l&#039;atorgament de subvencions per a promoure la construcció, rehabilitació i adquisició d&#039;habitatges per a joves"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/2ddd0d30-880b-4577-b5f5-511d303e0af8"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuajSMYTB72IMXe_gvoQFtLWP5XGgFslBGcaDmnyllTTRzYB0OKgg-Kr0Yj0RCWjU2xBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvFrHCRTWBfaQ5qcTWfFdLqmzKLY8UVZtbiXkoniYUWyHJhS4XmNC4lzG8pnXrLT_mxBcahb6P1Bdm4H3A-xDMzmK3dHBBD1NnntJkurgDD2ck82c40zDOA3JjpPL2KlEkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 962
 extraccio: "text-natiu"

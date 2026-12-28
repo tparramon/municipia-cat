@@ -1,0 +1,60 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2c5ddf"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+municipi: "17191"
+titol: "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — 3 padrons fiscals (BOPG 111)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2022/111/202211105087.pdf"
+data: "2022-06-10"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2022/111/202211105087.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/12869078"
+pagines: 1
+paraules: 406
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<!-- Start of picture text -->
+AJUNTAMENT<br><!-- End of picture text -->
+
+
+de **`Serra de Daró`** 
+
+_Edicte d’aprovació de padrons fiscals per a l’exercici 2022_ 
+
+L’Alcaldessa en data d’avui ha aprovat els padrons corresponents a: 
+
+- 2on pagament IBI Urbana 
+
+- IBI Rustega 
+
+- IAE 
+
+Els padrons s’exposen al públic pel termini de vint dies, mitjançant edicte publicat en el Butlletí Oficial de la Província, en el tauler d’anuncis de la corporació i en el del Consell Comarcal del Baix Empordà, als efectes que els interessats puguin examinar-los i presentar les reclamacions que considerin adients. En cas de no presentar-se’n s’entendran definitivament aprovats sense necessitat d’adoptar nova resolució. 
+
+El cobrament dels rebuts en via voluntària es realitzarà entre l’1 de juliol i 30  de setembre  de 2022. 
+
+Els contribuents hauran de fer efectius els seus rebuts mitjançant domiciliació bancària o mitjançant oficina de CaixaBank SA “la Caixa”, Banc de Sabadell, Banco Bilbao Vizcaya Argentaria o Banco Santander, presentant el tríptic que prèviament se’ls haurà tramès, o bé als Caixers automàtics de Servicaixa, o per Internet a la pàgina www.baixemporda.cat. 
+
+Finalitzat el termini assenyalat, els rebuts que no hagin estat liquidats seran exigits pel procediment de constrenyiment i això comportarà fins al 20 per 100 de recàrrec, interessos de demora i les costes que es produeixin. 
+
+Contra els rebuts de cobrament periòdic inclosos en els padrons esmentats, es podrà interposar recurs de reposició davant de l’alcaldia en el termini d’un mes, comptat des del dia següent a la finalització de l’exposició pública dels mateixos, com a previ al contenciós administratiu davant del Jutjat del contenciós Administratiu de Girona i sense perjudici que pugui exercitar, en el seu cas, qualsevol altre recurs que estimi procedent. El recurs de reposició s’entendrà desestimat si no recau resolució expressa en el termini d’un mes, a comptar del dia següent al de la seva interposició. 
+
+En cap cas la interposició de recursos suspèn l’acció administrativa de cobrament, llevat que se sol·liciti en el mateix termini per interposar recursos, acompanyant garantia que cobreixi el total del deute tributari. 
+
+Així ho disposo i mano com Alcaldessa de Serra de Daró, 
+
+Glòria Marull Coll 
+
+```
+C/. Daró,3  Tel.-Fax.  (972) 75 71 20  -  17133 SERRA de DARÓ - BAIX
+                          EMPORDÀ  (Girona)
+```
+
+
+Signat per: Diputació de Girona 
+
+Document signat per GLORIA MARULL COLL en data 01/06/2022
+

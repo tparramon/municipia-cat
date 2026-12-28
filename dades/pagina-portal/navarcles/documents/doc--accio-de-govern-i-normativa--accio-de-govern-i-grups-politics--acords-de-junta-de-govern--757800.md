@@ -1,0 +1,80 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--757800"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08140"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/849881/4039348/extracte+acords+JGL+24-11-15.pdf/4b177009-8b0e-416d-8252-bf92925eea41"
+pdf: "https://www.seu-e.cat/documents/849881/4039348/extracte+acords+JGL+24-11-15.pdf/4b177009-8b0e-416d-8252-bf92925eea41"
+pagines: 1
+paraules: 374
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **EXPOSICIÓ PÚBLICA** 
+
+## **EN COMPLIMENT DEL QUE ES DETERMINA A L’ARTICLE 75 d) DEL ROM MITJANÇANT AQUEST DOCUMENT S’EXPOSA  AL PÚBLIC  EXTRACTE DELS ACORDS ADOPTATS PER LA JUNTA DE GOVERN EN SESSIÓ DEL DIA 24 DE NOVEMBRE DE 2015** 
+
+**1..- APROVACIÓ ACTES SESSIONS ANTERIOR ORDINARIA NÚM. 23 DE DATA 10/11/2015 I EXTRAORDINÀRIA NÚM. 24 DE DATA 24/11/2015** 
+
+**2. ÀREA SERVEIS AL TERRITORI: LLICÈNCIES URBANÍSTIQUES D’ACTIVITATS I ALTRES ASSUMPTES D’URBANISME I OBRES** 
+
+   - 2.1.- ATORGAMENT LLICÈNCIES URBANÍSTIQUES 
+
+      - _2.1.1. LLICÈNCIA URBANÍSTICA 09/15 – Obra Major - Construcció habitatge unifamiliar aïllat al carrer Canigó, s/n_ 
+
+   - 2.2.- DEVOLUCIÓ DE FIANCES 
+
+      - _2.2.1.- Devolució fiança 45RF/15 - 720 euros per les obres del ps. Bonavista, 46 (OMj 03/15) 2.2.2.- Devolució fiança 47RF/15 - 120 euros per les obres del c/Carme, 6 (19AC/15)_ 
+
+      - _2.2.3.- Devolució fiança 48RF/15 - 120 euros per les obres del c/Ubach, 41 (35AC/15)_ 
+
+      - _2.2.4.- Devolució fiança 51RF/15 - 120 euros per les obres del c/Serra del Cadí, 20 (28AC/15)_ 
+
+- 2.3.- APROVACIÓ PROJECTE OBRA MUNICIPAL ORDINÀRIA “REURBANITZACIÓ DE 
+
+- L’ENTORN DE LA ZONA ESPORTIVA A NAVARCLES” 
+
+**3.- ÀREA SERVEIS GENERALS: ASSUMPTES ECONÒMICS,SECRETARIA GENERAL, RECURSOS HUMANS** 
+
+   - 3.1.- APROVAR RELACIÓ DE FACTURES F/2015/22 D'IMPORT 71.226,81 EUROS 
+
+   - 3.2.- APROVACIÓ PROPOSTES DE DESPESA I PAGAMENT 
+
+- 3.3.- ASSABENTAT DE LA RELACIÓ DE PROVISIONS DE CONSTRENYIMENT REDACTADA 
+
+- PER LA TRESORERIA MUNICIPAL 
+
+- 3.4.- APROVAR FACTURA I CERTIFICACIÓ D’OBRES NÚM. 8 “OBRES PAVELLÓ ESPORTIU 
+
+- DE NAVARCLES. FASES 1 I 2” 
+
+3.5.- ATORGAMENT SUBVENCIONS PLATAFORMA 0,7 
+
+**4.- ÀREA DE SERVEIS A LES PERSONES:** 
+
+4.1.- ATORGAMENT AJUDES INDIVIDUALITZADES 
+
+- 4.2.- ATORGAMENT SERVEI SAD/TELEASSISTÈNCIA 
+
+- 4.3.- CANVI TITULARITAT NÍNXOL NÚM. 536 
+
+4.4.- APROVAR CONVENI DE COL.LABORACIÓ AMB CENTRES ESCOLARS PER PROGRAMES D’AJUTS ECONÒMICS A LES FAMÍLIES I/O PERESONES EN SITUACIÓ DE VULNERABILITAT SOCIAL, CURS 2015-2016 
+
+### **5.- DIVERSOS** 
+
+5.1.- GUALS 
+
+- _5.1.1. ALTES GUALS -_ 
+
+_5.1.2. BAIXES GUALS_ 
+
+- 5.2.- AUTORITZACIÓ ÚS ESPAIS PÚBLICS I EQUIPAMENT MUNICIPAL 
+
+### **6.- SOBREVINGUTS** 
+
+6.1.- CONTRACTACIÓ SUBMINISTRE I INSTAL.LACIÓ CALDERA GAS NATURAL A L’ESCOLA CATALUNYA (EDIFICI VERMELL)
+

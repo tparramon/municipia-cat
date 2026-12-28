@@ -1,0 +1,381 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--40fef3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "17227"
+titol: "1 plaça de Peó agutzil — Bases específiques. Convocatòria (BOPG 247)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011970.pdf"
+data: "2022-12-29"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2022/247/2022247011970.pdf"
+fitxa: "https://cido.diba.cat/oposicions/13391431"
+pagines: 13
+paraules: 6362
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+En compliment dels decret d’alcaldia que es relaciona  a continuació, es convoca el següent procés de selecció pel sistema de concurs de mèrits excepcional per a la cobertura, en règim de laboral fix, de les places subjectes a estabilització de l’ajuntament de Vilamaniscle, d’acord amb les disposicions addicionals sisena i vuitena de la Llei 20/2021, de 28 de desembre, de mesures urgents per a la reducció de la temporalitat en l’ocupació pública, i per la constitució de la corresponent borsa de treball per a la cobertura de la vacant, substitucions i situacions d’excés o acumulació de tasques, en règim laboral temporal, que puguin produir durant el termini de 2 anys : 
+
+Decret de data 20 de desembre de 2022 . 1 plaça de l’escala d’administració general, subescala peó, del grup AP, Nivell 7, corresponent el lloc de treball peó brigada municipal. 
+
+**BASES ESPECÍFIQUES REGULADORES DELS PROCESSOS DE SELECCIÓ, MITJANÇANT EL SISTEMA DE CONCURS DE MÈRITS EXCEPCIONAL, DE LES PLACES SUBJECTES A ESTABILITZACIÓ DE L’AJUNTAMENT DE VILAMANISCLE, EN RÈGIM LABORAL FIX, D’ACORD AMB LES DISPOSICIONS ADDICIONALS SISENA I VUITENA DE LA LLEI 20/2021, DE 28 DE DESEMBRE, DE MESURES URGENTS PER A LA REDUCCIÓ DE LA TEMPORALITAT EN L’OCUPACIÓ PÚBLICA.** 
+
+# **PRIMERA. OBJECTE DE LA CONVOCATÒRIA** 
+
+Les presents bases tenen per objecte la regulació dels processos de selecció, mitjançant el sistema de concurs de mèrits excepcional, per a la cobertura en règim laboral fix de les places subjectes a estabilització de l’Ajuntament de Vilamaniscle, d’acord amb l’establert a les disposicions addicionals sisena i vuitena de la Llei 20/2021, de 28 de desembre, de mesures urgents per a la reducció de la temporalitat en l’ocupació pública. 
+
+Aquestes places consten vacants a la plantilla, degudament dotades amb les retribucions corresponents d’acord amb la legislació vigent, i es relacionen a continuació, juntament amb l’annex on es detallen les característiques de la convocatòria de cadascuna d’elles així com el número d’expedient del procés de selecció: 
+
+- 1 plaça de l’escala d’administració general, sub escala peó, del grup AP, Nivell 7, en  règim laboral fix, corresponent al lloc de treball de agutzil. 
+
+- Aquestes places són les incloses en l’oferta pública d’ocupació extraordinària addicional per estabilització de l’Ajuntament de Vilamaniscle, aprovada per decret d’alcaldia, en data 12 de maig de 2022, i publicada al BOP de Girona 98, de data 23 de maig de 2022, i al DOGC 8677, de data 27 de maig de 2022, d’acord amb l’establert a les disposicions addicionals sisena i vuitena de la Llei 20/2021, de 28 de desembre, de mesures urgents per a la reducció de la temporalitat en l’ocupació pública. 
+
+La convocatòria de les places i aquestes bases es publicaran íntegrament en el Butlletí Oficial de la Província de Girona. Un extracte de la convocatòria es publicarà en el Diari Oficial de la Generalitat de Catalunya. Igualment, es farà pública la convocatòria en el tauler d’edictes electrònic de l’Ajuntament. 
+
+Les funcions a desenvolupar són les detallades en l’annex I d’aquestes bases. 
+
+# **SEGONA. REQUISITS I CONDICIONS DE LES PERSONES ASPIRANTS** 
+
+Carrer Figueres, 9 17781 Vilamaniscle Tel./Fax 972 530518 e-mail: secretaria@vilamaniscle.org 
+
+web: www.vilamaniscle.cat
+
+<!-- pàgina 2 -->
+
+Per a ser admès/a i, en el seu cas, per prendre part en el procés selectiu, els/les aspirants han de complir els requisits i condicions que consten en concret per a l’accés a cada plaça detallats en cadascun dels annexos, els quals s’hauran de complir el darrer dia de presentació de la sol·licitud, no s’hauran d’haver perdut en el moment de la contractació com a personal laboral i són els següents: 
+
+a) Tenir nacionalitat espanyola o la de qualsevol dels estats membres de la Unió Europea o d’aquells estats, en què, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui d’aplicació la lliure circulació de treballadors en els termes en què es troba definida en el Tractat Constitutiu de la Comunitat Europea. 
+
+També podran ser admesos/es el/la cònjuge, els/les descendents i descendents del/de la cònjuge, tant dels ciutadans espanyols com dels nacionals dels altres estats membres de la Unió Europea o dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui aplicable la lliure circulació de treballadors, qualsevol que sigui la seva nacionalitat, sempre que els cònjuges no estiguin separats de dret i, pel que fa als descendents, siguin menors de 21 anys o majors d'aquesta edat però visquin a càrrec dels seus progenitors. 
+
+Així mateix, també podran presentar-se al procés de selecció les persones amb nacionalitat d’altres Estats estrangers que no pertanyen a la Unió Europea sempre que tinguin permís de residència i treball vigent, d’acord amb la legislació d’estrangeria aplicable. 
+
+Els/les aspirants que no tinguin nacionalitat espanyola hauran d’acreditar documentalment tenir coneixements del nivell corresponent de castellà o bé superar les proves establertes a l’efecte o acreditarne l’exempció. 
+
+b) Estar en possessió de la titulació acadèmica que es detalla en cada annex, o equivalent. En cas de presentació d’altres títols equivalents, l’aspirant haurà d’aportar un certificat oficial de l’equivalència de les titulacions presentades. En cas de títols obtinguts a l’estranger caldrà presentar la corresponent homologació del Ministeri d’Educació. 
+
+c) Haver complert 16 anys i no excedir l’edat legal de jubilació forçosa. 
+
+d) No haver estat condemnat/da per cap delicte. No estar inhabilitat/da per a l’exercici de les funcions públiques ni estar separat/da mitjançant expedient disciplinari del servei de cap administració pública. Serà aplicable, tanmateix, el benefici de la rehabilitació, sempre que l’aspirant ho acrediti mitjançant el corresponent document oficial. 
+
+En el cas de ser nacional d’un altre Estat, no trobar-se inhabilitat o en situació equivalent ni haver estat sotmès a sanció disciplinària o equivalent que impedeixi, en el seu Estat, en els mateixos termes, l’accés a la funció pública. 
+
+e) No patir malaltia ni defecte físic que impedeixi el normal exercici de la funció de la plaça que es convoca. 
+
+f) No trobar-se comprès/a en cap de les causes d’incapacitat o d’incompatibilitat previstes en la legislació vigent sobre la matèria. 
+
+g) Posseir el certificat del nivell de català corresponent emès per la Direcció General de Política Lingüística del Departament de Cultura, o equivalent o superior. Qui no acrediti documentalment el coneixement exigit de llengua catalana, haurà de superar una prova específica.
+
+<!-- pàgina 3 -->
+
+h) Els/les aspirants que no tinguin nacionalitat espanyola, posseir el certificat de nivell d’espanyol corresponent, equivalent o superior. Qui no acrediti documentalment el coneixement exigit de llengua castellana haurà de superar una prova específica o justificar- ne l’exempció. 
+
+i) Altres requisits com disposar del carnet de conduir B, que, en el seu cas, es concreta en l’annex corresponent. 
+
+# **TERCERA. FORMA I TERMINI DE PRESENTACIÓ DE LES SOL·LICITUDS** 
+
+Les persones interessades en participar en el procés de selecció han de presentar una instància en la qual hauran de manifestar que coneixen i accepten les bases i que reuneixen tots i cadascuns dels requisits i de les condicions exigits en les mateixes, així com indicar el lloc de treball i el número d’expedient del procés de selecció al qual volen participar. 
+
+Les instàncies s’adreçaran a l’alcalde i es presentaran al Registre general d’aquest Ajuntament o en la forma que estableix l’article 16.4 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques (en endavant LPAC), durant el termini de 20 dies hàbils, a comptar de l’endemà de la darrera publicació de l’anunci de la convocatòria al DOGC o al BOE. En cas de presentació telemàtica, caldrà omplir el formulari web d’instància genèrica que hi ha a <u>https://www.seue.cat/ca/web/vilamaniscle/seu-electronica i adjuntar la documentació exigida en les bases a la sol·licitud</u> telemàtica. En el cas de presentació de la instància i la documentació de forma presencial es farà a les oficines de registre de la Corporació, situades al Carrer Figueres, 9 , de Vilamaniscle, en l’horari d’atenció al públic. 
+
+En cas de presentació de la sol·licitud en altres Registres oficials diferents dels de l’Ajuntament de Vilamaniscle, caldrà remetre la instància presentada en l’altre Registre, acompanyada de la documentació presentada, al correu electrònic secretaria@vilamaniscle.org, fins com a màxim el mateix dia de la finalització del termini de presentació d’instàncies per participar en el procés de selecció. 
+
+A la instància, en la qual s’haurà de fer constar el lloc de treball i el número d’expedient del procés de selecció en què es vol participar, s’hi adjuntarà la documentació següent: 
+
+a) Currículum vitae acadèmic i professional. 
+
+b) Fotocòpia del Document Nacional d’Identitat, del document equivalent dels països de la Unió Europea o del Número d’Identitat d’Estranger/a i del permís de residència en el cas d’estrangers extracomunitaris, si és el cas. 
+
+c) Fotocòpia del títol acadèmic exigit, l’equivalent o el superior. 
+
+d) Fotocòpia del certificat de nivell de coneixements de la llengua catalana exigit, equivalent o superior. 
+
+e) Si s’escau, fotocòpia del certificat de nivell de coneixements de la llengua castellana exigit, equivalent o superior. 
+
+f) Fotocòpia dels certificats i títols acreditatius dels mèrits que s’al·leguin per a ser valorats en el concurs d’acord amb la base sisena i els barems concretats en cada annex. Els mèrits insuficientment acreditats o els presentats fora del termini de presentació d’instàncies no es valoraran. 
+
+La presentació de la instància suposa el consentiment al tractament de les dades de caràcter personal que són necessàries per prendre part en la convocatòria i per a la resta de la tramitació del procés selectiu, d’acord amb la normativa vigent en matèria de protecció de dades. 
+
+Les persones que es presentin al procés de selecció i que, amb motiu d’alguna discapacitat, necessitin alguna adaptació ho hauran de fer constar expressament en la sol·licitud de participació, així com especificar la discapacitat i el tipus d’adaptació que necessiten. En aquest cas, també hauran d’aportar la certificació
+
+<!-- pàgina 4 -->
+
+corresponent on consti el tipus i grau de discapacitat, així com el dictamen tècnic facultatiu emès per l’òrgan tècnic de valoració que va dictaminar el grau de discapacitat, per tal que el tribunal qualificador pugui resoldre amb objectivitat la sol·licitud plantejada. 
+
+# **QUARTA. ADMISSIÓ DE LES PERSONES ASPIRANTS** 
+
+Un cop finalitzat el termini de presentació de les sol·licituds, l’alcalde, en el termini màxim d’un mes, dictarà resolució declarant aprovada la llista provisional d’admesos/es i exclosos/es, la qual es publicarà mitjançant exposició al tauler d’edictes electrònic de l’Ajuntament, i al BOP de Girona, amb indicació del lloc on es trobin exposades al públic les esmentades llistes certificades i del termini d’esmena que determini l’exclusió dels/de les aspirants; en la mateixa resolució s’indicarà la composició del tribunal. 
+
+La publicació de l’esmentada resolució al BOP de Girona serà determinant a efectes de possibles impugnacions o recursos. 
+
+Posteriorment, només es publicaran els successius anuncis en relació amb el procés de selecció en el tauler d’edictes electrònic de la corporació. 
+
+Els/les aspirants disposaran d’un termini de deu dies hàbils a partir de l’endemà de la publicació al BOP de la resolució indicada per esmenar o per formular les reclamacions que creguin oportunes, adreçades a l’alcalde i d’acord amb l’article 68 de la Llei 39/2015, d’1 d’octubre, LPAC. 
+
+Les al·legacions presentades seran resoltes en el termini màxim d’un mes, transcorregut el qual, sense que s’hagi dictat resolució, les al·legacions s’entendran desestimades. 
+
+La llista provisional s’elevarà a definitiva, sense necessitat d’una nova publicació, si en el termini de 10 dies no s’han presentat reclamacions. 
+
+# **CINQUENA. TRIBUNAL QUALIFICADOR** 
+
+El tribunal qualificador dels exercicis i mèrits dels/de les aspirants es designarà segons disposa l’article 60 del Reial Decret Legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic i es constituirà de la manera següent: 
+
+President/a: El/La secretari/ària de la corporació o funcionari/ària en qui delegui. Vocals: 
+
+- Dos/dues membres funcionaris/àries de carrera o personal laboral fix, d’altres administracions, un 
+
+- d’ells/es, almenys, expert/a en la matèria. 
+
+- Un/a membre designat/da a proposta de l’Escola d’Administració Pública de Catalunya. 
+
+Secretari/ària: un/a empleat/da públic/a d’altres corporacions. 
+
+Tots els i les membres del tribunal tenen veu i vot. Per cada membre del tribunal es designarà també un/a suplent. El tribunal no podrà constituir-se ni actuar sense l’assistència de més de la meitat dels seus membres, titulars o suplents, a més de la presència del/de la president/a i del/de la secretari/ària o de les persones que els substitueixin. 
+
+Les decisions s’adoptaran per majoria de vots. En el cas que es produeixi un empat en les decisions del tribunal, el/la president/a podrà fer ús del vot de qualitat per desfer-lo. 
+
+Els/les membres del tribunal hauran d’abstenir-se d’intervenir quan els concorrin les circumstàncies
+
+<!-- pàgina 5 -->
+
+previstes a l’article 23 de la Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic (en endavant LRJSP). Així mateix, podran ser recusats pels/per les interessats/des, d’acord amb l’article 24 de l’esmentada Llei. 
+
+El tribunal podrà disposar la incorporació d’assessors/es especialistes, els quals es limitaran a l’exercici de les seves especialitats tècniques, en base a les quals col·laboraran exclusivament amb l’òrgan de selecció. També disposarà, si és el cas, de personal col·laborador de la corporació. 
+
+En compliment d’allò que determina l’article 29 del Reial decret 462/2002, de 24 de maig, sobre indemnitzacions per raó del servei, s’abonaran assistències per a la concurrència a les sessions del tribunal qualificador. 
+
+El tribunal queda facultat per resoldre els dubtes que es presentin i prendre els acords necessaris per al bon ordre del procés en tot el que no preveuen aquestes bases. 
+
+El tribunal haurà d’observar l’oportuna confidencialitat i el secret professional en tot el que fa referència a les qüestions tractades en les reunions que es duguin a terme. 
+
+# **SISENA. DESENVOLUPAMENT DEL PROCÉS SELECTIU** 
+
+La selecció pel sistema de concurs consisteix en la valoració dels mèrits degudament acreditats pels/per les aspirants, d’acord amb el barem prèviament establert i que es detalla en cadascun dels annexos. 
+
+El resultat de la valoració dels mèrits es publicarà al tauler d’anuncis de l'Ajuntament de Vilamaniscle i per qualsevol altre mitjà, si així ho creu necessari el tribunal, per tal de facilitar-ne la màxima difusió. Amb aquesta publicació es considerarà realitzada l’oportuna notificació als interessats/des. 
+
+Si el tribunal té coneixement que algun dels/de les aspirants no reuneix íntegrament els requisits per participar en la convocatòria, en qualsevol moment del procés selectiu podrà proposar, amb audiència prèvia de l’interessat/da, la seva exclusió i, si escau, es posaran en coneixement de les autoritats pertinents les inexactituds o falsedats comprovades als efectes pertinents. 
+
+# 1.- Fase prèvia. 
+
+De forma prèvia a la valoració dels mèrits, les persones aspirants que no hagin acreditat documentalment el coneixement de les llengües catalana i/o castellana, d’acord amb el nivell exigit en la convocatòria, hauran de realitzar les corresponents proves. 
+
+Estaran exempts/es de realitzar la prova de coneixement de la llengua catalana: 
+
+a) Els/les aspirants que, dins el termini de presentació d’instàncies, justifiquin amb els corresponents títols oficials que tenen el nivell exigit de català o superior. 
+
+En cas de títol equivalent dels títols oficials del Departament d’Ensenyament amb els certificats de la Junta Permanent de Català, es pot aportar, també un certificat expedit pel centre docent corresponent a sol·licitud de la persona interessada. 
+
+b) Els/les aspirants que hagin participat i obtingut plaça en processos anteriors de selecció de personal en aquest Ajuntament, en què hi hagués establerta una prova de català del mateix nivell o superior, o que hagin superat la prova esmentada en altres processos de la mateixa oferta pública d’ocupació. 
+
+Per a la realització d’aquesta prova, el tribunal comptarà amb l’assessorament d’una persona tècnica
+
+<!-- pàgina 6 -->
+
+especialitzada en normalització lingüística. 
+
+La prova de coneixement de la llengua catalana del nivell corresponent es realitzarà d’acord amb l’establert al Decret 152/2001, de 29 de maig, sobre avaluació i certificació de coneixements de català, modificat pel Decret 3/2014, de 7 de gener, i el decret 161/2002, d’11 de juny, sobre l’acreditació del coneixement del català i l’aranès en els processos de selecció de personal i de provisió de llocs de treball de les administracions públiques de Catalunya. 
+
+Els/Les aspirants que no tinguin la nacionalitat espanyola hauran d’acreditar els coneixements corresponents al nivell exigit en la convocatòria de la llengua castellana. 
+
+Estaran exempts/es de realitzar aquesta prova els/les aspirants que hagin acreditat documentalment estar en possessió del nivell exigit en la convocatòria o la seva exempció. L’acreditació dels coneixements del nivell de castellà corresponent es farà per mitjà de: 
+
+a) Certificat que acrediti que s’ha cursat la primària, la secundària i/o el batxillerat a l’Estat espanyol. b) Diploma de nivell corresponent d’espanyol (DELE, nivell que correspongui) o certificació acadèmica que acrediti que s’han superat totes les proves adreçades a la seva obtenció. 
+
+c) Certificat d’aptitud en espanyol per a estrangers expedit per les escoles oficials d’idiomes. 
+
+També estaran exempts/es de realitzar la prova de coneixement de la llengua castellana els/les aspirants que hagin participat i obtingut plaça en processos anteriors de selecció de personal en aquest Ajuntament, en què hi hagués establerta una prova d’aquesta llengua del mateix nivell o superior, o que hagin superat la prova esmentada en altres processos de la mateixa oferta pública d’ocupació. 
+
+La prova de coneixement de la llengua castellana consistirà en mantenir una conversa, amb els/les assessors/ores que el tribunal de selecció nomeni, de manera que quedi demostrat un domini suficient de l’idioma segons el nivell per part de l’aspirant. Per a la realització d’aquesta prova, el tribunal comptarà amb l’assessorament dels/de les tècnics/ques especialitzats/des corresponents. 
+
+Aquestes dues proves es valoraran, cadascuna, com a APTE/A o NO APTE/A. Ambdues són obligatòries i eliminatòries, quedant exclosos/es del procés de selecció els/les aspirants que, no estant dins d’un dels supòsits d’exempció degudament acreditats, no superin alguna d’aquestes dues proves. Seran APTES els/les aspirants que obtinguin la puntuació mínima establerta normativament per a l’acreditació del coneixement del nivell de la llengua en cadascuna de les proves. 
+
+El resultat d’aquestes proves es publicarà al tauler d’anuncis de l'Ajuntament de Vilamaniscle ,considerant-se realitzada l’oportuna notificació a les persones interessades amb aquesta publicació. 
+
+2.- Fase de concurs: 
+
+La valoració de mèrits es durà a terme d’acord amb el barem detallat a cada annex i sempre sobre la documentació acreditativa dels mèrits que s’hagin aportat dins el termini de presentació de sol·licituds. La puntuació màxima a obtenir en la fase de concurs serà de 100 punts, dels quals, es valoraran fins un màxim de 80 punts, per serveis prestats i la resta, fins un màxim de 20 punts, per mèrits de formació, acadèmics i altres. 
+
+En qualsevol cas, s'entendran correctament acreditats els serveis prestats a l’Administració Pública sempre que siguin prestats en la categoria del lloc de treball que es correspon amb la plaça objecte de la convocatòria i s'acreditin fefaentment amb l'aportació del corresponent certificat de serveis prestats, que s'haurà d'adjuntar a la sol·licitud per prendre part a les proves.
+
+<!-- pàgina 7 -->
+
+La no aportació d’aquesta documentació implicarà la no valoració dels possibles serveis prestats. 
+
+En el cas dels serveis prestats a l'Ajuntament de Vilamaniscle aquest certificat es farà d’ofici i no caldrà sol·licitar-lo. 
+
+Els serveis prestats a les administracions públiques en qualitat de personal eventual, amb convenis de pràctiques o de cooperació educativa o anàlegs no es valoraran i els serveis prestats simultàniament només es computaran una vegada. 
+
+Els serveis prestats a l’empresa privada, s’hauran d’acreditar mitjançant el contracte de treball i el certificat de vida laboral. Enlloc del contracte de treball també podrà presentar- se un certificat emès per l’empresa on consti la categoria i les funcions del lloc de treball exercit. 
+
+Pel que fa als mèrits per formació, es valoraran les hores de formació rebuda per l’aspirant, impartida per centres oficials o entitats acreditades, de cursos, seminaris, jornades, congressos, estudis, etc., que tinguin relació amb les tasques dels llocs de treball que es corresponen amb les places convocades, amb certificat d’aprofitament i/o d’assistència. 
+
+Només es valorarà la formació que s’acrediti documentalment amb hores de durada i relacionada amb les tasques del lloc de treball. 
+
+Pel que fa als mèrits per titulació acadèmica i altres, només es valorarà aquella titulació que tingui, a criteri del tribunal, relació amb el lloc de treball i la plaça que es convoca. 
+
+En cas de presentar titulacions estrangeres caldrà aportar la deguda homologació del Ministerio de Educación y Formación Profesional. 
+
+La puntuació obtinguda per cada aspirant en el recompte de mèrits serà el que determinarà la seva puntuació total en el procés selectiu. 
+
+# **SETENA. PUNTUACIÓ, LLISTA DE LES PERSONES ASPIRANTS, PROPOSTA DE CONTRACTACIÓ I CREACIÓ DE LA BORSA DE TREBALL.** 
+
+La puntuació de cada aspirant serà el resultat obtingut de la suma de tots els apartats de la fase de concurs. El tribunal de cada procés elaborarà una llista o relació amb la puntuació obtinguda per cada aspirant, de major a menor puntuació, de forma tal que serà proposada pel tribunal com la guanyadora del procés de selecció la persona amb major puntuació. En qualsevol cas, la proposta de persones guanyadores no podrà superar el nombre de places convocades. En cas que la convocatòria inclogui dues places, la segona plaça del mateix procés s’adjudicarà a l’aspirant que hagi obtingut la major puntuació en segon lloc, i així successivament en cas que la convocatòria inclogui tres o més places amb la mateixa referència d’expedient. 
+
+Per desfer possibles empats, el tribunal proposarà la persona que compleixi els següents criteris en ordre de prelació:
+
+<!-- pàgina 8 -->
+
+- 1) L’aspirant que hagi obtingut la puntuació més alta al barem de serveis prestats a l’Ajuntament de Vilamaniscle com a personal laboral temporal o funcionari interí en el desenvolupament de les funcions del lloc de treball corresponent a la plaça objecte de la convocatòria. 
+
+- 2) En cas que persisteixi l’empat, es resoldrà a favor de la persona aspirant que tingui la major puntuació en experiència professional a l’ajuntament de Vilamaniscle, computant a tal efecte, la totalitat dels mèrits al·legats. 
+
+Elaborada la relació o llista amb l’ordre de puntuació obtinguda per les persones aspirants, el tribunal la comunicarà en forma de proposta a l’alcalde de la Corporació per tal que efectuï la corresponent contractació en favor de les persones guanyadores del procés de selecció en règim laboral fix/per temps indefinit a jornada completa, laboral fix/per temps indefinit a jornada parcial o en règim laboral/per temps indefinit fix-discontinu, segons correspongui, d’acord amb la normativa vigent i les especificacions de jornada que consten a cada annex d’aquestes bases. 
+
+Així mateix, les persones que constin en el següent lloc en la llista en ordre de puntuació, seran cridades per a la contractació en règim laboral fix/per temps indefinit a jornada completa, laboral fix/per temps indefinit a jornada parcial o en règim laboral/per temps indefinit fix-discontinu, segons correspongui, per a la cobertura definitiva de la plaça en cas que la persona que hagi resultat guanyadora del procés de selecció no superi el període de prova o bé en els casos de renuncia o desistiment, abans de la contractació o de la finalització del període de prova, o del passi a situació d’excedència que no comporti reserva de plaça abans de la finalització del període de prova. 
+
+D’altra banda, el tribunal també proposarà a l’Alcaldia la constitució d’una borsa de treball, amb una vigència de dos anys, la qual estarà integrada per les persones aspirants que no hagin estat proposades per a la contractació. Aquestes persones, que ocuparan el lloc corresponent segons la puntuació obtinguda, podran ser cridades per l’Ajuntament d’acord amb les condicions i el funcionament de la borsa de treball que s’estableixen a la base desena. La seva contractació serà en règim laboral temporal per a la cobertura de les vacants, substitucions o situacions d’excés o acumulació de tasques que es puguin produir. 
+
+# **VUITENA. PRESENTACIÓ DE DOCUMENTS** 
+
+L’aspirant proposat/da haurà de presentar a la Secretaria de la Corporació, en el termini màxim de vint dies naturals des de que es faci pública la relació de les persones guanyadores, els documents acreditatius de les condicions exigides a la convocatòria. Els documents a aportar - originals o còpia compulsada, segons s’escaigui – són els que es detallen a continuació: 
+
+- Document Nacional d’Identitat, del document equivalent dels països de la Unió Europea, o del permís de residència en el cas d’estrangers extracomunitaris. 
+
+- Titulació exigida a la base segona. 
+
+- Declaració jurada o promesa de no haver estat separat/da per expedient disciplinari del servei de qualsevol de les administracions públiques, de no trobar-se inhabilitat/da per a l’exercici de funcions públiques i de no estar incurs/a en causes d’incapacitat o d’incompatibilitat, contingudes a la Llei 53/1984, de 26 de desembre, d’incompatibilitats del personal al servei de les administracions públiques. 
+
+- Número d’afiliació a la Seguretat 
+
+Social
+
+<!-- pàgina 9 -->
+
+-Número de compte corrent bancari. 
+
+- Certificat mèdic, per tal d’acreditar que no es pateix cap malaltia ni defecte físic que impedeixi el normal desenvolupament de la funció de la plaça. 
+
+Els/Les aspirants proposats/des que tinguin la condició d’empleats/des públics/ques estan exempts de justificar documentalment els requisits que no requereixin actualització. Únicament hauran de presentar un certificat de l’organisme que custodiï el seu expedient personal i acreditar la seva condició i les altres circumstàncies de les quals no hi hagi constància. 
+
+Si dins del termini esmentat, i tret dels casos de força major, l’aspirant proposat/da no presenta la documentació o no reuneix els requisits exigits, no podrà ser contractat/da i quedaran anul·lades totes les seves actuacions, sens perjudici de la responsabilitat en què pugui haver incorregut per falsedat. En aquest cas, l’òrgan competent cridarà la següent persona de la llista proposada per l’òrgan de selecció a l’Alcaldia per a la seva contractació. 
+
+# **NOVENA. CONTRACTACIÓ COM A PERSONAL LABORAL FIX I PERÍODE DE PROVA.** 
+
+L'Ajuntament de Vilamaniscle formalitzarà la contractació en règim laboral fix/per temps indefinit a jornada completa, laboral fix/per temps indefinit a jornada parcial o laboral per temps indefinit fix-discontinu, segons correspongui pel lloc de treball i d’acord amb la normativa vigent, amb l’aspirant proposat/da pel tribunal, el/la qual haurà de realitzar el període de prova establert de 4 mesos.- 
+
+Aquest període de prova és obligatori i eliminatori i la qualificació final serà d’APTE/A o NO APTE/A. Si l’aspirant obté la qualificació de NO APTE/A quedarà exclòs/a del procés selectiu i es procedirà a la crida del/de la següent aspirant que consti en la relació per ordre de puntuació. 
+
+Per a la qualificació del període de prova el tribunal comptarà amb els informes emesos pels/per les caps d’àrea a la que està adscrit el lloc de treball, els/les quals presentaran una proposta de valoració basada en els coneixements del lloc de treball, les habilitats socials i de comunicació, el compliment de les ordres, la disposició personal vers al treball, la responsabilitat, l’adaptació a l’organització i la iniciativa. 
+
+# **DESENA. FUNCIONAMENT DE LA BORSA DE TREBALL.** 
+
+Quan no sigui possible la cobertura de places vacants de la mateixa escala, subescala, grup, subgrup o categoria professional com les convocades per personal laboral fix, en situacions de substitució transitòria dels titulars, per a l’execució de programes de caràcter temporal o en situacions d’excés o acumulació de tasques, l'Ajuntament de Vilamaniscle cridarà a la persona que consti en primer lloc per a la contractació en la borsa de treball, la qual estarà integrada per les persones que no han estat proposades guanyadores del procés de selecció i tindrà una vigència de 2 anys. 
+
+Aquesta contractació es formalitzarà en règim laboral temporal, en la modalitat que correspongui d’acord amb la legislació laboral vigent. 
+
+Seran criteris per restar exclòs de la borsa de treball, els següents: 
+
+a) Renúncia total de la persona candidata a formar part de la llista. 
+
+b) L'acumulació de dues renúncies corresponents a dues ofertes de treball encara que la persona no hagi notificat la renúncia expressament. En aquest supòsit, l'acreditació de la renúncia serà a càrrec del/de la cap de personal corresponent. 
+
+c) La no superació del període de prova. 
+
+d) Per l'acomiadament disciplinari i suspensió ferma de funcions, així com també la pena principal o
+
+<!-- pàgina 10 -->
+
+# accessòria d'inhabilitació absoluta o especial per a càrrec públic amb caràcter ferm. 
+
+# **ONZENA. RÈGIM D’INCOMPATIBILITATS** 
+
+En l’exercici de la funció pública atribuïda a la plaça a la qual ha estat destinat/da, serà aplicable igualment al personal laboral la normativa vigent sobre el règim d’incompatibilitats en el sector públic, en compliment de la qual la persona aspirant, abans d’incorporar-se al servei de la corporació, ha d’efectuar una declaració d’activitats i, si s’escau, sol·licitar la compatibilitat en el formulari establert a l’efecte per l'Ajuntament de Vilamaniscle, o exercir, altrament, l'opció que preveuen els articles 10 de la Llei 21/1987, de 26 de novembre i 337 del Decret 214/1990, de 30 de juliol. 
+
+# **DOTZENA. RECURSOS** 
+
+Contra les resolucions definitives i els actes de tràmit de l’alcalde, si aquests actes decideixen directe o indirectament el fons de l’assumpte, determinen la impossibilitat de continuar el procés selectiu, o produeixen indefensió o perjudici irreparable a drets i interessos legítims, les persones interessades podran interposar, d’acord amb l’article 123 de la LPAC, potestativament, recurs de reposició en el termini d’un mes a comptar a partir de l’endemà de la seva publicació o notificació, davant de l’Alcaldia, o bé recurs contenciós administratiu d’acord amb l’article 46 de la Llei 29/1988, de 13 de juliol, reguladora de la jurisdicció contenciós administrativa, en el termini de dos mesos a comptar a partir de l’endemà de la seva publicació o notificació, davant del Jutjat Contenciós Administratiu provincial de Girona, d’acord amb el que preveu l’article 8 de la Llei esmentada. 
+
+Si s’opta per interposar el recurs de reposició, no es podrà interposar recurs contenciós administratiu fins que aquest no hagi estat resolt expressament o s’hagi produït la seva desestimació per silenci administratiu. Transcorregut un mes sense que es notifiqui la resolució del recurs de reposició, aquest s’entendrà desestimat per silenci administratiu i es podrà interposar recurs contenciós administratiu, davant el Jutjat del Contenciós Administratiu de Girona, en el termini de sis mesos comptats de l’endemà en que es produeixi la desestimació per silenci del recurs. 
+
+Contra les resolucions i els actes de tràmit del tribunal qualificador, si aquests últims decideixen directa o indirectament el fons de l’assumpte, determinen la impossibilitat de continuar el procés selectiu, o produeixen indefensió o perjudici irreparable a drets i interessos legítims, les persones interessades podran interposar en el termini d’un mes a comptar a partir de l’endemà de la seva publicació o notificació, recurs d’alçada davant del mateix òrgan que el va dictar o davant de l’alcalde. 
+
+Aquestes bases podran ser impugnades pels qui es considerin persones interessades, mitjançant la interposició d’un recurs contenciós administratiu davant la jurisdicció contenciós-administrativa, en el termini de dos mesos a comptar a partir de l’endemà de la  seva publicació íntegra al BOP de Girona. Alternativament i de forma potestativa, es pot interposar un recurs de reposició davant de l’alcalde, en el termini d’un mes a comptar a partir de l’endemà de la seva publicació. 
+
+Igualment les persones interessades poden interposar qualsevol altre recurs que considerin convenient per a la defensa dels seus interessos 
+
+# **TRETZENA. DRET SUPLETORI.** 
+
+A aquestes bases i els seus annexos, en tot allò que no estigui previst en les mateixes, els serà d’aplicació la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local; el Reial Decret Legislatiu 781/1986, de 18 d’abril, pel qual s’aprova el text refós de les disposicions legals vigents en matèria de règim local; el Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya; la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions
+
+<!-- pàgina 11 -->
+
+públiques; Reial Decret 364/1995, de 10 de març, pel qual s’aprova el Reglament General d’ingrés del personal al servei de l’Administració General de l’Estat i de la provisió dels llocs de treball i promoció professional dels Funcionaris Civils de l’AGE; la Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic; el Reglament de personal al servei de les entitats locals, aprovat per decret 214/1990, de 30 de juliol; el Reial Decret Legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic; Reial Decret Legislatiu 2/2015, de 23 d’octubre, pel qual s’aprova el Text refós de la Llei de l’Estatut dels treballadors; Llei 20/2021, de 28 de desembre, de mesures urgents per a la reducció de la temporalitat en l’ocupació pública; Reial Decret 2271/2004, de 3 de desembre, pel qual es regula l’accés a la funció pública i la provisió de llocs de treball de les persones amb discapacitat; Decret 152/2001, de 29 de maig, sobre avaluació i certificació de coneixements de català, modificat pel Decret 3/2014, de 7 de gener; Decret 161/2002, d’11 de juny, sobre l’acreditació del coneixement del català i l’aranès en els processos de selecció de personal i de provisió de llocs de treball de les administracions públiques de Catalunya; i la resta de les disposicions vigents en la matèria
+
+<!-- pàgina 12 -->
+
+# **<u>ANNEX. 1 PLAÇA DE L’ESCALA D’ADMINISTRACIÓ ESPECIAL, SUBESCALA DE SERVEIS ESPECIALS, CLASSE PERSONAL D’OFICIS, DEL GRUP D’AGRUPACIONS PROFESSIONALS, EN RÈGIM LABORAL FIX, CORRESPONENT AL LLOC DE TREBALL D’OFICIAL DE LA BRIGADA MUNICIPAL.</u>** 
+
+**Requisit de titulació:** No es requereix titulació. **Jornada:** 37,5 hores setmanals **Altres requisits:** Permís de conduir B. 
+
+# **Funcions del lloc de treball:** 
+
+- Realitzar feines manuals amb eines que no requereixen coneixement ampli d’un ofici, vinculades al manteniment general dins dels àmbits d’obres, pintura, jardineria, instal·lacions, etc. 
+
+- Realitzar el trasllat del material necessari per la seva utilització i/o instal·lació posterior. 
+
+- Realitzar treballs vinculats al suport d’activitats que es porten a terme (muntatge i desmuntatge d’escenaris, carpes, fires, etc.) i a la resolució d’emergències. 
+
+- Recolzar les activitats operatives d’altres unitats o departaments. 
+
+- Vigilar els materials i estris que utilitzi. 
+
+- Col·laborar en les tasques de neteja de l’obra, instal·lacions, jardins, etc.. on s’adscriu. 
+
+- Encarregar-se de seguir i complir les normes de prevenció de riscos laborals. 
+
+- Aquelles altres tasques de caràcter similar relacionades amb el seu lloc de treball que li siguin assignades pels seus superiors. 
+
+# **<u>VALORACIÓ DELS MÈRITS:</u>** 
+
+# **Concurs (100% de tot el procés selectiu) sobre un total de 100 punts. Mèrits** 
+
+# **<u>professionals, fins un màxim de 80 punts:</u>** 
+
+- Per serveis prestats com personal funcionari interí o personal laboral temporal en el mateix subgrup, grup, subescala i escala de la plaça convocada o en la mateixa categoria professional, en el lloc de treball d’oficial de la brigada a l'Ajuntament de Vilamaniscle : 0,80 punts per mes treballat 
+
+- Per serveis prestats com personal funcionari interí o personal laboral temporal en el mateix subgrup, grup, subescala i escala de la plaça convocada o en la mateixa categoria professional, en el lloc de treball d’oficial de la brigada en altres administracions públiques: 0,25 punts per mes treballat. 
+
+- Per serveis prestats a l’àmbit privat ocupant un lloc de la mateixa categoria corresponent al de la plaça convocada: 0,15 punts per mes treballat. 
+
+# **<u>Mèrits per formació, acadèmics i altres, fins un màxim de 10 punts</u>** <u>:</u> 
+
+<u>Mèrits per formació: fins un màxim de 10 punts</u> 
+
+- 1 punt  per hora (fins a un màxim de 10 hores). Mèrits 
+
+<u>acadèmics: fins un màxim de 10 punts</u> 
+
+Per titulació superior a la requerida: 
+
+- Graduat escolar o equivalent: 3 punt 
+
+- ESO o equivalent: 5 punts 
+
+- FP o equivalent: 10 punts
+
+<!-- pàgina 13 -->
+
+La qual cosa faig pública a Vilamaniscle, a data de la signatura digital. 
+
+Ramon Bonaterra Moltó Alcalde 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per RAMON BONATERRA MOLTÓ en data 27/12/2022
+

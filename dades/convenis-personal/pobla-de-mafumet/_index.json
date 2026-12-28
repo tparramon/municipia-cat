@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/lapoblademafumet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 7,
   "amb_text": 6,
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 43,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/18852"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18852",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2025-71cf1d",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 40,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/16825"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/16825",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2019-f1eb01",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/18845"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18845",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2016-970f35",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 16,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/16825"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/16825",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2014-79c6d2",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 19,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/18852"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18852",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2014-5107d1",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 23,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/18845"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18845",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2011-440330",
@@ -154,12 +160,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110719/BOPT_20110719_004_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110719/BOPT_20110719_004_017.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110719/BOPT_20110719_004_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110719/BOPT_20110719_004_017.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

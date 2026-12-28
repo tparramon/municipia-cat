@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "Certificat PLE 4.- Concessió de subvencions a entitats, associacions i grups polítics municipals per a l&#039;any 2023 (Exp. 9/2023)"
 url: "https://begur.eadministracio.cat/preview-document/4aa4911a-7016-43cb-ba5a-61103766629d"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn8lgPP8lY4iltNUI9MQTysOGyaPAQbMbC8P_F0R2GFj08BUUF3aVCoD72d8fYGbL2xBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJknZ6CsPC1VYXKJ3HvpmAaWPg4A8seIdY0eJbxz0bJryNlWI-Mxg_OhoYk0a19StkWxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 906
 extraccio: "text-natiu"

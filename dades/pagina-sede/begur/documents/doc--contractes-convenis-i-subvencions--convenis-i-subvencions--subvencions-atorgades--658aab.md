@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "CERTIFICAT PUNT 26 DE LA JGL 26-03-2024 -- Concessió directa de subvenció a l&#039;ASSOCIACIÓ TIRITA CLOWN (Exp. 3213/2023)"
 url: "https://begur.eadministracio.cat/preview-document/9e01cab7-304d-4476-844b-a01158385433"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrmmjTBh0NkohYpyovh--KZHSQ8VS9osDFKguUWFZM8Xa6LAJ8_JFhQEoZb9mp7Z8mxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqClEyWi3cerjRHZWHUDnPqJpN0F3zXkWBqHqDEzTFysgdT8Led1iWWenfMSQiKAc2xBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 520
 extraccio: "text-natiu"

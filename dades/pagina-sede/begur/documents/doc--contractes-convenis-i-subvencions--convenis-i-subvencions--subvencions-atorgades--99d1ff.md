@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "JGL 08-07-2025 - Certificat d&#039;acord PUNT 17 - Concessió directa de subvenció a la Fundació Vilagran Maristany (Exp. 4064/2024)."
 url: "https://begur.eadministracio.cat/preview-document/943d3186-f09d-4bad-97c2-f8d6b2285c01"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJml7zPP_sCrFb3Ians5LwxpSsKBMSxXzAVNzF9m4PPeTJ2_3AT1WrgYj2OawhNiSz2xBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj3Wfz63x6AxeT1QjVd4_X_jB9Dbe5ZlzzsVWlKQG8Da1-wII1OQVdrYaoFOVBrHHmxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 423
 extraccio: "text-natiu"

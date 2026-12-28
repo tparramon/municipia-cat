@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43137"
 titol: "ORDENANÇA REGULADORA 11 DE LES BASES DE CONVOCATÒRIA PÚBLICA PER A LA CONCESSIÓ DE PRESTACIONS D&#039;URGÈNCIA SOCIAL, DINS DE CADA EXERCICI ECONÒMIC"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/4a9226ba-119a-4752-b860-4f48a8130435"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvZlb9rrKueABO5R-1ATCkKnvdGyWNGfGM5DtluX4kP-4I7EZbL-Yo1QIUq5ZPGdGWxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrHfccXST1epS2BU5eT7JWca-hKEwkpyNdbQWJ-dmAcLVLLP0rQbeiaZE2ySfXGHdmxBcahb6P1Bdm4H3A-xDMzmK3dHBBD1NnntJkurgDD2ck82c40zDOA3JjpPL2KlEkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 6
 paraules: 2933
 extraccio: "mixt"

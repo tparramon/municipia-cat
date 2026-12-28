@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "CERTIFICAT PUNT 31 DE LA JGL 21-03-2023 -- Concessió de subvenció directa a la FUNDACIÓ PRIVADA ONCOLLIGA GIRONA (Exp. 9/2023)"
 url: "https://begur.eadministracio.cat/preview-document/92d65d16-3313-44a6-a957-a50d572a237b"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmr6ZjjPMuqfbAXRcxJhjsTwgjm0mage8py2oNBltuUIq82vmTm8nC-Xe0yHwFf6XWxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJktLcJM65wrPcXjk93SL69iBcj19FY9h0tecepzV4aA5LbuY5axVndOsb8OLDKvAFWxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 466
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI entre el CCBE i l&#039;Ajuntament de Begur de suport al Pla Local de Joventut, inclòs a la pròrroga al contracte programa per a l&#039;anualitat 2020 (EXP. 379/2020)"
 url: "https://begur.eadministracio.cat/preview-document/7868b8d0-a353-44f6-8a0f-c57dfcdf72ff"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk5h6zXeXW8ANRr2ZWtKFq5WNAaaSaeyDJzRvTPoNOP8T9muf24TJvH8HNX4GOFU4WxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkCnSP35uS3Pyi0WB3gbGQyLpY7aixxy6S7ZdTx2vsqHBQ_GdGNrWVkQ5GQVwQE4jmxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1166
 extraccio: "text-natiu"

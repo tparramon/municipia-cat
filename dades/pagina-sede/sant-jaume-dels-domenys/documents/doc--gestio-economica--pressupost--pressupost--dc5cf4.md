@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "certificat acord Ple 25052020 Període mig de pagament 4 t trimestre 2019"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/9fe4c851-80db-40f6-8913-e1df8793b002"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJotg6uE3Hs9x4z8quPAzVUAe_SWPW_WBXBoy-hwKiyJ2FZ1AlFNsbxZTzYi301OmGGxBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuWGxVp7X65VZx9R_hOdzwxwYXYgbR27dFfeElzzD5Fgn8yXEA3xXSDqBCg7thpnw2xBcahb6P1Bdm4H3A-xDMzmK3dHBBD1NnntJkurgDD2ck82c40zDOA3JjpPL2KlEkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1815
 extraccio: "text-natiu"

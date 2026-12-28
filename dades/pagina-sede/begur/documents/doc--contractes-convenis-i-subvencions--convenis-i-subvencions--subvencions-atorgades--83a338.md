@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "CERTIFICAT PUNT 28 DE LA JGL 20240416 28.- Concessió de subvenció directa al Club Ciclista Palafrugell per a l’any 2023. (EXP. 4029/2023)"
 url: "https://begur.eadministracio.cat/preview-document/0ecc87db-5d28-49fd-b1e9-2847c15d7805"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmxHzLlKNLJAJfASUd_3LsaP6vUUyMUeMWYcRJWzJbSnOK4Eo8mZ0h2iJVFLbzOfomxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjbL3r7pBe85R_5IRkb01KKG1tDnqIIfMRqwrheVQJcXSEfPWY38Nj8L1yKQglxfN2xBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 647
 extraccio: "text-natiu"

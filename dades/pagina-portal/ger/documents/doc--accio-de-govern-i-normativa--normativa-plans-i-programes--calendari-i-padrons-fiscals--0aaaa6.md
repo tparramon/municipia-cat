@@ -1,0 +1,40 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0aaaa6"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+municipi: "17078"
+titol: "Calendari i padrons fiscals per a l'any 2012 — Exposició al públic (BOPG 20)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2013/20/2013200749.pdf"
+data: "2013-01-29"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2013/20/2013200749.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/403247"
+pagines: 1
+paraules: 122
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Pàg. 68** 
+
+**Núm. 20 – 29 de gener de 2013** 
+
+# Núm. 749 
+
+## **AJUntAment de Ger** 
+
+_Edicte d’exposició pública d’un padró fiscal_ 
+
+En data 18 de gener de 2013, s’ha aprovat inicialment, per Decret d’Alcaldia núm. 07/2013 el padró fiscal de la taxa per la prestació del servei de subministrament d’aigua potable del municipi de Ger relatiu al quart trimestre de 2012. 
+
+D’acord amb la normativa legal vigent s’exposen al públic pel termini de quinze dies a efectes de que els interessats puguin formular les reclamacions que considerin oportunes. 
+
+En cas de presentar-se’n cap es considerarà definitivament aprovat. 
+
+Ger, 18 de gener de 2013 
+
+Alfons Casamajó i Carrera Alcalde 
+
+**Administració Local** Ajuntaments
+

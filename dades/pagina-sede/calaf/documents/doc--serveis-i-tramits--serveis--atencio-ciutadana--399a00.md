@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08031"
 titol: "Carta de serveis aigues"
 url: "https://calaf.eadministracio.cat/preview-document/9fefbe8a-fc5d-44e1-bde2-3f7fe251939d"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvy3aCgZ71iltwVj9zBWBx0GiNaT8PHRy9VSa_wyh3HhmniE7QlwworSONZKK83nWGxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtjQDroKP0H8e4V32DqOdfat7cS81iSsbDG2PoosxMGz_R48hCVZ1v_h-Q5sVMf32mxBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 9
 paraules: 1363
 extraccio: "text-natiu"

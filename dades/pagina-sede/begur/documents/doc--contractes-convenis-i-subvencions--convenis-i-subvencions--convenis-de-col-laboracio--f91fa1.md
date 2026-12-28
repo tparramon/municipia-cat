@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI de col·laboració entre l&#039;Administració de la Generalitat, mitjançant el Departament d&#039;Ensenyament i l&#039;Ajuntament de Begur per a sufragar les despeses de conservació, neteja i vigilància de l&#039;Escola Els Àngels de Palamós (EXP. 5/2018)"
 url: "https://begur.eadministracio.cat/preview-document/915db2ca-5fe0-4381-bb4d-48c7277630fb"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlRS8LRZDMRfToSRyiR-bsx0LRx03tbf-zCuGjIzKjyBW2ezqiclYQMw44LFRJwioGxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlSRA8WZUQKHJitb8iAx4Y-wBCI_hluY7TaqZwlw5OxHrfsMbSj0azx1ENeIlLW4FWxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 6
 paraules: 1436
 extraccio: "mixt"

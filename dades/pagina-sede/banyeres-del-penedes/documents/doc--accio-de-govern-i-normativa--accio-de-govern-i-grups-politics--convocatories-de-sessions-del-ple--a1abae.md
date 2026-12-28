@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43020"
 titol: "DECRET 2022-0040 [Decret d&#039;Alcaldia ajut urgència social OT]"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/c6da74dd-9f76-4f6b-8a9f-d0d3373c3667"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnLRJ21nUF-Ngg4cKsMM4PqQs-2_hLLU8zVSfHFjRGp3HADQQT2fITPW18SuGnkksWxBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr97Wto9h6yfA619ZfiVLPerjOcGm1yUEqYhLsIo_4CxQ3krnpfOu8b8KvrddAR3SGxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1654
 extraccio: "text-natiu"

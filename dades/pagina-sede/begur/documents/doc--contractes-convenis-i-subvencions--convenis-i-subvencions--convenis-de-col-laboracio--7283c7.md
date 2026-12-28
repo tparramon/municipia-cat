@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI entre l’Ajuntament de Begur i l’Agrupació Esportiva Mic Football per a la celebració del torneig de futbol base MIC - Mediterranean International Cup (EXP. 2658/2019)"
 url: "https://begur.eadministracio.cat/preview-document/d07980e7-66dd-4d4d-86a3-c569f8e53ead"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJodRmFXLkC0GIT1MgL-TlCPu0C_56Fg95TSFZY2CD2o3wlO8ijajL0nTYXR_4VXPgGxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjSyi1yZqrb92gb5nRYxyMSrOZjko5nRyBAQKHEoiW5ldHIr6grn7sESCSmVihumBWxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1466
 extraccio: "ocr"

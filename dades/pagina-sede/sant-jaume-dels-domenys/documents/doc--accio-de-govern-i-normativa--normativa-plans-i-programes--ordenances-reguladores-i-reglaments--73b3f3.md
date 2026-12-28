@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43137"
 titol: "10 ORDENANÇA REGULADORA DE LES BASES PER A LA CONCESSIÓ DE SUBVENCIONS A ENTITAS I ASSOCIACIONS SENSE ÀNIM DE LUCRE DEL MUNICIPI"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/5cb8a3b8-91a6-47e0-806c-58fc7d7a51cd"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJju5Zbv0zGd9pkDVP6OPxxdYFkwe2L6xayyMB6qXj4Yck2bMvtt0myVgg6Sxm4OkTGxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiNU-0yTwglcW8hUcmzlSVb8tfpDDMBUTN-TmLuEE1rvAGXt6xSXmz-3YSk-EuPJGWxBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1727
 extraccio: "text-natiu"

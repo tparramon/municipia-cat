@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43020"
 titol: "Anunci BOPT Bases i convocatòria d&#039;ajudes per a la rehabilitació de façanes"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/019ee5b8-7a0f-4389-b661-31925a3d2bef"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm2vkFyzMJoE2sICHO4KEHVwuUhXiKuGFT1pkt3o107hhn2B-KjSj5VK6mggrzkOsWxBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgkS9g8bfMMaqv_yroGyeeTXXp2ijeuW829bjnxQ00uugS0P-FMnfKmLIY2dqRXgNmxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 2181
 extraccio: "text-natiu"

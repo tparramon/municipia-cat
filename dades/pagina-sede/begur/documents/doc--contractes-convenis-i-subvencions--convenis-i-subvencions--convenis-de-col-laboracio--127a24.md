@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI adhesió al marc de Col•laboració entre el Departament de Governació i Administracions Públiques, per a l’impuls i el desenvolupament de la interoperabilitat dels sistemes d’informació (EXP. 468/2020)"
 url: "https://begur.eadministracio.cat/preview-document/45fce286-8016-4930-bfba-533e67dd773b"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJto3TS2V5EnK1pqaSkKrp9xYAhnJxeHvnAghroS-PgUa1poKNwwPtiK1583jlokUL2xBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvKGH4DHr5ZwJbmetY54jq4GkOiO56loCpLlaO_x1tetsAyE_7G8OE3hUYYzaqykfmxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 8
 paraules: 3037
 extraccio: "text-natiu"

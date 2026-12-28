@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "43020"
 titol: "PROJECTE DE CATALOGACIO BCIL CELLER COOPERATIU"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/b78480bf-deda-4c70-9ed4-c31d7d4c2ed4"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqJpKdmULb0Y8-0my0bYw-cYIodi0deNYu1mhuXSpdEhplNZZRkluOTgR-nKA-5UuWxBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmzvnezIo6CtdXE5V7ALE0el31_-xX89Fw3GWTutG9W5X0qS_7iJSJOy4FDL7c2WWGxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 45
 paraules: 2998
 extraccio: "text-natiu"

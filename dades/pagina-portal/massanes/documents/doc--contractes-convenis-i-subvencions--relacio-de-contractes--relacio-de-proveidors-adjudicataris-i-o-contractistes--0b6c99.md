@@ -1,0 +1,280 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--0b6c99"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes"
+municipi: "17101"
+titol: "2021"
+url: "https://seu-e.cat/documents/4762797/11276845/prove%C3%AFdors_2021.xlsx/8f9d54e0-4921-4c5e-a955-e0613aa75016"
+data: "2021"
+pdf: "https://seu-e.cat/documents/4762797/11276845/prove%C3%AFdors_2021.xlsx/8f9d54e0-4921-4c5e-a955-e0613aa75016"
+pagines: 1
+paraules: 1414
+extraccio: "xlsx"
+motor: "6"
+---
+TERCER | NOM | IMPORT CONTRACTACIÓ | NÚMERO DE FACTURES | TEXT EXPLICATIU
+
+B55345383 | 24 HOURS ENGINEERING SLP | 15860.98 | 15 | Enginyer tècnic assessor municipal
+
+A87623971 | ACSOL ENERGIA GLOBAL SA | 45652.74 | 89 | Subministrament elèctric
+
+A17207168 | AGLOMERATS GIRONA SA | 90353.35 | 3 | Arranjaments temporal Glòria i reconstrucció pas sobre reira Sta. Coloma accés estació tren Maçanet-Massanes
+
+4035XXXXX | AGNES CABEZAS HORNOS | 2117.5 | 2 | Taller audivisual per a joves
+
+B62617311 | AGRICOLES I FORESTALS JOMABI SL | 10022.040000000001 | 3 | Sega i desbrossament camins municipals
+
+B17747072 | AGRO BREDA SL | 70.900000000000006 | 3 | Alimentació
+
+B17455015 | AGROBOTIGA EL MAGATZEM SL | 1491.92 | 13 | Pinso colònia gats
+
+B17140906 | AGROSALVI SL | 158.56 | 1 | Material jardineria
+
+N0681942I | ALPI INVESTMENT OOD | 8.99 | 1 | Espècies taller ratafia
+
+W0184081H | AMAZON EU | 162.46 | 10 | Varis
+
+B63496053 | AMBIENS GESTIO DE RECURSOS AMBIENTALS SL | 5302.43 | 3 | Pla tècnic porta porta
+
+A43053974 | APARCAMENTS MUNICIPALS DE TARRAGONA SA | 4.5 | 1 | Paking reunió AMI
+
+4026XXXXX | ARQUE RIBAS MIQUEL | 11857.58 | 12 | Planxista
+
+B85294916 | ARSYS INTERNET SLU | 30.25 | 1 | Renovació anual domini Massanes.org
+
+B55155345 | ASSESSORIA JURIDICA LLEAL TULSA SLP | 1815 | 1 | Assessorament jurídic
+
+V64581812 | ASSOCIACIO ADM.COOPERACIO POL.IND.MASSANES | 16934.88 | 7 | Quotes associació
+
+G66436064 | ASSOCIACIO CATALANA MUNICIPIS I COMARQUES | 154 | 1 | Quota associació
+
+G67132720 | ASSOCIACIO CULTURAL ACTURA | 700 | 1 | Sant Jordi 2021
+
+G55294367 | ASSOCIACIO DE CANTANTS DE CABOTATGE | 850 | 1 | Sant Jordi 2022
+
+G66760687 | ASSOCIACIO DE PROJECTES TEATRALS I CULTURALS LA PUBLICA | 484 | 1 | Taller de teatre joves
+
+G65739930 | ASSOCIACIO MUNICIPIS PER LA INDEPENDENCIA | 75.5 | 1 | Quota associació
+
+G17649245 | ASSOCIACIO TURISME LA SELVA | 214.24 | 2 | Quota associació
+
+B17753930 | AUTO TALLER PAYAS SL | 288.45 | 2 | Mecànic
+
+B60416302 | AUTOCARS BARRERA SL | 7170.3 | 13 | Servei de transport
+
+A62890827 | AUTOPISTAS CONCESIONARIA ESPAÑOLA SA | 3.4 | 1 | Autopisata reunió AMI
+
+4553XXXXX | BIGAS VIDAL JOAN | 2189.0500000000002 | 10 | Material oficina
+
+A08665838 | BON PREU SAU | 49.33 | 2 | Material de neteja
+
+A08663619 | CAIXABANK SA | 172.03 | 6 | Devolucio rebuts padrons
+
+B17292426 | CAIXABANK SA | 2340 | 2 | Gasoil C Ajuntament
+
+B63349229 | CARNS I EMBOTITS TORRA SL | 53.17 | 1 | Taller ratafia
+
+4553XXXXX | CASAS TORRENT MARIANO | 246.4 | 1 | Taller intercanvi cromos
+
+B17045618 | CHAPER SL | 94.67 | 1 | Senyal de trànsit
+
+A28354520 | CIA ESPAÑOLA DIST.PETROLEOS | 18 | 2 | Benzina
+
+B40576647 | CLOUDES MARKETING SL | 36.950000000000003 | 1 | Taller ratafia
+
+B17948548 | COMAS CALLS VINATERIA SL | 297.8 | 2 | Taller ratafia
+
+B17694530 | COMERCIAL PAPERERA I MATERIAL OFICINA SL | 588.05999999999995 | 1 | Material per l'arxiu municipal
+
+4417XXXXX | CONCEPCION ORTEGA VAZQUEZ | 245.72 | 1 | Roses Sant Jordi
+
+P0800158H | CONGIAC (CONSORCI GESTIO INTEGRAL AIGUES DE CATALUNYA) | 200 | 1 | Quota activitat
+
+P6700002F | CONSELL COMARCAL DE LA SELVA | 313355.05 | 177 | Liquidacions i taxes serveis ccs
+
+Q0801175A | CONSORCI ADMINISTRACIO OBERTA CATALUNYA | 378.3 | 4 | Certificat CDA Servei Mig i T-Cat
+
+F46078986 | CONSUM S COOP.V | 176.86 | 6 | Alimentació
+
+B55284533 | CONTROLPLAGA QUALITY SERVICES SL | 943.8 | 3 | Tractament preventiu contra el mosquit tigre
+
+B64680200 | CRITERIA SISTEMAS SL | 580.79999999999995 | 1 | Manteniment anual
+
+B67152173 | CROUS EXPERT SL | 434.39 | 1 | Cons reflectants
+
+7935XXXXX | CRUELLS BOIX MARC | 3659.15 | 11 | Electricista
+
+B62053806 | CULTIUS PONÇ SL | 358.63 | 5 | Material jardineria
+
+B64915903 | DBA MANAGEMENT CULTURAL SL | 4235 | 1 | Actuació orquestra festa major
+
+B17782343 | DPS GIRO-CONSULTING SL | 1117.8 | 24 | Lloguer equipament wifi
+
+A64894736 | DULECENTRE SA | 129.74 | 1 | Kit recollidor deixalles
+
+B60565785 | EI COMERCIAL TORDERA | 119.79 | 1 | Canviar aixeta parc infantil
+
+B82846825 | ENERGIA XXI COMERCIALIZADORA DE REFERENCIA SLU | 18264.45 | 130 | Subministrament elèctric
+
+B17861543 | ENGINYERIA ENERGETICA GIRONINA SL | 1300.75 | 1 | Honoraris avantprojecte xarxa calor i caldera biomassa
+
+S5800004C | ENTITAT AUTONOMA DIARI OFICIAL I PUBLICACIONS | 873.6 | 4 | Taxa publicació anuncis
+
+B01834340 | ESPECTACLES GIRONA 2020 SL | 2964.5 | 1 | Actuació infantil
+
+A50878842 | ESPUBLICO SERVICIOS PARA LA ADMINISTRACION SA | 1683.42 | 1 | Subscripció
+
+A08552770 | ESTACIO AUTOBUSOS MANRESA | 6.75 | 1 | Pàrquing assamblea CONIGIAC
+
+B17431891 | EXCAVACIONS ROSELL SL | 847 | 1 | Neteja riera
+
+Q2826004J | FABRICA NACIONAL DE MONEDA Y TIMBRE-REAL CASA DE LA MONEDA | 16.940000000000001 | 1 | Certificat
+
+G08797771 | FEDERACIO DE MUNICIPIS DE CATALUNYA | 132.06 | 1 | Quota associació
+
+B55027775 | FLC SUMINISTRES CAPELLADES SL | 1955.75 | 13 | Material
+
+B33382433 | GAM ESPAÑA SERVICIOS DE MAQUINARIA SL | 772.14 | 2 | Festa major
+
+B01668110 | GASIB SOCIEDAD IBERICA DE GAS LICUADO SL | 2075.13 | 1 | Gas liquat calefacció
+
+B55043962 | GIROGAS PLUS SL | 149.97999999999999 | 1 | Revisió gas propà
+
+B63768550 | HAPPYLUDIC PLAYGROUND AND URBAN EQUIPMENT SL | 18482.75 | 1 | Renovació parc infantil
+
+B17084278 | HERMANOS ALUM SL | 11144.44 | 1 | Servei recollida escombraries desembre
+
+A17374547 | HERMES COMUNICACIONS SA | 1078.96 | 12 | Quota publicitat i subscripció
+
+B17387770 | HIDRAULICA CATALANA DE MANTENIMENT SL | 62260.39 | 20 | Manteniment i instal·lació aigua
+
+B66000126 | IMPREMTA MAES SL | 1689.13 | 5 | Material impremta
+
+B17016718 | INDUSTRIES LINDAMER SL | 3644.86 | 16 | Material de neteja
+
+B17691270 | INFORMATICA LA SELVA SLU | 3343.34 | 24 | Manteniment i renting fotocopiadora
+
+B40660201 | INITKITS SAFEGO SL | 39.880000000000003 | 1 | Reis 2022
+
+A58715954 | INMOBILIARIA MINORSA SA | 10.9 | 1 | Pàrquing assamblea CONIGIAC
+
+A17050063 | INSTALACIONES ELECTRICAS CAT SA | 399.34 | 1 | Subministrament i instal·lació quadre comptador trifàsic
+
+B17813882 | INSTALGAS INSTAL.LACIONS PETROLÍFERES SL | 508.2 | 1 | Contracte manteniment petrolifer i conseller
+
+B63864078 | JANIL ALIMENTACIO SL | 891.94 | 3 | Alimentació
+
+B55161491 | JET AUTORECAMBIOS SL | 28.29 | 1 | Fundes i bombetes cotxe
+
+4773XXXXX | JOAN GOMEZ WILKINSON | 11391.77 | 13 | Informàtic i material
+
+4029XXXXX | JOAN MARTI ROSSELL | 252.44 | 1 | Alimentació
+
+4030XXXXX | JORDI BRUSSOSA ROCA | 4356 | 1 | Bestreta redacció projecte instal. Elect.
+
+B17699109 | JOSEP CUSACHS ALBO SL | 432.28 | 3 | Antivirus i web municipal
+
+4028XXXXX | JOSEP MATAS BALAGUER | 822.8 | 1 | Prestació serveis delegat protecció de dades (DPD)
+
+7761XXXXX | JOSEP MERCADER MOLINS (FLORISTERIA PETALS) | 150 | 1 | Roses Sant Jordi
+
+A60195278 | LIDL SUPERMERCADOS SAU | 16.760000000000002 | 1 | Alimentació
+
+B08610610 | LIMPIEZA ALCANTARILLADOS ESCOBAR SL | 1734.7 | 4 | Neteja
+
+B17444290 | LLEAL TULSA & ASSOCIATS SL | 2047.09 | 20 | Assessoria jurídica
+
+4051XXXXX | LUNA MERINAS ANTONI | 138.05000000000001 | 2 | Bosses halloween i tio
+
+B64894835 | MARESMOVIL SL-CADERE | 222.79 | 1 | Duplicat claus cotxe
+
+4150XXXXX | MARGARITA MOLL PONS | 3232.89 | 1 | Treballs topogràfics
+
+7930XXXXX | MONTSERRAT AMAT LACHICA | 74.84 | 1 | Manteniment fotopies
+
+1679XXXXX | MARIA ELISA ANDRES ROMERO | 89.19 | 1 | Notes simples inventari camins
+
+4622XXXXX | MARIA CARMEN FUENTES MILLAN | 60.85 | 1 | taxes apel·lació recurs
+
+4031XXXXX | MASSAGUER PUIGDEMONT JOAQUIM | 1839.2 | 1 | Col·locació i retirada New Jersey polígon industrial
+
+B60768900 | MOVITEL COMUNICACIONES SL | 15 | 1 | Duplicat tarjeta
+
+B63576706 | NADAL COL.LECCIO SL | 4154.5 | 1 | Lots de nadal
+
+B98197916 | NOVATILU SLU | 1239.26 | 2 | Pal càmara vigilància i farola
+
+B65631962 | NORDESTE SERVICIOS INTEGRALES 2003 SL | 145.19999999999999 | 1 | Festa major
+
+A40007460 | OCA INSPECCION CONTROL Y PREVENCION SAU | 239.7 | 1 | Inspecció enllumenat públic
+
+B64345150 | ON EN MARCHA SEGURIDAD Y VIGILANCIA SL | 232.32 | 1 | Festa major
+
+B63368401 | PAIGO PROTECCIO CONTRA EL FOC SL | 724.79 | 5 | Extintors
+
+B66577099 | PIPPOL TELEFONIA CLOUD PROFESIONAL SL | 2955.84 | 44 | Servevis telefonia
+
+A17063579 | PROVEIMENTS D'AIGUA | 5494.97 | 2 | Manteniment i reparacions aigua
+
+B64076482 | QUIRON PREVENCION SLU | 974.93 | 4 | Revisions mèdiques
+
+A25009192 | RED ESPAÑOLA DE SERVICIOS SAU (RESSA) | 1973.7 | 12 | Benzina vehicles
+
+B25607888 | REMOLQUES SPEEDREM SL | 3775.2 | 1 | Remolc basculant
+
+A28076420 | REPSOL BUTANO SA | 139.80000000000001 | 1 | Butà
+
+F55279665 | RESILIENCE EARTH SCCL | 11158.02 | 3 | Projectes
+
+A25040361 | RESTAURANT ELS ALAMUS CARBURANTS SEGRIA SA | 26 | 1 | Menú fira Municipalia
+
+B64040199 | RETROCOLL 2006 SL | 3000.8 | 3 | Arranjament camins
+
+4553XXXXX | ROMA TORRAS MARC | 851.36 | 6 | Mecànic
+
+B66301599 | RONG FA SLU | 13.7 | 1 | Taller ratafia
+
+3876XXXXX | ROVIRA TORRENT QUIRZE | 18972.8 | 10 | Arrenjaments
+
+B98319544 | RUBY ABALORIOS SL | 22.43 | 3 | Reis 2022
+
+4553XXXXX | SALA TORRENT CARLOS | 188.92 | 3 | Material
+
+7930XXXXX | SALVADOR SALA TORRENT | 169.4 | 2 | Retirar anal i camió grua
+
+B17071200 | SEGURETAT I CONTROL EMPORDA SL | 537.24 | 2 | Quota
+
+B55134969 | SELVAMETALL SL | 1029.22 | 3 | Material de matall
+
+B62175575 | SERVEIS VIALS DEL VALLES SL | 3245.83 | 3 | Senyals
+
+A83052407 | SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS SA | 1401.84 | 12 | Franqueig pagat
+
+G28029643 | SOCIEDAD GENERAL DE AUTORES Y EDITORES | 77.680000000000007 | 1 | Carnaval 2020
+
+4032XXXXX | SOLER FITO MARTA | 937.99 | 1 | Honoraris arquitecte
+
+B17767302 | SOTRAC GESTIO CULTURAL SLU | 5429.05 | 3 | Casal estiiui
+
+B61607842 | TALLERS AGRICOLA TORDERA SL | 1590.5 | 6 | Material agrícola
+
+B41915521 | TELECAJAS A DOMICILIO SL | 53.78 | 1 | Reis 2022
+
+A82018474 | TELEFONICA DE ESPAÑA SAU | 3849.55 | 47 | Telèfon
+
+A78923125 | TELEFONICA MOVILES ESPAÑA SA | 491.54 | 12 | Telèfon
+
+B67542902 | TENYI888 SL | 15.85 | 1 | Paper de regal
+
+B55257687 | TOTTEX UNIFORMES SL | 314.52 | 6 | Uniformes de treball
+
+A28161396 | TUV SUD ATISAE SAU | 191.1 | 4 | Revisions ITV
+
+VARIS | 146.38 | 6 | Varis
+
+3728XXXXX | XAVIER CAMPILLO BESSES | 3399.6 | 1 | Inventari de camins
+
+B64431422 | VISIO SOLAR SL | 3184.1 | 1 | Instal·lació caldera biomassa i xarxa de calor
+
+7935XXXXX | VIVES CAMUS CARLES | 56.87 | 1 | Festa major

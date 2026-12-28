@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "ANUNCI Concessió de subvenció directa al Club Ciclista Palafrugell per a l’any 2022. (EXP. 815/2022)."
 url: "https://begur.eadministracio.cat/preview-document/54c18e2e-efc0-47c9-b914-e4309c558017"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi0vy-mbLl2mQJr7JgxTik4tve_C259rVEdoEsR75eHgOuU4XdiEZWywoNo75ZfRwWxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqOVeu89-tTvDak0QkaLpZg5s6zjVS4Q1zuUyv_Dt76guQ1gbxwarlKKBNtPD7j9gmxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 436
 extraccio: "text-natiu"

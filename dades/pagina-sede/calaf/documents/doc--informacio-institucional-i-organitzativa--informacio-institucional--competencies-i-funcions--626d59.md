@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Acta comitè antifrau 14_04_26"
 url: "https://calaf.eadministracio.cat/preview-document/20f9eb50-099a-471c-8b1f-c555cc0bb83b"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq5pJqdeyybqa2yzCv1xb1oBblCz8Fnz9goi02c_hM1GrbOpk-o1eecNnj8fyZgxDmxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmK7LEiRQtezsvflXnipYSbfez6nfPe7n6WZnt-VaE3THTE2kCyPgj-qxQizH-tgvmxBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 1850
 extraccio: "text-natiu"

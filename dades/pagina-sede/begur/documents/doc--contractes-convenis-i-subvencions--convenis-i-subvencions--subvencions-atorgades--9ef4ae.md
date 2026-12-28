@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "CERTIFICAT PUNT 15 DE LA JGL 11-04-2023 -- Abonament de part de subvenció a l&#039;ACIT. Segona Bestreta (Exp. 416/2022)."
 url: "https://begur.eadministracio.cat/preview-document/e9216a0f-537c-45ec-b512-12b2ae01ddc3"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkjjX9s6tQy4lwB0jXT9uH_sMvYDONJjikrDbrDdR0rYtHHeSeHv4i2GxiiB-5R6ymxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtU6Qf1qQCoxHZA8Tj6sByBy5xzw5-oHPgGaV3JSoF1LYmlA3vg-YR7DMUu5sljXpmxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 463
 extraccio: "mixt"

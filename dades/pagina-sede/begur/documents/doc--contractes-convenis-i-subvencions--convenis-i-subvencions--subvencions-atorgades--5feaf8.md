@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "CERTIFICAT PUNT 24 DE LA JGL 05-03-2024 -- Aprovació de bestreta de subvenció (Exp. 3213/2023). CLUB DE FUTBOL BEGUR"
 url: "https://begur.eadministracio.cat/preview-document/edf810b7-8ab8-4882-a943-580d1ab5dafd"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo97N65EtqsBJZ812Qd28fV9brMferTF4x-aoA2ZZr-OJetSBNPk53uQIsLnH7l3dmxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj04U2LE1UnsvNt68_RDTKnk5kpuZ2YssxwUZVzW2JQlwJmiUZ3Po_jl3AimYhD-TmxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 443
 extraccio: "text-natiu"

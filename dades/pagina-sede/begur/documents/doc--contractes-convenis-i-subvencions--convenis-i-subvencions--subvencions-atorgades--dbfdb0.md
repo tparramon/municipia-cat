@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "ANUNCI Concessió de subvenció directa a l’entitat FUNDACIÓ PÚBLICA JOSEP PALLACH (Exp. 1498/2023)"
 url: "https://begur.eadministracio.cat/preview-document/095b0d17-b67e-47db-b26d-361e5d3a8aed"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg1tbNOrtENdz0kLBrXiTCzJaxvRm1tcLKLiY5iMRTqlehbH_qw63MDWGnwyLN8hfmxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp3efvdUdlTwK5shtkRUk4ytTV1kEpKprkba43-ae3OEVTIGmABtTNCSuE88f-a0s2xBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 605
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "43137"
 titol: "Acta comissió informativa urbanisme 2 14092026 TRANSPARÈNCIA"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/3ced2d83-ea6a-4f53-92d0-3103f5460175"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo6fkC3XsHXq5dEdmRnk1l9woTwjAqIZ-wlGs-HenCwvJ7lqqWkOm0PlCOGomksJCGxBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuNra788SJDlL5q6ctLCmzIpXl-LFQQoYP-MExDsu88TLBjYV4LJfHG3QACOFt8r6WxBcahb6P1Bdm4H3A-xDMzmK3dHBBD1NnntJkurgDD2ck82c40zDOA3JjpPL2KlEkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 8
 paraules: 3430
 extraccio: "text-natiu"

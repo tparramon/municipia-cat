@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43137"
 titol: "07 ACTA SESSIÓ ORD COMISSIÓ AIGUA 3 FEBRER 2022"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/eb9d4063-3994-4385-89dd-cf01a8187d0b"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv0J5tiJjPbeSOZt_u7Jj2s3HW7dgxd4yU-frOChEQSO7095kjNUCD19CW6K94nQwWxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJikCXDIrHROUxeQ8j_ShtTbsCK9THNXpfJ1xLrScobz3UjWeF_ULIWca_MgWZ3eiY2xBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 1137
 extraccio: "text-natiu"

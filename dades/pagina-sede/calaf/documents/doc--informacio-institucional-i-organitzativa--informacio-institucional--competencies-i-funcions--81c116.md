@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Certificat acord de ple aprovació periodicitat plens"
 url: "https://calaf.eadministracio.cat/preview-document/e31d5273-b0ab-4734-b2da-42ab06f4339a"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvv_7ayG00QLrr7vbnVEtRQNqUyLZo9PBtcNMleLDz9LqmOS2c_zxBR5ElztFt86oGxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmasQzv57jGtMMBbbDF2XLYegrjQPDrkq1dE4Agk4Lx_GLLT-J2kGZaAc9hz2lyj92xBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 692
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "17013"
 titol: "ANUNCI Concessió de subvenció a l’Entitat Urbanística de Conservació Casa de Campo. (EXP. 1344/2022)"
 url: "https://begur.eadministracio.cat/preview-document/12302669-40c0-4dd6-8235-5809d71c6975"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtbx_9g8EOJOXP-HMFrbKitcph0RUJBqYy_rNqUorVKiBAr8yAMWYEfasMVAzCBDPmxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvTTunF6V3jlBBvvBgulZhgMqzJfOx0DBVfWRJmOJAmM90n9Mo-wW2XkDEusPDyZk2xBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 370
 extraccio: "text-natiu"

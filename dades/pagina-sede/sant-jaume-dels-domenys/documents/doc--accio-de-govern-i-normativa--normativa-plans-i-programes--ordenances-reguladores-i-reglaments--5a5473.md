@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43137"
 titol: "02 ORDENANÇA REGULADORA BASES PER A L’ATORGAMENT DE SUBVENCIONS PER A L’ADQUISICIÓ DE LLIBRES DE TEXT"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/8c24ae74-ba5f-45a9-92f6-8bf6e81db423"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvjcKbMGgrtAWKuEO-58RxaA2Ik-QaoXd3SfKiUFpALF5nPVYVJt4E9qPmOWiYtNc2xBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJimEcPppTwmoL4C5AwyLItqLh3BSTeSMdDtyQpZx4IiDD9sVcOyPoYvJKoBQm6I4sGxBcahb6P1Bdm4H3A-xDMzmK3dHBBD1NnntJkurgDD2ck82c40zDOA3JjpPL2KlEkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 1099
 extraccio: "text-natiu"

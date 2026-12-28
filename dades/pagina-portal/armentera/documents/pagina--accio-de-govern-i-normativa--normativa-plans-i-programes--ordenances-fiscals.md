@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17011"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/armentera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 175
+paraules: 221
 extraccio: "html"
 motor: "6"
 ---
@@ -54,3 +54,8 @@ Ordenança fiscal 14 reguladora de la recollida d’animals abandonats.
 | Resum | Data publicació | Enllaç |
 | --- | --- | --- |
 | TEXT REFÓS ORDENANCES FISCALS, PREUS PÚBLICS I PRESTACIONS PATRIMONIALS DE CARÀCTER NO TRIBUTARI | 05-08-2024 | [https://larmentera.emunicipis.ddgi.cat/OAC/download/78e42b5d-0fd1-4662-ad70-8f351ef0a69a](https://larmentera.emunicipis.ddgi.cat/OAC/download/78e42b5d-0fd1-4662-ad70-8f351ef0a69a) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-04-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20586281) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-10-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18360556) | True |

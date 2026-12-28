@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Josep Casulleras i Closa - Declaració de béns i activitats regidors/es Calaf"
 url: "https://calaf.eadministracio.cat/preview-document/f13f4ea9-6e9d-4f6e-be6b-eede4fa8188b"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJux-Qnwyn3IuvZxhxX4UjxX3kUhKyDyq8VAmQzS1cOanBNTssGBaJCYG8znTKTVNyGxBcahb6P1Bdm4H3A-xDMy3Zi-WxlxK0awWlA2uFwGwH0PxU3Y2oTNAxyXGysshGC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp2eRqzEPdMboOtQ6cf29wu44g1htvRogLpiKyB-b1cVqmFDBHpoGypZNOsBhaTXG2xBcahb6P1Bdm4H3A-xDMzi0XppI6jRIzLwZ9-5IFufhFXDhmd163HS0aFLRspNwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 842
 extraccio: "mixt"

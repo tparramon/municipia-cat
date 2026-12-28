@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 146,
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7e4402",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "25242",
+   "titol": "pladepagaments",
+   "url": "https://seu-e.cat/documents/836152/0/pladepagaments/8afbcd42-e07c-4461-800a-5a963139503c",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/836152/0/pladepagaments/8afbcd42-e07c-4461-800a-5a963139503c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 1316,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "9fe847d9248c419b66bb011aa0c8d1e2789f1120fc48a4530f25e87f4abb98fd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7e4402.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--12bda9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -2227,24 +2245,6 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a39923.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7e4402",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "25242",
-   "titol": "pladepagaments",
-   "url": "https://seu-e.cat/documents/836152/0/pladepagaments/8afbcd42-e07c-4461-800a-5a963139503c",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/836152/0/pladepagaments/8afbcd42-e07c-4461-800a-5a963139503c",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 1316,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "9fe847d9248c419b66bb011aa0c8d1e2789f1120fc48a4530f25e87f4abb98fd",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7e4402.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--cbd42c",
@@ -2302,6 +2302,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--37f5bd.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--dcf604",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "25242",
+   "titol": "plecclausulesplaçamajor",
+   "url": "https://seu-e.cat/documents/836152/9123020/plecclausulespla%C3%A7amajor.pdf/fe247f28-85cd-4721-bdf5-25bd8eea11ea",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/836152/9123020/plecclausulespla%C3%A7amajor.pdf/fe247f28-85cd-4721-bdf5-25bd8eea11ea",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant",
+   "paraules": 16247,
+   "pagines": 35,
+   "extraccio": "text-natiu",
+   "sha256": "5e897318389bfdbcef2e4a22c49a95b40a3983791df7e94d7a7b18e6a74d3378",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--dcf604.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--dc8b79",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
@@ -2336,24 +2354,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--6e4084.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--dcf604",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-   "ine": "25242",
-   "titol": "plecclausulesplaçamajor",
-   "url": "https://seu-e.cat/documents/836152/9123020/plecclausulespla%C3%A7amajor.pdf/fe247f28-85cd-4721-bdf5-25bd8eea11ea",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/836152/9123020/plecclausulespla%C3%A7amajor.pdf/fe247f28-85cd-4721-bdf5-25bd8eea11ea",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant",
-   "paraules": 16247,
-   "pagines": 35,
-   "extraccio": "text-natiu",
-   "sha256": "5e897318389bfdbcef2e4a22c49a95b40a3983791df7e94d7a7b18e6a74d3378",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--dcf604.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--0e2c56",

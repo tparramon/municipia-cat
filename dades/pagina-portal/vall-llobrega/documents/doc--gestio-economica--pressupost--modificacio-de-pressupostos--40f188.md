@@ -1,0 +1,38 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--40f188"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "17209"
+titol: "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 3/24 (BOPG 136)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2024/136/202413606213.pdf"
+data: "2024-07-15"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2024/136/202413606213.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/16626232"
+pagines: 1
+paraules: 195
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<u>Ajuntament de Vall-llobrega</u> 
+
+
+# **<u>ANUNCI</u>** 
+
+El Ple de l’Ajuntament de Vall-llobrega en sessió de data 9 de juliol de 2024 ha aprovat inicialment la modificació de crèdits número 3 del pressupost de l’exercici 2024, per la qual cosa d’acord amb el que preveu l’article 169.1 del Real Decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora de les bases de règim local, s’exposa al públic pel termini de quinze dies des de la publicació d’aquest anunci al BOP, durant el qual els interessats podran examinar-lo i formular les al·legacions que considerin oportunes 
+
+Si transcorregut aquest termini no s’ha presentat cap reclamació l’aprovació inicial esdevindrà definitiva sense necessitat de nou acord. 
+
+L’Alcalde, 
+
+Rufino Guirado Iruela 
+
+Vall-llobrega, signat i datat segons signatura electrònica 
+
+
+Ajuntament de Vall-llobrega. Plaça de la Vila, 3 17253 Vall-llobrega (Girona) Telf. 972315464   www. Vall-llobrega.cat <u>ajuntament@vall-llobrega.cat    Sig</u> Document signat per Rufino Guirado Iruela en data 10/07/2024 
+
+<u>Signat per:</u> Diputació de Girona
+

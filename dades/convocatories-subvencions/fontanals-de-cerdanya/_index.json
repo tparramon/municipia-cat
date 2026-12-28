@@ -14,15 +14,15 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/fontanalsdecerdanya/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 9,
-  "amb_text": 2,
-  "sense_document": 2,
+  "amb_text": 4,
+  "sense_document": 4,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 5,
-  "pagines": 2,
+  "errors": 1,
+  "pagines": 15,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-87ec0d",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-82a95a",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-5ab95c",
@@ -96,51 +99,54 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "fontanals.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-93d4f1",
    "titol": "Ajuts extraordinaris a les activitats de bar-restaurant i determinats establiments turístics del municipi, que hagin vist afectada la seva activitat en el marc de la Resolució SLT/3397/2020, de 22 de desembre (COVID-19) — Convocatòria — BDNS: 549364 (BOPG 35)",
    "data": "2021-02-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/35/20213501274.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/35/20213501274.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/35/20213501274.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/35/20213501274.pdf",
+   "fitxer": "documents/CS-2021-93d4f1.md",
+   "pagines": 1,
+   "paraules": 347,
+   "sha256": "2addbf11e719b209",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/11229620",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-e0cb0b",
    "titol": "Ajuts extraordinaris a les activitats de bar-restaurant i determinats establiments turístics del municipi, que hagin vist afectada la seva activitat en el marc de la Resolució SLT/3397/2020, de 22 de desembre (COVID-19)",
    "data": "2021-02-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/35/20213501273.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/35/20213501273.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/35/20213501273.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/35/20213501273.pdf",
+   "fitxer": "documents/CS-2021-e0cb0b.md",
+   "pagines": 12,
+   "paraules": 3462,
+   "sha256": "4338ac3d61587fff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/11229620",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-86ba99",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11229620"
+   "fitxa": "https://cido.diba.cat/subvencions/11229620",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-b69821",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11229620"
+   "fitxa": "https://cido.diba.cat/subvencions/11229620",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-1609a3",
@@ -191,13 +199,14 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "fontanals.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

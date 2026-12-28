@@ -6,14 +6,15 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43104"
 titol: "Convocatòries de sessions del Ple"
 url: "https://seu-e.cat/ca/web/elperello/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
-data: "2026-10-28"
+data: "2026-12-23"
 pagines: 1
-paraules: 12624
+paraules: 12823
 extraccio: "html"
 motor: "6"
 ---
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ple Ordinari |  | 29-12-2026 | 19:00 | Sala de Plens | Ordinària | 1- Aprovació de l’acta de la sessió anterior, del 2 de novembre de 2026 2- Aprovació del pressupost i la plantilla de la corporació per a l’exercici 2027 3- Aprovar la declaració de comptabilitat del senyor Aland Raúl Zavala Mederos, professor de l’Escola de Música Municipal del Perelló, per a poder exercici com a professor en un altra escola 4- Aprovació de l’expedient de contractació de les obres “Projecte bàsic i executiu Reforma i Ampliació del Cinema Auditori del Perelló” 5- Addenda de pròrroga i modificació puntual del conveni de regulació de la delegació de competències de gestió de residus de l’Ajuntament del Perelló a favor del Consell Comarcal del Baix Ebre amb encàrrec de gestió al COPATE. Exercici 2027 6- Aprovació desafectació de bé de domini públic a bé patrimonial d’un tram de camí municipal 9005 del polígon 102 7- Dació de compte dels decrets de la Presidència del núm. 434 de 2026 al núm. 622 de 2026 8- Informació Alcaldia 9. Moció en defensa del sector del taxi a les Terres de l’Ebre 10- Precs i preguntes 11- Assumptes urgents |  |
 | Ple extraordinari |  | 02-11-2026 | 14:30 | Sala de Plens | Extraordinària | 1.- Aprovació de l’acta de la sessió anterior, del 24 de setembre de 2026 2 -Sorteig dels membres de la mesa electoral per a les eleccions generals del dia 29 de novembre de 2026. |  |
 | Ple extraordinari |  | 09-09-2026 | 19:00 | Sala de Plens | Extraordinària | 1- 6 2- Aprovació del Text Refós de la modificació puntual núm. 2 del POUM del Perelló que afecta a la regulació del sòl urbà – document setembre 2026 [Aprovació de l’acta de la sessió anterior, del 20 d’agost de 202](https://egovern.altanet.org/sessions-organs-web/obtenirDocument.do?codi=4254ed93-47fb-42bf-afa6-d7507c35e4c5&codi_ens=4310420002&codi_origen=ORGANS_COLEGIATS_WEB&nom_document=Sessio_29-06-2021_Punt_1_Acta&tipus=acta) |  |
 | Ple extraornidari |  | 20-08-2026 | 19:00H | Sala de Plens | Extraordinària | 1- Aprovació de l’acta de la sessió anterior, del 23 de juliol de 2026 2- Aprovació inicial del projecte bàsic i executiu Reforma i Ampliació del Cinema Auditori del Perelló 3- Desafectació de bé de domini públic a bé patrimonial, d'un tram del camí municipal 9005, Polígon 102 4- Aprovació inicial de la modificació de crèdit 9/26 de crèdit extraordinari i suplement de crèdit finançats amb RTDG 5- Aprovació inicial de la modificació de crèdit 10/26 de suplement de crèdit finançat amb RTDG 6- Dació de compte del Període Mig de Pagament corresponent al 2T 2026 7- Dació de compte de l’execució pressupostaria corresponent al 2T 2026 8- Dació de compte de la valoració per l’òrgan interventor de la formalització del Pla de control per a l'exercici 2026 |  |

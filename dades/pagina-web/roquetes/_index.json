@@ -1,0 +1,161 @@
+{
+ "municipi": {
+  "ine": "43133",
+  "nom": "Roquetes",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "https://roquetes.cat/web",
+  "slug_portal": "roquetes"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://roquetes.cat/web/pressupostos-participatius-roquetes-2024-memoria-valorada-raval-de-cristo/"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://roquetes.cat/web/pressupostos-participatius-roquetes-2024-memoria-valorada-roquetes/"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://roquetes.cat/web/pressupostos-participatius-roquetes-2025-memoria-valorada-raval-de-cristo/"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://roquetes.cat/web/pressupostos-participatius-roquetes-2025-memoria-valorada-roquetes/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://roquetes.cat/web/projecte-pla-especial-urbanistic-glamping-els-ports-roquetes/"
+   }
+  ]
+ },
+ "revisat": "2026-12-27",
+ "motor": "6",
+ "resum": {
+  "total": 5,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 5,
+  "documents_text": 5,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 102236,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 429
+ },
+ "documents": [
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--824333",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43133",
+   "titol": "MEMÒRIA VALORADA – RAVAL DE CRISTO",
+   "url": "https://roquetes.cat/web/wp-content/uploads/2025/02/Pressupostos-Participatius-2024-Memoria-Raval-de-Cristo.pdf",
+   "data": "2025",
+   "pdf": "https://roquetes.cat/web/wp-content/uploads/2025/02/Pressupostos-Participatius-2024-Memoria-Raval-de-Cristo.pdf",
+   "dins_de": "https://roquetes.cat/web/pressupostos-participatius-roquetes-2024-memoria-valorada-raval-de-cristo/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 14286,
+   "pagines": 54,
+   "extraccio": "text-natiu",
+   "sha256": "5c770b5e6badd2bcf65c8c63ef9f127c0de2e012357c45edd9181f3dd6e228dc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--824333.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--9a449f",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43133",
+   "titol": "MEMÒRIA VALORADA – ROQUETES",
+   "url": "https://roquetes.cat/web/wp-content/uploads/2025/02/Pressupostos-Participatius-2024-Memoria-Roquetes.pdf",
+   "data": "2025",
+   "pdf": "https://roquetes.cat/web/wp-content/uploads/2025/02/Pressupostos-Participatius-2024-Memoria-Roquetes.pdf",
+   "dins_de": "https://roquetes.cat/web/pressupostos-participatius-roquetes-2024-memoria-valorada-roquetes/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 14969,
+   "pagines": 55,
+   "extraccio": "mixt",
+   "sha256": "674c0827846ce4c81a3946679debf93a01436212c029e786e23a2b0ca68d99de",
+   "format": "pdf",
+   "avisos": "4 de 55 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--9a449f.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--baf055",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43133",
+   "titol": "Pressupostos participatius Roquetes 2025: Memòria valorada – Raval de Cristo.",
+   "url": "https://roquetes.cat/web/wp-content/uploads/2025/11/Pressuposotos_participatius_2025-Memoria_valorada-2025.pdf",
+   "data": "2025",
+   "pdf": "https://roquetes.cat/web/wp-content/uploads/2025/11/Pressuposotos_participatius_2025-Memoria_valorada-2025.pdf",
+   "dins_de": "https://roquetes.cat/web/pressupostos-participatius-roquetes-2025-memoria-valorada-raval-de-cristo/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 15650,
+   "pagines": 59,
+   "extraccio": "text-natiu",
+   "sha256": "f05409592c5afac264733cfac041c9620c7f588b3fc429bac8c7af5f1516462c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--baf055.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4804a7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43133",
+   "titol": "Pla especial urbanístic– Glamping els Ports – Roquetes",
+   "url": "https://roquetes.cat/web/wp-content/uploads/2024/12/PLA-ESPECIAL-URBANISTIC–-GLAMPING-ELS-PORTS-–-ROQUETES.pdf",
+   "data": "2024",
+   "pdf": "https://roquetes.cat/web/wp-content/uploads/2024/12/PLA-ESPECIAL-URBANISTIC–-GLAMPING-ELS-PORTS-–-ROQUETES.pdf",
+   "dins_de": "https://roquetes.cat/web/projecte-pla-especial-urbanistic-glamping-els-ports-roquetes/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 40910,
+   "pagines": 203,
+   "extraccio": "text-natiu",
+   "sha256": "1eb7234d4dbf63ecbf5f4e0fc0d4ca69663e43abc84777ad169e870bd5e938f1",
+   "format": "pdf",
+   "avisos": "Document gran (203 pàgines, plànols o imatges): 2 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4804a7.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--2e09d4",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43133",
+   "titol": "Pressupostos participatius: Memoria valorada Roquetes – 2025",
+   "url": "https://roquetes.cat/web/wp-content/uploads/2025/12/Pressupostos_participatius_Memoria_valorada_Roquetes-2025.pdf",
+   "data": "2025",
+   "pdf": "https://roquetes.cat/web/wp-content/uploads/2025/12/Pressupostos_participatius_Memoria_valorada_Roquetes-2025.pdf",
+   "dins_de": "https://roquetes.cat/web/pressupostos-participatius-roquetes-2025-memoria-valorada-roquetes/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 16421,
+   "pagines": 58,
+   "extraccio": "text-natiu",
+   "sha256": "becad59d6b60793c7721d8c83caf8370a696a2c4454afc4bb27446bc795cefe6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--2e09d4.md"
+  }
+ ],
+ "pendents": 0
+}

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Aleix Estruch Díaz - Declaració de béns i activitats regidors/es Calaf"
 url: "https://calaf.eadministracio.cat/preview-document/9274da43-3be2-4813-aa14-14d4d7140b7f"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjpXTbW6k8d__FjsTaZ7HtPAgUL-Z6y0FfWodz0dn6c9Vnt0EESeseZ2Vqn-kn6UNGxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtW5_NYVV-moBS1uVETf8Jo44CJejXiBFf-QcrNz14uPm6UT_zJhSFYMWasYxQEeUGxBcahb6P1Bdm4H3A-xDMzi0XppI6jRIzLwZ9-5IFufhFXDhmd163HS0aFLRspNwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 822
 extraccio: "text-natiu"

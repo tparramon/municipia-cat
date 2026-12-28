@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43020"
 titol: "DECRET 2022-0165 [Decret d&#039;alcaldia sol·licitud ajut urgència social MEB 2a petició]"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/6e05fa32-4a56-4afe-b6e2-f6471adc3d4e"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJksjzws0lXm6sJPrBP664JWfXJDam6W4InNMOSiOyTVJ4JRv0uIUcBHcOCUU1lC4umxBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg3ZBMx_YlkLIIO1b1JvBuCFVKera3slrVjMJPnawkQJyZUCEg54hSAdP3mdOZLWDmxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1789
 extraccio: "text-natiu"

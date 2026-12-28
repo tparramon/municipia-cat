@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Montse Isern i Vivancos - Declaració de béns i activitats regidors/es Calaf"
 url: "https://calaf.eadministracio.cat/preview-document/9670874a-d992-4586-99d1-1097fe435d7c"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiVe8a__OwlD371wA2sDpSUe4AN4CivYsf6lglS6W7mfZAY4WJk1lENsM0HEtT3FpmxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvy_64xx9VdlrENM8aS7WYIkaznPq2vClFzUdzlnzNoShoifBtt_oZsaM37Z5_r_LGxBcahb6P1Bdm4H3A-xDMzi0XppI6jRIzLwZ9-5IFufhFXDhmd163HS0aFLRspNwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 903
 extraccio: "ocr"

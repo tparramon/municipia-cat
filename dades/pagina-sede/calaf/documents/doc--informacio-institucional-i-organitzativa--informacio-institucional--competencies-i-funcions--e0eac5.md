@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Acta comitè antifrau 30_01_25"
 url: "https://calaf.eadministracio.cat/preview-document/ad32211b-8f66-4705-9d3f-34f69c5bf905"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlWpRbdiOnC6ZMqZcUQScMvUHbsqosFVzKRdxyz8dUV9YpHe6dpMUCeKlzkeGFRIT2xBcahb6P1Bdm4H3A-xDMy3Zi-WxlxK0awWlA2uFwGwH0PxU3Y2oTNAxyXGysshGC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoFM2YttAMWV2PmiQiaTGSwIpBKYvs1odX3peLRhusJQT37aEhE8Rt8pUmN0zsCqkWxBcahb6P1Bdm4H3A-xDMzi0XppI6jRIzLwZ9-5IFufhFXDhmd163HS0aFLRspNwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 939
 extraccio: "text-natiu"

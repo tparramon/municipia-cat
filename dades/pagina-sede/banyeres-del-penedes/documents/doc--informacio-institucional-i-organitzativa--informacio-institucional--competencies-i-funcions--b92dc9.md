@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43020"
 titol: "Certificat Ple-191224 Aprovació de l&#039;Instrument de Planificació"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/6746b7b3-50aa-4757-8c11-80c3bed72991"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiKak7MJS-etuG4YAPI00kxe2qYtiMvSHATORem4vF-Po4HjuIdKcFWLVEllCRcxuGxBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJujUnkW9xh9--pBf-is5Iag-b2MVwAwNCQN6dqn4zFuRPV88AYtMzVQHHAYKEDpY72xBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 13
 paraules: 6426
 extraccio: "text-natiu"

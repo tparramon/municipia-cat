@@ -14,38 +14,39 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/tagamanent/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 1,
-  "amb_text": 1,
+  "amb_text": 0,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 24,
+  "errors": 1,
+  "pagines": 0,
   "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
   {
-   "id": "CV-2024-ea5f51",
+   "id": "CV-2024-77633c",
    "titol": "Ajuntament de Tagamanent, empleats públics",
    "data": "2024-12-23",
-   "url": "https://cido.diba.cat/convenis_collectius/18628995",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713985",
-   "fitxer": "documents/CV-2024-ea5f51.md",
-   "pagines": 24,
-   "paraules": 13213,
-   "sha256": "951b3b6e3055096c",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "http://bop.diba.cat/anunci/3713985",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 11 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 24,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

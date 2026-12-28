@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "2. informe intervenció - Pla anual de control financer any 2022"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/18a70f64-9313-4f19-8a27-b81d49f32b03"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkFxFJo5GrJ7ik4zpfesEvOl1ngvS1rwJpW_KQXHNvJc_RQcgAUXoRmR5NScPwYseWxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvf0WuLua8CXg33y2SyLa5dr0BIJcw9eACDdjjciob47aJj3b8kN1F4522UIs-ll1GxBcahb6P1Bdm4H3A-xDMzmK3dHBBD1NnntJkurgDD2ck82c40zDOA3JjpPL2KlEkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 11
 paraules: 2048
 extraccio: "mixt"

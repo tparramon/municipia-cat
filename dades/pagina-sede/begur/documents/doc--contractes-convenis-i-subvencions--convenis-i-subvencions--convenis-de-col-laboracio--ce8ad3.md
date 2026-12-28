@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI de col•laboració entre l’Ajuntament de Begur i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya per a la gestió i compartició d’infraestructures de telecomunicacions."
 url: "https://begur.eadministracio.cat/preview-document/ee6fc7d7-8079-4059-ac79-fcca8b5b0d56"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmDSt44nAXR-Pmcr2iFxiaeOcoFpHYHLrp0b2_IlFYey5aQsAuIQ_QtBUiYbpxzNUmxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpoYUg2iYi0y06TUh2VViaOJ3ohLOxRb-lD35gQCkj7tiL8HiiK89SEbHsQZ9oYfdWxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 10
 paraules: 3353
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "ANUNCI Concessió directa de subvenció a l’Associació Grup Teatre Mutis (EXP. 2553/2022)"
 url: "https://begur.eadministracio.cat/preview-document/eb2c806e-c2e6-4d91-9cbe-7606f3c0890e"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu0Ksk1-zKetrkI3IrPGpJzCt-in4SW2x3yJM8lGghcEWa3sInZpeL_DnUKZFYCjdWxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjIWBNengV00WHLYY-M5BaCgj7fP2iS7znvvMPN_J4OnwrFMzp5J5E8WNx74NIi892xBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 365
 extraccio: "text-natiu"

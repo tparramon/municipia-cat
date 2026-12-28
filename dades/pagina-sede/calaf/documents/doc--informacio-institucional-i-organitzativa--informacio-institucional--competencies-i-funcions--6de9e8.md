@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Jordi Biosca i Pou - Declaració de béns i activitats regidors/es Calaf"
 url: "https://calaf.eadministracio.cat/preview-document/3e7bc291-7dd9-4c6c-913b-df22faba856a"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjHEBWgyLlYiplAWrzH0OZTnizpyVc13nSJ7e5yp0zx3X829AqbfIa-GlpPeGGvSQGxBcahb6P1Bdm4H3A-xDMy3Zi-WxlxK0awWlA2uFwGwH0PxU3Y2oTNAxyXGysshGC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuyV2NoOQvLJNHjsx9LmxxFsvsmh40DjVb5UJuJmtn8OhsdNPrt1coaKhjZ36vVbMWxBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 6
 paraules: 1247
 extraccio: "ocr"

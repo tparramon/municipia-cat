@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43137"
 titol: "Memòria Compte General 2018"
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/4079a63d-8477-423b-a21d-773aaefd2b03"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlADdci6BxSGcJMkH_4Rgv3eHL9r9xa1Phs23QtdvwG3FX0ExafXH_Lnh9_3Q46TpmxBcahb6P1Bdm4H3A-xDMwIOYL4HXUEn6UEnyiBZyiCXU1DffSU7SpHHANM5yOhsS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiUEGUxMp0xefJLCbLfo81A7FdEfMZo4fZLmAhiCpajT0NQofLDvZ3uGIWaaL2QLz2xBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 219
 paraules: 71424
 extraccio: "mixt"

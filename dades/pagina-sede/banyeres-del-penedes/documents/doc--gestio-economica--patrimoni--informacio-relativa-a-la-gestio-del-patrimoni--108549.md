@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "43020"
 titol: "Anunci BOPT 28.7.2023 Tràmit d&#039;informació pública BCIL"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/e671334d-6b24-4b8d-b9cc-d290fb0f8bda"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlInV3ckmveTrRBhjzv-4RctmaZ9h1rNgOpj3tvGudlaFK2zeS5kqckn8OfLNnMDs2xBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJipZfTLL-amIFYFWVoAjSKLdmnSHMIMNY3LZhd_AYCO9_jx59yQONybsFsxXLBjXA2xBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 110
 extraccio: "text-natiu"

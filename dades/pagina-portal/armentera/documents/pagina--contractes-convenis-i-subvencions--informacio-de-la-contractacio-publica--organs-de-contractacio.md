@@ -25,7 +25,7 @@ O bé utilitzar les altres formes de contacte:
 
 Telèfon: 972520121
 
-Correu electrònic:[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#74151e011a001519111a0034150619111a001106155a171500)
+Correu electrònic:[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#98f9f2edf6ecf9f5fdf6ecd8f9eaf5fdf6ecfdeaf9b6fbf9ec)
 
 Adreça web:[www.armentera.cat](https://contractaciopublica.cat/ca/www.armentera.cat)
 

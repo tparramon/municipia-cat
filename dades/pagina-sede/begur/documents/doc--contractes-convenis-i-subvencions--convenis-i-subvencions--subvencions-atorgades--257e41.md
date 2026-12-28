@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "CERTIFICAT PUNT 19 DE LA JGL 18-06-2024 -- Abonament de part de subvenció a l&#039;Associació de Comerç i Turisme de Begur. Segona bestreta (Exp. 3213/2023). ACIT"
 url: "https://begur.eadministracio.cat/preview-document/ae95e627-c99b-4a99-86b2-1bda33180deb"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq0E2RwL0Y6LxQc6b7lkduN48R0cYIWB9r7e1G4KwAy91VCsJJfx3LXdSXfbBR70amxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiiILqDyRpuwyCN9xcvCaBmNrNzn6NZccyGcvlmYk5IQPIpLG52BA2Zmr-f5jP1YKmxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 464
 extraccio: "text-natiu"

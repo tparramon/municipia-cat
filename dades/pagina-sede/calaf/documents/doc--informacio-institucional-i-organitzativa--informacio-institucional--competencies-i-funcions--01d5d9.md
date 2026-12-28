@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Laura Sòria i Grau - Declaració de béns i activitats regidors/es Calaf"
 url: "https://calaf.eadministracio.cat/preview-document/92b998c3-04ce-4f0c-bfdc-5411d3a3ebbf"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr7_pj61t2ex-AvExUtTqlxrE-Zaue0ILmPeB6xmEmz4-r95WN0ZC41UHS7tBCsbpWxBcahb6P1Bdm4H3A-xDMwIAcg_8M0uP2qFe61MA3k_9HY29dOwZuZM-sEjfONaLC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuoFr435WSCFnCYznfxUKdJvXDfqm27UFsA4QEM61aEN7h-ja39ZG6QonOx4vu8082xBcahb6P1Bdm4H3A-xDMwbxdzpuYXzalo_1BppJhQsTOPDGQr3j5JFUwLPS4KNyUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 851
 extraccio: "mixt"

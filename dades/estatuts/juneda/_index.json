@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/juneda/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 5,
   "amb_text": 4,
@@ -40,12 +40,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/normativa_local/200517 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/02/20060218/BOPL_20060218_014_014.pdf&dd04a07f535f2b8fabb6e8b1fb994299431dd9291999420746b259ad0daec197: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en a",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/normativa_local/200517 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/02/20060218/BOPL_20060218_014_014.pdf&563244ddbf5e7389ccae57a6b9b9136a68a3b400dfc62c4d3b07bbbacb7750de: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en a",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2001-08fc99",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/4853"
+   "fitxa": "https://cido.diba.cat/normativa_local/4853",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2001-98bbea",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/4853"
+   "fitxa": "https://cido.diba.cat/normativa_local/4853",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2000-200814",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/4853"
+   "fitxa": "https://cido.diba.cat/normativa_local/4853",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2000-ba3d86",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/4853"
+   "fitxa": "https://cido.diba.cat/normativa_local/4853",
+   "revisat_obsolet": null
   }
  ]
 }

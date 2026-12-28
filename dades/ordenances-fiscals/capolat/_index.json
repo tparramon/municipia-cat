@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 109,
+  "pagines": 111,
   "publicacions": 14,
-  "publicacions_text": 13,
-  "amb_text": 13
+  "publicacions_text": 14,
+  "amb_text": 14
  },
  "exercicis": [
   2025,
@@ -44,25 +44,53 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2024-11-06",
    "url": "http://bop.diba.cat/anunci/3691217",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691217",
+   "fitxer": "documents/OF-2024-0b79da.md",
+   "pagines": 2,
+   "paraules": 515,
+   "sha256": "89a8520b9e605b0e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18360378",
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "OGGIR": [
+      "0"
+     ],
+     "TX-EQUIPAMENTS": [
+      "9"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -91,6 +119,7 @@
    "pagines_text": 15,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360378",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -141,6 +170,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360378",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM"
@@ -181,6 +211,7 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360378",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -221,6 +252,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20458072",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -278,6 +310,7 @@
    "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20458072",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -339,6 +372,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22433681",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -404,6 +438,7 @@
    "pagines_text": 15,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22433681",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",

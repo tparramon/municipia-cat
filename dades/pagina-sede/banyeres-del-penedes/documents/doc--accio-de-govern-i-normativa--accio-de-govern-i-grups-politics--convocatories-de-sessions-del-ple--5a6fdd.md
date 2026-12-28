@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43020"
 titol: "Certificat acord JGL"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/643d67ec-9574-49db-b04f-bd947299626a"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnl1P8rXBAjAsQ6bTW7iB-4GWoe2Xy7IkKJslpxuzYHnWwud_Vo_UX_aj8ADAYmvf2xBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlLbRHHWoc6xByI3vvGmb_nbQAI5jyes9-vOWx6E8Zg946DaaUW8Izyx8HCRH3YA-2xBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 957
 extraccio: "text-natiu"

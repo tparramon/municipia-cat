@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/santllorencdemorunys/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
   "amb_text": 0,
@@ -29,10 +29,10 @@
  "pendents": 0,
  "documents": [
   {
-   "id": "CS-2022-0a8e62",
+   "id": "CS-2022-b82cca",
    "titol": "Concurs per al disseny del cartell de la Festa Major 2022",
    "data": "2022-06-10",
-   "url": "https://cido.diba.cat/subvencions/13499728",
+   "url": "https://santllorens.ddl.net/actualitat/noticies/concurs-del-cartell-anunciador-festa-major-2022/concurs-disseny-programa.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -40,18 +40,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/13499728 (https://santllorens.ddl.net/actualitat/noticies/concurs-del-cartell-anunciador-festa-major-2022/concurs-disseny-programa.pdf: HTTP Error 404: Not Found)",
+   "error": "No s'ha pogut llegir https://santllorens.ddl.net/actualitat/noticies/concurs-del-cartell-anunciador-festa-major-2022/concurs-disseny-programa.pdf (https://santllorens.ddl.net/actualitat/noticies/concurs-del-cartell-anunciador-festa-major-2022/concurs-disseny-programa.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2022-b7abf1",
+   "id": "CS-2022-3c1cd9",
    "titol": "Concurs pel disseny de la samarreta del correbars de la Festa Major 2022",
    "data": "2022-06-10",
-   "url": "https://cido.diba.cat/subvencions/13499520",
+   "url": "https://santllorens.ddl.net/actualitat/noticies/concurs-pel-disseny-de-la-samarreta-del-correbars-festa-major-2022",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -64,13 +65,14 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2021-505c93",
+   "id": "CS-2021-8a5885",
    "titol": "Concurs pel disseny del cartell de la Festa Major 2021",
    "data": "2021-06-08",
-   "url": "https://cido.diba.cat/subvencions/11854875",
+   "url": "https://santllorens.ddl.net/actualitat/noticies/concurs-programa-festa-major-2021/bases-cartell-2021.doc",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -78,12 +80,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/11854875 (https://santllorens.ddl.net/actualitat/noticies/concurs-programa-festa-major-2021/bases-cartell-2021.doc: HTTP Error 404: Not Found)",
+   "error": "No s'ha pogut llegir https://santllorens.ddl.net/actualitat/noticies/concurs-programa-festa-major-2021/bases-cartell-2021.doc (https://santllorens.ddl.net/actualitat/noticies/concurs-programa-festa-major-2021/bases-cartell-2021.doc: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "Concessió de subvenció directa al Sr. Marià Frigola Gispert. (EXP. 817/2022)"
 url: "https://begur.eadministracio.cat/preview-document/56886281-7704-4fdb-9ed0-d18cdb19a019"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnQQGSm_OaNu_m_EHeHUqh5j65mFVE9XW-RPIgbPNij7uV0TC6j_xCyCcdEDhNGsc2xBcahb6P1Bdm4H3A-xDMwVVVOPKoVpJs9uPyYVhhj0h2B1uk2X-j7AhcY1bJ2ckV0OYAlU68RTn7kVAoA3ViU.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuq195DVf4uGa06aq4kUO38ne-TY0_MXkr2LcVf2eButIo4bS6Dpgsz4M-APZciOYmxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 380
 extraccio: "text-natiu"

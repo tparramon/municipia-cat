@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "43020"
 titol: "Certificat acord JGL concessió subvenció Diables"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/00111d60-05f9-41d0-8083-fc2599368e2c"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl5Z1FIUwK0tdTuhi7w-1nEmb-5c38OEoJpCusE3E99MQXQmB64MuW83PxZGbwd7fmxBcahb6P1Bdm4H3A-xDMxnE2sB542vU9K4lE_VT0H6x1AnpUP7ixCiPXHNbpMma0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqSkWiWKj_dJmvrBBrUjFd98wr-DX4pyRZyDgn2aHdFu2ltZlI_R1t3syCs6Y29Nq2xBcahb6P1Bdm4H3A-xDMw6nHTHkrm70Z0AmxvZl9kaOhlWhC1XW8CxevAeqdVCgHDX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 795
 extraccio: "text-natiu"

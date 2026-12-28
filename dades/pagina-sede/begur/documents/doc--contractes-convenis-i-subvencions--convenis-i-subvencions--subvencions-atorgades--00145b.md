@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "CERTIFICAT PUNT 13 DE LA JGL 27-06-2023 -- Abonament de part de subvenció a l&#039;ACIT (Exp. 9/2023)."
 url: "https://begur.eadministracio.cat/preview-document/8bbc38cc-2a04-4627-82b8-389e6ee69768"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo48vI360qdydkXlL7Cd8GYdaPnUoUzpwZZSh-Agmjv0FqVuW5oSfu0lgAdQ4olqP2xBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtOga4ZbULlYyO2RsCl-tMff8X6Fgo2lrjItDb-QvO4Q8XUL1qPIICRqRgyhTn1-hGxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 599
 extraccio: "text-natiu"

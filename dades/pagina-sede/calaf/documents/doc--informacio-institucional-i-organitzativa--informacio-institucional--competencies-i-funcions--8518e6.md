@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08031"
 titol: "Vicenç Sugrañes i Creus - Declaració de béns i activitats regidors/es Calaf"
 url: "https://calaf.eadministracio.cat/preview-document/8f25709f-8a5a-4ed3-8166-523979a4957e"
-pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjZgCFCbTx8KwOkOZY7uyJF8U6iHlkDMWcbqzQ6O0pS9z1q27e45fokJYLpXuhGntmxBcahb6P1Bdm4H3A-xDMy3Zi-WxlxK0awWlA2uFwGwH0PxU3Y2oTNAxyXGysshGC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp3IVxNjftC6I_kgsoRxj8JA8n2d-Ww5L8ebpMbbU6HM3bcnmZrj8vMDWaULEGa_32xBcahb6P1Bdm4H3A-xDMzi0XppI6jRIzLwZ9-5IFufhFXDhmd163HS0aFLRspNwUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 782
 extraccio: "mixt"

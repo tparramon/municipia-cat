@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43020"
 titol: "Extracte convocatòria BOPT 25012022"
 url: "https://banyeresdelpenedes.eadministracio.cat/preview-document/56669229-ad60-4753-a65f-0fe594ea3d4e"
-pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkfPAN4DN-WEA8xuoRUDSi0hMpe2fmeyLBfPcA7au7egWol-0-mmx0vC5WdzKn_2q2xBcahb6P1Bdm4H3A-xDMyyg7fVU2o8k0pXgGNriYbnXObVBODKUYvOCx2c0ajRmi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://banyeresdelpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr17k5CwmnqEsRN-7bQe4PEfCVgS05TNJdg5a3I3Tad7e465QMTrdWwj4d-UxrMPDmxBcahb6P1Bdm4H3A-xDMz3qiaDk4jA84p4NP_PCAsuZxWaqWJcABHXOEgPsC3eWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1771
 extraccio: "text-natiu"

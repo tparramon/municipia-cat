@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI de col•laboració entre el Consell Comarcal del Baix Empordà i l’Ajuntament de Begur per al desenvolupament del programa treball i formació Baix Empordà Motiva 2018-2019 (EXP. 1467/2019)"
 url: "https://begur.eadministracio.cat/preview-document/3dff6b75-4839-4d5c-a504-9869a63a863c"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJubv4vJjVhg-MgjJovdbDS4tYl9kGVIzq1rtHxl8s8pkHNdDbUUeqyJxJdeq4fslW2xBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkIF3d5vHlRWKCkZlHmlU1AUvGzzQOvd5nBh3qGQjoUPJRE1k7iImfeTonMZJ4-rKWxBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 444
 extraccio: "text-natiu"

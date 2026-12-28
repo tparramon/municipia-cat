@@ -1,0 +1,37 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8596bc"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "17074"
+titol: "Pressupost i plantilla per a l'any 2023 — Aprovació inicial (BOPG 16)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160415.pdf"
+data: "2023-01-24"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160415.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/14733815"
+pagines: 1
+paraules: 204
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Exp.: X2023000018_ 
+
+Edicte d’exposició pública del pressupost, les bases d’execució i la plantilla de personal per a l’exercici 2023 
+
+El Ple de l’Ajuntament en sessió extraordinària de data de 17 de gener de 2023, ha adoptat l'acord d'aprovació inicial del Pressupost únic per l'exercici 2023, que inclou l'estat d'ingressos i despeses, bases d'execució i plantilla de personal així com la resta de documentació preceptiva. 
+
+Per aquest motiu s'obre un termini d'informació pública de quinze dies hàbils a comptar des de l'endemà de la publicació del present acord al BOP de Girona per tal de que les persones interessades puguin examinar-lo i presentar les reclamacions que estimin convenients, de conformitat amb el previst al Reial decret legislatiu 2/2004, 5 de març, que aprova el Text refós de la Llei reguladora de les hisendes locals. 
+
+En el supòsit de no presentar-se’n cap, l’aprovació s’elevarà a definitiva sense necessitat de posterior acord, procedint-se a la seva publicació. 
+
+Francesc Brugués Massot Alcalde 
+
+Fortià, a la data de la signatura electrònica 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per Francesc Brugues Massot en data 19/01/2023
+

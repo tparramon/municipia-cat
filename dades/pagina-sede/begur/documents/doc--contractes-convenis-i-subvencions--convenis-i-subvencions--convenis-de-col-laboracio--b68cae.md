@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "17013"
 titol: "CONVENI entre els ajuntaments de Begur i Palafrugell per al manteniment dels serveis públics municipals a la Urbanització Aigua Gelida (Carrers Selva i Barcelonès) - Polígon Industrial de la Riera d’Esclanyà (EXP. 2093/2018)"
 url: "https://begur.eadministracio.cat/preview-document/d1772268-b3db-4df6-86d9-69930226aefa"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJonFKpKPaReriVL01kpJAFE3zLdQ4rzoi2TL9jPCzEJquud_ZMcqIL2oYsDvraDa8mxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJijHIs9lzPus5gJ-Yl6vXs4fHnmPFOlDKph5Bx7hY7jgaA7RIQCcqWE0Szy3RPHTgWxBcahb6P1Bdm4H3A-xDMx0CGtHMFRBDNZTlySAOVcdaHZStFXIvQ_xGY63ItTANUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 960
 extraccio: "text-natiu"

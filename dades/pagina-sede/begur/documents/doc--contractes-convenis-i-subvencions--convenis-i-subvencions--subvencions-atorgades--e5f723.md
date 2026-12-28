@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "JGL 08-07-2025 - Certificat d&#039;acord PUNT 16.- Aprovació de la justificació de la subvenció atorgada al Club Esportiu Futbol Sala Begur (Exp. 4064/2024)."
 url: "https://begur.eadministracio.cat/preview-document/767a9943-dfaa-4217-b86f-c4e1d79b2bd5"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnS6okesGE6PdmKGy5-m706Nvksefu_2P-VYKljdXRrygATflUr3B1dkbNRTBMXC-mxBcahb6P1Bdm4H3A-xDMy02t38VCwiFh_5K-twKlFShAMq3c2jxv5uw4HX7sS-gy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJokcSDZlyJNr97UqtiEd-cdh1sCjgE6pXx2m1MN_JS5P1GsSIUZcQrw4JYON0raDI2xBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 711
 extraccio: "text-natiu"

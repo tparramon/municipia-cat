@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43137"
 titol: "9. Ordenança reguladora de les bases per l&#039;atorgament de subvencions pel transport escolar intramunicipal."
 url: "https://santjaumedelsdomenys.eadministracio.cat/preview-document/dc10bcd2-4d83-4c2b-823c-b1abf9b47853"
-pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgMlW7dCN2rEHFDF4HTZaoeTJBNm4rP6MthBZWY6FsfHfVmNIQNzhzsBhjploJb-pGxBcahb6P1Bdm4H3A-xDMx60jp6xztCsAY4nn9Jfx3aVbH5_sv86y87kyO-xANioC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santjaumedelsdomenys.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjbJpRUPfl03koz2PcWqDqEVA-GvtwOwEKeaDAbtKRKJHnejDPfR63VHVY4qbJRDeGxBcahb6P1Bdm4H3A-xDMz3hDhotYSdyZIjHAHRx-9XB4mi3G6D5e7O0J4pGPk-mUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 1189
 extraccio: "text-natiu"

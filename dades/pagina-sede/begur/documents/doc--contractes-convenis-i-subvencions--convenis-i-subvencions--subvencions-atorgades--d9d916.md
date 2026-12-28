@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "17013"
 titol: "ANUNCI Concessió directa de subvenció a la Fundació Vilagran Maristany (EXP. 1432/2022)"
 url: "https://begur.eadministracio.cat/preview-document/07f3eb03-5350-4f55-ae8b-ee6598d9e0e2"
-pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpE3NmnKSr4OKfAYdCMpLnUU39Uo2bnbHJFi78VhzdmemtBhj3CaosqQgOthTnadLmxBcahb6P1Bdm4H3A-xDMzntluC0H89L0KNFUB5a-W7iw-nBlTQwwxgEA6Y-fSiNzlGFD4yCwBXVUrkUfVfpUM.pdf"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgX5cJ_m4Yg8KlBY_fkG8p3xDtJNl_hQkWIKlth8lyCKkvA1tjJuGWVeAzrRxQHZo2xBcahb6P1Bdm4H3A-xDMxmfuH8WUmMKCz0-mLqdLCKlq9VZW54Hq_N_Qv_r3aCly8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 349
 extraccio: "text-natiu"
