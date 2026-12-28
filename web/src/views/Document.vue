@@ -639,14 +639,14 @@ const metode = computed(() => {
 }
 
 .cap {
-  padding: 1.5rem 0 1.75rem;
+  padding: var(--e-6) 0 var(--e-6);
   border-bottom: 2px solid var(--ink);
 }
 
 .titol {
-  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
-  line-height: 1.15;
-  max-width: 44ch;
+  font-size: clamp(1.9rem, 3vw, 2.75rem);
+  line-height: 1.1;
+  max-width: 42ch;
 }
 
 .cap .eyebrow a {
@@ -664,15 +664,15 @@ const metode = computed(() => {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.75rem;
-  margin: 0.9rem 0 0;
-  font-size: 0.8rem;
+  gap: var(--e-2) var(--e-4);
+  margin: var(--e-4) 0 0;
+  font-size: var(--t-s);
   color: var(--ink-soft);
 }
 
 .estat {
   font-family: var(--mono);
-  font-size: 0.7rem;
+  font-size: var(--t-2xs);
   letter-spacing: 0.03em;
   padding: 0.2rem 0.55rem;
   border: 1px solid var(--rule-strong);
@@ -691,13 +691,14 @@ const metode = computed(() => {
 }
 
 .avis {
-  margin: 1.5rem 0 0;
-  padding: 1rem 1.15rem;
+  margin: var(--e-5) 0 0;
+  padding: var(--e-4) var(--e-5);
   background: var(--paper-alt);
   border: var(--vora);
   border-left: 4px solid var(--groc);
   border-radius: var(--r-s);
   color: var(--ink-soft);
+  line-height: 1.6;
   max-width: var(--mesura);
 }
 
@@ -756,20 +757,20 @@ const metode = computed(() => {
 
 .text {
   max-width: var(--mesura-text);
-  padding: 2rem 0 7rem;
-  line-height: 1.65;
+  padding: var(--e-6) 0 7rem;
+  line-height: 1.7;
 }
 
 .text :deep(h1),
 .text :deep(h2),
 .text :deep(h3) {
-  font-size: 1.15rem;
-  margin: 2rem 0 0.75rem;
+  font-size: 1.2rem;
+  margin: 2.25rem 0 0.85rem;
   scroll-margin-top: 1rem;
 }
 
 .text :deep(p) {
-  margin: 0 0 0.9rem;
+  margin: 0 0 1rem;
 }
 
 .text :deep(ol),

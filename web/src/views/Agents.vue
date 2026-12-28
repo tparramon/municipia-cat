@@ -110,20 +110,20 @@ const preguntes = [
 
 <template>
   <div class="marc">
-    <section class="presentacio">
+    <header class="cap-pagina presentacio">
       <p class="eyebrow">Per a agents d’IA i cercadors</p>
       <h1 class="titular">Les dades dels ajuntaments, a punt per a la intel·ligència artificial</h1>
       <p class="entradeta">
         El que publiquen els 947 ajuntaments de Catalunya, en text pla i amb la
-        font oficial al costat de cada document. Sense autenticació i sense
-        JavaScript: un <code class="mono">fetch</code> i prou.
+        font oficial al costat de cada document. Un <code class="mono">fetch</code>
+        i prou.
       </p>
       <Xifres v-if="dades" :items="xifres" />
-    </section>
+    </header>
 
     <section class="bloc" aria-labelledby="portes-titol">
       <div class="cap-seccio">
-        <h2 id="portes-titol" class="subtitular">Text pla, sense autenticació</h2>
+        <h2 id="portes-titol" class="subtitular">Text pla, fet per llegir-se</h2>
         <p class="nota-dades">
           El corpus es publica com a fitxers de text. És la porta per a
           qualsevol agent d’IA, cercador o consulta a mà.
@@ -159,9 +159,9 @@ const preguntes = [
         </p>
       </div>
       <p class="text">
-        El corpus es publica amb CORS obert, sense autenticació i amb el tipus de
-        contingut correcte: markdown per als documents, text pla per als resums i
-        JSON per als catàlegs. La fitxa de cada municipi anuncia les seves
+        El corpus es publica amb CORS obert i amb el tipus de contingut
+        correcte: markdown per als documents, text pla per als resums i JSON per
+        als catàlegs. La fitxa de cada municipi anuncia les seves
         versions alternatives amb <code class="mono">rel="alternate"</code> i
         capçaleres <code class="mono">Link</code>, i el JSON-LD descriu el
         municipi i el seu <code class="mono">Dataset</code>.
@@ -235,29 +235,20 @@ const preguntes = [
 </template>
 
 <style scoped>
-.presentacio {
-  padding: 3.5rem 0 2.5rem;
-  border-bottom: 2px solid var(--ink);
-  background: radial-gradient(
-    46rem 24rem at 90% -10%,
-    color-mix(in srgb, var(--groc) 28%, transparent),
-    transparent 70%
-  );
-  margin: 0 calc(var(--e-5) * -1);
-  padding-left: var(--e-5);
-  padding-right: var(--e-5);
-}
-
 .presentacio .titular {
   max-width: 20ch;
 }
 
 .presentacio .entradeta {
-  max-width: 58ch;
+  max-width: 60ch;
+}
+
+.presentacio .xifres {
+  margin-top: var(--e-6);
 }
 
 .bloc {
-  padding: var(--e-6) 0;
+  padding: var(--e-7) 0;
   border-bottom: var(--vora);
 }
 
@@ -268,16 +259,16 @@ const preguntes = [
 .portes {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
-  gap: var(--e-4);
+  gap: var(--e-5);
 }
 
 .porta {
-  padding: var(--e-5);
+  padding: var(--e-6);
 }
 
 .porta-titol {
-  font-size: var(--t-m);
-  margin-bottom: var(--e-3);
+  font-size: var(--t-l);
+  margin-bottom: var(--e-4);
 }
 
 .porta-llista {
@@ -285,7 +276,7 @@ const preguntes = [
   margin: 0;
   padding: 0;
   display: grid;
-  gap: var(--e-3);
+  gap: var(--e-4);
 }
 
 .porta-llista li {
@@ -297,9 +288,10 @@ const preguntes = [
 .porta-url {
   font-size: var(--t-xs);
   color: var(--ink);
-  background: color-mix(in srgb, var(--groc) 24%, var(--paper));
+  background: var(--paper);
+  border: 1px solid var(--rule-strong);
   border-radius: var(--r-s);
-  padding: 0.1rem 0.4rem;
+  padding: 0.15rem 0.5rem;
   align-self: flex-start;
   text-decoration: none;
   word-break: break-all;
@@ -307,12 +299,13 @@ const preguntes = [
 
 a.porta-url:hover {
   background: var(--groc);
+  border-color: var(--ink);
   color: var(--negre);
 }
 
 .porta-text {
   font-size: var(--t-xs);
-  line-height: 1.45;
+  line-height: 1.55;
   color: var(--ink-faint);
 }
 
@@ -323,34 +316,36 @@ a.porta-url:hover {
   margin: 0;
   padding: 0;
   display: grid;
-  gap: var(--e-3);
-  max-width: var(--mesura);
+  grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+  gap: var(--e-4);
 }
 
 .preguntes li {
-  padding: var(--e-3) var(--e-4);
+  padding: var(--e-4) var(--e-5);
   background: var(--paper-alt);
   border: var(--vora);
   border-left: 4px solid var(--groc);
   border-radius: var(--r-s);
   color: var(--ink);
   font-size: var(--t-s);
+  line-height: 1.55;
 }
 
 .text {
   max-width: var(--mesura);
   color: var(--ink-soft);
+  line-height: 1.65;
 }
 
 .cita {
   max-width: var(--mesura);
   margin: 0 0 var(--e-4);
-  padding: var(--e-3) var(--e-4);
+  padding: var(--e-4) var(--e-5);
   background: var(--ink);
   color: var(--crema);
   border-radius: var(--r-m);
   font-size: var(--t-s);
-  line-height: 1.5;
+  line-height: 1.55;
   overflow-x: auto;
 }
 
@@ -371,6 +366,6 @@ a.porta-url:hover {
   display: flex;
   flex-wrap: wrap;
   gap: var(--e-3);
-  margin: var(--e-4) 0 0;
+  margin: var(--e-5) 0 0;
 }
 </style>
