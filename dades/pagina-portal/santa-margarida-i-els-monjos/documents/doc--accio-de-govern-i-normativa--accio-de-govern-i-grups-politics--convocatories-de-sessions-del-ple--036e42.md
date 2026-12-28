@@ -1,0 +1,85 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--036e42"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08251"
+titol: "DECRET CONVOCATÒRIA PLE 22 DE JULIOL DE 2024.pdf"
+url: "https://seu-e.cat/documents/1181309/17226308/DECRET+CONVOCAT%C3%92RIA+PLE+22+DE+JULIOL+DE+2024.pdf/43472a12-f0c5-47d9-b73f-9adf6e42a2ff"
+data: "2024-07-22"
+pdf: "https://seu-e.cat/documents/1181309/17226308/DECRET+CONVOCAT%C3%92RIA+PLE+22+DE+JULIOL+DE+2024.pdf/43472a12-f0c5-47d9-b73f-9adf6e42a2ff"
+pagines: 2
+paraules: 393
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# DECRET 
+
+**Expedient núm. Òrgan col·legiat** PL/2024/7 El ple 
+
+**IMMA FERRET RAVENTOS, EN QUALITAT DE PRESIDENTA D’AQUEST ÒRGAN, DISPOSO:** 
+
+**PRIMER.** Que es convoqui la propera sessió d’aquest òrgan col·legiat: 
+
+## **DADES DE LA CONVOCATÒRIA** 
+
+**Tipus de convocatòria:** Ordinària 
+
+**Data i hora:** 
+
+22 / de juliol / 2024 a les 19:00 hores 
+
+## **Lloc:** 
+
+Sala de Plens 
+
+## **Participació a distància:** 
+
+No admet participació a distància 
+
+**SEGON.** Que es duguin a terme els tràmits legals oportuns per a efectuar la convocatòria i la notificació als membres d’aquest òrgan col·legiat. 
+
+**TERCER.** Fixar l’ordre del dia següent: 
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) PART RESOLUTIVA** 
+
+1.  APROVACIÓ DE L'ACTA DE LA SESSIÓ ANTERIOR 
+
+## **B) ACTIVITAT DE CONTROL** 
+
+2.  Expedient 3554/2024. APROVACIÓ, SI S’ESCAU, DELS FESTIUS LOCALS DE L’ANY 2025
+
+<!-- pàgina 2 -->
+
+3.  Expedient 1570/2024. APROVACIÓ DEFINITIVA DE L’ORDENANÇA MUNICIPAL REGULADORA DE L’ESTACIONAMENT I ÚS DE L’ÀREA DE RECREATIONAL VEHICLES “RV” DE SANTA MARGARIDA I ELS MONJOS 
+
+4.  Expedient 411/2024. APROVACIÓ INICIAL DEL REGLAMENT DE FUNCIONAMENT I ÚS DEL BANC DE LES COSES DE SANTA MARGARIDA I ELS MONJOS 
+
+5.  Expedient 3463/2024. APROVACIÓ INICIAL DEL REGLAMENT DEL REGISTRE MUNICIPAL D’ENTITATS I ASSOCIACIONS DE SANTA MARGARIDA I ELS MONJOS 
+
+6.  Expedient 3701/2024. APROVAR, SI S’ESCAU, L’AUTORITZACIÓ DE COMPATIBILITAT D’UNA EMPLEADA MUNICIPAL 
+
+7.  Expedient 428/2024. CANVI DE FINANÇAMENT D’INVERSIONS CONSIGNADES A PRESSUPOST 2024 
+
+8.  Expedient 4143/2024. APROVACIÓ INICIAL DE L’EXPEDIENT DE MODIFICACIÓ DE CRÈDIT NÚM. 12-2024 DEL PRESSUPOST GENERAL PER A L’EXERCICI 2024 
+
+9.  Expedient 1368/2024.APROVAR LA JUSTIFICACIÓ DE LES ASSIGNACIONS REBUDES DURANT EL PERÍODE JUNY A DESEMBRE DE 2023 PRESENTADA PEL GRUP MUNICIPAL POBLE ACTIU ALTERNATIVA MUNICIPALISTA (PA-AMUNT) DEL PERÍODE COMPRES ENTRE L’1 DE JUNY AL 31 DE DESEMBRE DE 2023. 
+
+10.  Expedient 1216/2024. DONAR COMPTE DE L’INFORME D’INTERVENCIÓ DE RESUM DE CONTROL FINANCER EXERCICI 2022 (PLA ANUAL DE CONTROL FINANCER 2023) 
+
+11.  Expedient 4061/2024. DACIÓ DE COMPTE DEL PLA ANUAL DE CONTROL FINANCER 2024 
+
+12.  DACIÓ DE COMPTES DECRETS D'ALCALDIA 
+
+13.  Expedient 4270/2024. MOCIÓ PRESENTADA PEL GRUP MUNICIPAL POBLE ACTIU SMM PER LA INSTAL·LACIÓ DE PLAQUES FOTOVOLTAIQUES A L'AP7 AL SEU PAS PER SANTA MARGARIDA I ELS MONJOS 
+
+## **C) PRECS I PREGUNTES** 
+
+No hi ha assumptes 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

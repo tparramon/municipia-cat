@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 779,
+  "total": 781,
   "pagines": 135,
   "pagines_text": 64,
-  "documents": 644,
-  "documents_text": 435,
+  "documents": 646,
+  "documents_text": 437,
   "sense_text": 76,
   "errors": 192,
-  "paraules": 6775454,
+  "paraules": 6816248,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 62,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-12-23",
   "seccions_propies_amb_data": 27,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 8988
+  "pagines_pdf": 9147
  },
  "documents": [
   {
@@ -13976,8 +13976,44 @@
    "avisos": "5 de 180 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--828b24.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--ea6322",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "08291",
+   "titol": "Pla Local de Precenció i Gestió de Residus 2017-2025",
+   "url": "https://seu-e.cat/documents/1593242/20085426/pla-local-prevencio-i-gestio-residus-vacarisses.pdf/d07f4b4f-e941-4d1f-9e36-d095ad5f5046",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/1593242/20085426/pla-local-prevencio-i-gestio-residus-vacarisses.pdf/d07f4b4f-e941-4d1f-9e36-d095ad5f5046",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
+   "paraules": 14080,
+   "pagines": 46,
+   "extraccio": "text-natiu",
+   "sha256": "38ff8ef54f67a2a9c1996a7581f45c0af4360258c38991bbceff8688cf17507b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--ea6322.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--7141bf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "08291",
+   "titol": "Pla local per a l'abordatge del consum de drogues i pantalles de Vacarisses",
+   "url": "https://seu-e.cat/documents/1593242/20085426/pla-local-per-l-abordatge-del-consum-de-drogues-i-pantalles-de-vacarisses.pdf/d46ea347-ee56-49e3-bf59-bd4efb4033ad",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1593242/20085426/pla-local-per-l-abordatge-del-consum-de-drogues-i-pantalles-de-vacarisses.pdf/d46ea347-ee56-49e3-bf59-bd4efb4033ad",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
+   "paraules": 26714,
+   "pagines": 113,
+   "extraccio": "text-natiu",
+   "sha256": "6a553e8973a47ba8f4617e76d16a2928c76d0add4b0a0699c4a075b3a2851edf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--7141bf.md"
   }
  ],
- "pendents": 1187,
+ "pendents": 1185,
  "en_curs": true
 }
