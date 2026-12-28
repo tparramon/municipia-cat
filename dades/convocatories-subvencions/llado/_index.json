@@ -14,16 +14,16 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/llado/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 1,
-  "amb_text": 0,
+  "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 0,
-  "ocr": 0,
+  "errors": 0,
+  "pagines": 11,
+  "ocr": 1,
   "pendents": 0
  },
  "pendents": 0,
@@ -33,19 +33,20 @@
    "titol": "Activitat de casals d'estiu de 2021 i 2022",
    "data": "2021-02-26",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/39/20213901476.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/39/20213901476.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/39/20213901476.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/39/20213901476.pdf",
+   "fitxer": "documents/CS-2021-bbda43.md",
+   "pagines": 11,
+   "paraules": 4197,
+   "sha256": "76fd505999e664be",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 11 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/11354429",
+   "revisat_obsolet": null
   }
  ]
 }

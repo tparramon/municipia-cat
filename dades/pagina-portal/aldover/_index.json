@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 661,
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8893ab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43006",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4300690004/2022/ba43e741-284f-4680-859b-2d9368d8b180/9%20Ple%209-2022,%20extraordinari%20-%2021%20DESEMBRE%202022.pdf",
+   "data": "2022",
+   "pdf": "https://media.seu-e.cat/acteca/4300690004/2022/ba43e741-284f-4680-859b-2d9368d8b180/9%20Ple%209-2022,%20extraordinari%20-%2021%20DESEMBRE%202022.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2500,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "8d0dd2377df4c8ecc00a13ed01a52b001d0257fa884bb43dfb429cffba57f378",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8893ab.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4cb501",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2226,24 +2244,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--918e82.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8893ab",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43006",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4300690004/2022/ba43e741-284f-4680-859b-2d9368d8b180/9%20Ple%209-2022,%20extraordinari%20-%2021%20DESEMBRE%202022.pdf",
-   "data": "2022",
-   "pdf": "https://media.seu-e.cat/acteca/4300690004/2022/ba43e741-284f-4680-859b-2d9368d8b180/9%20Ple%209-2022,%20extraordinari%20-%2021%20DESEMBRE%202022.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2500,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "8d0dd2377df4c8ecc00a13ed01a52b001d0257fa884bb43dfb429cffba57f378",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8893ab.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c94cb0",
@@ -7551,22 +7551,23 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/07/20050718/BOPT_20050718_004_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/07/20050718/BOPT_20050718_004_006.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--37e11f",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--ae1dd6",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
    "ine": "43006",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4300690004/2022/2728dabb-fbc6-4670-bed4-e26db8e01c67/7%20Ple%207-2022,%20ordinari%20-%2029%20SETEMBRE%202022.pdf",
-   "data": "2022",
-   "pdf": "https://media.seu-e.cat/acteca/4300690004/2022/2728dabb-fbc6-4670-bed4-e26db8e01c67/7%20Ple%207-2022,%20ordinari%20-%2029%20SETEMBRE%202022.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 27409,
-   "pagines": 66,
-   "extraccio": "text-natiu",
-   "sha256": "2f3b69db62c1484990e1ef60ed5cb1bbfbf0bdc96d2ad4c12e23b6bfe2287ef8",
+   "titol": "ESTUDI_IMPACTE_AMBIENTAL_AJUNTAMENT_ALDOVER",
+   "url": "https://seu-e.cat/documents/1164387/3724124/ESTUDI_IMPACTE_AMBIENTAL_AJUNTAMENT_ALDOVER.pdf/be0c8030-6588-4b8d-af6f-bef7152f72de",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1164387/3724124/ESTUDI_IMPACTE_AMBIENTAL_AJUNTAMENT_ALDOVER.pdf/be0c8030-6588-4b8d-af6f-bef7152f72de",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
+   "paraules": 4150,
+   "pagines": 15,
+   "extraccio": "ocr",
+   "sha256": "ece5eae562032af72a0f661ed15e13784e4890a16f0c3293993c5aea09573e27",
    "format": "pdf",
+   "avisos": "15 de 15 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--37e11f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--ae1dd6.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1a263d",
@@ -9866,23 +9867,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5de958.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--ae1dd6",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--01795f",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43006",
-   "titol": "ESTUDI_IMPACTE_AMBIENTAL_AJUNTAMENT_ALDOVER",
-   "url": "https://seu-e.cat/documents/1164387/3724124/ESTUDI_IMPACTE_AMBIENTAL_AJUNTAMENT_ALDOVER.pdf/be0c8030-6588-4b8d-af6f-bef7152f72de",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/1164387/3724124/ESTUDI_IMPACTE_AMBIENTAL_AJUNTAMENT_ALDOVER.pdf/be0c8030-6588-4b8d-af6f-bef7152f72de",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
-   "paraules": 4150,
-   "pagines": 15,
-   "extraccio": "ocr",
-   "sha256": "ece5eae562032af72a0f661ed15e13784e4890a16f0c3293993c5aea09573e27",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva (BOPT 245)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=13104&ebop_any=2012",
+   "data": "2012-10-23",
+   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/60622",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/413745",
+   "paraules": 506,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "deb9593a0bfd95b9a47a869373fff17637eac9635c42446afa7d49d45006f02b",
    "format": "pdf",
-   "avisos": "15 de 15 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--ae1dd6.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--01795f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f4309f",
@@ -9973,28 +9979,28 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110729/BOPT_20110729_012_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110729/BOPT_20110729_012_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--01795f",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e5bb5f",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43006",
-   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva (BOPT 245)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=13104&ebop_any=2012",
-   "data": "2012-10-23",
-   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/60622",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Informació pública del compte general (BOPT 185)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=10349&ebop_any=2012",
+   "data": "2012-08-09",
+   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/48746",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/413745",
-   "paraules": 506,
-   "pagines": 2,
+   "fitxa": "https://cido.diba.cat/normativa_local/382183",
+   "paraules": 142,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "deb9593a0bfd95b9a47a869373fff17637eac9635c42446afa7d49d45006f02b",
+   "sha256": "95a419445aa0868e3395b0cc82f81fe1406e210ba0342f131b78553f6f75f26c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--01795f.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e5bb5f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e24978",
@@ -11037,28 +11043,22 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/08/20020812/BOPT_20020812_007_007.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/08/20020812/BOPT_20020812_007_007.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e5bb5f",
+   "id": "doc--gestio-economica--pressupost--pressupost--64cf92",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "43006",
-   "titol": "Pressupost i plantilla per a l'any 2011 — Informació pública del compte general (BOPT 185)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=10349&ebop_any=2012",
-   "data": "2012-08-09",
-   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/48746",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/382183",
-   "paraules": 142,
+   "titol": "Annex_Inversions_Pressupost_2016_Ajuntament_Aldover",
+   "url": "https://seu-e.cat/documents/1164387/3724119/Annex_Inversions_Pressupost_2016_Ajuntament_Aldover.pdf/e23d68eb-2109-4c7b-9b04-835017aeba87",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1164387/3724119/Annex_Inversions_Pressupost_2016_Ajuntament_Aldover.pdf/e23d68eb-2109-4c7b-9b04-835017aeba87",
+   "dins_de": "pagina--gestio-economica--pressupost--pressupost",
+   "paraules": 111,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "95a419445aa0868e3395b0cc82f81fe1406e210ba0342f131b78553f6f75f26c",
+   "sha256": "d1987037756aed4c498ce9c6cbf6111f02f9ddbfacad0ec9400f45e10321331c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e5bb5f.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--64cf92.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--967761",
@@ -12803,22 +12803,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--eadd77.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--64cf92",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--37e11f",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43006",
-   "titol": "Annex_Inversions_Pressupost_2016_Ajuntament_Aldover",
-   "url": "https://seu-e.cat/documents/1164387/3724119/Annex_Inversions_Pressupost_2016_Ajuntament_Aldover.pdf/e23d68eb-2109-4c7b-9b04-835017aeba87",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/1164387/3724119/Annex_Inversions_Pressupost_2016_Ajuntament_Aldover.pdf/e23d68eb-2109-4c7b-9b04-835017aeba87",
-   "dins_de": "pagina--gestio-economica--pressupost--pressupost",
-   "paraules": 111,
-   "pagines": 1,
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4300690004/2022/2728dabb-fbc6-4670-bed4-e26db8e01c67/7%20Ple%207-2022,%20ordinari%20-%2029%20SETEMBRE%202022.pdf",
+   "data": "2022",
+   "pdf": "https://media.seu-e.cat/acteca/4300690004/2022/2728dabb-fbc6-4670-bed4-e26db8e01c67/7%20Ple%207-2022,%20ordinari%20-%2029%20SETEMBRE%202022.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 27409,
+   "pagines": 66,
    "extraccio": "text-natiu",
-   "sha256": "d1987037756aed4c498ce9c6cbf6111f02f9ddbfacad0ec9400f45e10321331c",
+   "sha256": "2f3b69db62c1484990e1ef60ed5cb1bbfbf0bdc96d2ad4c12e23b6bfe2287ef8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--64cf92.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--37e11f.md"
   }
  ],
  "pendents": 83
