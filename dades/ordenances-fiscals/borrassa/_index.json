@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/borrassa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2025
   ],
-  "pagines": 0,
+  "pagines": 13,
   "publicacions": 4,
-  "publicacions_text": 0,
-  "amb_text": 0
+  "publicacions_text": 4,
+  "amb_text": 4
  },
  "exercicis": [
   2024,
@@ -36,30 +36,44 @@
    "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes i 1 sobre preus públics (1, 2, 5, 7, 10 i 14) (BOPG 223)",
    "data": "2023-11-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/223/202322309804.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/223/202322309804.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/223/202322309804.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/223/202322309804.pdf",
+   "fitxer": "documents/OF-2023-8187bb.md",
+   "pagines": 1,
+   "paraules": 275,
+   "sha256": "8f11a22fac6c5875",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16412024",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
-     "TX-RESIDUS"
+     "IBI",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-URBANISME",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
+     "IBI": [
+      "1"
+     ],
      "TX-RESIDUS": [
       "7"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "5"
      ]
     },
     "exercici": 2024,
@@ -77,30 +91,46 @@
    "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes i 1 sobre preus públics (1, 2, 5, 7, 10 i 14) (BOPG 14)",
    "data": "2024-01-19",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140241.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140241.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140241.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/14/2024140241.pdf",
+   "fitxer": "documents/OF-2024-08218a.md",
+   "pagines": 7,
+   "paraules": 2685,
+   "sha256": "1238399b58f42b79",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 7,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16412024",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
-     "TX-RESIDUS"
+     "IBI",
+     "IAE",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-URBANISME",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
+    "confianca": 0.85,
+    "contingut": "annex",
     "numeros": {
+     "IBI": [
+      "1"
+     ],
      "TX-RESIDUS": [
       "7"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "5"
      ]
     },
     "exercici": 2024,
@@ -118,19 +148,20 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa per recollida d'escombraries i OF núm. 15, preus públics per la utilització dels espais municipals i els recursos materials de l'Ajuntament (BOPG 214)",
    "data": "2024-11-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409745.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409745.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409745.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409745.pdf",
+   "fitxer": "documents/OF-2024-cb04fb.md",
+   "pagines": 1,
+   "paraules": 228,
+   "sha256": "dfb9832dcc487b77",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18371563",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS",
@@ -160,19 +191,20 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7, taxa per recollida d'escombraries i OF núm. 15, preus públics per la utilització dels espais municipals i els recursos materials de l'Ajuntament (BOPG 248)",
    "data": "2024-12-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011538.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011538.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011538.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011538.pdf",
+   "fitxer": "documents/OF-2024-14bbe1.md",
+   "pagines": 4,
+   "paraules": 1335,
+   "sha256": "b2defce0377caf1f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18371563",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS",
@@ -181,7 +213,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-RESIDUS": [
       "7"

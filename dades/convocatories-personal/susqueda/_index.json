@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/susqueda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 17,
-  "amb_text": 10,
-  "sense_document": 1,
+  "amb_text": 15,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 6,
-  "pagines": 18,
+  "errors": 2,
+  "pagines": 56,
   "ocr": 1,
   "pendents": 0
  },
@@ -45,26 +45,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17296262"
+   "fitxa": "https://cido.diba.cat/oposicions/17296262",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2024-b23fb5",
    "titol": "1 plaça d'Agutzil — Bases específiques. Convocatòria (BOPG 81)",
    "data": "2024-04-25",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/81/20248103483.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/81/20248103483.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/81/20248103483.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/81/20248103483.pdf",
+   "fitxer": "documents/CP-2024-b23fb5.md",
+   "pagines": 15,
+   "paraules": 5694,
+   "sha256": "f69383ee43e4df96",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 15,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/17296262",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2024-7afc5f",
@@ -83,26 +85,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-6ef863",
    "titol": "1 plaça de Tècnic administració general",
    "data": "2022-05-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304692.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304692.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304692.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304692.pdf",
+   "fitxer": "documents/CP-2022-6ef863.md",
+   "pagines": 1,
+   "paraules": 220,
+   "sha256": "79778d282e2c4af0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13461581",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2022-3eaadd",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13461581"
+   "fitxa": "https://cido.diba.cat/oposicions/13461581",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2021-e06d00",
@@ -140,26 +145,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12461569"
+   "fitxa": "https://cido.diba.cat/oposicions/12461569",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2021-291d53",
    "titol": "1 plaça de Conserge — Bases específiques. Convocatòria (BOPG 212)",
    "data": "2021-11-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/212/202121209073.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/212/202121209073.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/212/202121209073.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/212/202121209073.pdf",
+   "fitxer": "documents/CP-2021-291d53.md",
+   "pagines": 8,
+   "paraules": 2781,
+   "sha256": "1e5cccce46060d24",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/12461569",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2020-39001a",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9758622"
+   "fitxa": "https://cido.diba.cat/oposicions/9758622",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2020-3a884f",
@@ -192,12 +200,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://www.susqueda.cat/media/sites/224/Decret_Llista_definitiva_Admesos_Exclosos.pdf (http://www.susqueda.cat/media/sites/224/Decret_Llista_definitiva_Admesos_Exclosos.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "error": "No s'ha pogut llegir http://www.susqueda.cat/media/sites/224/Decret_Llista_definitiva_Admesos_Exclosos.pdf (http://www.susqueda.cat/media/sites/224/Decret_Llista_definitiva_Admesos_Exclosos.pdf: susqueda.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2020-2d3e34",
@@ -216,7 +225,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9758622"
+   "fitxa": "https://cido.diba.cat/oposicions/9758622",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2020-ab044c",
@@ -229,13 +239,14 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "susqueda.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2020-d7e58d",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9758622"
+   "fitxa": "https://cido.diba.cat/oposicions/9758622",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2020-ffa957",
@@ -273,26 +285,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9758622"
+   "fitxa": "https://cido.diba.cat/oposicions/9758622",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2020-1b7a7c",
    "titol": "1 plaça d'Agutzil — Bases específiques. Convocatòria (BOPG 29)",
    "data": "2020-02-12",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/29/2020290885.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/29/2020290885.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/29/2020290885.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/29/2020290885.pdf",
+   "fitxer": "documents/CP-2020-1b7a7c.md",
+   "pagines": 9,
+   "paraules": 3617,
+   "sha256": "423a3d9a4bb25b12",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/9758622",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2019-b7989f",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8821380"
+   "fitxa": "https://cido.diba.cat/oposicions/8821380",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2019-d4e378",
@@ -330,26 +345,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8821380"
+   "fitxa": "https://cido.diba.cat/oposicions/8821380",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2019-6f23e8",
    "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPG 89)",
    "data": "2019-05-09",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/89/20198903545.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/89/20198903545.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/89/20198903545.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/89/20198903545.pdf",
+   "fitxer": "documents/CP-2019-6f23e8.md",
+   "pagines": 5,
+   "paraules": 3182,
+   "sha256": "3c961ea9cc00ca82",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/8821380",
+   "revisat_obsolet": null
   }
  ]
 }

@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 256,
+  "pagines": 258,
   "publicacions": 12,
-  "publicacions_text": 11,
-  "amb_text": 11
+  "publicacions_text": 12,
+  "amb_text": 12
  },
  "exercicis": [
   2025,
@@ -44,25 +44,53 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
    "data": "2024-08-27",
    "url": "http://bop.diba.cat/anunci/3669689",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3669689",
+   "fitxer": "documents/OF-2024-100daa.md",
+   "pagines": 2,
+   "paraules": 575,
+   "sha256": "f2c25593d1a319e7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/17975981",
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -91,6 +119,7 @@
    "pagines_text": 80,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/17975981",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM",
@@ -149,6 +178,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/19893217",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IAE",
@@ -202,6 +232,7 @@
    "pagines_text": 67,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/19893217",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "OGGIR",
@@ -244,6 +275,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22038789",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -313,6 +345,7 @@
    "pagines_text": 55,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22038789",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
