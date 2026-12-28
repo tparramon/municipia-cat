@@ -45,7 +45,9 @@ const MODES = {
   // Els índexs de cerca només necessiten el que ha deixat `publica` a
   // `web/public/text`, o sigui que aquest mode s'ha de llançar amb aquesta
   // sortida ja a lloc (la del desplegament anterior o la d'un `--rapid` abans).
-  metriques: [['cerca', 'cerca:global']],
+  // En sèrie: els dos són CPU i la cerca per municipi ja fa servir tots els
+  // fils que pot (`worker_threads`); fer-los alhora es trepitjaven.
+  metriques: [['cerca'], ['cerca:global']],
 }
 
 const ONADES = [

@@ -30,6 +30,12 @@ const PARAULES = /[a-z0-9]+/g
 const DIGITS = /^\d+$/
 const PARAULA_MINIMA = 3
 
+// Puja aquesta versió quan canviï la tokenització (`termesDe`, `parellesDe`,
+// `BUITS` o el format dels postings). La clau d'un `cerca.json` la inclou, de
+// manera que un canvi del tokenitzador invalida tots els índexs en cau i tots
+// es refan sols a la propera passada.
+export const VERSIO_TOKENITZADOR = 'termes-2'
+
 // Els code points de la propietat Unicode `Diacritic`, en rangs. Generat amb:
 //
 //   node -e 'const re=/\p{Diacritic}/u; const cps=[]; for(let cp=0;cp<=0x10FFFF;cp++){ if(cp>=0xD800&&cp<=0xDFFF) continue; if(re.test(String.fromCodePoint(cp))) cps.push(cp) } …'
