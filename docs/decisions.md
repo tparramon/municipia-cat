@@ -2293,3 +2293,10 @@ treuen del camí quan no cal:
 També s'ha canviat la selecció de pestanyes de `/dades` de `tablist`/`tab` a
 un grup de botons amb `aria-pressed` (no hi havia `tabpanel` ni fletxes que
 fessin de debò de pestanyes) i s'ha afegit `scroll-margin-top` a `#vistes`.
+
+`deriva:metriques` torna a llançar `cerca` i `cerca:global` a la mateixa
+onada. La decisió 85 les havia posat en sèrie perquè tots dos són CPU, però la
+mesura del 28/12 diu el contrari: en paral·lel la segona onada va fer 69 min
+de paret (`cerca` 2325 s, `cerca:global` 4112 s) i en sèrie passa de 110 min
+(la suma). `cerca:global` és d'un sol procés i aprofita el nucli que li deixa
+lliure `cerca`, que reparteix la resta entre els seus `worker_threads`.

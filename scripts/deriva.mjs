@@ -15,15 +15,17 @@
 //                              corpus sencer, i el que es publica és l'arbre,
 //                              els catàlegs i les xifres de cobertura.
 //   npm run deriva:metriques   els índexs de cerca, el de cada municipi i el de
-//                              tot el corpus (uns 45 min en local, ~20 min a la
-//                              CI). Va per cron cada 6 hores, que és el que
+//                              tot el corpus (uns 70 min en un runner de 4
+//                              nuclis). Va per cron cada 6 hores, que és el que
 //                              costa memòria i CPU.
 //   npm run deriva             tot, com sempre.
 //
 // Les dues de la segona onada només necessiten la sortida de `publica`, i
 // `indexa` no toca res de `publica`. En sèrie el desplegament pagava la suma;
-// així paga el més lent de cada onada. A un runner de 4 nuclis les dues de la
-// segona onada van una per procés, que és el que volen: tokenitzar text és CPU.
+// així paga el més lent de cada onada. El 28/12 es va provar de posar `cerca`
+// i `cerca:global` en sèrie: la passada va passar de 69 min de paret a més de
+// 110, perquè `cerca:global` és un sol procés i aprofita el nucli que li queda
+// lliure mentre `cerca` satura els altres amb els fils. Van juntes.
 //
 // Els temps es diuen al final perquè, quan el desplegament torni a créixer, es
 // vegi quin pas ha estat.
@@ -45,9 +47,10 @@ const MODES = {
   // Els índexs de cerca només necessiten el que ha deixat `publica` a
   // `web/public/text`, o sigui que aquest mode s'ha de llançar amb aquesta
   // sortida ja a lloc (la del desplegament anterior o la d'un `--rapid` abans).
-  // En sèrie: els dos són CPU i la cerca per municipi ja fa servir tots els
-  // fils que pot (`worker_threads`); fer-los alhora es trepitjaven.
-  metriques: [['cerca'], ['cerca:global']],
+  // Van a la mateixa onada: `cerca` fa servir `worker_threads` i `cerca:global`
+  // és d'un sol fil; en sèrie el camí crític és la suma (107 min) i en paral·lel
+  // el més lent (69 min mesurats el 28/12).
+  metriques: [['cerca', 'cerca:global']],
 }
 
 const ONADES = [
