@@ -18,10 +18,10 @@
  "resum": {
   "total": 144,
   "amb_text": 136,
-  "sense_document": 4,
+  "sense_document": 5,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 4,
+  "errors": 3,
   "pagines": 776,
   "ocr": 0,
   "pendents": 0
@@ -339,8 +339,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "lespreses.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
