@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/cassadelaselva/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 10,
-  "amb_text": 5,
+  "total": 15,
+  "amb_text": 10,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 58,
+  "pagines": 75,
   "ocr": 1,
-  "pendents": 47
+  "pendents": 42
  },
- "pendents": 47,
+ "pendents": 42,
  "documents": [
   {
    "id": "CVL-2025-658c23",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-a747a1",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-2b06e9",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-8ea7a3",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-0aa60e",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-53a937",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-4ff9a6",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-65b8f4",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-bf6e60",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-741a98",
@@ -216,7 +225,108 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-8f39a1",
+   "titol": "Conveni de col·laboració entre el Consorci de Benestar Social Gironès-Salt i l'Ajuntament de Cassà de la Selva per executar el Projecte d'Acció Comunitària per la Convivència en el marc del Servei d'Acollida i Convivència del Gironès. Exercici 2023.",
+   "data": "2023-03-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2802/2023_11_2802_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2802/2023_11_2802_0.pdf",
+   "fitxer": "documents/CVL-2023-8f39a1.md",
+   "pagines": 4,
+   "paraules": 1500,
+   "sha256": "bc23bd61dd9d6130",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-53d6ae",
+   "titol": "Addenda/Prórroga per al exercici 2023 del Conveni de col·laboració entre el Consorci de Benestar Social Gironès-Salt, el Consell Comarcal del Gironès i l'Ajuntament de Cassà de la Selva per executar el servei d'atenció diürna de Cassà de la Selva.",
+   "data": "2023-03-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2803/2023_11_2803_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2803/2023_11_2803_0.pdf",
+   "fitxer": "documents/CVL-2023-53d6ae.md",
+   "pagines": 3,
+   "paraules": 1107,
+   "sha256": "4e922e9609574779",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-17df8f",
+   "titol": "Addenda al Conveni entre el Consorci per a la Normalització Lingüística (CPNL) i l'Ajuntament de Cassà de la Selva per a desplegar actuacions d'acolliment lingüístic al municipi. Curs nivell Bàsic 1.",
+   "data": "2023-02-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1356/2023_5_1356_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1356/2023_5_1356_0.pdf",
+   "fitxer": "documents/CVL-2023-17df8f.md",
+   "pagines": 2,
+   "paraules": 1016,
+   "sha256": "4c6d6b539204eb28",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-cea643",
+   "titol": "Conveni de col·laboració entre el Consorci de Benestar Social Gironès-Salt i l'Ajuntament de Cassà de la Selva per a la valoració, la tramitació, la gestió i l'informe de les ajudes econòmiques de l'àmbit d'educació, formació i lleure. Exercicis 2023 i 2024.",
+   "data": "2023-01-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2793/2023_11_2793_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2793/2023_11_2793_0.pdf",
+   "fitxer": "documents/CVL-2023-cea643.md",
+   "pagines": 5,
+   "paraules": 1603,
+   "sha256": "0ad7bd304815e86b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-6feff5",
+   "titol": "Conveni de col·laboració subscrit entre l'Ajuntament de Cassà de la Selva i el Consorci de Benestar Social Gironès-Salt per a l'execució de l'estudi i diagnosi dels majors de 70 anys al municipi de Cassà de la Selva, pels exercicis 2021-2022.",
+   "data": "2022-12-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3904/2022_11_3904_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_3904/2022_11_3904_0.pdf",
+   "fitxer": "documents/CVL-2022-6feff5.md",
+   "pagines": 3,
+   "paraules": 1289,
+   "sha256": "c9b35fbe2ba41f56",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/alcarras/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 10,
-  "amb_text": 8,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 399,
+  "pagines": 620,
   "ocr": 0,
-  "pendents": 182
+  "pendents": 172
  },
- "pendents": 182,
+ "pendents": 172,
  "documents": [
   {
    "id": "AP-2026-f02566",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 99,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-0cac20",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 52,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-053d6c",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 64,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-2e8775",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 27,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-0d3596",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 20,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-a260b1",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 38,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-25e912",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 20,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-062018",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 26,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-63861a",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 27,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-ac05e7",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 26,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-666a85",
+   "titol": "Acta del Ple extraordinària del 15 de juny de 2025",
+   "data": "2025-06-15",
+   "url": "https://media.seu-e.cat/acteca/2501170005/2025/5b2f052a-d19a-4a6e-bb4d-7fea20fab6a9/Acta_04.-%20Ple%20extraordin%e0ri%20del%20dia%2015%2006%202025%20renuncia%20Alcalde%20doc%20(1).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2501170005/2025/5b2f052a-d19a-4a6e-bb4d-7fea20fab6a9/Acta_04.-%20Ple%20extraordin%e0ri%20del%20dia%2015%2006%202025%20renuncia%20Alcalde%20doc%20(1).pdf",
+   "fitxer": "documents/AP-2025-666a85.md",
+   "pagines": 5,
+   "paraules": 2334,
+   "sha256": "593bb0031e252882",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-350ddf",
+   "titol": "Acta del Ple extraordinària del 15 de juny de 2025",
+   "data": "2025-06-15",
+   "url": "https://media.seu-e.cat/acteca/2501170005/2025/e7443f8f-61cb-4140-8fd9-88bbb80495d6/05.-%20Ple%20extraordin%e0ri%20del%20dia%2015%2006%202025%20elecci%f3%20Alcalde%20(1).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2501170005/2025/e7443f8f-61cb-4140-8fd9-88bbb80495d6/05.-%20Ple%20extraordin%e0ri%20del%20dia%2015%2006%202025%20elecci%f3%20Alcalde%20(1).pdf",
+   "fitxer": "documents/AP-2025-350ddf.md",
+   "pagines": 8,
+   "paraules": 4880,
+   "sha256": "e54d6b6493d57765",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-11381e",
+   "titol": "Acta del Ple ordinària del 8 de maig de 2025",
+   "data": "2025-05-08",
+   "url": "https://media.seu-e.cat/acteca/2501170005/2025/eda79f9f-7aec-4ae2-addc-47e46d04688c/20250521_Acta_03.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20ordin%e0ria%20del%20dia%2008%20de%20maig%20de%202025%20(2)%20(1).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2501170005/2025/eda79f9f-7aec-4ae2-addc-47e46d04688c/20250521_Acta_03.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20ordin%e0ria%20del%20dia%2008%20de%20maig%20de%202025%20(2)%20(1).pdf",
+   "fitxer": "documents/AP-2025-11381e.md",
+   "pagines": 57,
+   "paraules": 32710,
+   "sha256": "3d9514ae6bcc6f44",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 57,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-80f58c",
+   "titol": "Acta del Ple ordinària del 8 de maig de 2025",
+   "data": "2025-05-08",
+   "url": "https://media.seu-e.cat/acteca/2501170005/2025/c7b9205f-7fa2-447b-8c5b-51bf49a7c491/Acta_03.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20ordin%e0ria%20del%20dia%2008%20de%20maig%20de%202025%20(2)%20(3).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2501170005/2025/c7b9205f-7fa2-447b-8c5b-51bf49a7c491/Acta_03.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20ordin%e0ria%20del%20dia%2008%20de%20maig%20de%202025%20(2)%20(3).pdf",
+   "fitxer": "documents/AP-2025-80f58c.md",
+   "pagines": 57,
+   "paraules": 32710,
+   "sha256": "3d9514ae6bcc6f44",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 57,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-270fed",
+   "titol": "Acta del Ple extraordinària del 20 de març de 2025",
+   "data": "2025-03-20",
+   "url": "https://media.seu-e.cat/acteca/2501170005/2025/54b4f386-f8c1-42b0-a31b-569bc98c1a14/Acta_02.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20dia%2020%20de%20mar%e7%20de%202025%20(2)%20(1).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2501170005/2025/54b4f386-f8c1-42b0-a31b-569bc98c1a14/Acta_02.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20dia%2020%20de%20mar%e7%20de%202025%20(2)%20(1).pdf",
+   "fitxer": "documents/AP-2025-270fed.md",
+   "pagines": 8,
+   "paraules": 4612,
+   "sha256": "3eb0f0c626ae18eb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-94eda4",
+   "titol": "Acta del Ple ordinària del 13 de febrer de 2025",
+   "data": "2025-02-13",
+   "url": "https://media.seu-e.cat/acteca/2501170005/2025/05274627-a804-4671-8d68-135d91ca1527/Acta_01.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20ordin%e0ria%20del%20dia%2013%20de%20febrer%20de%202025%20(2)%20(1).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2501170005/2025/05274627-a804-4671-8d68-135d91ca1527/Acta_01.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20ordin%e0ria%20del%20dia%2013%20de%20febrer%20de%202025%20(2)%20(1).pdf",
+   "fitxer": "documents/AP-2025-94eda4.md",
+   "pagines": 22,
+   "paraules": 11871,
+   "sha256": "fa39722393999535",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-28141f",
+   "titol": "Acta del Ple urgent del 24 de desembre de 2024",
+   "data": "2024-12-24",
+   "url": "https://media.seu-e.cat/acteca/2501170005/2024/e42d52a3-4377-4b4b-85e4-88b46d1a38e5/Acta_11.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20dia%2024%20de%20desembre%20de%202024.doc%20(3).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2501170005/2024/e42d52a3-4377-4b4b-85e4-88b46d1a38e5/Acta_11.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20dia%2024%20de%20desembre%20de%202024.doc%20(3).pdf",
+   "fitxer": "documents/AP-2024-28141f.md",
+   "pagines": 16,
+   "paraules": 9192,
+   "sha256": "ae9df73e7bbbd7e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-536d47",
+   "titol": "Acta del Ple ordinària del 2 de desembre de 2024",
+   "data": "2024-12-02",
+   "url": "https://media.seu-e.cat/acteca/2501170005/2024/ecd2225e-6076-4a43-b26b-d891054124a5/20241210_Acta_10.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20ordin%e0ria%20del%20dia%2002%20de%20desembre%20de%202024%20(2)%20(1).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2501170005/2024/ecd2225e-6076-4a43-b26b-d891054124a5/20241210_Acta_10.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20ordin%e0ria%20del%20dia%2002%20de%20desembre%20de%202024%20(2)%20(1).pdf",
+   "fitxer": "documents/AP-2024-536d47.md",
+   "pagines": 24,
+   "paraules": 14942,
+   "sha256": "1bed1680998c2801",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-389abb",
+   "titol": "Acta del Ple urgent del 25 de novembre de 2024",
+   "data": "2024-11-25",
+   "url": "https://media.seu-e.cat/acteca/2501170005/2024/bb0c5a47-0a40-4172-88c1-882b848738f3/20241121_Acta_09.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20extraordin%e0ria%20Ii%20urgent%20del%20dia%2025%20de%20novembre%20de%202024.doc%20(3).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2501170005/2024/bb0c5a47-0a40-4172-88c1-882b848738f3/20241121_Acta_09.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20extraordin%e0ria%20Ii%20urgent%20del%20dia%2025%20de%20novembre%20de%202024.doc%20(3).pdf",
+   "fitxer": "documents/AP-2024-389abb.md",
+   "pagines": 4,
+   "paraules": 1552,
+   "sha256": "ede309b7bea00ce6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-f3c2a0",
+   "titol": "Acta del Ple extraordinària del 5 de novembre de 2024",
+   "data": "2024-11-05",
+   "url": "https://media.seu-e.cat/acteca/2501170005/2024/f50a9809-641b-429f-a2db-842ac0d4d487/20241107_Acta_08.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20dia%2005%20de%20novembre%20de%202024%20definitiva.doc%20(1).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2501170005/2024/f50a9809-641b-429f-a2db-842ac0d4d487/20241107_Acta_08.%20Esborrany%20acta%20Ple%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20dia%2005%20de%20novembre%20de%202024%20definitiva.doc%20(1).pdf",
+   "fitxer": "documents/AP-2024-f3c2a0.md",
+   "pagines": 20,
+   "paraules": 11578,
+   "sha256": "b1ddd79d4c2722c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

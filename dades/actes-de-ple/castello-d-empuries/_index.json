@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/castellodempuries/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 10,
-  "amb_text": 8,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 604,
+  "pagines": 1048,
   "ocr": 0,
-  "pendents": 181
+  "pendents": 171
  },
- "pendents": 181,
+ "pendents": 171,
  "documents": [
   {
    "id": "AP-2026-6a12a0",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 42,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-3ffccc",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 31,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-980587",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 96,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-2e1b57",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 79,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-1fafef",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 125,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-9cb077",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-be8ec0",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-afaddd",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 100,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-c103ef",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 65,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2024-7729fe",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 44,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-ad2621",
+   "titol": "Acta del Ple ordinària del 28 de novembre de 2024",
+   "data": "2024-11-28",
+   "url": "https://media.seu-e.cat/acteca/1704700000/2024/6d1cd204-65ab-4154-81a1-6c1c15a323e8/ACTA%20PLE%20ORDINARI%2028-11-24.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704700000/2024/6d1cd204-65ab-4154-81a1-6c1c15a323e8/ACTA%20PLE%20ORDINARI%2028-11-24.pdf",
+   "fitxer": "documents/AP-2024-ad2621.md",
+   "pagines": 54,
+   "paraules": 23000,
+   "sha256": "b1e239b5aac81784",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 54,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-2d1f46",
+   "titol": "Acta del Ple extraordinària del 21 de novembre de 2024",
+   "data": "2024-11-21",
+   "url": "https://media.seu-e.cat/acteca/1704700000/2024/b7ecab85-4f73-4923-b40e-dce0a75588d8/11-24.%20ACTA%20PLE%20EXTRAORDINARI%2021-11-24%20-%20SIG.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704700000/2024/b7ecab85-4f73-4923-b40e-dce0a75588d8/11-24.%20ACTA%20PLE%20EXTRAORDINARI%2021-11-24%20-%20SIG.pdf",
+   "fitxer": "documents/AP-2024-2d1f46.md",
+   "pagines": 24,
+   "paraules": 10346,
+   "sha256": "f85c18e62889aa6c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-4101b1",
+   "titol": "Acta del Ple extraordinària del 29 de octubre de 2024",
+   "data": "2024-10-29",
+   "url": "https://media.seu-e.cat/acteca/1704700000/2024/1ba1660d-ea83-46d2-9789-13ba37eee0b9/10-24.%20ACTA%20PLE%20EXTRAORDINARI%2029-10-24%20-%20SIG.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704700000/2024/1ba1660d-ea83-46d2-9789-13ba37eee0b9/10-24.%20ACTA%20PLE%20EXTRAORDINARI%2029-10-24%20-%20SIG.pdf",
+   "fitxer": "documents/AP-2024-4101b1.md",
+   "pagines": 43,
+   "paraules": 16146,
+   "sha256": "c32016ea26f1f3fe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 43,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-469e8b",
+   "titol": "Acta del Ple ordinària del 26 de setembre de 2024",
+   "data": "2024-09-26",
+   "url": "https://media.seu-e.cat/acteca/1704700000/2024/0b41bde7-c049-49a5-aa81-38b99bb43584/09-24.%20ACTA%20PLE%20ORDINARI%2026-09-24%20-%20SIG.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704700000/2024/0b41bde7-c049-49a5-aa81-38b99bb43584/09-24.%20ACTA%20PLE%20ORDINARI%2026-09-24%20-%20SIG.pdf",
+   "fitxer": "documents/AP-2024-469e8b.md",
+   "pagines": 74,
+   "paraules": 32688,
+   "sha256": "3c98d0b335f8fd3b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 74,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-7c12b1",
+   "titol": "Acta del Ple ordinària del 25 de juliol de 2024",
+   "data": "2024-07-25",
+   "url": "https://media.seu-e.cat/acteca/1704700000/2024/5126d639-48fb-4a64-bc06-6e6341a0354a/08-24.%20ACTA%20PLE%20ORDINARI%2025-07-24%20-%20SIG.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704700000/2024/5126d639-48fb-4a64-bc06-6e6341a0354a/08-24.%20ACTA%20PLE%20ORDINARI%2025-07-24%20-%20SIG.pdf",
+   "fitxer": "documents/AP-2024-7c12b1.md",
+   "pagines": 99,
+   "paraules": 41223,
+   "sha256": "2d3d85400ae0c552",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 99,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-30cfe9",
+   "titol": "Acta del Ple ordinària del 30 de maig de 2024",
+   "data": "2024-05-30",
+   "url": "https://media.seu-e.cat/acteca/1704700000/2024/10826980-a60a-4590-9d99-1c3b05353d3d/07-24.%20ACTA%20PLE%20ORDINARI%2030-05-24%20-%20SIG.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704700000/2024/10826980-a60a-4590-9d99-1c3b05353d3d/07-24.%20ACTA%20PLE%20ORDINARI%2030-05-24%20-%20SIG.pdf",
+   "fitxer": "documents/AP-2024-30cfe9.md",
+   "pagines": 72,
+   "paraules": 30883,
+   "sha256": "8a78c60c07e0c93e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 72,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-9e6c44",
+   "titol": "Acta del Ple extraordinària del 15 de maig de 2024",
+   "data": "2024-05-15",
+   "url": "https://media.seu-e.cat/acteca/1704700000/2024/cdc66452-708a-4a75-a349-88673003b2c4/06-24.%20ACTA%20PLE%20EXTRAORDINARI%2015-05-24%20-%20SIG.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704700000/2024/cdc66452-708a-4a75-a349-88673003b2c4/06-24.%20ACTA%20PLE%20EXTRAORDINARI%2015-05-24%20-%20SIG.pdf",
+   "fitxer": "documents/AP-2024-9e6c44.md",
+   "pagines": 8,
+   "paraules": 3495,
+   "sha256": "d0c55cb9592793bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-887fad",
+   "titol": "Acta del Ple extraordinària del 13 de maig de 2024",
+   "data": "2024-05-13",
+   "url": "https://media.seu-e.cat/acteca/1704700000/2024/286cbc27-79c5-47ae-b239-527da2a411da/05-24.%20ACTA%20PLE%20EXTRAORDINARI%2013-05-24%20-%20SIG.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704700000/2024/286cbc27-79c5-47ae-b239-527da2a411da/05-24.%20ACTA%20PLE%20EXTRAORDINARI%2013-05-24%20-%20SIG.pdf",
+   "fitxer": "documents/AP-2024-887fad.md",
+   "pagines": 2,
+   "paraules": 699,
+   "sha256": "5084701849a14594",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-00e3c9",
+   "titol": "Acta del Ple extraordinària del 17 de abril de 2024",
+   "data": "2024-04-17",
+   "url": "https://media.seu-e.cat/acteca/1704700000/2024/ffe1f981-ab6c-4d61-88a9-8d32c18c672e/04-24.%20ACTA%20PLE%20EXTRAORDINARI%2017-04-24%20-%20SIG.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704700000/2024/ffe1f981-ab6c-4d61-88a9-8d32c18c672e/04-24.%20ACTA%20PLE%20EXTRAORDINARI%2017-04-24%20-%20SIG.pdf",
+   "fitxer": "documents/AP-2024-00e3c9.md",
+   "pagines": 24,
+   "paraules": 10475,
+   "sha256": "deeaa095adc72cdd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-eb5663",
+   "titol": "Acta del Ple ordinària del 28 de març de 2024",
+   "data": "2024-03-28",
+   "url": "https://media.seu-e.cat/acteca/1704700000/2024/2c448785-8279-427a-b629-c0a3849ae253/03-24.%20ACTA%20PLE%20ORDINARI%2028-03-24%20-%20SIG.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704700000/2024/2c448785-8279-427a-b629-c0a3849ae253/03-24.%20ACTA%20PLE%20ORDINARI%2028-03-24%20-%20SIG.pdf",
+   "fitxer": "documents/AP-2024-eb5663.md",
+   "pagines": 44,
+   "paraules": 19089,
+   "sha256": "e13a194dd762446b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 44,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

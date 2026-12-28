@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/calonge/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 10,
-  "amb_text": 1,
+  "total": 20,
+  "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 13,
   "errors": 0,
-  "pagines": 62,
-  "ocr": 0,
-  "pendents": 76
+  "pagines": 130,
+  "ocr": 1,
+  "pendents": 66
  },
- "pendents": 76,
+ "pendents": 66,
  "documents": [
   {
    "id": "CVL-2026-5146da",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-775822",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-32be54",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-93e1d0",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-89ca5e",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-ee3080",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-e02384",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-082dc8",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-fee373",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-901786",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-aa2ede",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Calonge i Sant Antoni pel desenvolupament de la Xarxa de Polígons del Baix Empordà.",
+   "data": "2024-03-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3076/2024_11_3076_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3076/2024_11_3076_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 1820,
+   "sha256": "8d1b5069a64cc8da",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-68220f",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Palamós, Palafrugell i Calonge i Sant Antoni per a la realització de programes de formació i inserció organitzats en la modalitat Pla de transició al treball (PTT), per a joves que han finalitzat l'ensenyament obligatori sense obtenir el títol de graduat/da en educació secundària.",
+   "data": "2024-03-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0744/2024_5_0744_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0744/2024_5_0744_0.pdf",
+   "fitxer": "documents/CVL-2024-68220f.md",
+   "pagines": 16,
+   "paraules": 7273,
+   "sha256": "543df3c7c260e5a9",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "16 de 16 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-b4aede",
+   "titol": "Conveni entre l'Ajuntament de Calonge i Sant Antoni i la Fundació Jordi Comas Matamala per a la difusió del turisme i creació de pensament turístic.",
+   "data": "2023-12-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3306/2023_11_3306_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3306/2023_11_3306_0.pdf",
+   "fitxer": "documents/CVL-2023-b4aede.md",
+   "pagines": 5,
+   "paraules": 2318,
+   "sha256": "d1f686cccd6c0bfe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-2cbb13",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Calonge i Sant Antoni per al Pla educatiu d'entorn.",
+   "data": "2023-10-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1479/2023_5_1479_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1479/2023_5_1479_0.pdf",
+   "fitxer": "documents/CVL-2023-2cbb13.md",
+   "pagines": 7,
+   "paraules": 3988,
+   "sha256": "4e7194be53b634fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-ecd8eb",
+   "titol": "Conveni entre el Consell Comarcal i l'Ajuntament de Calonge i Sant Antoni per l'execució de quatre serveis per afavorir l'orientació i la inserció laboral de persones en situació d'atur i millorar l'ocupabilitat a Calonge i Sant Antoni, per a l'any 2023.",
+   "data": "2023-09-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2885/2023_11_2885_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2885/2023_11_2885_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 2741,
+   "sha256": "b85c3d23cb3f150c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-9a4a96",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Calonge i Sant Antoni per a la realització d'accions formatives de primera fase de noves oportunitats de l'Educació Secundària Obligatòria, adreçades a l'alumnat amb necessitats específiques de suport educatiu, en unitats d'escolarització compartida (UEC), durant el curs 2023-2024.",
+   "data": "2023-09-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0619/2023_5_0619_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0619/2023_5_0619_0.pdf",
+   "fitxer": "documents/CVL-2023-9a4a96.md",
+   "pagines": 10,
+   "paraules": 5064,
+   "sha256": "c322d886f11c29f0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-94303f",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Calonge i Sant Antoni per al desenvolupament del programa Treball i Formació línia MG52, PRGC i PANP 2023.",
+   "data": "2023-07-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2715/2023_11_2715_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2715/2023_11_2715_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 296,
+   "sha256": "c86c8081e2584367",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-0958e5",
+   "titol": "Conveni urbanístic entre l'Ajuntament de Calonge i Sant Antoni i la Junta de Compensació Sant Antoni Oest.",
+   "data": "2023-04-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2231/2023_11_2231_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2231/2023_11_2231_0.pdf",
+   "fitxer": "documents/CVL-2023-0958e5.md",
+   "pagines": 7,
+   "paraules": 1810,
+   "sha256": "2583af5c71c556e0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-dc328e",
+   "titol": "Addenda al conveni de col·laboració entre el Consorci de les Vies Verdes i els ajuntaments de Calonge-Sant Antoni i Castell-Platja d'Aro pel cofinançament i les condicions d'execució. direcció i lliurament de les obres del projecte via verda entre els nuclis urbans de Platja d'Aro i Sant Antoni de Calonge relacionat amb la convocatòria de subvencions per fomentar l'execució d'actuacoins de vies ciclistes susceptible de finançament procedent del Fons Europeu de Desenvolupament Regional (FEDER) Resolució TES 1849/2018, de 24 de juliol",
+   "data": "2023-04-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2984/2023_11_2984_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2984/2023_11_2984_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "4b951c9fb71f0ca7",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-c3310f",
+   "titol": "Conveni de delegació dels serveis de recaptació executiva per part de l'Ajuntament de Calonge i Sant Antoni al Consell Comarcal del Baix Empordà.",
+   "data": "2023-04-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2111/2023_11_2111_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2111/2023_11_2111_0.pdf",
+   "fitxer": "documents/CVL-2023-c3310f.md",
+   "pagines": 6,
+   "paraules": 2412,
+   "sha256": "ee38649192feb7ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

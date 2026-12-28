@@ -14,20 +14,40 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/alcarras/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 47,
+  "pendent_ocr": 1,
+  "errors": 1,
+  "pagines": 154,
   "ocr": 0,
-  "pendents": 105
+  "pendents": 103
  },
- "pendents": 105,
+ "pendents": 103,
  "documents": [
+  {
+   "id": "OR-2026-7d1d35",
+   "titol": "Ordenança reguladora sobre la prestació del servei de neteja de patis privats, règim de l'ocupació de la via pública mitjançant terrasses i actuacions urbanístiques al nucli antic — Aprovació definitiva de derogació — Article 1 (BOPL 235)",
+   "data": "2026-12-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/235/2026235010270.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/235/2026235010270.pdf",
+   "fitxer": null,
+   "pagines": 81,
+   "paraules": 34747,
+   "sha256": "f44da1b0b66b7677",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 81,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/409617",
+   "revisat_obsolet": null
+  },
   {
    "id": "OR-2026-35ac06",
    "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació definitiva — Servei de subministrament d'aigua potable i clavegueram (BOPL 235)",
@@ -45,7 +65,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21888126"
+   "fitxa": "https://cido.diba.cat/normativa_local/21888126",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-6a11c6",
@@ -64,7 +85,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21888126"
+   "fitxa": "https://cido.diba.cat/normativa_local/21888126",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-b979ac",
@@ -83,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19009757"
+   "fitxa": "https://cido.diba.cat/normativa_local/19009757",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-b51a3f",
@@ -102,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/409617"
+   "fitxa": "https://cido.diba.cat/normativa_local/409617",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-2fe2a0",
@@ -121,7 +145,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21888126"
+   "fitxa": "https://cido.diba.cat/normativa_local/21888126",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-eafcae",
@@ -140,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21888126"
+   "fitxa": "https://cido.diba.cat/normativa_local/21888126",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-ca4da6",
@@ -159,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21888126"
+   "fitxa": "https://cido.diba.cat/normativa_local/21888126",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-1db5ba",
@@ -178,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1492265"
+   "fitxa": "https://cido.diba.cat/normativa_local/1492265",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-29f027",
@@ -197,7 +225,8 @@
    "finestra": null,
    "pagines_text": 21,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6783576"
+   "fitxa": "https://cido.diba.cat/normativa_local/6783576",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-b9659d",
@@ -216,7 +245,188 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21888126"
+   "fitxa": "https://cido.diba.cat/normativa_local/21888126",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-855eca",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació inicial — Servei de subministrament d'aigua potable i de clavegueram (BOPL 127)",
+   "data": "2026-07-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/127/202612705741.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/127/202612705741.pdf",
+   "fitxer": "documents/OR-2026-855eca.md",
+   "pagines": 1,
+   "paraules": 261,
+   "sha256": "5e4ce86e91cc691e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21888126",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-3b7730",
+   "titol": "Ordenança de les activitats ramaderes i de la gestió de fems i purins",
+   "data": "2026-07-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/127/202612705713.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/127/202612705713.pdf",
+   "fitxer": "documents/OR-2026-3b7730.md",
+   "pagines": 2,
+   "paraules": 710,
+   "sha256": "4c12b5b38f57bb51",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/356214",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-073e02",
+   "titol": "Pla normatiu",
+   "data": "2026-02-26",
+   "url": "https://alcarras.eadministracio.cat/preview-document/bc17def3-e2c5-478f-b301-b11e9589b92b/",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://alcarras.eadministracio.cat/preview-document/bc17def3-e2c5-478f-b301-b11e9589b92b/ (https://alcarras.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnoMQbWNXFG_6-QKNrCCnb4W4K1NvU8QGpLUJiMQ8WHW0lQmt3tCwLs5Wr9-cuiUy2xBcahb6P1Bdm4H3A-xDMxqWV7fQ4LXUaw4Wb9HtFTxX7F76_GCoEl",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-f94eca",
+   "titol": "Reglament municipal regulador del servei de taxi",
+   "data": "2025-07-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/136/202513606027.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/136/202513606027.pdf",
+   "fitxer": "documents/OR-2025-f94eca.md",
+   "pagines": 11,
+   "paraules": 6475,
+   "sha256": "2c5eb4448f6d1a6d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19000961",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-6afc2a",
+   "titol": "Ordenança municipal reguladora de guals i entrades de vehicles — Aprovació definitiva (BOPL 136)",
+   "data": "2025-07-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/136/202513606021.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/136/202513606021.pdf",
+   "fitxer": "documents/OR-2025-6afc2a.md",
+   "pagines": 8,
+   "paraules": 3624,
+   "sha256": "f7a03454385f7869",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19009757",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-7a7f71",
+   "titol": "Pla director d'abastament d'aigua potable",
+   "data": "2025-03-13",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/50/20255002051.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/50/20255002051.pdf",
+   "fitxer": "documents/OR-2025-7a7f71.md",
+   "pagines": 1,
+   "paraules": 302,
+   "sha256": "3a1440db47d5b421",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19091293",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-51eab5",
+   "titol": "Ordenança municipal reguladora de guals i entrades de vehicles — Aprovació inicial (BOPL 41)",
+   "data": "2025-02-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/41/20254101585.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/41/20254101585.pdf",
+   "fitxer": "documents/OR-2025-51eab5.md",
+   "pagines": 1,
+   "paraules": 389,
+   "sha256": "3d42ac8f2350189f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19009757",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-c6d444",
+   "titol": "Reglament municipal regulador del servei de taxi — Aprovació inicial (BOPL 40)",
+   "data": "2025-02-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/40/20254001578.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/40/20254001578.pdf",
+   "fitxer": "documents/OR-2025-c6d444.md",
+   "pagines": 1,
+   "paraules": 379,
+   "sha256": "03ab0a86839017cb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19000961",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2024-6e7ee5",
+   "titol": "Ordenança de civisme i convivència",
+   "data": "2024-07-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/142/202414206084.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/142/202414206084.pdf",
+   "fitxer": "documents/OR-2024-6e7ee5.md",
+   "pagines": 1,
+   "paraules": 792,
+   "sha256": "1139761448f3f536",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/390631",
+   "revisat_obsolet": null
   }
  ]
 }

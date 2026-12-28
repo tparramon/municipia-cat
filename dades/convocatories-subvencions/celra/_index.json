@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-28",
  "resum": {
-  "total": 184,
+  "total": 185,
   "amb_text": 173,
-  "sense_document": 10,
+  "sense_document": 11,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 492,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CS-2026-8562c0",
@@ -2166,6 +2166,26 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7619806",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CS-2018-3be8f3",
+   "titol": "Ajuts a famílies en situació socioeconòmica desafavorida i amb fills/filles que realitzen activitats extraescolars durant el curs 2018-2019 i/o casal d'estiu 2018 — Aprovació definitiva. Convocatòria (TA 0)",
+   "data": "2018-04-18",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=151250&idens=1704990004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
    "revisat_obsolet": null
   },
   {
