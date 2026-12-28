@@ -45,14 +45,11 @@ jobs:
     # desplegament perdut. 180 dona marge perquè el camí sense cau acabi.
     timeout-minutes: 180
     steps:
-      - uses: actions/checkout@v4
-        with:
-          # No cal historial: tot el que es genera surt de l'arbre de treball.
-          fetch-depth: 1
-
       # El bucle d'ingesta fa un push cada 20-30 minuts i un desplegament triga
-      # uns 4. Si mentrestant n'ha arribat un de més nou, aquest run construiria
+      # uns 20. Si mentrestant n'ha arribat un de més nou, aquest run construiria
       # un estat que ja no és el de main i ocuparia el torn del que sí que ho és.
+      # Es mira ABANS del checkout (que són 11 minuts de corpus) amb
+      # `git ls-remote`, que només demana una línia.
       - name: Mira si aquest commit encara és el cap de main
         id: fresc
         run: |
@@ -64,14 +61,26 @@ jobs:
             echo "salta=no" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          git fetch --quiet --depth=1 origin main
-          ultim=$(git rev-parse origin/main)
-          aquest=$(git rev-parse HEAD)
+          ultim=$(git ls-remote "https://github.com/${{ github.repository }}.git" refs/heads/main | cut -f1)
+          aquest="${{ github.sha }}"
+          if [ -z "$ultim" ]; then
+            echo "No s'ha pogut llegir refs/heads/main; es continua igualment."
+            echo "salta=no" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           if [ "$ultim" != "$aquest" ]; then
             echo "Aquest run és per a ${aquest:0:8} i main ja és a ${ultim:0:8}."
             echo "salta=si" >> "$GITHUB_OUTPUT"
             echo "::notice::Hi ha un commit més nou a main; el desplegament en curs el publicarà."
+          else
+            echo "salta=no" >> "$GITHUB_OUTPUT"
           fi
+
+      - uses: actions/checkout@v4
+        if: steps.fresc.outputs.salta != 'si'
+        with:
+          # No cal historial: tot el que es genera surt de l'arbre de treball.
+          fetch-depth: 1
 
       - uses: actions/setup-node@v4
         if: steps.fresc.outputs.salta != 'si'

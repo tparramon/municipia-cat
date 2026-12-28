@@ -30,7 +30,9 @@ concurrency:
 jobs:
   cerca-municipis:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    # La passada incremental costa uns 20 minuts (checkout inclòs), però la
+    # primera en fred (sense cau) refà els 947 índexs i s'acosta a l'hora.
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with:
@@ -57,8 +59,12 @@ jobs:
         with:
           path: cau/cerca-municipis.tar
           key: cerca-municipis-${{ github.run_id }}-${{ github.run_attempt }}
+          # Si encara no hi ha cap cau d'aquesta família (primera passada), la
+          # del desplegament complet porta els mateixos `cerca.json` i serveix
+          # igual: la passada deixa de ser en fred.
           restore-keys: |
             cerca-municipis-
+            cerca-complet-
 
       - name: Descomprimeix els índexs
         if: steps.cau.outputs.cache-matched-key != ''

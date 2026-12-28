@@ -67,7 +67,7 @@ A la CI els derivats van partits: `npm run deriva:rapid` (`indexa`, `publica` i 
 | Workflow | Quan | Què fa |
 |---|---|---|
 | `ci.yml` | pull request i push a `main` (fora de `dades/` i `docs/`) | checkout parcial, `npm ci`, tests i build |
-| `valida-dades.yml` | canvis a `dades/` | valida els esquemes dels fitxers que canvien |
+| `valida-dades.yml` | canvis a `dades/` | checkout parcial i valida els esquemes dels fitxers que canvien |
 | `desplega.yml` | push a `main` i a mà | `deriva:rapid`, build i desplegament, reaprofita la cau `cerca-complet-` |
 | `cerca-municipis.yml` | cada 6 h (minut 15) | cerca incremental per municipi; desa la cau `cerca-municipis-` |
 | `cerca-global.yml` | cada 6 h (minut 45) | cerca global, desplegament complet i cau `cerca-complet-` |
