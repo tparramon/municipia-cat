@@ -485,7 +485,7 @@
    }
   ]
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 394,
@@ -505,26 +505,6 @@
   "pagines_pdf": 6322
  },
  "documents": [
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8b4d92",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "17092",
-   "titol": "Projecte Millores urbanístiques C/ Afora Fase 2a.",
-   "url": "https://llanca.eadministracio.cat/preview-document/3ef26298-8bb4-49d1-82a1-bac0d7b34b40",
-   "data": null,
-   "dins_de": "https://llanca.eadministracio.cat/transparency/10b36a2b-d06c-4613-b32d-e1662e49473c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 140346,
-   "pagines": 272,
-   "extraccio": "text-natiu",
-   "sha256": "ee0039d85031d680458f073a1d6469d346b9a25ed69a7cfb026560da3093ad1f",
-   "format": "pdf",
-   "avisos": "S'ha fet OCR de 0 pagines i 8 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8b4d92.md"
-  },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2bd5a5",
    "classe": "document",
@@ -564,14 +544,14 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6df75f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b5c0a2",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8b4d92",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "17092",
    "titol": "Projecte Millores urbanístiques C/ Afora Fase 2a.",
-   "url": "https://llanca.eadministracio.cat/preview-document/547a7f64-5881-4539-908f-c41b45093a7e",
+   "url": "https://llanca.eadministracio.cat/preview-document/3ef26298-8bb4-49d1-82a1-bac0d7b34b40",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8b4d92",
+   "dins_de": "https://llanca.eadministracio.cat/transparency/10b36a2b-d06c-4613-b32d-e1662e49473c/",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 140346,
@@ -580,8 +560,27 @@
    "sha256": "ee0039d85031d680458f073a1d6469d346b9a25ed69a7cfb026560da3093ad1f",
    "format": "pdf",
    "avisos": "S'ha fet OCR de 0 pagines i 8 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8b4d92)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8b4d92.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1c0564",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17092",
+   "titol": "DOGC_25.11.26",
+   "url": "https://llanca.eadministracio.cat/preview-document/bc198491-db03-46b1-a81b-980dda1ad32e",
+   "data": null,
+   "dins_de": "https://llanca.eadministracio.cat/transparency/10b36a2b-d06c-4613-b32d-e1662e49473c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 254,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e2def0f5552abb6e99e896d74f00533b037598a4b6bed81a97f767d4b3d77f86",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1c0564.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--989b98",
@@ -1714,23 +1713,18 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--63084d.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1c0564",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--214905",
    "classe": "document",
+   "tipus": "pagina-sede",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "17092",
-   "titol": "DOGC_25.11.26",
-   "url": "https://llanca.eadministracio.cat/preview-document/bc198491-db03-46b1-a81b-980dda1ad32e",
-   "data": null,
-   "dins_de": "https://llanca.eadministracio.cat/transparency/10b36a2b-d06c-4613-b32d-e1662e49473c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 254,
-   "pagines": 1,
+   "titol": "Certificat de la Reunió R/2026/41 - SESSIÓ DEL PLE DEL DIA 30/11/2026",
+   "url": "https://llanca.eadministracio.cat/preview-document/a8c77ab1-ebd6-4a2c-af73-16b2f5fca5a0",
+   "pagines": 2,
+   "paraules": 171,
    "extraccio": "text-natiu",
-   "sha256": "e2def0f5552abb6e99e896d74f00533b037598a4b6bed81a97f767d4b3d77f86",
-   "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1c0564.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--214905.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d9e929",
@@ -4079,6 +4073,26 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--84f96a.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b5c0a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17092",
+   "titol": "Projecte Millores urbanístiques C/ Afora Fase 2a.",
+   "url": "https://llanca.eadministracio.cat/preview-document/547a7f64-5881-4539-908f-c41b45093a7e",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8b4d92",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 140346,
+   "pagines": 272,
+   "extraccio": "text-natiu",
+   "sha256": "ee0039d85031d680458f073a1d6469d346b9a25ed69a7cfb026560da3093ad1f",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 8 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8b4d92)."
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ff0b2f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -4136,25 +4150,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--063673.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--31c5c4",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17092",
-   "titol": "4. ACTA CI 2020-0004 acta CIP de 27-07-2020",
-   "url": "https://llanca.eadministracio.cat/preview-document/e17925db-db7d-48a5-9d4c-8811eae5215e",
-   "data": null,
-   "dins_de": "https://llanca.eadministracio.cat/transparency/088300ce-2734-4909-af72-a322b7a80ff6/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 9355,
-   "pagines": 22,
-   "extraccio": "text-natiu",
-   "sha256": "4606d93f1442fdd30a5c316d5ddee79e4792a225d081a21d2a4400695d680d4d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--31c5c4.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--23bc1a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -4174,6 +4169,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--23bc1a.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--31c5c4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17092",
+   "titol": "4. ACTA CI 2020-0004 acta CIP de 27-07-2020",
+   "url": "https://llanca.eadministracio.cat/preview-document/e17925db-db7d-48a5-9d4c-8811eae5215e",
+   "data": null,
+   "dins_de": "https://llanca.eadministracio.cat/transparency/088300ce-2734-4909-af72-a322b7a80ff6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9355,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "4606d93f1442fdd30a5c316d5ddee79e4792a225d081a21d2a4400695d680d4d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--31c5c4.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--71e273",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -4191,25 +4205,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--71e273.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0238c1",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17092",
-   "titol": "7. ACTA CI 2020-0001 CIP 2020-01 de 3-2-20",
-   "url": "https://llanca.eadministracio.cat/preview-document/88da677b-4a89-4d41-915b-d493f76fcc39",
-   "data": null,
-   "dins_de": "https://llanca.eadministracio.cat/transparency/088300ce-2734-4909-af72-a322b7a80ff6/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4046,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "e3fad61353be87aaadb19328ebedac1890cde354e292f69e1f58e0a0fd67b4e9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0238c1.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bed680",
@@ -5334,6 +5329,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3af942.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0238c1",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17092",
+   "titol": "7. ACTA CI 2020-0001 CIP 2020-01 de 3-2-20",
+   "url": "https://llanca.eadministracio.cat/preview-document/88da677b-4a89-4d41-915b-d493f76fcc39",
+   "data": null,
+   "dins_de": "https://llanca.eadministracio.cat/transparency/088300ce-2734-4909-af72-a322b7a80ff6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4046,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "e3fad61353be87aaadb19328ebedac1890cde354e292f69e1f58e0a0fd67b4e9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0238c1.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1fb112",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -5351,25 +5365,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1fb112.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--745791",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17092",
-   "titol": "Moció en defensa de la pesca catalana (conjunta) DEFINITIVA - PLE 2/02/2026",
-   "url": "https://llanca.eadministracio.cat/preview-document/217d6cb3-185a-4fc5-bbef-deee13ea0a66",
-   "data": null,
-   "dins_de": "https://llanca.eadministracio.cat/transparency/b2ef692a-1cdb-4f2c-928d-f492cd061340/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 816,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "17a2d7c5581f11817b906ec1079c44c19de432c7ea29ef6596b82caca8a18f4a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--745791.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6b7168",
@@ -7746,18 +7741,23 @@
    "motiu": "IncompleteRead: IncompleteRead(5521104 bytes read, 105599412 more expected)"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--214905",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--745791",
    "classe": "document",
-   "tipus": "pagina-sede",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "17092",
-   "titol": "Certificat de la Reunió R/2026/41 - SESSIÓ DEL PLE DEL DIA 30/11/2026",
-   "url": "https://llanca.eadministracio.cat/preview-document/a8c77ab1-ebd6-4a2c-af73-16b2f5fca5a0",
+   "titol": "Moció en defensa de la pesca catalana (conjunta) DEFINITIVA - PLE 2/02/2026",
+   "url": "https://llanca.eadministracio.cat/preview-document/217d6cb3-185a-4fc5-bbef-deee13ea0a66",
+   "data": null,
+   "dins_de": "https://llanca.eadministracio.cat/transparency/b2ef692a-1cdb-4f2c-928d-f492cd061340/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 816,
    "pagines": 2,
-   "paraules": 171,
    "extraccio": "text-natiu",
+   "sha256": "17a2d7c5581f11817b906ec1079c44c19de432c7ea29ef6596b82caca8a18f4a",
+   "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--214905.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--745791.md"
   }
  ],
  "pendents": 5

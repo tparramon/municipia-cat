@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/subirats/govern-obert-i-transparencia/contractes-
 data: "2025-12-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 108
+paraules: 372
 extraccio: "html"
 motor: "6"
 ---
@@ -42,3 +42,8 @@ RELACIÓ DE CONTRACTES MENORS:
 - [Contractes menors 2017](https://www.seu-e.cat/documents/28344/15854720/Contractes+menors+2017/5841d315-8b00-40f4-ab6a-cfeabccbc884)
 
 - [Contractes menors 2016](https://www.seu-e.cat/documents/28344/15854720/Contractes+menors+2016/3914e1bb-5c67-4c71-bfdb-24cb83e276e9)
+
+| SITUACIO_CONTRACTUAL | EXERCICI | SUBJECTE_AMBIT | ID_AGRUPACIO_ORGANISME | AGRUPACIO_ORGANISME | ID_ORGANISME_CONTRACTANT | ORGANISME_CONTRACTANT | CODI_EXPEDIENT | PROCEDIMENT_ADJUDICACIO | TIPUS_CONTRACTE | DESCRIPCIO_EXPEDIENT | NUMERO_LOT | CODI_CPV | ADJUDICATARI | IMPORT_ADJUDICACIO | DATA_ADJUDICACIO | CONTRACTE | LOT_DESERT | DIES_DURADA | MESOS_DURADA | ANYS_DURADA | NUMERO_PRORROGA | DATA_INICI_PRORROGA | DATA_FI_PRORROGA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| adjudicació | 2024 | Entitats de l'Administració Local | 0827320002 | Ajuntament de Subirats | 827320002 | Ajuntament de Subirats | 2024_836 | Obert | 1. OBRES | Contracte de les obres contingudes en el Projecte d'ordenació de part de la zona esportiva de Lavern Fases 2, 3 i 4 | 1 | 45311200-2 | CINNIA TECH, SL | 133412.58 | 2024-07-10 | Contracte de les obres contingudes en el Projecte d'ordenació de part de la zona esportiva de Lavern Fases 2, 3 i 4 | No | 0 | 4 | 0 |  |  |  |
+| adjudicació | 2022 | Entitats de l'Administració Local | 0827320002 | Ajuntament de Subirats | 827320002 | Ajuntament de Subirats | 2022_978 | Obert | 5. SERVEIS | Servei manteniment de les dues piscines municipals | 1 | 50800000-3 | Manserma Industrial, SL | 7250.00 | 2022-06-01 | Servei manteniment de les dues piscines municipals | No | 0 | 3 | 0 |  |  |  |

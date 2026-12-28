@@ -1,0 +1,50 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--850e98"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "08206"
+titol: "Codi de conducta i bon govern — Aprovació inicial (DOGC 7128)"
+url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=728007&type=01&language=ca_ES"
+data: "2016-05-26"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=728007&type=01&language=ca_ES"
+fitxa: "https://cido.diba.cat/normativa_local/6407999"
+pagines: 1
+paraules: 179
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 7128 - 26.5.2016 
+
+CVE-DOGC-A-16141024-2016 
+
+# **<mark>ANUNCIS DE L'ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE SANT CUGAT SESGARRIGUES** 
+
+### **ANUNCI sobre aprovació inicial del codi de conducta i bon govern.** 
+
+Mitjançant el present Anunci s'informa que en la Sessió Ordinària del Ple de l'Ajuntament de Sant Cugat Sesgarrigues celebrada el dia 10 de maig de 2016, s'ha aprovat inicialment el Codi de conducta i bon govern de l'Ajuntament de Sant Cugat Sesgarrigues, el text del qual es sotmet a informació pública mitjançant la inserció d'aquest anunci al Butlletí Oficial de la província, al Diari Oficial de la Generalitat de Catalunya, a l'etauler de la Corporació i al tauler d'edictes de l'Ajuntament a fi que s'hi puguin presentar al·legacions i reclamacions en el termini de 30 dies. 
+
+Sant Cugat Sesgarrigues, 17 de maig de 2016 
+
+Eva Trias Via 
+
+Alcaldessa accidental 
+
+(16.141.024) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+http://www.gencat.cat/dogc
+

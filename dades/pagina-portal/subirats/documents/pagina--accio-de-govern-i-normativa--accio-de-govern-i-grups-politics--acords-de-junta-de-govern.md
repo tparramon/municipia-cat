@@ -6,14 +6,16 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08273"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/subirats/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
-data: "2026-12-10"
+data: "2026-12-23"
 pagines: 1
-paraules: 3274
+paraules: 3292
 extraccio: "html"
 motor: "6"
 ---
 | Data acord | Tipus | Enllaç acta | Codi acta |
 | --- | --- | --- | --- |
+| 16-12-2026 | Ordinària | [Enllaç acta](http://www.subirats.cat/JGL/42_JGL16122026.pdf) |  |
+| 09-12-2026 | Ordinària | [Enllaç acta](http://www.subirats.cat/JGL/41_JGL09122026.pdf) |  |
 | 02-12-2026 | Ordinària | [Enllaç acta](http://www.subirats.cat/JGL/40_JGL02122026.pdf) |  |
 | 25-11-2026 | Ordinària | [Enllaç acta](http://www.subirats.cat/JGL/39_JGL25112026.pdf) |  |
 | 18-11-2026 | Ordinària | [Enllaç acta](http://www.subirats.cat/JGL/38_JGL18112026.pdf) |  |
