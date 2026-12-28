@@ -1,0 +1,710 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5d9026"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08005"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/800570005/2010/981b8b1a-76f6-4f66-89b4-d8f010cd2331/Extracte%20ple%203%20novembre%202010%20-%20Extraordinari.doc"
+data: "2010"
+pdf: "https://media.seu-e.cat/acteca/800570005/2010/981b8b1a-76f6-4f66-89b4-d8f010cd2331/Extracte%20ple%203%20novembre%202010%20-%20Extraordinari.doc"
+pagines: 1
+paraules: 951
+extraccio: "doc (textutil)"
+motor: "6"
+---
+EXTRACTES DELS ACORDS ADOPTATS PEL PLE MUNICIPAL CELEBRAT EN SESSIO EXTRAORDINARIA DE DATA 3 DE NOVEMBRE DE 2010
+
+Sorteig membres meses electorals eleccions al Parlament de Catalunya 2010.
+
+S’acorda per unanimitat dels assistents:
+
+1r.- Efectuar el sorteig dels membres que han de formar part de les meses electorals de les properes Eleccions al Parlament de Catalunya de 2010 que es celebraran el dia 28 de novembre de 2010.
+
+2n.- Proposar al President de la Junta Electoral de Zona de Granollers el nomenament de les persones que resultin escollides pels càrrecs corresponents.
+
+3r.- Facultar la sra. Alcaldessa perquè en el cas que algun dels designats estigués impossibilitat per a l’exercici del càrrec pugui propasar al President de la Junta Electoral de Zona el nomenament de la persona idònia que la segueixi a la respectiva llista del cens electoral.
+
+Seccio 1
+
+Mesa A
+
+TITULARS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+SEGISMUNDO ALVAREZ DOBAO
+
+1r. VOCAL:
+
+Sr/Sra.
+
+JORGE CASADESUS PLANAS
+
+2n. VOCAL:
+
+Sr/Sra.
+
+MARTA CERCOS MORENO
+
+SUPLENTS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+ALBERTO BADIA LARDIN
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+PABLO ANDRES BLANCO LLAURO
+
+1r. VOCAL:
+
+Sr/Sra.
+
+GONÇAL COLELL FERRER
+
+1r. VOCAL:
+
+Sr/Sra.
+
+ANTONIO CHECA MARTINEZ
+
+2n. VOCAL:
+
+Sr/Sra.
+
+FRANCESC COS I CIVIT
+
+2n. VOCAL:
+
+Sr/Sra.
+
+FRANCESC DOMINGO CARCELES
+
+Secció 1
+
+Mesa B
+
+TITULARS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+JOSE LUIS GARCIA JIMENEZ
+
+1r. VOCAL:
+
+Sr/Sra.
+
+MARIA ISABEL JORDA SEVILLANO
+
+2n. VOCAL:
+
+Sr/Sra.
+
+DANIEL LOPEZ HINOJOSA
+
+SUPLENTS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+JUAN GIMENEZ LOPEZ
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+MARC GUARDIA LLORENS
+
+1r. VOCAL:
+
+Sr/Sra.
+
+FELISA LORENZO ALVARO
+
+1r. VOCAL:
+
+Sr/Sra.
+
+NOELIA MARGENET SANTANA
+
+2n. VOCAL:
+
+Sr/Sra.
+
+ALBERTO LLOVERA PEREZ
+
+2n. VOCAL:
+
+Sr/Sra.
+
+SANTIAGO MARTINEZ EDO
+
+Secció 1
+
+Mesa C
+
+TITULARS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+MARIA TERESA PASCUAL MIÑARRO
+
+1r. VOCAL:
+
+Sr/Sra.
+
+OSCAR SALA NAVAS
+
+2n. VOCAL:
+
+Sr/Sra.
+
+WILLIAM EDISON SANCHEZ MAYORGA
+
+SUPLENTS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+ALEIX PORTA TORNS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+CARLOS RIFA AMATLLER
+
+1r. VOCAL:
+
+Sr/Sra.
+
+JORDI SANYE RODRIGUEZ
+
+1r. VOCAL:
+
+Sr/Sra.
+
+AIMAR SORENSSEN TOSAR
+
+2n. VOCAL:
+
+Sr/Sra.
+
+ALEJANDRO CESAR SERRANO TORRE DE LA
+
+2n. VOCAL:
+
+Sr/Sra.
+
+VICTOR TEJEDOR FIGUERAS
+
+Secció 2
+
+Mesa A
+
+TITULARS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+JOSEP MARIA ANGLERILL VERDAGUER
+
+1r. VOCAL:
+
+Sr/Sra.
+
+JUAN DIAZ JOSE
+
+2n. VOCAL:
+
+Sr/Sra.
+
+ANA MARIA FERNANDEZ VILA
+
+SUPLENTS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+CARLOS BELLIDO ESPAÑOL
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+M DEL CARMEN CALVO MANOBENS
+
+1r. VOCAL:
+
+Sr/Sra.
+
+JAIR GALANTE NAVARRO
+
+1r. VOCAL:
+
+Sr/Sra.
+
+REMEDIOS GIRBAU BONET
+
+2n. VOCAL:
+
+Sr/Sra.
+
+RAMON GARCIA OLIVERAS
+
+2n. VOCAL:
+
+Sr/Sra.
+
+JOAN GUARCH CALVET
+
+Secció 2
+
+Mesa B
+
+TITULARS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+FRANCESC XAVIER MARCO GARRIGA DE
+
+1r. VOCAL:
+
+Sr/Sra.
+
+LOURDES RABASA YRLA
+
+2n. VOCAL:
+
+Sr/Sra.
+
+ESTER RESINA EXTREMERA
+
+SUPLENTS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+MARIA DEL CARMEN MITJAVILA CUCARELLA
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+JUSTO NICOLAS CAMPLLONCH
+
+1r. VOCAL:
+
+Sr/Sra.
+
+ALBERT RIERA ROIG
+
+1r. VOCAL:
+
+Sr/Sra.
+
+FRANCESC X RUNGE BAYO
+
+2n. VOCAL:
+
+Sr/Sra.
+
+WILFRIDO WIGBERTO ROMERO ESPARZA
+
+2n. VOCAL:
+
+Sr/Sra.
+
+ANTONIA MARIA SAMPER BABON
+
+Secció 3
+
+Mesa A
+
+TITULARS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+SEBASTIAN ALFONSO MARTIN
+
+1r. VOCAL:
+
+Sr/Sra.
+
+CARMEN CAPEL GIMENEZ
+
+2n. VOCAL:
+
+Sr/Sra.
+
+MONTSERRAT CASES VINYES
+
+SUPLENTS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+JUAN MANUEL AVELLA PALACIO
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+LIDA VERONICA BENALCAZAR ARIAS
+
+1r. VOCAL:
+
+Sr/Sra.
+
+CARLOS ALEXANDER CEDEÑO GALARZA
+
+1r. VOCAL:
+
+Sr/Sra.
+
+JOSE MANUEL CRESPO LOPEZ
+
+2n. VOCAL:
+
+Sr/Sra.
+
+ROSA COLOM MERCADER
+
+2n. VOCAL:
+
+Sr/Sra.
+
+NATALI CHAVEZ PEÑA
+
+Secció 3
+
+Mesa B
+
+TITULARS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+EDUARD GARCIA-JURADO DURAN
+
+1r. VOCAL:
+
+Sr/Sra.
+
+LIDIA LLADO TERES
+
+2n. VOCAL:
+
+Sr/Sra.
+
+ANA MARIA MALDONADO MORENO
+
+SUPLENTS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+M DEL PILAR GONZALEZ VERDEJO
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+CRISTIAN IBARS BLANCH
+
+1r. VOCAL:
+
+Sr/Sra.
+
+ROSA MARQUES VALLS
+
+1r. VOCAL:
+
+Sr/Sra.
+
+JUAN MASMITJA VIDAL
+
+2n. VOCAL:
+
+Sr/Sra.
+
+ANA MARIA MARTINEZ MARTIN
+
+2n. VOCAL:
+
+Sr/Sra.
+
+ANTONIO MOLINA LOPEZ
+
+Secció 3
+
+Mesa C
+
+TITULARS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+MARCEL PASCUAL FORNS
+
+1r. VOCAL:
+
+Sr/Sra.
+
+NURIA SAMPER PESO DEL
+
+2n. VOCAL:
+
+Sr/Sra.
+
+EVA SANTACANA RILLO
+
+SUPLENTS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+MARIA DEL MILAGRO PRADOS ARIN
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+JORGE REGUEIRO NIETO
+
+1r. VOCAL:
+
+Sr/Sra.
+
+MARIA ANGELES SERRAL FLORETA
+
+1r. VOCAL:
+
+Sr/Sra.
+
+ALBA TORO DE NOZAL
+
+2n. VOCAL:
+
+Sr/Sra.
+
+ANTONIO JESUS SORIA AVILES
+
+2n. VOCAL:
+
+Sr/Sra.
+
+ADRIANA VALENCIA VALLDERRUTEN
+
+Secció 4
+
+Mesa A
+
+TITULARS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+JORDI ARISA VALL LLOBERA
+
+1r. VOCAL:
+
+Sr/Sra.
+
+RAFAEL GOMEZ MASDEU
+
+2n. VOCAL:
+
+Sr/Sra.
+
+MONTSERRAT GUAL ROURA
+
+SUPLENTS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+MARIA VICTORIA CALVACHE LOPEZ
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+VERONICA CRUZ GUTIERREZ
+
+1r. VOCAL:
+
+Sr/Sra.
+
+ANA ISABEL HUELMO REGUEIRO
+
+1r. VOCAL:
+
+Sr/Sra.
+
+JOSE CARLOS APARICIO BAEZ
+
+2n. VOCAL:
+
+Sr/Sra.
+
+M. NIEVES ALBELLA PRADES
+
+2n. VOCAL:
+
+Sr/Sra.
+
+VERONICA BAZAN LOPEZ
+
+Secció 4
+
+Mesa B
+
+TITULARS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+VICTOR MARTI GIL
+
+1r. VOCAL:
+
+Sr/Sra.
+
+TERESA TAPIA TAPIA
+
+2n. VOCAL:
+
+Sr/Sra.
+
+MARC VALERA ZORITA
+
+SUPLENTS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+RAFAEL MUNTAN PALA
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+JOANA PONS CORTADELLAS
+
+1r. VOCAL:
+
+Sr/Sra.
+
+MARIA CONCEPCION VILA VILA
+
+1r. VOCAL:
+
+Sr/Sra.
+
+CARMEN MARTINEZ GASCO
+
+2n. VOCAL:
+
+Sr/Sra.
+
+ALBERTO LUNA CASTILLO
+
+2n. VOCAL:
+
+Sr/Sra.
+
+IGNACIO MIRET VIVES
+
+Secció 5
+
+Unica
+
+TITULARS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+OSCAR BLANCO PEDRAZA
+
+1r. VOCAL:
+
+Sr/Sra.
+
+HORACIO MARTOS BORJA
+
+2n. VOCAL:
+
+Sr/Sra.
+
+M. OLGA NARVAEZ GARCIA
+
+SUPLENTS
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+FEDERICO FERNANDEZ NAVARRO
+
+PRESIDENT/A:
+
+Sr/Sra.
+
+MARIA SOLEDAD JURADO FLORES
+
+1r. VOCAL:
+
+Sr/Sra.
+
+MARIA ISABEL OYA FERNANDEZ
+
+1r. VOCAL:
+
+Sr/Sra.
+
+AURORA RECASENS MAMPEL
+
+2n. VOCAL:
+
+Sr/Sra.
+
+JOSE PIÑAR LEIVA
+
+2n. VOCAL:
+
+Sr/Sra.
+
+ISAAC ROTLLANT AYMERICH
+
+L’Ametlla del Vallès, a 3 de novembre de 2010.

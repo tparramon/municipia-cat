@@ -1,0 +1,310 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c78635"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "08108"
+titol: "Subvencions per a l'impuls de l'activitat econòmica del municipi, afectada per la crisi econòmica provocada per la COVID-19, a establiments comercials i de serveis amb reducció d'ingressos en més del 50%, segona convocatòria — Aprovació definitiva. Convocatòria (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&08/022020012975.pdf&1"
+data: "2020-08-26"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&08/022020012975.pdf&1"
+fitxa: "https://cido.diba.cat/subvencions/10572427"
+pagines: 9
+paraules: 3968
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+De l’Ajuntament de Lliçà de Vall sobre la publicació de les Bases reguladores per a la concessió d’una línia de subvencions, per a l’impuls de l’activitat econòmica del municipi, afectada per la crisi econòmica provocada pel Covid-19, a establiments comercials i de serveis amb reducció d’ingressos en més del 50%. 
+
+De conformitat amb la Resolució d’Alcaldia RES2020/785 de data 20 d’agost de 2020, en ordre a l’establert per l’article 21.1.m) de la Llei 7/1985, de Bases de Règim Local, d’aprovació de les Bases particulars per a la concessió d’una línia de subvencions per activitat econòmica de comerç minorista i serveis de proximitat, afectada per la crisi econòmica provocada per la Covid-19, ateses les circumstàncies econòmiques i socials que s’han generat hi ha establiments comercials i de serveis del municipi que no van poder presentar la seva sol·licitud dins el termini establert, el qual va finalitzar el passat dia 7 d’agost, per la qual cosa s’ordena la publicació, amb caràcter extraordinari, d’una **segona convocatòria** al Butlletí oficial de la Província, en el Tauler d’Anuncis i en la pàgina web municipal. 
+
+El termini per a la presentació de sol·licituds serà el comprès entre els dies 1 i 15 de setembre de 2020, ambdós inclosos. 
+
+Lliçà de Vall, a 21 d’agost de 2020. 
+
+# **Marta Bertran Ramon** Alcaldessa 
+
+**BASES REGULADORES ESPECÍFIQUES PER A LA CONCESSIÓ DE SUBVENCIONS, EN RÈGIM DE CONCURRÈNCIA NO COMPETITIVA, PER A L’IMPULS DE L’ACTIVITAT ECONÒMICA DEL MUNICIPI, AFECTADA PER LA CRISI ECONÒMICA PROVOCADA PEL COVID-19, A ESTABLIMENTS COMERCIALS I DE SERVEIS AMB REDUCCIÓ D’INGRESSOS EN MÉS DEL 50%.** 
+
+# **Exposició de motius** 
+
+La situació d’emergència sanitària per la crisi del COVID-19, ha provocat la declaració de l’estat d'alarma decretat del Govern a través de Real Decret 463/2020. Aquest Real Decret entre d’altres ha pres mesures sobre la suspensió de determinades activitats comercials i de serveis. 
+
+Aquestes mesures sobre les activitats comercials i de serveis, comporten conseqüències per al teixit comercial del municipi, el qual ha vist afectada la seva activitat habitual atès que de forma obligatòria ha hagut de suspendre l’activitat. 
+
+Inevitablement una de les conseqüències és la caiguda dels ingressos i de la facturació dels comerços del municipi, la qual cosa incideix de forma directa en la destrucció de llocs de treball, i en la seva pròpia supervivència.
+
+<!-- pàgina 2 -->
+
+En aquest context, és prioritat per l’Ajuntament de Lliçà de Vall, donar suport al comerç local, minimitzar l’impacte i posar mitjans al seu abast per tal que una vegada finalitzada l’alarma sanitària i l‘estat d’alarma, es produeixi el més aviat possible el restabliment de la normalitat en l’activitat econòmica i comercial del municipi de Lliçà de Vall. 
+
+# **1. Objecte** 
+
+L’objecte de les presents Bases és regular i fixar el procediment de sol·licitud, tramitació, concessió, cobrament i justificació de les subvencions que atorgui l’Ajuntament de Lliçà de Vall a través de la Regidoria d’Hisenda i de Promoció Econòmica, dins dels límits establerts en el Pressupost municipal, destinades a establiments comercials i de serveis i amb una reducció d’ingressos superior al 50% que, en l’àmbit de l’article 10 del Real Decret 463/2020, de 14 de març, modificat pel Real Decret 465/2020 de 17 de març, han hagut de suspendre l’obertura al públic, o bé no poden prestar el seu servei amb normalitat, i pot suposar una amenaça al manteniment del teixit comercial del municipi. 
+
+S’entén per establiments i activitats del sector comercial o de serveis, a les presents Bases, tota activitat econòmica de comerç minorista i serveis de proximitat, que s’adreça exclusivament al consumidor final, quedant excloses aquelles activitats empresarials que no compleixin exclusivament aquesta definició. 
+
+# **2. Finalitat de les subvencions** 
+
+Aquestes subvencions hauran de fomentar la supervivència econòmica dels establiments i activitats del sector comercial i dels serveis del municipi de Lliçà de Vall que han vist afectada la seva activitat per la declaració de l’estat d’alarma, amb la finalitat d’evitar, en la mesura del possible, el tancament i acomiadament de persones treballadores contractades i potenciar el manteniment de l’activitat comercial detallista i de serveis de proximitat al municipi de Lliçà de Vall. 
+
+Les subvencions concedides a l’empara d’aquestes Bases, s’hauran de destinar a finançar aquells establiments i activitats del sector comercial minorista i de serveis de proximitat, que s’han vist forçats a tancar durant el període d’estat d’alarma o bé no poden prestar el seu servei amb normalitat. 
+
+# **3. Període d’execució** 
+
+Les subvencions concedides a l’empara d’aquestes Bases, s’hauran de destinar a finançar les despeses corrents necessàries per al manteniment i/o reactivació de l’activitat habitual que desenvolupaven els establiments i activitats del sector comercial i de serveis que en l’àmbit de l’article 10 del Real Decret 463/2020, de 14 de març, modificat pel Real Decret 465/2020 de 17 de març, han hagut de suspendre l’obertura al públic o bé no poden prestar el seu servei amb normalitat. 
+
+Seran despeses subvencionables els pagaments corresponents a lloguers i de proveïdors de béns o serveis de protecció sanitària i hauran d’haver estat abonades per la persona beneficiària en el període comprès des de l’entrada en vigor del Real Decret 463/2020 fins a transcorreguts 5 mesos des de la data de publicació de la convocatòria al BOP.
+
+<!-- pàgina 3 -->
+
+# **4. Requisits de les persones beneficiàries i forma d’acreditar-los.** 
+
+Podran ser persones beneficiàries d’aquesta subvenció les persones físiques titulars d'establiments de comerç minorista i serveis de proximitat i que els seus ingressos s’hagin reduït en més del 50%, que s’han vist obligats a tancar i suspendre la seva activitat i/o no poden prestar el seu servei amb normalitat, sempre que no estiguin afectades per cap de les prohibicions contingudes a l’art. 13 de la Llei 38/2003, de 17 de novembre, General de Subvencions (en endavant LGS), i reuneixin les següents condicions: 
+
+- a. Acreditar la titularitat d’una activitat comercial minorista o de serveis de proximitat obligada al tancament o bé que no ha pogut prestar el seu servei amb normalitat, com a conseqüència de la crisi sanitària provocada pel Covid-19, i que hagi vist reduïts els seus ingressos en més del 50%. 
+
+- b. Declaració de compromís de mantenir l’activitat durant 12 mesos, des de la data de la publicació en el BOP de la convocatòria dels presents ajuts. 
+
+- c. Acreditar que es troba al corrent de les obligacions tributàries amb l’Ajuntament de Lliçà de Vall, la Seguretat Social, l’Agència Tributària Estatal i la Generalitat de Catalunya, abans de la declaració de l’estat d’alarma.. 
+
+La concurrència d’aquests requisits s’acreditarà en el moment de presentar la sol·licitud, mitjançant la presentació dels documents que s’indiquen a la Base 5 
+
+Les presents subvencions van destinades a establiments i activitats del sector comercial minorista o de serveis, amb raó social al municipi de Lliçà de Vall, que exerceixen la seva activitat com a comerç minorista i servei de proximitat i que s’adreça exclusivament al consumidor final. 
+
+Quedaran excloses les següents activitats: 
+
+- a. Les que no s’adrecin exclusivament al consumidor final. 
+
+- b. Establiments comercials minoristes i de serveis que, en l'àmbit de l’article 10 del Real Decret 463/2020, de 14 de març, modificat pel Real Decret 465/2020 de 17 de març, no hagin vist afectada la seva obertura i el seu nivell d’ingressos no s’hagi reduït en més del 50%. 
+
+# **5. Documentació a aportar** : 
+
+A la sol·licitud de subvenció, caldrà adjuntar la documentació següent: 
+
+- a. La sol·licitud corresponent. 
+
+- b. Justificació de la reducció de facturació pel Covid-19. 
+
+- c. En cas de tenir treballadors, còpia dels 3 darrers rebuts de Liquidació de Cotitzacions de la Tresoreria general de la Seguretat Social (RLC) – antic TC1. 
+
+- d. Contracte de lloguer del local comercial, si s’escau 
+
+- e. Codi IBAN del que sigui titular la persona beneficiària. 
+
+- f. Certificacions d’estar al corrent de pagament de les obligacions tributàries, de la Seguretat Social, de l’Ajuntament de Lliçà de Vall i de la Generalitat de Catalunya, abans de la declaració de l’estat d’alarma. 
+
+L’esmentada documentació anirà degudament signada pel sol·licitant i serà original o còpia literal dels originals.
+
+<!-- pàgina 4 -->
+
+En qualsevol moment del procediment, l’Ajuntament de Lliçà de Vall podrà sol·licitar els documents d’aclariment o complementaris necessaris. 
+
+# **6. Termini, forma i lloc de presentació de les sol·licituds.** 
+
+Les sol·licituds conjuntament amb la documentació exigida a la Base 5 podran presentar-se per escrit emplenant el model establert, en el Registre General de l’Ajuntament de Lliçà de Vall en els terminis indicats a la convocatòria. També es podran presentar en qualsevol dels llocs que preveu l’article 16 de la Llei 39/2015, d’1 d’octubre, de Procediment Administratiu Comú de les Administracions Públiques. 
+
+El model de sol·licitud, així com el de tots els documents exigits a la Base 5 podrà trobar-se com Annexos a les presents Bases Reguladores. 
+
+La presentació de la sol·licitud de subvenció pressuposa el coneixement i l’acceptació de les normes que la regulen. 
+
+# **7. Rectificació de defectes o omissions en la documentació.** 
+
+En cas que la documentació presentada sigui incorrecta o incompleta, es requerirà al/a la beneficiari/ària, per tal que en el termini de 10 dies hàbils, a partir del dia següent a la notificació, procedeixi a la seva rectificació o a les esmenes necessàries, amb la indicació que si no ho fa així s’entendrà per desistit de la seva sol·licitud. 
+
+# **8. Procediment de concessió** . 
+
+A la resolució de la convocatòria es designarà la persona instructora del procediment que correspondrà al Regidor d’Hisenda i de Promoció Econòmica i es designarà també la Comissió de Valoració, el/la Tècnic de Promoció Econòmica i el/la Regidor/a d’Hisenda. 
+
+L’extracte de la convocatòria que regirà aquest procediment es publicarà, a través de la Base de Dades Nacional de Subvencions, al Butlletí Oficial de la Província de Barcelona BOP. 
+
+Una vegada registrada la sol·licitud, es verificarà per l’òrgan instructor que la persona sol·licitant compleixi els requisits i que s’ha presentat dins del termini establert en la convocatòria. Així mateix, es verificarà la documentació de la sol·licitud i, si aquesta no compleix els requisits, es requerirà l’interessat per tal que en un termini de 10 dies hàbils esmeni el defecte o adjunti els documents preceptius. Si no ho fa així, s’entendrà que desisteix, d’acord amb l’article 68 de la Llei 39/2015, d’1 d’octubre de 2015, de Procediment Administratiu Comú de les Administracions Públiques. 
+
+S’examinaran conjuntament, en un sol procediment totes les sol·licituds presentades dins del termini establert, i es resoldrà en un únic acte administratiu. 
+
+La Comissió de Valoració, examinarà totes les sol·licituds presentades i verificarà el compliment dels requisits i n'informarà mitjançant una acta. 
+
+El procediment de concessió és el de concurrència no competitiva i les sol·licituds es resoldran per ordre cronològic d’entrada de la sol·licitud i fins a exhaurir el crèdit pressupostari. Als efectes de la valoració de la sol·licitud, es considerarà la data de presentació aquella que consti com a Registre d'Entrada a la sol·licitud.
+
+<!-- pàgina 5 -->
+
+Examinades les sol·licituds per part de la Comissió de Valoració constituïda a l’efecte, la Regidoria de Promoció Econòmica, elevarà la proposta de Resolució a l’Alcaldia. 
+
+**9. Quantia total màxima de les subvencions a atorgar i consignació pressupostària** . 
+
+Les subvencions a que fa referència aquestes Bases, seran atorgades a càrrec de la partida pressupostària 2020.1.4313.48036 del Pressupost prorrogat de l’any 2019, amb una dotació de 40.000,00 EUR. 
+
+# **10. Quantia de la subvenció** . 
+
+L’Ajuntament de Lliçà de Vall subvencionarà els establiments comercials minoristes i de serveis de proximitat que acreditin que han vist suspesa la seva obertura al públic en l’àmbit de l’article 10 del Real Decret 463/2020, de 14 de març, modificat pel Real Decreto 465/2020 de 17 de març, o que hagin vist suspesa de forma parcial la seva obertura al públic i els seus ingressos s’hagin reduït en més del 50%. 
+
+L’import subvencionable inclourà: 
+
+- Lloguers d’establiments comercials 
+
+- Adquisició de material de protecció sanitària personals o col·lectius, com ara mascaretes, gels desinfectants, aparells de desinfecció, etc. 
+
+- Adaptació dels locals amb mesures de protecció sanitària complementària. 
+
+L’import de la subvenció serà de fins a 500,00 EUR. 
+
+Es podrà determinar un pagament a compte de la subvenció concedida fins a un 30% de l’import total. 
+
+# **11. Criteris d’atorgament** . 
+
+No s’aplicaran criteris d’atorgament, atès que es tracta d’un procediment de concessió de concurrència no competitiva. La tramitació serà en atenció a la situació determinada de la persona física o jurídica, sense que sigui necessari establir la comparació entre les sol·licituds ni la prelació entre les mateixes. 
+
+Només s’exigeix el compliment dels requisits establerts en les presents Bases Reguladores i, per ordre de Registre d’Entrada fins l’esgotament del crèdit pressupostari assignat conforme l’article 55 del Reglament General de Subvencions. 
+
+# **12. Òrgan competents per a la instrucció i la proposta de concessió** . 
+
+La instrucció del procediment per a l’atorgament de les subvencions previstes en les presents Bases correspondrà a la Regidoria d’Hisenda i de Promoció Econòmica de l’Ajuntament de Lliçà de Vall. 
+
+La proposta de concessió de les subvencions serà elaborada per un òrgan col·legiat constituït a l’efecte i que estarà format per les següents persones: 
+
+a. El titular de la Regidoria d’Hisenda i Promoció econòmica 
+
+b. El/la Tècnic/a d’Hisenda i/o de Promoció Econòmica. 
+
+L’òrgan responsable de la resolució del procediment per a l’atorgament de les subvencions serà l’Alcaldia.
+
+<!-- pàgina 6 -->
+
+# **13. Termini de resolució i de notificació** . 
+
+S’examinaran conjuntament, en un sol procediment totes les sol·licituds presentades dins del termini establert, i es resoldrà en un únic acte administratiu. 
+
+El termini per a l’atorgament de les subvencions serà, com a màxim, de 2 mesos, a comptar des de la data de tancament del període de presentació de sol·licituds. 
+
+Un cop acordada la concessió de les subvencions, aquestes seran notificades als interessats en un termini màxim de 10 dies, des de la data d’aprovació de la resolució, d’acord amb allò previst a l’article 42 Llei 39/2015, d’1 d’octubre de 2015, de Procediment Administratiu Comú de les Administracions Públiques.. 
+
+La manca de resolució dins el termini indicat tindrà efectes desestimatoris. 
+
+# **14. Acceptació de la subvenció** . 
+
+La subvenció s’entendrà tàcitament acceptada pel beneficiari/a pel transcurs de 10 dies a partir de la recepció de la notificació de la concessió, sense que hagi manifestat expressament les seves objeccions. 
+
+# **15. Obligacions de les persones beneficiàries** . 
+
+Són obligacions dels/les beneficiaris/àries d’aquestes subvencions, a més de les especificades a l’article 14 LGS, les que tot seguit s’indiquen. El seu incompliment originarà les responsabilitats que en cada cas corresponguin i la incoació de l’expedient de reintegrament de la subvenció: 
+
+- a) No incórrer en cap de les prohibicions recollides en els apartats 2 i 3 de l’article 13 de la Llei 38/2003, de 17 de novembre, General de Subvencions. 
+
+- b) No haver estat sancionades, en resolució ferma, amb la pèrdua de la possibilitat d’obtenir subvencions. 
+
+- c) Les persones beneficiàries hauran d’estar al corrent de les seves obligacions tributàries, amb la Seguretat Social, amb l’Ajuntament de Lliçà de Vall i la Generalitat de Catalunya. 
+
+- d) Desenvolupar una activitat econòmica de comerç minorista o servei de proximitat, i estar en possessió o tramitació dels permisos exigibles relatius a l’activitat. 
+
+- e) Comunicar qualsevol alteració significativa que es produeixi, amb posterioritat a l’atorgament i reintegrar els fons rebuts, en el cas del no acompliment de les Bases Reguladores, o en el cas que sigui necessària la corresponent renúncia. 
+
+- f) Justificar l’aplicació dels fons rebuts dins els terminis establerts així com el compliment de la finalitat que determina la concessió de la subvenció. 
+
+- g) Els documents de qualsevol mena justificatius de l’aplicació dels fons rebuts, inclosos els documents electrònics, s’hauran de conservar per un període no inferior als 2 anys, comptadors des de la finalització del termini de presentació de les justificacions. 
+
+La sol·licitud de l’assignació econòmica suposa l’acceptació específica de la persona beneficiària de les presents Bases i de les condicions fixades per la seva aprovació. 
+
+# **16. Pagament dels ajuts** . 
+
+El pagament de la subvenció s’efectuarà en el termini màxim de 30 dies de la presentació del document d’acceptació, i s’abonarà mitjançant transferència al Codi IBAN del titular beneficiari que consti en la documentació aportada.
+
+<!-- pàgina 7 -->
+
+# **17. Invalidesa de la concessió de la subvenció** . 
+
+Les causes de nul·litat i anul·labilitat son les que estableix l’article 36 de la Llei 38/2003, de 17 de novembre, General de Subvencions, i es procedirà d’acord amb el que estableix aquest article. 
+
+# **18. Termini i forma de justificació** . 
+
+La persona beneficiària haurà de justificar l’import atorgat mitjançant la presentació de factures i justificants de pagament a través de rebut bancari, necessàries per al desenvolupament de l’activitat, durant el període comprès des de l’entrada en vigor del Real Decret 463/2020 fins al 31 de desembre de 2020 i que consistiran concretament en els pagaments corresponents a lloguers i als proveïdors de béns i serveis de protecció sanitària. 
+
+El lloguer del local comercial s’haurà d’acreditar a través de l'últim rebut de pagament. 
+
+La compra de material de protecció sanitària personal o col·lectiva s’acreditarà mitjançant les factures d’adquisició. 
+
+La justificació haurà d’incloure també una memòria justificativa breu de la destinació de la subvenció. 
+
+La justificació de la subvenció s’haurà de presentar mitjançant el model corresponent. 
+
+# **19. Control financer** . 
+
+La Intervenció municipal podrà realitzar el control financer de les subvencions. El titular beneficiari/ària estarà obligat a facilitar la informació i presentar la documentació i justificants que li siguin requerits amb aquest fi. 
+
+# **20. Anul·lació i reintegrament** . 
+
+Sens perjudici de l’exigència de les responsabilitats que s’escaigui, son causes d’anul·lació total o parcial de la subvenció les següent: 
+
+- 1) El falsejament de les dades. 
+
+- 2) La falta de justificació de la subvenció o la justificació fora de termini (sense pròrroga concedida). 
+
+- 3) L’incompliment total o parcial de la finalitat. 
+
+- 4) L’incompliment total o parcial de condicions o obligacions imposades al beneficiari. 
+
+- 5) La resistència, excusa, obstrucció o negativa a la comprovació i control per part de l’òrgan municipal. 
+
+La revocació o anul·lació comportarà el reintegrament de les quantitats avançades per l’Ajuntament. Aquest acord de reintegrament haurà de ser pres per l’Alcaldia. 
+
+L’acord de reintegrament comportarà l’exigència d’interessos de demora des del moment de pagament de la subvenció, excepte si la revisió es realitza per motiu no imputable al beneficiari. 
+
+L’acord de reintegrament es notificarà als beneficiaris amb l’advertiment exprés que un cop transcorregut el període de cobrament en voluntària sense que s’hagin reintegrat a
+
+<!-- pàgina 8 -->
+
+l’Ajuntament les quantitats reclamades, es procedirà a exigir el deute pel procediment de constrenyiment en els terminis i formes que preveu el Reglament General de Recaptació. 
+
+# **21. Deficiències en la justificació** . 
+
+En el cas que els documents presentats com a justificació fossin incorrectes o incomplets, es comunicarà a l’interessat/ada la necessitat d’esmenar les anomalies detectades en un termini màxim improrrogable de 10 dies hàbils, a comptar de l’endemà que sigui notificat, amb l’advertiment que de no fer-ho es procedirà a la revocació o de reducció de la subvenció segons correspongui, amb la conseqüent obligació de reintegrament, en el supòsit que s’hagués avançat el seu pagament. 
+
+Si un cop finalitzat el termini de presentació de la documentació justificativa aquesta no s’hagués presentat, es procedirà a requerir al beneficiari/ària per tal que la presenti en un termini màxim improrrogable de 15 dies hàbils, a comptar des de l’endemà que sigui notificat, amb l’advertiment que de no fer-ho es procedirà a revocar la subvenció amb la conseqüent obligació de reintegrament, en el supòsit cas que s’hagués avançat el seu pagament. 
+
+# **22. Règim d’incompatibilitats** . 
+
+La percepció d’aquesta subvenció és compatible amb la percepció de qualsevol altre subvenció o ajut concedit per altres administracions o pel propi Ajuntament de Lliçà de Vall. 
+
+Per evitar la col·lusió d’interessos (públics i privats), així com garantir l’objectivitat i la imparcialitat en l’exercici ple de les seves funcions, no es poden presentar aquelles persones que tinguin responsabilitats polítiques a l’administració local. 
+
+# **23. Publicitat** . 
+
+Les subvenció atorgada a l’empara d’aquestes Bases serà objecte de publicitat amb indicació, entre d’altres, de la convocatòria, l’aplicació pressupostària, el beneficiari/ària, la quantitat concedida i la finalitat de la subvenció al Sistema Nacional de Publicitat de Subvencions, a través de la seva tramesa a la Base de Dades Nacional de Subvencions. 
+
+Així mateix seran publicades al tauler d’edictes de l’Ajuntament i al web municipal per al general coneixement. 
+
+# **24. Causes de reintegrament** . 
+
+Si com a conseqüència de l’anul·lació o revocació total o parcial de la subvenció, l’import definitiu d’aquesta és inferior a l’import pagat, la persona beneficiària estarà obligada a reintegrar l’excés. 
+
+Així mateix, també estarà obligada a reintegrar, la persona beneficiària que hagi percebut la subvenció falsejant les condicions exigides o amagant aquelles que haguessin impedit la seva concessió; per incompliment de l’obligació de justificar en els terminis establerts, per resistència o obstrucció a les actuacions de comprovació i de control financer i en els altres supòsits previstos en la normativa de la LGS. 
+
+# **25. Obligats al reintegrament** .
+
+<!-- pàgina 9 -->
+
+Seran responsables subsidiaris de l’obligació de reintegrar, els administradors de les persones jurídiques, que no realitzin els actes de la seva competència necessaris per al compliment de les obligacions, adoptessin acords que fessin possibles els incompliments o consentissin el de qui d’ells depenguin. 
+
+# **26. Infraccions i sancions** . 
+
+En matèria d’infraccions i sancions s’aplicarà el que es disposa en el Títol IV de la LGS, en el Títol IV del RLGS . 
+
+# **27. Règim jurídic supletori** . 
+
+En tot el que no preveuen expressament aquestes Bases, són d’aplicació la Llei 38/2003, de 17 de novembre, General de Subvencions, el Real Decret 887/2006, de 21 de juliol pel qual s’aprova el seu Reglament de desenvolupament, les Bases d'Execució del Pressupost General per al present exercici, la Llei 39/2015, d’1 d’octubre, de Procediment Administratiu Comú de les Administracions Públiques, la Llei 40/2015, d’1 d’octubre de Règim jurídic del Sector Públic, i demés legislació concordant. 
+
+# **28. Principis ètics i regles de conducta** . 
+
+Amb caràcter general, la persona beneficiària de la subvenció en l’exercici de la seva activitat, assumeixen les obligacions següents: 
+
+- a. Observar els principis, les normes i els cànons ètics propis de les activitats, els oficis i/o les professions corresponents a l’activitat objecte de subvenció o ajut públic. 
+
+- b. No realitzar accions que posin en risc l’interès públic. 
+
+Lliçà de Vall, a 21 d’agost de 2020 
+
+L’alcaldessa, Marta Bertran Ramon
+
