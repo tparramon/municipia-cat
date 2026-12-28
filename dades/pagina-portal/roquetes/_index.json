@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 535,
+  "total": 553,
   "pagines": 135,
   "pagines_text": 67,
-  "documents": 400,
-  "documents_text": 343,
+  "documents": 418,
+  "documents_text": 358,
   "sense_text": 94,
-  "errors": 21,
-  "paraules": 4115506,
+  "errors": 24,
+  "paraules": 4152363,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 67,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-10-14",
   "seccions_propies_amb_data": 33,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 8893
+  "pagines_pdf": 8997
  },
  "documents": [
   {
@@ -9409,7 +9409,544 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--b32652.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--54123f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43133",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Correcció d'errades — Anunci emès per la Diputació de Tarragona (BOPT 221)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/09/20040924/BOPT_20040924_009_011.pdf",
+   "data": "2004-09-24",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/108351",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/09/20040924/BOPT_20040924_009_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/09/20040924/BOPT_20040924_009_011.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1946de",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43133",
+   "titol": "Calendari i padrons fiscals per a l'any 2002 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 62)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020314/BOPT_20020314_002_017.pdf",
+   "data": "2002-03-14",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/31450",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020314/BOPT_20020314_002_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020314/BOPT_20020314_002_017.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--bd0047",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43133",
+   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 69)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf",
+   "data": "2003-03-24",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/65634",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57c0fb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "📅 Consulteu aquí el calendari tributari 2026",
+   "url": "https://seu-e.cat/documents/1775380/21759753/000_Calendari+pagament+tributs+any+2026.pdf/35bb2d1f-473f-44fe-9c87-7a5c070e20e5",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/000_Calendari+pagament+tributs+any+2026.pdf/35bb2d1f-473f-44fe-9c87-7a5c070e20e5",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 97,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "21a88cc82fb20ac782eeef3416e2e3b8c684d1ee45aa5faae155e3b573ad6d79",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57c0fb.md",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026,
+    "detall": "📅 Consulteu aquí el calendari tributari 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1d9827",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "Impost sobre béns immobles (IBI).",
+   "url": "https://seu-e.cat/documents/1775380/21759753/S_01_2026_IBI.pdf/e6606447-6cec-41f8-bfe7-c1f1fc730955",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/S_01_2026_IBI.pdf/e6606447-6cec-41f8-bfe7-c1f1fc730955",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2201,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "8cb5ed5d31db767b99e3f5d613a4cda9d8f11c6b0ac72221d5dedc532153f4b5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1d9827.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "Impost sobre béns immobles (IBI)."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da5ae9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "Impost sobre vehicles de tracció mecànica (IVTM).",
+   "url": "https://seu-e.cat/documents/1775380/21759753/S_03_2026_IVTM.pdf/8bf9ddaa-8aef-4e66-8b65-47b5c4cd24ee",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/S_03_2026_IVTM.pdf/8bf9ddaa-8aef-4e66-8b65-47b5c4cd24ee",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2916,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "f7bf562cf52e4d2b6b9deb8f343f69602ce64b81f26d0d317bd460f5fe5d1776",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da5ae9.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "Impost sobre vehicles de tracció mecànica (IVTM)."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--82fa9d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "Impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU).",
+   "url": "https://seu-e.cat/documents/1775380/21759753/S_02_2026_IIVTNU.pdf/34aa8ec5-ff32-4f2a-a47e-c1777a62e16a",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/S_02_2026_IIVTNU.pdf/34aa8ec5-ff32-4f2a-a47e-c1777a62e16a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 6712,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "91a0da0c5dd6db45b906b204b5614bedddb5503616e25c336e2441494d808b87",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--82fa9d.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "2"
+     ]
+    },
+    "detall": "Impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU)."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a12b7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "Impost sobre activitats econòmiques (IAE).",
+   "url": "https://seu-e.cat/documents/1775380/21759753/S_04_2026_IAE.pdf/d9b1f66e-9138-47db-858b-7cae91f917b8",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/S_04_2026_IAE.pdf/d9b1f66e-9138-47db-858b-7cae91f917b8",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 4352,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "0d5c25f5e7e255d75bce20ff0409138545027071f197edb1ea60ba359c3948e2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a12b7.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "4"
+     ]
+    },
+    "detall": "Impost sobre activitats econòmiques (IAE)."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5c7acc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "Impost sobre construccions, instal·lacions i obres (ICIO).",
+   "url": "https://seu-e.cat/documents/1775380/21759753/S_05_2026_ICIO.pdf/84ef9e74-7d8b-4eb8-828c-689c18c70444",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/S_05_2026_ICIO.pdf/84ef9e74-7d8b-4eb8-828c-689c18c70444",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3545,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "6672f0e39340517d2117473af4d7130a938a972f578f6dbe25840a766eba3cb6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5c7acc.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "Impost sobre construccions, instal·lacions i obres (ICIO)."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af5c0e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "Ordenança reguladora de les contribucions especials (CC.EE).",
+   "url": "https://seu-e.cat/documents/1775380/21759753/S_06_2026_CCEE.pdf/85ca1a6a-9827-440f-a084-4cc1513d5104",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/S_06_2026_CCEE.pdf/85ca1a6a-9827-440f-a084-4cc1513d5104",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3902,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "ff7615b0ea9834cadde905d69f74c35a48be613bc266cf232d68f3d9c9405d87",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af5c0e.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
+    "detall": "Ordenança reguladora de les contribucions especials (CC.EE)."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5bb78e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "Taxa per recollida d'escombraries, transport tractament de residus urbans.",
+   "url": "https://seu-e.cat/documents/1775380/21759753/S_07_2026_TAXA_ESCOMBRARIES.pdf/432834bd-fa83-4b4b-a59b-940fa6a49bff",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/S_07_2026_TAXA_ESCOMBRARIES.pdf/432834bd-fa83-4b4b-a59b-940fa6a49bff",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1638,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "fd68f0bf9d3be136fe54b17fc8902ab47c1b292e2b5aa27b7814c9f395828abb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5bb78e.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "detall": "Taxa per recollida d'escombraries, transport tractament de residus urbans."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44d0a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "Taxa de cementiri municipal.",
+   "url": "https://seu-e.cat/documents/1775380/21759753/S_08_2026_TAXA_CEMENTIRI.pdf/8f287387-0ad6-4501-b2ae-f2a5e76fe8cf",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/S_08_2026_TAXA_CEMENTIRI.pdf/8f287387-0ad6-4501-b2ae-f2a5e76fe8cf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1251,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "f32c2f0f448da7ff3aa832cb3e2b0bb6c042459822c88a14cc13b34f8fe9b0a4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44d0a2.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
+    "detall": "Taxa de cementiri municipal."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc9812",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "Taxa de clavegueram.",
+   "url": "https://seu-e.cat/documents/1775380/21759753/S_09_2026_TAXA_CLAVEGUERAM.pdf/a5800b0e-36df-4bd7-925b-275212ef88d7",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/S_09_2026_TAXA_CLAVEGUERAM.pdf/a5800b0e-36df-4bd7-925b-275212ef88d7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1214,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4aab5d697ddde461c2e765465a9a208b8d0e64394ed0a3ddbff5e22db96e88ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc9812.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "9"
+     ]
+    },
+    "detall": "Taxa de clavegueram."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0369c5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "Taxa per llicència de primera ocupació.",
+   "url": "https://seu-e.cat/documents/1775380/21759753/S_11_2026_TAXA_1_OCUPACIO.pdf/dd8f6379-009c-490e-a8db-609e0825cd78",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/S_11_2026_TAXA_1_OCUPACIO.pdf/dd8f6379-009c-490e-a8db-609e0825cd78",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1581,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "c63382746d19eab0070b37938c2097e1486f144c425d44e3b1f756428bb91b85",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0369c5.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "11"
+     ]
+    },
+    "detall": "Taxa per llicència de primera ocupació."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78a106",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "Taxa per llicències urbanístiques.",
+   "url": "https://seu-e.cat/documents/1775380/21759753/S_010_2026_TAXA_URBAN.pdf/ad953389-db11-4c90-a55c-ef7fd5128ec0",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/S_010_2026_TAXA_URBAN.pdf/ad953389-db11-4c90-a55c-ef7fd5128ec0",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3038,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "ef3b5c8ae0875278eff5e74102929c4cd23b310b3ff205cd2f51884869f6a9b9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78a106.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "10"
+     ]
+    },
+    "detall": "Taxa per llicències urbanístiques."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4e7626",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "Taxa per llicència d'obertura d'establiments, llicència ambiental i comunicació prèvia.",
+   "url": "https://seu-e.cat/documents/1775380/21759753/S_12_2026_TAXA_LLIC_OBERT.pdf/48dea526-e1de-4b8b-9363-8205193a1589",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/S_12_2026_TAXA_LLIC_OBERT.pdf/48dea526-e1de-4b8b-9363-8205193a1589",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2029,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "49c3a8d7733e82b9c52d9b4fe15ae6aef8ac217f8a9dfe77e970a0bd2420c71f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4e7626.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "12"
+     ]
+    },
+    "detall": "Taxa per llicència d'obertura d'establiments, llicència ambiental i comunicació prèvia."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8757ec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "Taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu, parada de vehicles, càrrega i descàrrega de mercaderies de qualsevol mena.",
+   "url": "https://seu-e.cat/documents/1775380/21759753/S_13_2026_TAXA_GUALS.pdf/27ed631c-5886-49e5-86d6-7d837bf22aa3",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/S_13_2026_TAXA_GUALS.pdf/27ed631c-5886-49e5-86d6-7d837bf22aa3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1655,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "e1d9f5d66d30e36f8eafc9b743eab34b501067dde13f9549563a0383aeb18b95",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8757ec.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "13"
+     ]
+    },
+    "detall": "Taxa per l'entrada de vehicles a través de les voreres i reserves de la via pública per aparcament exclusiu, parada de vehicles, càrrega i descàrrega de mercaderies de qualsevol mena."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c1970",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43133",
+   "titol": "Taxa per la retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública.",
+   "url": "https://seu-e.cat/documents/1775380/21759753/S_14_2026_TAXA_RETIRADA_VEHICLES.pdf/a061ba7f-8ad1-4d5b-9024-b63f031ccf0a",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1775380/21759753/S_14_2026_TAXA_RETIRADA_VEHICLES.pdf/a061ba7f-8ad1-4d5b-9024-b63f031ccf0a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 726,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b3e71da0c8f11679309b730d7fe6d6dd5f20d52b7c460edfe27c23b542d96018",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c1970.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "14"
+     ]
+    },
+    "detall": "Taxa per la retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública."
+   }
   }
  ],
- "pendents": 1576
+ "pendents": 1537,
+ "en_curs": true
 }

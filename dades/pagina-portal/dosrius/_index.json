@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 601,
+  "total": 604,
   "pagines": 135,
   "pagines_text": 79,
-  "documents": 466,
-  "documents_text": 454,
+  "documents": 469,
+  "documents_text": 456,
   "sense_text": 59,
-  "errors": 0,
-  "paraules": 2509276,
+  "errors": 1,
+  "paraules": 2732387,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 77,
   "seccions_antigues": 4,
   "actualitzat_propi": "2026-06-18",
   "seccions_propies_amb_data": 44,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 3271
+  "pagines_pdf": 4128
  },
  "documents": [
   {
@@ -10657,7 +10657,11 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--1db649.md",
-   "pdf": "https://seu-e.cat/documents/1218885/0/Celebraci%C3%B3+telem%C3%A0tica+dels+%C3%B2rgans+col%C2%B7legiats+de+l%27Ajuntament+de+Dosrius/315108cf-fafb-4ce8-a6e2-7226cf9f581d"
+   "pdf": "https://seu-e.cat/documents/1218885/0/Celebraci%C3%B3+telem%C3%A0tica+dels+%C3%B2rgans+col%C2%B7legiats+de+l%27Ajuntament+de+Dosrius/315108cf-fafb-4ce8-a6e2-7226cf9f581d",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "accio-de-govern-i-normativa/normativa-plans-i-programes/directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--697287",
@@ -10672,9 +10676,63 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--697287.md",
-   "pdf": "https://seu-e.cat/documents/1218885/7018872/Instrucci%C3%B3+pautes+sobre+el+teletreball+COVID19/e8ac4afd-0fc1-4d07-8427-ff7a859785ce"
+   "pdf": "https://seu-e.cat/documents/1218885/7018872/Instrucci%C3%B3+pautes+sobre+el+teletreball+COVID19/e8ac4afd-0fc1-4d07-8427-ff7a859785ce",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "accio-de-govern-i-normativa/normativa-plans-i-programes/directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes"
+   ]
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--9772c9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+   "ine": "08075",
+   "titol": "Inventari Arxiu Municipal de Dosrius (dades, actualitzat 19/5/2023)",
+   "url": "https://seu-e.cat/documents/1218885/4935172/inventari+20230519.XLS/8673956b-d5a4-47bc-a367-c37db6c5ce2b",
+   "data": "2023-05-19",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1218885/4935172/inventari+20230519.XLS/8673956b-d5a4-47bc-a367-c37db6c5ce2b"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--4fa549",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+   "ine": "08075",
+   "titol": "Inventari Arxiu Municipal de Dosrius (actualitzat 23/12/2022)",
+   "url": "https://seu-e.cat/documents/1218885/4935172/inventari+23122022.pdf/1af3785e-4c1b-4e52-9cc3-ca37067da0fe",
+   "data": "2022-12-23",
+   "pdf": "https://seu-e.cat/documents/1218885/4935172/inventari+23122022.pdf/1af3785e-4c1b-4e52-9cc3-ca37067da0fe",
+   "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental",
+   "paraules": 109080,
+   "pagines": 419,
+   "extraccio": "text-natiu",
+   "sha256": "8c979cba610520bfb20d9ed513e9e495186b6ff0c4f9460c041c6019ca3bcce4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--4fa549.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--e27b83",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+   "ine": "08075",
+   "titol": "Inventari Arxiu Municipal de Dosrius (actualitzat 19/5/2023)",
+   "url": "https://seu-e.cat/documents/1218885/4935172/inventari+20230519.pdf/22ed32f8-2240-44d2-a4c4-7e3b07c49c66",
+   "data": "2023-05-19",
+   "pdf": "https://seu-e.cat/documents/1218885/4935172/inventari+20230519.pdf/22ed32f8-2240-44d2-a4c4-7e3b07c49c66",
+   "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental",
+   "paraules": 114031,
+   "pagines": 438,
+   "extraccio": "text-natiu",
+   "sha256": "eba5291efbfda115ac9fd978c000f04b5e0e56244be29576581c4b5cccca6e94",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--e27b83.md"
   }
  ],
- "pendents": 2056,
+ "pendents": 1588,
  "en_curs": true
 }
