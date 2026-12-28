@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/garrigoles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 13,
-  "amb_text": 4,
+  "amb_text": 8,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 9,
-  "pagines": 37,
+  "errors": 5,
+  "pagines": 91,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-057f71",
@@ -64,26 +65,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-b9f46a",
    "titol": "1 plaça d'Arquitecte tècnic — Bases específiques. Convocatòria. Temari (BOPG 240)",
    "data": "2024-12-16",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/240/2024240010863.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/240/2024240010863.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/240/2024240010863.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/240/2024240010863.pdf",
+   "fitxer": "documents/RP-2024-b9f46a.md",
+   "pagines": 15,
+   "paraules": 5526,
+   "sha256": "99a517ab09cdc22c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 15,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/18586002",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-a41b93",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18586002"
+   "fitxa": "https://cido.diba.cat/oposicions/18586002",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-396cb7",
@@ -121,26 +125,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-ba4bfa",
    "titol": "1 plaça d'Auxiliar administratiu — Correcció d'errades (BOPG 246)",
    "data": "2022-12-28",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/246/2022246011420.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/246/2022246011420.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/246/2022246011420.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/246/2022246011420.pdf",
+   "fitxer": "documents/RP-2022-ba4bfa.md",
+   "pagines": 3,
+   "paraules": 815,
+   "sha256": "a60b4ff78134a338",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/14439524",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-2463f5",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14439524"
+   "fitxa": "https://cido.diba.cat/oposicions/14439524",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-b50251",
@@ -178,26 +185,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14439524"
+   "fitxa": "https://cido.diba.cat/oposicions/14439524",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-a5eb6b",
    "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPG 236)",
    "data": "2022-12-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/236/2022236010777.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/236/2022236010777.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/236/2022236010777.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/236/2022236010777.pdf",
+   "fitxer": "documents/RP-2022-a5eb6b.md",
+   "pagines": 19,
+   "paraules": 7320,
+   "sha256": "caf63f4ab6824680",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 19,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/14439524",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-dbc825",
@@ -216,7 +225,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-6b546b",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-6c3103",
@@ -254,26 +265,28 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13443936"
+   "fitxa": "https://cido.diba.cat/oposicions/13443936",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-f9fbff",
    "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (BOPG 105)",
    "data": "2022-06-01",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/105/202210504702.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/105/202210504702.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/105/202210504702.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/105/202210504702.pdf",
+   "fitxer": "documents/RP-2022-f9fbff.md",
+   "pagines": 17,
+   "paraules": 7223,
+   "sha256": "c0b556fe9a57598f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 17,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13443936",
+   "revisat_obsolet": null
   }
  ]
 }

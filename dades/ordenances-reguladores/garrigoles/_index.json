@@ -14,15 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/garrigoles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 17,
-  "amb_text": 9,
+  "amb_text": 16,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 8,
-  "pagines": 13,
+  "errors": 1,
+  "pagines": 98,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,95 +33,100 @@
    "titol": "Ordenança integral de l'espai públic i la imatge urbana",
    "data": "2026-07-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/141/202614106399.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/141/202614106399.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/141/202614106399.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/141/202614106399.pdf",
+   "fitxer": "documents/OR-2026-083ecb.md",
+   "pagines": 37,
+   "paraules": 11624,
+   "sha256": "a032c1cd91beafe1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 37,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21449145",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-430d69",
    "titol": "Ordenança integral de l'espai públic i la imatge urbana — Aprovació inicial (BOPG 75)",
    "data": "2026-04-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/75/20267502995.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/75/20267502995.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/75/20267502995.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/75/20267502995.pdf",
+   "fitxer": "documents/OR-2026-430d69.md",
+   "pagines": 1,
+   "paraules": 200,
+   "sha256": "0dd691a8ff89ba99",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21449145",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-8f6ed8",
    "titol": "Ordenança de llars compartides del municipi",
    "data": "2026-02-10",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/27/2026270840.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/27/2026270840.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/27/2026270840.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/27/2026270840.pdf",
+   "fitxer": "documents/OR-2026-8f6ed8.md",
+   "pagines": 9,
+   "paraules": 3126,
+   "sha256": "e8bf36666790066c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/20671790",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-05ceac",
    "titol": "Ordenança de llars compartides del municipi — Aprovació inicial (BOPG 224)",
    "data": "2025-11-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010483.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010483.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010483.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010483.pdf",
+   "fitxer": "documents/OR-2025-05ceac.md",
+   "pagines": 1,
+   "paraules": 185,
+   "sha256": "d0dc5813ef3ecbda",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/20671790",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-edd1aa",
    "titol": "Pla de protecció civil",
    "data": "2024-09-19",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/181/202418107995.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/181/202418107995.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/181/202418107995.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/181/202418107995.pdf",
+   "fitxer": "documents/OR-2024-edd1aa.md",
+   "pagines": 1,
+   "paraules": 204,
+   "sha256": "13e5ac6bcad31751",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/250682",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-22f16c",
@@ -140,45 +145,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/250682"
+   "fitxa": "https://cido.diba.cat/normativa_local/250682",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-84c567",
    "titol": "Ordenança de civisme i convivència",
    "data": "2024-06-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/108/202410804657.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/108/202410804657.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/108/202410804657.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/108/202410804657.pdf",
+   "fitxer": "documents/OR-2024-84c567.md",
+   "pagines": 35,
+   "paraules": 11275,
+   "sha256": "93993b1bdfbb5a1a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 35,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16912774",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-2196aa",
    "titol": "Ordenança de civisme i convivència — Aprovació inicial de modificació (BOPG 35)",
    "data": "2024-02-19",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/35/20243501211.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/35/20243501211.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/35/20243501211.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/35/20243501211.pdf",
+   "fitxer": "documents/OR-2024-2196aa.md",
+   "pagines": 1,
+   "paraules": 268,
+   "sha256": "422a51be1e5098da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16912774",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-266b23",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7408516"
+   "fitxa": "https://cido.diba.cat/normativa_local/7408516",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-944eb7",
@@ -216,7 +225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/250682"
+   "fitxa": "https://cido.diba.cat/normativa_local/250682",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-8aaf34",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/250682"
+   "fitxa": "https://cido.diba.cat/normativa_local/250682",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-472606",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/369800"
+   "fitxa": "https://cido.diba.cat/normativa_local/369800",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-0d86c5",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/331185"
+   "fitxa": "https://cido.diba.cat/normativa_local/331185",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-8862c9",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/329342"
+   "fitxa": "https://cido.diba.cat/normativa_local/329342",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2007-be4636",
@@ -306,12 +320,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/03/20070309/BOPG_20070309_027_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/03/20070309/BOPG_20070309_027_027.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/03/20070309/BOPG_20070309_027_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/03/20070309/BOPG_20070309_027_027.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2005-5b2972",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/160897"
+   "fitxa": "https://cido.diba.cat/normativa_local/160897",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2003-ec0c3d",
@@ -349,7 +365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/77950"
+   "fitxa": "https://cido.diba.cat/normativa_local/77950",
+   "revisat_obsolet": null
   }
  ]
 }

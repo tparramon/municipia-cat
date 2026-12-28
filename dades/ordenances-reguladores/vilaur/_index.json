@@ -14,15 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/vilaur/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 19,
-  "amb_text": 15,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 4,
-  "pagines": 49,
+  "errors": 0,
+  "pagines": 73,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16935814"
+   "fitxa": "https://cido.diba.cat/normativa_local/16935814",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-efe424",
@@ -64,26 +65,28 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16935814"
+   "fitxa": "https://cido.diba.cat/normativa_local/16935814",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-27b4fa",
    "titol": "Ordenança municipal reguladora de les mesures aplicables a l'abastament d'aigua potable i als usos de l'aigua en situació de sequera — Aprovació inicial (BOPG 38)",
    "data": "2024-02-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/38/20243801356.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/38/20243801356.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/38/20243801356.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/38/20243801356.pdf",
+   "fitxer": "documents/OR-2024-27b4fa.md",
+   "pagines": 10,
+   "paraules": 4698,
+   "sha256": "dc851b2d8d4c6341",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16935814",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-981b16",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6638586"
+   "fitxa": "https://cido.diba.cat/normativa_local/6638586",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-868a21",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6638586"
+   "fitxa": "https://cido.diba.cat/normativa_local/6638586",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-06c946",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6638586"
+   "fitxa": "https://cido.diba.cat/normativa_local/6638586",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-b7b32a",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22478182"
+   "fitxa": "https://cido.diba.cat/normativa_local/22478182",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-3bf070",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10066188"
+   "fitxa": "https://cido.diba.cat/normativa_local/10066188",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-d03492",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6638586"
+   "fitxa": "https://cido.diba.cat/normativa_local/6638586",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-4fbade",
@@ -216,64 +225,68 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6638586"
+   "fitxa": "https://cido.diba.cat/normativa_local/6638586",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-f67ba1",
    "titol": "Pla de Protecció civil",
    "data": "2014-08-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/148/201414808426.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/148/201414808426.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/148/201414808426.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/148/201414808426.pdf",
+   "fitxer": "documents/OR-2014-f67ba1.md",
+   "pagines": 1,
+   "paraules": 108,
+   "sha256": "90d153486012a3a2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/327758",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-4cbb37",
    "titol": "Reglament del servei municipal de subministrament d'aigua potable",
    "data": "2013-12-17",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/240/2013240013886.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/240/2013240013886.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/240/2013240013886.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/240/2013240013886.pdf",
+   "fitxer": "documents/OR-2013-4cbb37.md",
+   "pagines": 12,
+   "paraules": 7918,
+   "sha256": "576a1011c9b22438",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/442077",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-e1ddbf",
    "titol": "Reglament del servei municipal de subministrament d'aigua potable — Aprovació inicial (BOPG 208)",
    "data": "2013-10-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/208/2013208011820.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/208/2013208011820.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/208/2013208011820.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/208/2013208011820.pdf",
+   "fitxer": "documents/OR-2013-e1ddbf.md",
+   "pagines": 1,
+   "paraules": 135,
+   "sha256": "83c8241c3ccc9d01",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/442077",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-05795b",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/342347"
+   "fitxa": "https://cido.diba.cat/normativa_local/342347",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-fb2640",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/342347"
+   "fitxa": "https://cido.diba.cat/normativa_local/342347",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-450a53",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/342347"
+   "fitxa": "https://cido.diba.cat/normativa_local/342347",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-47140a",
@@ -349,7 +365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/327758"
+   "fitxa": "https://cido.diba.cat/normativa_local/327758",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-ee4db0",
@@ -368,7 +385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/327758"
+   "fitxa": "https://cido.diba.cat/normativa_local/327758",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2006-bb4933",
@@ -387,7 +405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/197815"
+   "fitxa": "https://cido.diba.cat/normativa_local/197815",
+   "revisat_obsolet": null
   }
  ]
 }

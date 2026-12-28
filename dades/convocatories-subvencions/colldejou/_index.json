@@ -14,14 +14,14 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 1,
   "amb_text": 0,
-  "sense_document": 1,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 1,
   "pagines": 0,
   "ocr": 0,
   "pendents": 0
@@ -29,23 +29,24 @@
  "pendents": 0,
  "documents": [
   {
-   "id": "CS-2017-563fe4",
+   "id": "CS-2017-87df10",
    "titol": "Ajuts individuals per a l'adquisició dels llibres escolars obligatoris i material escolar, curs 2017-2018",
    "data": "2017-11-17",
-   "url": "https://cido.diba.cat/subvencions/7389517",
+   "url": "http://www.colldejou.altanet.org/noticies/view.php?ID=361",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "colldejou.altanet.org: 12 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

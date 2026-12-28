@@ -14,27 +14,47 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/vilaur/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 1,
-  "amb_text": 1,
+  "total": 2,
+  "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
+  "pagines": 4,
   "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
   {
-   "id": "CS-2023-882d3a",
+   "id": "CS-2023-db02c9",
+   "titol": "Pla estratègic de subvencions — Aprovació inicial — 2023-2027 (TA 0)",
+   "data": "2023-10-20",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1722290004_378668&idens=1722290004",
+   "pdf": "https://tauler.seu-e.cat/api/documents/e46c905a-90d0-4c22-845b-8266fef5183a/info?ens=1722290004",
+   "fitxer": "documents/CS-2023-db02c9.md",
+   "pagines": 3,
+   "paraules": 1017,
+   "sha256": "6e0eeed9b7e554c6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/16226098",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CS-2023-a84dca",
    "titol": "Pla estratègic de subvencions",
    "data": "2023-10-20",
-   "url": "https://cido.diba.cat/subvencions/16226098",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/203/202320308682.pdf",
    "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/203/202320308682.pdf",
-   "fitxer": "documents/CS-2023-882d3a.md",
+   "fitxer": "documents/CS-2023-a84dca.md",
    "pagines": 1,
    "paraules": 187,
    "sha256": "78ecf0505d5c0a32",
@@ -45,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/16226098",
+   "revisat_obsolet": null
   }
  ]
 }

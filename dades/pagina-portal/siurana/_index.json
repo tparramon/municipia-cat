@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 426,
   "pagines": 135,
   "pagines_text": 39,
   "documents": 291,
-  "documents_text": 130,
+  "documents_text": 192,
   "sense_text": 96,
-  "errors": 160,
-  "paraules": 1492380,
+  "errors": 98,
+  "paraules": 1602763,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 32,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-04-21",
   "seccions_propies_amb_data": 5,
   "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 3891
+  "pagines_pdf": 4183
  },
  "documents": [
   {
@@ -3009,12 +3009,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2027 — Exposició al públic — Calendari fiscal (BOPG 226)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/226/2026226010016.pdf",
    "data": "2026-11-24",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/226/2026226010016.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/22548348",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/226/2026226010016.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/226/2026226010016.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 452,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ceb766af58d7c0d43aa22041b1a5c9797d312d06b76ab88734ae136a3cc8dca5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1e0931.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7a636f",
@@ -3024,12 +3028,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal (BOPG 223)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/223/2025223010447.pdf",
    "data": "2025-11-21",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/223/2025223010447.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20664773",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/223/2025223010447.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/223/2025223010447.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 440,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c4213a69e1d4c8454226fad31e770b5660bb662adfb57e7b0bae8d74c96414d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7a636f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d6e8ec",
@@ -3190,12 +3198,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal (BOPG 210)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/210/202321008910.pdf",
    "data": "2023-11-02",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/210/202321008910.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/16305179",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/210/202321008910.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/210/202321008910.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 453,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "44569830abe50f2ae69b1124bc77666b273215cec7938b717e79d1518faa0964",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2e4eb7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7c274e",
@@ -3433,12 +3445,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 70)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002917.pdf",
    "data": "2021-04-14",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002917.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/11264511",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002917.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/70/20217002917.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1727,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "2ca0a6796f91d53b4b80f5ee6eac5e43da222a67b6c3a1acae08ed4a44626b98",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3f71d1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--312707",
@@ -3448,12 +3464,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 102)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf",
    "data": "2021-05-28",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/11264511",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/102/202110204550.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1764,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0b783295c2f8a205ba6190030e0b8db83c2f46bc7620b8296a0b52c01b0238c6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--312707.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--198bbc",
@@ -3482,12 +3502,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 21)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf",
    "data": "2020-01-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9721996",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/21/2020210617.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 6311,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "2f36b4f83a3b8630f7bb60e28c911baf0c34141bc4544a174137a2dea70162cf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--80dfec.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8f38fe",
@@ -3520,12 +3544,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 101)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/101/202010103100.pdf",
    "data": "2020-05-26",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/101/202010103100.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9721996",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/101/202010103100.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/101/202010103100.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1127,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "8a3dd4e98f4571c9bed4fe5bc8fbe7ee3cf65fb931458955edfa0cce771d1740",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ded88e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ea19f1",
@@ -3535,12 +3563,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — 4 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 116)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf",
    "data": "2020-06-17",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9721996",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603850.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 3145,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "81bb63e8491a38fd32d070d7ce438ea205036d2fdaa0b5e2762f83d80c15903b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ea19f1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--706c84",
@@ -3550,12 +3582,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — 5 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 168)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf",
    "data": "2020-08-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9721996",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/168/202016806236.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2714,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f82ee1f9f1d3dd59e3f6fe455b7c81fe1f977b33625d42b1c97d5d5e1ea6623d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--706c84.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1e3195",
@@ -3603,12 +3639,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 105)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf",
    "data": "2019-05-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/8459571",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/105/201910504387.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1843,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d780a627b5ef72def0dc45a9374be1924abc977bb63ab083092b79d265b6456f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--405190.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--34a551",
@@ -3618,12 +3658,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — 5 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 167)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf",
    "data": "2019-08-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/8459571",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/167/201916706883.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2604,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d39ed8bf75d99a5939be5f66cda9ea6b91bfad44cd042cf4ffc3c5beaff73cb7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--34a551.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2d1cc3",
@@ -3633,12 +3677,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 18)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf",
    "data": "2018-01-25",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7544952",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/18/2018180540.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 6305,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "be0e5a4fa8435e2448249eba39a978c11d2f00c0547d18361b2d7144f44bec59",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2d1cc3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--770965",
@@ -3648,12 +3696,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Modificació — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 31)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf",
    "data": "2018-02-13",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7544952",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/31/20183101195.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 5819,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "b1bbd68c700d775a4a0d7e408d9a4cc7dad2b8e9e81e4b4d557fbef15e2bca58",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--770965.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--47eb94",
@@ -3663,12 +3715,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC (BOPG 71)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/71/20187103128.pdf",
    "data": "2018-04-12",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/71/20187103128.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7544952",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/71/20187103128.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/71/20187103128.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1803,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "9f36b85f6e12a118ffe93e5da51e4ef0350d9bc7d825e802bb448d02992728f2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--47eb94.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6cc5c7",
@@ -3678,12 +3734,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 105)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/105/201810504762.pdf",
    "data": "2018-05-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/105/201810504762.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7544952",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/105/201810504762.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/105/201810504762.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1968,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0d37eca6922d83027391b4a4eaac80ce077998a264e9075ae85cec754088d68a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6cc5c7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ea58bb",
@@ -3750,12 +3810,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 103)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/103/201710304488.pdf",
    "data": "2017-05-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/103/201710304488.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6820559",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/103/201710304488.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/103/201710304488.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2030,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "667749d89e8b8d9294b2ca54287450760603dbf9fe32f546e025184bbd7a8a72",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ebc608.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--72320b",
@@ -3765,12 +3829,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Calendari fiscal / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 22)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf",
    "data": "2016-02-03",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6342606",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/22/2016220741.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 5435,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "3cca3c8cbca128f5de85dce2fe5fa10e0dd6204bb3a919e2814756852c4269e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--72320b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9d899c",
@@ -3780,12 +3848,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — Padró de l'IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 72)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/72/20167203013.pdf",
    "data": "2016-04-15",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/72/20167203013.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6342606",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/72/20167203013.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/72/20167203013.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1636,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "de6abfbb54eab286039ef2b4a17b0c55f09066914fa4dd0905f1e46d263cd780",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9d899c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fe52c7",
@@ -3795,12 +3867,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2016 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 103)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/103/201610304507.pdf",
    "data": "2016-05-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/103/201610304507.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6342606",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/103/201610304507.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/103/201610304507.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1785,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6122ea4d2841e179ca9e33c6e5972f293ffa813332e46784c98e3d3f49a79641",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fe52c7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f830c8",
@@ -3848,12 +3924,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — Padró IVTM / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 72)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/72/20157204107.pdf",
    "data": "2015-04-15",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/72/20157204107.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/1711123",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/72/20157204107.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/72/20157204107.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2020,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "52f12a93d183359f82c952f48d59425cb1c7e1fb59fa0c5060283604b1d39d48",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4e441c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--00dfae",
@@ -3863,12 +3943,16 @@
    "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — 3 padrons fiscals / Anunci emès per la Xarxa Local de Municipis de la Diputació de Girona (XALOC) (BOPG 103)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/103/201510306062.pdf",
    "data": "2015-05-29",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/103/201510306062.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/1711123",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/103/201510306062.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/103/201510306062.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1916,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b4691c03946bb1baf57e6d6949b3fae842a7eed2556febbf849ac3f46dbf49b7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--00dfae.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cfdde1",
@@ -4239,18 +4323,37 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (BOPG 216)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/216/2025216010333.pdf",
    "data": "2025-11-12",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/216/2025216010333.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20608966",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/216/2025216010333.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/216/2025216010333.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 304,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "31d2af4c1d81f2bc28371c22786b254362a81534d9a6f945ce8ad4026cd6b849",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71cfe9.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "14"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -4269,18 +4372,38 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 2 sobre taxes (BOPG 248)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012153.pdf",
    "data": "2025-12-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012153.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/20608966",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012153.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012153.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 7028,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "570aae0df800caec7ac385b5f35dc1d641d40db6a5f9a5d2e72ab5adae4320bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e8db62.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1",
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "14"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -4299,18 +4422,41 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPG 204)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420408973.pdf",
    "data": "2024-10-22",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420408973.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18287245",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420408973.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420408973.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 333,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d2daa54c2876b3e99c1340511ab771d5bbff9b565f4b279a52752f45783728b8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c0388.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -4329,18 +4475,42 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos i 3 sobre taxes (BOPG 242)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/242/2024242010939.pdf",
    "data": "2024-12-18",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/242/2024242010939.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/18287245",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/242/2024242010939.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/242/2024242010939.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "paraules": 8650,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "c7d4e627a70d070652d1dcac8b20f0d42ac78e456b937349f31f49e28c729049",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bcee1a.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1",
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -4359,12 +4529,16 @@
    "titol": "Plànol de delimitació de mesures de prevenció d'incendis forestals — Aprovació inicial (BOPG 203)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/203/202620308848.pdf",
    "data": "2026-10-21",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/203/202620308848.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/22361394",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/203/202620308848.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/203/202620308848.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 279,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2a3bb88d77d341b021286f4c0d53959b8759f35566563614e8e3b813e31515de",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d64213.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7300b2",
@@ -4374,12 +4548,16 @@
    "titol": "Ordenança de la prestació patrimonial pública no tributària — Aprovació inicial — Servei de subministrament d'aigua potable (BOPG 112)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/112/202611205025.pdf",
    "data": "2026-06-12",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/112/202611205025.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/21750996",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/112/202611205025.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/112/202611205025.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 221,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c17388584ae0ca2f715c89ea0787e20d30b9edf5b46ebca90fad3e16ffc9d659",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7300b2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0c43ac",
@@ -4408,12 +4586,16 @@
    "titol": "Ordenança municipal de transparència i administració digital — Aprovació inicial (BOPG 213)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010002.pdf",
    "data": "2025-11-07",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010002.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/20577621",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010002.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/213/2025213010002.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 403,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3c413bb96291d301fcdeaa69b64c169d974bc25f6f05fe81cacf03b695af3bc6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7d1ddf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33aa14",
@@ -4423,12 +4605,16 @@
    "titol": "Ordenança municipal de transparència i administració digital — Aprovació definitiva (BOPG 24)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/24/2026240730.pdf",
    "data": "2026-02-05",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/24/2026240730.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/20577621",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/24/2026240730.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/24/2026240730.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 20205,
+   "pagines": 53,
+   "extraccio": "text-natiu",
+   "sha256": "994e315377e314a82156ea6dde6cf83a51f842abdc98b7f5205f09e7e58d04d3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33aa14.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--155f67",
@@ -4456,12 +4642,16 @@
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — 5a modificació de les Normes subsidàries (BOPG 166)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/166/202116607414.pdf",
    "data": "2021-08-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/166/202116607414.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/12188071",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/166/202116607414.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/166/202116607414.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 587,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b3eed0614d41db47e870aba2f0474f35939274e74c3d912577611586258d5a8a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a37c97.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c4226a",
@@ -4490,12 +4680,16 @@
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — 6a modificació de les normes subsidiàries relatiu a la delimitació en sòl no urbanitzable de les zones aptes per a la instal·lació d¿infraestructures d'energies renovables i regulació de les seves condicions d'implantació (BOPG 44)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/44/20264401526.pdf",
    "data": "2026-03-05",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/44/20264401526.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/12188071",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/44/20264401526.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/44/20264401526.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 437,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b8594938121b60cc90f90735f94dcaa915e382f628328323d9894472f6a4ffbf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--965786.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f0e109",
@@ -4505,12 +4699,16 @@
    "titol": "Pla director d'abastament d'aigua potable — Aprovació inicial (BOPG 142)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/142/202414206324.pdf",
    "data": "2024-07-23",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/142/202414206324.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/17830303",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/142/202414206324.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/142/202414206324.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 159,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "073b3ee18677cf3100cf5ee85c0dc33bc76cfd04c4f1d9e7a15d50b1e1daf60d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f0e109.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--11e24a",
@@ -4520,12 +4718,16 @@
    "titol": "Pla director d'abastament d'aigua potable — Aprovació definitiva (BOPG 189)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/189/202418908316.pdf",
    "data": "2024-10-01",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/189/202418908316.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/17830303",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/189/202418908316.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/189/202418908316.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 284,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5ebeb8ab1b896f46d3dfce09d481acda4c2b958a7b33e86d72bcb700d29825a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--11e24a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a7cd88",
@@ -4535,12 +4737,16 @@
    "titol": "Ordenança municipal reguladora de les mesures aplicables a l'abastament d'aigua potable i als usos de l'aigua en situació de sequera — Aprovació inicial (BOPG 8)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/8/20248065.pdf",
    "data": "2024-01-11",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/8/20248065.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/16690829",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/8/20248065.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/8/20248065.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 270,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "83daba439076c85a5f99e659df802ea9f30aa9ac105c560872e6f3cb842cfc6a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a7cd88.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--848efa",
@@ -4550,12 +4756,16 @@
    "titol": "Ordenança municipal reguladora de les mesures aplicables a l'abastament d'aigua potable i als usos de l'aigua en situació de sequera — Aprovació definitiva (BOPG 61)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/61/20246102300.pdf",
    "data": "2024-03-26",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/61/20246102300.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/16690829",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/61/20246102300.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/61/20246102300.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 4725,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "84d32743d5762ee74f67735c71a3ff4f3a8c0b075efabb9402c33c3ebe173a26",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--848efa.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a0ba4c",
@@ -4584,12 +4794,16 @@
    "titol": "Reglament del funcionament i servei públic del cementiri municipal — Aprovació inicial (BOPG 94)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/94/20239403915.pdf",
    "data": "2023-05-16",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/94/20239403915.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/15427556",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/94/20239403915.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/94/20239403915.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 216,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "af013c0fd7c4ce1c5c565dfd0fc0845cc7c2c27f4ed18f053c1874a61f72014c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1d3fa2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--de72b0",
@@ -4599,12 +4813,16 @@
    "titol": "Reglament del funcionament i servei públic del cementiri municipal — Aprovació definitiva (BOPG 169)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/169/202316907406.pdf",
    "data": "2023-08-31",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/169/202316907406.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/15427556",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/169/202316907406.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/169/202316907406.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 4233,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "9fe46ef646f93975ecb18fdd4ba33b9811dcdfd3fc09f72c7d1117313d3703dd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--de72b0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7fba86",
@@ -4652,12 +4870,16 @@
    "titol": "Mapa de capacitat acústica — Aprovació inicial (BOPG 194)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/194/201719408303.pdf",
    "data": "2017-10-10",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/194/201719408303.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/166140",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/194/201719408303.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/194/201719408303.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 381,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4a73580a008574898cbd4a29be0a9891a5779dbaaa454217f5899f6a5ef62a0c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--55ddfd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--89a665",
@@ -4667,12 +4889,16 @@
    "titol": "Ordenança reguladora de la neteja de terrenys i solars del terme municipal — Aprovació inicial (BOPG 188)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/188/201518809137.pdf",
    "data": "2015-09-29",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/188/201518809137.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/6178180",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/188/201518809137.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/188/201518809137.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 225,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5fea4d0cbcd0193dc5aba09d0b41f18436c3b2de5e429b26a6e73d10c812d54e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--89a665.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1d0657",
@@ -4682,12 +4908,16 @@
    "titol": "Ordenança reguladora de la neteja de terrenys i solars del terme municipal — Aprovació definitiva (BOPG 79)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/79/20167903222.pdf",
    "data": "2016-04-26",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/79/20167903222.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/6178180",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/79/20167903222.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/79/20167903222.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1177,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "fb1ddba77e4ba75ecce1c36801cf1458aef9ece4e1965f71c0f245bea6e9d6ec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1d0657.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--def142",
@@ -4697,12 +4927,16 @@
    "titol": "Reglament de funcionament de la seu electrònica — Aprovació inicial (BOPG 219)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/219/2014219012293.pdf",
    "data": "2014-11-17",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/219/2014219012293.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/1649993",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/219/2014219012293.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/219/2014219012293.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 166,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6ed637e58b619dea6f08401b9606452c0046e637b34b251b9a3dad12164104a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--def142.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9f7cbd",
@@ -5242,7 +5476,7 @@
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial (BOPG 245)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011929.pdf",
    "data": "2025-12-24",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011929.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5250,9 +5484,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/20851371",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011929.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/245/2025245011929.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 245,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f57b1df49dbfd3b50a33e4d0451914a9f7f143ac5ee1614615064b816ab2fc90",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8eb2b6.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c3376f",
@@ -5262,7 +5500,7 @@
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva (BOPG 22)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/22/2026220635.pdf",
    "data": "2026-02-03",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/22/2026220635.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5270,9 +5508,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/20851371",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/22/2026220635.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/22/2026220635.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 505,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "0e8da1279aeb58cf4501887d900663c00faefc23ae46b7a2c00b15f92160c309",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c3376f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--05c9ed",
@@ -5282,7 +5524,7 @@
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 3/26 i 4/26 (BOPG 151)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/151/202615106950.pdf",
    "data": "2026-08-07",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/151/202615106950.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5290,9 +5532,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/20851371",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/151/202615106950.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/151/202615106950.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 223,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "056fbfc6a239f05704be41b961502e95dba1d0e6f3795d2227a12cd7ec02fd7f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--05c9ed.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e71d0d",
@@ -5302,7 +5548,7 @@
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 3/26 i 4/26 (BOPG 183)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/183/202618308113.pdf",
    "data": "2026-09-23",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/183/202618308113.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5310,9 +5556,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/20851371",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/183/202618308113.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/183/202618308113.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 395,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "252f781dcc55737de82d4516ec96ba22b4fccc17b46c34aea8e75ebcc03dded0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e71d0d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--24c671",
@@ -5322,7 +5572,7 @@
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial (BOPG 248)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011594.pdf",
    "data": "2024-12-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011594.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5330,9 +5580,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/18665016",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011594.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011594.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 244,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6bc0ff9d1332af32baf9c88ba608c68e8ebf812402b4d403675b0768223991c2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--24c671.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--81c09e",
@@ -5342,7 +5596,7 @@
    "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva (BOPG 19)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/19/2025190620.pdf",
    "data": "2025-01-29",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/19/2025190620.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5350,9 +5604,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/18665016",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/19/2025190620.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/19/2025190620.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 493,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "4fdf082ee70b9921d32270592ae3553e663c5c715d042d7833c5796e4113dd0b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--81c09e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aea478",
@@ -5362,7 +5620,7 @@
    "titol": "Pressupost i plantilla per a l'any 2025 — Informació pública del compte general (BOPG 102)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204384.pdf",
    "data": "2026-05-29",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204384.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5370,9 +5628,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/18665016",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204384.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/102/202610204384.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 218,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "aa8250b17d3ab7cf2744762fc9b7c4982d2a9d980261b3337cfddc8b59054b63",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--aea478.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2a5066",
@@ -5382,7 +5644,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial (BOPG 231)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/231/2023231010202.pdf",
    "data": "2023-12-01",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/231/2023231010202.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5390,9 +5652,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/16476299",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/231/2023231010202.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/231/2023231010202.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 244,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "80a25f78fd452509410b9874acd2438e0711d94300474eaf273f9aa1e410b842",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2a5066.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--65782a",
@@ -5402,7 +5668,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva (BOPG 10)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/10/2024100192.pdf",
    "data": "2024-01-15",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/10/2024100192.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5410,9 +5676,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/16476299",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/10/2024100192.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/10/2024100192.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 443,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c7522eebe498d8540cb297032d0661d7ea29c7e0922ef3c72a026b501c0c39ad",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--65782a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--712970",
@@ -5422,7 +5692,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 3/24 (BOPG 142)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/142/202414206340.pdf",
    "data": "2024-07-23",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/142/202414206340.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5430,9 +5700,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/16476299",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/142/202414206340.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/142/202414206340.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 200,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "632bffd9db2c5b668b6e7755b9780fc893d6cf5b3b0d5eabfa248bc588e010d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--712970.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5326a2",
@@ -5442,7 +5716,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva de modificació pressupostària — 3/24 (BOPG 177)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/177/202417707876.pdf",
    "data": "2024-09-13",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/177/202417707876.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5450,9 +5724,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/16476299",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/177/202417707876.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/177/202417707876.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 375,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8f7ddf8a709c1aebb83b575dd5fd69f2e785161a93c4b58d12ed9bbfc1828783",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5326a2.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ad700a",
@@ -5462,7 +5740,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Informació pública del compte general (BOPG 108)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/108/202510804994.pdf",
    "data": "2025-06-06",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/108/202510804994.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5470,9 +5748,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/16476299",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/108/202510804994.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/108/202510804994.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 217,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ddb5cd5db5a9a251eacafe968fc169fc4daa1a7255ba2b43a4b26dd1e15ad228",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ad700a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a4d2e3",
@@ -5482,7 +5764,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial (BOPG 245)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/245/2022245011541.pdf",
    "data": "2022-12-27",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/245/2022245011541.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5490,9 +5772,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14530393",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/245/2022245011541.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/245/2022245011541.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 243,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0db3c89139e79186b7db7d056b5e106af63202086c6a48b2de9794e4e41ffd22",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a4d2e3.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8913d7",
@@ -5502,7 +5788,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva (BOPG 26)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/26/2023260745.pdf",
    "data": "2023-02-07",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/26/2023260745.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5510,9 +5796,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14530393",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/26/2023260745.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/26/2023260745.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 486,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a9002483af163b58bb5fb2d051887340dd22c338b9140491d2c177310e1f8b25",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8913d7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e7e5cf",
@@ -5522,7 +5812,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 1/23 (BOPG 58)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/58/20235802096.pdf",
    "data": "2023-03-23",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/58/20235802096.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5530,9 +5820,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14530393",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/58/20235802096.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/58/20235802096.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 194,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c7a0643810bf568ec9bbdcd9a2e5063ccbb46d36629e2e2315832b6d7c756444",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e7e5cf.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3f82f7",
@@ -5542,7 +5836,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 1/23 (BOPG 83)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/83/20238303401.pdf",
    "data": "2023-04-28",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/83/20238303401.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5550,9 +5844,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14530393",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/83/20238303401.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/83/20238303401.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 387,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "57fc6885dff5c2c76430e8b718e2af5dd336bfdf487dff44b8fbda289dca7005",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3f82f7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e236e0",
@@ -5562,7 +5860,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 4/23 (BOPG 168)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/168/202316807382.pdf",
    "data": "2023-08-30",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/168/202316807382.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5570,9 +5868,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14530393",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/168/202316807382.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/168/202316807382.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 332,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "cd6219270b4bc06684b394690f5651378fce903f722189f8a6b5ec89050c6ad3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e236e0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ff8576",
@@ -5582,7 +5884,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 6/23 (BOPG 233)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/233/2023233010350.pdf",
    "data": "2023-12-05",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/233/2023233010350.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5590,9 +5892,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14530393",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/233/2023233010350.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/233/2023233010350.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 269,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6693e93ccc6f814a62f7f03cc6ba7980387f7a4ea2719643ae2d0569b08a7f21",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ff8576.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--16a840",
@@ -5602,7 +5908,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 4/23 (BOPG 233)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/233/2023233010349.pdf",
    "data": "2023-12-05",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/233/2023233010349.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5610,9 +5916,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14530393",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/233/2023233010349.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/233/2023233010349.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 501,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ec9a8e6643307517f38365ea3273ecde4acae4da2c73760615ba6c0fc47531a6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--16a840.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d31fff",
@@ -5622,7 +5932,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 6/23 (BOPG 34)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/34/20243401192.pdf",
    "data": "2024-02-16",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/34/20243401192.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5630,9 +5940,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14530393",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/34/20243401192.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/34/20243401192.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 372,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "cf675bea444e89a4babb4cfdde11c5ba601d6fb1576c988c9db8674e425e0d42",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d31fff.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--55f850",
@@ -5642,7 +5956,7 @@
    "titol": "Pressupost i plantilla per a l'any 2023 — Informació pública del compte general (BOPG 108)",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/108/202410804665.pdf",
    "data": "2024-06-04",
-   "pdf": null,
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/108/202410804665.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5650,9 +5964,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14530393",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/108/202410804665.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/108/202410804665.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 217,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4d3a006eb109328ed808464c198071b0fcfb72939954cc42ac42f9f1b01c6ce4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--55f850.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e4cd75",
@@ -7687,5 +8005,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--9c32b1.md"
   }
  ],
- "pendents": 160
+ "pendents": 101,
+ "en_curs": true
 }

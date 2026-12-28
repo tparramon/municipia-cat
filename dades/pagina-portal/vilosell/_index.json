@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 137,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--8f0f8b",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
-   "ine": "25253",
-   "titol": "INVENTARI",
-   "url": "https://seu-e.cat/documents/28153/0/INVENTARI.pdf/e607b39c-eaa3-4bec-92a4-1789f0fcf78a",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/28153/0/INVENTARI.pdf/e607b39c-eaa3-4bec-92a4-1789f0fcf78a",
-   "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
-   "paraules": 1419,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "8d9e4e18f59d004d46663961d8203527d47fe6bffabdb936fa150211b0b2397b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--8f0f8b.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--038b73",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-proveidors-adjudicataris-i-o-contractistes",
@@ -2226,6 +2208,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--038b73.md"
+  },
+  {
+   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--8f0f8b",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+   "ine": "25253",
+   "titol": "INVENTARI",
+   "url": "https://seu-e.cat/documents/28153/0/INVENTARI.pdf/e607b39c-eaa3-4bec-92a4-1789f0fcf78a",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28153/0/INVENTARI.pdf/e607b39c-eaa3-4bec-92a4-1789f0fcf78a",
+   "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
+   "paraules": 1419,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "8d9e4e18f59d004d46663961d8203527d47fe6bffabdb936fa150211b0b2397b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--8f0f8b.md"
   }
  ],
  "pendents": 0

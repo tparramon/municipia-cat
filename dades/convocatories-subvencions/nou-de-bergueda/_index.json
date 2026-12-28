@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/lanoudebergueda/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 2,
   "amb_text": 1,
@@ -29,10 +29,10 @@
  "pendents": 0,
  "documents": [
   {
-   "id": "CS-2021-58c23e",
+   "id": "CS-2021-7b2a07",
    "titol": "Concurs de fotos per al calendari 2022",
    "data": "2021-11-05",
-   "url": "https://cido.diba.cat/subvencions/12468052",
+   "url": "http://www.lanoudebergueda.cat/actualitat/noticies/concurs-de-fotos-per-al-calendari-2022.html",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -45,15 +45,16 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2021-070577",
+   "id": "CS-2021-f28846",
    "titol": "I Concurs Literari de Relats Curts",
    "data": "2021-03-25",
-   "url": "https://cido.diba.cat/subvencions/11489983",
+   "url": "https://www.lanoudebergueda.cat/media/repository/noticies/2021/bases_I_Concurs_Literari__2_.pdf",
    "pdf": "https://www.lanoudebergueda.cat/media/repository/noticies/2021/bases_I_Concurs_Literari__2_.pdf",
-   "fitxer": "documents/CS-2021-070577.md",
+   "fitxer": "documents/CS-2021-f28846.md",
    "pagines": 3,
    "paraules": 635,
    "sha256": "c8edcf7273cb2e47",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/11489983",
+   "revisat_obsolet": null
   }
  ]
 }

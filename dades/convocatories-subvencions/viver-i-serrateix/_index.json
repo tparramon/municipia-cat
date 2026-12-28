@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/viveriserrateix/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 5,
   "amb_text": 2,
@@ -29,12 +29,12 @@
  "pendents": 0,
  "documents": [
   {
-   "id": "CS-2025-c868c2",
+   "id": "CS-2025-0e4086",
    "titol": "Ajuts individuals de mobilitat a alumnes matriculats en ensenyaments post obligatoris de centres públics i/o privats dins o fora de la comarca del Berguedà. curs 2024-2025 i 2025-2026",
    "data": "2025-08-21",
-   "url": "https://cido.diba.cat/subvencions/19961789",
+   "url": "http://bop.diba.cat/anunci/3808692",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3808692",
-   "fitxer": "documents/CS-2025-c868c2.md",
+   "fitxer": "documents/CS-2025-0e4086.md",
    "pagines": 4,
    "paraules": 1605,
    "sha256": "32ad7d6c8b212ee4",
@@ -45,13 +45,14 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/19961789",
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2021-badad2",
+   "id": "CS-2021-a5bce1",
    "titol": "Ajuts escolars curs 2021-2022",
    "data": "2021-09-01",
-   "url": "https://cido.diba.cat/subvencions/12199100",
+   "url": "http://www.viveriserrateix.cat/index.php/noticies/113-ajudes-escolars-curs-2021-2022",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -64,15 +65,16 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2020-e7e178",
+   "id": "CS-2020-9bb5a9",
    "titol": "Ajuts escolars curs 2020-2021",
    "data": "2020-09-02",
-   "url": "https://cido.diba.cat/subvencions/10597031",
+   "url": "http://www.viveriserrateix.cat/images/AjudesEscolars.pdf",
    "pdf": "http://www.viveriserrateix.cat/images/AjudesEscolars.pdf",
-   "fitxer": "documents/CS-2020-e7e178.md",
+   "fitxer": "documents/CS-2020-9bb5a9.md",
    "pagines": 1,
    "paraules": 86,
    "sha256": "6f522f4d250d3e35",
@@ -83,13 +85,14 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/10597031",
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2019-24c09b",
+   "id": "CS-2019-205e6c",
    "titol": "Ajuts escolars curs 2019-2020",
    "data": "2019-08-08",
-   "url": "https://cido.diba.cat/subvencions/9126002",
+   "url": "http://www.viveriserrateix.cat/index.php/noticies/84-ajudes-escolars-curs-2019-20",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -102,13 +105,14 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2017-bfcef5",
+   "id": "CS-2017-406c15",
    "titol": "Ajudes escolars curs 2017-2018",
    "data": "2017-09-26",
-   "url": "https://cido.diba.cat/subvencions/7280105",
+   "url": "http://www.viveriserrateix.cat/index.php/noticies/103-ajudes-escolars-curs-2017-18",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

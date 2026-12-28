@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/elvilosell/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
   "amb_text": 3,
@@ -29,12 +29,12 @@
  "pendents": 0,
  "documents": [
   {
-   "id": "CS-2022-135baa",
+   "id": "CS-2022-f75c8b",
    "titol": "Concurs de dibuix \"Un nadal d'il·lusió a El Vilosell\" 2022",
    "data": "2022-11-25",
-   "url": "https://cido.diba.cat/subvencions/14337147",
+   "url": "https://www.vilosell.cat/actualitat/noticies/en-marxa-un-nou-concurs-de-dibuix-un-nadal-d2019il2022lusio-al-vilosell/bases-concurs-dibuix-2022-nadal.pdf",
    "pdf": "https://www.vilosell.cat/actualitat/noticies/en-marxa-un-nou-concurs-de-dibuix-un-nadal-d2019il2022lusio-al-vilosell/bases-concurs-dibuix-2022-nadal.pdf",
-   "fitxer": "documents/CS-2022-135baa.md",
+   "fitxer": "documents/CS-2022-f75c8b.md",
    "pagines": 2,
    "paraules": 303,
    "sha256": "fa001a3d63fa3b35",
@@ -45,15 +45,16 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/14337147",
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2021-25187d",
+   "id": "CS-2021-2ed257",
    "titol": "Concurs de dibuix \"Un nadal d'esperança a El Vilosell\" 2021",
    "data": "2021-11-30",
-   "url": "https://cido.diba.cat/subvencions/12580772",
+   "url": "https://www.vilosell.cat/actualitat/noticies/en-marxa-un-nou-concurs-de-dibuix-un-nadal-desperanca-a-el-vilosell-2021-1/bases-concurs-de-nadal-2021.pdf",
    "pdf": "https://www.vilosell.cat/actualitat/noticies/en-marxa-un-nou-concurs-de-dibuix-un-nadal-desperanca-a-el-vilosell-2021-1/bases-concurs-de-nadal-2021.pdf",
-   "fitxer": "documents/CS-2021-25187d.md",
+   "fitxer": "documents/CS-2021-2ed257.md",
    "pagines": 2,
    "paraules": 302,
    "sha256": "39f27edc62efb8bf",
@@ -64,15 +65,16 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/12580772",
+   "revisat_obsolet": null
   },
   {
-   "id": "CS-2020-781fed",
+   "id": "CS-2020-479e35",
    "titol": "1r Concurs de dibuix \"Un nadal d'esperança a El Vilosell\"",
    "data": "2020-12-09",
-   "url": "https://cido.diba.cat/subvencions/11013575",
+   "url": "http://www.vilosell.cat/actualitat/noticies/en-marxa-el-primer-concurs-de-dibuix-un-nadal-desperanca-a-el-vilosell/bases-concurs-dibuix-de-nadal.pdf",
    "pdf": "http://www.vilosell.cat/actualitat/noticies/en-marxa-el-primer-concurs-de-dibuix-un-nadal-desperanca-a-el-vilosell/bases-concurs-dibuix-de-nadal.pdf",
-   "fitxer": "documents/CS-2020-781fed.md",
+   "fitxer": "documents/CS-2020-479e35.md",
    "pagines": 2,
    "paraules": 308,
    "sha256": "ac5f1440b53a7d6d",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/11013575",
+   "revisat_obsolet": null
   }
  ]
 }
