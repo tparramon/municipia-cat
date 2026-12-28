@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/planoles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 16,
-  "amb_text": 11,
+  "amb_text": 16,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 5,
-  "pagines": 17,
+  "errors": 0,
+  "pagines": 68,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,19 +33,20 @@
    "titol": "1 plaça d'Oficial 1a de manteniment",
    "data": "2025-02-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/30/20253001030.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/30/20253001030.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/30/20253001030.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/30/20253001030.pdf",
+   "fitxer": "documents/RP-2025-5588c1.md",
+   "pagines": 1,
+   "paraules": 231,
+   "sha256": "7c48eb52bbc47e67",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/18421880",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-577249",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18421880"
+   "fitxa": "https://cido.diba.cat/oposicions/18421880",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-255452",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18264935"
+   "fitxa": "https://cido.diba.cat/oposicions/18264935",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-bfa878",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18421880"
+   "fitxa": "https://cido.diba.cat/oposicions/18421880",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-bc8a3a",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18264935"
+   "fitxa": "https://cido.diba.cat/oposicions/18264935",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-beb687",
@@ -140,45 +145,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18421880"
+   "fitxa": "https://cido.diba.cat/oposicions/18421880",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-cde8c1",
    "titol": "1 plaça d'Oficial 1a de manteniment — Bases específiques. Convocatòria. Temari (BOPG 221)",
    "data": "2024-11-18",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/221/202422109969.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/221/202422109969.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/221/202422109969.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/221/202422109969.pdf",
+   "fitxer": "documents/RP-2024-cde8c1.md",
+   "pagines": 17,
+   "paraules": 7715,
+   "sha256": "142f7866e2e87320",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 17,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/18421880",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-7f496a",
    "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPG 221)",
    "data": "2024-11-18",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/221/202422109971.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/221/202422109971.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/221/202422109971.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/221/202422109971.pdf",
+   "fitxer": "documents/RP-2024-7f496a.md",
+   "pagines": 16,
+   "paraules": 8025,
+   "sha256": "344d4586547737d6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 16,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/18264935",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-335abb",
@@ -197,26 +205,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18421880"
+   "fitxa": "https://cido.diba.cat/oposicions/18421880",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-0139f3",
    "titol": "1 plaça d'Oficial 1a de manteniment — Oferta pública (BOPG 203)",
    "data": "2024-10-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/203/202420309034.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/203/202420309034.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/203/202420309034.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/203/202420309034.pdf",
+   "fitxer": "documents/RP-2024-0139f3.md",
+   "pagines": 2,
+   "paraules": 794,
+   "sha256": "76816e70f2fed084",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/18421880",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-e28449",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11897776"
+   "fitxa": "https://cido.diba.cat/oposicions/11897776",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-da00a5",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11897776"
+   "fitxa": "https://cido.diba.cat/oposicions/11897776",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-1788fc",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11897776"
+   "fitxa": "https://cido.diba.cat/oposicions/11897776",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-a1b5da",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11897776"
+   "fitxa": "https://cido.diba.cat/oposicions/11897776",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-6ffe66",
@@ -311,26 +325,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11897776"
+   "fitxa": "https://cido.diba.cat/oposicions/11897776",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-15aaf0",
    "titol": "1 plaça d'Oficial 1a de manteniment — Bases específiques. Convocatòria. Temari (BOPG 116)",
    "data": "2021-06-17",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/116/202111605256.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/116/202111605256.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/116/202111605256.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/116/202111605256.pdf",
+   "fitxer": "documents/RP-2021-15aaf0.md",
+   "pagines": 15,
+   "paraules": 5827,
+   "sha256": "1c91aa839dcbdce8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 15,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/11897776",
+   "revisat_obsolet": null
   }
  ]
 }

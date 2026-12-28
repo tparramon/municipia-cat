@@ -1,0 +1,36 @@
+---
+id: "CF-2021-cace8c"
+tipus: "calendaris-padrons"
+municipi: "17068"
+titol: "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de subministrament d'aigua potable, 2n trimestre (BOPG 132)"
+data: "2021-07-12"
+font:
+  url: "https://ssl4.ddgi.cat/bopV1/pdf/2021/132/202113205996.pdf"
+  pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2021/132/202113205996.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "67719943a6888edd"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/11283004"
+---
+
+<!-- pàgina 1 -->
+
+EDICTE 
+
+Havent-se aprovat inicialment el padró cobratori de subministrament d'aigua potable, corresponent al segon trimestre de dos mil vint-i-u, s’exposa al públic per un termini de vint dies hàbils als efectes d’examen i si escau, presentació d’al·legacions o suggeriments per part dels interessats. 
+
+Cas de no presentar-se’n, l’aprovació s’elevarà a definitiva sense necessitat de posterior acord. 
+
+Foixà, 02 de juliol de 2021 L’ALCALDE 
+
+Plaça de Foixà, 1 17132 Foixà Tel. 972 76 92 59 Fax. 972 76 71 11 
+
+
+a/e: ajuntament@foixa.cat 
+
+<u>www.ddgi.cat/foixa</u> Document signat per CPISR-1 C Josep Oliveras Galí en data 02/07/2021 
+
+Signat per: Diputació de Girona

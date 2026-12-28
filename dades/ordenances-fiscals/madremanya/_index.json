@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/madremanya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 0,
+  "pagines": 61,
   "publicacions": 6,
-  "publicacions_text": 0,
-  "amb_text": 0
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
@@ -38,19 +38,20 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 3. 4, taxa per la prestació del Servei municipal de recollida de deixalles urbanes (BOPG 204)",
    "data": "2024-10-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420409068.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420409068.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420409068.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/204/202420409068.pdf",
+   "fitxer": "documents/OF-2024-42ec0c.md",
+   "pagines": 1,
+   "paraules": 144,
+   "sha256": "132ea5e2eafe8856",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18287209",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -61,7 +62,8 @@
     "contingut": "anunci",
     "numeros": {
      "TX-RESIDUS": [
-      "3"
+      "3",
+      "3.4"
      ]
     },
     "exercici": 2025,
@@ -79,19 +81,20 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 3.4, taxa per la Prestació del Servei Municipal de Recollida de Deixalles Urbanes (BOPG 246)",
    "data": "2024-12-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011356.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011356.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011356.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011356.pdf",
+   "fitxer": "documents/OF-2024-31163e.md",
+   "pagines": 1,
+   "paraules": 357,
+   "sha256": "8d57d648c1480450",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18287209",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -120,25 +123,74 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — 5 ordenances fiscals sobre impostos, 15 sobre taxes / Inclou derogació de les ordenances vigents (BOPG 192)",
    "data": "2025-10-08",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/192/202519209016.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/192/202519209016.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/192/202519209016.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/192/202519209016.pdf",
+   "fitxer": "documents/OF-2025-f4f2ae.md",
+   "pagines": 2,
+   "paraules": 736,
+   "sha256": "2ce1b5f6bbb15fea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20390520",
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ],
+     "IAE": [
+      "1.2"
+     ],
+     "IVTM": [
+      "1.3"
+     ],
+     "ICIO": [
+      "1.4"
+     ],
+     "IIVTNU": [
+      "1.5"
+     ],
+     "TX-RESIDUS": [
+      "3.4"
+     ],
+     "TX-CLAVEGUERAM": [
+      "3.2"
+     ],
+     "TX-AIGUA": [
+      "3.3"
+     ],
+     "TX-CEMENTIRI": [
+      "3.5",
+      "3.6"
+     ],
+     "TX-URBANISME": [
+      "3.1"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "2.4"
+     ]
+    },
     "exercici": 2026,
     "fase": "derogacio",
     "detall": "5 ordenances fiscals sobre impostos, 15 sobre taxes / Inclou derogació de les ordenances vigents",
@@ -153,25 +205,28 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 08/10/2025 (BOPG 207)",
    "data": "2025-10-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/207/202520709658.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/207/202520709658.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/207/202520709658.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/207/202520709658.pdf",
+   "fitxer": "documents/OF-2025-a4f498.md",
+   "pagines": 1,
+   "paraules": 107,
+   "sha256": "f22edd48b1c070cc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20390520",
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.7,
+    "contingut": "anunci",
     "exercici": 2026,
     "fase": "correccio",
     "detall": "Anunci 08/10/2025",
@@ -186,25 +241,69 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 5 ordenances fiscals sobre impostos, 15 sobre taxes / Inclou derogació de les ordenances vigents (BOPG 231)",
    "data": "2025-12-03",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/231/2025231010981.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/231/2025231010981.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/231/2025231010981.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/231/2025231010981.pdf",
+   "fitxer": "documents/OF-2025-387c3d.md",
+   "pagines": 55,
+   "paraules": 23331,
+   "sha256": "0f73a90811c0aeb6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 55,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20390520",
+   "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.01"
+     ],
+     "IAE": [
+      "1.02"
+     ],
+     "IVTM": [
+      "1.03"
+     ],
+     "ICIO": [
+      "1.04"
+     ],
+     "IIVTNU": [
+      "1.05"
+     ],
+     "TX-RESIDUS": [
+      "3.04"
+     ],
+     "TX-CLAVEGUERAM": [
+      "3.02"
+     ],
+     "TX-AIGUA": [
+      "3.03"
+     ],
+     "TX-CEMENTIRI": [
+      "3.06"
+     ],
+     "TX-URBANISME": [
+      "3.01"
+     ]
+    },
     "exercici": 2026,
     "fase": "derogacio",
     "detall": "5 ordenances fiscals sobre impostos, 15 sobre taxes / Inclou derogació de les ordenances vigents",
@@ -219,19 +318,20 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 3.07, taxa per la prestació del servei municipal d'educació complementària (BOPG 188)",
    "data": "2026-09-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/188/202618808412.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/188/202618808412.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/188/202618808412.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/188/202618808412.pdf",
+   "fitxer": "documents/OF-2026-f2115b.md",
+   "pagines": 1,
+   "paraules": 417,
+   "sha256": "dbf56ce61b3235e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/22251066",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-GENERAL"

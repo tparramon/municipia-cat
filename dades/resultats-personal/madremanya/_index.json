@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/madremanya/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 6,
-  "amb_text": 4,
+  "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 2,
-  "pagines": 7,
+  "errors": 0,
+  "pagines": 15,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13627596"
+   "fitxa": "https://cido.diba.cat/oposicions/13627596",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-cf9f48",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13627596"
+   "fitxa": "https://cido.diba.cat/oposicions/13627596",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-3f71df",
@@ -83,26 +85,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13627596"
+   "fitxa": "https://cido.diba.cat/oposicions/13627596",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-e010cc",
    "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria (BOPG 187)",
    "data": "2022-09-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/187/202218708525.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/187/202218708525.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/187/202218708525.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/187/202218708525.pdf",
+   "fitxer": "documents/RP-2022-e010cc.md",
+   "pagines": 6,
+   "paraules": 3000,
+   "sha256": "b70d57d9a13b4552",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13627596",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-63fc6c",
@@ -121,26 +125,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13627596"
+   "fitxa": "https://cido.diba.cat/oposicions/13627596",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-65facd",
    "titol": "1 plaça d'Administratiu — Oferta pública (BOPG 103)",
    "data": "2022-05-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304879.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304879.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304879.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304879.pdf",
+   "fitxer": "documents/RP-2022-65facd.md",
+   "pagines": 2,
+   "paraules": 472,
+   "sha256": "cebf2a1476a9f5d6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13627596",
+   "revisat_obsolet": null
   }
  ]
 }

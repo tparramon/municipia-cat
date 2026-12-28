@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/cistella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 10,
-  "amb_text": 7,
+  "amb_text": 10,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
-  "pagines": 15,
+  "errors": 0,
+  "pagines": 45,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15376027"
+   "fitxa": "https://cido.diba.cat/oposicions/15376027",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-b08742",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15376027"
+   "fitxa": "https://cido.diba.cat/oposicions/15376027",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-383d15",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15376027"
+   "fitxa": "https://cido.diba.cat/oposicions/15376027",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-daf557",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13348622"
+   "fitxa": "https://cido.diba.cat/oposicions/13348622",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-847eb1",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13348640"
+   "fitxa": "https://cido.diba.cat/oposicions/13348640",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-95fa3a",
@@ -140,45 +145,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13348622"
+   "fitxa": "https://cido.diba.cat/oposicions/13348622",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-6599e0",
    "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria (BOPG 242)",
    "data": "2022-12-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/242/2022242011320.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/242/2022242011320.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/242/2022242011320.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/242/2022242011320.pdf",
+   "fitxer": "documents/RP-2022-6599e0.md",
+   "pagines": 28,
+   "paraules": 12200,
+   "sha256": "9bf0b927b4bd419c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 28,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13348622",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-87750b",
    "titol": "1 plaça d'Administratiu — Correcció d'errades — Anunci 18/05/2022 / Sistema de selecció i data d'adscripció (BOPG 160)",
    "data": "2022-08-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/160/202216007586.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/160/202216007586.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/160/202216007586.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/160/202216007586.pdf",
+   "fitxer": "documents/RP-2022-87750b.md",
+   "pagines": 1,
+   "paraules": 207,
+   "sha256": "2fce214a576a526c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13348622",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-037b87",
@@ -197,26 +205,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13348622"
+   "fitxa": "https://cido.diba.cat/oposicions/13348622",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-8a5da0",
    "titol": "1 plaça d'Administratiu — Oferta pública (BOPG 95)",
    "data": "2022-05-18",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/95/20229504196.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/95/20229504196.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/95/20229504196.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/95/20229504196.pdf",
+   "fitxer": "documents/RP-2022-8a5da0.md",
+   "pagines": 1,
+   "paraules": 463,
+   "sha256": "555b5d61ce23eb8e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13348622",
+   "revisat_obsolet": null
   }
  ]
 }
