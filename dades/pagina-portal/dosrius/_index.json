@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 604,
+  "total": 605,
   "pagines": 135,
   "pagines_text": 79,
-  "documents": 469,
-  "documents_text": 456,
+  "documents": 470,
+  "documents_text": 457,
   "sense_text": 59,
   "errors": 1,
-  "paraules": 2732387,
+  "paraules": 2808045,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 77,
   "seccions_antigues": 4,
   "actualitzat_propi": "2026-06-18",
   "seccions_propies_amb_data": 44,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 4128
+  "pagines_pdf": 4356
  },
  "documents": [
   {
@@ -10731,8 +10731,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--e27b83.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--21c198",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+   "ine": "08075",
+   "titol": "Inventari Arxiu Municipal de Dosrius (actualitzat 29/4/2021)",
+   "url": "https://seu-e.cat/documents/1218885/4935172/Inventari+fons+Ajuntament+de+Dosrius/1bb5d89e-c0ae-45ce-a409-706a3abb787d",
+   "data": "2021-04-29",
+   "pdf": "https://seu-e.cat/documents/1218885/4935172/Inventari+fons+Ajuntament+de+Dosrius/1bb5d89e-c0ae-45ce-a409-706a3abb787d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental",
+   "paraules": 75658,
+   "pagines": 228,
+   "extraccio": "text-natiu",
+   "sha256": "5e0929e1f29320bbfee79ab86b180cf9a2078c69c736c7ccefdd0ff157ce28cc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--21c198.md"
   }
  ],
- "pendents": 1588,
+ "pendents": 1587,
  "en_curs": true
 }

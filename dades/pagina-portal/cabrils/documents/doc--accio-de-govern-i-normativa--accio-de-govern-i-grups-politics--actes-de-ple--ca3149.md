@@ -1,0 +1,652 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ca3149"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08030"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/803050006/2011/6291a980-163e-4dab-9731-073b1edd5543/3-%20ACTA%2027.4.11%20EXTRA.doc"
+data: "2011"
+pdf: "https://media.seu-e.cat/acteca/803050006/2011/6291a980-163e-4dab-9731-073b1edd5543/3-%20ACTA%2027.4.11%20EXTRA.doc"
+pagines: 1
+paraules: 2074
+extraccio: "doc (textutil)"
+motor: "6"
+---
+ACTA DEL PLE DE LA SESSIÓ EXTRAORDINÀRIA REALITZADA EL DIA 27 D’ABRIL DE 2011
+
+ASSISTENTS:
+
+Alcalde: Il·lm. Sr. Joaquim Colomer Godàs
+
+Regidors: Sr. Miquel Riera Cabot, del Grup Municipal PSC
+
+Sr. Jordi Serra Marco, del Grup Municipal GPC
+
+Sra. Olga Enfedaque Torres, del Grup Municipal GPC
+
+Sr. Miquel Ponsa Serra, del Grup Municipal d’ERC – Consens
+
+per Cabrils
+
+Sra. Mercè Fernández Lloret, del Grup Municipal ICV
+
+Sra. Avelina Morales Serra, del Grup Municipal CIU
+
+Sr. Roman Pasquín Ferrer, regidor no adscrit
+
+Sr. Alfred Serrano Mora, del Grup Municipal VIC
+
+Sr. Julián Gómez Coll, del Grup Municipal VIC
+
+A Cabrils, essent les nou hores i quinze minuts del dia indicat a l’encapçalament, a la sala de sessions de la Casa de la Vila, sota la presidència de l’Il·lm. Sr. Alcalde, Joaquim Colomer Godàs i, l’assistència dels Srs. Regidors assenyalats més amunt, amb l’absència de les regidores Sres. Maria Blanco Bargalló, del Grup Municipal del PSC i Teresa Cabré León del grup municipal de CIU, que han excusat la seva assistència, assistits pel que sotasigna secretari interventor accidental d’aquest Ajuntament, Jordi Piera Castellví, prèvia comprovació del quòrum legal necessari d’un terç del nombre de membres que formen la Corporació municipal, es procedeix a la realització de la sessió extraordinària, prèvia convocatòria per al dia d’avui a les 9 hores.
+
+Per l’alcaldia s’obre la sessió i, tot seguit el plenari passa a conèixer l’ordre del dia indicat a la convocatòria i que a continuació es detalla:
+
+ORDRE DEL DIA
+
+Primer i únic.- Sorteig públic per a la formació de les meses electorals a constituir arran de la convocatòria d’eleccions municipals, que tindran lloc el dia 22 de maig de 2011.
+
+Tot seguit es procedeix a realitzar el sorteig dels membres que formaran les Meses Electorals i que queden tal com figuren a continuació:
+
+MUNICIPI: CABRILS
+
+DISTRICTE: 01 SECCIÓ: 001 MESA: A
+
+NOM DEL LOCAL ELECTORAL: ESCOLA PUB. L'OLIVERA
+
+ADREÇA: AVDA SANTA ELENA NUM: 74
+
+“PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:A0714 NIVELL D’ESTUDIS: 4
+
+Nom: EVA ESCUERO COLOME
+
+Identificador: 35104725D
+
+Adreça: C CAN PERO DE 5
+
+Codi Postal: 08348
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0802 NIVELL D’ESTUDIS: 4
+
+Nom: JUAN ANTONIO FERNANDEZ PEÑA
+
+Identificador: 43684498T
+
+Adreça: C LLADONERS 23
+
+Codi Postal: 08348
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:A0642 NIVELL D’ESTUDIS: 4
+
+Nom: JAIME DEDEU FONTCUBERTA
+
+Identificador: 37282176G
+
+Adreça: C CAMÍ DEL TRUJOL 20
+
+Codi Postal: 08348
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:A0651 NIVELL D’ESTUDIS: 4
+
+Nom: SUSANA DEVERE SOLE
+
+Identificador: 77609482F
+
+Adreça: PTGE HORTS DE SANTA CREU 16
+
+Codi Postal: 08348
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0612 NIVELL D’ESTUDIS: 4
+
+Nom: MARIA PIEDAD CRESPO MELERO
+
+Identificador: 25150379V
+
+Adreça: C MAS MARIA 6
+
+Codi Postal: 08348
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0109 NIVELL D’ESTUDIS: 3
+
+Nom: JOSEP VICENS ARELLANO CAMPOZO
+
+Identificador: 46500323G
+
+Adreça: C DESMAIS 6
+
+Codi Postal: 08348
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:A0459 NIVELL D’ESTUDIS: 4
+
+Nom: ELIA MARIA CARRERA FERNANDEZ
+
+Identificador: 33924335W
+
+Adreça: C CAN PAPALOLI 12
+
+Codi Postal: 08348
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0507 NIVELL D’ESTUDIS: 4
+
+Nom: ISABEL CASTRO DE FRESNADILLO
+
+Identificador: 46114707Y
+
+Adreça: PTGE CA L’ABELLÀ 21
+
+Codi Postal: 08348
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0462 NIVELL D’ESTUDIS: 3
+
+Nom: LLUIS CARRERAS NOGUES
+
+Identificador: 47726964D
+
+Adreça: C NOGUERES 10
+
+Codi Postal: 08348
+
+MUNICIPI: CABRILS
+
+DISTRICTE: 01 SECCIÓ: 001 MESA: B
+
+NOM DEL LOCAL ELECTORAL: ESCOLA PUB. L'OLIVERA
+
+ADREÇA: AVDA SANTA ELENA NUM: 74
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:B0345 NIVELL D’ESTUDIS: 4
+
+Nom: ANDREU LLEONART TORRENTE
+
+Identificador: 38835478R
+
+Adreça: AVDA SANTA ELENA 10 BLQ 6 ESC. 13 PISO P03 PTA 1
+
+Codi Postal: 08348
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0023 NIVELL D’ESTUDIS: 4
+
+Nom: LYDIA GALLEN RALUY
+
+Identificador: 38710344X
+
+Adreça: C PLANA (LA) 1
+
+Codi Postal: 08348
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:B0328 NIVELL D’ESTUDIS: 4
+
+Nom: EDUARDO LISBONA LECINA
+
+Identificador: 36929638X
+
+Adreça: C MOSSÈN JACINT VERDAGUER 69 PISO PBJ
+
+Codi Postal: 08348
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:B0531 NIVELL D’ESTUDIS: 4
+
+Nom: MIREIA MASSO JIMENEZ
+
+Identificador: 52400419W
+
+Adreça: C CAN PERO DE 24
+
+Codi Postal: 08348
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0266 NIVELL D’ESTUDIS: 4
+
+Nom: FERRAN IGLESIAS BARTROLI
+
+Identificador: 43686071D
+
+Adreça: CTRA VILASSAR DE DALT 6 BLQ 1 ESC. 2 PISO P02
+
+PTA 1
+
+Codi Postal: 08348
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0561 NIVELL D’ESTUDIS: 2
+
+Nom: IGNACIO MESA ORTEGA
+
+Identificador: 47324124Z
+
+Adreça: AVDA LLOBATERA (LA) 10 PISO PBJ PTA 3
+
+Codi Postal: 08348
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:B0574 NIVELL D’ESTUDIS: 4
+
+Nom: YOLANDA MIRON HERRUZO
+
+Identificador: 46694373A
+
+Adreça: C CAN PERO DE 32
+
+Codi Postal: 08348
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0759 NIVELL D’ESTUDIS: 3
+
+Nom: CONCEPCIO ORTEGA RODRIGUEZ
+
+Identificador: 38770172S
+
+Adreça: C TORRENT ROIG 46 PISO P02 PTA 1
+
+Codi Postal: 08348
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0655 NIVELL D’ESTUDIS: 4
+
+Nom: FRANCISCO LUIS MUÑOZ OROZCO
+
+Identificador: 46566570B
+
+Adreça: CTRA VILASSAR DE DALT 6 BLQ 1 ESC. 2 PISO P02
+
+PTA 2
+
+Codi Postal: 08348
+
+MUNICIPI: CABRILS
+
+DISTRICTE: 01 SECCIÓ: 001 MESA: C
+
+NOM DEL LOCAL ELECTORAL: ESCOLA PUB. L'OLIVERA
+
+ADREÇA: AVDA SANTA ELENA NUM: 74
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:C0415 NIVELL D’ESTUDIS: 4
+
+Nom: ROSA MARIA SALLENT ZIEGLER
+
+Identificador: 37272198P
+
+Adreça: C JOSEP PLA 2
+
+Codi Postal: 08348
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:C0145 NIVELL D’ESTUDIS: 4
+
+Nom: PAULA PORTA SEDILES
+
+Identificador: 37385134Z
+
+Adreça: CTRA VILASSAR DE DALT 22 ESC. B
+
+Codi Postal: 08348
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:C0685 NIVELL D’ESTUDIS: 4
+
+Nom: TRINIDAD VALLEJO GIL
+
+Identificador: 07836579L
+
+Adreça: C EMILIA CARLES 29 PISO P01
+
+Codi Postal: 08348
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:C0029 NIVELL D’ESTUDIS: 2
+
+Nom: J ANTONIA PARRA MARTIN
+
+Identificador: 46500043T
+
+Adreça: C PASSEIG R.MARTÍNEZ VALLS 14 PTA 1
+
+Codi Postal: 08348
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:C0363 NIVELL D’ESTUDIS: 2
+
+Nom: NAIMA ROYO ARIZMENDI
+
+Identificador: 41003617E
+
+Adreça: C CASETA (LA) 6
+
+Codi Postal: 08348
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:C0568 NIVELL D’ESTUDIS: 4
+
+Nom: EDUARD SOLER CID
+
+Identificador: 38854564C
+
+Adreça: C BELL RECÓ 4
+
+Codi Postal: 08348
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:C0252 NIVELL D’ESTUDIS: 4
+
+Nom: XAVIER RIBALTA CASANOVAS
+
+Identificador: 39333950V
+
+Adreça: C PLANA (LA) 3
+
+Codi Postal: 08348
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:C0518 NIVELL D’ESTUDIS: 4
+
+Nom: EVA SELLARES GALLARDO
+
+Identificador: 36982649Y
+
+Adreça: C ZONA INDUSTRIAL CARRER B 12
+
+Codi Postal: 08348
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:C0311 NIVELL D’ESTUDIS: 4
+
+Nom: INMACULADA RODRIGUEZ MORA
+
+Identificador: 43687766W
+
+Adreça: C OLIVERES 80
+
+Codi Postal: 08348
+
+MUNICIPI: CABRILS
+
+DISTRICTE: 01 SECCIÓ: 002 MESA: A
+
+NOM DEL LOCAL ELECTORAL: ESCOLA PUB. L'OLIVERA
+
+ADREÇA: AVDA SANTA ELENA NUM: 74
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:A0540 NIVELL D’ESTUDIS: 4
+
+Nom: JOAN CORNET PRAT
+
+Identificador: 39296033G
+
+Adreça: C ROMANÍ 13
+
+Codi Postal: 08348
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0734 NIVELL D’ESTUDIS: 4
+
+Nom: ALBERTO FERNANDEZ MENDEZ
+
+Identificador: 47330417M
+
+Adreça: C MIMOSES (LES) 5
+
+Codi Postal: 08348
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:A0127 NIVELL D’ESTUDIS: 4
+
+Nom: JOSEP RAMON ARAGAY BARRERA
+
+Identificador: 77283105T
+
+Adreça: C VINYA (LA) 28
+
+Codi Postal: 08348
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:A0118 NIVELL D’ESTUDIS: 4
+
+Nom: JORDI ANGUERA MONZO
+
+Identificador: 36964889W
+
+Adreça: C TARONGERS 17
+
+Codi Postal: 08348
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0020 NIVELL D’ESTUDIS: 4
+
+Nom: JAUME AGUSTI AROZA
+
+Identificador: 77608819B
+
+Adreça: C RESCLOSA (LA) 25
+
+Codi Postal: 08348
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0051 NIVELL D’ESTUDIS: 4
+
+Nom: LAIA ALCARAZ EIRO
+
+Identificador: 47715239Z
+
+Adreça: C SANT JORDI 18
+
+Codi Postal: 08348
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:A0809 NIVELL D’ESTUDIS: 3
+
+Nom: MARIA DEL CARMEN FRANCISCO CORTEGUERA
+
+Identificador: 36903850M
+
+Adreça: C JOSEP MARIA FOLCH I TORRES 28
+
+Codi Postal: 08348
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:A0442 NIVELL D’ESTUDIS: 4
+
+Nom: MARIA LLUISA CARRERA DORIA
+
+Identificador: 37667112N
+
+Adreça: AVDA CARLES TOLRA 33
+
+Codi Postal: 08348
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:A0415 NIVELL D’ESTUDIS: 4
+
+Nom: SARA CANUT RAMOS
+
+Identificador: 38861265M
+
+Adreça: PTGE PERE MARTIR VIVES 4
+
+Codi Postal: 08348
+
+MUNICIPI: CABRILS
+
+DISTRICTE: 01 SECCIÓ: 002 MESA: B
+
+NOM DEL LOCAL ELECTORAL: ESCOLA PUB. L'OLIVERA
+
+ADREÇA: AVDA SANTA ELENA NUM: 74
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:B0173 NIVELL D’ESTUDIS: 4
+
+Nom: MARC GRACIA NIUBO
+
+Identificador: 38858955H
+
+Adreça: PTGE COMÚ (DEL) 8 PTA 8
+
+Codi Postal: 08348
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0137 NIVELL D’ESTUDIS: 4
+
+Nom: GEMA GONZALEZ ANADON
+
+Identificador: 43499486T
+
+Adreça: AVDA SANTA ELENA 66 PISO P01 PTA 1
+
+Codi Postal: 08348
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:B0560 NIVELL D’ESTUDIS: 4
+
+Nom: PEDRO MARTINEZ SOLANA
+
+Identificador: 37266494P
+
+Adreça: C PUNTA (DE LA) 50
+
+Codi Postal: 08348
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:B0247 NIVELL D’ESTUDIS: 4
+
+Nom: FELICIDAD HERRALDE DE TRAVERIA
+
+Identificador: 38828278T
+
+Adreça: C CAMÍ DE MATARÓ 16
+
+Codi Postal: 08348
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0201 NIVELL D’ESTUDIS: 4
+
+Nom: ESTEBAN GRIÑAN GRIERA
+
+Identificador: 46207594L
+
+Adreça: C VENDRELL 18
+
+Codi Postal: 08348
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0366 NIVELL D’ESTUDIS: 4
+
+Nom: FERRAN LLAQUET BALLARIN
+
+Identificador: 37289506C
+
+Adreça: C SANT SEBASTIA 10
+
+Codi Postal: 08348
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:B0290 NIVELL D’ESTUDIS: 4
+
+Nom: JUAN FRANCISCO JENIU BLANES
+
+Identificador: 38499912M
+
+Adreça: C CAN TOSCA (DE) 66
+
+Codi Postal: 08348
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:B0275 NIVELL D’ESTUDIS: 3
+
+Nom: JAZMIN INFANTE RIOL
+
+Identificador: 47993860J
+
+Adreça: C ROMANÍ 19
+
+Codi Postal: 08348
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:B0589 NIVELL D’ESTUDIS: 4
+
+Nom: MONTSERRAT MASIQUES MAS
+
+Identificador: 38797424N
+
+Adreça: C TARONGERS 15
+
+Codi Postal: 08348
+
+MUNICIPI: CABRILS
+
+DISTRICTE: 01 SECCIÓ: 002 MESA: C
+
+NOM DEL LOCAL ELECTORAL: ESCOLA PUB. L'OLIVERA
+
+ADREÇA: AVDA SANTA ELENA NUM: 74
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA:C0219 NIVELL D’ESTUDIS: 4
+
+Nom: IVAN REBOLLO ESTRADA
+
+Identificador: 38847359Z
+
+Adreça: C ROSERS 6
+
+Codi Postal: 08348
+
+PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA:C0074 NIVELL D’ESTUDIS: 4
+
+Nom: IDELFONSO PERALES SERRANO
+
+Identificador: 06928673S
+
+Adreça: C INFERN D’EN PARERA 17
+
+Codi Postal: 08348
+
+PRESIDENT O PRESIDENTA SUPLENT 2n NÚM. ORDRE A LA LLISTA:C0227 NIVELL D’ESTUDIS: 4
+
+Nom: EUGENIO REGUILL ROCA
+
+Identificador: 37290862L
+
+Adreça: C PASSEIG R.MARTÍNEZ VALLS 40
+
+Codi Postal: 08348
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA:C0748 NIVELL D’ESTUDIS: 4
+
+Nom: DONALD WELSCH VERNIS
+
+Identificador: 46140445F
+
+Adreça: C CAN ROLDOS 9
+
+Codi Postal: 08348
+
+VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA:C0410 NIVELL D’ESTUDIS: 4
+
+Nom: JUAN ANTONIO SALUDES PARDELL
+
+Identificador: 39847116F
+
+Adreça: C SANT CRIST (DEL) 50
+
+Codi Postal: 08348
+
+VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA:C0760 NIVELL D’ESTUDIS: 3
+
+Nom: REGINA ISABEL ZACARIAS MUGARRA
+
+Identificador: 39957188R
+
+Adreça: C LUÍS COLMENAR 8
+
+Codi Postal: 08348
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA:C0313 NIVELL D’ESTUDIS: 4
+
+Nom: JORGE RODRIGUEZ SANTAMARTA
+
+Identificador: 46654076W
+
+Adreça: C ROQUES 28
+
+Codi Postal: 08348
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA:C0334 NIVELL D’ESTUDIS: 4
+
+Nom: JUAN ANTONIO ROMERO AGENJO
+
+Identificador: 38804970Z
+
+Adreça: C PERETONS 53
+
+Codi Postal: 08348
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA:C0036 NIVELL D’ESTUDIS: 3
+
+Nom: GABRIELA PARDO DE ANDRADE ALJURE
+
+Identificador: 38876356P
+
+Adreça: C VINYA (LA) 32
+
+Codi Postal: 08348”
+
+I no havent-hi més assumptes a debatre, acomplert l’objecte de la convocatòria, el president aixeca la sessió, essent les nou hores i quinze minuts del dia indicat en l’encapçalament. De la qual cosa en dono fe.
+
+El president El secretari interventor acctal.
+
+Joaquim Colomer Godàs Jordi Piera Castellví
+
+PAGE
+
+PAGE 8

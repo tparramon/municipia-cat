@@ -1,0 +1,142 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--197abb"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "43133"
+titol: "Subvencions del fons per a col·lectius amb característiques especials per a l'exercici 2016 — Convocatòria — BDNS: 324220 (BOPT 229)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161201&anyp=2016&num=09626&v=i"
+data: "2016-12-01"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161201&anyp=2016&num=09626&v=i"
+fitxa: "https://cido.diba.cat/subvencions/6701374"
+pagines: 3
+paraules: 1403
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA** 
+
+Dijous, 1 de desembre de 2016 - Número 229 
+
+# **Administració Local** 
+
+# **2016-09626** 
+
+# **Ajuntament de Roquetes** 
+
+# ANUNCIO / ANUNCI 
+
+Convocatoria de subvenciones del fondo para colectivos con características especiales para el ejercicio 2016 
+
+Extracto del acuerdo de la Junta de Gobierno Local del Ayuntamiento de Roquetes, de 22 de noviembre de 2016, por la cual se convocan subvenciones destinadas al fomento de las actividades sociales y la mejora de la calidad de vida en el municipio de Roquetes para el año 2016, por el procedimiento de concurrencia competitiva. 
+
+# BDNS (Identif.): 324220 
+
+# Identifi cador BDNS: 324220 
+
+De conformidad con lo previsto en los artículos 17.3.b y 20.8.a de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, se publica el extracto de la convocatoria cuyo texto completo puede consultarse en la Base de Datos Nacional de Subvenciones (http://www.pap.minhap.gob.es/bdnstrans). 
+
+Primero.- Benefi ciarios 
+
+Pueden solicitar esta subvención las entidades y asociaciones sin ánimo de lucro, domiciliadas en el municipio, legalmente constituidas y inscritas en el Registro Municipal de Entidades, y por personas físicas en nombre propio y particular o en representación de un grupo de personas. 
+
+# Segundo.- Objeto 
+
+El desarrollo de actividades que complementen las competencias municipales, y faciliten la participación ciudadana en la actividad social y mejora de la calidad de vida en sus diversas manifestaciones, con especial atención por determinados colectivos que requieren un apoyo especial, colaborando en la ejecución de sus programas anuales de actividades. 
+
+# Tercero.- Bases reguladoras 
+
+Las bases reguladoras generales para la concesión de subvenciones por el Ayuntamiento de Roquetes, se publicaron íntegramente en el Boletín Ofi cial de la Provincia de Tarragona, número 168, de 21 de julio de 2004, y un extracto en el Diario Ofi cial de la Generalitat de Catalunya, número 4.194, de 11 de agosto de 2004. 
+
+Cuarto.- Crédito presupuestario y cuantía total máxima. 
+
+Los créditos presupuestarios a los que se imputa la subvención son el 5.231.48901, aportación fondo de solidaridad, por un importe máximo de 13.954,94 euros, y la cuantía total máxima de las subvenciones convocadas es de 13.954,94 euros. 
+
+# Quinto.- Plazo de presentación de las solicitudes 
+
+Las solicitudes se formularan con el modelo que consta como anexo a la convocatoria. Se dirigirán al Sr. AlcaldePresidente del Ayuntamiento de Roquetes, y se presentaran en el Registro de entrada del Ayuntamiento de Roquetes o por cualquiera de los medios que dispone el articulo 16.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en el plazo de 10 días hábiles desde la publicación del extracto de esta convocatoria en el Boletín Ofi cial de la Provincia de Tarragona. 
+
+# Sexto.- Otros documentos 
+
+A la solicitud deberán adjuntar la siguiente documentación: 
+
+Documentos que acrediten la personalidad del solicitante y la representación que ostenta (copia de la escritura de constitución o modifi cación, copia del acta fundacional y estatutos, copia de la escritura de apoderamiento, copia del DNI, etc.). 
+
+Declaración responsable de que no concurre en el solicitante ninguna de las circunstancias que impiden obtener la condición de benefi ciario de subvenciones públicas, establecidas en el articulo 13 de la Ley General de Subvenciones. En el supuesto de no autorizar al Ayuntamiento para que obtenga de forma directa la acreditación del cumplimiento 
+
+1
+
+<!-- pàgina 2 -->
+
+**BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA** 
+
+Dijous, 1 de desembre de 2016 - Número 229 
+
+de las obligaciones con la Hacienda Pública y con la Seguridad Social, el solicitante deberá que aportar las correspondientes certifi caciones. 
+
+Programa de la actividad a realizar por la cual se solicita la subvención. Presupuesto total en el que conste el coste de las actividades propuestas y las fuentes de fi nanciación. 
+
+En el supuesto que los documentos exigidos ya consten en poder del Ayuntamiento, el solicitante, siempre que no hayan pasado más de cinco años des de la fi nalización del procedimiento al que correspondan, puede ejercer su derecho a no presentarlo, dejando constancia de la fecha y órgano o dependencia en que fueron presentados o emitidos. 
+
+# Roquetes, 2016-11-23 
+
+El Alcalde, Francesc A. Gas Ferré 
+
+Extracte de l’acord de Junta de Govern Local de l’Ajuntament de Roquetes, de 22 de novembre de 2016, pel qual es convoquen subvencions destinades al foment de les activitats socials i la millora de la qualitat de vida en el municipi de Roquetes per a l’any 2016, pel procediment de concurrència competitiva 
+
+BDNS (Identif.): 324220 
+
+Identifi cador BDNS: 324220 
+
+De conformitat amb el que preveuen els articles 17.3.b) i 20.8.a de la Llei 38/2003, de 17 de novembre, general de subvencions, es publica l’extracte de la convocatòria el text complet del qual es pot consultar en la Base de Dades Nacional de Subvencions (<a href=”http://www.pap.minhap.gob.es/bdnstrans”>http://www.pap.minhap.gob. es/bdnstrans</a>). 
+
+# Primer.- Benefi ciaris 
+
+Poden sol·licitar aquesta subvenció les entitats i associacions sense ànim de lucre, domiciliades en el municipi, legalment constituïdes i inscrites en el Registre Municipal d’Entitats, i per persones físiques en nom propi i particular o en representació d’un grup de persones. 
+
+# Segon.- Objecte 
+
+El desenvolupament d’activitats que complementin les competències municipals, i facilitin la participació ciutadana en l’activitat social i millora de la qualitat de vida en les seves diverses manifestacions, amb especial atenció per determinats col·lectius que requereixen un suport especial, col·laborant en l’execució dels seus programes anuals d’activitats. 
+
+# Tercer.- Bases reguladores 
+
+Les bases reguladores generals per a la concessió de subvencions per l’Ajuntament de Roquetes, es van publicar íntegrament en el Butlletí Ofi cial de la Província de Tarragona, número 168, de data 21 de juliol de 2004, i un extracte en el Diari Ofi cial de la Generalitat de Catalunya, número 4.194, de data 11 d’agost de 2004. 
+
+Quart.- Crèdit pressupostari i quantia total màxima. 
+
+Els crèdits pressupostaris als que s’imputa la subvenció són el 5.231.48901, aportació fons per la solidaritat, per un import màxim de 13.954,94 euros. 
+
+Cinquè.- Termini de presentació de sol·licituds 
+
+Les sol·licituds es formularan amb el model que consta com annex a la convocatòria. Es dirigiran al Sr. AlcaldePresident de l’Ajuntament, i es presentaran en el Registre d’entrada de l’Ajuntament de Roquetes o per qualsevol dels mitjans assenyalats a l’article 16.4 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques, en el termini de 10 dies hàbils des de la publicació de l’extracte d’aquesta convocatòria en el Butlletí Ofi cial de la Província de Tarragona. 
+
+# Sisè.- Altres documents 
+
+A la sol·licitud s’ha d’adjuntar la documentació següent: 
+
+Documents que acreditin la personalitat del sol·licitant i, si s’escau, la representació de qui signa la sol·licitud (còpia de l’escriptura de constitució o modifi cació, còpia de l’acta fundacional i estatuts, còpia de l’escriptura d’apoderament, còpia del DNI, etc.). 
+
+2
+
+<!-- pàgina 3 -->
+
+**BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA** 
+
+Dijous, 1 de desembre de 2016 - Número 229 
+
+Declaració responsable de què en el sol·licitant no hi concorre cap de les circumstàncies que impedeixen obtenir la condició de benefi ciari de subvencions públiques, establertes en l’article 13 de la Llei general de subvencions. En el supòsit de no autoritzar a l’Ajuntament per tal que obtingui de forma directa l’acreditació del compliment de les obligacions amb la Hisenda Pública i amb la Seguretat Social, el sol·licitant haurà d’aportar les certifi cacions corresponents. 
+
+Programa detallat de l’activitat o programa a realitzar pel qual es sol·licita la subvenció. Pressupost total desglossat en el que hi consti el cost de les activitats proposades i les fons de fi nançament. 
+
+En el supòsit que els documents exigits ja estiguin en poder de l’Ajuntament, el sol·licitant, sempre que no hagin transcorregut més de cinc anys des de la fi nalització del procediment al que corresponguin, pot exercir el seu dret a no presentar-lo, fent constar la data i l’òrgan o dependència en el que van ser presentats o emesos. 
+
+Roquetes, 2016-11-23 L’alcalde, Francesc A. Gas Ferré 
+
+BOP de Tarragona DL: T.610-1977 
+
+https://www.dipta.cat/ebop/ 
+
+3
+

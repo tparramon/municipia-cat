@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-28",
  "resum": {
-  "total": 31,
-  "amb_text": 21,
+  "total": 32,
+  "amb_text": 22,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 10,
-  "pagines": 63,
+  "pagines": 183,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-7895be",
@@ -44,6 +44,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/318618",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-465222",
+   "titol": "Pla de protecció civil — Aprovació definitiva — Document únic de protecció civil municipal (DUPROCIM) (TA 0)",
+   "data": "2025-07-02",
+   "url": "https://ultramort.cat/media/sites/27/DUPROCIM-2025-Ultramort.pdf",
+   "pdf": "https://ultramort.cat/media/sites/27/DUPROCIM-2025-Ultramort.pdf",
+   "fitxer": "documents/OR-2025-465222.md",
+   "pagines": 120,
+   "paraules": 28408,
+   "sha256": "6dd71f823326c475",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 120,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/318618",
    "revisat_obsolet": null
