@@ -55,6 +55,40 @@
  },
  "documents": [
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85c4e9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08207",
+   "titol": "01 - Impost sobre bens immobles",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/01-OF-Impost-sobre-Bens-Immobles-2024.pdf",
+   "data": "2024",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/01-OF-Impost-sobre-Bens-Immobles-2024.pdf",
+   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6830,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "4a9aa907dbca7dafbfa8f581b9468f4c7250d8d3334ad3f4b3aa894656fe5af5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85c4e9.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    }
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b5378c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -89,69 +123,35 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61bdd3",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--040276",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08207",
-   "titol": "02 - Impost sobre vehicles de tracció mecànica",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/02-OF-IVTM_2024.pdf",
+   "titol": "03 - Impost sobre construccions, instal·lacions i obres",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/03_Impost_sobre_Construccions_Instal.lacions_i_Obres_2027.pdf",
    "data": null,
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/02-OF-IVTM_2024.pdf",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/03_Impost_sobre_Construccions_Instal.lacions_i_Obres_2027.pdf",
    "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 3651,
-   "pagines": 9,
+   "paraules": 4803,
+   "pagines": 12,
    "extraccio": "text-natiu",
-   "sha256": "f30f5f41d828f07e392e896df220adb87ad430558e7daf5f2ce36b31264ca75e",
+   "sha256": "daf46bba968bc7821b09f6e7a3473ecca43bbaef5efd426e4584af9f4e924f00",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61bdd3.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--040276.md",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "ICIO"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "IVTM": [
-      "2"
-     ]
-    }
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85c4e9",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08207",
-   "titol": "01 - Impost sobre bens immobles",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/01-OF-Impost-sobre-Bens-Immobles-2024.pdf",
-   "data": "2024",
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/01-OF-Impost-sobre-Bens-Immobles-2024.pdf",
-   "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 6830,
-   "pagines": 16,
-   "extraccio": "text-natiu",
-   "sha256": "4a9aa907dbca7dafbfa8f581b9468f4c7250d8d3334ad3f4b3aa894656fe5af5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85c4e9.md",
-   "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
+     "ICIO": [
+      "3"
      ]
     }
    }
@@ -1360,35 +1360,35 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--309de7.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--040276",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61bdd3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08207",
-   "titol": "03 - Impost sobre construccions, instal·lacions i obres",
-   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/03_Impost_sobre_Construccions_Instal.lacions_i_Obres_2027.pdf",
+   "titol": "02 - Impost sobre vehicles de tracció mecànica",
+   "url": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/02-OF-IVTM_2024.pdf",
    "data": null,
-   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/03_Impost_sobre_Construccions_Instal.lacions_i_Obres_2027.pdf",
+   "pdf": "https://www.santestevedepalautordera.cat/media/repository/documents_oficials/ordenances_fiscals/02-OF-IVTM_2024.pdf",
    "dins_de": "https://www.santestevedepalautordera.cat/ajuntament/normativa/ordenances-fiscals",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 4803,
-   "pagines": 12,
+   "paraules": 3651,
+   "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "daf46bba968bc7821b09f6e7a3473ecca43bbaef5efd426e4584af9f4e924f00",
+   "sha256": "f30f5f41d828f07e392e896df220adb87ad430558e7daf5f2ce36b31264ca75e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--040276.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--61bdd3.md",
    "classificacio": {
     "codis": [
-     "ICIO"
+     "IVTM"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "ICIO": [
-      "3"
+     "IVTM": [
+      "2"
      ]
     }
    }
